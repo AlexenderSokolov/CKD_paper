@@ -2,9 +2,10 @@
 
 | Date | Task | Status | Evidence | Gate |
 |---|---|---|---|---|
-| 2026-11-24 | Import original LaTeX source | **pending local import** | Uploaded source ZIP audited: 10 files (8 .tex/.bib, 2 CSV). No source-generating scripts included. | Preserve original checksum and review diff |
-| 2026-11-24 | Round 01 A: normalization | assigned | `agent_tasks/ROUND_01.md` | independent proof + toy checks |
-| 2026-11-24 | Round 01 B: Fig.12 gap | assigned | `agent_tasks/ROUND_01.md` | exact lower bound + numeric check |
-| 2026-11-24 | Round 01 C: shared geometry | assigned | `agent_tasks/ROUND_01.md` | block algebra + scope review |
+| 2026-11-24 | Import original LaTeX source | **byte-for-byte verified on research branch** | `paper/` 10 files + `paper/SOURCE_IMPORT_MANIFEST.json`; raw Git blobs compared to local source | PR review for main |
+| 2026-11-24 | Adapt agent workflow to offline ZIP | **prepared** | `docs/WORKFLOW.md`, local `CKD_Round01_DeepSeek_Offline_v2.zip` | User gives package to local Agent |
+| 2026-11-24 | Round 01 A: normalization | **assigned, not yet executed** | `agent_tasks/ROUND_01.md` and offline package | independent proof + toy checks |
+| 2026-11-24 | Round 01 B: Fig.12 gap | **assigned, not yet executed** | older Fig.12 summary included as historical evidence | exact lower bound + numeric check |
+| 2026-11-24 | Round 01 C: shared geometry | **assigned, not yet executed** | `thm:geometry`, task spec | block algebra + scope review |
 
-**No claim has been coauthor-approved in this workspace yet.**
+**No new research claim has been coauthor-approved or paper-integrated in this workspace yet.**
