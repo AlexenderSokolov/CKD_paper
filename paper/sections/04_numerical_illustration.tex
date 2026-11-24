@@ -1,0 +1,33 @@
+\section{Numerical Illustration}
+\label{sec:experiments}
+On the AR(2) orbit of Proposition~2, Figure~\ref{fig:normalization}
+compares unnormalized Euclidean linear CKD, its source-normalized
+version, and unnormalized linear CKD with $G_{1/2}$.
+The unnormalized Euclidean predictor retains the $9/7$ residual, while
+both corrections reach numerical precision. The identity
+\eqref{eq:counterexample} is satisfied to $7.2\times10^{-15}$; see
+Appendix~A.4 for numerical details.
+
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[ckdaxis,width=.94\linewidth,height=5.5cm,xmode=log,ymode=log,
+ xmin=1,xmax=400,ymin=1e-15,ymax=10,xtick={1,10,100,400},
+ xticklabels={1,10,100,400},ytick={1e-15,1e-10,1e-5,1},
+ xlabel={Context position $t$},ylabel={Absolute prediction residual},
+ legend style={at={(.5,1.04)},anchor=south,legend columns=1,font=\scriptsize,draw=none}]
+\addplot[curveorange] table[x=t,y=raw_abs_plot,col sep=comma]{data/normalization.csv};
+\addlegendentry{Euclidean linear kernel, unnormalized}
+\addplot[curveblue] table[x=t,y=source_abs_plot,col sep=comma]{data/normalization.csv};
+\addlegendentry{Same kernel, source normalized}
+\addplot[curvegreen,dashed] table[x=t,y=metric_abs_plot,col sep=comma]{data/normalization.csv};
+\addlegendentry{$G_{1/2}$ linear kernel, unnormalized}
+\end{axis}
+\end{tikzpicture}
+\caption{Fixed-point prediction residuals on the AR(2) orbit of
+Proposition~2, with $T=400$. Values below $10^{-15}$ are displayed at
+the plotting floor.}
+\label{fig:normalization}
+\end{figure}
+
+\FloatBarrier
