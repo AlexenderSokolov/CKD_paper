@@ -1,0 +1,90 @@
+\section{Problem and Causal Kernel Descent}
+
+The initial states $x_0,x_1$ are observed. At position $t\ge1$, the input
+pair is $p_t=(x_t,x_{t-1})$, the lifted state is $z_t=p_t$, and the target
+is $y_t=x_{t+1}$. We use $p_t$ and $z_t$ to distinguish prediction in
+$\R^d$ from prediction in $\R^{2d}$ followed by projection.
+
+Let $K_2$ be a real positive-semidefinite kernel on $\R^{2d}$, with feature
+map $\phi_2$ in a Hilbert space $\Hcal_2$. Write
+\begin{equation}
+ \phi_t=\phi_2(p_t),\qquad \kappa_t=K_2(p_t,p_t)>0,
+ \qquad g(p)=W_g\phi_2(p).
+ \label{eq:features}
+\end{equation}
+The residual theorem assumes that $W_g:\Hcal_2\to\R^d$ is
+Hilbert--Schmidt. For finite-dimensional features, this is simply a matrix
+with finite Frobenius norm.
+Set
+\begin{equation}
+    K_2(p,q)=p^\trans q,
+    \qquad
+    K_{2,G}(p,q)=\exp(p^\trans Gq),
+    \qquad G\succ0.
+    \label{eq:pair-kernels}
+\end{equation}
+
+For source normalization, set
+\begin{equation}
+ L_{t,s}=\ind_{s\le t}\frac{K_2(p_t,p_s)}{\kappa_s},
+ \qquad L_{t,t}=1.
+ \label{eq:source}
+\end{equation}
+
+For a causal scalar matrix $A$ and step size $\eta>0$, direct CKD is
+\begin{equation}
+ v_t^{\ell+1}=v_t^\ell-\eta\sum_{s\le t}A_{t,s}
+          (v_s^\ell-\ind_{s<t}y_s),\qquad v_t^\ell\in\R^d.
+ \label{eq:direct}
+\end{equation}
+Lifted CKD uses the same weights and lifted targets:
+\begin{equation}
+ u_t^{\ell+1}=u_t^\ell-\eta\sum_{s\le t}A_{t,s}
+          (u_s^\ell-\ind_{s<t}z_{s+1}),\qquad u_t^\ell\in\R^{2d}.
+ \label{eq:lifted}
+\end{equation}
+Since all target terms have $s<t$, the updates are causal. If $A$ has
+positive diagonal, the finite-prefix fixed point is unique and is
+consistent across prefixes at common positions.
+
+Let $\Pi_x:\R^{2d}\to\R^d$ select the first block.
+\begin{theorem}[Exact direct--lifted equivalence]\label{thm:equivalence}
+Run \eqref{eq:direct} and \eqref{eq:lifted} with the same scalar attention
+matrix, step size, and depth. If $v_t^0=\Pi_xu_t^0$ at every position, then
+\begin{equation}
+ v_t^\ell=\Pi_xu_t^\ell\qquad\text{for every }t\text{ and }\ell\ge0.
+ \label{eq:equivalence}
+\end{equation}
+\end{theorem}
+\begin{proof}
+Apply $\Pi_x$ to \eqref{eq:lifted} and use $\Pi_xz_{s+1}=y_s$.
+The resulting recursion is \eqref{eq:direct}; induction gives the claim.
+\end{proof}
+A prepared token contains the current and previous pair, the shifted
+observed target, a prediction slot, boundary flags, and the required
+self-kernel features. For exponential kernels the latter are
+$\ell_s=\log\kappa_s$. These are token-wise preprocessing features.
+
+For $K_2(p,q)=\exp(p^\trans Gq)$, the source-normalized score is
+\begin{equation}
+ \widetilde h_{t,s}=p_t^\trans Gp_s-\ell_s,
+ \qquad \widetilde h_{t,t}=0.
+ \label{eq:score}
+\end{equation}
+One head supplies the weighted prediction values, and a second supplies
+the shifted observed targets. Their signs implement the two terms in
+\eqref{eq:direct}.
+
+\begin{proposition}[Attention realization]\label{prop:attention}
+On exact prepared tokens, two unnormalized exponential heads with
+score~\eqref{eq:score} implement one CKD update with $A=L$.
+With row-softmax, a zero-score, zero-value boundary source in the shifted
+head matches the two normalizers and implements the row-normalized matrix
+$\overline L_{t,s}=L_{t,s}/\sum_{r\le t}L_{t,r}$.
+Projection of the value maps gives the direct construction from the lifted
+one.
+\end{proposition}
+
+Both $L$ and $\overline L$ have the same fixed point, since positive row
+scaling leaves a triangular fixed-point equation unchanged.
+Appendix~\ref{app:attention} gives the query, key, and value features.
