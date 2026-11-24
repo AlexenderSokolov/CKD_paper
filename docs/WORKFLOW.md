@@ -1,37 +1,38 @@
-# CKD 论文协作工作流（未投稿 / 私有）
+# CKD 论文研究协作规范（未投稿、私有）
 
-## 权责与唯一可信版本
+## 分工与权限
 
-- `main` 只保存经审阅认可的论文与可复现资料，任何代理不得直接向 main 推送。
-- 每轮工作使用 `research/round-NN-主题` 分支；此轮为 `research/round-01-proof-audit`。
-- 数学结论状态：`proposed`（候选）→ `checked`（独立验算）→ `coauthor-approved`（数学合作者确认）→ `paper-integrated`（合入正文）。
-- 实验结论要区分 `analytical_identity`、`numerically_verified`、`reproduced_from_source` 与 `model_experiment`。
-- 保留原稿，报告中只允许通过精确路径、公式编号、输入数据、代码、日志引用结论。任何失败或未证明结论必须明示。
+- **研究负责人（用户）**：确定方向、审查建议、将离线任务包交给本地 Agent、取回结果。
+- **ChatGPT（研究经理/复核者）**：管理私有 GitHub、发布离线包、复核证明和数值结果、维护论文、准备待合作者确认的 PR。
+- **DeepSeek 本地 Agent（执行者）**：只接收完整离线 ZIP；**无须、也不应访问 GitHub/Notion**。写入 `results/`，打包返回用户，不改本轮原稿。
+- **数学合作者**：审定主要理论结果及其在论文中的表述。
 
-## 每轮步骤
+## 研究状态与合入门槛
 
-1. 经理明确研究问题、限制、验收标准、交付路径。
-2. 本地代理从指定 commit/branch 读取输入，仅在自己的任务目录编辑；不得直接改 `sections/*.tex`。
-3. 代理提交完整推导、失败尝试、反例搜索、代码和测试日志；提议可放入正文的文本，但不自行宣布证明成立。
-4. 第二审查者不看原作者的推理过程，从陈述独立重新核验；保留有争议点。
-5. ChatGPT 审查 claim-evidence 和论文叙事，形成 Draft PR，等待数学合作者批准关键定理后合并。
-6. 每轮结束更新 `docs/RESEARCH_LEDGER.md`，注明状态、结果、commit 和下一轮目标。
+`proposed → checked → coauthor-approved → paper-integrated`
 
-## 隐私约束
+- `proposed`：来自 Agent 的候选命题/证明，不能以此作为论文已证明结论。
+- `checked`：由 ChatGPT 独立重算及检查条件，但仍可能需要合作者判断学术新颖性。
+- `coauthor-approved`：数学合作者认可定理形式、假设及证明。
+- `paper-integrated`：通过单独 PR 或可逆提交进入稿件。
+- 负结果与 blocked 状态同等重要，保留完整反例和失败尝试。
 
-- 仓库必须保持 private。不要把未投稿论文、源文件、实验数据复制到原有公开实验仓库。
-- 使用外部大模型 API 前，由用户检查其数据存储/训练政策，并决定哪些文件可以发送。
-- 代理不可发布预印本、提交会议或创建公开仓库；不得修改分支保护、删除原数据或覆盖基线。
-- 任何人名、机构信息和 PDF 元数据在匿名投稿前单独核查。
+## 每轮操作（无 GitHub Agent 权限）
 
-## 目录约定
+1. ChatGPT 形成任务说明：研究对象、优先级、必要材料、精确公式、交付路径、测试与审查标准。
+2. ChatGPT 制作离线 ZIP，包含原稿来源快照、相关旧证据、哈希核验脚本和结果打包脚本。用户下载并交给 DeepSeek。
+3. Agent 在本地 `results/` 写出 proof、独立验证代码、日志、论文候选片段；运行 `verify_inputs.py` 与 `pack_results.py`。
+4. 用户将结果 ZIP 上传 ChatGPT。ChatGPT 做原稿术语检查、证明独立复核与证据验收，避免拿旧 Product CKD 当作新稿的 source-normalized 结果。
+5. ChatGPT 将**审查过的研究材料**提交到 `research/round-NN/`，必要时将可采纳文本以 PR 方式送入论文。数学合作者确认重大数学 claim 后合入 main。
+6. 更新 `docs/RESEARCH_LEDGER.md` 和下一轮离线任务包。
 
-- `paper/`: LaTeX 论文原稿与最终采纳的修改（先保留原稿快照）
-- `research/round-01/`: 本轮候选推导和证明审计
-- `experiments/`: 以后加入可复现脚本、配置与数据
-- `agent_tasks/`: 每轮任务说明
-- `docs/RESEARCH_LEDGER.md`: 单一研究状态表
+## 原稿与复现纪律
 
-## 交接标准
+- `main` 保留经审阅的版本。原始 10 文件以独立导入提交及 `paper/SOURCE_IMPORT_MANIFEST.json` 追溯。
+- 编译修复、图表/实验更新、定理新增各有单独的可审阅提交，严禁直接覆盖原始源或 CSV。
+- 检查输出应包括精确命题、全部假设、完整证明、符号或数值检验、复现命令、未解决问题、建议论文位置。
+- 禁止虚构训练效果、隐藏失败结果、伪造引用；失败任务应报告失败原因与最小反例。
 
-每项任务必须包含：(a) 精确命题与假设，(b) 来源/符号对照，(c) 全部证明步骤，(d) 独立数值或符号检查，(e) 失败或边界例子，(f) 论文潜在位置，(g) remaining questions。不得用“显然”“易知”跳过核心步骤。
+## 保密和匿名
+
+仓库必须保持 private。不要向公开实验仓库复制源码或未发表结果。使用外部 DeepSeek 服务前，用户应检查其数据保留与训练政策。匿名投稿前重新检查作者信息和 PDF 元数据。
