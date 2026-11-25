@@ -1,13 +1,17 @@
-# CKD research ledger
+# CKD research ledger — confidential unpublished manuscript
 
-| Date | Task | Status | Evidence | Gate |
+| Date | Workstream | Status | Evidence | Review gate |
 |---|---|---|---|---|
-| 2026-11-24 | Import original LaTeX source | **merged to main, unchanged** | `paper/` 10 original files + SHA-256 manifest; PR #2 | Separate future manuscript edits |
-| 2026-11-24 | Round 01 assigned to offline DeepSeek | **completed by agent** | `research/round-01/raw/CKD_R01_RESULTS_v2.zip`, SHA-256 `ea8f24f304bff90a77f7bbdef37ddf8dbc48633f2b56e164164d12929597a9d5` | Keep as raw unreviewed artifact |
-| 2026-11-25 | Round 01 independent audit | **audited; corrections required** | `research/round-01/INDEPENDENT_AUDIT_2026-11-25.md` | Critical F1–F5, no premature mathematical merge |
-| 2026-11-25 | Round 02 A: repair first-round overclaims | **assigned, not executed** | `agent_tasks/ROUND_02_FULL_SPEC.md` | Scalar objective, τ=0, PE terms, iteration equation |
-| 2026-11-25 | Round 02 B: check fixed-τ realization | **assigned, not executed** | Original Appendix A.1 Q/K/V already exists | Verify complete Corollary 2 chain |
-| 2026-11-25 | Round 02 C: normalized/unscaled budgets | **assigned, not executed** | `agent_tasks/ROUND_02_FULL_SPEC.md` | Strict scaling and kernel scope |
-| 2026-11-25 | Round 02 D/E: PE theorem and paper integration | **deferred until P0** | Same task spec | Proof and citation attribution |
+| 2026-11-24 | Original author LaTeX / CSV | **unchanged in main** | `paper/` and `paper/SOURCE_IMPORT_MANIFEST.json`; original import PR #2 | Every later paper edit reviewed separately |
+| 2026-11-24 | Round 01 source/proofs | **agent delivered; independently audited, partially pending** | `research/round-01/raw/CKD_R01_RESULTS_v2.zip`, `research/round-01/INDEPENDENT_AUDIT_2026-11-25.md` | R01-B operator recovery proof requires new independent second review |
+| 2026-11-25 | Round 02 DeepSeek A/B/C/D/E | **received; code reruns passed; math corrections pending** | `research/round-02/raw/CKD_R02_RESULTS.zip` SHA256 `f7cae64d31931c744259de148c36a0f4ce5cb26d593e80331422a2123cc3805b` | Do NOT treat 47 self-rated proved claims as coauthor approved |
+| 2026-11-25 | Round 02 independent audit | **completed; five issues to repair** | `research/round-02/INDEPENDENT_AUDIT_2026-11-25.md` | F3-01 (infinite permutation), F3-02 (condition-number q), F3-03 (rank/injectivity), F3-04 (shape), F3-05 (exact-depth proof scope) |
+| 2026-11-25 | Round 03 offline agent tasks | **prepared, not executed** | `agent_tasks/ROUND_03_FULL_SPEC.md`; `CKD_R03_DeepSeek_Offline.zip` passed input-pack self-tests | P0: proof repair, independent review, central-idea freeze; P1: figure/table reproduction, novelty audit |
 
-No scientific result from the Round 01 agent archive has been declared coauthor-approved or integrated into the manuscript. The user-facing Round 02 package is `CKD_R02_DeepSeek_Offline.zip`; the agent does not need repository access.
+### Scientific gates
+
+1. Prove/correct individually: Round 02 known false or incomplete claims may **not** enter the paper.
+2. Identify the kernel, normalization, row-softmax versus unnormalized exponential heads, fixed point versus finite depth, and exact prepared-token scope for **every** theorem and experiment.
+3. Re-run original Fig. 1 and Table 1 from code before claiming reproduction; old Product CKD results are not the source-normalized paper's current results.
+4. Preserve all unverified/conditional labels; no first/novel/guaranteed improvement language until the nearest-neighbor prior work is checked.
+5. ChatGPT maintains GitHub; user passes self-contained research ZIP to local DeepSeek; mathematical coauthor approves substantive claims before final manuscript merge.
