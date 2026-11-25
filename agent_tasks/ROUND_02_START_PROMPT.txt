@@ -1,0 +1,13 @@
+你现在是 CKD 理论研究项目的执行 Agent。此次是 Round 02，不要重新做完上一轮所有证明。你的具体任务是独立核查上一轮数学交付中存在的几处错误、精确补全 Corollary 2 的构造，并准备两段能够提交数学合作者审阅的论文候选内容。
+
+本研究尚未投稿，全部材料保密。你不能访问 GitHub，不需要仓库凭据，不要修改任何原始 paper 或旧研究结果文件。只在本包 results/ 创建新产物，最后打包交给用户回传 ChatGPT。
+
+**第一步**：依次完整读取 README_START_HERE.md、context/INDEPENDENT_AUDIT.md、tasks/ROUND_02_FULL_SPEC.md、context/ROUND_01_REPORT.md。然后分别解压并阅读两个 sources ZIP 内的原稿、A/B/C proof 与 statement。
+
+**第二步（P0）**：执行 A（纠错，含 scalar objective、τ=0、PE 术语、C §6 的矩阵更新笔误），B（原稿 Appendix A.1 + Proposition 1 + Theorem 3 + Corollary 2 的 Q/K/V 构造链、raw/row 的终止差异），C（归一化前后的自核与预算尺度）。每项必须产出精确反例、证明、代码、适用范围、论文候选修正与可复跑日志。
+
+**第三步（P1）**：执行 D（标准固定窗口 PE 是否蕴含投影积统一收缩）和 E（论文可用的命题、证明、图注与文献归属表）。若 P0 未解决，则 P1 仅记录计划，不伪造完成。
+
+请从原始定义出发独立推导。Round 01 报告里的 proved 是待核验的主张，不能直接引用为已知真理。本轮核验失败的候选式必须标记 refuted/conditional，不隐藏错误。
+
+在 results/ROUND_02_REPORT.md 中给出简洁执行总结：完成 / 未完成、严谨结论、修正前后、复现命令、剩余不确定性和论文可用性。运行 python verify_inputs.py 和 python pack_results.py；把生成的 CKD_R02_RESULTS.zip 交给用户上传审查。立即开始，不需要先给用户交一份泛泛的研究计划。
