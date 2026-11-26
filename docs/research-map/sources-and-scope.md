@@ -15,7 +15,7 @@
 
 - `CKD_R01_RESULTS v2.zip`：`results/A_normalization/`、`B_operator_gap/`、`C_shared_geometry/`。
 - `CKD_R02_RESULTS.zip`：`results/B_corollary2_bridge/`、`C_budget_scale/`、`D_PE_clarification/`、`E_paper_integration/`。
-- `CKD_R03_RESULTS.zip`：`results/A_proof_repairs/`、`B_independent_review/`、`C_manuscript/`、`D_experiments/`、`E_novelty/`；细节以包中真实路径为准。
+- `CKD_R03_RESULTS.zip`：`results/A_proof_repairs/`、`B_independent_review/`、`C_story_and_claims/`、`D_experiments/`、`E_novelty_audit/`；细节以包中真实路径为准。
 - `CKD_R04_RESULTS v2.zip`：`results/T1A/`、`T1B/`、`T1C/`、`T1REV/`、`T2_novelty/`、`T3/`、`SIGNOFF_PACKET.md`。
 
 ## 状态与例外
