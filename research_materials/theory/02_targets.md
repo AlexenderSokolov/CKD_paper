@@ -668,7 +668,7 @@ raw 的约束是 $W\phi_t=\kappa_ty_t$，source 的约束是 $W\phi_t=y_t$；两
 2. [原稿 Main Results：Lemma 1、Theorem 2、Proposition 3](https://github.com/AlexenderSokolov/CKD_paper/blob/8d0414a544d90751ce9dbe70d647232ca51b187c/paper/sections/03_main_results.tex)。
 3. [原稿 Appendix A.1：匹配的两头构造](https://github.com/AlexenderSokolov/CKD_paper/blob/8d0414a544d90751ce9dbe70d647232ca51b187c/paper/sections/appendix_core.tex)。
 4. [全量理论与完整证明材料包](https://chatgpt.com/library?file_id=libfile_da74926f8fb88191826d8c5cd7544404&account_id=personal)：本页使用“01_按新增定理分组_陈述与完整证明/A1_目标失配与归一化_R01”及“A2_固定点优化表述勘误_R02”的陈述、证明和勘误，按上节纠错读取。
-5. [R04 原始结果包](https://chatgpt.com/library?file_id=libfile_89d207b566c081918e4806189372e754&account_id=personal)：results/T3/statement.md §6、proof.md，以及该包关于 raw Kaczmarz 定位的修正材料。
+5. [R04 原始结果包](https://chatgpt.com/library?file_id=libfile_89d207b566c081918e4806189372e754&account_id=personal)：`results/T3/statement.md` §6、`proof.md`，以及该包关于 raw Kaczmarz 定位的修正材料。
 
 统一来源索引 [12｜材料与完整来源](../provenance/README.md)；原稿 [10｜原论文与新增成果](../reference/original-paper.md)；原件档案 [R01 A｜目标与归一化](../provenance/modules/normalization-r01.md)、[R02 A｜固定点与优化](../provenance/modules/normalization-r02.md)、[R04 T3｜周期相容性](../provenance/modules/periodic-compatibility-r04.md)。
 
