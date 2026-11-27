@@ -899,7 +899,7 @@ source 把有效目标恢复为 $y_t$。若原目标具有精确的有限 HS 范
 - **CMP-04**：R04 T3 定理 3、3′，给出失配距离的奇异值界与方向依赖。
 - **CMP-05**：R03 同核脚本、R04 T3 例 A′/B，含满秩插值和六相位精确参数见证。
 - **CMP-06**：R04 T3 满秩推论与原稿指数特征，给出有限相异点的严格正定性及周期结论。
-- **CMP-07**：R04 T3 定理 4、STOP.md，以两组反例否定不同量词的普适下界。
+- **CMP-07**：R04 T3 定理 4、`STOP.md`，以两组反例否定不同量词的普适下界。
 - **CMP-08**：R04 T3 定理 5，保留周期等价与非周期特征层反例。
 
 证明文本、精确核验、人工审阅及相对文献的增量统一记录于 [11｜结论版本与开放问题](../reference/versions-and-open-questions.md)。CMP-02 使用经典线性相容性；CMP-03 的增量需结合已有不相容循环 Kaczmarz 理论评价。各稳定 ID 用于引用当前结论。
@@ -920,8 +920,8 @@ source 把有效目标恢复为 $y_t$。若原目标具有精确的有限 HS 范
 
 1. [原稿 Main Results：Lemma 1、Proposition 2、Theorem 2](https://github.com/AlexenderSokolov/CKD_paper/blob/8d0414a544d90751ce9dbe70d647232ca51b187c/paper/sections/03_main_results.tex)。
 2. [原稿 Appendix A.2：$9/7$ 恒等式与周期压缩证明；A.3：指数特征](https://github.com/AlexenderSokolov/CKD_paper/blob/8d0414a544d90751ce9dbe70d647232ca51b187c/paper/sections/appendix_core.tex)。
-3. [全量理论与完整证明材料包](https://chatgpt.com/library?file_id=libfile_da74926f8fb88191826d8c5cd7544404&account_id=personal)：相关原件位于“01_按新增定理分组_陈述与完整证明/B1_有限周期失配判据与稳态残差_R04”；同核实验脚本位于“03_实验源码与证明核验/matched_affine_counterexample.py”。
-4. [R04 原始结果包](https://chatgpt.com/library?file_id=libfile_89d207b566c081918e4806189372e754&account_id=personal)：权威本轮材料为 results/T3/statement.md、proof.md、STOP.md、limitations.md、checks.py、counterexamples.py。本页按上述逐条勘误读取。
+3. [全量理论与完整证明材料包](https://chatgpt.com/library?file_id=libfile_da74926f8fb88191826d8c5cd7544404&account_id=personal)：相关原件位于“01_按新增定理分组_陈述与完整证明/B1_有限周期失配判据与稳态残差_R04”；同核实验脚本位于`03_实验源码与证明核验/matched_affine_counterexample.py`。
+4. [R04 原始结果包](https://chatgpt.com/library?file_id=libfile_89d207b566c081918e4806189372e754&account_id=personal)：权威本轮材料为 `results/T3/statement.md`、`proof.md`、`STOP.md`、`limitations.md`、`checks.py`、`counterexamples.py`。本页按上述逐条勘误读取。
 
 原稿入口 [10｜原论文与新增成果](../reference/original-paper.md)；原始 T3 档案 [R04 T3｜周期相容性](../provenance/modules/periodic-compatibility-r04.md)；来源索引 [12｜材料与完整来源](../provenance/README.md)；实验与案例分别见 [08｜实验与后续研究](../experiments/README.md)、[09｜实例与反例](../experiments/cases.md)。
 
