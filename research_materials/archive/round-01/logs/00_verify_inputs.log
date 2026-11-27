@@ -1,0 +1,8 @@
+# D5 rerun
+# date_utc: 2026-11-24T17:04:52Z
+# cwd: /workspace/rethos/01M878471F4V67X1QJBQDF8BRQ/work/CKD_R01
+# command: python3 -I verify_inputs.py
+# python: Python 3.12.13
+# ---- stdout+stderr ----
+PASS: 18 fixed input files verified (SHA-256).
+# ---- exit code: 0 ----

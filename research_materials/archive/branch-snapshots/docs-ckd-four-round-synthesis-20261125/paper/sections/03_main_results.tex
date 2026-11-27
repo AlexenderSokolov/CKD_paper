@@ -1,0 +1,142 @@
+\section{Main Results}
+
+\subsection{Source Normalization and Prediction Consistency}
+\begin{lemma}[The fixed-point interpolation target]\label{lem:target}
+Let $A_{t,s}=\ind_{s\le t}d_tK_2(p_t,p_s)c_s$, where $d_t,c_t>0$.
+Set $r_t=y_t-v_t^*$ and $W_t=\sum_{s\le t}c_sr_s\phi_s^*$, with $W_0=0$.
+Then
+\begin{equation}
+ \begin{split}
+ v_t^*&=\frac{W_{t-1}\phi_t}{\kappa_tc_t},\qquad h_t=\kappa_tc_ty_t,\\
+ W_t&=W_{t-1}+\frac{h_t-W_{t-1}\phi_t}{\kappa_t}\phi_t^*.
+ \end{split}
+ \label{eq:scaled-target}
+\end{equation}
+\end{lemma}
+\begin{proof}
+The $t$th fixed-point equation, divided by $d_t$, reads
+$\kappa_tc_tv_t^*=\sum_{s<t}K_2(p_t,p_s)c_sr_s=W_{t-1}\phi_t$.
+Subtract from $\kappa_tc_ty_t$ and substitute in $W_t-W_{t-1}$.
+\end{proof}
+Unnormalized CKD has $c_t=1$ and fits $h_t=\kappa_ty_t$.
+Source normalization has $c_t=1/\kappa_t$ and fits $h_t=y_t$.
+When the self-kernel varies, these targets can have different realizability
+properties even on a bounded orbit.
+
+\begin{proposition}[A bounded AR(2) counterexample]\label{prop:counterexample}
+Let $x_0=1$, $x_1=2$, and $x_{t+1}=-x_t-x_{t-1}$.
+For the unnormalized linear kernel $A_{t,s}=\ind_{s\le t}p_t^\trans p_s$,
+the depth iteration converges at every fixed prefix with $\eta=1/13$.
+Its fixed-point residual satisfies
+\begin{equation}
+ 4r_{3m+2}+10r_{3m+3}=18\quad(m\ge0),
+ \qquad \lim_{t\to\infty}r_t=\frac97.
+ \label{eq:counterexample}
+\end{equation}
+\end{proposition}
+
+The three inputs are $(2,1)$, $(-3,2)$, and $(1,-3)$, with self-kernels
+$5,13,10$. Their sum is zero, whereas the scaled targets $-15,13,20$ sum
+to $18$. A linear function cannot interpolate those scaled targets.
+The first identity in \eqref{eq:counterexample} already gives a residual
+of magnitude at least $9/7$ in every three-position block.
+Appendix~\ref{app:counterexample} proves the identity and the exact limit.
+
+\begin{theorem}[Direct pair-kernel residual budget]\label{thm:budget}
+Assume \eqref{eq:features} with $W_g$ Hilbert--Schmidt. The fixed point
+of \eqref{eq:direct} with $A=L$ satisfies, for every $N$,
+\begin{equation}
+ \sum_{t=1}^N\frac{\|y_t-v_t^*\|^2}{\kappa_t}
+ =\|W_g\|_{\HS}^2-\|W_g-W_N\|_{\HS}^2
+ \le\|W_g\|_{\HS}^2,
+ \label{eq:budget}
+\end{equation}
+where $W_N=\sum_{s\le N}(r_s/\kappa_s)\phi_s^*$.
+If $\kappa_t\le\kappa_{\max}<\infty$, then
+\begin{equation}
+ \sum_{t\ge1}\|y_t-v_t^*\|^2\le
+ \kappa_{\max}\|W_g\|_{\HS}^2,
+ \qquad \|y_t-v_t^*\|\longrightarrow0.
+ \label{eq:raw-budget}
+\end{equation}
+\end{theorem}
+\begin{proof}
+Lemma~\ref{lem:target} gives $v_t^*=W_{t-1}\phi_t$.
+Set $E_t=W_g-W_t$, $\nu_t=\phi_t/\sqrt{\kappa_t}$, and
+$P_t=I-\nu_t\nu_t^*$. Then $E_t=E_{t-1}P_t$ and
+\[
+ \|E_{t-1}\|_{\HS}^2-\|E_t\|_{\HS}^2
+ =\|E_{t-1}\nu_t\|^2=\frac{\|r_t\|^2}{\kappa_t}.
+\]
+Summation proves \eqref{eq:budget}. The self-kernel bound gives
+\eqref{eq:raw-budget}. In finite dimension these are ordinary Frobenius
+norm identities.
+\end{proof}
+
+\begin{corollary}[Bounded linear recursions of finite order]\label{cor:porder}
+Let $x_{t+1}=B\zeta_t=\sum_{j=1}^pA_jx_{t-j+1}$, where
+$\zeta_t=(x_t,\ldots,x_{t-p+1})$ and $\sup_t\|\zeta_t\|\le R$.
+For source-normalized CKD, the kernel $K(\zeta,\xi)=1+\zeta^\trans\xi$
+gives
+\begin{equation}
+ \sum_{t\ge1}\|y_t-v_t^*\|^2
+ \le (1+R^2)\sum_{j=1}^p\|A_j\|_F^2.
+ \label{eq:porder}
+\end{equation}
+\end{corollary}
+The affine feature $(1,\zeta)$ has representing matrix $(0,B)$ and
+self-kernel at most $1+R^2$. Theorem~\ref{thm:budget} gives the bound.
+
+\begin{proposition}[Fixed-context depth convergence]\label{prop:depth}
+At prefix length $T$, let $A$ be lower triangular with positive diagonal.
+If $\max_{t\le T}|1-\eta A_{t,t}|<1$, then the depth iteration converges
+to its unique fixed point. For $A=L$, every $0<\eta<2$ suffices, and
+at $\eta=1$ the iterate equals the fixed point after $n\ge T$ layers.
+\end{proposition}
+Indeed, the error is $(I-\eta A)^n$ times the initial error. For $A=L$
+and $\eta=1$, the iteration matrix is strictly lower triangular and its
+$T$th power is zero. Combining this observation with
+Corollary~\ref{cor:porder} gives $\|v_T^{(T)}-x_{T+1}\|\to0$.
+The row-normalized matrix has the same fixed point and positive diagonal
+at most one; its depth convergence also holds for $0<\eta<2$.
+
+\subsection{Companion Geometry and Shared Construction}
+\label{sec:geometry}
+\begin{theorem}[Companion isometries of $G_\tau$]\label{thm:geometry}
+Fix $\tau\in(-1,1)$ and the matrices in \eqref{eq:companion-metric}.
+Then
+\begin{equation}
+ C^\trans G_\tau C=G_\tau
+ \quad\Longleftrightarrow\quad
+ A_2\in\Ocal(d),\qquad A_1=\tau(A_2-I_d).
+ \label{eq:geometry}
+\end{equation}
+\end{theorem}
+The family has nonzero coefficients on both lags when $\tau\ne0$ and
+$A_2\ne I_d$. For fixed $\tau$, the metric $G_\tau$ is independent of $A_2$.
+
+For the counterexample, $A_1=A_2=-1$ and $\tau=1/2$, so
+$p_t^\trans G_{1/2}p_t=7$. The Euclidean self-kernel varies and produces
+the incompatible scaled targets in Proposition~\ref{prop:counterexample};
+the invariant metric makes the scale constant.
+
+\begin{corollary}[Fixed-$\tau$ causal realization]\label{cor:fixedtau}
+Fix $d\ge1$ and $0<|\tau|<1$. For each $Q\in\Ocal(d)$ let
+$A_2=Q$ and $A_1=\tau(Q-I_d)$. For a nonzero initial pair, normalize the
+prompt by $s_\tau=(z_1^\trans G_\tau z_1)^{1/2}$ and write
+$\bar x_t=x_t/s_\tau$.
+There is a prepared-token attention construction whose parameters depend
+on $(d,\tau)$, but not on $Q$, such that its exact-token, source-normalized
+iterate with step size $\eta=1$ satisfies
+\begin{equation}
+ \lim_{T\to\infty}
+ \|v_T^{(T)}-\bar x_{T+1}\|=0.
+ \label{eq:limits}
+\end{equation}
+\end{corollary}
+The normalized trajectory is $G_\tau$-unit, so the metric-exponential
+self-kernel is the constant $e$. Its linear target has a finite-norm
+representation (Appendix~\ref{app:geometry}). Theorem~\ref{thm:budget}
+gives residual convergence, Proposition~\ref{prop:attention} realizes
+the update, and Proposition~\ref{prop:depth} reaches the fixed point in
+$T$ layers.

@@ -1,0 +1,11 @@
+# R02 C｜预算与尺度：完整陈述和证明
+
+[研究入口](../../README.md) · [当前专题](../../theory/04_prediction.md) · [来源索引](../README.md)
+
+| 原始文件 | 保存位置 |
+|---|---|
+| `statement.md` | [阅读全文](../../archive/round-02/C_budget_scale/statement.md) |
+| `proof.md` | [阅读全文](../../archive/round-02/C_budget_scale/proof.md) |
+| `limitations.md` | [阅读全文](../../archive/round-02/C_budget_scale/limitations.md) |
+
+当前讲解与证明的采用版本见上方专题。每份来源的原包路径和内容摘要见 [来源清单](../source_manifest.csv)。

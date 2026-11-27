@@ -1,0 +1,216 @@
+% =====================================================================
+%  R02 / Task A -- paper insertion candidates
+%  Status: candidate only.  NOT written back into paper/.
+%  Requires the manuscript's existing macros (\R, \Ocal, \Hcal, \ind,
+%  \trans, \phi, \kappa, \eqref) and amsmath/amsthm/mathtools.
+%  If the preamble has no "definition" environment, add
+%      \newtheorem{definition}{Definition}
+%  (the paper currently defines theorem/proposition/lemma/corollary/remark only).
+%  Compile-checked against a wrapper carrying the paper's macro definitions.
+%  Every block is self-contained; delete what is not used.
+% =====================================================================
+
+% ---------------------------------------------------------------------
+% (1) A1 : fixed point vs. scalar objective  --  main text, ~2 paragraphs
+%     Placement: right after Lemma~\ref{lem:target}.
+% ---------------------------------------------------------------------
+\begin{proposition}[Variational characterisation of the fixed point]
+\label{prop:r02-fixedpoint-variational}
+Let $A\in\R^{T\times T}$ be causal with $A_{tt}>0$ for all $t$, let
+$D_A=\operatorname{diag}(A_{11},\dots,A_{TT})$ and let $\hat y_s=y_s$ for
+$s\le T-1$.  Then \eqref{eq:direct} has the unique fixed point
+$v^\star=A^{-1}(A-D_A)\hat y$, and $v^\star$ is the unique global minimiser of
+\begin{equation}
+  \Phi_{\mathrm{CKD}}(v)\;=\;\tfrac12\bigl\|Av-(A-D_A)\hat y\bigr\|_2^2 ,
+  \qquad
+  \nabla^2\Phi_{\mathrm{CKD}}\equiv A^\trans A\;\succ\;0 .
+  \label{eq:r02-phi}
+\end{equation}
+The same $v^\star$ minimises $\tfrac12\|Av-(A-D_A)\hat y\|_P^2$ for every
+$P\succ0$.
+\end{proposition}
+
+\begin{proof}
+$Av=(A-D_A)\hat y$ is equivalent to $\nabla\Phi_{\mathrm{CKD}}(v)=0$; since
+$A$ is invertible, $A^\trans A\succ0$ and $\Phi_{\mathrm{CKD}}$ is strongly
+convex with a unique stationary point.  The last claim is identical after
+replacing $A$ by $P^{1/2}A$.
+\end{proof}
+
+\begin{remark}[What the fixed point is \emph{not}]
+\label{rem:r02-not-gradient}
+Proposition~\ref{prop:r02-fixedpoint-variational} is a statement about the
+\emph{point}, not about the \emph{algorithm}.  The update field of
+\eqref{eq:direct} is $g(v)=Av-(A-D_A)\hat y$, whose Jacobian is $A$; by the
+Poincar\'e lemma $g$ is a Euclidean gradient field on $\R^T$ if and only if
+$A=A^\trans$.  More generally, $g$ is a gradient field for some
+\emph{constant} inner product $\langle u,w\rangle_M=u^\trans Mw$, $M\succ0$,
+if and only if $MA$ is symmetric, i.e.\ if and only if $A$ is diagonalisable
+over $\R$.  For the source-normalised matrix $A=L$ of \eqref{eq:source} we
+have $L_{tt}=1$, so $L$ is diagonalisable if and only if $L=I_T$.
+Hence for every genuinely coupled source-normalised system, \eqref{eq:direct}
+is not the gradient flow of any scalar potential in any fixed inner product,
+although its fixed point does admit the variational description
+\eqref{eq:r02-phi}.
+\end{remark}
+
+% ---------------------------------------------------------------------
+% (2) A2 : Theorem 3 at tau = 0 and the corrected collinearity statement
+%     Placement: after Theorem~\ref{thm:geometry}, replacing the sentence
+%     "The family has nonzero coefficients ...".
+% ---------------------------------------------------------------------
+\begin{remark}[The endpoint $\tau=0$]
+\label{rem:r02-tau-zero}
+The equivalence \eqref{eq:geometry} is algebraic and holds for every real
+$\tau$; the restriction $\tau\in(-1,1)$ only ensures $G_\tau\succ0$.  At
+$\tau=0$ it reads $C^\trans C=I_{2d}\iff A_1=0,\ A_2\in\Ocal(d)$.
+\end{remark}
+
+\begin{proposition}[Collinearity of the two lags]
+\label{prop:r02-collinear}
+Fix $0<|\tau|<1$, $d\ge1$ and $Q\in\Ocal(d)$, and set
+$A_2=Q$, $A_1=\tau(Q-I_d)$.  Then
+\begin{equation}
+  \exists c\in\R:\ A_1=cA_2
+  \quad\Longleftrightarrow\quad
+  Q\in\{I_d,-I_d\},
+\end{equation}
+with $c=0$ for $Q=I_d$ and $c=2\tau$ for $Q=-I_d$.
+\end{proposition}
+
+\begin{proof}
+$A_1=cA_2$ reads $(\tau-c)Q=\tau I_d$.  If $c=\tau$ this forces $\tau=0$,
+a contradiction, so $Q=\frac{\tau}{\tau-c}I_d$ is scalar; orthogonality gives
+$\bigl|\tau/(\tau-c)\bigr|=1$, hence $c\in\{0,2\tau\}$.
+\end{proof}
+
+\begin{remark}[Why $\tau\ne0$ is needed]
+\label{rem:r02-tau-zero-collinear}
+At $\tau=0$ one has $A_1=0$ identically.  If a zero multiplier is allowed,
+$A_1=0\cdot A_2$ holds for \emph{every} $Q\in\Ocal(d)$ (e.g.\
+$Q=\begin{psmallmatrix}0&-1\\1&0\end{psmallmatrix}$); if a nonzero
+multiplier is required, no $Q$ qualifies.  The collinearity predicate
+therefore carries no information at $\tau=0$ and must be stated for
+$\tau\ne0$ only.  The dynamical reading also changes: at $\tau=0$ the
+recursion is $x_{t+1}=Qx_{t-1}$ and the orbit decouples into its even and odd
+subsequences, $p_{t+2}=(Q\oplus Q)p_t$, which has no counterpart for
+$\tau\ne0$.
+\end{remark}
+
+% ---------------------------------------------------------------------
+% (3) A3 : PE hierarchy  --  a short subsection for the main text
+% ---------------------------------------------------------------------
+\subsection{Three notions of persistency of excitation}
+\label{sec:r02-pe}
+
+Let $u_t\in\R^m\setminus\{0\}$ and $S_T=\sum_{t\le T}u_tu_t^\trans$.
+
+\begin{definition}[Covariance PE]
+\label{def:r02-pe-cov}
+$\displaystyle \liminf_{T\to\infty}\lambda_{\min}\bigl(S_T/T\bigr)>0$,
+equivalently $S_T\succeq\mu TI$ for some $\mu>0$ and all large $T$.
+\end{definition}
+
+\begin{definition}[Uniform sliding-window PE]
+\label{def:r02-pe-window}
+There are $L\ge1$ and $\mu>0$ with
+$\sum_{s=t}^{t+L-1}u_su_s^\trans\succeq\mu I$ for \emph{every} $t\ge1$.
+\end{definition}
+
+\begin{proposition}[Window PE implies covariance PE]
+\label{prop:r02-window-implies-cov}
+Definition~\ref{def:r02-pe-window} implies
+Definition~\ref{def:r02-pe-cov}, with
+$\lambda_{\min}(S_T/T)\ge(\mu/L)(1-L/T)$.
+\end{proposition}
+
+\begin{proof}
+Sum the window inequality over the disjoint windows
+$[1,L],[L+1,2L],\dots$ to get $S_T\succeq\mu\lfloor T/L\rfloor I$.
+\end{proof}
+
+\begin{proposition}[Covariance PE does not imply window PE]
+\label{prop:r02-cov-not-window}
+Let $m=2$, $u_t=(\cos\varphi_t,\sin\varphi_t)$ with
+$\varphi_t=\log t+0.3$.  Then
+$\liminf_T\lambda_{\min}(S_T/T)=\tfrac12-\tfrac1{2\sqrt5}>0$, while for every
+fixed $L$ one has $\inf_t\lambda_{\min}\bigl(\sum_{s=t}^{t+L-1}u_su_s^\trans\bigr)=0$.
+\end{proposition}
+
+\begin{proof}[Proof sketch]
+Writing $z_T=\sum_{t\le T}t^{2i}$, one has
+$S_T=\frac T2I+\frac12\begin{psmallmatrix}\Re z_T&\Im z_T\\ \Im z_T&-\Re z_T\end{psmallmatrix}$,
+so $\lambda_{\min}(S_T/T)=\frac12-|z_T|/(2T)$, and Euler--Maclaurin gives
+$|z_T|/T\to1/\sqrt5$.  For the windows, all angles of $[t,t+L-1]$ lie in an arc
+of width $\log\frac{t+L-1}{t}\to0$, and $L$ unit vectors in an arc of
+half-width $h$ satisfy
+$\lambda_{\min}\le L\sin^2h\to0$.
+\end{proof}
+
+\begin{remark}[What ``PE is not enough'' can and cannot mean]
+\label{rem:r02-pe-scope}
+Definition~\ref{def:r02-pe-cov} does not imply operator recovery for the
+fixed-gain projection recursion: the orbit of
+Proposition~\ref{prop:r02-cov-not-window} has
+$\|E_t\|_2=\|E_1\|_2\prod_{s<t}|\cos\Delta_s|\ge e^{-\pi^2/6}\|E_1\|_2>0$
+while its prediction residuals vanish.  This negative statement must not be
+upgraded to ``classical PE is insufficient'', because
+Definition~\ref{def:r02-pe-window} \emph{does} imply recovery: if
+$\sin h_0=\sqrt{\mu/L}$ then every window compresses the error by at most
+$e^{-2h_0^2/L}<1$.  Moreover any condition that is invariant under
+permutations of $(u_t)$ --- and both covariance conditions are --- cannot by
+itself imply recovery, which is a property of the \emph{order} of the data.
+Finally, recovery theorems require, besides any PE notion, exact
+realisability $y_t=W_g\phi_t$, the fixed-gain projection structure, and a
+bounded self-kernel; these are not part of the definition of PE.
+\end{remark}
+
+% ---------------------------------------------------------------------
+% (4) A4 : the correct depth recursion  --  appendix, replaces the proof
+%     of Proposition~\ref{prop:depth} / the first step of Cor.~\ref{cor:fixedtau}
+% ---------------------------------------------------------------------
+\begin{lemma}[Matrix form of \eqref{eq:direct}]
+\label{lem:r02-matrix-form}
+With $D_A=\operatorname{diag}(A)$ and $\hat y_s=y_s$ $(s\le T-1)$,
+\begin{equation}
+  v^{\ell+1}=v^\ell-\eta\bigl(Av^\ell-(A-D_A)\hat y\bigr).
+  \label{eq:r02-matrix}
+\end{equation}
+In particular, for $A=L$ and $\eta=1$,
+$v^{\ell+1}=v^\ell-Lv^\ell+(L-\operatorname{diag}L)\hat y$.
+\end{lemma}
+
+\begin{proof}
+Expand the $t$-th coordinate of \eqref{eq:direct}; the indicator
+$\ind_{s<t}$ removes exactly the diagonal contribution $A_{tt}y_t$.
+\end{proof}
+
+\begin{proposition}[Depth-$T$ termination, corrected]
+\label{prop:r02-depth}
+Let $A=L$ with $L_{tt}=1$, $\eta=1$, and let $v^\star$ be the fixed point of
+\eqref{eq:r02-matrix}.  Then for every $v^0$,
+\[
+  v^{(\ell)}-v^\star=(I-L)^\ell\bigl(v^0-v^\star\bigr),\qquad
+  (I-L)^T=0,\qquad v^{(T)}=v^\star ,
+\]
+and if $v^0=0$ then $v^{(T-1)}=v^\star$.  Consequently
+$\|v_T^{(T)}-\bar y_T\|=\|v_T^\star-\bar y_T\|=\|r_T\|$.
+\end{proposition}
+
+\begin{proof}
+The fixed-point equation is $Lv^\star=(L-\operatorname{diag}L)\hat y$;
+subtracting it from \eqref{eq:r02-matrix} gives the error recursion.
+$I-L$ is strictly lower triangular because $L_{tt}=1$, hence nilpotent of
+index $T$.  For $v^0=0$ the initial error $-v^\star$ has first coordinate
+$0$, and each application of $I-L$ shifts the support down by one.
+\end{proof}
+
+\begin{remark}[A pitfall to avoid]
+\label{rem:r02-pitfall}
+Replacing \eqref{eq:r02-matrix} by $v^{\ell+1}=v^\ell-L(v^\ell-\hat y)$
+changes the fixed point to $\hat y$ (rather than $v^\star$) while leaving the
+error matrix $I-L$ unchanged.  The depth-$T$ termination still holds, but it
+then terminates at $\hat y$ and the identity
+$\|v_T^{(T)}-\bar y_T\|=\|r_T\|$ degenerates to $0=\|r_T\|$.  The two maps
+coincide only when $\operatorname{diag}L=0$.
+\end{remark}

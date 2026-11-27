@@ -1,0 +1,530 @@
+{
+  "results": [
+    {
+      "name": "A L=2 m=2 mu0=30769230769/1000000000000",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "4L^2-bound PSD=True, 2L^2-bound PSD=True"
+    },
+    {
+      "name": "A L=2 m=2 mu0=4524886877/1000000000000",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "4L^2-bound PSD=True, 2L^2-bound PSD=True"
+    },
+    {
+      "name": "A L=2 m=2 mu0=5294117647/250000000000",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "4L^2-bound PSD=True, 2L^2-bound PSD=True"
+    },
+    {
+      "name": "A L=2 m=2 mu0=1724137931/250000000000",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "4L^2-bound PSD=True, 2L^2-bound PSD=True"
+    },
+    {
+      "name": "A L=2 m=2 mu0=35534062237/250000000000",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "4L^2-bound PSD=True, 2L^2-bound PSD=True"
+    },
+    {
+      "name": "A L=3 m=2 mu0=1566561067/50000000000",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "4L^2-bound PSD=True, 2L^2-bound PSD=True"
+    },
+    {
+      "name": "A L=3 m=2 mu0=112397657461/1000000000000",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "4L^2-bound PSD=True, 2L^2-bound PSD=True"
+    },
+    {
+      "name": "A L=3 m=3 mu0=111111111111/1000000000000",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "4L^2-bound PSD=True, 2L^2-bound PSD=True"
+    },
+    {
+      "name": "A L=3 m=3 mu0=16581632653/62500000000",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "4L^2-bound PSD=True, 2L^2-bound PSD=True"
+    },
+    {
+      "name": "A L=4 m=3 mu0=111111111111/1000000000000",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "4L^2-bound PSD=True, 2L^2-bound PSD=True"
+    },
+    {
+      "name": "A L=3 m=3 mu0=13/25",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "4L^2-bound PSD=True, 2L^2-bound PSD=True"
+    },
+    {
+      "name": "A L=4 m=4 mu0=1",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "4L^2-bound PSD=True, 2L^2-bound PSD=True"
+    },
+    {
+      "name": "A L=5 m=4 mu0=1",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "4L^2-bound PSD=True, 2L^2-bound PSD=True"
+    },
+    {
+      "name": "A L=4 m=2 mu0=30769230769/500000000000",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "4L^2-bound PSD=True, 2L^2-bound PSD=True"
+    },
+    {
+      "name": "A2 S_L <= 2L^2 and <= 4L^2 for L=1..20000",
+      "status": "PASS",
+      "kind": "NUMERIC",
+      "detail": "viol(2L^2)=0, viol(4L^2)=0"
+    },
+    {
+      "name": "B recursion equality L=3 m=2",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "E*Phi^T == forward product: True"
+    },
+    {
+      "name": "B literal (no transpose) differs L=3 m=2",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "E*Phi != forward product (so the printed identity needs ^T)"
+    },
+    {
+      "name": "B recursion equality L=4 m=3",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "E*Phi^T == forward product: True"
+    },
+    {
+      "name": "B literal (no transpose) differs L=4 m=3",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "E*Phi != forward product (so the printed identity needs ^T)"
+    },
+    {
+      "name": "B recursion equality L=3 m=4",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "E*Phi^T == forward product: True"
+    },
+    {
+      "name": "B literal (no transpose) differs L=3 m=4",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "E*Phi != forward product (so the printed identity needs ^T)"
+    },
+    {
+      "name": "B boundary t=1 (E_0 * Phi(1,L)^T)",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "window starting at t=1 uses E_{t-1}=E_0"
+    },
+    {
+      "name": "B L=1 (E_{t}=E_{t-1}P_t)",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "L=1 reduces to a single projection"
+    },
+    {
+      "name": "B dimensions (1xm)(mxm)=(1xm)",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "E_t is a 1xm row vector"
+    },
+    {
+      "name": "C instance L=2 m=2 gamma_lb=0.0308",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "mu0=0.03077 >= gamma_lb^2/(2^L-1)^2=1.052e-04"
+    },
+    {
+      "name": "C instance L=2 m=2 gamma_lb=0.0045",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "mu0=0.00452 >= gamma_lb^2/(2^L-1)^2=2.275e-06"
+    },
+    {
+      "name": "C instance L=2 m=2 gamma_lb=0.1117",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "mu0=0.11172 >= gamma_lb^2/(2^L-1)^2=1.387e-03"
+    },
+    {
+      "name": "C instance L=3 m=2 gamma_lb=0.0478",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "mu0=0.03672 >= gamma_lb^2/(2^L-1)^2=4.672e-05"
+    },
+    {
+      "name": "C instance L=3 m=2 gamma_lb=0.0081",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "mu0=0.01540 >= gamma_lb^2/(2^L-1)^2=1.337e-06"
+    },
+    {
+      "name": "C instance L=3 m=3 gamma_lb=0.0604",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "mu0=0.11111 >= gamma_lb^2/(2^L-1)^2=7.435e-05"
+    },
+    {
+      "name": "C instance L=3 m=3 gamma_lb=0.1614",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "mu0=0.26531 >= gamma_lb^2/(2^L-1)^2=5.317e-04"
+    },
+    {
+      "name": "C instance L=4 m=3 gamma_lb=0.2426",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "mu0=0.23717 >= gamma_lb^2/(2^L-1)^2=2.616e-04"
+    },
+    {
+      "name": "C instance L=4 m=4 gamma_lb=1.0000",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "mu0=1.00000 >= gamma_lb^2/(2^L-1)^2=4.444e-03"
+    },
+    {
+      "name": "C1b 2D sharp exact L=2 gamma=0.03077",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "mu0=0.030769 >= gamma^2/(2^L-1)^2=1.052e-04 (gamma exact)"
+    },
+    {
+      "name": "C1b 2D sharp exact L=2 gamma=0.00452",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "mu0=0.004525 >= gamma^2/(2^L-1)^2=2.275e-06 (gamma exact)"
+    },
+    {
+      "name": "C1b 2D sharp exact L=2 gamma=0.02118",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "mu0=0.021176 >= gamma^2/(2^L-1)^2=4.983e-05 (gamma exact)"
+    },
+    {
+      "name": "C1b 2D sharp exact L=2 gamma=0.11172",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "mu0=0.111724 >= gamma^2/(2^L-1)^2=1.387e-03 (gamma exact)"
+    },
+    {
+      "name": "C1b 2D sharp exact L=2 gamma=0.14214",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "mu0=0.142136 >= gamma^2/(2^L-1)^2=2.245e-03 (gamma exact)"
+    },
+    {
+      "name": "C1b 2D sharp exact L=2 gamma=0.05568",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "mu0=0.055683 >= gamma^2/(2^L-1)^2=3.445e-04 (gamma exact)"
+    },
+    {
+      "name": "C1b 2D sharp exact L=3 gamma=0.04785",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "mu0=0.036725 >= gamma^2/(2^L-1)^2=4.672e-05 (gamma exact)"
+    },
+    {
+      "name": "C1b 2D sharp exact L=3 gamma=0.00809",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "mu0=0.015400 >= gamma^2/(2^L-1)^2=1.337e-06 (gamma exact)"
+    },
+    {
+      "name": "C1b 2D sharp exact L=4 gamma=0.05559",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "mu0=0.068962 >= gamma^2/(2^L-1)^2=1.373e-05 (gamma exact)"
+    },
+    {
+      "name": "C2 random counterexample search (120k windows)",
+      "status": "PASS",
+      "kind": "NUMERIC",
+      "detail": "violations=0/85508; min mu(2^L-1)^2/gamma^2=9.000314 at m=2,L=2"
+    },
+    {
+      "name": "C3 m>=3 stress (near-parallel / clusters / random)",
+      "status": "PASS",
+      "kind": "NUMERIC",
+      "detail": "min ratio=65.9735, n=2899"
+    },
+    {
+      "name": "C4 sharpness of the constant (numeric)",
+      "status": "PASS",
+      "kind": "NUMERIC",
+      "detail": "inf mu/gamma in 2D -> 1/2 ; candidate only guarantees mu/gamma^2 >= 1/(2^L-1)^2"
+    },
+    {
+      "name": "C5 L=1 vacuous (||P_t||=1)",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "no gamma in (0,1] satisfies ||P_t||<=1-gamma"
+    },
+    {
+      "name": "C5b L=2 m=2 mu == gamma (exact identity)",
+      "status": "PASS",
+      "kind": "NUMERIC",
+      "detail": "mu=0.235158, gamma=0.235158"
+    },
+    {
+      "name": "C6 proof chain: B^2 <= (2^L-1)^2 eps, 1-||Phi v|| <= B <= gamma",
+      "status": "PASS",
+      "kind": "NUMERIC",
+      "detail": "min slack (2^L-1)^2 eps / B^2 = 2.000"
+    },
+    {
+      "name": "D1 G=A T T^T A^T L=3 m=2",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "exact rational identity"
+    },
+    {
+      "name": "D2 H=A A^T = I - Phi^T Phi L=3 m=2",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": ""
+    },
+    {
+      "name": "D3 G >= lam_min(TT^T) H L=3 m=2",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "lam_min(TT^T) >= 0.3161"
+    },
+    {
+      "name": "D1 G=A T T^T A^T L=3 m=3",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "exact rational identity"
+    },
+    {
+      "name": "D2 H=A A^T = I - Phi^T Phi L=3 m=3",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": ""
+    },
+    {
+      "name": "D3 G >= lam_min(TT^T) H L=3 m=3",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "lam_min(TT^T) >= 0.3573"
+    },
+    {
+      "name": "D1 G=A T T^T A^T L=3 m=3",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "exact rational identity"
+    },
+    {
+      "name": "D2 H=A A^T = I - Phi^T Phi L=3 m=3",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": ""
+    },
+    {
+      "name": "D3 G >= lam_min(TT^T) H L=3 m=3",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "lam_min(TT^T) >= 0.4360"
+    },
+    {
+      "name": "D1 G=A T T^T A^T L=4 m=4",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "exact rational identity"
+    },
+    {
+      "name": "D2 H=A A^T = I - Phi^T Phi L=4 m=4",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": ""
+    },
+    {
+      "name": "D3 G >= lam_min(TT^T) H L=4 m=4",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "lam_min(TT^T) >= 1.0000"
+    },
+    {
+      "name": "D1 G=A T T^T A^T L=4 m=2",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "exact rational identity"
+    },
+    {
+      "name": "D2 H=A A^T = I - Phi^T Phi L=4 m=2",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": ""
+    },
+    {
+      "name": "D3 G >= lam_min(TT^T) H L=4 m=2",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "lam_min(TT^T) >= 0.3006"
+    },
+    {
+      "name": "D4 max |T^{-1}_{rs}| <= 1 (60k random)",
+      "status": "PASS",
+      "kind": "NUMERIC",
+      "detail": "observed max |entry| = 1.000000"
+    },
+    {
+      "name": "D5 min lam_min(TT^T) (60k random) >= 1/4",
+      "status": "PASS",
+      "kind": "NUMERIC",
+      "detail": "observed min = 0.258438"
+    },
+    {
+      "name": "F1 x_t=1 solves the AR(2)",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": ""
+    },
+    {
+      "name": "F2 y_t = W_* p_t exactly",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": ""
+    },
+    {
+      "name": "F3 W_t -> (1/2,1/2), E_t = (-1,1) != 0",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "E_1=..=E_9=(-1,1)"
+    },
+    {
+      "name": "F4 prediction residual r_t = 0 for t>=2",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "r_1=1"
+    },
+    {
+      "name": "F5 PE-3 fails (G = L u u^T, lambda_min=0)",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "constant direction"
+    },
+    {
+      "name": "G L=2 m=3: rank(G)=2, L<m=True, ||Phi||>=0.99",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "PE-3 and PE-5 both fail when L<m"
+    },
+    {
+      "name": "G L=4 m=3: rank(G)=3, L<m=False, ||Phi||>=0.99",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "(L>=m, hypothesis possible)"
+    },
+    {
+      "name": "G L=2 m=4: rank(G)=2, L<m=True, ||Phi||>=0.99",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "PE-3 and PE-5 both fail when L<m"
+    },
+    {
+      "name": "G L=2 m=2: rank(G)=2, L<m=False, ||Phi||>=0.99",
+      "status": "PASS",
+      "kind": "EXACT",
+      "detail": "(L>=m, hypothesis possible)"
+    }
+  ],
+  "detail": {
+    "A": {
+      "cases": 15,
+      "all_pass": true
+    },
+    "B": {
+      "all_pass": true
+    },
+    "C2": {
+      "violations": 0,
+      "checked": 85508,
+      "min_ratio": 9.000313987367571,
+      "worst_m": 2,
+      "worst_L": 2
+    },
+    "C4_sharp_2D_cL": {
+      "2": 1.0,
+      "3": 0.6666666666666666,
+      "4": 0.585786437626905,
+      "5": 0.552786404500042,
+      "6": 0.5358983848622454,
+      "7": 0.5260475418008436,
+      "8": 0.5197830649482901,
+      "9": 0.5155456020628817,
+      "10": 0.5125428154684583
+    },
+    "C": {
+      "all_pass": true
+    },
+    "D_lamT": [
+      0.316080870272,
+      0.357280193849,
+      0.435976401053,
+      1.0,
+      0.300596344095
+    ],
+    "D5_min_lamT": 0.2584375821438829,
+    "D": {
+      "all_pass": true
+    },
+    "F": {
+      "E_limit": [
+        "-1",
+        "1"
+      ],
+      "W_limit": [
+        "1/2",
+        "1/2"
+      ],
+      "W_star": [
+        "3/2",
+        "-1/2"
+      ],
+      "all_pass": true
+    },
+    "G": {
+      "all_pass": true
+    },
+    "summary": {
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "F": true,
+      "G": true,
+      "all": true,
+      "n_checks": 74,
+      "n_fail": 0
+    },
+    "theorem_status": {
+      "T1_forward": "proved_independent",
+      "T2_sharper_2L2": "proved_independent",
+      "T3_reverse_candidate": "proved_independent",
+      "P4_L_ge_m": "proved_independent",
+      "P5_factorisation": "proved_independent",
+      "P6_lemma_T": "conditional (Lemma T unproved; numeric support only)",
+      "R1_R6_PE_relations": "proved_independent",
+      "AR_extra_conditions": "proved_independent + exact counterexample",
+      "true_mu_vs_gamma_scale": "numerical_conjecture",
+      "prior_art": "unverified (search service unavailable)"
+    }
+  }
+}

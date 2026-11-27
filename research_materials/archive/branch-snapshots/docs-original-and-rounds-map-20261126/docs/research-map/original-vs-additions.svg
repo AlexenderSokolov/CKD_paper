@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2460 1620" width="2460" height="1620">
+<rect x="0" y="0" width="2460" height="1620" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="1230.0" y="94" font-family="Noto Sans CJK SC, Noto Sans CJK, sans-serif" font-size="62" font-weight="700" fill="#142D4C" text-anchor="middle">CKD：原论文主线 + 四轮新增理论的位置</text>
+<text x="1230.0" y="146" font-family="Noto Sans CJK SC, Noto Sans CJK, sans-serif" font-size="31" font-weight="400" fill="#607086" text-anchor="middle">严格按原稿 §2 → §3.1 → §3.2 → §4 排列，右侧每项对应左侧插入位置</text>
+<rect x="92" y="172" width="1042" height="49" rx="12" fill="#283E5B" stroke="#283E5B" stroke-width="2"/>
+<rect x="1325" y="172" width="1042" height="49" rx="12" fill="#196EAA" stroke="#196EAA" stroke-width="2"/>
+<text x="613.0" y="208" font-family="Noto Sans CJK SC, Noto Sans CJK, sans-serif" font-size="36" font-weight="700" fill="#FFFFFF" text-anchor="middle">原论文已有</text>
+<text x="1846.0" y="208" font-family="Noto Sans CJK SC, Noto Sans CJK, sans-serif" font-size="36" font-weight="700" fill="#FFFFFF" text-anchor="middle">四轮新增 / 修订</text>
+<rect x="92" y="232" width="1042" height="190" rx="22" fill="#F3F5F8" stroke="#ADB9C8" stroke-width="2"/>
+<rect x="1325" y="232" width="1042" height="190" rx="22" fill="#EDF6FF" stroke="#92B9E3" stroke-width="2"/>
+<rect x="110" y="250" width="15" height="154" rx="7" fill="#7589A4" stroke="#7589A4" stroke-width="2"/>
+<rect x="1343" y="250" width="15" height="154" rx="7" fill="#2184CA" stroke="#2184CA" stroke-width="2"/>
+<text x="146" y="282" font-family="Noto Sans CJK SC, Noto Sans CJK, sans-serif" font-size="39" font-weight="700" fill="#26394F" text-anchor="start">§2 · 框架与实现</text>
+<text x="146" y="335" font-family="Noto Sans CJK SC, Noto Sans CJK, sans-serif" font-size="31" font-weight="400" fill="#384B63" text-anchor="start">Theorem 1：直接/升维 CKD 等价</text>
+<text x="146" y="379" font-family="Noto Sans CJK SC, Noto Sans CJK, sans-serif" font-size="31" font-weight="400" fill="#384B63" text-anchor="start">Proposition 1：双头 Attention 实现</text>
+<text x="1379" y="282" font-family="Noto Sans CJK SC, Noto Sans CJK, sans-serif" font-size="39" font-weight="700" fill="#14598C" text-anchor="start">修订：归一化与实现</text>
+<text x="1379" y="335" font-family="Noto Sans CJK SC, Noto Sans CJK, sans-serif" font-size="31" font-weight="400" fill="#28476C" text-anchor="start">raw / source / row-softmax 分类</text>
+<text x="1379" y="379" font-family="Noto Sans CJK SC, Noto Sans CJK, sans-serif" font-size="31" font-weight="400" fill="#28476C" text-anchor="start">双头分母匹配；固定点相同 ≠ 有限层相同</text>
+<path d="M 1162 328 H 1281" stroke="#277AAD" stroke-width="10" stroke-linecap="round"/>
+<path d="M 1269 310 L 1298 328 L 1269 346 Z" fill="#277AAD"/>
+<path d="M 613.0 424 V 444" stroke="#7F8DA0" stroke-width="6"/>
+<path d="M 598.0 434 L 613.0 456 L 628.0 434 Z" fill="#7F8DA0"/>
+<rect x="92" y="464" width="1042" height="190" rx="22" fill="#F3F5F8" stroke="#ADB9C8" stroke-width="2"/>
+<rect x="1325" y="464" width="1042" height="190" rx="22" fill="#EDF6FF" stroke="#92B9E3" stroke-width="2"/>
+<rect x="110" y="482" width="15" height="154" rx="7" fill="#7589A4" stroke="#7589A4" stroke-width="2"/>
+<rect x="1343" y="482" width="15" height="154" rx="7" fill="#2184CA" stroke="#2184CA" stroke-width="2"/>
+<text x="146" y="514" font-family="Noto Sans CJK SC, Noto Sans CJK, sans-serif" font-size="39" font-weight="700" fill="#26394F" text-anchor="start">§3.1 · 目标与失败</text>
+<text x="146" y="567" font-family="Noto Sans CJK SC, Noto Sans CJK, sans-serif" font-size="31" font-weight="400" fill="#384B63" text-anchor="start">Lemma 1：raw 拟合 κ(t)·y(t)；source 拟合 y(t)</text>
+<text x="146" y="611" font-family="Noto Sans CJK SC, Noto Sans CJK, sans-serif" font-size="31" font-weight="400" fill="#384B63" text-anchor="start">Proposition 2：线性核残差 → 9/7</text>
+<text x="1379" y="514" font-family="Noto Sans CJK SC, Noto Sans CJK, sans-serif" font-size="39" font-weight="700" fill="#14598C" text-anchor="start">新增：失配发生的条件</text>
+<text x="1379" y="567" font-family="Noto Sans CJK SC, Noto Sans CJK, sans-serif" font-size="31" font-weight="400" fill="#28476C" text-anchor="start">有限周期可实现性判据、稳态残差公式</text>
+<text x="1379" y="611" font-family="Noto Sans CJK SC, Noto Sans CJK, sans-serif" font-size="31" font-weight="400" fill="#28476C" text-anchor="start">仿射核 ±4/5；指数核有限周期成功边界</text>
+<path d="M 1162 560 H 1281" stroke="#277AAD" stroke-width="10" stroke-linecap="round"/>
+<path d="M 1269 542 L 1298 560 L 1269 578 Z" fill="#277AAD"/>
+<path d="M 613.0 656 V 676" stroke="#7F8DA0" stroke-width="6"/>
+<path d="M 598.0 666 L 613.0 688 L 628.0 666 Z" fill="#7F8DA0"/>
+<rect x="92" y="696" width="1042" height="190" rx="22" fill="#F3F5F8" stroke="#ADB9C8" stroke-width="2"/>
+<rect x="1325" y="696" width="1042" height="190" rx="22" fill="#EDF6FF" stroke="#92B9E3" stroke-width="2"/>
+<rect x="110" y="714" width="15" height="154" rx="7" fill="#7589A4" stroke="#7589A4" stroke-width="2"/>
+<rect x="1343" y="714" width="15" height="154" rx="7" fill="#2184CA" stroke="#2184CA" stroke-width="2"/>
+<text x="146" y="746" font-family="Noto Sans CJK SC, Noto Sans CJK, sans-serif" font-size="39" font-weight="700" fill="#26394F" text-anchor="start">§3.1 · 预测与深度</text>
+<text x="146" y="799" font-family="Noto Sans CJK SC, Noto Sans CJK, sans-serif" font-size="31" font-weight="400" fill="#384B63" text-anchor="start">Theorem 2：残差预算与预测一致性</text>
+<text x="146" y="843" font-family="Noto Sans CJK SC, Noto Sans CJK, sans-serif" font-size="31" font-weight="400" fill="#384B63" text-anchor="start">Corollary 1：AR(p)；Proposition 3：T 层</text>
+<text x="1379" y="746" font-family="Noto Sans CJK SC, Noto Sans CJK, sans-serif" font-size="39" font-weight="700" fill="#14598C" text-anchor="start">新增：预测保证的边界</text>
+<text x="1379" y="799" font-family="Noto Sans CJK SC, Noto Sans CJK, sans-serif" font-size="31" font-weight="400" fill="#28476C" text-anchor="start">新 AR(2)：残差 → 0，算子误差 → 0.4871</text>
+<text x="1379" y="843" font-family="Noto Sans CJK SC, Noto Sans CJK, sans-serif" font-size="31" font-weight="400" fill="#28476C" text-anchor="start">周期预算缺口、PE；修正深度与假设</text>
+<path d="M 1162 792 H 1281" stroke="#277AAD" stroke-width="10" stroke-linecap="round"/>
+<path d="M 1269 774 L 1298 792 L 1269 810 Z" fill="#277AAD"/>
+<path d="M 613.0 888 V 908" stroke="#7F8DA0" stroke-width="6"/>
+<path d="M 598.0 898 L 613.0 920 L 628.0 898 Z" fill="#7F8DA0"/>
+<rect x="92" y="928" width="1042" height="190" rx="22" fill="#F3F5F8" stroke="#ADB9C8" stroke-width="2"/>
+<rect x="1325" y="928" width="1042" height="190" rx="22" fill="#EDF6FF" stroke="#92B9E3" stroke-width="2"/>
+<rect x="110" y="946" width="15" height="154" rx="7" fill="#7589A4" stroke="#7589A4" stroke-width="2"/>
+<rect x="1343" y="946" width="15" height="154" rx="7" fill="#2184CA" stroke="#2184CA" stroke-width="2"/>
+<text x="146" y="978" font-family="Noto Sans CJK SC, Noto Sans CJK, sans-serif" font-size="39" font-weight="700" fill="#26394F" text-anchor="start">§3.2 · 二阶共享几何</text>
+<text x="146" y="1031" font-family="Noto Sans CJK SC, Noto Sans CJK, sans-serif" font-size="31" font-weight="400" fill="#384B63" text-anchor="start">Theorem 3：二阶系统共享 Gτ 不变度量</text>
+<text x="146" y="1075" font-family="Noto Sans CJK SC, Noto Sans CJK, sans-serif" font-size="31" font-weight="400" fill="#384B63" text-anchor="start">Corollary 2：构造权重不依赖未知 Q</text>
+<text x="1379" y="978" font-family="Noto Sans CJK SC, Noto Sans CJK, sans-serif" font-size="39" font-weight="700" fill="#14598C" text-anchor="start">新增：整族定量预算</text>
+<text x="1379" y="1031" font-family="Noto Sans CJK SC, Noto Sans CJK, sans-serif" font-size="31" font-weight="400" fill="#28476C" text-anchor="start">单位能量轨迹：累计误差预算 ed/(1−τ²)</text>
+<text x="1379" y="1075" font-family="Noto Sans CJK SC, Noto Sans CJK, sans-serif" font-size="31" font-weight="400" fill="#28476C" text-anchor="start">其他尺度界不同；每个 T 对应 T 层网络</text>
+<path d="M 1162 1024 H 1281" stroke="#277AAD" stroke-width="10" stroke-linecap="round"/>
+<path d="M 1269 1006 L 1298 1024 L 1269 1042 Z" fill="#277AAD"/>
+<path d="M 613.0 1120 V 1140" stroke="#7F8DA0" stroke-width="6"/>
+<path d="M 598.0 1130 L 613.0 1152 L 628.0 1130 Z" fill="#7F8DA0"/>
+<rect x="92" y="1160" width="1042" height="190" rx="22" fill="#F3F5F8" stroke="#ADB9C8" stroke-width="2"/>
+<rect x="1325" y="1160" width="1042" height="190" rx="22" fill="#EDF6FF" stroke="#92B9E3" stroke-width="2"/>
+<rect x="110" y="1178" width="15" height="154" rx="7" fill="#7589A4" stroke="#7589A4" stroke-width="2"/>
+<rect x="1343" y="1178" width="15" height="154" rx="7" fill="#2184CA" stroke="#2184CA" stroke-width="2"/>
+<text x="146" y="1210" font-family="Noto Sans CJK SC, Noto Sans CJK, sans-serif" font-size="39" font-weight="700" fill="#26394F" text-anchor="start">§4 · 实验与附录</text>
+<text x="146" y="1263" font-family="Noto Sans CJK SC, Noto Sans CJK, sans-serif" font-size="31" font-weight="400" fill="#384B63" text-anchor="start">Fig.1：raw / source / 不变度量对照</text>
+<text x="146" y="1307" font-family="Noto Sans CJK SC, Noto Sans CJK, sans-serif" font-size="31" font-weight="400" fill="#384B63" text-anchor="start">Table 1：共享几何数值验证</text>
+<text x="1379" y="1210" font-family="Noto Sans CJK SC, Noto Sans CJK, sans-serif" font-size="39" font-weight="700" fill="#14598C" text-anchor="start">新增：可复现的对照证据</text>
+<text x="1379" y="1263" font-family="Noto Sans CJK SC, Noto Sans CJK, sans-serif" font-size="31" font-weight="400" fill="#28476C" text-anchor="start">Fig.1 已核；Table 1 为近似重建</text>
+<text x="1379" y="1307" font-family="Noto Sans CJK SC, Noto Sans CJK, sans-serif" font-size="31" font-weight="400" fill="#28476C" text-anchor="start">同核失败—修复、算子误差、有限层图</text>
+<path d="M 1162 1256 H 1281" stroke="#277AAD" stroke-width="10" stroke-linecap="round"/>
+<path d="M 1269 1238 L 1298 1256 L 1269 1274 Z" fill="#277AAD"/>
+<rect x="92" y="1411" width="2275" height="137" rx="20" fill="#FFF6E8" stroke="#E4B881" stroke-width="2"/>
+<text x="129" y="1461" font-family="Noto Sans CJK SC, Noto Sans CJK, sans-serif" font-size="34" font-weight="700" fill="#754816" text-anchor="start">阅读规则：左列＝原稿已写；右列＝准备补写或修正。</text>
+<text x="129" y="1510" font-family="Noto Sans CJK SC, Noto Sans CJK, sans-serif" font-size="30" font-weight="400" fill="#875D32" text-anchor="start">新增研究结果不等于已确认首创；关键候选命题与创新性仍需数学合作者审定。</text>
+</svg>

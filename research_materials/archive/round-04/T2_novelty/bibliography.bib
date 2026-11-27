@@ -1,0 +1,162 @@
+% ============================================================
+% Round 04 / T2 · bibliography.bib
+% 2026-11-25
+%
+% 收录规则：
+%   1) 每条 DOI / arXiv 号均来自 Crossref / 出版方页面 / arXiv 首页的核验，不凭记忆补全；
+%   2) `note` 字段记录**读取深度**（full-text / abstract-only / not-reviewed）与页码口径；
+%   3) 未读全文的条目仍收录（标注 not-reviewed），以便下一轮补读；但不得据其下
+%      known / direct_corollary 判断。
+% ============================================================
+
+% ---------- 1. 全文读过的直接先行工作 ----------
+
+@inproceedings{sander2025universality,
+  author       = {Sander, Michael E. and Peyr{\'e}, Gabriel},
+  title        = {Towards Understanding the Universality of Transformers for Next-Token Prediction},
+  booktitle    = {International Conference on Learning Representations (ICLR)},
+  year         = {2025},
+  eprint       = {2410.03011},
+  archivePrefix= {arXiv},
+  primaryClass = {stat.ML},
+  doi          = {10.48550/arXiv.2410.03011},
+  url          = {https://arxiv.org/abs/2410.03011},
+  note         = {Full text read: arXiv:2410.03011v2 (2 Mar 2025), 20 pp.; PDF header states ``Published as a conference paper at ICLR 2025''. Page numbers cited are the printed pages of this version: Assumptions 1-2 p.4, Theorem 1 p.5, Propositions 2-3 p.7, Proposition 4 and Theorem 3 p.8, Proposition 5 p.9, Appendix A.8 pp.17-18.}
+}
+
+@inproceedings{sander2024incontext,
+  author       = {Sander, Michael E. and Giryes, Raja and Suzuki, Taiji and Blondel, Mathieu and Peyr{\'e}, Gabriel},
+  title        = {How do Transformers Perform In-Context Autoregressive Learning?},
+  booktitle    = {Proceedings of the 41st International Conference on Machine Learning},
+  series       = {Proceedings of Machine Learning Research},
+  volume       = {235},
+  pages        = {43235--43254},
+  year         = {2024},
+  eprint       = {2402.05787},
+  archivePrefix= {arXiv},
+  primaryClass = {stat.ML},
+  doi          = {10.48550/arXiv.2402.05787},
+  url          = {https://proceedings.mlr.press/v235/sander24a.html},
+  note         = {Full text read: arXiv:2402.05787v2 (5 Jun 2024), 20 pp. Theorem locations cited by arXiv v2 PDF page: Definition 1 p.4, Proposition 3 p.5, Proposition 6 p.6. The PMLR page range 43235--43254 was independently verified from the PMLR landing page metadata (citation\_firstpage / citation\_lastpage) on 2026-11-25; the PMLR typeset page of each theorem was not compared one by one.}
+}
+
+@article{haller2005kaczmarz,
+  author       = {Haller, Rainis and Szwarc, Ryszard},
+  title        = {Kaczmarz algorithm in Hilbert space},
+  journal      = {Studia Mathematica},
+  volume       = {169},
+  number       = {2},
+  pages        = {123--132},
+  year         = {2005},
+  doi          = {10.4064/sm169-2-2},
+  url          = {https://doi.org/10.4064/sm169-2-2},
+  note         = {Full text read: publisher PDF (IMPAN, product 90175), 10 pp., printed pages 123--132, including all proofs. Key locations: unit-vector assumption and eq. (1) p.123; energy identity p.124; Theorem 1 p.126; Theorem 2 pp.129--130; Theorem 3 pp.130--131; Section 4 p.131. DOI and pagination verified via Crossref.}
+}
+
+@article{kwapien2001kaczmarz,
+  author       = {Kwapie{\'n}, Stanis{\l}aw and Mycielski, Jan},
+  title        = {On the {K}aczmarz algorithm of approximation in infinite-dimensional spaces},
+  journal      = {Studia Mathematica},
+  volume       = {148},
+  number       = {1},
+  pages        = {75--86},
+  year         = {2001},
+  doi          = {10.4064/sm148-1-7},
+  url          = {https://doi.org/10.4064/sm148-1-7},
+  note         = {Full text read: publisher PDF (IMPAN, product 90510), 12 pp., printed pages 75--86, including proofs. Key locations: normalization f\_k(e\_k)=1 p.75 and p.77 (not p.76); eq. (1.0) and energy identity p.77; Proposition 1 p.79; Theorem 1 p.79; Theorem 2 p.81; Remark 2 p.83. See erratum below.}
+}
+
+@article{kwapien2006erratum,
+  author       = {Kwapie{\'n}, Stanis{\l}aw and Mycielski, Jan},
+  title        = {Erratum to the paper ``On the {K}aczmarz algorithm of approximation in infinite-dimensional spaces'' ({S}tudia {M}ath. 148 (2001), 75--86)},
+  journal      = {Studia Mathematica},
+  volume       = {176},
+  number       = {1},
+  pages        = {93},
+  year         = {2006},
+  doi          = {10.4064/sm176-1-7},
+  url          = {https://doi.org/10.4064/sm176-1-7},
+  note         = {Full text read: publisher PDF (IMPAN, product 90172), 1 p. The erratum corrects only the proof of Proposition 2 in Section 4 (Banach-space case, p.83). Theorem 2 (p.81) and the Section 1 identities are unaffected.}
+}
+
+@article{zou2026kaczmarzlinearattention,
+  author       = {Zou, Jiaxuan and Ren, Ruifeng and Liu, Yong},
+  title        = {Kaczmarz Linear Attention},
+  journal      = {arXiv preprint arXiv:2605.08587},
+  year         = {2026},
+  eprint       = {2605.08587},
+  archivePrefix= {arXiv},
+  primaryClass = {cs.LG},
+  doi          = {10.48550/arXiv.2605.08587},
+  url          = {https://arxiv.org/abs/2605.08587},
+  note         = {Full text read: arXiv:2605.08587v1 (9 May 2026), 20 pp., marked ``Preprint''. Key locations: eqs. (2)--(3) and Proposition 1 p.3; Theorem 1 and Proposition 2 p.4. No sequence-length limit, no operator recovery, no second-order dynamics.}
+}
+
+@article{tisseur2001qep,
+  author       = {Tisseur, Fran{\c{c}}oise and Meerbergen, Karl},
+  title        = {The Quadratic Eigenvalue Problem},
+  journal      = {SIAM Review},
+  volume       = {43},
+  number       = {2},
+  pages        = {235--286},
+  year         = {2001},
+  doi          = {10.1137/S0036144500381988},
+  url          = {https://doi.org/10.1137/S0036144500381988},
+  note         = {Full text read: author-hosted PDF in SIAM journal layout (52 pp., header ``SIAM REVIEW Vol. 43, No. 2, pp. 235--286''). Key locations: Section 3.4 ``Linearization'' pp.252--253 (companion forms L1--L4); Section 3.10.2 p.263 (structure-preserving Hamiltonian/skew-Hamiltonian linearizations); Section 5.3.}
+}
+
+% ---------- 2. 未读全文（not-reviewed）：不得据以下 known / direct_corollary ----------
+
+@article{kaczmarz1937,
+  author       = {Kaczmarz, Stefan},
+  title        = {Angen{\"a}herte Aufl{\"o}sung von Systemen linearer Gleichungen},
+  journal      = {Bulletin de l'Acad{\'e}mie Polonaise des Sciences et des Lettres, Classe A},
+  volume       = {35},
+  pages        = {355--357},
+  year         = {1937},
+  note         = {NOT REVIEWED (no open full text; original in German). English translation: ``Approximate solution of systems of linear equations'', International Journal of Control 57(6):1269--1271 (1993), doi:10.1080/00207179308934446, also not read (paywalled). Content cited here only as reported by Haller--Szwarc p.123 and Kwapie{\'n}--Mycielski p.75.}
+}
+
+@article{censor1983underrelaxation,
+  author       = {Censor, Yair and Eggermont, Paul P. B. and Gordon, Dan},
+  title        = {Strong underrelaxation in {K}aczmarz's method for inconsistent systems},
+  journal      = {Numerische Mathematik},
+  volume       = {41},
+  number       = {1},
+  pages        = {83--92},
+  year         = {1983},
+  doi          = {10.1007/BF01396307},
+  url          = {https://doi.org/10.1007/BF01396307},
+  note         = {NOT REVIEWED (paywalled; no abstract available via Crossref or OpenAlex). Recorded as an unverified risk for C1: if confirmed, row scaling changing the Kaczmarz limit for inconsistent systems is classical and C1 moves from direct\_corollary to known.}
+}
+
+@book{gohberg2005indefinite,
+  author       = {Gohberg, Israel and Lancaster, Peter and Rodman, Leiba},
+  title        = {Indefinite Linear Algebra and Applications},
+  publisher    = {Birkh{\"a}user},
+  address      = {Basel},
+  year         = {2005},
+  doi          = {10.1007/b137517},
+  isbn         = {978-3-7643-7349-8},
+  note         = {NOT REVIEWED (book, no open full text). Recorded as an unverified risk for C2: if the book already states the G-tau companion characterisation, C2 moves from direct\_corollary to known.}
+}
+
+@article{azizov1971gmetric,
+  author       = {Azizov, T. Ya. and Iokhvidov, I. S.},
+  title        = {Linear operators in {H}ilbert spaces with {$G$}-metric},
+  journal      = {Russian Mathematical Surveys},
+  volume       = {26},
+  number       = {4},
+  pages        = {45--97},
+  year         = {1971},
+  doi          = {10.1070/RM1971v026n04ABEH003982},
+  note         = {NOT REVIEWED (paywalled). Background for G-orthogonal groups; not used for any label.}
+}
+
+% ---------- 3. 本稿自身（只读，不引用为先行工作） ----------
+
+@unpublished{ckd2026manuscript,
+  title        = {Causal Kernel Descent for Two-Lag Recurrences (working title)},
+  year         = {2026},
+  note         = {Private, unpublished manuscript. Source in \texttt{inputs/author\_source\_unchanged.zip}. Not for public search. Labels cited by the manuscript's own names: \texttt{lem:target}, \texttt{prop:counterexample}, \texttt{thm:budget}, \texttt{thm:geometry}, \texttt{cor:fixedtau}.}
+}

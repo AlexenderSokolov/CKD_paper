@@ -1,0 +1,461 @@
+{
+  "A1_fixed_prefix": {
+    "random_exact_checks_all_equal": true,
+    "n_random_checks": 6,
+    "worked_example_S_T": "[[Fraction(2, 1), Fraction(0, 1)], [Fraction(0, 1), Fraction(2, 1)]]",
+    "worked_example_S_T_permuted": "[[Fraction(2, 1), Fraction(0, 1)], [Fraction(0, 1), Fraction(2, 1)]]",
+    "worked_example_equal": true
+  },
+  "A1_PE2": {
+    "rows": [
+      {
+        "N": 16,
+        "alternating_lambda_min_SN_over_N": 0.5,
+        "powers_of_two_lambda_min_SN_over_N": 0.3125,
+        "alternating_e2_count": 8,
+        "powers_of_two_e2_count": 5
+      },
+      {
+        "N": 1024,
+        "alternating_lambda_min_SN_over_N": 0.5,
+        "powers_of_two_lambda_min_SN_over_N": 0.0107421875,
+        "alternating_e2_count": 512,
+        "powers_of_two_e2_count": 11
+      },
+      {
+        "N": 100000,
+        "alternating_lambda_min_SN_over_N": 0.5,
+        "powers_of_two_lambda_min_SN_over_N": 0.00017,
+        "alternating_e2_count": 50000,
+        "powers_of_two_e2_count": 17
+      }
+    ],
+    "same_infinite_multiset": "each schedule contains countably many e1 and countably many e2",
+    "limit_alternating": 0.5,
+    "limit_powers_of_two": 0.0
+  },
+  "A1_recovery_separation": {
+    "multiset": "{angle 0} U {angle pi/2} U {k^-1/2 : k>=1}",
+    "ordering_A_prefix_angles": "pi/2, 1, 1/sqrt2, ..., (0 inserted at position m+2), ...",
+    "ordering_B_prefix_angles": "0, pi/2, 1, 1/sqrt2, ...",
+    "A_norm_E_t": {
+      "t0": 1.0,
+      "t1": 1.0,
+      "t2": 0.8414709848078964,
+      "t_last": 0.7855170191868863
+    },
+    "B_norm_E_t": {
+      "t0": 1.0,
+      "t1": 1.0,
+      "t2": 6.123233995736766e-17,
+      "t_last": 4.858084143785102e-17
+    },
+    "A_sum_delta_squared": 0.4620834316381862,
+    "B_sum_delta_squared": 2.909583788106326,
+    "A_total_variation_angles": 1.7539903997418582,
+    "B_first_increment": 1.5707963267948966,
+    "verdict": "ordering A: ||E_t|| stays >= 0.78 (no recovery); ordering B: ||E_2|| = 0 exactly (recovery)"
+  },
+  "A1_block_variant": {
+    "rows": [
+      {
+        "N": 1000,
+        "monotone_sum_delta2": 0.11637412396785951,
+        "block_sum_delta2": 0.3108711509674348
+      },
+      {
+        "N": 10000,
+        "monotone_sum_delta2": 0.1163742477178478,
+        "block_sum_delta2": 0.3986422794273134
+      },
+      {
+        "N": 100000,
+        "monotone_sum_delta2": 0.11637424895534779,
+        "block_sum_delta2": 0.47948232570676197
+      },
+      {
+        "N": 1000000,
+        "monotone_sum_delta2": 0.11637424896772279,
+        "block_sum_delta2": 0.5744544549345277
+      }
+    ],
+    "note": "monotone saturates at 0.11637; block order keeps growing (~ +0.1 per decade)"
+  },
+  "A2": {
+    "m": 2,
+    "L": 2,
+    "mu": "1/1000000",
+    "cond_G": "1",
+    "G_is_identity_satisfies_PE3": true,
+    "q_mu_squared": "15999999/16000000",
+    "q_mu": 0.9999999687499995,
+    "claimed_upper_squared": "15/16",
+    "claimed_upper": 0.9682458365518543,
+    "q_mu_squared_minus_claimed_squared": "999999/16000000",
+    "q_exceeds_claim": true,
+    "criterion_rows": [
+      {
+        "m": 2,
+        "L": 2,
+        "mu": "1/1000000",
+        "q2_minus_rhs2": "999999/16000000",
+        "violated": true,
+        "threshold_L_over_m": "1"
+      },
+      {
+        "m": 3,
+        "L": 4,
+        "mu": "1/100",
+        "q2_minus_rhs2": "397/19200",
+        "violated": true,
+        "threshold_L_over_m": "4/3"
+      },
+      {
+        "m": 2,
+        "L": 3,
+        "mu": "1/1000",
+        "q2_minus_rhs2": "1499/36000",
+        "violated": true,
+        "threshold_L_over_m": "3/2"
+      },
+      {
+        "m": 2,
+        "L": 2,
+        "mu": "1/2",
+        "q2_minus_rhs2": "1/32",
+        "violated": true,
+        "threshold_L_over_m": "1"
+      }
+    ],
+    "exact_criterion": "q(mu) > (1-1/(4 m cond L))^(1/2)  <=>  mu < L/(m cond)"
+  },
+  "A3_abstract": {
+    "rank_W_g": 1,
+    "degree_one_dim": 2,
+    "Delta": 0.0,
+    "degree_one_contained_in_V": false,
+    "ran_Wg_star_contained_in_V": true,
+    "conclusion": "Delta=0 yet degree-one sector is NOT contained in V -> the printed 'only if' is false in general"
+  },
+  "A3_family": {
+    "rows": [
+      {
+        "case": "d=1,tau=1/2,Q=-1",
+        "period": 3,
+        "Delta": 1.1864441202668425,
+        "total_Wg_squared": 1.3333333333333333,
+        "recovered_part": 0.14688921306649083,
+        "rank_of_higher_degree_block": 3,
+        "n_features": 3,
+        "V_intersect_H1_trivial": true,
+        "degree_one_projection_dim": 2,
+        "H1_in_V": false
+      },
+      {
+        "case": "d=1,tau=0,Q=-1",
+        "period": 4,
+        "Delta": 0.0670939248056357,
+        "total_Wg_squared": 1.0,
+        "recovered_part": 0.9329060751943643,
+        "rank_of_higher_degree_block": 4,
+        "n_features": 4,
+        "V_intersect_H1_trivial": true,
+        "degree_one_projection_dim": 2,
+        "H1_in_V": false
+      },
+      {
+        "case": "d=1,tau=cos(2pi/10),Q=-1",
+        "period": 10,
+        "Delta": 0.030850988220115783,
+        "total_Wg_squared": 1.105572809000084,
+        "recovered_part": 1.0747218207799683,
+        "rank_of_higher_degree_block": 10,
+        "n_features": 10,
+        "V_intersect_H1_trivial": true,
+        "degree_one_projection_dim": 2,
+        "H1_in_V": false
+      }
+    ],
+    "conclusion": "for every periodic companion orbit tested Delta>0, and the degree>=2 block of the feature matrix has full column rank, which proves V cap H_1 = {0} (see proof.md); hence 'degree-one subset V' and 'Delta=0' are BOTH false, so the printed iff is vacuous and the correct criterion is ran(W_g*) in V"
+  },
+  "A4": {
+    "lambda_60_digits": "0.487148824464937867947365430251",
+    "abs_diff_to_quoted": "6.79e-17",
+    "quoted_matches_to_16_digits": true,
+    "row_vector_limit": [
+      "0.344466237226213",
+      "-0.344466237226213"
+    ],
+    "E_t_shape": "1x2",
+    "lambda_w_wT_shape": "2x2 (WRONG, this is D6-57)",
+    "norm_E1": "0.536382719723845",
+    "B1_abs_equals_364_over_545sqrt2": "0.472269483214501",
+    "B1_minus_364_over_545sqrt2": "-3.89e-62",
+    "A1_first_step": "-0.254298952500116",
+    "note_sqrt2": "R01 statement.md:203 calls 364/545 the w-coordinate value and divides by sqrt2 at :205; in fact |E_1.w| = 364/(545 sqrt2) and ||E_t|| >= |E_t.w| directly, so both lines are off by sqrt2 in opposite directions and their product is right"
+  },
+  "A5": {
+    "L": "unit lower triangular, all entries 1",
+    "v_star_over_a": "(0,1,1,...,1)",
+    "formula": "error at position T after ell layers = (-1)^(l+1) a * binom(T-2,l)",
+    "all_T_between_2_and_8_match": true,
+    "table_2_to_8": [
+      {
+        "T": 2,
+        "rows": [
+          {
+            "ell": 1,
+            "error_T_over_a": "0",
+            "predicted": 0,
+            "match": true
+          }
+        ]
+      },
+      {
+        "T": 3,
+        "rows": [
+          {
+            "ell": 1,
+            "error_T_over_a": "1",
+            "predicted": 1,
+            "match": true
+          },
+          {
+            "ell": 2,
+            "error_T_over_a": "0",
+            "predicted": 0,
+            "match": true
+          }
+        ]
+      },
+      {
+        "T": 4,
+        "rows": [
+          {
+            "ell": 1,
+            "error_T_over_a": "2",
+            "predicted": 2,
+            "match": true
+          },
+          {
+            "ell": 2,
+            "error_T_over_a": "-1",
+            "predicted": -1,
+            "match": true
+          },
+          {
+            "ell": 3,
+            "error_T_over_a": "0",
+            "predicted": 0,
+            "match": true
+          }
+        ]
+      },
+      {
+        "T": 5,
+        "rows": [
+          {
+            "ell": 1,
+            "error_T_over_a": "3",
+            "predicted": 3,
+            "match": true
+          },
+          {
+            "ell": 2,
+            "error_T_over_a": "-3",
+            "predicted": -3,
+            "match": true
+          },
+          {
+            "ell": 3,
+            "error_T_over_a": "1",
+            "predicted": 1,
+            "match": true
+          },
+          {
+            "ell": 4,
+            "error_T_over_a": "0",
+            "predicted": 0,
+            "match": true
+          }
+        ]
+      },
+      {
+        "T": 6,
+        "rows": [
+          {
+            "ell": 1,
+            "error_T_over_a": "4",
+            "predicted": 4,
+            "match": true
+          },
+          {
+            "ell": 2,
+            "error_T_over_a": "-6",
+            "predicted": -6,
+            "match": true
+          },
+          {
+            "ell": 3,
+            "error_T_over_a": "4",
+            "predicted": 4,
+            "match": true
+          },
+          {
+            "ell": 4,
+            "error_T_over_a": "-1",
+            "predicted": -1,
+            "match": true
+          },
+          {
+            "ell": 5,
+            "error_T_over_a": "0",
+            "predicted": 0,
+            "match": true
+          }
+        ]
+      },
+      {
+        "T": 7,
+        "rows": [
+          {
+            "ell": 1,
+            "error_T_over_a": "5",
+            "predicted": 5,
+            "match": true
+          },
+          {
+            "ell": 2,
+            "error_T_over_a": "-10",
+            "predicted": -10,
+            "match": true
+          },
+          {
+            "ell": 3,
+            "error_T_over_a": "10",
+            "predicted": 10,
+            "match": true
+          },
+          {
+            "ell": 4,
+            "error_T_over_a": "-5",
+            "predicted": -5,
+            "match": true
+          },
+          {
+            "ell": 5,
+            "error_T_over_a": "1",
+            "predicted": 1,
+            "match": true
+          },
+          {
+            "ell": 6,
+            "error_T_over_a": "0",
+            "predicted": 0,
+            "match": true
+          }
+        ]
+      },
+      {
+        "T": 8,
+        "rows": [
+          {
+            "ell": 1,
+            "error_T_over_a": "6",
+            "predicted": 6,
+            "match": true
+          },
+          {
+            "ell": 2,
+            "error_T_over_a": "-15",
+            "predicted": -15,
+            "match": true
+          },
+          {
+            "ell": 3,
+            "error_T_over_a": "20",
+            "predicted": 20,
+            "match": true
+          },
+          {
+            "ell": 4,
+            "error_T_over_a": "-15",
+            "predicted": -15,
+            "match": true
+          },
+          {
+            "ell": 5,
+            "error_T_over_a": "6",
+            "predicted": 6,
+            "match": true
+          },
+          {
+            "ell": 6,
+            "error_T_over_a": "-1",
+            "predicted": -1,
+            "match": true
+          },
+          {
+            "ell": 7,
+            "error_T_over_a": "0",
+            "predicted": 0,
+            "match": true
+          }
+        ]
+      }
+    ],
+    "T_equals_ell_plus_2": [
+      {
+        "ell": 1,
+        "T": 3,
+        "error_over_a": "1",
+        "abs_is_one": true
+      },
+      {
+        "ell": 2,
+        "T": 4,
+        "error_over_a": "-1",
+        "abs_is_one": true
+      },
+      {
+        "ell": 3,
+        "T": 5,
+        "error_over_a": "1",
+        "abs_is_one": true
+      },
+      {
+        "ell": 4,
+        "T": 6,
+        "error_over_a": "-1",
+        "abs_is_one": true
+      },
+      {
+        "ell": 5,
+        "T": 7,
+        "error_over_a": "1",
+        "abs_is_one": true
+      },
+      {
+        "ell": 6,
+        "T": 8,
+        "error_over_a": "-1",
+        "abs_is_one": true
+      },
+      {
+        "ell": 7,
+        "T": 9,
+        "error_over_a": "1",
+        "abs_is_one": true
+      },
+      {
+        "ell": 8,
+        "T": 10,
+        "error_over_a": "-1",
+        "abs_is_one": true
+      }
+    ],
+    "all_T_ell_plus_2_abs_error_equals_a": true
+  }
+}
+
+[written] counterexamples_out.json

@@ -1,0 +1,61 @@
+\section{Introduction}
+
+Causal Transformers can perform autoregressive prediction in context,
+and causal kernel descent (CKD) provides an explicit mechanism for this
+behavior~\citep{sander2024autoregressive,sander2025universality}.
+In the first-order setting $x_{t+1}=f(x_t)$, CKD admits prediction
+guarantees in several specific settings. Higher-order recurrences can
+be reduced to this setting by augmenting the
+state~\citep{sander2025universality}. For example, a two-lag recurrence
+\begin{equation}
+    x_{t+1}=g(x_t,x_{t-1}),\qquad x_t\in\R^d,
+    \label{eq:ar2}
+\end{equation}
+becomes first order after setting
+\begin{equation}
+    z_t=(x_t,x_{t-1}),\qquad
+    z_{t+1}=F(z_t)=(g(x_t,x_{t-1}),x_t).
+    \label{eq:lift}
+\end{equation}
+We ask whether CKD consistency is preserved under this augmentation.
+
+For pair states $p_t=(x_t,x_{t-1})$, direct pair-kernel CKD agrees
+with the corresponding block of lifted CKD. Unnormalized CKD, however,
+fits the scaled targets $\kappa_t x_{t+1}$, where
+$\kappa_t=K_2(p_t,p_t)$. If $\kappa_t$
+varies along the trajectory, these targets need not remain linearly
+representable. We give a bounded scalar linear recurrence for which the
+resulting fixed-point prediction error does not vanish.
+
+Normalizing each source contribution by its self-kernel restores the
+original targets. The resulting fixed-point recursion is a Kaczmarz
+projection~\citep{kaczmarz1937approximate,haller2005kaczmarz}. Key-norm-normalized Kaczmarz updates also appear in linear
+attention~\citep{zou2026kaczmarzlinearattention}. A projection-energy argument gives consistency under a
+Hilbert--Schmidt realizability condition and uniformly bounded
+self-kernels. For the affine kernel, the same argument applies to bounded linear recurrences of arbitrary finite order.
+
+For a linear recurrence $x_{t+1}=A_1x_t+A_2x_{t-1}$, consider the companion matrix and the family of metrics
+\begin{equation}
+    C=
+    \begin{bmatrix}
+        A_1&A_2\\
+        I_d&0
+    \end{bmatrix},
+    \qquad
+    G_\tau=
+    \begin{bmatrix}
+        I_d&\tau I_d\\
+        \tau I_d&I_d
+    \end{bmatrix},
+    \qquad |\tau|<1.
+    \label{eq:companion-metric}
+\end{equation}
+Euclidean orthogonality of $C$ forces $A_1=0$,
+\[
+    C^\trans G_\tau C=G_\tau
+    \quad\Longleftrightarrow\quad
+    A_2\in\Ocal(d),\qquad A_1=\tau(A_2-I_d).
+\]
+For each fixed $\tau$, the same metric $G_\tau$ is preserved by a
+nontrivial family of two-lag recurrences, so the associated quadratic
+self-kernel is constant along their orbits.

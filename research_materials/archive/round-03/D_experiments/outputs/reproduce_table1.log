@@ -1,0 +1,64 @@
+==============================================================================
+reproduce_table1.py -- manuscript Table 1 (tab:identities)
+==============================================================================
+python : 3.12.13
+numpy  : 2.5.3
+platform: Linux-6.6.95.bck.4-rc5-amd64-x86_64-with-glibc2.35
+params : d=4 taus=(0.2, 0.4, 0.7) seed=20260919 prompts=16 positions=200 prefix=12 layers=8 eta=0.25 depth(layers=12, eta=1)
+
+NOTE: the original generator is absent from the source package.
+      This is a reconstruction from Appendix A.4, not a re-run.
+
+wrote outputs/table1_per_prompt.csv
+wrote outputs/table1_reproduced.csv
+
+reconstructed maxima over 16 prompts per tau
+  tau    isometry      energy        projection  head          depth
+  0.2  4.200666e-16  6.294965e-14  0.000000e+00  1.110223e-16  5.176415e-15
+  0.4  5.780980e-16  4.451994e-14  0.000000e+00  8.326673e-17  6.383782e-16
+  0.7  5.558802e-16  4.396483e-14  0.000000e+00  5.551115e-17  7.216450e-16
+
+comparison vs archived geometry.csv
+  tau  column        archived        reconstructed   rel.diff
+  0.2  isometry      4.02850807e-16  4.20066636e-16  4.273e-02
+  0.2  energy        5.24025268e-14  6.29496455e-14  2.013e-01
+  0.2  projection    0.00000000e+00  0.00000000e+00  0.000e+00
+  0.2  head          1.11022302e-16  1.11022302e-16  0.000e+00
+  0.2  depth         2.02615702e-15  5.17641485e-15  1.555e+00
+  0.4  isometry      5.09058132e-16  5.78098000e-16  1.356e-01
+  0.4  energy        5.31796829e-14  4.45199433e-14  1.628e-01
+  0.4  projection    0.00000000e+00  0.00000000e+00  0.000e+00
+  0.4  head          1.11022302e-16  8.32667268e-17  2.500e-01
+  0.4  depth         9.43689571e-16  6.38378239e-16  3.235e-01
+  0.7  isometry      5.46631439e-16  5.55880155e-16  1.692e-02
+  0.7  energy        5.06261699e-14  4.39648318e-14  1.316e-01
+  0.7  projection    0.00000000e+00  0.00000000e+00  0.000e+00
+  0.7  head          1.11022302e-16  5.55111512e-17  5.000e-01
+  0.7  depth         9.43689571e-16  7.21644966e-16  2.353e-01
+
+  bitwise-equal cells: 4/15
+
+sensitivity over documented protocol variants
+  variant              tau  isometry      energy        head          depth
+  canonical            0.2  4.200666e-16  6.294965e-14  1.110223e-16  5.176415e-15
+  canonical            0.4  5.780980e-16  4.451994e-14  8.326673e-17  6.383782e-16
+  canonical            0.7  5.558802e-16  4.396483e-14  5.551115e-17  7.216450e-16
+  pair_first           0.2  4.336311e-16  3.974598e-14  2.775558e-16  6.938894e-16
+  pair_first           0.4  7.836155e-16  5.184742e-14  5.551115e-17  2.678413e-15
+  pair_first           0.7  7.108393e-16  9.703349e-14  5.551115e-17  4.510281e-16
+  two_vectors          0.2  4.200666e-16  6.294965e-14  1.110223e-16  5.176415e-15
+  two_vectors          0.4  5.780980e-16  4.451994e-14  8.326673e-17  6.383782e-16
+  two_vectors          0.7  5.558802e-16  4.396483e-14  5.551115e-17  7.216450e-16
+  block_per_tau        0.2  4.200666e-16  4.529710e-14  5.551115e-17  8.881784e-16
+  block_per_tau        0.4  7.836155e-16  5.340173e-14  5.551115e-17  6.661338e-16
+  block_per_tau        0.7  4.258793e-16  4.107825e-14  5.551115e-17  7.771561e-16
+  all_matrices_first   0.2  4.200666e-16  3.763656e-14  8.326673e-17  1.110223e-15
+  all_matrices_first   0.4  4.583013e-16  3.530509e-14  5.551115e-17  4.440892e-16
+  all_matrices_first   0.7  8.783429e-16  9.248158e-14  6.938894e-17  4.440892e-15
+  legacy               0.2  4.678722e-16  5.295764e-14  1.110223e-16  2.775558e-16
+  legacy               0.4  5.763477e-16  4.374279e-14  1.110223e-16  1.351350e-15
+  legacy               0.7  5.316369e-16  7.038814e-14  6.938894e-17  1.415534e-15
+wrote outputs/table1_ensemble.csv
+
+wrote outputs/table1_comparison.json
+STATUS: PASS (reconstruction completed)

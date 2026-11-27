@@ -1,0 +1,61 @@
+id,r02_route,c_route,status,reason
+D6-01,appendix,appendix,proved,supporting detail
+D6-02,appendix,appendix,proved,supporting detail
+D6-03,footnote,footnote,proved,one-line correction
+D6-04,main,main,proved,C1 non-gradient
+D6-05,appendix,appendix,proved,supporting detail
+D6-06,excluded,not_written,proved,refuted or superseded
+D6-07,excluded,not_written,refuted,refuted or superseded
+D6-08,excluded,not_written,refuted_as_stated,refuted or superseded
+D6-09,excluded,not_written,refuted_as_stated,refuted or superseded
+D6-10,open,hold,unverified,open or unverified
+D6-11,main,main,proved,C2 isometry
+D6-12,main,appendix,proved,detail of Thm 3
+D6-13,excluded,not_written,refuted_as_stated,refuted or superseded
+D6-14,main,appendix,proved,tau=0 footnote
+D6-15,footnote,footnote,proved,one-line correction
+D6-16,main,main,definition,PE table
+D6-17,main,main,proved,C3 PE-3=>PE-2
+D6-18,main,main,proved,C3 log t
+D6-19,appendix,appendix,proved,supporting detail
+D6-20,main,appendix,proved,PE zoo
+D6-21,appendix,appendix,proved,supporting detail
+D6-22,appendix,appendix,proved,supporting detail
+D6-23,main,appendix,proved,quantifiers; pointer
+D6-24,main,main,proved,C3 PE-2 insufficient
+D6-25,main,main,proved,C3 compression
+D6-26,excluded,not_written,proved,refuted or superseded
+D6-27,appendix,appendix,proved,supporting detail
+D6-28,open,appendix,unverified,upgraded by B; sign-off
+D6-29,main,appendix,proved,projection-product caveat
+D6-30,main,appendix,proved,projection-product caveat
+D6-31,appendix,appendix,proved,supporting detail
+D6-32,open,hold,conditional,open or unverified
+D6-33,appendix,appendix,proved,supporting detail
+D6-34,excluded,not_written,refuted_as_stated,refuted or superseded
+D6-35,appendix,appendix,proved,supporting detail
+D6-36,appendix,appendix,proved,supporting detail
+D6-37,main,main,proved,C2 realisation
+D6-38,excluded,not_written,conditional,refuted or superseded
+D6-39,appendix,appendix,proved,supporting detail
+D6-40,main,main,proved,BND boundary
+D6-41,open,hold,unverified,open or unverified
+D6-42,main,main,proved,C2 Q-independence
+D6-43,appendix,appendix,proved,supporting detail
+D6-44,appendix,appendix,proved,supporting detail
+D6-45,footnote,footnote,proved,one-line correction
+D6-46,excluded,not_written,proved,refuted or superseded
+D6-47,appendix,appendix,proved,supporting detail
+D6-48,main,main,proved,C1 two budgets
+D6-49,main,main,proved,C1 scales
+D6-50,appendix,appendix,proved,supporting detail
+D6-51,excluded,not_written,refuted_as_stated,refuted or superseded
+D6-52,main,appendix,proved,one sentence
+D6-53,appendix,appendix,proved,supporting detail
+D6-54,appendix,appendix,proved,supporting detail
+D6-55,excluded,not_written,proved,refuted or superseded
+D6-56,appendix,appendix,proved,supporting detail
+D6-57,main,main,proved,C3 separation
+D6-58,main,main,proved,C3 9/7 vs 0.4871
+D6-59,excluded,not_written,proved,refuted or superseded
+D6-60,open,hold,unverified,open or unverified

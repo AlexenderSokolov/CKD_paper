@@ -1,0 +1,25 @@
+====================================================================================================
+D4 independent review checks  (python 3.12.13, sympy 1.14.0, numpy 2.5.3)
+====================================================================================================
+[PASS] RC-01   A/A1         confirmed  Phi=1/2||Av-b||^2 has v*=A^-1b as unique minimiser for an ARBITRARY invertible A (Hessian min ei
+[PASS] RC-02   A/A1         confirmed  ML-M^T L^T off-diagonal condition forces m22=0 for L=[[1,0],[7/10,1]]; L is a Jordan block (eige
+[PASS] RC-03   A/A2         confirmed  d=1 symbolic: C^T G_tau C = G_tau forces a2^2=1 and a2(a1+tau)=tau, whose only real solutions ar
+[PASS] RC-04   A/A2         confirmed  tau=0,d=2,Q=rot90: C^T G_0 C = G_0 holds, Q != +-I, and A1 = 0 = 0*A2, so 'A1 collinear A2 <=> Q
+[PASS] RC-05   A/A3         confirmed  log(t+0.3) orbit: prefix lambda_min(S_T/T)=0.276393 (limit 0.276393>0, so D2 holds) while the L=
+[PASS] RC-06   A/A3         confirmed  uniform rotation (delta=0.08, L=20): window lambda_min=3.745996 is t-independent; h0=arcsin sqrt
+[PASS] RC-07   A/A3         needs-fix  T11's estimate gives a uniform q=e^(-2h0^2/(L-1))=0.9997<1 (so in 2D D3 already implies the cont
+[PASS] RC-08   A/A4         corrected  2x2 L=[[1,0],[1,1]], yhat=(1,0), v0=0: literal (7) gives [0.0, 1.0], C's map gives [1.0, 1.0]; f
+[PASS] RC-09   B            confirmed  independent 80-digit literal q/k/v evaluation, d=2,T=5,tau=0.35: |two-head output - Eq.(7) with 
+[PASS] RC-10   B            confirmed  2x2 exact: v*=(0,cu); (I-L)^2 E0 = 0 but (I-Lbar)^2 E0 = (0,-c^3 u/(1+c)^2); realised on the d=1
+[PASS] RC-11   B            confirmed  same orbit (d=2,T=5): 2 layers leave max error 0.15 != 0, T-1=4 layers give 0.0, T layers give 0
+[PASS] RC-12   B            confirmed  tau=0,d=2,generic p1: p^T G_0 p is constant (0.957556) and p_(t+2)=(Q xor Q)p_t holds; at tau=0.
+[PASS] RC-13   C            confirmed  phi=1,kappa=1,W_g=0 (HS),y_t=(-1)^t: r=(-1,2,-2,2,-2,2), sum r^2=21, RHS=||W_g||^2-||W_g-W_N||^2
+[PASS] RC-14   C            confirmed  d=1,tau=1/2,Q=-1,p1=(2,0): L_21=e^-6, Lbar_21=e^-3/2, r_2=2e^-6, s*rbar_2=2e^-3/2, r_2/(s*rbar_2
+[PASS] RC-15   C            confirmed  symbolic d=2: tr(B_Q G^-1 B_Q^T) = ||Q||_F^2 + tau^2 d/(1-tau^2) identically, and = d/(1-tau^2) 
+[PASS] RC-16   C            confirmed  beta-family local exponents {0.5: 0.24999592853998984, 1.0: 0.49999348563055357, 2.0: 0.99999348
+[PASS] RC-17   cross        confirmed  instance d=2,tau=0.35: sum||r_t||^2=2.4471 <= e*d/(1-tau^2)=6.19551 -- D2's B-P7 constant equals
+[PASS] RC-18   cross        confirmed  for A=L (unit lower triangular): D2's fixed point Lv=(L-I)yhat equals D1 A4's v*=A^-1(A-diag A)y
+[PASS] RC-19   cross        needs-fix  float replication of D2 H1: max|v^(T)-v*| = 1.42e-12 (T=40), 2.45e-06 (T=80), 7.30e+06 (T=160) w
+----------------------------------------------------------------------------------------------------
+checks: 19  decisive: 19  decisive-fail: 0  exceptions: 0
+wrote review_results.json

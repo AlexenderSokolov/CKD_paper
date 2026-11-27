@@ -1,0 +1,36 @@
+==============================================================================
+T3 checks.py -- verification of the finite-period target-mismatch theorem
+==============================================================================
+[CK-01] PASS  h in ran(Ev_P) <=> r = 0 on 300 random exact instances
+        300/300 agree; 139/300 are genuine failures (r != 0)
+[CK-02] PASS  closed form r = Z(Z^T(D+L)Z)^{-1}Z^T h equals exact fixed point of period map
+        9/7 linear:ok; 9/7 affine:ok; 4/5 affine:ok; 4/5 linear:ok; 4/5 affine eta=1/2:ok; 4/5 affine eta=3/4:ok; 4/5 affine eta=3/2:ok
+[CK-03] PASS  60 periods of exact iteration converge to the closed form
+        9/7 linear: max|sim-formula|=0.00e+00, 4/5 affine: max|sim-formula|=0.00e+00
+[CK-04] PASS  constant kappa (all 1) => h realisable and r = 0
+        kappa=['1', '1', '1', '1', '1', '1'], rank=2, r=['0', '0', '0', '0', '0', '0']
+[CK-05] PASS  strictly PD exponential kernel, distinct points: rank=P => r = 0
+        P=3: kappa=(148.413,442413,22026.5), rank=3, max|r|=4.44e-16; P=5: rank=5, max|r|=8.88e-16
+[CK-06] PASS  repeated/collinear points: rank Phi = dim V, not the period length
+        8 positions on one line -> rank=1
+[CK-07] PASS  dist/sigma_max(M_N) <= ||r|| <= dist/sigma_min(M_N)
+        9/7 linear: 2.22692 <= 2.22692 <= 2.22692; 4/5 affine: 1.31886 <= 1.95959 <= 1.95959; 4/5 linear: 1.48221 <= 2.44949 <= 4.54355
+[CK-08] PASS  criterion and residual multiset invariant under cyclic rotation of the period
+        r base = ['-4/5', '4/5', '-4/5', '4/5', '-4/5', '4/5']; all 5 rotations give the same multiset
+[CK-09] PASS  periodic residual independent of the initial W_0
+        W_0=[7, -3, 5], max|r-r*|=5.60e-14
+[CK-10] PASS  for constant step eta in (0,2) the zero/non-zero criterion is unchanged
+        eta=1/2 4/5 affine: zero=False, formula=fixedpoint; eta=1/2 9/7 affine: zero=True, formula=fixedpoint; eta=3/4 4/5 affine: zero=False, formula=fixedpoint; eta=3/4 9/7 affine: zero=True, formula=fixedpoint; eta=3/2 4/5 affine: zero=False, formula=fixedpoint; eta=3/2 9/7 affine: zero=True, formula=fixedpoint
+[CK-11] PASS  post-update identity W_t phi_t = kappa_t y_t holds identically (tautology)
+        it cannot be used as evidence of prediction consistency (cf. T1REV C-04)
+[CK-12] PASS  dist_F(h,ranEv_P) <= ||kappa-kappa_bar||_inf * ||Phi||_2 * ||B||_2
+        9/7 linear: dist=10.39 <= 28.08; 4/5 affine: dist=4.899 <= 12
+[CK-13] PASS  exact identities: 9/7 orbit r=9/7 and 4 r_2+10 r_3=18; 4/5 orbit r=(+-4/5)
+        r97=['9/7', '9/7', '9/7'], r45=['-4/5', '4/5', '-4/5', '4/5', '-4/5', '4/5']
+[CK-14] PASS  manuscript metric control (G_1/2, 9/7 orbit) has kappa_t=7 and h=7y realisable
+        kappa=['7', '7', '7'], interpolant W=['-7', '-7'], all 3 constraints hold=True -> r=0 (Corollary 1.1)
+
+------------------------------------------------------------------------------
+TOTAL 14/14 PASS
+------------------------------------------------------------------------------
+wrote results.json

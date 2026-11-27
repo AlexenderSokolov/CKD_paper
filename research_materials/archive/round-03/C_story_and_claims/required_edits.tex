@@ -1,0 +1,715 @@
+% =====================================================================
+%  CKD Round 03 / Task C -- required edits to the candidate manuscript
+%  Target file:  paper_candidates.tex  (Round 02, Deliverable D6)
+%  ---------------------------------------------------------------------
+%  THIS FILE DOES NOT TOUCH  paper/  OR  sources/.
+%  It is a standalone, compilable patch sheet: every block is
+%      Pn OLD  -- verbatim text to delete (search for it; line numbers moved)
+%      Pn NEW  -- the replacement text (active LaTeX below is the source)
+%
+%  RULES OBSERVED
+%   * No new theorem is introduced unless a proof exists in Task A / Task B.
+%   * Every status label comes from the A/B final verdict, never from R02.
+%   * Theorem numbers produced by this file are irrelevant; counters move
+%     in the real manuscript.
+%   * Blocks marked [UPSTREAM] fix R01/R02 source files, not the candidate
+%     manuscript; they are recorded so the paper's provenance stays clean.
+%   * Blocks marked [HOLD] must NOT be pasted until a math collaborator
+%     signs off.
+%
+%  Compile:  pdflatex required_edits.tex   (twice)
+% =====================================================================
+\documentclass[11pt]{article}
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{verbatim}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage[colorlinks=true,linkcolor=blue!45!black]{hyperref}
+
+\newcommand{\trans}{^{\top}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\HS}{\mathrm{HS}}
+\newcommand{\D}{\Delta_{\mathrm{bud}}}
+\newcommand{\Dang}{\Delta_{\mathrm{ang}}}
+\newcommand{\Hcal}{\mathcal{H}}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\Lbar}{\overline{L}}
+\newcommand{\Ltr}{L^{(S)}}
+
+\definecolor{st}{gray}{0.35}
+\newenvironment{statusline}{\par\noindent\begingroup\footnotesize\color{st}}{\endgroup\par\medskip}
+
+% smaller verbatim, so quoted source lines do not run into the margin
+\makeatletter
+\def\verbatim@font{\footnotesize\ttfamily}
+% stub labels for cross-references that live in the target file; the numbers shown
+% here are the candidate manuscript's, and are irrelevant once the patch is pasted.
+\newcommand{\stublabel}[2]{\@bsphack\protected@write\@auxout{}{%
+  \string\newlabel{#1}{{#2}{#2}{}{}{}}}\@esphack}
+\makeatother
+\stublabel{thm:r02-cor2}{6.1}
+\stublabel{thm:r02-pe-two-dim}{4.4}
+\stublabel{thm:r02-budget}{5.2}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Task C --- required edits to \texttt{paper\_candidates.tex}\\
+\large nine patches, two upstream notes, one held proposition}
+\author{Round 03 / P0 / Task C}
+\date{2026-11-25}
+
+\setlength{\emergencystretch}{3em}
+\begin{document}
+\maketitle
+
+\noindent
+This sheet is the only place where the candidate manuscript is edited.
+Nine patch blocks (P1--P9) carry the corrections forced by Task A and Task B;
+P6 and P7 are upstream provenance notes with no paper edit; P8 is a precision fix;
+P9 is a proposition that is \emph{held} until a math collaborator signs off.
+P10 lists what leaves the eight-page body.
+
+\begin{center}\small
+\begin{tabular}{@{}llll@{}}
+\toprule
+Patch & Object & Status after patch & Trigger \\
+\midrule
+P1 & Theorem 4.1(f) + App.~A.3(f) + new Proposition & corrected & A1 \\
+P2 & Theorem 4.2 last sentence + App.~A.3 & refuted (clause only) & A2 \\
+P3 & Proposition 5.4 last sentence + App.~A.4 & corrected & A3 \\
+P4 & Proposition 7.1(iii) + ledger string & corrected & A4, B1 \\
+P5 & Proposition 6.3 + App.~A.5 & corrected & A5 \\
+P6 & R02-D proof, eq.~(0.1) & corrected (upstream) & B2 \\
+P7 & R01-B $\sqrt2$ normalisation & corrected (upstream) & A4, B1 \\
+P8 & App.~A.6 wording & precision fix & B1 \\
+P9 & PE-5 $\Rightarrow$ PE-3 & proved (B), \textbf{hold} & B2 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+% =====================================================================
+\section{P1 --- Theorem 4.1(f): the quantifier on permutations}\label{p1}
+% =====================================================================
+
+\paragraph{P1 OLD (delete, Theorem 4.1(f)).}
+\begin{verbatim}
+\item[(f)] PE-1 and PE-2 are invariant under permutations of $(u_t)$; PE-3 and PE-4 are not.
+            Consequently a permutation-invariant condition that holds for \emph{both} orderings of
+            one multiset cannot by itself imply recovery: the two orderings have the same $S_T$ but
+            different error products.
+\end{verbatim}
+
+\paragraph{P1 OLD (delete, Appendix A.3, proof of part (f)).}
+\begin{verbatim}
+\emph{(f)} $S_T$ is an unordered sum, so PE-1 and PE-2 are invariant under permutations of
+$(u_t)$; PE-3 depends on windows and PE-4 on consecutive increments, so neither is.  For the
+minimal pair, take $N$ angles $0$ and $N$ angles $\varepsilon$.  In the order
+$(0,\dots,0,\varepsilon,\dots,\varepsilon)$ one has $\sum\Dang^2=\varepsilon^2$; in the
+alternating order $\sum\Dang^2=(2N-1)\varepsilon^2$; the two multisets, hence $S_{2N}$, coincide.
+Recovery is a property of the order.  Hence any permutation-invariant condition that is satisfied
+by both orderings --- in particular any condition that depends on the multiset only through $S_T$
+--- fails to determine whether recovery occurs.
+\end{verbatim}
+
+\paragraph{P1 NEW (statement; only part (f) changes, (a)--(e) are untouched).}
+\begin{theorem}[Separations]\label{thm:r02-pe-separations}
+The following hold.
+\begin{enumerate}
+\item[(a)] PE-3 $\Rightarrow$ PE-2, with $\lambda_{\min}(S_T/T)\ge\frac{\mu}{L}\bigl(1-\frac LT\bigr)$.
+\item[(b)] PE-3 $\Rightarrow$ PE-4 when $m=2$.
+\item[(c)] PE-2 $\not\Rightarrow$ PE-3: the orbit $u_t=(\cos\varphi_t,\sin\varphi_t)$,
+            $\varphi_t=\log t+0.3$, satisfies PE-2 and violates PE-3 for every $L$.
+\item[(d)] PE-2 $\not\Rightarrow$ PE-4, and PE-4 $\not\Rightarrow$ PE-2, hence
+            PE-4 $\not\Rightarrow$ PE-3.
+\item[(e)] PE-1 is strictly weaker than PE-2 and than PE-3.
+\item[(f)] For every $T$ and every permutation $\pi$ of $\{1,\dots,T\}$,
+            $\sum_{t\le T}u_{\pi(t)}u_{\pi(t)}\trans=S_T$; and PE-1 is invariant under arbitrary
+            permutations of the sequence.  By contrast PE-2, PE-3 and PE-4 are \emph{not} invariant
+            under permutations of the whole sequence.  Consequently a permutation-invariant condition
+            that holds for \emph{both} of two orderings of one multiset cannot by itself imply
+            recovery --- but only a pair of orderings with genuinely different recovery limits
+            establishes this; equality of the finite-prefix sums $S_T$ does not.  Such a pair is
+            given in Proposition~\ref{prop:r02-perm-recovery}.
+\end{enumerate}
+\end{theorem}
+
+\paragraph{P1 NEW (proof of (f); replace the old proof of (f) only).}
+\begin{proof}
+\emph{Fixed prefixes.} A finite sum is independent of the order of summation, which gives
+$\sum_{t\le T}u_{\pi(t)}u_{\pi(t)}\trans=S_T$ for every $\pi\in S_T$.
+
+\emph{PE-1.} PE-1 holds if and only if the multiset $\{u_t\}_{t\ge1}$ spans $\R^m$: one direction is
+immediate, and in the other a finite spanning subset exists because $\R^m$ is finite dimensional.
+This property does not depend on the enumeration.  (The argument is \emph{not} ``$S_T$ is an
+unordered sum'': a permutation changes which finite set is the prefix.)
+
+\emph{PE-2 fails to be invariant.} On the multiset $\{e_1^\infty,e_2^\infty\}$ the alternating order
+has $S_T/T\to\frac12I$, whereas the order with $e_2$ only at $t=2^k$ has $S_T/T\to e_1e_1\trans$;
+the two limits of $\lambda_{\min}(S_T/T)$ are $\frac12$ and $0$.
+
+\emph{PE-3 fails to be invariant.} On the same multiset every window of length $2$ in the
+alternating order has Gram matrix $I$, while the powers-of-two order contains arbitrarily long runs
+of $e_1$, whose length-$L$ Gram matrix $Le_1e_1\trans$ is singular.
+
+\emph{PE-4 fails to be invariant.} Enumerate the multiset $\{\theta_k=k^{-1/2}\}_{k\ge1}$ once
+monotonically, so that $\sum_s(\theta_{s+1}-\theta_s)^2<\infty$ and PE-4 fails, and once in binary
+blocks: in block $k$ take the indices $2^k+j$ and $2^{k+1}-1-j$ alternately. With
+$c:=|1.5^{-1/2}-1.75^{-1/2}|>0$, each of the $\lceil2^{k-1}\rceil$ such jumps is at least
+$c\,2^{-k/2}$ in modulus, so its square is at least $c^2 2^{-k}$ and block $k$ contributes at least
+$c^2/2>0$ to $\sum_s\Dang{}_s^2$; hence $\sum_s\Dang{}_s^2=\infty$ and PE-4 holds, while the same
+multiset in the monotone order fails PE-4.
+
+\emph{Recovery.} Proposition~\ref{prop:r02-perm-recovery} exhibits one multiset with two
+enumerations, one recovering and one not; hence no permutation-invariant functional of the multiset
+can decide recovery.
+\end{proof}
+
+\paragraph{P1 NEW (new proposition; place immediately after Theorem~\ref{thm:r02-pe-separations}).}
+\begin{proposition}[The order, not the multiset, decides recovery]\label{prop:r02-perm-recovery}
+Let $m=2$ and let $M=\{0\}\cup\{\pi/2\}\cup\{k^{-1/2}:k\ge1\}$ be a multiset of angles.  There are
+two enumerations $(\theta_t)_{t\ge1}$ and $(\theta'_t)_{t\ge1}$ of $M$ such that, with
+$u_t=(\cos\theta_t,\sin\theta_t)$, $P_t=I-u_tu_t\trans$, $E_t=E_0P_1\cdots P_t$ and $E_0=I$,
+\[
+\lim_{t\to\infty}\norm{E_t}_2=\prod_{s\ge1}\bigl|\cos(\theta_{s+1}-\theta_s)\bigr|>0
+\quad\text{for }(\theta_t),\qquad
+\norm{E'_t}_2=0\ \ \text{for all }t\ge2\ \text{for }(\theta'_t).
+\]
+\end{proposition}
+\begin{proof}
+Take $(\theta'_t)=(0,\pi/2,1,2^{-1/2},3^{-1/2},\dots)$; then $E'_2=I\,e_2e_2\trans e_1e_1\trans=0$.
+Take $(\theta_t)=(\pi/2,\,1,\,2^{-1/2},\dots,m_0^{-1/2},\,0,\,(m_0+1)^{-1/2},\dots)$ with $m_0=100$,
+i.e.\ the same multiset with $0$ inserted at position $m_0+2$.  Every angle lies in $[0,\pi/2]$, so
+$\sum_s|\theta_{s+1}-\theta_s|\le\pi/2+1+2m_0^{-1/2}<\infty$ and hence
+$\sum_s(\theta_{s+1}-\theta_s)^2<\infty$.  By the exact two-dimensional product formula
+(Theorem~\ref{thm:r02-pe-two-dim}), $\norm{E_t}_2=\prod_{s<t}|\cos(\theta_{s+1}-\theta_s)|$, and
+$\sum_s(1-|\cos(\theta_{s+1}-\theta_s)|)\le\frac12\sum_s(\theta_{s+1}-\theta_s)^2<\infty$, so the
+product has a positive limit.  Each element of $M$ is used exactly once in each enumeration.
+\end{proof}
+
+\begin{remark}[A corollary that survives]
+If $\sigma$ is a permutation of $\mathbb{N}$ that moves only finitely many indices, then
+$S_T(u^\sigma)=S_T(u)$ for all sufficiently large $T$, so PE-2 \emph{is} invariant under
+finite-support permutations.  The invariance fails only for permutations with infinite support.
+\end{remark}
+
+\begin{statusline}
+Status of P1: \texttt{corrected} (A1).  The finite-prefix identity and PE-1 invariance stay proved;
+the PE-2 claim is withdrawn and replaced; the recovery separation is a new proved proposition
+(A1-5/A1-6).  Do not cite the old finite-$2N$ product argument.
+\end{statusline}
+
+% =====================================================================
+\section{P2 --- Theorem 4.2: withdraw the condition-number sentence}\label{p2}
+% =====================================================================
+
+\paragraph{P2 OLD (delete the last two sentences of the statement).}
+\begin{verbatim}
+so $\|E_t\|_2\to0$ geometrically, with $T$-uniform rate at most $q^{1/L}$ per step.  In particular
+PE-3 $\Rightarrow$ PE-5 with $\gamma=1-q$.  Writing
+$\operatorname{cond}(G)=\lambda_{\max}(G_{t,L})/\lambda_{\min}(G_{t,L})$ for the window condition
+number gives $q\le\bigl(1-\frac{1}{4m\,\operatorname{cond}(G)L}\bigr)^{1/2}$.
+\end{verbatim}
+
+\paragraph{P2 OLD (delete the last two lines of the proof in Appendix A.3).}
+\begin{verbatim}
+Finally $\lambda_{\max}(G_{t,L})\ge\tr G_{t,L}/m=L/m$ gives
+$\mu\ge L/(m\operatorname{cond}(G))$ and hence $q\le(1-1/(4m\operatorname{cond}(G)L))^{1/2}$.
+\end{verbatim}
+
+\paragraph{P2 NEW (statement: the main bound is unchanged, the clause is gone).}
+\begin{theorem}[Window PE suffices for geometric compression, any $m$]
+\label{thm:r02-pe-suffices}
+Assume PE-3 with $(L,\mu)$ and let
+$q=q(L,\mu)=\bigl(1-\mu/(4L^2)\bigr)^{1/2}<1$.  Then for every $t\ge0$,
+\begin{equation}
+  \|E_t\|_2\;\le\;q^{\lfloor t/L\rfloor}\,\|E_0\|_2 ,
+  \label{eq:r02-compression}
+\end{equation}
+so $\|E_t\|_2\to0$ geometrically, with $T$-uniform rate at most $q^{1/L}$ per step.  In
+particular PE-3 $\Rightarrow$ PE-5 with $\gamma=1-q$.
+\end{theorem}
+
+\paragraph{P2 NEW (condition-number form, as a separate conditional proposition; appendix).}
+\begin{proposition}[Condition-number form, using the actual spectrum]\label{prop:r02-pe-cond}
+Assume PE-3 with $(L,\mu)$ and put
+\[
+\mu_t:=\lambda_{\min}(G_{t,L}),\qquad \mu_*:=\inf_{t\ge1}\mu_t,\qquad
+\kappa:=\sup_{t\ge1}\operatorname{cond}(G_{t,L}),\quad
+\operatorname{cond}(G_{t,L})=\frac{\lambda_{\max}(G_{t,L})}{\lambda_{\min}(G_{t,L})}.
+\]
+If $\kappa<\infty$, then $\mu_*\ge L/(m\kappa)$ and
+\begin{equation}
+  \|E_t\|_2\;\le\;\Bigl(1-\frac{1}{4m\kappa L}\Bigr)^{\lfloor t/L\rfloor/2}\|E_0\|_2 .
+  \label{eq:r02-cond}
+\end{equation}
+The constant involves the \emph{actual} minimal eigenvalues through $\mu_*$; the assumed lower
+bound $\mu$ does not enter and cannot replace $\mu_*$.  In the opposite direction PE-3 with
+$(L,\mu)$ alone gives only $\operatorname{cond}(G_{t,L})\le L/\mu$ for every $t$.
+\end{proposition}
+\begin{proof}
+Since $\tr G_{t,L}=\sum_{s=t}^{t+L-1}\|u_s\|^2=L$, we have $\lambda_{\max}(G_{t,L})\ge L/m$, hence
+\[
+\lambda_{\min}(G_{t,L})
+=\frac{\lambda_{\max}(G_{t,L})}{\operatorname{cond}(G_{t,L})}
+\ge\frac{L}{m\operatorname{cond}(G_{t,L})}\ge\frac{L}{m\kappa},
+\]
+and taking the infimum over $t$ gives $\mu_*\ge L/(m\kappa)$.  The function $\mu\mapsto q(\mu)$ is
+decreasing, so $q(\mu_*)\le q(L/(m\kappa))=(1-1/(4m\kappa L))^{1/2}$; applying
+\eqref{eq:r02-compression} window by window with the lower bound $\mu_*$ gives \eqref{eq:r02-cond}.
+For the last claim use $\lambda_{\max}\le\tr G=L$ and $\lambda_{\min}\ge\mu$.
+\end{proof}
+
+\begin{remark}[Why the withdrawn sentence cannot be repaired in terms of $\mu$]
+For any admissible pair $(\mu,G)$ with $\operatorname{cond}(G)=\kappa$,
+\[
+q(\mu)>\Bigl(1-\frac{1}{4m\kappa L}\Bigr)^{1/2}
+\iff \mu<\frac{L}{m\kappa},
+\]
+and PE-3 permits every $\mu\le\lambda_{\min}(G)$.  For $m=L=2$, $G=I$, $\mu=10^{-6}$ one has
+$q(\mu)=0.99999996875>0.9682458366=(1-1/16)^{1/2}$.  Hence the sentence is false as stated; only
+Proposition~\ref{prop:r02-pe-cond}, which uses $\mu_*$ and assumes $\kappa<\infty$, is valid.
+\end{remark}
+
+\paragraph{P2 NEW (row for the ``must not be written'' table, Appendix B).}
+\begin{verbatim}
+``Writing cond(G) for the window condition number gives
+q <= (1 - 1/(4 m cond(G) L))^{1/2}.''
+&
+False: PE-3 gives mu <= lambda_min only, while the step needs mu >= L/(m cond(G)).
+m=L=2, G=I, mu=1e-6 gives q(mu)=0.99999997 > 0.96824584.
+&
+``With mu_* = inf_t lambda_min(G_{t,L}) and sup_t cond(G_{t,L}) <= kappa,
+q(mu_*) <= (1 - 1/(4 m kappa L))^{1/2} (Proposition 4.x).''
+\\
+\end{verbatim}
+
+\begin{statusline}
+Status of P2: \texttt{refuted\_as\_stated} for the clause only; the main bound eq.~(10) stays
+\texttt{proved} and unchanged.  The corrected form is \texttt{conditional} (needs
+$\sup_t\operatorname{cond}<\infty$).  This is not a readability fix: the inequality reverses.
+\end{statusline}
+
+% =====================================================================
+\section{P3 --- Proposition 5.4: the correct gap criterion}\label{p3}
+% =====================================================================
+
+\paragraph{P3 OLD (delete the last sentence of the statement).}
+\begin{verbatim}
+In the companion family the right-hand side vanishes if and only if the degree-one sector is
+contained in $V$.
+\end{verbatim}
+
+\paragraph{P3 OLD (delete, Appendix A.4, final sentence of the proof).}
+\begin{verbatim}
+\eqref{eq:r02-gap-periodic} follows.  Since $W_g$ is supported on the degree-one sector
+and $B_Q$ has rank $d$, the restriction of $W_g$ to that sector is injective, so
+$\D=0$ iff $(I-P_V)$ vanishes there, i.e.\ iff the sector is contained in $V$.
+\end{verbatim}
+
+\paragraph{P3 NEW (statement).}
+\begin{proposition}[Budget gap and operator recovery]\label{prop:r02-gap}
+In the setting of Theorem~\ref{thm:r02-budget} put
+\begin{equation}
+  \D:=\|W_g\|_{\HS}^2-\sum_{t\ge1}\frac{\|r_t\|^2}{\kappa_t}
+  =\lim_{N\to\infty}\|W_g-W_N\|_{\HS}^2\;\ge0 .
+  \label{eq:r02-gap}
+\end{equation}
+Then $\D=0$ if and only if $W_N\to W_g$ in Hilbert--Schmidt norm.  If in addition the orbit is
+periodic from the start, $p_{t+P}=p_t$ for some $P\ge1$ and all $t\ge1$, then
+$W_N\to W_gP_V$ with $P_V$ the orthogonal projection onto
+$V=\overline{\operatorname{span}}\{\phi_G(p_t)\}$, and
+\begin{equation}
+  \D=\|W_g(I-P_V)\|_{\HS}^2 .
+  \label{eq:r02-gap-periodic}
+\end{equation}
+Moreover
+\begin{equation}
+  \D=0\iff W_g|_{V^\perp}=0\iff V^\perp\subseteq\ker W_g
+  \iff \operatorname{ran}(W_g^*)\subseteq V .
+  \label{eq:r02-gap-criterion}
+\end{equation}
+\end{proposition}
+
+\paragraph{P3 NEW (proof of the added part).}
+\begin{proof}[Proof of \eqref{eq:r02-gap-criterion}]
+Since $I-P_V$ has range $V^\perp$, $\D=\|W_g|_{V^\perp}\|_{\HS}^2$ vanishes if and only if $W_g$
+annihilates $V^\perp$, i.e.\ $V^\perp\subseteq\ker W_g$; by $\langle W_gx,z\rangle=\langle
+x,W_g^*z\rangle$ this is equivalent to $\operatorname{ran}(W_g^*)\subseteq V$.  Note that $W_g$ is
+\emph{not} injective on the degree-one block: $W_g=B_QR^{-1}:\R^{2d}\to\R^d$ has rank $d$, so
+$\ker(W_g|_{H_1})=R\ker B_Q$ is $d$-dimensional.
+\end{proof}
+
+\paragraph{P3 NEW (new corollary; place after Proposition~\ref{prop:r02-gap}).}
+\begin{corollary}[No periodic orbit of the family recovers the operator]
+\label{cor:r02-no-periodic-recovery}
+Let $|\tau|<1$ and let the orbit be periodic from some time on, so that the features take finitely
+many values $f_1,\dots,f_P$.  Then $V\cap H_1=\{0\}$, where $H_1$ is the degree-one block.
+Consequently $\operatorname{ran}(W_g^*)$, a non-zero subspace of $H_1$, is not contained in $V$, and
+\[
+  \D=\|W_g\|_{\HS}^2-\|W_gP_V\|_{\HS}^2>0 .
+\]
+\end{corollary}
+\begin{proof}
+Let $v=\sum_ic_if_i$ lie in $H_1$.  For every $q$,
+\[
+  \langle v,\phi_G(q)\rangle=\sum_i c_i\,e^{\,q\trans G_\tau p^{(i)}}
+  =\sum_i c_i\,e^{\langle a_i,q\rangle},\qquad a_i:=G_\tau p^{(i)},
+\]
+and the $a_i$ are pairwise distinct.  On the other hand $v=(v_1,0,0,\dots)$ with $v_1\in\R^{2d}$, so
+$\langle v,\phi_G(q)\rangle=\langle Rv_1,q\rangle$ is \emph{linear} in $q$.  Choose $u$ with
+$\lambda_i:=\langle a_i,u\rangle$ pairwise distinct and non-zero; then $s\mapsto\sum_ic_ie^{\lambda_is}$
+is linear, so its second derivative vanishes identically: $\sum_ic_i\lambda_i^2e^{\lambda_is}=0$.  The
+functions $e^{\lambda_is}$ are linearly independent, hence $c_i=0$ and $v=0$.  Thus $V\cap H_1=\{0\}$.
+Finally $W_g^*z=R^{-1}B_Q\trans z\in H_1$ for $z\in\R^d$, and $\operatorname{rank}B_Q=d$, so
+$\operatorname{ran}(W_g^*)$ is a non-zero subspace of $H_1$; by $V\cap H_1=\{0\}$ it is not contained
+in $V$, and \eqref{eq:r02-gap-criterion} gives $\D>0$.
+\end{proof}
+
+\begin{remark}[A counterexample to the withdrawn ``only if'']
+The implication ``$\D=0\Rightarrow$ degree-one sector $\subseteq V$'' is false in the abstract setting
+of \eqref{eq:r02-gap-periodic}.  Take $\Hcal=\R^2$ (the degree-one sector), $d=1$, $W_g=(1,0)$ of
+rank $1$, and $V=\operatorname{span}(e_1)$.  Then
+$W_g(I-P_V)=(1,0)\begin{psmallmatrix}0&0\\0&1\end{psmallmatrix}=(0,0)$, so $\D=0$, while
+$\R^2\not\subseteq V$; note $\operatorname{ran}(W_g^*)=V$, consistent with
+\eqref{eq:r02-gap-criterion}.  The companion family is not of this abstract form (its $W_g$ is
+$B_QR^{-1}$), which is why the family statement is proved separately.
+\end{remark}
+
+\begin{statusline}
+Status of P3: \texttt{corrected} (A3).  Equality and the periodic formula stay \texttt{proved}; the
+``only if'' is \texttt{refuted\_as\_stated} in general and vacuous in the family.  Keep the word
+``periodic''---it is not removable.
+\end{statusline}
+
+% =====================================================================
+\section{P4 --- Proposition 7.1(iii) and the ledger string}\label{p4}
+% =====================================================================
+
+\paragraph{P4 OLD (delete).}
+\begin{verbatim}
+\item[(iii)] $E_t\to\lambda w\trans$ with $w=(1,-1)\trans/\sqrt2$, so
+            $W_\infty q-W_\star q=-\lambda(q_1-q_2)/\sqrt2$ for every query $q$.
+\end{verbatim}
+
+\paragraph{P4 NEW (statement; only the dimension is made explicit).}
+\begin{proposition}[Prediction consistency without operator recovery]
+\label{prop:r02-separation}
+Let $x_0=\tfrac3{10}$, $x_1=1$, $x_{t+1}=\tfrac65x_t-\tfrac15x_{t-1}$, so that
+$x_t=\tfrac{47}{40}-\tfrac78 5^{-t}$.  Put $p_t=(x_t,x_{t-1})$, $y_t=x_{t+1}$,
+$W_\star=(6/5,-1/5)\in\R^{1\times2}$, and $W_t=W_{t-1}+(y_t-W_{t-1}p_t)p_t\trans/\|p_t\|^2$ with
+$W_0=0$.  Let $E_t=W_\star-W_t\in\R^{1\times2}$ and $r_t=y_t-W_{t-1}p_t$.  Then:
+\begin{enumerate}
+\item[(i)] $r_t\to0$, with $|r_t|\le12\cdot5^{-t}$ for $t\ge2$;
+\item[(ii)] $\|E_t\|_2\downarrow\lambda=0.4871488244649379\ldots>0$, and
+            $\|E_t\|_2\ge364/(545\sqrt2)=0.4722694832\ldots$ for all $t\ge1$;
+\item[(iii)] $E_t\to\lambda w\trans$ with $w=(1,-1)\trans/\sqrt2$; the limit is a $1\times2$ row
+            vector, i.e.\ $E_t\to(\lambda/\sqrt2,-\lambda/\sqrt2)
+            =(0.3444662372\ldots,-0.3444662372\ldots)$, so
+            $W_\infty q-W_\star q=-\lambda(q_1-q_2)/\sqrt2$ for every query $q$.
+\end{enumerate}
+The constant $\lambda$ is the sharp limit and is not attained; $364/(545\sqrt2)$ is a valid but
+non-sharp bound.
+\end{proposition}
+
+\paragraph{P4 NEW (replace the ledger string of D6-57 in \texttt{claims.py}).}
+\begin{verbatim}
+statement=("On x_t = 47/40 - (7/8)5^{-t}: r_t -> 0 with |r_t| <= 12*5^{-t}; "
+           "||E_t||_2 decreases to lambda = 0.4871488244649379... > 0 and stays above "
+           "364/(545 sqrt2); E_t -> lambda w^T, a 1x2 ROW vector, with w = (1,-1)/sqrt2, "
+           "i.e. E_t -> (0.344466237226213, -0.344466237226213)."),
+\end{verbatim}
+\begin{statusline}
+Note: the body of D6-57 as stored in \texttt{claims.py} says \texttt{lambda w w\^{}T} (a $2\times2$
+matrix).  That string is \texttt{corrected}; the paper's Prop.~7.1(iii) was already a row vector.
+\end{statusline}
+
+\begin{remark}[The $\sqrt2$ in the lower bound]
+Since $w$ is a unit vector, $|E_tw|\le\|E_t\|_2$ and no further division by $\sqrt2$ is needed.
+The exact first-step values are $|E_1w|=364/(545\sqrt2)=0.4722694832\ldots$,
+$\|E_1\|_2=28\sqrt{109}/545=0.5363827197\ldots$ and $|A_1|=196/(545\sqrt2)$.  An earlier internal
+note wrote $B_1=364/545$ in the $w$-coordinate and then divided by $\sqrt2$; the two slips cancel
+in the final inequality but the intermediate values are wrong.
+\end{remark}
+
+% =====================================================================
+\section{P5 --- Proposition 6.3: a real family instead of ``some initial vector''}\label{p5}
+% =====================================================================
+
+\paragraph{P5 OLD (delete statement).}
+\begin{verbatim}
+\begin{proposition}[No fixed depth suffices]\label{prop:r02-no-fixed-depth}
+There is no depth $\ell$ independent of $T$ for which the $T$-layer exactness of
+Theorem~\ref{thm:r02-cor2} holds for all $T$.  Concretely, for the exponential kernel the entries
+of $L$ are strictly positive, so the $\ell$-th subdiagonal of $(I-L)^\ell$ is non-zero and
+$(I-L)^\ell\ne0$; hence for $T>\ell$ there are initial vectors whose $\ell$-layer output is not
+the fixed point.
+\end{proposition}
+\end{verbatim}
+
+\paragraph{P5 OLD (delete proof).}
+\begin{verbatim}
+\begin{proof}[Proof of Proposition~\ref{prop:r02-no-fixed-depth}]
+For the exponential kernel all entries of $L$ are strictly positive (they are exponentials of
+finite scores).  The entry of $(I-L)^\ell$ in position $(t,t-\ell)$ is $(-1)^\ell$ times a sum of
+products of $\ell$ strictly positive entries over monotone paths, hence non-zero.  Therefore
+$(I-L)^\ell\ne0$ for every $\ell\le T-1$, and choosing $v^0$ so that
+$(I-L)^\ell(v^0-v^\star)\ne0$ gives a non-zero error after $\ell$ layers.  For $T>\ell$ the same
+network therefore fails.  A concrete instance is recorded in the checks
+($d=1$, $\tau=0$, $Q=1$, $T=4$: the second layer leaves error $-3\sqrt{109}e^{-147/109}/109$,
+the third is exact).
+\end{proof}
+\end{verbatim}
+
+\paragraph{P5 NEW (statement).}
+\begin{proposition}[No depth independent of $T$ attains the fixed point]
+\label{prop:r02-no-fixed-depth}
+There is no depth $\ell$ independent of $T$ for which the $T$-layer exactness of
+Theorem~\ref{thm:r02-cor2} holds for all $T$.  This is witnessed inside the family of
+Theorem~\ref{thm:r02-cor2} itself: take $d=1$, $Q=I_d$, $|\tau|<1$ and
+\[
+  x_t\equiv a:=\frac{1}{\sqrt{2(1+\tau)}},\qquad p_t=(a,a)\trans,\qquad y_t=a ,
+\]
+so that $p_t\trans G_\tau p_t=2a^2(1+\tau)=1$ (the $G_\tau$-unit trajectory), together with the
+source-only unnormalised exponential head, for which $\ell_s\equiv1$ and therefore
+$L_{t,s}=e^{\,p_t\trans G_\tau p_s-\ell_s}=e^0=1$ for $s\le t$.  With $v^0=0$ the fixed point is
+$v^\star=a\,(0,1,1,\dots)\trans$, and for $1\le\ell\le T-1$
+\begin{equation}
+  \bigl[v^{(\ell)}-v^\star\bigr]_T=(-1)^{\ell+1}\,a\,\binom{T-2}{\ell}.
+  \label{eq:r02-nofix}
+\end{equation}
+In particular $T=\ell+2$ gives $\bigl[v^{(\ell)}-v^\star\bigr]_T=(-1)^{\ell+1}a$, of modulus $a$.
+\end{proposition}
+
+\paragraph{P5 NEW (proof).}
+\begin{proof}
+\emph{The matrix $L$.}  With $p_t=(a,a)\trans$, $p_t\trans G_\tau p_s=2a^2(1+\tau)=1$ for all
+$s,t$, and $\ell_s=1$; hence $L_{t,s}=1$ for $s\le t$, i.e.\ $L$ is the lower triangular matrix of
+ones.
+
+\emph{The fixed point.}  $Lv=(L-I)\hat y$ with $\hat y=a\mathbf 1$.  Subtracting row $t-1$ from row
+$t$ gives $v_t=\hat y_{t-1}$ for $t\ge2$ and $v_1=0$; hence $v^\star=a(0,1,1,\dots)\trans$.
+
+\emph{The error.}  One layer is $v'=v-\eta(Lv-(L-I)\hat y)$ with $\eta=1$, i.e.\
+$v'-v^\star=(I-L)(v-v^\star)$; iterating, $v^{(\ell)}-v^\star=(I-L)^\ell(v^0-v^\star)$ with $v^0=0$.
+Write $N$ for the strictly lower triangular matrix of ones, so $I-L=-N$ and
+$(I-L)^\ell=(-1)^\ell N^\ell$ with $(N^\ell)_{ij}=\binom{i-j-1}{\ell-1}$ for $i-j\ge\ell$.
+Therefore
+\[
+  \bigl[v^{(\ell)}-v^\star\bigr]_T
+  =-(-1)^\ell a\sum_{j=2}^{T-\ell}\binom{T-j-1}{\ell-1}
+  =-(-1)^\ell a\binom{T-2}{\ell},
+\]
+using the hockey-stick identity, which is \eqref{eq:r02-nofix}.  At $\ell=T$ the matrix $(I-L)^T$
+vanishes, so $v^{(T)}=v^\star$, consistent with Theorem~\ref{thm:r02-cor2}.
+\end{proof}
+
+\begin{remark}[Scope]
+Proposition~\ref{prop:r02-no-fixed-depth} refutes \emph{exact attainment of the fixed point} at any
+depth independent of $T$, and it does so with a genuine orbit and $v^0=0$, not with an arbitrary
+initial vector.  It does \emph{not} assert that no fixed-depth network produces consistent
+predictions: in this family the target itself is $v^\star_T=\hat y_T=a$ (so $r_T=0$), and at depth
+$T$ the prediction is exact.  Any stronger statement about prediction consistency needs a separate
+argument with a different quantifier over the model class.
+\end{remark}
+
+\begin{statusline}
+Status of P5: \texttt{corrected} (A5).  The conclusion was true, the proof was not: it quantified
+over arbitrary $v^0$ while Corollary 2 fixes $v^0=0$.  The replacement is a real-family
+counterexample with exact rational verification ($T\le8$).
+\end{statusline}
+
+% =====================================================================
+\section{P6 --- [UPSTREAM] R02-D eq.~(0.1) has a missing transpose}\label{p6}
+% =====================================================================
+
+\noindent
+\textbf{No edit to \texttt{paper\_candidates.tex} is needed.}  The candidate's Appendix A.3, Step~3,
+already writes ``note the transposition, which reverses the order'', and the bound only uses
+$\|B_k\|_2=\|B_k\trans\|_2$.  The defective line is in the Round-02 deliverable:
+
+\paragraph{P6 OLD (upstream \texttt{results/D\_PE\_clarification/proof.md}, eq.~(0.1)).}
+\emph{The upstream file is written in Chinese; the two lines below are an ASCII transcription of the
+sentence that must change, with the display kept verbatim.}
+\begin{verbatim}
+  [prose: with E_t = E_{t-1}P_t, hence E_t = E_0 P_1 P_2 ... P_t,]
+  $$E_{t+L-1}=E_{t-1}\,\Phi(t,L). \tag{0.1}$$
+\end{verbatim}
+
+\paragraph{P6 NEW.}
+\begin{verbatim}
+  [prose: with E_t = E_{t-1}P_t, hence E_t = E_0 P_1 P_2 ... P_t,]
+  $$E_{t+L-1}=E_{t-1}\,\Phi(t,L)^{\top}
+    \quad(\text{equivalently } \Phi(t,L)=P_tP_{t+1}\cdots P_{t+L-1}). \tag{0.1}$$
+\end{verbatim}
+
+\begin{statusline}
+Status of P6: \texttt{corrected} (B2, B2-04b).  $P_s$ do not commute, so the literal identity is off
+by $O(1)$ as a matrix; the spectral-norm bound $q^{\lfloor t/L\rfloor}$ is unaffected.  Cite the
+transposed form wherever (0.1) is reproduced.
+\end{statusline}
+
+% =====================================================================
+\section{P7 --- [UPSTREAM] R01-B $\sqrt2$ normalisation}\label{p7}
+% =====================================================================
+
+\noindent
+\textbf{No edit to \texttt{paper\_candidates.tex} is needed}: its Prop.~7.1(ii) already prints
+$364/(545\sqrt2)$, which is correct.  The conflicts are internal to R01 and must be unified before
+any sentence is copied.
+
+\begin{center}\small
+\begin{tabular}{@{}p{0.27\textwidth}p{0.33\textwidth}p{0.13\textwidth}p{0.20\textwidth}@{}}
+\toprule
+Location & As printed & Value & Verdict \\
+\midrule
+R01 \texttt{statement.md:165} & $B_t:=E_tw$, $w$ unit & $0.47227$ & correct definition \\
+R01 \texttt{statement.md:203} & $B_t\ge B_1=364/545$ in $w$-coordinate & $0.66789$ & $\sqrt2$ off \\
+R01 \texttt{statement.md:205} & $\|E_t\|\ge B_t/\sqrt2\ge364/(545\sqrt2)$ & chain & \textbf{false} ($0.33394<0.47227$) \\
+R01 \texttt{proof.md:123,156,212} & $B_1=364/(545\sqrt2)$ & $0.47227$ & rename to $B_1^{(u)}$ \\
+R01 \texttt{proof.md:229} & $B_1/\sqrt2=364/(545\sqrt2)$ & $0.182$ vs $0.472$ & factor 2 off \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\noindent
+Unified form to use everywhere:
+\[
+  B_t^{(w)}:=E_t\!\cdot\!(1,-1)=E_{t,1}-E_{t,2},\qquad B_1^{(w)}=364/545,
+\]
+\[
+  \|E_t\|_2\ge B_t^{(w)}/\sqrt2\ge 364/(545\sqrt2)=0.4722694832\ldots
+\]
+or, equivalently, $B_t^{(u)}:=E_tw=B_t^{(w)}/\sqrt2$ and
+$\|E_t\|_2\ge B_t^{(u)}\ge364/(545\sqrt2)$ with \emph{no} further division.
+
+\begin{statusline}
+Status of P7: \texttt{corrected} (A4, B1-18/18b/18c).  The final inequality is right; the
+intermediate scalar and the ``divide by $\sqrt2$'' step are not.  Two lines are rejected outright
+(B1-18b, B1-18c).
+\end{statusline}
+
+% =====================================================================
+\section{P8 --- Precision fixes in Appendix A.6}\label{p8}
+% =====================================================================
+
+\paragraph{P8 OLD (delete).}
+\begin{verbatim}
+$\|E_t\|_F^2=\|W_\star\|^2-\sum_{s\le t}r_s^2/\|p_s\|^2$; the right-hand side decreases to
+$\lambda^2$, and $r_t\to0$.  Since $p_t/\|p_t\|\to v$, the component of $E_t$ along $v$ vanishes and
+the component along $w$ is frozen, which is the content of (iii), and
+\end{verbatim}
+
+\paragraph{P8 NEW.}
+\begin{verbatim}
+$\|E_t\|_2^2=\|W_\star\|_2^2-\sum_{s\le t}r_s^2/\|p_s\|^2$; the right-hand side decreases to
+$\lambda^2$, and $r_t\to0$.  Since $p_t/\|p_t\|\to v$, the component of $E_t$ along $v$ vanishes and
+the component along $w$, $B_t=E_tw$, increases monotonically to $\lambda$, which is the content of
+(iii), and
+\end{verbatim}
+
+\paragraph{P8b OLD (delete).}
+\begin{verbatim}
+The bound $364/(545\sqrt2)=|E_1w|$ is the first-step value
+of that frozen component.
+\end{verbatim}
+
+\paragraph{P8b NEW.}
+\begin{verbatim}
+The bound $364/(545\sqrt2)=|E_1w|=B_1$ is the first-step value
+of that monotone component.
+\end{verbatim}
+
+\begin{statusline}
+Status of P8: precision fix (B1 accepted $B_t\uparrow\lambda$, not ``frozen'').  For a $1\times2$
+matrix $\|\cdot\|_F=\|\cdot\|_2$, so the change is cosmetic there, but the theorem is stated in the
+spectral norm and the appendix should match.
+\end{statusline}
+
+% =====================================================================
+\section{P9 --- [HOLD] PE-5 $\Rightarrow$ PE-3}\label{p9}
+% =====================================================================
+
+\begin{center}
+\fbox{\parbox{0.92\linewidth}{\small
+\textbf{Do not paste before a math collaborator signs off.}  This is Task B's new proof
+(\texttt{independent\_proofs.md} \S2.5), not a result of the earlier deliverables.  Until sign-off,
+the paper must keep the one-directional statement ``PE-3 $\Rightarrow$ PE-5 with $\gamma=1-q$''
+and must not write ``equivalent''.}}
+\end{center}
+
+\paragraph{P9 NEW (optional appendix proposition, after \texttt{prop:r02-pe-cond}).}
+\begin{proposition}[PE-5 implies PE-3]\label{prop:r02-pe5-pe3}
+Let $u_t\in\R^m$ be unit vectors and $G_{t,L}=\sum_{s=t}^{t+L-1}u_su_s\trans$.  If for some
+$L\ge1$ and $\gamma\in(0,1]$ one has $\|P_{t+L-1}\cdots P_t\|_2\le1-\gamma$ for all $t$, then
+$G_{t,L}\succeq\mu I$ for all $t$ with
+\[
+  \mu=\frac{\gamma^2}{(2^L-1)^2}.
+\]
+Together with Theorem~\ref{thm:r02-pe-suffices}, PE-3 and PE-5 are therefore equivalent as
+conditions of the form ``$\exists L\,\exists c>0\,\forall t$''.  The constant $\mu$ is exponentially
+small in $L$; ``equivalent up to constants'' is \emph{not} claimed.
+\end{proposition}
+\begin{proof}
+Fix $t$ and a unit $v$, and put $z_1=v$, $z_{s+1}=P_{t+s-1}z_s$, $\varepsilon=v\trans G_{t,L}v
+=\sum_{j=0}^{L-1}(v\cdot u_{t+j})^2$.  Every term obeys $|v\cdot u_{t+j}|\le\sqrt\varepsilon$, and
+$e_s:=\|z_s-v\|$ satisfies $e_1=0$ and
+\[
+  e_{s+1}\le e_s+|z_s\cdot u_{t+s-1}|\le 2e_s+\sqrt\varepsilon ,
+\]
+hence $e_s\le(2^{s-1}-1)\sqrt\varepsilon$.  Therefore $\|\Phi v\|_2\ge1-e_{L+1}
+\ge1-(2^L-1)\sqrt\varepsilon$ with $\Phi=P_{t+L-1}\cdots P_t$, while $\|\Phi v\|_2\le\|\Phi\|_2
+\le1-\gamma$.  Hence $(2^L-1)\sqrt\varepsilon\ge\gamma$, i.e.\ $\varepsilon\ge\gamma^2/(2^L-1)^2$;
+since $v$ was an arbitrary unit vector, $G_{t,L}\succeq\mu I$.
+\end{proof}
+
+\begin{statusline}
+Status of P9: \texttt{proved} (Task B, new).  Upgrades D6-28 / Q-3 from \texttt{unverified}.
+Gate: math-collaborator sign-off; if the paper's PE-5 definition differs from Definition~4.5, the
+proof must be restated against the printed definition.
+\end{statusline}
+
+% =====================================================================
+\section{P10 --- What leaves the eight-page body}\label{p10}
+% =====================================================================
+
+\noindent
+No text is deleted for mathematical reasons here; these are routing moves so that the body carries
+exactly three claims plus one boundary.  Every moved item keeps a one-line pointer.
+
+\begin{center}\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Item (R02 id) & From & To \\
+\midrule
+D6-12 collinearity correction & main & appendix \\
+D6-14 $\tau=0$ parity decoupling & main & footnote in \S4 \\
+D6-20 PE-2 $\not\Rightarrow$ PE-4 & main & appendix \\
+D6-23 corrected (f) & main & appendix (one-line pointer in \S5) \\
+D6-29 PE-3 not necessary & main & appendix \\
+D6-30 per-window full rank & main & appendix \\
+D6-52 budget gives no rate & main & appendix \\
+\S1 ``How to read this pack'' & body & deleted (editorial metadata) \\
+\S8 ``Statements that must not appear'' (12 rows) & body & appendix B \\
+All \verb|\meta| blocks & body & deleted before insertion \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\noindent
+Do \emph{not} move: D6-04, D6-11, D6-16, D6-17, D6-18, D6-24, D6-25, D6-37, D6-40, D6-42, D6-48,
+D6-49, D6-57, D6-58 (the 14 body rows); each one carries a claim or its guard.
+
+\end{document}

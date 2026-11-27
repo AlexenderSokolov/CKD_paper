@@ -1,0 +1,740 @@
+{
+  "task": "Round 03 / Task A - proof repairs A1-A5",
+  "date": "2026-11-25",
+  "inputs": {
+    "candidate_paper": "sources/CKD_R02_RESULTS.zip::results/E_paper_integration/paper_candidates.tex",
+    "claims": "sources/CKD_R02_RESULTS.zip::results/E_paper_integration/claims.py",
+    "r01_proof": "sources/CKD_R01_RESULTS_v2.zip::results/B_operator_gap/proof.md",
+    "audit": "context/INDEPENDENT_AUDIT.md (F3-01..F3-05)",
+    "spec": "tasks/ROUND_03_FULL_SPEC.md section 1"
+  },
+  "verdict_summary": [
+    {
+      "id": "A1",
+      "object": "Theorem 4.1(f) thm:r02-pe-separations / D6-23",
+      "status": "corrected",
+      "one_line": "Fixed-prefix rearrangement preserves S_T and PE-1 is permutation invariant, but PE-2 is NOT invariant under infinite permutations (alternating vs powers-of-two). A genuine infinite-sequence recovery separation is constructed and proved; the original finite-2N argument is not used as a substitute."
+    },
+    {
+      "id": "A2",
+      "object": "Theorem 4.2 thm:r02-pe-suffices, final sentence",
+      "status": "refuted",
+      "one_line": "q(mu) <= (1-1/(4 m cond(G) L))^(1/2) fails whenever mu < L/(m cond); m=L=2,G=I,mu=1e-6 gives 0.99999996875 > 0.9682458366. Main bound q(mu)=sqrt(1-mu/(4L^2)) and eq.(10) retained and re-proved."
+    },
+    {
+      "id": "A3",
+      "object": "Proposition 5.4 prop:r02-gap, final sentence + Appendix A.4",
+      "status": "corrected",
+      "one_line": "The injectivity step is wrong (B_Q: R^{2d}->R^d, rank d). The general 'Delta=0 iff degree-one subset V' is false (explicit rank-1, 2-dim example). Correct criterion: ran(W_g*) subset V. In the companion family with a periodic orbit both sides are always false (V cap H_1 = {0}), so the printed iff is vacuous; in fact Delta > 0 always."
+    },
+    {
+      "id": "A4",
+      "object": "D6-57 claims.py:735 and Proposition 7.1(iii)",
+      "status": "corrected",
+      "one_line": "E_t is in R^{1x2}; the limit is the row vector lambda w^T = (0.3444662372,-0.3444662372), not the 2x2 lambda w w^T. The sqrt2 slip in R01 statement.md:203/205 is located and resolved. 9/7 and 0.4871... remain two distinct objects."
+    },
+    {
+      "id": "A5",
+      "object": "Proposition 6.3 prop:r02-no-fixed-depth, Appendix A.5",
+      "status": "corrected",
+      "one_line": "The original proof quantifies over arbitrary v^0 while Theorem 4.2 fixes v^0=0. A genuine family (d=1,Q=I,|tau|<1,x_t=a,p_t=(a,a),L=tril(ones)) gives error (-1)^{l+1} a C(T-2,l) at position T, hence +/-a at T=l+2. This refutes exact attainment only."
+    }
+  ],
+  "items": {
+    "A1": {
+      "status": "corrected",
+      "original_text": "PE-1 and PE-2 are invariant under permutations of (u_t); PE-3 and PE-4 are not. Consequently a permutation-invariant condition that holds for both orderings of one multiset cannot by itself imply recovery: the two orderings have the same S_T but different error products.",
+      "location": "paper_candidates.tex:391-394 (thm:r02-pe-separations(f)); proof :1058-1065; claims.py:307-316 (D6-23)",
+      "sub_status": {
+        "fixed_T_rearrangement": "proved (Lemma A1-1)",
+        "PE_1_invariance": "proved (Prop A1-2) but for a dimension reason, NOT because S_T is an unordered sum",
+        "PE_2_invariance": "refuted (Prop A1-3)",
+        "PE_2_finite_support_invariance": "proved (Prop A1-4)",
+        "PE_3_PE_4_non_invariance": "proved (Prop A1-7)",
+        "recovery_separation_infinite": "proved (Theorem A1-5 and A1-6)"
+      },
+      "failure_reason": "The proof transfers invariance of the finite-prefix sum S_T to the asymptotic object liminf_T lambda_min(S_T/T). A permutation changes which finite set is the prefix; PE-2 is a tail/Cesaro statement and does not inherit symmetry of a single S_T. The illustrative 'two orderings of 2N angles' is a finite-horizon sum-comparison and cannot establish a difference of recovery limits.",
+      "corrected_statement": "Keep A1-1 (fixed T), A1-2 (PE-1 invariant), A1-4 (PE-2 invariant under finite-support permutations), A1-7 (PE-3/PE-4 not invariant). Replace the inference by Theorem A1-5/A1-6: two orderings of one countable multiset with different recovery limits, proved with the exact 2-D cosine product, not with finite-T products.",
+      "evidence": {
+        "proof": [
+          "proof.md section A1: Lemma A1-1, Prop A1-2, Prop A1-3, Prop A1-4, Theorem A1-5, Theorem A1-6, Prop A1-7"
+        ],
+        "machine": [
+          "counterexamples.py::a1_fixed_prefix",
+          "counterexamples.py::a1_pe2_alternating_vs_powers",
+          "counterexamples.py::a1_recovery_separation",
+          "counterexamples.py::a1_block_variant"
+        ],
+        "artifact": "counterexamples.log, counterexamples_out.json"
+      },
+      "key_values": {
+        "alternating_limit_lambda_min": 0.5,
+        "powers_of_two_limit_lambda_min": 0.0,
+        "recovery_example_ordering_A_lim_norm_E": 0.7855170191868863,
+        "recovery_example_ordering_B_norm_E_at_t2": 0.0,
+        "same_multiset": "{angle 0} U {angle pi/2} U {k^-1/2 : k>=1}",
+        "block_variant_monotone_sum_delta2": 0.11637424896772279,
+        "block_variant_block_sum_delta2_at_1e6": 0.5744544549345277
+      },
+      "numeric_only": [
+        "the recovery-example constant 0.7855... is the 4000-step truncation of an infinite product whose positivity is proved analytically by sum Delta^2 < infinity"
+      ],
+      "residual": [
+        "PE-4 is defined in the paper only for m=2; our non-invariance example is in m=2, consistent."
+      ]
+    },
+    "A2": {
+      "status": "refuted",
+      "original_text": "Writing cond(G)=lambda_max(G_{t,L})/lambda_min(G_{t,L}) for the window condition number gives q <= (1 - 1/(4 m cond(G) L))^(1/2).",
+      "location": "paper_candidates.tex:413-415 (thm:r02-pe-suffices); proof :1095-1096",
+      "sub_status": {
+        "main_bound_eq_10": "proved (Theorem A2-1)",
+        "final_sentence": "refuted (Prop A2-2)",
+        "corrected_condition_number_version": "conditional on sup_t cond < infinity; proved as Theorem A2-3",
+        "reverse_direction_fact": "proved (Prop A2-4)"
+      },
+      "failure_reason": "PE-3 supplies a valid lower bound mu <= lambda_min(G). The step lambda_max >= tr G/m = L/m yields a lower bound on the TRUE lambda_min = lambda_max/cond, namely lambda_min >= L/(m cond). Since q is decreasing in mu and mu <= lambda_min, one cannot conclude mu >= L/(m cond); the implication runs the other way. Equivalently q(mu) > (1-1/(4 m cond L))^(1/2) exactly when mu < L/(m cond).",
+      "counterexample": {
+        "m": 2,
+        "L": 2,
+        "G": "I",
+        "mu": 1e-06,
+        "cond": 1,
+        "q_mu": 0.99999996875,
+        "claimed_upper": 0.9682458366,
+        "q_mu_squared": "15999999/16000000",
+        "claimed_squared": "15/16"
+      },
+      "corrected_statement": "Theorem A2-3: let mu_t = lambda_min(G_{t,L}), mu_* = inf_t mu_t (so mu_* >= mu) and assume kappa = sup_t cond(G_{t,L}) < infinity. Then mu_* >= L/(m kappa) and ||E_t||_2 <= (1 - 1/(4 m kappa L))^{floor(t/L)/2} ||E_0||_2. The left-hand quantity is the actual mu_*, not the assumed mu; the L in the numerator comes from tr G = L.",
+      "evidence": {
+        "proof": [
+          "proof.md section A2: Theorem A2-1, Prop A2-2, Theorem A2-3, Prop A2-4"
+        ],
+        "machine": [
+          "counterexamples.py::a2_condition_number"
+        ],
+        "artifact": "counterexamples_out.json::A2"
+      },
+      "exact_criterion": "q(mu) > (1-1/(4 m cond L))^(1/2) <=> mu < L/(m cond)",
+      "numeric_only": [],
+      "residual": [
+        "If the authors want a bound purely in the assumed mu, no condition-number improvement is available; only cond <= L/mu (Prop A2-4)."
+      ]
+    },
+    "A3": {
+      "status": "corrected",
+      "original_text": "In the companion family the right-hand side vanishes if and only if the degree-one sector is contained in V.",
+      "location": "paper_candidates.tex:604-605 (prop:r02-gap); proof :1207-1209",
+      "sub_status": {
+        "Delta_equals_limit_and_periodic_formula": "proved (Lemma A3-1)",
+        "injectivity_step": "refuted (W_g on degree-one is 2d->d of rank d)",
+        "general_iff": "refuted by explicit counterexample (Prop A3-2)",
+        "correct_criterion": "proved: Delta=0 <=> ran(W_g*) subset V <=> V^perp subset ker W_g",
+        "companion_family_periodic": "proved (Theorem A3-3 + Corollary A3-4): V cap H_1 = {0}, hence both 'degree-one subset V' and 'Delta=0' are false, and Delta > 0"
+      },
+      "failure_reason": "B_Q: R^{2d}->R^d has rank d, so W_g restricted to the degree-one sector has a d-dimensional kernel and is not injective. Delta = ||W_g(I-P_V)||^2 vanishes iff W_g kills V^perp, i.e. iff ran(W_g*) subset V; this does not require the whole 2d-dimensional degree-one sector to lie in V.",
+      "counterexample": {
+        "H": "R^2",
+        "d": 1,
+        "W_g": "(1,0), rank 1",
+        "V": "span(e1)",
+        "Delta": 0.0,
+        "degree_one_subset_V": false,
+        "ran_Wg_star_subset_V": true
+      },
+      "corrected_statement": "Replace the final sentence by: Delta = 0 if and only if ran(W_g*) subset V. In the companion family with a periodic orbit, V cap H_1 = {0}, so Delta = ||W_g||^2 - ||W_g P_V||^2 > 0 and no periodic orbit recovers the operator; the sufficient condition H_1 subset V is never met there.",
+      "evidence": {
+        "proof": [
+          "proof.md section A3: Lemma A3-1, Prop A3-2, Theorem A3-3, Corollary A3-4"
+        ],
+        "machine": [
+          "counterexamples.py::a3_abstract",
+          "counterexamples.py::a3_family"
+        ],
+        "artifact": "counterexamples_out.json::A3_abstract, ::A3_family"
+      },
+      "key_values": {
+        "delta_period3_tau_half": 1.1864441202668425,
+        "delta_period4_tau_zero": 0.0670939248056357,
+        "delta_period10": 0.030850988220115783,
+        "total_Wg_squared": "d/(1-tau^2)"
+      },
+      "numeric_only": [
+        "Delta for the family is evaluated from the exact kernel Gram matrix e^{p^T G q} in float; the positivity claim Delta > 0 is proved analytically (Theorem A3-3 + Corollary A3-4), the numbers only illustrate."
+      ],
+      "residual": [
+        "Non-periodic companion orbits are not covered by Theorem A3-3; for a dense orbit V may be all of H and Delta = 0 is possible. The proposition only claims the periodic case, so this is outside its scope but should be stated."
+      ]
+    },
+    "A4": {
+      "status": "corrected",
+      "original_text": "claims.py D6-57: E_t -> lambda w w^T with w = (1,-1)/sqrt2. paper: E_t -> lambda w^trans.",
+      "location": "claims.py:735-746 (D6-57); paper_candidates.tex:770-773 (prop:r02-separation(iii)); R01 statement.md:203-205 and proof.md:123/156/212/229",
+      "sub_status": {
+        "dimension": "E_t in R^{1x2}; limit is the row vector lambda w^T",
+        "limit_value": "proved: (0.3444662372..., -0.3444662372...)",
+        "sqrt2_in_lower_bound": "resolved: |E_1 w| = 364/(545 sqrt2); no extra division by sqrt2",
+        "two_objects": "proved: 9/7 and 0.4871... are not related"
+      },
+      "failure_reason": "D6-57 writes the limit as the 2x2 outer product lambda w w^T. Since the output is scalar, W_* = (6/5,-1/5) is a row vector and E_t is 1x2; the limit is lambda w^T, a row vector. Separately, R01 statement.md:203 states B_1 = 364/545 in the w-coordinate then divides by sqrt2 at :205, whereas the true |E_1.w| is already 364/(545 sqrt2) and ||E_t||_2 >= |E_t.w| needs no division.",
+      "corrected_statement": "D6-57 should read: ||E_t||_2 decreases to lambda = 0.4871488244649379... and E_t -> lambda w^T with w = (1,-1)/sqrt2, i.e. the row vector (lambda/sqrt2, -lambda/sqrt2) = (0.3444662372..., -0.3444662372...); and ||E_t||_2 >= 364/(545 sqrt2). Proposition 7.1(iii) is already correct.",
+      "evidence": {
+        "proof": [
+          "proof.md section A4: Prop A4-1, Prop A4-2, Prop A4-3"
+        ],
+        "machine": [
+          "counterexamples.py::a4_row_vector"
+        ],
+        "artifact": "counterexamples_out.json::A4"
+      },
+      "key_values": {
+        "lambda_60_digits": "0.487148824464937867947365430251",
+        "row_vector_limit": [
+          0.344466237226213,
+          -0.344466237226213
+        ],
+        "norm_E1": 0.536382719723845,
+        "B1": 0.472269483214501,
+        "A1": -0.254298952500116
+      },
+      "numeric_only": [
+        "lambda is computed at 60 digits; existence and positivity are proved by the monotone-bounded argument (Prop A4-1)."
+      ],
+      "residual": [
+        "claims.py is a Python ledger, not LaTeX; the patch is given as a string replacement plus the LaTeX text for the paper."
+      ]
+    },
+    "A5": {
+      "status": "corrected",
+      "original_text": "There is no depth ell independent of T for which the T-layer exactness of Theorem 4.2 holds for all T. ... hence for T > ell there are initial vectors whose ell-layer output is not the fixed point.",
+      "location": "paper_candidates.tex:713-719 (prop:r02-no-fixed-depth); proof :1272-1281",
+      "sub_status": {
+        "conclusion": "proved (Corollary A5-3)",
+        "original_proof": "invalid: quantifier gap (arbitrary v^0 vs v^0 = 0)",
+        "real_family_counterexample": "proved (Theorem A5-2)",
+        "scope": "refutes exact attainment of the fixed point only"
+      },
+      "failure_reason": "Theorem 4.2 constructs the network with v_s^0 = 0 and a target from a restricted AR(2) orbit. The Proposition's proof chooses an arbitrary initial vector making (I-L)^ell (v^0 - v^*) != 0. Existence of such a vector says nothing about the v^0 = 0 instance of the theorem.",
+      "corrected_statement": "Theorem A5-2: d=1, Q=I, |tau|<1, x_t = a = 1/sqrt(2(1+tau)), p_t=(a,a), y_t=a, L = lower triangular with all entries 1, v^0=0. Then v* = a(0,1,...,1) and the error at position T after ell layers is (-1)^{ell+1} a C(T-2,ell). Hence T = ell+2 gives +/-a, so no depth independent of T attains the fixed point. This says nothing about prediction consistency at a fixed depth beyond the paper's own construction.",
+      "evidence": {
+        "proof": [
+          "proof.md section A5: Lemma A5-1, Theorem A5-2, Corollary A5-3, Remark A5-4"
+        ],
+        "machine": [
+          "counterexamples.py::a5_fixed_depth"
+        ],
+        "artifact": "counterexamples_out.json::A5"
+      },
+      "key_values": {
+        "formula": "error_T^(ell) = (-1)^(ell+1) a binom(T-2, ell)",
+        "T_eq_ell_plus_2": "|error| = a for ell=1..8",
+        "exact_arithmetic": "Fraction, no floating point"
+      },
+      "numeric_only": [],
+      "residual": [
+        "The stronger claim 'any fixed-depth prediction is inconsistent' is NOT established; it would need a separate proposition with a different quantifier over the model class."
+      ]
+    }
+  },
+  "checks": {
+    "A1_fixed_prefix": {
+      "random_exact_checks_all_equal": true,
+      "n_random_checks": 6,
+      "worked_example_S_T": "[[Fraction(2, 1), Fraction(0, 1)], [Fraction(0, 1), Fraction(2, 1)]]",
+      "worked_example_S_T_permuted": "[[Fraction(2, 1), Fraction(0, 1)], [Fraction(0, 1), Fraction(2, 1)]]",
+      "worked_example_equal": true
+    },
+    "A1_PE2": {
+      "rows": [
+        {
+          "N": 16,
+          "alternating_lambda_min_SN_over_N": 0.5,
+          "powers_of_two_lambda_min_SN_over_N": 0.3125,
+          "alternating_e2_count": 8,
+          "powers_of_two_e2_count": 5
+        },
+        {
+          "N": 1024,
+          "alternating_lambda_min_SN_over_N": 0.5,
+          "powers_of_two_lambda_min_SN_over_N": 0.0107421875,
+          "alternating_e2_count": 512,
+          "powers_of_two_e2_count": 11
+        },
+        {
+          "N": 100000,
+          "alternating_lambda_min_SN_over_N": 0.5,
+          "powers_of_two_lambda_min_SN_over_N": 0.00017,
+          "alternating_e2_count": 50000,
+          "powers_of_two_e2_count": 17
+        }
+      ],
+      "same_infinite_multiset": "each schedule contains countably many e1 and countably many e2",
+      "limit_alternating": 0.5,
+      "limit_powers_of_two": 0.0
+    },
+    "A1_recovery_separation": {
+      "multiset": "{angle 0} U {angle pi/2} U {k^-1/2 : k>=1}",
+      "ordering_A_prefix_angles": "pi/2, 1, 1/sqrt2, ..., (0 inserted at position m+2), ...",
+      "ordering_B_prefix_angles": "0, pi/2, 1, 1/sqrt2, ...",
+      "A_norm_E_t": {
+        "t0": 1.0,
+        "t1": 1.0,
+        "t2": 0.8414709848078964,
+        "t_last": 0.7855170191868863
+      },
+      "B_norm_E_t": {
+        "t0": 1.0,
+        "t1": 1.0,
+        "t2": 6.123233995736766e-17,
+        "t_last": 4.858084143785102e-17
+      },
+      "A_sum_delta_squared": 0.4620834316381862,
+      "B_sum_delta_squared": 2.909583788106326,
+      "A_total_variation_angles": 1.7539903997418582,
+      "B_first_increment": 1.5707963267948966,
+      "verdict": "ordering A: ||E_t|| stays >= 0.78 (no recovery); ordering B: ||E_2|| = 0 exactly (recovery)"
+    },
+    "A1_block_variant": {
+      "rows": [
+        {
+          "N": 1000,
+          "monotone_sum_delta2": 0.11637412396785951,
+          "block_sum_delta2": 0.3108711509674348
+        },
+        {
+          "N": 10000,
+          "monotone_sum_delta2": 0.1163742477178478,
+          "block_sum_delta2": 0.3986422794273134
+        },
+        {
+          "N": 100000,
+          "monotone_sum_delta2": 0.11637424895534779,
+          "block_sum_delta2": 0.47948232570676197
+        },
+        {
+          "N": 1000000,
+          "monotone_sum_delta2": 0.11637424896772279,
+          "block_sum_delta2": 0.5744544549345277
+        }
+      ],
+      "note": "monotone saturates at 0.11637; block order keeps growing (~ +0.1 per decade)"
+    },
+    "A2": {
+      "m": 2,
+      "L": 2,
+      "mu": "1/1000000",
+      "cond_G": "1",
+      "G_is_identity_satisfies_PE3": true,
+      "q_mu_squared": "15999999/16000000",
+      "q_mu": 0.9999999687499995,
+      "claimed_upper_squared": "15/16",
+      "claimed_upper": 0.9682458365518543,
+      "q_mu_squared_minus_claimed_squared": "999999/16000000",
+      "q_exceeds_claim": true,
+      "criterion_rows": [
+        {
+          "m": 2,
+          "L": 2,
+          "mu": "1/1000000",
+          "q2_minus_rhs2": "999999/16000000",
+          "violated": true,
+          "threshold_L_over_m": "1"
+        },
+        {
+          "m": 3,
+          "L": 4,
+          "mu": "1/100",
+          "q2_minus_rhs2": "397/19200",
+          "violated": true,
+          "threshold_L_over_m": "4/3"
+        },
+        {
+          "m": 2,
+          "L": 3,
+          "mu": "1/1000",
+          "q2_minus_rhs2": "1499/36000",
+          "violated": true,
+          "threshold_L_over_m": "3/2"
+        },
+        {
+          "m": 2,
+          "L": 2,
+          "mu": "1/2",
+          "q2_minus_rhs2": "1/32",
+          "violated": true,
+          "threshold_L_over_m": "1"
+        }
+      ],
+      "exact_criterion": "q(mu) > (1-1/(4 m cond L))^(1/2)  <=>  mu < L/(m cond)"
+    },
+    "A3_abstract": {
+      "rank_W_g": 1,
+      "degree_one_dim": 2,
+      "Delta": 0.0,
+      "degree_one_contained_in_V": false,
+      "ran_Wg_star_contained_in_V": true,
+      "conclusion": "Delta=0 yet degree-one sector is NOT contained in V -> the printed 'only if' is false in general"
+    },
+    "A3_family": {
+      "rows": [
+        {
+          "case": "d=1,tau=1/2,Q=-1",
+          "period": 3,
+          "Delta": 1.1864441202668425,
+          "total_Wg_squared": 1.3333333333333333,
+          "recovered_part": 0.14688921306649083,
+          "rank_of_higher_degree_block": 3,
+          "n_features": 3,
+          "V_intersect_H1_trivial": true,
+          "degree_one_projection_dim": 2,
+          "H1_in_V": false
+        },
+        {
+          "case": "d=1,tau=0,Q=-1",
+          "period": 4,
+          "Delta": 0.0670939248056357,
+          "total_Wg_squared": 1.0,
+          "recovered_part": 0.9329060751943643,
+          "rank_of_higher_degree_block": 4,
+          "n_features": 4,
+          "V_intersect_H1_trivial": true,
+          "degree_one_projection_dim": 2,
+          "H1_in_V": false
+        },
+        {
+          "case": "d=1,tau=cos(2pi/10),Q=-1",
+          "period": 10,
+          "Delta": 0.030850988220115783,
+          "total_Wg_squared": 1.105572809000084,
+          "recovered_part": 1.0747218207799683,
+          "rank_of_higher_degree_block": 10,
+          "n_features": 10,
+          "V_intersect_H1_trivial": true,
+          "degree_one_projection_dim": 2,
+          "H1_in_V": false
+        }
+      ],
+      "conclusion": "for every periodic companion orbit tested Delta>0, and the degree>=2 block of the feature matrix has full column rank, which proves V cap H_1 = {0} (see proof.md); hence 'degree-one subset V' and 'Delta=0' are BOTH false, so the printed iff is vacuous and the correct criterion is ran(W_g*) in V"
+    },
+    "A4": {
+      "lambda_60_digits": "0.487148824464937867947365430251",
+      "abs_diff_to_quoted": "6.79e-17",
+      "quoted_matches_to_16_digits": true,
+      "row_vector_limit": [
+        "0.344466237226213",
+        "-0.344466237226213"
+      ],
+      "E_t_shape": "1x2",
+      "lambda_w_wT_shape": "2x2 (WRONG, this is D6-57)",
+      "norm_E1": "0.536382719723845",
+      "B1_abs_equals_364_over_545sqrt2": "0.472269483214501",
+      "B1_minus_364_over_545sqrt2": "-3.89e-62",
+      "A1_first_step": "-0.254298952500116",
+      "note_sqrt2": "R01 statement.md:203 calls 364/545 the w-coordinate value and divides by sqrt2 at :205; in fact |E_1.w| = 364/(545 sqrt2) and ||E_t|| >= |E_t.w| directly, so both lines are off by sqrt2 in opposite directions and their product is right"
+    },
+    "A5": {
+      "L": "unit lower triangular, all entries 1",
+      "v_star_over_a": "(0,1,1,...,1)",
+      "formula": "error at position T after ell layers = (-1)^(l+1) a * binom(T-2,l)",
+      "all_T_between_2_and_8_match": true,
+      "table_2_to_8": [
+        {
+          "T": 2,
+          "rows": [
+            {
+              "ell": 1,
+              "error_T_over_a": "0",
+              "predicted": 0,
+              "match": true
+            }
+          ]
+        },
+        {
+          "T": 3,
+          "rows": [
+            {
+              "ell": 1,
+              "error_T_over_a": "1",
+              "predicted": 1,
+              "match": true
+            },
+            {
+              "ell": 2,
+              "error_T_over_a": "0",
+              "predicted": 0,
+              "match": true
+            }
+          ]
+        },
+        {
+          "T": 4,
+          "rows": [
+            {
+              "ell": 1,
+              "error_T_over_a": "2",
+              "predicted": 2,
+              "match": true
+            },
+            {
+              "ell": 2,
+              "error_T_over_a": "-1",
+              "predicted": -1,
+              "match": true
+            },
+            {
+              "ell": 3,
+              "error_T_over_a": "0",
+              "predicted": 0,
+              "match": true
+            }
+          ]
+        },
+        {
+          "T": 5,
+          "rows": [
+            {
+              "ell": 1,
+              "error_T_over_a": "3",
+              "predicted": 3,
+              "match": true
+            },
+            {
+              "ell": 2,
+              "error_T_over_a": "-3",
+              "predicted": -3,
+              "match": true
+            },
+            {
+              "ell": 3,
+              "error_T_over_a": "1",
+              "predicted": 1,
+              "match": true
+            },
+            {
+              "ell": 4,
+              "error_T_over_a": "0",
+              "predicted": 0,
+              "match": true
+            }
+          ]
+        },
+        {
+          "T": 6,
+          "rows": [
+            {
+              "ell": 1,
+              "error_T_over_a": "4",
+              "predicted": 4,
+              "match": true
+            },
+            {
+              "ell": 2,
+              "error_T_over_a": "-6",
+              "predicted": -6,
+              "match": true
+            },
+            {
+              "ell": 3,
+              "error_T_over_a": "4",
+              "predicted": 4,
+              "match": true
+            },
+            {
+              "ell": 4,
+              "error_T_over_a": "-1",
+              "predicted": -1,
+              "match": true
+            },
+            {
+              "ell": 5,
+              "error_T_over_a": "0",
+              "predicted": 0,
+              "match": true
+            }
+          ]
+        },
+        {
+          "T": 7,
+          "rows": [
+            {
+              "ell": 1,
+              "error_T_over_a": "5",
+              "predicted": 5,
+              "match": true
+            },
+            {
+              "ell": 2,
+              "error_T_over_a": "-10",
+              "predicted": -10,
+              "match": true
+            },
+            {
+              "ell": 3,
+              "error_T_over_a": "10",
+              "predicted": 10,
+              "match": true
+            },
+            {
+              "ell": 4,
+              "error_T_over_a": "-5",
+              "predicted": -5,
+              "match": true
+            },
+            {
+              "ell": 5,
+              "error_T_over_a": "1",
+              "predicted": 1,
+              "match": true
+            },
+            {
+              "ell": 6,
+              "error_T_over_a": "0",
+              "predicted": 0,
+              "match": true
+            }
+          ]
+        },
+        {
+          "T": 8,
+          "rows": [
+            {
+              "ell": 1,
+              "error_T_over_a": "6",
+              "predicted": 6,
+              "match": true
+            },
+            {
+              "ell": 2,
+              "error_T_over_a": "-15",
+              "predicted": -15,
+              "match": true
+            },
+            {
+              "ell": 3,
+              "error_T_over_a": "20",
+              "predicted": 20,
+              "match": true
+            },
+            {
+              "ell": 4,
+              "error_T_over_a": "-15",
+              "predicted": -15,
+              "match": true
+            },
+            {
+              "ell": 5,
+              "error_T_over_a": "6",
+              "predicted": 6,
+              "match": true
+            },
+            {
+              "ell": 6,
+              "error_T_over_a": "-1",
+              "predicted": -1,
+              "match": true
+            },
+            {
+              "ell": 7,
+              "error_T_over_a": "0",
+              "predicted": 0,
+              "match": true
+            }
+          ]
+        }
+      ],
+      "T_equals_ell_plus_2": [
+        {
+          "ell": 1,
+          "T": 3,
+          "error_over_a": "1",
+          "abs_is_one": true
+        },
+        {
+          "ell": 2,
+          "T": 4,
+          "error_over_a": "-1",
+          "abs_is_one": true
+        },
+        {
+          "ell": 3,
+          "T": 5,
+          "error_over_a": "1",
+          "abs_is_one": true
+        },
+        {
+          "ell": 4,
+          "T": 6,
+          "error_over_a": "-1",
+          "abs_is_one": true
+        },
+        {
+          "ell": 5,
+          "T": 7,
+          "error_over_a": "1",
+          "abs_is_one": true
+        },
+        {
+          "ell": 6,
+          "T": 8,
+          "error_over_a": "-1",
+          "abs_is_one": true
+        },
+        {
+          "ell": 7,
+          "T": 9,
+          "error_over_a": "1",
+          "abs_is_one": true
+        },
+        {
+          "ell": 8,
+          "T": 10,
+          "error_over_a": "-1",
+          "abs_is_one": true
+        }
+      ],
+      "all_T_ell_plus_2_abs_error_equals_a": true
+    }
+  },
+  "failed_claims": [
+    {
+      "id": "A1-PE2",
+      "text": "PE-2 is invariant under permutations of (u_t)",
+      "reason": "alternating vs powers-of-two, same multiset, limits 1/2 vs 0"
+    },
+    {
+      "id": "A2-final",
+      "text": "q <= (1-1/(4 m cond(G) L))^(1/2)",
+      "reason": "mu is only a lower bound; exact criterion mu >= L/(m cond) fails"
+    },
+    {
+      "id": "A3-final",
+      "text": "Delta = 0 iff degree-one sector subset V",
+      "reason": "injectivity of W_g on degree-one is false; abstract rank-1 counterexample"
+    },
+    {
+      "id": "A4-D6-57",
+      "text": "E_t -> lambda w w^T",
+      "reason": "2x2 vs the correct 1x2 row vector lambda w^T"
+    },
+    {
+      "id": "A5-original-proof",
+      "text": "for T > ell there are initial vectors ...",
+      "reason": "quantifier gap; must be replaced by a v^0=0 family argument"
+    }
+  ],
+  "not_established": [
+    "No statement about non-periodic companion orbits for Prop 5.4 (V may be dense; Delta = 0 possible).",
+    "No statement that any fixed-depth network fails at prediction consistency (only exact fixed-point attainment is refuted).",
+    "The PE-4 definition is only for m=2; no m>2 analogue is claimed."
+  ],
+  "deliverables": [
+    "statement.md",
+    "proof.md",
+    "counterexamples.py",
+    "results.json",
+    "limitations.md",
+    "patch_suggestions.tex",
+    "counterexamples.log",
+    "counterexamples_out.json"
+  ]
+}

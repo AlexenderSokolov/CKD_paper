@@ -1,0 +1,142 @@
+\section{Proofs and Experimental Details}
+
+\subsection{Query, key, and value maps}\label{app:attention}
+Write $G=R^\trans R$. The residual head has
+\[
+ q_t^-=(Rp_t,1),\quad k_s^-=(Rp_s,-\ell_s),\quad
+ a_s^-=-\eta v_s^\ell.
+\]
+For the shifted-target head, use the same query, and for $s>1$ set
+\[
+ k_s^+=(Rp_{s-1},-\ell_{s-1}),\qquad a_s^+=\eta x_s.
+\]
+At $s=1$, the shifted value is zero and the key has score zero.
+With unnormalized exponentials the two sums are
+\[
+ -\eta\sum_{s\le t}L_{t,s}v_s^\ell
+ +\eta\sum_{s<t}L_{t,s}y_s,
+\]
+which gives \eqref{eq:direct} after adding the residual connection.
+For softmax the denominators are respectively
+$\sum_{s\le t}e^{\widetilde h_{t,s}}$ and
+$1+\sum_{s<t}e^{\widetilde h_{t,s}}$.
+They agree because $\widetilde h_{t,t}=0$.
+Using $u_s^\ell$ and $z_s$ as values gives the lifted construction.
+
+\subsection{The AR(2) counterexample}\label{app:counterexample}
+One period has inputs $a=(2,1)$, $b=(-3,2)$, $c=(1,-3)$ and targets
+$-3,1,2$. The inner products are
+$\|a\|^2=5$, $\|b\|^2=13$, $\|c\|^2=10$,
+$a^\trans b=-4$, $a^\trans c=-1$, $b^\trans c=-9$.
+At fixed prefix length, the diagonal entries of the depth error matrix
+$I-A/13$ are $8/13,0,3/13$, so its spectral radius is less than one.
+
+Let $w$ be the online parameter before a period, with residuals
+$\rho_i=r_{3m+i}$. Lemma~\ref{lem:target} gives
+\[
+\begin{aligned}
+w^\trans a&=-15-5\rho_1,\\
+w^\trans b&=13+4\rho_1-13\rho_2,\\
+w^\trans c&=20+\rho_1+9\rho_2-10\rho_3.
+\end{aligned}
+\]
+Since $a+b+c=0$, summation gives $4\rho_2+10\rho_3=18$.
+
+For the exact limit, write each parameter step as
+$w_i=P_iw_{i-1}+y_ip_i$, where
+$P_i=I-p_ip_i^\trans/\kappa_i$.
+The linear part of a full period is $P_3P_2P_1$, and
+$\|P_3P_2P_1\|\le\|P_2P_1\|=4/\sqrt{65}<1$.
+The period map is therefore an affine contraction. At its unique periodic
+steady state, the net update is $\rho_1a+\rho_2b+\rho_3c=0$.
+As the only relation among $a,b,c$ has equal coefficients,
+$\rho_1=\rho_2=\rho_3=\rho$. Hence $14\rho=18$, proving the limit.
+
+\subsection{Companion geometry}\label{app:geometry}
+The eigenvalues of $G_\tau$ are $1+\tau$ and $1-\tau$, each repeated
+$d$ times. Direct multiplication gives
+\begin{equation}
+ C^\trans G_\tau C=
+ \begin{bmatrix}
+ A_1^\trans A_1+\tau(A_1^\trans+A_1)+I_d & (A_1^\trans+\tau I_d)A_2\\
+ A_2^\trans(A_1+\tau I_d) & A_2^\trans A_2
+ \end{bmatrix}.
+ \label{eq:block}
+\end{equation}
+Equality with $G_\tau$ first gives $A_2^\trans A_2=I_d$.
+The off-diagonal equation then gives $A_1=\tau(A_2-I_d)$.
+Conversely, substituting $A_2=Q$ and $A_1=\tau(Q-I_d)$ in
+\eqref{eq:block} returns $G_\tau$.
+
+Along the normalized orbit, $p_t^\trans G_\tau p_t=1$.
+With $R=G_\tau^{1/2}$, the metric-exponential kernel has feature map
+\[
+ \phi_G(p)=\bigoplus_{m\ge0}\frac{(Rp)^{\otimes m}}{\sqrt{m!}}.
+\]
+Its degree-one block is $Rp$. The target matrix
+$B_Q=[\tau(Q-I_d)\ Q]$ is represented on
+that block by $B_QR^{-1}$, with finite Frobenius norm.
+Thus Theorem~\ref{thm:budget} applies with $\kappa_t=e$.
+
+\subsection{Experimental protocol}\label{app:experiments}
+\paragraph{Core comparison.}
+The scalar trajectory in Proposition~\ref{prop:counterexample} is
+evaluated for $T=400$ prediction positions.
+All online parameters start at zero.
+For source-normalized linear CKD the update is
+$v_t^*=W_{t-1}p_t$,
+$W_t=W_{t-1}+r_tp_t^\trans/\|p_t\|^2$.
+For unnormalized linear CKD it is
+$v_t^*=W_{t-1}p_t/\|p_t\|^2$,
+$W_t=W_{t-1}+r_tp_t^\trans$.
+The metric control applies the latter rule to $Rp_t$ with
+$R^\trans R=G_{1/2}$.
+The target row is $[-1,-1]$. The residual-energy identity is checked
+at each source-normalized update. The fixed-point equations are independently
+checked by a triangular linear solve on the first 24 positions.
+The $9/7$ steady cycle is also checked with rational arithmetic.
+
+\paragraph{Implementation checks.}\label{app:implementation}
+Table~\ref{tab:identities} reports the largest numerical discrepancies
+for the shared-metric construction.
+The first two columns verify the relative isometry defect
+$\|C^\trans G_\tau C-G_\tau\|_F/\|G_\tau\|_F$ and the orbit energy
+error $\max_{t\le200}|p_t^\trans G_\tau p_t-1|$.
+The remaining columns check direct--lifted outputs, the two explicit
+attention heads, and the source-normalized depth-$T$ iterate against its
+triangular fixed point. These checks use both unnormalized exponential
+and matched row-softmax heads where applicable.
+
+\begin{table}[!htbp]
+\centering\small
+\caption{Maximum discrepancies over 16 prompts per $\tau$.
+Construction checks use prefixes of length 12. The depth column uses
+source-normalized exponential CKD at $\eta=1$.}
+\label{tab:identities}
+\setlength{\tabcolsep}{4pt}
+\input{sections/geometry_rows}
+\begin{tabular}{cccccc}
+\toprule
+$\tau$ & Isometry & Orbit energy & Direct/lifted & Two heads & Depth $T$\\
+\midrule
+\geometryrows
+\bottomrule
+\end{tabular}
+\end{table}
+
+We use $d=4$ and NumPy's default random generator with seed 20260919.
+For each $\tau\in\{0.2,0.4,0.7\}$ in increasing order, 16 Gaussian $4\times4$ matrices
+undergo QR factorization with positive diagonal correction, producing
+orthogonal $Q$. Each Gaussian initial pair is scaled to unit
+$G_\tau$ norm. The orbit energy is checked for 200 positions.
+Construction checks use the first 12 positions, zero predictions,
+eight layers, and $\eta=0.25$. Both exponential and row-softmax
+heads use the source-corrected scores, with a matched boundary score of
+zero. Direct and lifted updates use the same scalar matrix.
+The depth-termination check instead uses unnormalized exponential heads,
+$\eta=1$, and 12 layers, compared with a direct triangular solve.
+All errors in the last three columns of Table~\ref{tab:identities} are
+maximum absolute coordinate discrepancies.
+
+The source package includes the verification script and all plotted data.
+\FloatBarrier

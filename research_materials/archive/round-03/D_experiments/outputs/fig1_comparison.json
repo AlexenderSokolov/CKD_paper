@@ -1,0 +1,79 @@
+{
+  "script": "reproduce_fig1.py",
+  "figure": "manuscript fig:normalization (NOT the R02 operator-gap figure)",
+  "protocol": {
+    "T": 400,
+    "x0": 1.0,
+    "x1": 2.0,
+    "recurrence": "x_{t+1} = -x_t - x_{t-1}",
+    "metric": "G_{1/2} = [[1,1/2],[1/2,1]]; R = np.linalg.cholesky(G).T",
+    "plot_floor": 1e-15
+  },
+  "environment": {
+    "python": "3.12.13",
+    "numpy": "2.5.3",
+    "platform": "Linux-6.6.95.bck.4-rc5-amd64-x86_64-with-glibc2.35"
+  },
+  "structural_checks": {
+    "identity_18_max_abs_dev": 7.105427357601002e-15,
+    "raw_limit_9_7_max_abs_dev_t_ge_100": 1.1102230246251565e-15,
+    "exact_rational_first_24": {
+      "raw_r1_r2_r3": [
+        "-3",
+        "1/13",
+        "23/13"
+      ],
+      "source_r1_r2_r3": [
+        "-3",
+        "-7/5",
+        "28/65"
+      ],
+      "max_abs_diff_vs_float": {
+        "raw": 6.661338147750939e-16,
+        "source": 1.0991857485710696e-15
+      }
+    }
+  },
+  "vs_archived_csv": {
+    "reference": "/workspace/rethos/01M88JWZV0C2T8C84DH5A6H78B/work/results/D_experiments/outputs/reference/normalization.csv",
+    "columns": {
+      "raw_residual": {
+        "n": 400,
+        "max_abs_diff": 0.0,
+        "n_bitwise_equal": 400,
+        "n_diff": 0
+      },
+      "source_residual": {
+        "n": 400,
+        "max_abs_diff": 0.0,
+        "n_bitwise_equal": 400,
+        "n_diff": 0
+      },
+      "metric_residual": {
+        "n": 400,
+        "max_abs_diff": 0.0,
+        "n_bitwise_equal": 400,
+        "n_diff": 0
+      },
+      "raw_abs_plot": {
+        "n": 400,
+        "max_abs_diff": 0.0,
+        "n_bitwise_equal": 400,
+        "n_diff": 0
+      },
+      "source_abs_plot": {
+        "n": 400,
+        "max_abs_diff": 0.0,
+        "n_bitwise_equal": 400,
+        "n_diff": 0
+      },
+      "metric_abs_plot": {
+        "n": 400,
+        "max_abs_diff": 0.0,
+        "n_bitwise_equal": 400,
+        "n_diff": 0
+      }
+    },
+    "all_columns_bitwise_equal": true
+  }
+}

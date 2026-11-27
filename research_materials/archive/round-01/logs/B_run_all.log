@@ -1,0 +1,8 @@
+# D5 rerun
+# date_utc: 2026-11-24T17:05:22Z
+# cwd: /workspace/rethos/01M878471F4V67X1QJBQDF8BRQ/work/CKD_R01/results/B_operator_gap
+# command: python3 -I run_all.py --skip-run
+# python: Python 3.12.13
+# ---- stdout+stderr ----
+wrote results.json  (status: all checks pass, exact 18/18, numeric 11/11)
+# ---- exit code: 0 ----

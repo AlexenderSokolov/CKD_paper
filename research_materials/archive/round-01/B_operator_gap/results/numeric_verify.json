@@ -1,0 +1,89 @@
+{
+  "script": "verify_numeric.py",
+  "arithmetic": "IEEE-754 binary64 (numpy); mpmath 60 dps only for PSLQ in N9",
+  "numpy": "2.5.3",
+  "python": "3.12.13",
+  "platform": "Linux-6.6.95.bck.4-rc5-amd64-x86_64-with-glibc2.35",
+  "seed": 20261124,
+  "n_checks": 11,
+  "n_pass": 11,
+  "n_fail": 0,
+  "elapsed_s": 4.74,
+  "headline_numbers": {
+    "lambda_limit": 0.48714882446493785,
+    "operator_error_at_T399": 0.4871488244649379,
+    "cumulative_budget_T399": 1.2426860228224292,
+    "theoretical_budget": 1.48,
+    "projection_product_norm": 0.9082112576552526,
+    "candidate_364_over_545sqrt2": 0.4722694832145014,
+    "ratio_lambda_to_candidate": 1.031506040045527
+  },
+  "checks": [
+    {
+      "id": "N1",
+      "desc": "old Fig.12 degenerate_coverage reproduced (W_T, budget, operator error, residual=0)",
+      "status": "PASS",
+      "detail": "max|dW|=2.78e-17, budget=1.2426860228224292, op_err=0.48714882446493790, r_T=0.0e+00"
+    },
+    {
+      "id": "N2",
+      "desc": "old JSON projection_product_norm = ||prod_{s<=T}(I-u_s u_s^T)||_2",
+      "status": "PASS",
+      "detail": "recomputed=0.90821125765525257 json=0.9082112576552522"
+    },
+    {
+      "id": "N3",
+      "desc": "FP64: r_t = E_{t-1}p_t, energy ledger, ||E_t|| = ||E_1|| prod|cos Delta|",
+      "status": "PASS",
+      "detail": "err_r=2.5e-16, err_ledger=6.9e-17, err_cos=2.2e-16"
+    },
+    {
+      "id": "N4",
+      "desc": "family sweep (77 points): lambda>0, min_t sqrt2*B_t = B_1, residual->0",
+      "status": "PASS",
+      "detail": "min lambda=7.838081e-03, n=77"
+    },
+    {
+      "id": "N5",
+      "desc": "family corner rho->0 & c/b->1 : lambda -> 0 (no uniform lower bound)",
+      "status": "PASS",
+      "detail": "rho=0.1,eps=0.1:1.77e-01 | rho=0.1,eps=0.01:8.37e-02 | rho=0.1,eps=0.0001:7.40e-02 | rho=0.01,eps=0.1:8.66e-02 | rho=0.01,eps=0.01:1.45e-02 | rho=0.01,eps=0.0001:7.18e-03"
+    },
+    {
+      "id": "N6",
+      "desc": "contrast: source-normalised CKD on the Proposition-2 orbit RECOVERS W*=(-1,-1)",
+      "status": "PASS",
+      "detail": "||E_1||=0.4472 -> ||E_58||=0.00e+00; per-step ratios=[0.49614, 0.78935, 0.14142, 0.49614, 0.78935]"
+    },
+    {
+      "id": "N7",
+      "desc": "counter-example phi=log t: covariance-PE holds (lambda_min>=0.27) yet ||E|| stalls, r->0",
+      "status": "PASS",
+      "detail": "||E_1||=0.295520 -> ||E_T||=0.176738; |r_T|=8.84e-06; eig(C)=[0.276381,0.723619]"
+    },
+    {
+      "id": "N8",
+      "desc": "counter-example phi=pi/4+t^-1/2: ||E_T||/||E_1|| stays ~0.94, r->0",
+      "status": "PASS",
+      "detail": "ratio=0.942855, |r_T|=1.63e-07"
+    },
+    {
+      "id": "N9",
+      "desc": "no elementary closed form found for lambda (PSLQ/identify, 60 dps, denom<=1e8)",
+      "status": "PASS",
+      "detail": "{\"identify(lam, [sqrt2,sqrt5,pi,log2,e])\": \"None\", \"identify(lam^2, [sqrt2,sqrt5,pi,log2,e])\": \"None\", \"pslq([lam^2,1],1e8)\": \"None\", \"pslq([lam,1],1e8)\": \"None\"}"
+    },
+    {
+      "id": "N10",
+      "desc": "random family points (seeded): lambda > 0 in all 20 draws",
+      "status": "PASS",
+      "detail": "seed=20261124, min lambda=2.0060e-01"
+    },
+    {
+      "id": "N11",
+      "desc": "frozen limit operator: prediction error -0.2411 at p_1 (21.2% rel.), -0.0482 at p_2, worst case lambda at q=w",
+      "status": "PASS",
+      "detail": "e(p1)=-0.241126, e(p2)=-0.048225, e(w)=-0.487149, rel(p1)=0.2115"
+    }
+  ]
+}

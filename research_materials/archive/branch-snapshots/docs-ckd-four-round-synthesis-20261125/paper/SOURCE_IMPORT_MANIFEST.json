@@ -1,0 +1,52 @@
+{
+  "source_zip": "Final_version_for_CKD （论文源码）.zip",
+  "source_zip_sha256": "e89ee07bc40dde83684963a0e956e1d05034cde2fedfd24ecdeaab935623b0ab",
+  "files": [
+    {
+      "path": "paper/ckd_two_lag_revised.tex",
+      "sha256": "e1ebf93aa7ac9fda750e63685b9d1ec2f63e6efd8d0b52d73dbd8c246c2f81db"
+    },
+    {
+      "path": "paper/data/geometry.csv",
+      "sha256": "a17e656f7c9776e6df6ed07942b512dee6d55b07a7927ef2c9d15b8942553bc9"
+    },
+    {
+      "path": "paper/data/normalization.csv",
+      "sha256": "16aae90b518111a4395e5df5e614aabe2c24bfc4367fb7fc53e109bc5479d7e6"
+    },
+    {
+      "path": "paper/references.bib",
+      "sha256": "a8a7f3636f3f369189e5379399bd57b8f138bab575bf9afb0ce290bce859d5d9"
+    },
+    {
+      "path": "paper/sections/01_introduction.tex",
+      "sha256": "a6de017b7478fe79441e36a5c50f07e97cb28ee766312065349772f1913de085"
+    },
+    {
+      "path": "paper/sections/02_framework.tex",
+      "sha256": "98b076b4fe3f2ae87b9094ee43fc8063e538f26bbb17d57c1efbc82e680790e4"
+    },
+    {
+      "path": "paper/sections/03_main_results.tex",
+      "sha256": "8e0a2ae90d74032e0ca2dff417d6bae9937e5638cee277397fc02298b3fd40b7"
+    },
+    {
+      "path": "paper/sections/04_numerical_illustration.tex",
+      "sha256": "87631e84b91728e42d16508ac59c4d0f4c0308b803188a62a04bdc60adf2bbed"
+    },
+    {
+      "path": "paper/sections/appendix_core.tex",
+      "sha256": "ea5cd0c81102f0736b4af06d4e95c0357d1489375600f3d33bded73038cb375e"
+    },
+    {
+      "path": "paper/sections/geometry_rows.tex",
+      "sha256": "18a92259f8a3a1ee15992790cb2a208cd449debe18cd2faae3b23bafd899aeac"
+    }
+  ],
+  "import_notes": [
+    "These 10 files are an unchanged byte-for-byte snapshot of the uploaded unpublished author source.",
+    "All Git blob SHAs were compared against git hash-object of the local raw bytes.",
+    "Paper contains two data CSVs but not scripts that generate them.",
+    "The main .tex has a known stray line break after title; do not modify the original source snapshot. Track builds as separate commits."
+  ]
+}

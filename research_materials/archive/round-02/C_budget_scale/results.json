@@ -1,0 +1,579 @@
+{
+  "task": "C_budget_scale",
+  "generated": "2026-11-25T02:38:45Z",
+  "script": "check_scale.py",
+  "python": "3.12.13",
+  "sympy": "1.14.0",
+  "numpy": "2.5.3",
+  "summary": {
+    "n_checks": 50,
+    "n_pass": 50,
+    "n_fail": 0,
+    "all_pass": true
+  },
+  "inputs": {
+    "spec": "art_01M886P57171C96F4VECC2KY5D (ROUND_02_FULL_SPEC.md, zip sha256 a17727d2...)",
+    "work_map": "art_01M887ET6HS7J3P55X5NXSECCV (00_WORK_MAP_R02.md)",
+    "paper": "R01_INPUT/paper/sections/03_main_results.tex, appendix_core.tex",
+    "r01_c": "R01_RESULTS/C_shared_geometry/{statement,proof,check_blocks}.py/md",
+    "r01_b": "R01_RESULTS/B_operator_gap/{statement,proof}.md"
+  },
+  "claims": [
+    {
+      "id": "C-L1",
+      "status": "proved",
+      "statement": "Abstract ledger: sum_{t<=N} ||r_t||^2/kappa_t = ||W_g-W_0||^2_HS - ||W_g-W_N||^2_HS under exact realizability y_t=W_g phi_t, kappa_t=||phi_t||^2>0, W_g and W_0 HS.",
+      "where": "proof.md §1",
+      "checks": [
+        "C1",
+        "C5",
+        "C11"
+      ]
+    },
+    {
+      "id": "C-L2",
+      "status": "proved",
+      "statement": "With W_0=0 the online operator gives v_t^*=W_{t-1} phi_t, which is the unique source-CKD fixed point v_t=sum_{s<t} L_{t,s}(y_s-v_s).",
+      "where": "proof.md §2",
+      "checks": [
+        "C1",
+        "C4",
+        "C7"
+      ]
+    },
+    {
+      "id": "C-L3",
+      "status": "proved",
+      "statement": "Metric-exponential kernel: W_g phi(p)=B_Q p, ||W_g||^2_HS = ||Q||_F^2 + tau^2 d/(1-tau^2), equal to d/(1-tau^2) when Q is orthogonal; independent of the factorisation of G.",
+      "where": "proof.md §4",
+      "checks": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "C2"
+      ]
+    },
+    {
+      "id": "C-L4",
+      "status": "proved",
+      "statement": "Along the orbit p_t^T G p_t = s^2, hence kappa_t = exp(s^2) (unscaled) and bar kappa_t = exp(1) = e (unit-energy).",
+      "where": "proof.md §5",
+      "checks": [
+        "B1",
+        "B2",
+        "B3"
+      ]
+    },
+    {
+      "id": "C-T1",
+      "status": "proved",
+      "statement": "Unscaled budget: sum_{t<=N} ||r_t||^2/kappa_t <= d/(1-tau^2) and sum_t ||r_t||^2 <= exp(s^2) d/(1-tau^2), with ||r_t||->0.",
+      "where": "proof.md §6",
+      "checks": [
+        "C1",
+        "C2",
+        "C3",
+        "H1"
+      ]
+    },
+    {
+      "id": "C-T2",
+      "status": "proved",
+      "statement": "Unit-energy budget: sum_{t<=N} ||bar r_t||^2/bar kappa_t <= d/(1-tau^2) and sum_t ||bar r_t||^2 <= e d/(1-tau^2); physical-unit error eps=s bar r obeys sum ||eps||^2 <= s^2 e d/(1-tau^2).",
+      "where": "proof.md §6",
+      "checks": [
+        "C5",
+        "C6",
+        "C7"
+      ]
+    },
+    {
+      "id": "C-T3",
+      "status": "proved",
+      "statement": "The two trajectories are not related by the scale factor: L_{t,s}=(bar L_{t,s})^{s^2} and r_2 - s bar r_2 = (bar L_21 - L_21) y_1; if y_1 != 0 and p_1 not parallel p_2, r_2 = s bar r_2 iff s=1. Exact counterexample r_2=2e^-6 vs s bar r_2=2e^-1.5.",
+      "where": "proof.md §7",
+      "checks": [
+        "C8",
+        "C9",
+        "C10",
+        "C11"
+      ]
+    },
+    {
+      "id": "C-P1",
+      "status": "conditional",
+      "statement": "Gap Delta = lim_N ||W_g-W_N||^2_HS = ||W_g||^2 - sum_t ||r_t||^2/kappa_t >= 0 exists (proved); if the feature sequence is eventually periodic then W_N -> W_g P_V and Delta = ||W_g(I-P_V)||^2, with Delta=0 iff the degree-one sector is contained in V. For general orbits the convergence of W_N is a von Neumann-type problem and is not claimed.",
+      "where": "proof.md §8",
+      "checks": [
+        "F1",
+        "F2",
+        "F4",
+        "F5",
+        "F6"
+      ]
+    },
+    {
+      "id": "C-P2",
+      "status": "proved",
+      "statement": "No rate: for every beta>0 an instance satisfying all budget hypotheses has ||E_t||_HS of order t^{-beta/2} and sum r_t^2 < infinity.",
+      "where": "proof.md §9",
+      "checks": [
+        "F3"
+      ]
+    },
+    {
+      "id": "C-P3",
+      "status": "refuted",
+      "statement": "The paper's thm:budget read literally (no y_t=W_g phi_t) is false: constant feature, alternating target, W_g=0 gives sum r_t^2 = 21 while the claimed RHS is -1. With exact realizability added it is true (C-L1).",
+      "where": "proof.md §3",
+      "checks": [
+        "D1",
+        "D2"
+      ]
+    },
+    {
+      "id": "C-P4",
+      "status": "proved",
+      "statement": "For finite output dimension every bounded W is HS (||W||_HS^2 <= d ||W||_op^2), so the paper's HS hypothesis is not a restriction; the load-bearing hypotheses are exact realizability and kappa_t>0.",
+      "where": "proof.md §4.4",
+      "checks": [
+        "A5",
+        "A7",
+        "D6"
+      ]
+    },
+    {
+      "id": "C-P5",
+      "status": "proved",
+      "statement": "For general Q (not necessarily orthogonal) the ledger and budget hold with constant ||Q||_F^2 + tau^2 d/(1-tau^2); orthogonality is needed only for the sharp value d/(1-tau^2) and for constant kappa.",
+      "where": "proof.md §4.2",
+      "checks": [
+        "A2"
+      ]
+    },
+    {
+      "id": "C-P6",
+      "status": "proved",
+      "statement": "Boundary cases tau=0, |tau|->1, |tau|=1 (representation fails), Q=+-I, s=0, W_0 != 0, finite N are each given the correct statement.",
+      "where": "proof.md §10",
+      "checks": [
+        "E1",
+        "E2",
+        "E3",
+        "E4Q=I",
+        "E4Q=-I",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ]
+    },
+    {
+      "id": "C-R1",
+      "status": "proved",
+      "statement": "R01's in-family numerical example has s=1, the unique scale at which the two conventions coincide, so it cannot detect the difference of C-T3.",
+      "where": "proof.md §11.1",
+      "checks": [
+        "G5",
+        "G6"
+      ]
+    },
+    {
+      "id": "C-R2",
+      "status": "conditional",
+      "statement": "R01 C's normalised sentence is true as a statement about a second input sequence, but it does not say so and gives no L-bar L relation; read as 'same trajectory rescaled' it is false (C-T3). Corrected in §7/§11.2.",
+      "where": "proof.md §11.2",
+      "checks": [
+        "C8",
+        "C9",
+        "C10",
+        "G5"
+      ]
+    },
+    {
+      "id": "C-X1",
+      "status": "proved",
+      "statement": "Task B's residual-budget material is the same abstract lemma with a different kernel and constant (37/25); its AR(2) is outside the companion isometry family and cannot use d/(1-tau^2). No conflict.",
+      "where": "proof.md §11.3",
+      "checks": [
+        "G1",
+        "G2",
+        "G3",
+        "G4"
+      ]
+    },
+    {
+      "id": "C-N1",
+      "status": "unverified",
+      "statement": "Novelty of the two-scale corollary and of the recovery criterion; no literature search was performed in this task.",
+      "where": "limitations.md §4",
+      "checks": []
+    }
+  ],
+  "checks": [
+    {
+      "id": "A0",
+      "desc": "Fock feature map reproduces the truncated exponential kernel (tau=0, m<=3)",
+      "ok": true,
+      "detail": "sum_m <p>^m<m>/m! == sum_m (p.q)^m/m!"
+    },
+    {
+      "id": "A1",
+      "desc": "W_g phi_G(p) = B_Q p on the degree-one block, d=1,2 (symbolic)",
+      "ok": true,
+      "detail": "W_g := B_Q R^{-1}"
+    },
+    {
+      "id": "A2",
+      "desc": "tr(B_Q G^-1 B_Q^T) = ||Q||_F^2 + tau^2 d/(1-tau^2); = d/(1-tau^2) iff Q^TQ=I",
+      "ok": true,
+      "detail": "d=1,d=2,d=3"
+    },
+    {
+      "id": "A3",
+      "desc": "HS norm independent of the factorisation G=S^T S (symmetric sqrt vs Cholesky)",
+      "ok": true,
+      "detail": "||B S^-1||_F^2 = d/(1-tau^2) for both"
+    },
+    {
+      "id": "A4",
+      "desc": "using ||B_Q||_F (raw coordinates) instead of the feature HS norm is a different, Q-dependent constant",
+      "ok": true,
+      "detail": "d=1: ||B||_F^2=d(1+4tau^2); d=2: ||B||_F^2=d(1+4tau^2)"
+    },
+    {
+      "id": "A5",
+      "desc": "finite output dimension: HS norm is the Frobenius norm of the matrix, hence finite for every bounded W",
+      "ok": true,
+      "detail": "tr(W^*W) = sum_{ij}|W_ij|^2  (so HS <= sqrt(d)||W||_op)"
+    },
+    {
+      "id": "A6",
+      "desc": "dimensions: C is 2d x 2d, G is symmetric positive definite, B_Q is d x 2d, tr(I_d)=d is the numerator of the constant",
+      "ok": true,
+      "detail": "d=1: C(2, 2), B(1, 2), G(2, 2); d=2: C(4, 4), B(2, 4), G(4, 4); d=3: C(6, 6), B(3, 6), G(6, 6)"
+    },
+    {
+      "id": "A7",
+      "desc": "norm equivalence: ||E||_op <= ||E||_HS <= sqrt(d)||E||_op (rank <= d); the budget constant is an HS constant, so operator-norm bounds lose sqrt(d)",
+      "ok": true,
+      "detail": "d=2: op=2.351, HS=2.557, sqrt(d)op=3.324; d=3: op=2.213, HS=2.584, sqrt(d)op=3.833"
+    },
+    {
+      "id": "B1",
+      "desc": "C^T G_tau C = G_tau for A_1=tau(Q-I), A_2=Q, Q in O(d) (symbolic)",
+      "ok": true,
+      "detail": "d=1,d=2"
+    },
+    {
+      "id": "B2",
+      "desc": "p_t^T G_tau p_t is constant along the orbit (exact rational, 30 steps)",
+      "ok": true,
+      "detail": "d=1,tau=1/2: s^2=4; d=1,tau=0: s^2=5; d=2,tau=0: s^2=1; d=2,tau=2/5: s^2=1"
+    },
+    {
+      "id": "B3",
+      "desc": "self-kernel: kappa = exp(s^2) (unscaled), exp(1)=e (unit-energy); s=2 here",
+      "ok": true,
+      "detail": "s^2=4.0, e^(s^2)=54.598150"
+    },
+    {
+      "id": "C1",
+      "desc": "unscaled ledger identity, tau=1/2, Q=-1, s=2, N=1..8, exact symbolic",
+      "ok": true,
+      "detail": "identity residual = 0"
+    },
+    {
+      "id": "C2",
+      "desc": "unscaled constant ||W_g||^2 = d/(1-tau^2) = 4/3 exact",
+      "ok": true,
+      "detail": "Wg2=4/3"
+    },
+    {
+      "id": "C3",
+      "desc": "unscaled self-kernel kappa_t == e^(s^2) = e^4 for all t",
+      "ok": true,
+      "detail": "kappa[0]=z**4, distinct=1"
+    },
+    {
+      "id": "C4",
+      "desc": "two-step residual r_2 = y_2 - L_{21} r_1 = 2 e^{-6} exact",
+      "ok": true,
+      "detail": "r2=2/z**6"
+    },
+    {
+      "id": "C5",
+      "desc": "scaled ledger identity, same data, N=1..8, exact symbolic",
+      "ok": true,
+      "detail": "identity residual = 0"
+    },
+    {
+      "id": "C6",
+      "desc": "scaled self-kernel kappa_t == e (i.e. z^2) for all t",
+      "ok": true,
+      "detail": "kappa[0]=z**2"
+    },
+    {
+      "id": "C7",
+      "desc": "scaled two-step residual bar r_2 = e^{-3/2} exact",
+      "ok": true,
+      "detail": "bar r2=z**(-3)"
+    },
+    {
+      "id": "C8",
+      "desc": "weight relation L_{t,s} = (bar L_{t,s})^{s^2} (symbolic, general tau)",
+      "ok": true,
+      "detail": "p = s*bar p => p^T G q - s^2 = s^2 (bar p^T G bar q - 1)"
+    },
+    {
+      "id": "C9",
+      "desc": "r_2 != s*bar r_2: here r_2=2e^-6, s*bar r_2=2e^-1.5, ratio=e^-4.5",
+      "ok": true,
+      "detail": "the two trajectories are not related by the scale factor s"
+    },
+    {
+      "id": "C10",
+      "desc": "algebra of the difference: r_2 - s bar r_2 = (bar L_21 - L_21) y_1",
+      "ok": true,
+      "detail": "bar L21 - L21 = e^-1.5 - e^-6 != 0; y1=-2"
+    },
+    {
+      "id": "C11",
+      "desc": "s=1: the unscaled and scaled instances coincide (residuals identical)",
+      "ok": true,
+      "detail": "the only scale at which the two conventions collapse"
+    },
+    {
+      "id": "D1",
+      "desc": "thm:budget as literally stated (no y_t=W_g phi_t) is false: constant feature, alternating target",
+      "ok": true,
+      "detail": "sum r^2 = 21 (grows), ||W_g||^2 - ||W_g-W_N||^2 = -1"
+    },
+    {
+      "id": "D2",
+      "desc": "with the mismatch term -2<eps_t,r_t>/kappa_t the ledger is exact (cross term identified)",
+      "ok": true,
+      "detail": "sum (r^2-2 eps r) = -1, RHS = -1"
+    },
+    {
+      "id": "D3",
+      "desc": "kappa_t = ||phi_t||^2 > 0 is a genuine hypothesis (kappa=0 makes 1/kappa undefined; paper does not state it)",
+      "ok": true,
+      "detail": "exponential kernel always has kappa>=1, linear kernel can have kappa=0 at p=0"
+    },
+    {
+      "id": "D4",
+      "desc": "projection identity ||E||^2-||EP||^2 = ||E(I-P)||^2 holds without commutativity; the wrong side ||E||^2-||PE||^2 fails",
+      "ok": true,
+      "detail": "correct decrement=962/25, wrong-order decrement=901/25"
+    },
+    {
+      "id": "D5",
+      "desc": "the factor-2 error (dropping the quadratic term) fails already at t=1",
+      "ok": true,
+      "detail": "correct decrement = ||r_1||^2/kappa_1 = 4*exp(-4)"
+    },
+    {
+      "id": "D6",
+      "desc": "NUMERIC: bounded non-HS operators exist only for infinite-dimensional output; for finite d bounded => HS (diagonal 1/sqrt(n): op=1, HS^2~log N)",
+      "ok": true,
+      "detail": "partial HS^2 = 12.783 at N=200000"
+    },
+    {
+      "id": "E1",
+      "desc": "tau=0: G_0=I, B_Q=[0,Q], ||W_g||^2=d; ledger holds (linear kernel, exact rational)",
+      "ok": true,
+      "detail": "tau=0,d=2: lhs=2.000000, Wg2=2, EN2=0.000000"
+    },
+    {
+      "id": "E2",
+      "desc": "tau -> 1^-: d/(1-tau^2) -> infinity",
+      "ok": true,
+      "detail": "limit = oo"
+    },
+    {
+      "id": "E3",
+      "desc": "tau=1, Q=-1: G_1 singular PSD, x_t+x_{t-1}=+-1 (kappa constant) but y_t=(-1)^t(t+1) unbounded => exact realizability fails for every bounded W_g",
+      "ok": true,
+      "detail": "eig(G_1)=[0. 2.], |x_t+x_(t-1)|=1, max|y|=11.000"
+    },
+    {
+      "id": "E4Q=I",
+      "desc": "tau=0, Q=I: budget holds; ||W_g||^2=d",
+      "ok": true,
+      "detail": "lhs=1.000000 <= 2"
+    },
+    {
+      "id": "E4Q=-I",
+      "desc": "tau=0, Q=-I: budget holds; ||W_g||^2=d",
+      "ok": true,
+      "detail": "lhs=1.000000 <= 2"
+    },
+    {
+      "id": "E5",
+      "desc": "s=0 (p1=0): orbit is 0, residuals 0, unscaled budget is 0<=d/(1-tau^2); the unit-energy normalisation is undefined",
+      "ok": true,
+      "detail": "s^2=0.0"
+    },
+    {
+      "id": "E6",
+      "desc": "non-zero W_0: ledger constant becomes ||W_g-W_0||^2 (exact rational)",
+      "ok": true,
+      "detail": "sum=2.000000, ||W_g-W_0||^2=2.000000"
+    },
+    {
+      "id": "E7",
+      "desc": "W_0 in the annihilator of the feature span: fixed point unchanged, ledger constant ||W_g-W_0||^2 is not attained",
+      "ok": true,
+      "detail": "W_0 p_t=0, sum=1.000, ||W_g-W_0||^2=2.000, gap=1.000"
+    },
+    {
+      "id": "E8",
+      "desc": "finite-N equality: with spanning features the budget is tight at N=2 (W_2=W_g)",
+      "ok": true,
+      "detail": "sum=1.0, ||W_g||^2=1.0"
+    },
+    {
+      "id": "F1",
+      "desc": "R01-G3 example (s=1): residual->0 with gap = 0.386252 > 0; gap equals ||W_g(I-P_V)||^2 by the span formula",
+      "ok": true,
+      "detail": "s^2=1.000000000000, gap=0.386252053, span=0.386252053, last|r|=0.00e+00"
+    },
+    {
+      "id": "F2",
+      "desc": "recovery criterion, exact rational (linear kernel, tau=0, d=2): spanning orbit => gap 0; Q=diag(1,-1) (span {(1,0,0,0),(0,0,1,0)}) => gap 1",
+      "ok": true,
+      "detail": "Delta_spanning=0.00e+00, Delta_non_spanning=1.000000, lhs+Delta=2.000000"
+    },
+    {
+      "id": "F3",
+      "desc": "NUMERIC: for every beta>0 an instance satisfies all budget hypotheses with ||E_t|| ~ t^{-beta/2}, sum r_t^2 < infinity => no rate follows",
+      "ok": true,
+      "detail": "beta=0.5: |E_T|=9.791e-03, local exponent=0.250 (target 0.25); beta=1.0: |E_T|=2.941e-04, local exponent=0.500 (target 0.5); beta=2.0: |E_T|=1.351e-07, local exponent=1.000 (target 1.0)"
+    },
+    {
+      "id": "F4",
+      "desc": "budget gap = lim_N ||W_g-W_N||^2 exists (monotone bounded >=0); positive in F1/F2 => residual consistency does not imply operator recovery",
+      "ok": true,
+      "detail": "F1 gap=0.386252 (s=1), F2 non-spanning gap=1 exactly"
+    },
+    {
+      "id": "F5",
+      "desc": "limit exchange is monotone convergence only: ||E_N||^2 is nonincreasing and bounded below by 0, so the limit exists; no interchange of limits is used",
+      "ok": true,
+      "detail": "min ||E_N||^2=0.386252, monotone=True"
+    },
+    {
+      "id": "F6",
+      "desc": "dim V<infinity is NOT enough: R01-B slow rotation has V=R^2 (so ||W_g(I-P_V)||=0) but ||E_t||->lambda>0; the 'eventually periodic' hypothesis in C-P1 cannot be weakened to finite-dimensional V",
+      "ok": true,
+      "detail": "det[u1,u2]=0.639, ||E_T||=0.176734 (R01-B: 0.176738...)"
+    },
+    {
+      "id": "G1",
+      "desc": "Task B AR(2), exact rational ledger: sum r^2/kappa + ||E_N||^2 = 37/25",
+      "ok": true,
+      "detail": "lhs=1.242686022822, ||E_T||^2=0.237313977178, lambda=0.4871488244649379"
+    },
+    {
+      "id": "G2",
+      "desc": "Task B system (A_2=-1/5) is outside the companion isometry family; d/(1-tau^2) does not apply to it",
+      "ok": true,
+      "detail": "|A_2|=0.2 != 1"
+    },
+    {
+      "id": "G3",
+      "desc": "paper's kappa_max ||W_g||^2 bound holds but is loose on Task B data",
+      "ok": true,
+      "detail": "sum r^2=1.415738 <= kappa_max||W*||^2=4.086650 (slack 2.6709)"
+    },
+    {
+      "id": "G4",
+      "desc": "linear metric kernel K=p^T G q: kappa_t = s^2 (not e^s^2), same ||W_g||^2, budget sum r^2/s^2 <= d/(1-tau^2)",
+      "ok": true,
+      "detail": "s^2=1.000000, lhs=2.380952 <= 2.380952"
+    },
+    {
+      "id": "G5",
+      "desc": "R01's G3 example has s=1, the unique scale at which the unscaled and unit-energy conventions coincide; hence it cannot detect their difference",
+      "ok": true,
+      "detail": "s^2=1.000000000000000"
+    },
+    {
+      "id": "G6",
+      "desc": "e^{s^2} >= s^2 e with equality iff s=1: the scaled bound, pulled back to physical units, is never weaker than the unscaled bound (different objects)",
+      "ok": true,
+      "detail": "min of e^u - u e is attained at u=1"
+    },
+    {
+      "id": "H1",
+      "desc": "NUMERIC sweep: unscaled ledger identity and bound over the family (d in {1,2,3}, tau in {-0.6,0,0.45,0.8})",
+      "ok": true,
+      "detail": "max identity error = 2.49e-14, 24 instances"
+    }
+  ],
+  "tables": {
+    "C_unscaled_N8": {
+      "Wg2": "4/3",
+      "gap_EN2_at_e": "1.1864441202668425350",
+      "r2": "2*exp(-6)"
+    },
+    "C_s1_check": {
+      "r_unscaled": [
+        "-1",
+        "z**(-3)",
+        "(z**6 + z**3 - 1)/z**6",
+        "(-z**6 - 2*z**3 + 1)/z**9"
+      ],
+      "r_scaled": [
+        "-1",
+        "z**(-3)",
+        "(z**6 + z**3 - 1)/z**6",
+        "(-z**6 - 2*z**3 + 1)/z**9"
+      ]
+    },
+    "F1_R01_G3": {
+      "s2": 0.9999999999999999,
+      "Wg2": 1.3333333333333333,
+      "lhs": 0.9470812800294316,
+      "gap": 0.38625205330390167,
+      "delta_span": 0.3862520533038996
+    },
+    "F2_recovery": {
+      "delta_spanning": 0.0,
+      "delta_non_spanning": 1.0
+    },
+    "F3_no_rate": [
+      {
+        "beta": 0.5,
+        "sum_r2": 0.9999041334038136,
+        "||E_T||": 0.009791148868776755,
+        "local exponent": 0.2500005259845965,
+        "target beta/2": 0.25
+      },
+      {
+        "beta": 1.0,
+        "sum_r2": 0.9999999135323187,
+        "||E_T||": 0.0002940538564177046,
+        "local exponent": 0.5000012022771669,
+        "target beta/2": 0.5
+      },
+      {
+        "beta": 2.0,
+        "sum_r2": 0.9999999999989447,
+        "||E_T||": 1.3509023124659738e-07,
+        "local exponent": 1.0000029516888929,
+        "target beta/2": 1.0
+      }
+    ],
+    "F6_slow_rotation": {
+      "det_u1u2": 0.6389612763136348,
+      "E_T": 0.17673431077973895
+    },
+    "H1_sweep": {
+      "n": 24,
+      "max_identity_error": 2.4868995751603507e-14
+    }
+  }
+}

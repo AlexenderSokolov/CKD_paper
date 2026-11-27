@@ -1,0 +1,13 @@
+[PASS          ] A1_fixed_prefix: 6 random permutations of a 6-vector prefix; S_T equal in all: True
+[PASS          ] A1_PE2: alternating -> 1/2; powers of two -> ~log2(N)/N -> 0 on the same multiset
+[PASS          ] A1_recovery_separation: ordering A min||E_t||=0.793385, last=0.793385 (archived last 0.7855170192); ordering B ||E_2||=6.123e-17
+[DIFF          ] A1_recovery_separation_note: A_last differs from the archived value because the insertion point of the {0} element is not specified in statement.md; qualitative verdict (A bounded away from 0, B exactly 0) is unchanged.
+[NOT_RECOMPUTED] A1_block_variant: proof.md A1-6 的逐块计数构造（角度多重集 {k^-1/2} 的 block order）未在交付文本中给出可执行的最小规格；归档值 monotone 0.116374、block@1e6 0.574454 仅作记录，本脚本不冒充复算。
+[PASS          ] A2_condition_number: q(mu)^2 - rhs^2 = 999999/16000000; q(mu)=0.99999996875 > 0.9682458366
+[PASS          ] A3_abstract: W_g(I-P_V)=(Fraction(0, 1), Fraction(0, 1)), Delta=0; degree-one sector R^2 is NOT contained in V=span(e1), yet Delta=0
+[NOT_RECOMPUTED] A3_family: 伴随族周期轨道的 Δ 需要 proof.md A3 的指数特征基（V∩H_1={0} 的解析论证）；交接文本未给特征基的显式枚举，本脚本不复算，归档值 1.1864 / 0.0671 / 0.0309 仅作记录。
+[PASS          ] A4_row_vector: lambda=0.487148824464937868, E_T=0.34446623722621, -0.34446623722621 (1x2 row); |E_1 w|=0.4722694832145015 = 364/(545 sqrt2)
+[PASS          ] A5_fixed_depth: error_T^(l) = (-1)^(l+1) a C(T-2,l) verified exactly for T=2..8, 1<=l<=T-1 (35 rows); T=l+2 gives |error|=a
+[PASS          ] A5_T_eq_l_plus_2: T = l+2: |error| = a for l = 1..8
+
+11 checks, 0 FAIL; wrote /workspace/rethos/01M88N4RH0E07HAD23N4QMGWCY/work/pkg/CKD_R03_Offline_Handoff/results/A_proof_repairs/counterexamples_out.json

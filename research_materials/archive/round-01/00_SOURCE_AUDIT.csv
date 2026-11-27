@@ -1,0 +1,29 @@
+path,read_status,lines,bytes,sha256,manifest_listed,manifest_match,role,key_locations,audit_notes
+README_START_HERE.md,read_full,36,2868,2c9ea33d860c78b1463b2c01e2d24c990985514d78baf549cc80c043cabac464,yes,yes,顶层说明,L3 版本; L9-11 三任务; L13 状态标签; L17-21 启动顺序; L33-36 资料边界,文内标 2026-11-24 v2; 关于 8 TeX/Bib+2 CSV、无生成脚本的陈述属实
+START_PROMPT.txt,read_full,9,1464,0da05b8e0468fef5353d797a8f9c0174fa1a8749aa0203ed952b978fdb8475cf,yes,yes,代理行为准则,L5 不得把提示当事实; L7 verify+pack 顺序; L9 反例与不伪造,与 README 一致
+context/CLAIM_MAP.md,read_full,27,2341,8f7af311a2dc1422149352d81e19d9f1b81d206519e01d26614195ba93c2fe84,yes,yes,label-任务映射; 记号约定; 现状标签,L3-12 label 表; L14-21 记号; L23-27 状态标签(L26 两候选),L11 与原稿冲突(V-07); L26 常数无出处(V-11)
+tasks/ROUND_01_FULL_SPEC.md,read_full,66,6126,76ddcb7e3e50eb91a89647753ac06a6ea2d187f59650c9f078f61685d0817ef0,yes,yes,唯一权威交付规范,L3 五件套; L5-21 A; L23-38 B; L40-53 C; L55-66 交接,与各任务文件名清单有轻微表述冲突(V-18)
+paper/ckd_two_lag_revised.tex,read_full,59,2511,e1ebf93aa7ac9fda750e63685b9d1ec2f63e6efd8d0b52d73dbd8c246c2f81db,yes,yes,主文件: preamble/标题/摘要/装配,L11-12 元数据; L18-22 定理环境; L38 title 后有多余双反斜杠; L43-47 摘要; L49-58 input,V-04 元数据不一致; V-05 编译阻断
+paper/sections/01_introduction.tex,read_full,60,2499,a6de017b7478fe79441e36a5c50f07e97cb28ee766312065349772f1913de085,yes,yes,背景; AR(2) 与提升; 两类归一化; 伴随几何预告,L6-13 式(1); L14-19 式(2); L22-28; L30-35; L37-52 式(3); L53-58; L59-61,"L53 欧氏正交是 C^TC=I 的推论, 非 G_tau 命题"
+paper/sections/02_framework.tex,read_full,90,3570,98b076b4fe3f2ae87b9094ee43fc8063e538f26bbb17d57c1efbc82e680790e4,yes,yes,符号体系; 核; L; direct/lifted; Thm1; Prop1,L3-6; L8-17 式(4); L19-25 式(5); L27-32 式(6); L34-45 式(7)(8); L46-48; L50-62 Thm1; L63-66; L68-73 式(10); L78-86 Prop1; L88-90,"Prop1 无 proof 环境, 实质在 app:attention; L46-48 唯一性无证明"
+paper/sections/03_main_results.tex,read_full,142,5952,8e0a2ae90d74032e0ca2dff417d6bae9937e5638cee277397fc02298b3fd40b7,yes,yes,主结果 9 个环境,L4-20 Lem1; L21-24 c=1 vs 1/kappa; L26-36 Prop2; L38-43; L45-74 Thm2; L76-88 Cor1; L90-101 Prop3; L105-116 Thm3; L118-121; L123-142 Cor2,Thm2 隐含可实现性假设(R-25)
+paper/sections/04_numerical_illustration.tex,read_full,33,1544,87631e84b91728e42d16508ac59c4d0f4c0308b803188a62a04bdc60adf2bbed,yes,yes,数值插图(读 normalization.csv),L3-9 文字; L11-31 图; L19-24 三列; L27-29 T=400,硬编码 Proposition 2 / Appendix A.4(V-06); numerical precision 实为下溢(R-18)
+paper/sections/appendix_core.tex,read_full,142,5811,ea5cd0c81102f0736b4af06d4e95c0357d1489375600f3d33bded73038cb375e,yes,yes,附录: 双头 q/k/v; 反例证明; 几何证明; 实验协议; 表1,L3-24 app:attention; L26-53 app:counterexample; L55-79 app:geometry; L81-97 app:experiments; L99-139 app:implementation; L110-125 表; L127-139 协议,app:geometry 未给 cor:fixedtau 的构造(V-16)
+paper/sections/geometry_rows.tex,read_full,5,334,18a92259f8a3a1ee15992790cb2a208cd449debe18cd2faae3b23bafd899aeac,yes,yes,Table 1 三行数值宏,L2-4 tau=0.2/0.4/0.7,与 paper/data/geometry.csv 一致(四舍五入)
+paper/references.bib,read_full,333,11449,a8a7f3636f3f369189e5379399bd57b8f138bab575bf9afb0ce290bce859d5d9,yes,yes,40 条文献,"仅 5 条被引用: L1,L79,L119,L151,L315",35 条未引用; 本轮不判断文献真实性/新颖性
+paper/data/normalization.csv,read_full,401,38086,16aae90b518111a4395e5df5e614aabe2c24bfc4367fb7fc53e109bc5479d7e6,yes,yes,原稿 Fig.1 数据,400 行 t=1..400; 7 列,"可精确重建(max diff 1.1e-15, 见 8.1); 无生成脚本; metric 列规则欠定义(V-15)"
+paper/data/geometry.csv,read_full,4,415,a17e656f7c9776e6df6ed07942b512dee6d55b07a7927ef2c9d15b8942553bc9,yes,yes,原稿 Table 1 汇总,3 行 6 列,仅聚合最大值; 16 prompts 的逐条输出缺失(V-13)
+evidence/fig12_residual_operator_summary.json,read_full,60,1997,3e2a80444d6fe10979979501d4ae8e9be3300017c9974ae5f889d5e4238fe029,yes,yes,旧 Fig.12 两案例汇总(历史包),L2-10 acceptance; L11-46 cases; L47-50 config; L51-57 definitions,未记录递推/初值/W_*(V-10); degenerate 已 16 位复现(8.2)
+evidence/fig12_original_old.png,read_image,270,117135,bff384d0a6e95fe7fa044dedcea9653dec09047e0500c5e3e8fca7141a4e507f,yes,yes,旧 Fig.12 三联图,a 预算 b 子空间误差 c 1-投影范数,"2123x804 RGBA; Matplotlib 3.10.0 dpi300; 仅图像, 无原始序列"
+evidence/old_claim_evidence_index.md,read_full,77,7734,28606770966a6419d01de44dec033061255e6f3fa2e208a7947bcecaba053b4a,yes,yes,旧项目主张-证据索引 R1-1..R2-11,L5-9 旧 A/B/C 等级; L13-21 R1; L25-37 R2; L41-63 优先级; L67-77 排雷,多属另一项目(三分量 Product CKD/KRR); 仅 R1-2(L16) 相关(V-19/R-22)
+input_manifest.sha256.json,read_full,23,2049,8edf29a7b2d97ea2291b4b8e0830a56f47aa94868b9704109d59da68fd0ce9b8,no,n/a,18 文件哈希清单,L2 created_utc; L3 source_zip_sha256; L4-22 文件表,容器哈希不符(V-01); 未收录 2 脚本+自身(V-02)
+verify_inputs.py,read_full,13,553,6bd0141fcfd94a32394c9dcb74a9bec0016b6cc7ee578e485f37cc8c3274eb12,no,n/a,校验 18 个固定输入,L4-10 逐文件哈希; L11-13 通过/失败,实测 PASS 18/18
+pack_results.py,read_full,15,903,f2cdd98edf7dbf5139b9dfdb55069e7606bbbc8efc94a7942d1936eea12b4bf9,no,n/a,打包 results/ 为 CKD_R01_RESULTS.zip,L5 需 ROUND_01_REPORT.md; L8-9 <=400 文件; L10-13 manifest; L14 testzip,"输出在包根, 不在 results/ 内"
+templates/ROUND_01_REPORT_TEMPLATE.md,read_full,37,864,98525b3fb92aba903490a1bbe82a2f6c1747507580cb448abfbd70f4180f3530,yes,yes,交接报告骨架,L3-7 输入审计; L9-14 状态表; L16-31 详表; L33-37 收尾,"与 spec L57-64 一致, 可并用"
+data/public_manifest.json,absent,,,,no,n/a,被旧索引引用但未随包提供,"old_claim_evidence_index.md L15,L20,L21",R1-1/R1-6/R1-7 无法核验; 与本稿无关
+data/residual_operator_summary.json,absent,,,,no,n/a,被旧索引引用但未随包提供,old_claim_evidence_index.md L16,"实际以 evidence/fig12_residual_operator_summary.json 存在(改名,V-08)"
+data/benchmark_summary.json,absent,,,,no,n/a,被旧索引引用但未随包提供,old_claim_evidence_index.md L17-L19,R1-3..R1-5 无法核验; 与本稿无关
+data/extension_analysis_v1.json,absent,,,,no,n/a,被旧索引引用但未随包提供,"old_claim_evidence_index.md L27,L31,L34",R2-1..R2-9 无法核验
+data/corrected_benchmark_v3.json,absent,,,,no,n/a,被旧索引引用但未随包提供,old_claim_evidence_index.md L30,R2-4 无法核验
+data/initialization_learnability_v1.json,absent,,,,no,n/a,被旧索引引用但未随包提供,old_claim_evidence_index.md L33,R2-7 无法核验
+data/efficiency_frontier_v1.json,absent,,,,no,n/a,被旧索引引用但未随包提供,old_claim_evidence_index.md L36-L37,R2-10/R2-11 无法核验

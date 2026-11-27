@@ -1,0 +1,106 @@
+{
+  "manifest": {
+    "listed": 18,
+    "matched": 18,
+    "mismatched": [],
+    "missing": [],
+    "declared_source_zip_sha256": "e89ee07bc40dde83684963a0e956e1d05034cde2fedfd24ecdeaab935623b0ab",
+    "note": "容器哈希与上传 zip 不同属正常（重新打包）；只认 18 个文件的内容哈希"
+  },
+  "normalization_csv": {
+    "rows": 400,
+    "t_range": [
+      "1",
+      "400"
+    ],
+    "note": "FP64 重建，逐行比对",
+    "max_abs_diff": {
+      "raw_residual": 0.0,
+      "source_residual": 0.0,
+      "metric_residual": 8.881784197001252e-16
+    },
+    "raw_limit_tail": 1.2857142857142847,
+    "max_abs_raw_minus_9_7_tail": 1.1102230246251565e-15,
+    "max_abs_4r2_plus_10r3_minus_18": 7.105427357601002e-15,
+    "source_tail_max_abs_t_ge_100": 0.0,
+    "exact_first_steps": {
+      "n": 24,
+      "raw_r1_r2_r3": [
+        "-3",
+        "1/13",
+        "23/13"
+      ],
+      "max_abs_diff_vs_fp64": {
+        "raw": 6.661338147750939e-16,
+        "source": 1.0991857485710696e-15
+      }
+    }
+  },
+  "fig12": {
+    "config": {
+      "T": 400,
+      "block_size": 6
+    },
+    "degenerate_rebuild": {
+      "final_cumulative_budget": 1.2426860228224292,
+      "json_final_cumulative_budget": 1.2426860228224292,
+      "final_operator_error": 0.4871488244649379,
+      "json_final_operator_error": 0.48714882446493774,
+      "final_residual": 0.0,
+      "theoretical_budget": 1.48,
+      "json_theoretical_budget": 1.4799999999999993,
+      "x0": 0.3,
+      "x1": 1.0,
+      "x_T": 1.1749999999999985,
+      "W_at_T": [
+        0.8555337627737873,
+        0.1444662372262127
+      ]
+    },
+    "degenerate_operator_norm_2": {
+      "min_over_t": 0.4871488244649379,
+      "argmin_t": 12,
+      "value_at_T": 0.4871488244649379
+    },
+    "candidate_constant_364_over_545sqrt2": 0.4722694832145014,
+    "candidate_vs_observed_min": {
+      "candidate": 0.4722694832145014,
+      "observed_min": 0.4871488244649379,
+      "gap": 0.014879341250436495,
+      "note": "只记录关系；既非证明也非否证（工作表 §8.4）"
+    },
+    "exact_energy_ledger_first_steps": {
+      "n": 24,
+      "max_abs_residual_of_identity": "0",
+      "r1_r2": [
+        "57/50",
+        "-4606/13625"
+      ]
+    },
+    "persistent_guess": {
+      "assumed_recurrence": "x_{t+1}=x_t-x_{t-1}",
+      "assumed_init": "x_0=0.3, x_1=1",
+      "final_cumulative_budget": 1.9999999999999996,
+      "json_final_cumulative_budget": 1.9999999999999996,
+      "final_W": [
+        1.0,
+        -1.0
+      ],
+      "json_operator_estimate": [
+        1.0,
+        -1.0
+      ],
+      "status": "guessed_recurrence_not_recorded_in_json"
+    }
+  },
+  "algebra": {
+    "norm_P2P1_2": 0.49613893835683404,
+    "claimed_4_over_sqrt65": 0.49613893835683387,
+    "norm_P3P2P1_2": 0.3916283711187032,
+    "G_half_selfkernel_three_pairs": [
+      7.0,
+      7.0,
+      7.0
+    ]
+  }
+}

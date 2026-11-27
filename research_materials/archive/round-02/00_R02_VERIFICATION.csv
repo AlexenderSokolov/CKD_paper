@@ -1,0 +1,12 @@
+﻿task,script,command,exit_code,result,log_path,provenance
+A_corrections,check_corrections.py,python3 -I check_corrections.py,0,50/50 PASS (aux numeric 6),A_corrections/logs/check_corrections.log,this run
+B_corollary2_bridge,check_heads.py,python3 -I check_heads.py,0,45/45 PASS,B_corollary2_bridge/logs/check_heads.log,this run
+C_budget_scale,check_scale.py,python3 -I check_scale.py,0,50/50 PASS,C_budget_scale/logs/check_scale.rerun.log,this run
+D_PE_clarification,check_windows.py,python3 -I check_windows.py,0,29/29 PASS,D_PE_clarification/logs/check_windows.log,this run
+E_paper_integration,check_claims.py,python3 -I check_claims.py,0,20/20 PASS,E_paper_integration/logs/check_claims.log,this run
+E_paper_integration,make_figure.py,python3 -I make_figure.py,0,120 rows data + PDF,E_paper_integration/logs/make_figure.log,this run
+E_paper_integration,make_claim_table.py,python3 -I make_claim_table.py,0,"245 lines, 60 claims",E_paper_integration/logs/make_claim_table.log,this run
+E_paper_integration,build_paper_candidates.py,python3 -I build_paper_candidates.py,0,ledger+figure+checks+pdflatex 20 pages,E_paper_integration/logs/build_paper_candidates.log,this run
+04_INDEPENDENT_REVIEW,review_checks.py,python3 -I review_checks.py,0,19/19 decisive PASS,04_INDEPENDENT_REVIEW/logs/review_checks.rerun.log,this run
+(handoff root),verify_inputs.py,python3 -I verify_inputs.py,0,9/9 hashes match,verify_inputs.log,this run
+(handoff root),pack_results.py,python3 -I pack_results.py,0,zip + per-file sha256 verified,pack_results.log,this run

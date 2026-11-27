@@ -1,0 +1,197 @@
+% =====================================================================
+%  Task C (CKD Round 02) -- paper insertion candidate
+%  ---------------------------------------------------------------------
+%  This file compiles standalone.  The block between
+%      % ==== BEGIN CANDIDATE BLOCK ====
+%  and  % ==== END CANDIDATE BLOCK ====
+%  uses only macros already defined in ckd_two_lag_revised.tex
+%  (\R, \Hcal, \Ocal, \trans, \ind, \HS) and can be copied verbatim into
+%  sections/03_main_results.tex (Lemma/Corollary) and
+%  sections/appendix_core.tex (Proposition + Remark on the gap).
+%
+%  Labels are new; nothing in paper/ is modified.
+%  Suggested placement:
+%    * Lemma~\ref{lem:ledger} + Corollary~\ref{cor:budget-two-scales}:
+%      main text, immediately after Theorem~\ref{thm:geometry}
+%      (about 8--10 lines of statement + a 6-line proof).
+%    * Proposition~\ref{prop:budget-gap} and Remark~\ref{rem:budget-scope}:
+%      Appendix, new subsection after Appendix~\ref{app:geometry}.
+%  Every constant below is proved in results/C_budget_scale/proof.md and
+%  checked exactly/symbolically by results/C_budget_scale/check_scale.py.
+%
+%  Standalone compilation note: four references point to labels that live in
+%  the paper and are therefore undefined here (thm:geometry, thm:budget,
+%  eq:features); they resolve once the block is inserted into the paper.
+% =====================================================================
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,bm}
+\usepackage{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\theoremstyle{remark}\newtheorem{remark}{Remark}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Hcal}{\mathcal H}
+\newcommand{\Ocal}{\mathrm O}
+\newcommand{\trans}{\mathsf T}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\HS}{\mathrm{HS}}
+\title{Task C candidate: two-scale residual budget for the companion family}
+\date{}
+\begin{document}
+\maketitle
+
+% ==== BEGIN CANDIDATE BLOCK ====
+
+\begin{lemma}[Exact residual ledger]\label{lem:ledger}
+Let $\Hcal$ be a real Hilbert space and let $\phi_t\in\Hcal$ with
+$\kappa_t:=\langle\phi_t,\phi_t\rangle\in(0,\infty)$. Let
+$W_0,W_g:\Hcal\to\R^d$ be Hilbert--Schmidt and suppose the targets are
+\emph{exactly realisable},
+\begin{equation}\label{eq:realisable}
+ y_t=W_g\phi_t\qquad\text{for every }t\ge1 .
+\end{equation}
+Set $r_t:=y_t-W_{t-1}\phi_t$ and $W_t:=W_{t-1}+\kappa_t^{-1}r_t\langle\phi_t,\cdot\rangle$.
+Then for every $N\ge1$,
+\begin{equation}\label{eq:ledger}
+ \sum_{t=1}^{N}\frac{\|r_t\|^2}{\kappa_t}
+ =\|W_g-W_0\|_{\HS}^2-\|W_g-W_N\|_{\HS}^2 .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Put $\nu_t:=\phi_t/\sqrt{\kappa_t}$ and $P_t:=I-\nu_t\nu_t^*$, an orthogonal projection.
+By \eqref{eq:realisable}, $r_t=(W_g-W_{t-1})\phi_t=E_{t-1}\phi_t$ with $E_t:=W_g-W_t$, hence
+$E_t=E_{t-1}P_t$. Since $P_t$ is an orthogonal projection,
+$\|E_{t-1}\|_{\HS}^2=\|E_{t-1}P_t\|_{\HS}^2+\|E_{t-1}(I-P_t)\|_{\HS}^2$, and
+$E_{t-1}(I-P_t)=E_{t-1}\nu_t\nu_t^*$ has squared Hilbert--Schmidt norm
+$\|E_{t-1}\nu_t\|^2=\|r_t\|^2/\kappa_t$. Thus
+$\|E_{t-1}\|_{\HS}^2-\|E_t\|_{\HS}^2=\|r_t\|^2/\kappa_t$; summing over $t\le N$ gives
+\eqref{eq:ledger}.
+\end{proof}
+
+\begin{corollary}[Two scale conventions for the companion family]
+\label{cor:budget-two-scales}
+Fix $d\ge1$, $|\tau|<1$, $Q\in\Ocal(d)$, and put
+$A_1=\tau(Q-I_d)$, $A_2=Q$, $B_Q=[A_1\ A_2]$, $C=\begin{bmatrix}A_1&A_2\\ I_d&0\end{bmatrix}$.
+Let $p_1\ne0$, $p_t=C^{t-1}p_1$, $y_t=B_Qp_t$, and
+$s_\tau:=(p_1^{\trans}G_\tau p_1)^{1/2}$. Let $K(p,q)=\exp(p^{\trans}G_\tau q)$ and let
+$\phi_G(p)=\bigoplus_{m\ge0}(Rp)^{\otimes m}/\sqrt{m!}$, $R=G_\tau^{1/2}$, be its feature map,
+so that $\kappa(p)=K(p,p)=\|\phi_G(p)\|^2$. Let $W_g=B_QR^{-1}$ on the degree-one block and
+$0$ elsewhere.
+\begin{enumerate}\itemsep0.25em
+\item\label{item:unscaled}
+\emph{(Unscaled trajectory.)} With $p_t$, $y_t$ and $\kappa_t=e^{s_\tau^2}$, the
+source-normalised fixed-point residuals $r_t=y_t-v_t^*$ satisfy, for every $N\ge1$,
+\begin{equation}\label{eq:unscaled-budget}
+ \sum_{t=1}^{N}\frac{\|r_t\|^2}{\kappa_t}
+ =\frac{d}{1-\tau^2}-\|W_g-W_N\|_{\HS}^2
+ \le\frac{d}{1-\tau^2},
+ \qquad
+ \sum_{t\ge1}\|r_t\|^2\le e^{s_\tau^2}\,\frac{d}{1-\tau^2},
+\end{equation}
+and $\|r_t\|\to0$.
+\item\label{item:scaled}
+\emph{(Unit-energy trajectory.)} With $\bar p_t=p_t/s_\tau$, $\bar y_t=y_t/s_\tau$ and
+$\bar\kappa_t=e$, the corresponding residuals $\bar r_t=\bar y_t-\bar v_t^*$ satisfy, for every
+$N\ge1$,
+\begin{equation}\label{eq:scaled-budget}
+ \sum_{t=1}^{N}\frac{\|\bar r_t\|^2}{\bar\kappa_t}
+ =\frac{d}{1-\tau^2}-\|W_g-\bar W_N\|_{\HS}^2
+ \le\frac{d}{1-\tau^2},
+ \qquad
+ \sum_{t\ge1}\|\bar r_t\|^2\le e\,\frac{d}{1-\tau^2},
+\end{equation}
+and the physical-unit error $\varepsilon_t:=y_t-s_\tau\bar v_t^*=s_\tau\bar r_t$ obeys
+\begin{equation}\label{eq:scaled-physical}
+ \sum_{t\ge1}\|\varepsilon_t\|^2\le s_\tau^2 e\,\frac{d}{1-\tau^2}.
+\end{equation}
+\item\label{item:separation}
+Both items use the same target operator $W_g$, with
+$\|W_g\|_{\HS}^2=\operatorname{tr}(B_QG_\tau^{-1}B_Q^{\trans})=d/(1-\tau^2)$ independent of
+$Q$. The two residual sequences are \emph{not} related by the factor $s_\tau$: the normalised
+weights satisfy $L_{t,s}=(\bar L_{t,s})^{s_\tau^2}$ for all $s\le t$, and if $y_1\ne0$ and
+$p_2\ne p_1$ then $r_2=s_\tau\bar r_2$ holds if and only if $s_\tau=1$.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+Apply Lemma~\ref{lem:ledger} to the two data sets. In both cases the target operator is
+$W_g=B_QR^{-1}$, because $W_g\phi_G(p)=B_QR^{-1}Rp=B_Qp$; hence
+$y_t=W_g\phi_G(p_t)$ and $\bar y_t=B_Q\bar p_t=W_g\phi_G(\bar p_t)$. By
+Theorem~\ref{thm:geometry}, $C^{\trans}G_\tau C=G_\tau$, so
+$p_t^{\trans}G_\tau p_t=p_1^{\trans}G_\tau p_1=s_\tau^2$ and therefore
+$\kappa_t=e^{s_\tau^2}$ and $\bar\kappa_t=e$.
+Next,
+$B_QG_\tau^{-1}B_Q^{\trans}
+=\frac{1}{1-\tau^2}\bigl(\tau^2I_d+(1-\tau^2)QQ^{\trans}\bigr)=I_d/(1-\tau^2)$
+as $QQ^{\trans}=I_d$, and
+$\|W_g\|_{\HS}^2=\|B_QR^{-1}\|_F^2
+=\operatorname{tr}(B_QR^{-2}B_Q^{\trans})=d/(1-\tau^2)$.
+Lemma~\ref{lem:ledger} with $W_0=0$ now gives the two identities in
+\eqref{eq:unscaled-budget} and \eqref{eq:scaled-budget}; multiplying the first by
+$\kappa_t=e^{s_\tau^2}$ (respectively $\bar\kappa_t=e$) and using monotone convergence of the
+non-negative partial sums gives the two inequalities. The weight relation follows from
+$p_t^{\trans}G_\tau p_s-s_\tau^2=s_\tau^2(\bar p_t^{\trans}G_\tau\bar p_s-1)$; the two-step
+identity $r_2-s_\tau\bar r_2=(\bar L_{21}-L_{21})y_1$ follows from $v_1^*=\bar v_1^*=0$ and
+$\bar y_1=y_1/s_\tau$, and $\bar L_{21}=L_{21}$ forces
+$(s_\tau^2-1)(\bar p_1^{\trans}G_\tau\bar p_2-1)=0$.
+\end{proof}
+
+\begin{remark}[What the budget does not give]\label{rem:budget-scope}
+The two bounds are energy identities, not rate statements: they yield
+$\|r_t\|\to0$ and nothing faster. Indeed, for every $\beta>0$ there is a feature sequence
+satisfying all hypotheses of Lemma~\ref{lem:ledger} with
+$\|W_g-W_N\|_{\HS}=\Theta(N^{-\beta/2})$ and $\sum_t\|r_t\|^2<\infty$
+(angle increments $\Delta_t=\sqrt{\beta/t}$), so no rate can be inferred from
+\eqref{eq:unscaled-budget}. Nor do the bounds imply operator recovery: the gap
+$\Delta:=\lim_N\|W_g-W_N\|_{\HS}^2$ may be strictly positive while $r_t\to0$
+(Proposition~\ref{prop:budget-gap}).
+\end{remark}
+
+\begin{proposition}[Budget gap and operator recovery]\label{prop:budget-gap}
+In the setting of Corollary~\ref{cor:budget-two-scales}, define
+$\Delta:=\|W_g\|_{\HS}^2-\sum_{t\ge1}\|r_t\|^2/\kappa_t$. Then $\Delta$ exists,
+$\Delta\ge0$, and $\Delta=\lim_{N}\|W_g-W_N\|_{\HS}^2$; moreover $\Delta=0$ if and only if
+$W_N\to W_g$ in Hilbert--Schmidt norm. If in addition the orbit is periodic from the start,
+$p_{t+P}=p_t$ for some $P\ge1$ and all $t\ge1$ (equivalently, since $C$ is invertible,
+the orbit is eventually periodic), then $W_N\to W_gP_V$, where $P_V$ is the orthogonal projection onto
+$V=\overline{\operatorname{span}}\{\phi_G(p_t)\}$, and
+\begin{equation}\label{eq:gap}
+ \Delta=\|W_g(I-P_V)\|_{\HS}^2 .
+\end{equation}
+Since $W_g$ is supported on the degree-one sector and $B_Q$ has rank $d$, the right-hand side
+of \eqref{eq:gap} vanishes if and only if the degree-one sector is contained in $V$.
+\end{proposition}
+
+\begin{proof}
+The sequence $\|W_g-W_N\|_{\HS}^2$ is non-increasing and bounded below by $0$, and
+Lemma~\ref{lem:ledger} identifies its decrement with $\|r_t\|^2/\kappa_t$; hence
+$\Delta=\lim_N\|W_g-W_N\|_{\HS}^2$ exists and the series converges to
+$\|W_g\|_{\HS}^2-\Delta$. If the features take finitely many values, one period of the
+projection product $Q_N=\prod_{t\le N}(I-\nu_t\nu_t^*)$ is a strict contraction on the
+finite-dimensional space $V$ (otherwise a unit vector of $V$ would be orthogonal to every
+$\nu_t$, hence to $V$), while $Q_N$ is the identity on $V^\perp$. Thus $Q_N\to P_{V^\perp}$
+in norm, $W_N=W_g(I-Q_N)\to W_gP_V$ in Hilbert--Schmidt norm, and \eqref{eq:gap} follows.
+Finally, $\Delta=\operatorname{tr}\bigl(P_{\deg1}(I-P_V)P_{\deg1}\,R^{-1}B_Q^{\trans}B_QR^{-1}\bigr)$
+with $P_{\deg1}$ the projection onto the degree-one sector; the middle factor is positive
+definite because $B_Q$ has rank $d$, so $\Delta=0$ exactly when
+$P_{\deg1}P_VP_{\deg1}=P_{\deg1}$.
+\end{proof}
+
+\begin{remark}[Hypotheses of the abstract theorem]\label{rem:budget-hypotheses}
+Lemma~\ref{lem:ledger} makes three hypotheses explicit that are used in the proof of
+Theorem~\ref{thm:budget} but not listed there: exact realisability \eqref{eq:realisable},
+$\kappa_t>0$, and $W_0=0$. Without \eqref{eq:realisable} the identity fails: for
+$\Hcal=\R$, $\phi_t\equiv1$, $\kappa_t=1$, $W_g=0$ and $y_t=(-1)^t$ one has
+$\sum_{t\le6}r_t^2=21$ while the right-hand side of \eqref{eq:ledger} equals $-1$. We therefore
+suggest adding ``and $y_t=g(p_t)$ for all $t$, with $\kappa_t>0$ and $W_0=0$'' to the statement
+of Theorem~\ref{thm:budget}, or inserting the one-line justification
+``by \eqref{eq:features}, $y_t=W_g\phi_t$'' at the start of its proof.
+\end{remark}
+
+% ==== END CANDIDATE BLOCK ====
+
+\end{document}

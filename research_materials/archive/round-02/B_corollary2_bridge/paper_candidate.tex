@@ -1,0 +1,235 @@
+% =====================================================================
+%  CKD Round 02, Task B -- paper candidate
+%  Corrected Corollary 2 (strong form) + finite-layer proposition.
+%
+%  Drop-in usage:
+%    * Block (A) replaces  cor:fixedtau  in sections/03_main_results.tex.
+%    * Block (B) is appended to sections/appendix_core.tex, after
+%      \label{app:attention}.
+%
+%  Assumes the paper preamble already defines
+%      \R, \Ocal, \Hcal, \trans, \ind
+%  and loads amsmath, amsthm, amssymb.  Fallbacks are provided below so
+%  that the file also compiles standalone.
+% =====================================================================
+
+\providecommand{\R}{\mathbb{R}}
+\providecommand{\Ocal}{\mathcal{O}}
+\providecommand{\Hcal}{\mathcal{H}}
+\providecommand{\trans}{^{\mathsf{T}}}
+\providecommand{\ind}{\mathbf{1}}
+
+% ---------------------------------------------------------------------
+% (A)  MAIN TEXT  --  replacement for cor:fixedtau
+% ---------------------------------------------------------------------
+
+Fix $d\ge1$ and $\tau\in(-1,1)$. For $Q\in\Ocal(d)$ set
+\begin{equation}
+  A_2=Q,\qquad A_1=\tau(Q-I_d),\qquad
+  B_Q=[\,A_1\;\;A_2\,]=[\,\tau(Q-I_d)\;\;Q\,],
+  \label{eq:BQ-candidate}
+\end{equation}
+so that $x_{t+1}=A_1x_t+A_2x_{t-1}$ and $y_t=B_Qp_t$ with $p_t=(x_t,x_{t-1})$.
+For a nonzero initial pair put
+$s_\tau=(z_1\trans G_\tau z_1)^{1/2}>0$ and
+$\bar p_t=p_t/s_\tau$, $\bar x_t=x_t/s_\tau$, $\bar y_t=y_t/s_\tau$.
+
+\begin{corollary}[Fixed-$\tau$ causal realization, precise form]
+\label{cor:fixedtau}
+Fix $d\ge1$ and $\tau\in(-1,1)$. For every $Q\in\Ocal(d)$ and every
+prefix length $T\ge1$ there is a $T$-layer, two-head,
+exact-prepared-token attention network $N_{d,\tau,T}$ whose per-layer
+weights depend on $(d,\tau)$ and on $T$ only through the number of
+layers---in particular, not on $Q$---such that, fed the normalized
+trajectory $\bar p_1,\dots,\bar p_T$, its position-$T$ output at depth
+$T$, with step size $\eta=1$ and softmax temperature $\vartheta=1$ in the
+source-only (unnormalized-exponential) heads, satisfies
+\begin{equation}
+  v_T^{(T)}=v_T^{*}
+  \qquad\text{and}\qquad
+  \bigl\|v_T^{(T)}-\bar x_{T+1}\bigr\|
+  =\|y_T-v_T^{*}\|\longrightarrow0
+  \quad(T\to\infty).
+  \label{eq:limits}
+\end{equation}
+Moreover
+\begin{equation}
+  \sum_{t\ge1}\|y_t-v_t^{*}\|^2
+  \;\le\;\frac{e\,d}{1-\tau^2}.
+  \label{eq:cor-budget}
+\end{equation}
+\end{corollary}
+
+\begin{proof}
+Fix $Q$ and $T$; all constants below are those of $N_{d,\tau,T}$.
+
+\emph{(i) Geometry.} By Theorem~\ref{thm:geometry} the pair
+$A_2=Q$, $A_1=\tau(Q-I_d)$ satisfies $C\trans G_\tau C=G_\tau$.
+Since $p_{t+1}=Cp_t$, induction gives
+$p_t\trans G_\tau p_t=p_1\trans G_\tau p_1=s_\tau^2$ for all $t$.
+Hence the normalized pairs satisfy
+$\bar p_t\trans G_\tau\bar p_t=1$, and the metric-exponential kernel
+$K(p,q)=e^{p\trans G_\tau q}$ has the constant self-kernel
+$\bar\kappa_t=K(\bar p_t,\bar p_t)=e$ and
+$\bar\ell_t=\log\bar\kappa_t=1$. In particular the source-corrected
+score $\tilde h_{t,s}=\bar p_t\trans G_\tau\bar p_s-\bar\ell_s$ obeys
+$\tilde h_{t,t}=0$.
+
+\emph{(ii) Realizability.} With $R=G_\tau^{1/2}$ and
+$\phi_G(p)=\bigoplus_{m\ge0}(Rp)^{\otimes m}/\sqrt{m!}$ we have
+$\langle\phi_G(p),\phi_G(q)\rangle=e^{p\trans G_\tau q}$.
+On the degree-one block $Rp$ define $W_g=B_QR^{-1}$ and set $W_g=0$ on
+all other blocks. Then $W_g\phi_G(\bar p_t)=B_Q\bar p_t=\bar y_t$, and
+\[
+  \|W_g\|_{\mathrm{HS}}^2=\|B_QR^{-1}\|_F^2
+  =\operatorname{tr}\!\bigl(B_QG_\tau^{-1}B_Q\trans\bigr)
+  =\frac{d}{1-\tau^2},
+\]
+where the last identity is the direct block computation of
+Appendix~\ref{app:geometry}; the right-hand side does not involve $Q$.
+
+\emph{(iii) One layer is one CKD step.} Use the two heads of
+Appendix~\ref{app:attention} with the shared query
+$q_t=(R\bar p_t,1)$: the residual head has keys
+$k_s^-=(R\bar p_s,-1)$ and values $-\eta v_s^{\ell}$, the shifted head
+has keys $k_s^+=(R\bar p_{s-1},-1)$ and values $\eta\bar x_s$ for $s\ge2$,
+and a zero-score, zero-value boundary slot at $s=1$.
+With temperature $\vartheta=1$ and unnormalized exponentials the scores
+satisfy $e^{\langle q_t,k_s^-\rangle}=L_{t,s}$ and
+$e^{\langle q_t,k_s^+\rangle}=L_{t,s-1}$, whence one layer computes
+\[
+  v_t^{\ell+1}
+  =v_t^{\ell}-\eta\sum_{s\le t}L_{t,s}\bigl(v_s^{\ell}
+   -\ind_{s<t}y_s\bigr),
+\]
+i.e.\ \eqref{eq:direct} with $A=L$ (Proposition~\ref{prop:attention}).
+
+\emph{(iv) Exact termination at depth $T$.} Since $L_{t,t}=1$ and
+$L_{t,s}=0$ for $s>t$, the matrix $L$ is unit lower triangular, so
+$I-L$ is strictly lower triangular and $(I-L)^T=0$.
+The error obeys $v^{(\ell)}-v^{*}=(I-L)^{\ell}(v^{(0)}-v^{*})$
+(Proposition~\ref{prop:depth}), hence $v^{(T)}=v^{*}$ exactly.
+
+\emph{(v) Residual convergence.} By Lemma~\ref{lem:target} the fixed
+point is $v_t^{*}=W_{t-1}\phi_G(\bar p_t)$, so
+$\bar y_t-v_t^{*}=r_t$ with $r_t$ the online residual.
+Theorem~\ref{thm:budget} applied with $\bar\kappa_t=e$ and
+$\|W_g\|_{\mathrm{HS}}^2=d/(1-\tau^2)$ gives
+$\sum_{t\le N}\|r_t\|^2/e\le d/(1-\tau^2)$ for every $N$; the series
+converges, hence $\|r_t\|\to0$. Since $v_T^{(T)}=v_T^{*}$ and
+$\bar y_T=\bar x_{T+1}$, this is \eqref{eq:limits}, and
+\eqref{eq:cor-budget} is the same bound multiplied by $e$.
+
+Finally, every weight used above---$R$, $\bar\ell_t=1$,
+$\vartheta=1$, $\eta=1$, the boundary slot, and the key-shift rule---is
+a function of $(d,\tau)$ alone. The parameter $Q$ enters only through
+the input trajectory $\{\bar p_t\}$ and the target $\bar y_t=B_Q\bar p_t$;
+the realizing operator $W_g=B_QR^{-1}$ depends on $Q$, but its
+Hilbert--Schmidt norm does not. No weight has to be computed from $Q$,
+and $R=G_\tau^{1/2}$ is available in closed form.
+\end{proof}
+
+\begin{remark}[What the corollary does and does not assert]
+\label{rem:cor-scope}
+The statement is a family of networks indexed by the prefix length $T$:
+the depth equals $T$. It is \emph{not} a statement about a single
+fixed-depth transformer, and it gives no rate. If the depth
+$T$ is replaced by a fixed $\ell$, the finite-layer term
+$(I-L)^{\ell}(v^{(0)}-v^{*})$ is in general nonzero.
+\end{remark}
+
+% ---------------------------------------------------------------------
+% (B)  APPENDIX  --  head table, row-softmax, finite-layer proposition
+% ---------------------------------------------------------------------
+
+\subsection{The two heads in coordinates}
+\label{app:heads-table}
+
+Let $R=G_\tau^{1/2}=[[aI_d,bI_d],[bI_d,aI_d]]$ with
+$a=(\sqrt{1+\tau}+\sqrt{1-\tau})/2$ and
+$b=(\sqrt{1+\tau}-\sqrt{1-\tau})/2$, so that $R\trans R=G_\tau$.
+The prepared token at position $s$ carries
+\[
+  \bigl(p_s,\;p_{s-1},\;x_s,\;\bar\ell_s,\;\bar\ell_{s-1},\;
+  \ind_{\{s=1\}},\;v_s^{0}\bigr),
+\]
+with $p_0,\bar\ell_0$ absent at $s=1$ and $v_s^0=0$. All entries are
+observed by time $s$, since $p_s=(x_s,x_{s-1})$ and
+$p_{s-1}=(x_{s-1},x_{s-2})$. The heads are
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+ & residual head & shifted head \\
+\midrule
+query & $q_t=(R\bar p_t,1)$ & $q_t=(R\bar p_t,1)$ \\
+key   & $k_s^-=(R\bar p_s,-1)$ & $k_s^+=(R\bar p_{s-1},-1)$, $s\ge2$ \\
+value & $a_s^-=-\eta v_s^{\ell}$ & $a_s^+=\eta\bar x_s=\eta\bar y_{s-1}$, $s\ge2$ \\
+boundary & --- & $s=1$: key $0$, value $0$, score $0$ \\
+mask & $s\le t$ & $s\le t$ \\
+temperature & $\vartheta=1$ & $\vartheta=1$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+Because $\langle q_t,k_s^-\rangle=\tilde h_{t,s}$ and
+$\langle q_t,k_s^+\rangle=\tilde h_{t,s-1}$ with
+$e^{\tilde h_{t,s}}=L_{t,s}$, the unnormalized sums are
+\[
+  -\eta\sum_{s\le t}L_{t,s}v_s^{\ell}
+  +\eta\sum_{s<t}L_{t,s}\bar y_s,
+\]
+which together with the residual connection is \eqref{eq:direct} for
+$A=L$. With matched row-softmax the denominators are
+$Z_t^-=\sum_{s\le t}e^{\tilde h_{t,s}}$ and
+$Z_t^+=1+\sum_{s<t}e^{\tilde h_{t,s}}$; they agree because
+$\tilde h_{t,t}=0$. The same computation then gives \eqref{eq:direct}
+for $A=\bar L$, where $\bar L_{t,s}=L_{t,s}/Z_t$.
+
+\begin{proposition}[Same fixed point, different finite layers]
+\label{prop:rowsoftmax-depth}
+Let $L$ be unit lower triangular with nonnegative entries and let
+$\bar L=D^{-1}L$ with $D=\operatorname{diag}(Z_t)$,
+$Z_t=\sum_{r\le t}L_{t,r}$. Then
+\begin{enumerate}
+\item[(i)] $L$ and $\bar L$ have the same fixed point;
+\item[(ii)] $(I-L)^T=0$, so the $L$-head reaches the fixed point in $T$
+  layers at $\eta=1$;
+\item[(iii)] $I-\bar L=D^{-1}(D-I)+D^{-1}(I-L)$ is generally not
+  nilpotent, and the $\bar L$-head has a nonzero $T$-layer error.
+\end{enumerate}
+In particular, for $T=2$, $L=\begin{pmatrix}1&0\\ c&1\end{pmatrix}$ with $c>0$,
+$\hat y=(u,w)$ and $v^{(0)}=0$,
+\[
+  v^{(2)}_{\bar L}-v^{*}
+  =\Bigl(0,\;-\frac{c^3u}{(1+c)^2}\Bigr)\neq0,
+  \qquad
+  v^{(2)}_{L}-v^{*}=0 .
+\]
+\end{proposition}
+
+\begin{proof}
+(i) The equation $Lv=(L-I)\hat y$ is equivalent to
+$D^{-1}\bigl(Lv-(L-I)\hat y\bigr)=0$, i.e.\ to
+$\bar Lv=(\bar L-\operatorname{diag}\bar L)\hat y$.
+(ii) $I-L$ is strictly lower triangular, hence $(I-L)^T=0$.
+(iii) $D^{-1}(D-I)$ is diagonal with entries $1-1/Z_t\in[0,1)$, and a
+triangular matrix is nilpotent only if its diagonal vanishes. For the
+$2\times2$ example $Z_1=1$, $Z_2=1+c$, so
+$I-\bar L=\begin{pmatrix}0&0\\ -b&b\end{pmatrix}$ with $b=c/(1+c)$ and
+$(I-\bar L)^2=\begin{pmatrix}0&0\\ -b^2&b^2\end{pmatrix}\neq0$. With $v^{(0)}=0$ one has
+$v^{*}=(0,cu)$ and hence
+$(I-\bar L)^2(v^{(0)}-v^{*})=(0,-b^2cu)$, which is the displayed
+value.
+\end{proof}
+
+\begin{remark}[Temperature and normalization are not cosmetic]
+\label{rem:temperature}
+The identity $e^{\tilde h_{t,s}}=L_{t,s}$ uses temperature
+$\vartheta=1$ and the source correction $-\bar\ell_s$; with
+$\vartheta\neq1$ the implemented matrix is
+$e^{\tilde h_{t,s}/\vartheta}\neq L_{t,s}$, and with a missing
+$-\bar\ell_s$ the diagonal score is $1$ rather than $0$, so a constant
+boundary score cannot match both normalizers. The exact depth-$T$
+termination is also fragile: it needs $L_{t,t}=1$ exactly, and a
+diagonal perturbation $1+\varepsilon$ produces a nonzero $T$-layer
+error of order $\varepsilon$.
+\end{remark}

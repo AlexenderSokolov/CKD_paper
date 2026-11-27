@@ -1,0 +1,101 @@
+% ============================================================
+% E_novelty_audit / bibliography.bib
+% Round 03 Task E (2026-11-25)
+%
+% 收录规则（本文件自定，见 limitations.md §3）：
+%   1) 只收录本轮在检索结果或出版方页面上**实际核验过**的条目；
+%   2) DOI / arXiv 号一律照抄检索返回的字符串，不凭记忆补全；
+%   3) 只读过摘要的条目在 note 中写 "仅摘要级（未审查全文）"；
+%   4) 无法独立核验的条目**不入本文件**（Kaczmarz 1937、Kwapień & Mycielski
+%      2001 两条转引题录记于 limitations.md §3.1，标"未核验"、DOI 留空）。
+% ============================================================
+
+% ---------- 本轮读过全文的四篇先行工作 ----------
+
+@inproceedings{sander2025universality,
+  author       = {Sander, Michael E. and Peyr{\'e}, Gabriel},
+  title        = {Towards Understanding the Universality of Transformers for Next-Token Prediction},
+  booktitle    = {International Conference on Learning Representations (ICLR)},
+  year         = {2025},
+  eprint       = {2410.03011},
+  archivePrefix= {arXiv},
+  primaryClass = {stat.ML},
+  doi          = {10.48550/arxiv.2410.03011},
+  url          = {https://arxiv.org/abs/2410.03011},
+  note         = {Full text read: arXiv:2410.03011v2, 2 Mar 2025, 20 pp.; PDF header states ``Published as a conference paper at ICLR 2025''. DOI as returned by OpenAlex.}
+}
+
+@inproceedings{sander2024incontext,
+  author       = {Sander, Michael E. and Giryes, Raja and Suzuki, Taiji and Blondel, Mathieu and Peyr{\'e}, Gabriel},
+  title        = {How do Transformers Perform In-Context Autoregressive Learning?},
+  booktitle    = {Proceedings of the 41st International Conference on Machine Learning},
+  series       = {Proceedings of Machine Learning Research},
+  volume       = {235},
+  pages        = {43235--43254},
+  year         = {2024},
+  eprint       = {2402.05787},
+  archivePrefix= {arXiv},
+  primaryClass = {stat.ML},
+  doi          = {10.48550/arxiv.2402.05787},
+  url          = {https://proceedings.mlr.press/v235/sander24a.html},
+  note         = {Full text read: arXiv:2402.05787v2, 5 Jun 2024, 20 pp. Pages 43235--43254 verified from the PMLR landing page metadata (citation\_firstpage / citation\_lastpage).}
+}
+
+@article{haller2005kaczmarz,
+  author       = {Haller, Rainis and Szwarc, Ryszard},
+  title        = {Kaczmarz algorithm in Hilbert space},
+  journal      = {Studia Mathematica},
+  volume       = {169},
+  number       = {2},
+  pages        = {123--132},
+  year         = {2005},
+  doi          = {10.4064/sm169-2-2},
+  url          = {https://doi.org/10.4064/sm169-2-2},
+  note         = {Full text read: publisher PDF (IMPAN, product 90175), 10 pp., printed pages 123--132. DOI and pagination verified via Crossref.}
+}
+
+@article{zou2026kaczmarz,
+  author       = {Zou, Jiaxuan and Ren, Ruifeng and Liu, Yong},
+  title        = {Kaczmarz Linear Attention},
+  journal      = {arXiv preprint arXiv:2605.08587},
+  year         = {2026},
+  eprint       = {2605.08587},
+  archivePrefix= {arXiv},
+  primaryClass = {cs.LG},
+  doi          = {10.48550/arxiv.2605.08587},
+  url          = {https://arxiv.org/abs/2605.08587},
+  note         = {Full text read: arXiv:2605.08587v1, 9 May 2026, 20 pp., marked ``Preprint''. DOI as returned by OpenAlex.}
+}
+
+% ---------- 只读到摘要的线索（题录已核验，内容未读全文） ----------
+
+@article{oveissi2026asymptotically,
+  author       = {Oveissi, Parham and Goel, Ankit},
+  title        = {Asymptotically Vanishing Excitation Without Loss of Parameter Convergence},
+  journal      = {arXiv preprint arXiv:2610.12353},
+  year         = {2026},
+  eprint       = {2610.12353},
+  archivePrefix= {arXiv},
+  primaryClass = {math.OC},
+  url          = {https://arxiv.org/abs/2610.12353},
+  note         = {仅摘要级（未审查全文）。摘要含 ``a small prediction error does not imply parameter convergence''；与 C3 的定性句同型，须补读全文确认对象与条件。DOI 未从检索结果取得，留空。}
+}
+
+@article{wang2025testtime,
+  author       = {Wang, Ke Alexander and Shi, Jiaxin and Fox, Emily B.},
+  title        = {Test-time regression: a unifying framework for designing sequence models with associative memory},
+  journal      = {arXiv preprint arXiv:2501.12352},
+  year         = {2025},
+  eprint       = {2501.12352},
+  archivePrefix= {arXiv},
+  primaryClass = {cs.LG},
+  doi          = {10.48550/arxiv.2501.12352},
+  url          = {https://arxiv.org/abs/2501.12352},
+  note         = {仅摘要级（未审查全文）。可能覆盖 C1 的"序列模型即回归"框架与 C2 的实现视角；须补读全文。DOI as returned by OpenAlex.}
+}
+
+% ============================================================
+% 未核验条目（Kaczmarz 1937；Kwapień & Mycielski 2001）已移出本文件，
+% 记于 limitations.md 第 3.1 节（标"未核验"、DOI 留空），
+% 下一轮按原文核对后方可入 .bib。
+% ============================================================

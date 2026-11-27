@@ -1,0 +1,31 @@
+==============================================================================
+reproduce_fig1.py -- manuscript Fig.1 (fig:normalization), T=400
+==============================================================================
+python : 3.12.13
+numpy  : 2.5.3
+platform: Linux-6.6.95.bck.4-rc5-amd64-x86_64-with-glibc2.35
+note   : 'Fig.1' here means ONLY the manuscript fig:normalization;
+         the R02 operator-gap figure is called Fig.12 and is out of scope.
+
+metric square root R (upper Cholesky of G_{1/2}), R^T R = G check: 1.1102230246251565e-16
+
+wrote outputs/fig1_reproduced.csv
+identity  4 r_(3m+2) + 10 r_(3m+3) = 18 : max |dev| = 7.105e-15
+raw limit r_t -> 9/7 (t>=100)          : max |dev| = 1.110e-15
+exact rational check (first 24 steps):
+  r_1,r_2,r_3 raw  = ['-3', '1/13', '23/13']
+  r_1,r_2,r_3 src  = ['-3', '-7/5', '28/65']
+  max |Fraction - float64| raw/source: 6.661e-16 / 1.099e-15
+
+comparison vs outputs/reference/normalization.csv
+  raw_residual     max|diff|=0.000e+00  bitwise 400/400
+  source_residual  max|diff|=0.000e+00  bitwise 400/400
+  metric_residual  max|diff|=0.000e+00  bitwise 400/400
+  raw_abs_plot     max|diff|=0.000e+00  bitwise 400/400
+  source_abs_plot  max|diff|=0.000e+00  bitwise 400/400
+  metric_abs_plot  max|diff|=0.000e+00  bitwise 400/400
+  ALL COLUMNS BITWISE EQUAL: True
+wrote outputs/fig1_reproduced.png
+wrote outputs/fig1_comparison.json
+
+STATUS: PASS

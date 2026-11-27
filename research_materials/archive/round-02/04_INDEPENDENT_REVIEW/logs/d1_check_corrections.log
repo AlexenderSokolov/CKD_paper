@@ -1,0 +1,130 @@
+==============================================================================
+R02 Task A -- check_corrections.py
+python 3.12.13   numpy 2.5.3   sympy 1.14.0
+platform Linux-6.6.95.bck.4-rc5-amd64-x86_64-with-glibc2.35
+started 2026-11-25T02:43:17Z
+==============================================================================
+
+==============================================================================
+== A1  fixed point, least squares, gradient / metric-gradient characterisations
+==============================================================================
+[PASS] A1.1             (exact) symbolic: v*=A^{-1}b is a fixed point of v -> v-eta(Av-b) for all eta!=0
+         -> v*-(v*-eta(Av*-b)) simplifies to 0 for generic 3x3 lower-triangular A
+[PASS] A1.2             (exact) uniqueness: det A = a11 a22 a33, so A invertible iff the diagonal is nonzero
+         -> det(A) = a11*a22*a33
+[PASS] A1.3             (exact) Hessian of Phi(v)=1/2||Av-b||^2 equals A^T A identically
+         -> symbolic Hessian == A^T A for generic 3x3 A
+[PASS] A1.4             (exact) grad Phi(v*) = A^T(Av*-b) = 0, and Phi(v*) = 0
+         -> grad vanishes and optimal value is 0 (feasibility objective, not prediction risk)
+[PASS] A1.5             (exact) exact: for rational nonsymmetric A, all leading minors of A^T A are > 0
+         -> A=[[2,0,0],[1,3,0],[-1/2,5,7]], leading minors of A^T A = [21/4, 713/4, 1764]
+[PASS] A1.6             (exact) exact: the normal-equation solution of the LS problem equals A^{-1}b
+         -> x_LS = [1/2, -5/6, 89/84] = A^-1 b
+[PASS] A1.7             (exact) symmetric A: Phi(v)=v^T A v/2 - b^T v has grad Phi = A v - b
+         -> symbolic identity for a symmetric 3x3 A
+[PASS] A1.8             (exact) nonsymmetric A: closed-loop integral of g=Av-b around the unit square = A21-A12 = l != 0
+         -> closed 1-form test: loop integral = l (Green: A21-A12); a gradient field would give 0
+[PASS] A1.9             (exact) 2x2 Jordan block A=[[1,0],[l,1]]: MA symmetric forces m22*l=0, so no SPD M exists
+         -> MA-(MA)^T off-diagonal entry = -l*m22; with l!=0 it forces m22=0 (M singular)
+[PASS] A1.10            (exact) diagonalisable A: M=P^{-T}P^{-1} is SPD and M A is symmetric
+         -> A=[[1,1],[0,2]] (diag 1,2), M=[[1, -1], [-1, 2]], leading minors [1, 1], MA symmetric
+[PASS] A1.11            (exact) Psi=1/2(v-y)^T A(v-y): stationarity gives v=y (not v*), so Psi is NOT a potential for the fixed point
+         -> stationary point of Psi is [{x: y1, y: y2}]; true fixed point v*=[0, l*y1]; differ e.g. y=(1,0),l=1: v*=(0,1)
+[PASS] A1.12            (exact) instance: A=[[1,0],[1,1]], y=(1,0) => v*=(0,1) but the Psi-stationary point is (1,0)
+         -> v* = [0, 1]
+[PASS] A1.13            (exact) non-normal A: ||I-A||_2 = c can exceed 1 while rho(I-A) = 0 (transient growth)
+         -> ||(I-A)e0||/||e0|| = c; spectrum of I-A = {0} (nilpotent) => converges in 2 steps but the error norm grows for c>1
+[PASS] A1.14            (exact) instance c=2: e0=(1,0) -> ||e1||=2||e0||, then e2=0 exactly
+         -> e1=[0, -2], e2=0
+[PASS] A1.15            (exact) closed form v* = y - C^{-1}K^{-1} diag(kappa) C y reproduces A^{-1}(A-D_A)y exactly
+         -> v* = ['0', '1/3', '0']
+[PASS] A1.16            (exact) Lemma-1 algebra: h_t - W_{t-1}phi_t = kappa_t c_t (y_t - v_t*) = kappa_t c_t r_t, hence dW_t = c_t r_t phi_t^*
+         -> so W_t is eventually constant iff r_t = 0 eventually (definitional, not a theorem about optimisation)
+
+==============================================================================
+== A2  companion isometry at tau=0; P6 collinearity degeneracy
+==============================================================================
+[PASS] A2.1             (exact) symbolic: C^T G_tau C matches the manuscript block formula (eq:block)
+         -> generic 2x2 blocks, symbolic tau
+[PASS] A2.2             (exact) tau=0: the (1,1) block of C^T C - I is A1^T A1, whose diagonal entries are sums of two squares
+         -> diag entries minus 1 = [p1**2 + p3**2, p2**2 + p4**2] = row sums of squares of A1
+[PASS] A2.3             (exact) tau=0 over the reals: trace(A1^T A1) = ||A1||_F^2 is a sum of squares, so A1^T A1 = 0 forces A1 = 0
+         -> trace(A1^T A1) = r1**2 + r2**2 + r3**2 + r4**2 = sum of the four squared entries; a sum of real squares vanishes only at 0
+[PASS] A2.4             (exact) counterexample: tau=0, Q=[[0,-1],[1,0]] satisfies C^T G_0 C = G_0 exactly
+         -> isometry defect = 0 (integer arithmetic); Q in O(2)
+[PASS] A2.5             (exact) counterexample: Q=[[0,-1],[1,0]] is neither +I nor -I
+         -> Q != +/- I, so the P6 conclusion 'Q in {I,-I}' fails while the isometry holds
+[PASS] A2.6             (exact) tau=0: A1 = 0*A2 (zero multiple) but there is no NONZERO c with A1 = c A2
+         -> solutions of A1 = c A2: [{c: 0}]; with c=0 every Q in O(d) qualifies
+[PASS] A2.7             (exact) tau=1/2, exact rational orthogonal Q: A1=cA2 iff Q in {+I,-I} (c=0 resp. c=2 tau)
+         -> I:A1=cA2(c=0); -I:A1=cA2(c=1); rot90:A1=not; reflect:A1=not; pyth:A1=not
+[PASS] A2.8             (exact) tau!=0 symbolic: the off-diagonal equations read (tau-c)Q_12 = 0 and (tau-c)Q_21 = 0
+         -> if c != tau both off-diagonal entries vanish, Q = q I; then orthogonality gives q = +-1 and c in {0, 2 tau}
+[PASS] A2.9             (exact) old H5 recomputed at tau=0: the least-squares fit reports 'collinear' for every Q (found==total)
+         -> found 5/5 at tau=0, so a tau=0 sample would have FAILED old H5's assertion found==0
+[PASS] A2.10            (exact) tau->0: isometry identity holds exactly for every tau tested and ||A1(tau)||_F -> 0 linearly in tau
+         -> tau=1/10: ||A1||_F=1/5; tau=1/100: ||A1||_F=1/50; tau=1/1000000: ||A1||_F=1/500000; limit A1=0 at tau=0
+[PASS] A2.11            (exact) at Q=-I the collinearity multiplier is c=2 tau for tau!=0 and c=0 at tau=0 (value jump of the representation)
+         -> (tau,c) = [(1/2, 1), (1/10, 1/5), (1/100, 1/50), (0, 0)]
+[PASS] A2.12            (exact) tau=0: the orbit splits, p_{t+2} = (Q xor Q) p_t exactly (parity decoupling absent for tau!=0)
+         -> verified exactly for Q=rot90 and an integer initial pair
+[PASS] A2.13            (exact) for tau!=0 the one-step map has A1 != 0, so no p_{t+2}=(Q xor Q)p_t decoupling
+         -> A1(tau=1/2) = [[-1/2, -1/2], [1/2, -1/2]]
+
+==============================================================================
+== A3  prefix covariance / asymptotic covariance / sliding window / angle
+==============================================================================
+[PASS] A3.1             (exact) periodic orbit theta_t=2 pi t/8: every length-8 window Gram equals (L/2) I = 4 I exactly
+         -> window Gram = [[4, 0], [0, 4]] = 4 I; so D3 holds with L=8, mu=4
+[PASS] A3.2             (exact) D3 => D2: summing over disjoint windows gives lambda_min(S_T/T) >= mu*floor(T/L)/T
+         -> lower bounds [(8, 0.5), (16, 0.5), (64, 0.5), (1000, 0.5)] >= (mu/L)(1-O(1/T)) = 1/2 - O(1/T)
+[PASS] A3.3             (aux  ) log-t orbit: empirical covariance lambda_min(S_T/T) stays above 0.27 (D2 holds)
+         -> lambda_min = [(100, 0.274548), (1000, 0.276109), (10000, 0.276393), (100000, 0.276394)]; predicted limit 1/2 - 1/(2 sqrt5) = 0.276393
+[PASS] A3.4             (aux  ) log-t orbit: elementary sum-integral bound |z_T| <= (T+1)/sqrt5 + 1 + 2 ln T holds
+         -> (T, |z_T|/T, bound/T) = [(100, np.float64(0.450905), 0.553789), (1000, np.float64(0.447782), 0.462476), (10000, np.float64(0.447214), 0.4492), (100000, np.float64(0.447213), 0.447458), (1000000, np.float64(0.447214), 0.447243)]
+[PASS] A3.5             (aux  ) log-t orbit: every length-20 window has lambda_min <= L sin^2(width/2) -> 0, so (D3) fails
+         -> (t0, lambda_min, analytic bound) = [(100, 0.055584362268, 0.150917627974), (1000, 0.000652559753, 0.001771239873), (10000, 6.637385e-06, 1.8015759e-05), (100000, 6.6487e-08, 1.80466e-07)]
+[PASS] A3.6             (exact) same multiset, different order: sum Delta^2 = eps^2 (blocked) vs (2N-1) eps^2 (alternating)
+         -> identical empirical covariance (both give S_T/T -> (1/2)(u0 u0^T + ue ue^T)), so covariance-type PE cannot see the difference
+[PASS] A3.7             (exact) covariance is a plain sum: permuting the sequence leaves S_T (and hence D2) unchanged
+         -> S_A - S_B = 0 identically
+[PASS] A3.8             (aux  ) sparse-return orbit: sum Delta^2 diverges (D4) while lambda_min(S_T/T) -> 0 (D2 fails)
+         -> sum Delta^2 partials at [4000, 8000, 16000, 32000, 161199] = [9.409, 10.109, 10.819, 11.512, 13.137] (log-like growth, unbounded); lambda_min at T=[40300, 80600, 161200] = [0.002817, 0.001985, 0.001398] (analytic scale 1/(2K) = 1.25e-03); prod|cos Delta| = 9.905e-04
+[PASS] A3.9             (exact) angle-spread lemma: vectors in an arc of half-width h give lambda_min <= L sin^2 h
+         -> with the bisector along e1, e2^T S e2 = sum sin^2(theta_s) <= L sin^2 h (3-point instance: 2 sin^2 h)
+[PASS] A3.10            (aux  ) window-PE periodic orbit has sum Delta^2 = T (2pi/8)^2 -> infinity (consistent with D3 => D4)
+         -> sum Delta^2 = 1233.0837 vs (T-1)(pi/4)^2 = 1233.0837
+[PASS] A3.11            (aux  ) m=2 compression: window Gram >= mu I gives per-window product <= exp(-2h0^2/(L-1)) < 1
+         -> L=8, mu=4.0: h0=0.785398, q_bound=0.838414, actual product=0.088388
+
+==============================================================================
+== A4  Eq. (7): correct matrix form, C's missing diagonal, fixed point and depth
+==============================================================================
+[PASS] A4.1             (exact) literal Eq.(7) coordinate sum equals A v - (A - diag A) y identically
+         -> generic 4x4 causal A, symbolic v and y
+[PASS] A4.2             (exact) 2x2: correct fixed point is (I+B)^{-1}B y = (0,1); C's iteration has fixed point y = (1,0)
+         -> correct v*=[0, 1], wrong v**=[1, 0] (y=(1,0), L=[[1,0],[1,1]])
+[PASS] A4.3             (exact) from v0=0 the two iterations already differ at the first step: (0,1) vs (1,1)
+         -> correct v1=[0, 1], wrong v1=[1, 1]
+[PASS] A4.4             (exact) audit form v - L v + (L - diag L) y equals the literal Eq.(7) one-step map at eta=1
+         -> symbolic identity for a generic 4x4 causal A; so Eq.(7) itself already contains (L-diag L)y
+[PASS] A4.5             (exact) unit lower-triangular L: (I-L)^T = 0 exactly (T=2..5, rational entries)
+         -> T=2: (I-L)^T=0; T=3: (I-L)^T=0; T=4: (I-L)^T=0; T=5: (I-L)^T=0
+[PASS] A4.6             (exact) exact: T steps reach v* from any v0, and T-1 steps reach it from v0=0
+         -> T=2: ok; T=3: ok; T=4: ok; T=5: ok
+[PASS] A4.7             (exact) the wrong iteration has the SAME error matrix I-L (about y) => same depth, different limit
+         -> e^{l+1}=(I-eta A)e^l for e=v-v* and e'=v-y alike; only the centre differs
+[PASS] A4.8             (exact) for triangular A, (I-eta A) is nilpotent iff eta A_tt = 1 for every t
+         -> T=2,eta=1: nil=True; T=2,eta=1/2: nil=False; T=2,eta=2/3: nil=False; T=3,eta=1: nil=True; T=3,eta=1/2: nil=False; T=3,eta=2/3: nil=False (generic entries: only eta=1 with unit diagonal works)
+[PASS] A4.9             (exact) if A is STRICTLY lower triangular (D_A=0) the two forms coincide (the only reading under which C is right)
+         -> identity holds only when diag(A)=0; for A=L the diagonal is 1
+[PASS] A4.10            (exact) with C's iteration ||v_T^{(T)} - y_T|| = 0 identically, whereas the true r_T = y_T - v_T* = (1,-1)/... != 0
+         -> wrong: v_T-y = [0, 0]; correct: r_T = [1, -1] (so the identity would be vacuous, not proved)
+
+==============================================================================
+== SUMMARY
+==============================================================================
+checks: 50   passed: 50   failed: 0   (auxiliary numeric: 6)
+
+wrote /workspace/rethos/01M889798QCKM9XT50ZG18VK44/work/runs/d1/results.json
+elapsed 0.75 s

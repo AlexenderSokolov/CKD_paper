@@ -1,0 +1,69 @@
+
+=== A. feature map, degree-one block, HS norm ===
+[PASS] A0     Fock feature map reproduces the truncated exponential kernel (tau=0, m<=3)   | sum_m <p>^m<m>/m! == sum_m (p.q)^m/m!
+[PASS] A1     W_g phi_G(p) = B_Q p on the degree-one block, d=1,2 (symbolic)   | W_g := B_Q R^{-1}
+[PASS] A2     tr(B_Q G^-1 B_Q^T) = ||Q||_F^2 + tau^2 d/(1-tau^2); = d/(1-tau^2) iff Q^TQ=I   | d=1,d=2,d=3
+[PASS] A3     HS norm independent of the factorisation G=S^T S (symmetric sqrt vs Cholesky)   | ||B S^-1||_F^2 = d/(1-tau^2) for both
+[PASS] A4     using ||B_Q||_F (raw coordinates) instead of the feature HS norm is a different, Q-dependent constant   | d=1: ||B||_F^2=d(1+4tau^2); d=2: ||B||_F^2=d(1+4tau^2)
+[PASS] A5     finite output dimension: HS norm is the Frobenius norm of the matrix, hence finite for every bounded W   | tr(W^*W) = sum_{ij}|W_ij|^2  (so HS <= sqrt(d)||W||_op)
+[PASS] A6     dimensions: C is 2d x 2d, G is symmetric positive definite, B_Q is d x 2d, tr(I_d)=d is the numerator of the constant   | d=1: C(2, 2), B(1, 2), G(2, 2); d=2: C(4, 4), B(2, 4), G(4, 4); d=3: C(6, 6), B(3, 6), G(6, 6)
+[PASS] A7     norm equivalence: ||E||_op <= ||E||_HS <= sqrt(d)||E||_op (rank <= d); the budget constant is an HS constant, so operator-norm bounds lose sqrt(d)   | d=2: op=2.351, HS=2.557, sqrt(d)op=3.324; d=3: op=2.213, HS=2.584, sqrt(d)op=3.833
+
+=== B. orbit isometry and constant self-kernel ===
+[PASS] B1     C^T G_tau C = G_tau for A_1=tau(Q-I), A_2=Q, Q in O(d) (symbolic)   | d=1,d=2
+[PASS] B2     p_t^T G_tau p_t is constant along the orbit (exact rational, 30 steps)   | d=1,tau=1/2: s^2=4; d=1,tau=0: s^2=5; d=2,tau=0: s^2=1; d=2,tau=2/5: s^2=1
+[PASS] B3     self-kernel: kappa = exp(s^2) (unscaled), exp(1)=e (unit-energy); s=2 here   | s^2=4.0, e^(s^2)=54.598150
+
+=== C. exact residual ledger (true exponential kernel, symbolic) ===
+[PASS] C1     unscaled ledger identity, tau=1/2, Q=-1, s=2, N=1..8, exact symbolic   | identity residual = 0
+[PASS] C2     unscaled constant ||W_g||^2 = d/(1-tau^2) = 4/3 exact   | Wg2=4/3
+[PASS] C3     unscaled self-kernel kappa_t == e^(s^2) = e^4 for all t   | kappa[0]=z**4, distinct=1
+[PASS] C4     two-step residual r_2 = y_2 - L_{21} r_1 = 2 e^{-6} exact   | r2=2/z**6
+[PASS] C5     scaled ledger identity, same data, N=1..8, exact symbolic   | identity residual = 0
+[PASS] C6     scaled self-kernel kappa_t == e (i.e. z^2) for all t   | kappa[0]=z**2
+[PASS] C7     scaled two-step residual bar r_2 = e^{-3/2} exact   | bar r2=z**(-3)
+[PASS] C8     weight relation L_{t,s} = (bar L_{t,s})^{s^2} (symbolic, general tau)   | p = s*bar p => p^T G q - s^2 = s^2 (bar p^T G bar q - 1)
+[PASS] C9     r_2 != s*bar r_2: here r_2=2e^-6, s*bar r_2=2e^-1.5, ratio=e^-4.5   | the two trajectories are not related by the scale factor s
+[PASS] C10    algebra of the difference: r_2 - s bar r_2 = (bar L_21 - L_21) y_1   | bar L21 - L21 = e^-1.5 - e^-6 != 0; y1=-2
+[PASS] C11    s=1: the unscaled and scaled instances coincide (residuals identical)   | the only scale at which the two conventions collapse
+
+=== D. hypotheses of the HS representation ===
+[PASS] D1     thm:budget as literally stated (no y_t=W_g phi_t) is false: constant feature, alternating target   | sum r^2 = 21 (grows), ||W_g||^2 - ||W_g-W_N||^2 = -1
+[PASS] D2     with the mismatch term -2<eps_t,r_t>/kappa_t the ledger is exact (cross term identified)   | sum (r^2-2 eps r) = -1, RHS = -1
+[PASS] D3     kappa_t = ||phi_t||^2 > 0 is a genuine hypothesis (kappa=0 makes 1/kappa undefined; paper does not state it)   | exponential kernel always has kappa>=1, linear kernel can have kappa=0 at p=0
+[PASS] D4     projection identity ||E||^2-||EP||^2 = ||E(I-P)||^2 holds without commutativity; the wrong side ||E||^2-||PE||^2 fails   | correct decrement=962/25, wrong-order decrement=901/25
+[PASS] D5     the factor-2 error (dropping the quadratic term) fails already at t=1   | correct decrement = ||r_1||^2/kappa_1 = 4*exp(-4)
+[PASS] D6     NUMERIC: bounded non-HS operators exist only for infinite-dimensional output; for finite d bounded => HS (diagonal 1/sqrt(n): op=1, HS^2~log N)   | partial HS^2 = 12.783 at N=200000
+
+=== E. boundary cases ===
+[PASS] E1     tau=0: G_0=I, B_Q=[0,Q], ||W_g||^2=d; ledger holds (linear kernel, exact rational)   | tau=0,d=2: lhs=2.000000, Wg2=2, EN2=0.000000
+[PASS] E2     tau -> 1^-: d/(1-tau^2) -> infinity   | limit = oo
+[PASS] E3     tau=1, Q=-1: G_1 singular PSD, x_t+x_{t-1}=+-1 (kappa constant) but y_t=(-1)^t(t+1) unbounded => exact realizability fails for every bounded W_g   | eig(G_1)=[0. 2.], |x_t+x_(t-1)|=1, max|y|=11.000
+[PASS] E4Q=I  tau=0, Q=I: budget holds; ||W_g||^2=d   | lhs=1.000000 <= 2
+[PASS] E4Q=-I tau=0, Q=-I: budget holds; ||W_g||^2=d   | lhs=1.000000 <= 2
+[PASS] E5     s=0 (p1=0): orbit is 0, residuals 0, unscaled budget is 0<=d/(1-tau^2); the unit-energy normalisation is undefined   | s^2=0.0
+[PASS] E6     non-zero W_0: ledger constant becomes ||W_g-W_0||^2 (exact rational)   | sum=2.000000, ||W_g-W_0||^2=2.000000
+[PASS] E7     W_0 in the annihilator of the feature span: fixed point unchanged, ledger constant ||W_g-W_0||^2 is not attained   | W_0 p_t=0, sum=1.000, ||W_g-W_0||^2=2.000, gap=1.000
+[PASS] E8     finite-N equality: with spanning features the budget is tight at N=2 (W_2=W_g)   | sum=1.0, ||W_g||^2=1.0
+
+=== F. gap, operator recovery, rates ===
+[PASS] F1     R01-G3 example (s=1): residual->0 with gap = 0.386252 > 0; gap equals ||W_g(I-P_V)||^2 by the span formula   | s^2=1.000000000000, gap=0.386252053, span=0.386252053, last|r|=0.00e+00
+[PASS] F2     recovery criterion, exact rational (linear kernel, tau=0, d=2): spanning orbit => gap 0; Q=diag(1,-1) (span {(1,0,0,0),(0,0,1,0)}) => gap 1   | Delta_spanning=0.00e+00, Delta_non_spanning=1.000000, lhs+Delta=2.000000
+[PASS] F3     NUMERIC: for every beta>0 an instance satisfies all budget hypotheses with ||E_t|| ~ t^{-beta/2}, sum r_t^2 < infinity => no rate follows   | beta=0.5: |E_T|=9.791e-03, local exponent=0.250 (target 0.25); beta=1.0: |E_T|=2.941e-04, local exponent=0.500 (target 0.5); beta=2.0: |E_T|=1.351e-07, local exponent=1.000 (target 1.0)
+[PASS] F4     budget gap = lim_N ||W_g-W_N||^2 exists (monotone bounded >=0); positive in F1/F2 => residual consistency does not imply operator recovery   | F1 gap=0.386252 (s=1), F2 non-spanning gap=1 exactly
+[PASS] F5     limit exchange is monotone convergence only: ||E_N||^2 is nonincreasing and bounded below by 0, so the limit exists; no interchange of limits is used   | min ||E_N||^2=0.386252, monotone=True
+[PASS] F6     dim V<infinity is NOT enough: R01-B slow rotation has V=R^2 (so ||W_g(I-P_V)||=0) but ||E_t||->lambda>0; the 'eventually periodic' hypothesis in C-P1 cannot be weakened to finite-dimensional V   | det[u1,u2]=0.639, ||E_T||=0.176734 (R01-B: 0.176738...)
+
+=== G. cross-checks: Task B and paper Thm 3 ===
+[PASS] G1     Task B AR(2), exact rational ledger: sum r^2/kappa + ||E_N||^2 = 37/25   | lhs=1.242686022822, ||E_T||^2=0.237313977178, lambda=0.4871488244649379
+[PASS] G2     Task B system (A_2=-1/5) is outside the companion isometry family; d/(1-tau^2) does not apply to it   | |A_2|=0.2 != 1
+[PASS] G3     paper's kappa_max ||W_g||^2 bound holds but is loose on Task B data   | sum r^2=1.415738 <= kappa_max||W*||^2=4.086650 (slack 2.6709)
+[PASS] G4     linear metric kernel K=p^T G q: kappa_t = s^2 (not e^s^2), same ||W_g||^2, budget sum r^2/s^2 <= d/(1-tau^2)   | s^2=1.000000, lhs=2.380952 <= 2.380952
+[PASS] G5     R01's G3 example has s=1, the unique scale at which the unscaled and unit-energy conventions coincide; hence it cannot detect their difference   | s^2=1.000000000000000
+[PASS] G6     e^{s^2} >= s^2 e with equality iff s=1: the scaled bound, pulled back to physical units, is never weaker than the unscaled bound (different objects)   | min of e^u - u e is attained at u=1
+
+=== H. numerical sweep over the family (NUMERIC, auxiliary) ===
+[PASS] H1     NUMERIC sweep: unscaled ledger identity and bound over the family (d in {1,2,3}, tau in {-0.6,0,0.45,0.8})   | max identity error = 2.49e-14, 24 instances
+
+=== 50/50 checks passed, 0 failed; elapsed 8.8s ===
+wrote results.json

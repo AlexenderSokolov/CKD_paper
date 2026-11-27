@@ -1,0 +1,26 @@
+====================================================================================================
+D6 independent claim checks   python 3.12.13
+====================================================================================================
+[PASS] E01  exact             50 random causal 5x5 exact-rational instances; mismatches=0
+[PASS] E02  exact             step7=[Fraction(0, 1), Fraction(1, 1)], stepC=[Fraction(1, 1), Fraction(1, 1)], v*=[Fraction(0, 1), Fraction(1, 1)], yhat=[Fraction(1, 1), Fraction(0, 1)]
+[PASS] E03  auxiliary_numeric max Phi at v* over 200 random A: 1.20e-28; min eig(A^T A)=3.04e-06; Phi_CKD(v*)=0.00e+00; ||y-v*||=2.5080
+[PASS] E04  exact             symmetry defect = -c*l; solution c=[0]; det(M)|_(c=0) = -b**2
+[PASS] E05  exact             C^T G_0 C == G_0: True; A1 == 0: True
+[PASS] E06  exact             solutions by Q: {'I': ['0'], '-I': ['3/5'], 'rot90': [], 'reflection': [], 'rot_3_4_5': []}; tau=0 reading Z all true: True; reading N has a nonzero multiplier: False
+[PASS] E07  auxiliary_numeric prefix: {10: 0.284049, 100: 0.274548, 1000: 0.276109, 10000: 0.276393, 100000: 0.276394}; windows: {1: '5.489e+00', 10: '1.872e+00', 100: '5.558e-02', 1000: '6.526e-04', 10000: '6.637e-06'}
+[PASS] E08  auxiliary_numeric window lambda_min at block k: {10: '0.00e+00', 100: '0.00e+00', 1000: '0.00e+00'}; partial sums of Delta^2: [5.8579365079365076, 10.374755035279241, 14.97094172110069]
+[PASS] E09  auxiliary_numeric T=6: ||(I-L)^T||=0.00e+00, ||(I-L)^(T-1)||=1.25e-02
+[PASS] E10  exact             (I-Lbar)^2 E0 = Matrix([[0, -c**3*u/(c**2 + 2*c + 1)]]); (I-L)^2 E0 = Matrix([[0, 0]])
+[PASS] E11  auxiliary_numeric 100 random instances (T=7,m=4,d=2); max |lhs-rhs| = 5.33e-15
+[PASS] E12  exact             p1'Gp2=-2.0, s=2.0, r2=0.00495750435333, s*rbar2=0.446260320297, ratio=0.0111089965382
+[PASS] E13  exact             orthogonal case reduces to -2/(tau**2 - 1); general-Q identity: True
+[PASS] E14  exact             r=['-1', '2', '-2', '2', '-2', '2'], sum r^2=21, rhs=-1
+[PASS] E15  auxiliary_numeric 2250 random windows, m in {2,3,5}, L in {2,4,8}; max(||Phi|| - q) = 6.66e-16; max ratio ||Phi||/q = 1.0000
+[PASS] E16  auxiliary_numeric 200 random angle sequences, L=7; max deviation 4.44e-16
+[PASS] E17  auxiliary_numeric window lambda_min {1: '2.84e+00', 100: '7.56e-03', 10000: '8.24e-07'}; prod|cos| at t=20000 = 0.598058, e^-pi^2/6 = 0.193025
+[PASS] E18  exact             lambda in [0.48714882446493790, 0.48714882446493790], reference 0.4871488244649378; B_1 = 0.472269483214502, 364/(545 sqrt2) = 0.472269483214501; |r_99|=3.06e-69
+[PASS] E20  exact             identity holds for m=0..18; lim r_t = 1.285714285714 (9/7=1.285714285714); charpolys lam**2 + lam + 1 vs (lam - 1)*(5*lam - 1)/5
+[PASS] E21  exact             /tmp/r02_run/results/E_paper_integration/figures/fig_operator_gap_data.csv with 120 rows
+----------------------------------------------------------------------------------------------------
+checks: 20  pass: 20  fail: 0
+wrote check_claims_results.json

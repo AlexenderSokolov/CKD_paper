@@ -1,0 +1,19 @@
+[PASS] B1-01: closed form solves x_{t+1}=(6/5)x_t-(1/5)x_{t-1}, x_0=3/10, x_1=1
+[PASS] B1-02: x_t strictly increasing inside [3/10, 47/40)
+[PASS] B1-03: det[p1 p2]=329/500 (=329/500), so rank 2 for all T>=2
+[PASS] B1-04: r_t=E_{t-1}p_t and ||E_{t-1}||^2-||E_t||^2=r_t^2/kappa_t (exact)
+[PASS] B1-05: ||E_t||_2 is non-increasing (exact rationals)
+[PASS] B1-07: |r_t|<=12*5^-t for 2<=t<=60; max |r_t|5^t = 8.451376
+[PASS] B1-08: B_1^(w)=364/545=364/545, A_1^(w)=-196/545=-196/545, ||E_1||=0.5363827197238=28*sqrt109/545
+[PASS] B1-10: lambda=0.4871488244649378679474 in (364/(545sqrt2)=0.472269483215, ||E_1||=0.536382719724); lambda/cand=1.031506
+[PASS] B1-11: E_t -> lambda w^T = (0.34446623722621, -0.34446623722621) [1x2 row vector]
+[PASS] B1-12: sum r_t^2/kappa_t = 37/25 - lambda^2 = 1.2426860228224291526
+[PASS] B1-14: E_t shape (1,2); 'lambda w w^T' shape (2,2) is the D6-57 error; the correct limit is the row lambda w^T
+[PASS] B1-15: 364/545=0.667889908; 364/(545 sqrt2)=0.472269483; ratio=1.414213562=sqrt2; R01 statement.md:203/205 and proof.md:229 mix the two normalisations under B_1
+[PASS] B2-lemma2.2: 400 random windows (400 with G>0): max(||Phi||^2-(1-mu/(4L^2)))=-2.25e-04
+[PASS] B2-eq0.1: E(P1P2) != E(P2P1): ||difference||=0.4161 (O(1)); correct identity is E_{t+L-1} = E_{t-1} Phi(t,L)^T
+[PASS] B2-2D-product: ||P_b P_a||=0.621609968271, |cos(delta)|=0.621609968271
+[PASS] B2-PE5=>PE3: 300 random windows with ||Phi||<=1-gamma: min(lambda_min(G) - gamma^2/(2^L-1)^2)=1.04e-03 >= 0
+[PASS] B2-fullrank: theta_t=log t+0.3, L=8: every window is rank 2 but min over sampled windows of lambda_min = 1.10e-07 -> 0 (not PE-3)
+
+17 checks, 0 FAIL; wrote /workspace/rethos/01M88N4RH0E07HAD23N4QMGWCY/work/pkg/CKD_R03_Offline_Handoff/results/B_independent_review/checks_out.json

@@ -1,0 +1,14 @@
+# D5 cross-task consistency check
+# date_utc: 2026-11-24T17:10:04Z
+# command: python3 -I results/00_cross_task_check.py
+# ---- stdout ----
+PASS X1 :: A(P1,c=1/kappa) and B(2.1) agree exactly for t<=14 (max|dW|=0)
+PASS X2 :: P3 difference [K^-1,diag kappa]y reproduces v_src-v_raw exactly (max err 0); max|v_src-v_raw|=12410496/15666025
+PASS X3 :: on the source-normalised prefix the fixed-point prediction differs from W_*p_t by up to 1.140000 (fixed point != operator recovery)
+PASS X4 :: C(B1) B_Q G^-1 B_Q^T = I/(1-tau^2) on d in {1,2}, tau in {0,0.4,-0.7} (max|err|=2.22e-16)
+PASS X5 :: C(B3): ||B_Q R^-1||_F^2=1.190476190476=d/(1-tau^2)=1.190476190476; running budget after T=400: 0.729404568 <= 1.190476190
+PASS X6 :: 37/25 - lambda^2 = 1.2426860228224292 matches historical final_cumulative_budget 1.2426860228224292 (delta=0.0e+00); B status=all checks pass
+PASS X7 :: B's AR(2) outside C's family: min_tau ||C^T G_tau C-G_tau||=1.110>1, value at tau=1/2 = 3.050
+PASS X8 :: status-word census {'proved': 94, 'conditional': 18, 'unverified': 19, 'refuted': 19, 'blocked': 6, 'candidate': 7}; 7 non-spec 'candidate' usages recorded
+{"ok": true, "n": 8, "status_census": {"proved": 94, "conditional": 18, "unverified": 19, "refuted": 19, "blocked": 6, "candidate": 7}, "anomalies": 7}
+# ---- exit code: 0 ----

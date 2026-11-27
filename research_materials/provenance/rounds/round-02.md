@@ -1,0 +1,82 @@
+# round-02 来源目录
+
+[返回材料入口](../../README.md) · [来源总索引](../README.md)
+
+本表保留原包中的每个路径，并链接到去重后的保存位置。相同内容共用一份原件。完整目录可用 `tools/restore_sources.py` 恢复。
+
+| 原包路径 | 保存文件 | 字节数 |
+|---|---|---|
+| `results/00_R02_EXEC_SUMMARY.md` | [00_R02_EXEC_SUMMARY.md](../../archive/round-02/00_R02_EXEC_SUMMARY.md) | 3193 |
+| `results/00_R02_INPUT_MAP.csv` | [00_R02_INPUT_MAP.csv](../../archive/round-02/00_R02_INPUT_MAP.csv) | 1143 |
+| `results/00_R02_INTEGRITY.json` | [00_R02_INTEGRITY.json](../../archive/round-02/00_R02_INTEGRITY.json) | 8965 |
+| `results/00_R02_MANIFEST.csv` | [00_R02_MANIFEST.csv](../../archive/round-02/00_R02_MANIFEST.csv) | 9526 |
+| `results/00_R02_VERIFICATION.csv` | [00_R02_VERIFICATION.csv](../../archive/round-02/00_R02_VERIFICATION.csv) | 1558 |
+| `results/04_INDEPENDENT_REVIEW/REVIEW_MATRIX.csv` | [REVIEW_MATRIX.csv](../../archive/round-02/04_INDEPENDENT_REVIEW/REVIEW_MATRIX.csv) | 9752 |
+| `results/04_INDEPENDENT_REVIEW/REVIEW_REPORT.md` | [REVIEW_REPORT.md](../../archive/round-02/04_INDEPENDENT_REVIEW/REVIEW_REPORT.md) | 27575 |
+| `results/04_INDEPENDENT_REVIEW/logs/d1_check_corrections.log` | [d1_check_corrections.log](../../archive/round-02/04_INDEPENDENT_REVIEW/logs/d1_check_corrections.log) | 11964 |
+| `results/04_INDEPENDENT_REVIEW/logs/d2_check_heads.log` | [d2_check_heads.log](../../archive/round-02/04_INDEPENDENT_REVIEW/logs/d2_check_heads.log) | 6259 |
+| `results/04_INDEPENDENT_REVIEW/logs/d3_check_scale.log` | [d3_check_scale.log](../../archive/round-02/04_INDEPENDENT_REVIEW/logs/d3_check_scale.log) | 8147 |
+| `results/04_INDEPENDENT_REVIEW/logs/review_checks.rerun.log` | [review_checks.rerun.log](../../archive/round-02/04_INDEPENDENT_REVIEW/logs/review_checks.rerun.log) | 3045 |
+| `results/04_INDEPENDENT_REVIEW/review_checks.log` | [review_checks.log](../../archive/round-02/04_INDEPENDENT_REVIEW/review_checks.log) | 3045 |
+| `results/04_INDEPENDENT_REVIEW/review_checks.py` | [review_checks.py](../../archive/round-02/04_INDEPENDENT_REVIEW/review_checks.py) | 36597 |
+| `results/04_INDEPENDENT_REVIEW/review_results.json` | [review_results.json](../../archive/round-02/04_INDEPENDENT_REVIEW/review_results.json) | 10758 |
+| `results/A_corrections/check_corrections.py` | [check_corrections.py](../../archive/round-02/A_corrections/check_corrections.py) | 41684 |
+| `results/A_corrections/limitations.md` | [limitations.md](../../archive/round-02/A_corrections/limitations.md) | 9316 |
+| `results/A_corrections/logs/check_corrections.log` | [check_corrections.log](../../archive/round-02/A_corrections/logs/check_corrections.log) | 11941 |
+| `results/A_corrections/paper_candidate.tex` | [paper_candidate.tex](../../archive/round-02/A_corrections/paper_candidate.tex) | 9912 |
+| `results/A_corrections/proof.md` | [proof.md](../../archive/round-02/A_corrections/proof.md) | 28661 |
+| `results/A_corrections/results.json` | [results.json](../../archive/round-02/A_corrections/results.json) | 28968 |
+| `results/A_corrections/statement.md` | [statement.md](../../archive/round-02/A_corrections/statement.md) | 36455 |
+| `results/B_corollary2_bridge/check_heads.py` | [check_heads.py](../../archive/round-02/B_corollary2_bridge/check_heads.py) | 55638 |
+| `results/B_corollary2_bridge/limitations.md` | [limitations.md](../../archive/round-02/B_corollary2_bridge/limitations.md) | 11641 |
+| `results/B_corollary2_bridge/logs/check_heads.log` | [check_heads.log](../../archive/round-02/B_corollary2_bridge/logs/check_heads.log) | 6259 |
+| `results/B_corollary2_bridge/paper_candidate.tex` | [paper_candidate.tex](../../archive/round-02/B_corollary2_bridge/paper_candidate.tex) | 9980 |
+| `results/B_corollary2_bridge/proof.md` | [proof.md](../../archive/round-02/B_corollary2_bridge/proof.md) | 26884 |
+| `results/B_corollary2_bridge/results.json` | [results.json](../../archive/round-02/B_corollary2_bridge/results.json) | 17945 |
+| `results/B_corollary2_bridge/statement.md` | [statement.md](../../archive/round-02/B_corollary2_bridge/statement.md) | 20566 |
+| `results/C_budget_scale/README.md` | [README.md](../../archive/round-02/C_budget_scale/README.md) | 1684 |
+| `results/C_budget_scale/check_scale.log` | [d3_check_scale.log](../../archive/round-02/04_INDEPENDENT_REVIEW/logs/d3_check_scale.log) | 8147 |
+| `results/C_budget_scale/check_scale.py` | [check_scale.py](../../archive/round-02/C_budget_scale/check_scale.py) | 54560 |
+| `results/C_budget_scale/limitations.md` | [limitations.md](../../archive/round-02/C_budget_scale/limitations.md) | 7962 |
+| `results/C_budget_scale/logs/check_scale.rerun.log` | [check_scale.rerun.log](../../archive/round-02/C_budget_scale/logs/check_scale.rerun.log) | 8183 |
+| `results/C_budget_scale/paper_candidate.pdf` | [paper_candidate.pdf](../../archive/round-02/C_budget_scale/paper_candidate.pdf) | 181458 |
+| `results/C_budget_scale/paper_candidate.tex` | [paper_candidate.tex](../../archive/round-02/C_budget_scale/paper_candidate.tex) | 10143 |
+| `results/C_budget_scale/proof.md` | [proof.md](../../archive/round-02/C_budget_scale/proof.md) | 31211 |
+| `results/C_budget_scale/results.json` | [results.json](../../archive/round-02/C_budget_scale/results.json) | 19389 |
+| `results/C_budget_scale/results_manifest.json` | [results_manifest.json](../../archive/round-02/C_budget_scale/results_manifest.json) | 1403 |
+| `results/C_budget_scale/run.log` | [run.log](../../archive/round-02/C_budget_scale/run.log) | 8384 |
+| `results/C_budget_scale/statement.md` | [statement.md](../../archive/round-02/C_budget_scale/statement.md) | 34137 |
+| `results/D_PE_clarification/check_windows.py` | [check_windows.py](../../archive/round-02/D_PE_clarification/check_windows.py) | 28707 |
+| `results/D_PE_clarification/limitations.md` | [limitations.md](../../archive/round-02/D_PE_clarification/limitations.md) | 7936 |
+| `results/D_PE_clarification/logs/check_windows.log` | [check_windows.log](../../archive/round-02/D_PE_clarification/logs/check_windows.log) | 9404 |
+| `results/D_PE_clarification/proof.md` | [proof.md](../../archive/round-02/D_PE_clarification/proof.md) | 32771 |
+| `results/D_PE_clarification/results.json` | [results.json](../../archive/round-02/D_PE_clarification/results.json) | 14419 |
+| `results/D_PE_clarification/run.log` | [run.log](../../archive/round-02/D_PE_clarification/run.log) | 9441 |
+| `results/D_PE_clarification/statement.md` | [statement.md](../../archive/round-02/D_PE_clarification/statement.md) | 12442 |
+| `results/E_paper_integration/00_SUMMARY.md` | [00_SUMMARY.md](../../archive/round-02/E_paper_integration/00_SUMMARY.md) | 8353 |
+| `results/E_paper_integration/Makefile` | [Makefile](../../archive/round-02/E_paper_integration/Makefile) | 799 |
+| `results/E_paper_integration/README.md` | [README.md](../../archive/round-02/E_paper_integration/README.md) | 3873 |
+| `results/E_paper_integration/build_paper_candidates.py` | [build_paper_candidates.py](../../archive/round-02/E_paper_integration/build_paper_candidates.py) | 5443 |
+| `results/E_paper_integration/check_claims.py` | [check_claims.py](../../archive/round-02/E_paper_integration/check_claims.py) | 30752 |
+| `results/E_paper_integration/check_claims_results.json` | [check_claims_results.json](../../archive/round-02/E_paper_integration/check_claims_results.json) | 9907 |
+| `results/E_paper_integration/claim_evidence_table.md` | [claim_evidence_table.md](../../archive/round-02/E_paper_integration/claim_evidence_table.md) | 31195 |
+| `results/E_paper_integration/claims.json` | [claims.json](../../archive/round-02/E_paper_integration/claims.json) | 43825 |
+| `results/E_paper_integration/claims.py` | [claims.py](../../archive/round-02/E_paper_integration/claims.py) | 44093 |
+| `results/E_paper_integration/figures/fig_operator_gap.pdf` | [fig_operator_gap.pdf](../../archive/round-02/E_paper_integration/figures/fig_operator_gap.pdf) | 22082 |
+| `results/E_paper_integration/figures/fig_operator_gap_data.csv` | [fig_operator_gap_data.csv](../../archive/round-02/E_paper_integration/figures/fig_operator_gap_data.csv) | 5459 |
+| `results/E_paper_integration/logs/build_paper_candidates.log` | [build_paper_candidates.log](../../archive/round-02/E_paper_integration/logs/build_paper_candidates.log) | 602 |
+| `results/E_paper_integration/logs/check_claims.log` | [check_claims.log](../../archive/round-02/E_paper_integration/logs/check_claims.log) | 3036 |
+| `results/E_paper_integration/logs/make_claim_table.log` | [make_claim_table.log](../../archive/round-02/E_paper_integration/logs/make_claim_table.log) | 94 |
+| `results/E_paper_integration/logs/make_figure.log` | [make_figure.log](../../archive/round-02/E_paper_integration/logs/make_figure.log) | 274 |
+| `results/E_paper_integration/make_claim_table.py` | [make_claim_table.py](../../archive/round-02/E_paper_integration/make_claim_table.py) | 13266 |
+| `results/E_paper_integration/make_figure.py` | [make_figure.py](../../archive/round-02/E_paper_integration/make_figure.py) | 3852 |
+| `results/E_paper_integration/notation_map.md` | [notation_map.md](../../archive/round-02/E_paper_integration/notation_map.md) | 9595 |
+| `results/E_paper_integration/open_questions.md` | [open_questions.md](../../archive/round-02/E_paper_integration/open_questions.md) | 10455 |
+| `results/E_paper_integration/paper_candidates.pdf` | [paper_candidates.pdf](../../archive/round-02/E_paper_integration/paper_candidates.pdf) | 487150 |
+| `results/E_paper_integration/paper_candidates.tex` | [paper_candidates.tex](../../archive/round-02/E_paper_integration/paper_candidates.tex) | 69385 |
+| `results/E_paper_integration/related_work_comparison.md` | [related_work_comparison.md](../../archive/round-02/E_paper_integration/related_work_comparison.md) | 8257 |
+| `results/E_paper_integration/status_ledger.csv` | [status_ledger.csv](../../archive/round-02/E_paper_integration/status_ledger.csv) | 30945 |
+| `results/ROUND_02_REPORT.md` | [ROUND_02_REPORT.md](../../archive/round-02/ROUND_02_REPORT.md) | 30369 |
+| `results/pack_results.log` | [pack_results.log](../../archive/round-02/pack_results.log) | 927 |
+| `results/verify_inputs.log` | [verify_inputs.log](../../archive/round-02/verify_inputs.log) | 34 |
+| `results_manifest.json` | [results_manifest.json](../../archive/round-02/results_manifest.json) | 8462 |

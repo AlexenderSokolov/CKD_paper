@@ -1,0 +1,83 @@
+# D5 rerun
+# date_utc: 2026-11-24T17:04:52Z
+# cwd: /workspace/rethos/01M878471F4V67X1QJBQDF8BRQ/work/CKD_R01/results/A_normalization
+# command: python3 -I checks.py
+# python: Python 3.12.13
+# ---- stdout+stderr ----
+{"n_checks": 75, "n_pass": 75, "n_fail": 0, "all_pass": true, "wall_seconds": 0.047}
+PASS P1 | master == forward substitution (source)
+PASS P1 | master == direct triangular solve with random d (source)
+PASS P1 | master == direct solve (raw)
+PASS P1 | residual solves K(c.*r)=h  (source)
+PASS P1 | residual solves K(c.*r)=h  (raw)
+PASS P1 | d_t does not appear in v*
+PASS P1 | v* = y - r
+PASS P2 | FP(R A) = FP(A) for 5 random positive diagonals x 3 c
+PASS P2 | raw = row(raw)
+PASS P2 | source = row(source)
+PASS P2 | raw != source (this instance)
+PASS P2 | FP(correct(row(raw))) = FP(source)
+PASS P2 | correct(row(raw)) matrix != row(source) matrix (fixed points still equal)
+PASS P3 | closed form raw  v* = y - K^{-1} diag(kappa) y
+PASS P3 | closed form source  v* = y - diag(kappa) K^{-1} y
+PASS P3 | v_src - v_raw = [K^{-1}, diag(kappa)] y
+PASS P3 | commutator nonzero on this instance
+PASS P3 | kappa constant => raw FP = source FP
+PASS P3 | T=2 iff (kappa1==kappa2 or k21==0) for (1.00,2.00,0.50)
+PASS P3 | T=2 iff (kappa1==kappa2 or k21==0) for (2.00,2.00,0.50)
+PASS P3 | T=2 iff (kappa1==kappa2 or k21==0) for (1.00,3.00,0.00)
+PASS P4 | A_tt = 1 for A = diag(1/kappa) K
+PASS P4 | (I-A)^T = 0 when A_tt=1
+PASS P4 | T layers at eta=1 hit the fixed point exactly
+PASS P4 | v0=0: T-1 layers already suffice (v*_1 = 0)
+PASS P4 | generic v0: T-1 layers do not suffice
+PASS P4 | rho(I-Abar) = max_t |1 - Abar_tt|
+PASS P4 | (I-Abar)^T != 0 when Abar_tt != 1
+PASS P4 | eta*A_tt=2: iterates do not converge (oscillate, eigenvalue -1)
+PASS P5 | exponential kernel: L>0 on the causal block and 0 < Lbar_tt <= 1
+PASS P5 | row(L) != row(K) as matrices, but FP(row(L)) = FP(K) = FP(L)
+PASS P5 | signed kernel: Lbar_22 = 2.5 > 1 and rho(I-Lbar)=1.5 (eta=1 diverges)
+PASS P5 | signed kernel: depth iteration at eta=1 diverges geometrically
+PASS P5 | zero row sum: row(K) undefined (0/0)
+PASS P6 | exp(tilde h) = L = K/kappa_s
+PASS P6 | self score tilde h_tt = 0
+PASS P6 | matched denominators Z^- = Z^+
+PASS P6 | softmax weights = row-normalised L
+PASS P6 | uncorrected: self score = log kappa_t (varies)
+PASS P6 | uncorrected with BOS b=0: mismatch e^{log kappa_t}-1 = kappa_t-1
+PASS P6 | no single BOS bias b matches all t (score is log kappa_t)
+PASS P7 | mismatch FP = W^{-1} R W_< yhat
+PASS P7 | extra term v_mismatch - v_matched = W^{-1}(R-I)W_< yhat
+PASS P7 | mismatch changes the fixed point (this instance)
+PASS P7 | rho_t != 1 on this instance
+PASS P7 | constant rho != 1 is not a null operation (scales v*)
+PASS P8 | rho_t -> 1 as tau -> infinity
+PASS P8 | rho_t = 1 + (u_tt-b)/(tau*t) + O(tau^-2)  [tau=2000]
+PASS P8 | tau*(rho_t-1) -> (u_tt-b)/t
+PASS P8 | tau -> 0 with b!=0: rho_t degenerates (|rho-1| large), not 1
+PASS P8 | tau->0 with b!=0 but a dominant past source: rho_t -> 1 (masked, not matched)
+PASS P9 | linear kernel has negative entries (so no positive weights)
+PASS P9 | exp(score) != K entrywise
+PASS P9 | d=2: log|p_t.p_s| not additively separable (cross-difference != 0)
+PASS P9 | d=1, p>0: log(p_t p_s) is additively separable
+PASS P9 | source-corrected score is bilinear + column constant (separable)
+PASS P9 | augmented BOS (score kappa_t) matches raw-score denominators exactly
+PASS P9 | raw scores + softmax = row(K) exactly (exponential kernel)
+PASS P10 | zero kernel: update is the identity, every v is a fixed point
+PASS P10 | zero kernel violates kappa_t > 0
+PASS P10 | rank-one kernel: v*_t = u_{t-1} y_{t-1}/u_t (raw)
+PASS P10 | rank-one: r_t=0 for t>=2 iff u_t y_t is constant (y_t = c/u_t)
+PASS P10 | rank-one kernel: v*_t = u_t y_{t-1}/u_{t-1} (source)
+PASS EX | 2x2 FP raw = (0,1/2)
+PASS EX | 2x2 FP row(raw) = FP raw
+PASS EX | 2x2 FP source = (0,1)
+PASS EX | 2x2 FP row(source) = FP source
+PASS EX | 2x2 depth1 with L = (0,1) = FP(source) (unit diagonal, eta=1)
+PASS EX | 2x2 depth1 with row(L) = (0,1/2) != FP
+PASS EX | 2x2 depth2 with row(L) = (0,3/4) != FP
+PASS EX | 3x3 FP(source) = (0,2,-17/8)
+PASS EX | 3x3 depth3 with L equals FP (nilpotent, A_tt=1)
+PASS EX | 3x3 depth1 with L != FP
+PASS EX | 3x3 depth1 with row(L) != depth1 with L
+PASS EX | 3x3 depth3 with row(L) != FP
+# ---- exit code: 0 ----

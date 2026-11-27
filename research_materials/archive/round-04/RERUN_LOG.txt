@@ -1,0 +1,8 @@
+Round 04 rerun log (2026-11-25)
+python3 -I checks.py            (T1A)      exit 0  74/74 PASS
+python3 -I counterexamples.py   (T1B)      exit 0  5/5 PASS
+python3 -I counterexamples.py   (T1C)      exit 0  13/13 CONFIRMED
+python3 -I checks.py            (T1REV)    exit 0  28/28 PASS
+python3 -I checks.py            (T3)       exit 0  14/14 PASS
+python3 -I counterexamples.py   (T3)       exit 0  13/13 CONFIRMED
+pdflatex x2 paper_candidate.tex            exit 0  7 pages, 0 errors

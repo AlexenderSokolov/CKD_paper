@@ -1,0 +1,98 @@
+==============================================================================
+CKD R02 Task B -- check_heads.py
+2026-11-25T03:29:51.910752+00:00
+python 3.12.13 ; sympy 1.14.0
+==============================================================================
+[  A1] PASS | A_geometry       | eq:block four-block identity
+          C^T G C equals the four-block expression of eq:block
+[  A2] PASS | A_geometry       | Theorem 3 forward (Q in O(d))
+          C^T G C - G simplifies to 0 under c^2+s^2=1
+[  A3] PASS | A_geometry       | Theorem 3 converse blocks
+          (1,1) = I + tau^2(A2^T A2 - I); A2^T(A1+tau I)=tau I forces A1=tau(A2-I)
+[  A4] PASS | A_geometry       | R = G_tau^{1/2} closed form
+          R^2 = G_tau and R = R^T (explicit, no equation solving)
+[  A5] PASS | A_geometry       | eigenvalues 1+-tau
+          eigenvalues {1+tau (x3), 1-tau (x3)}, positive iff |tau|<1
+[  A6] PASS | A_geometry       | p_t^T G p_t constant, exact
+          C^TG C=G and p_t^T G p_t = s_tau^2 exactly for 4 rational Q
+[  A7] PASS | A_geometry       | G_tau PD iff |tau|<1
+          1-tau^2 > 0 on the tested grid; G_tau PD iff |tau|<1
+[  B1] PASS | B_normalisation  | pbar unit, h~_{tt}=0
+          pbar_t^T G pbar_t = 1 and h~_{tt} = 0 exactly for t=1..6
+[  B2] PASS | B_normalisation  | y_t = B_Q p_t
+          y_t = B_Q p_t = x_{t+1} exactly for t=1..5
+[  B3] PASS | B_normalisation  | tr(B_Q G^-1 B_Q^T)=d/(1-tau^2)
+          B_Q G^-1 B_Q^T = I/(1-tau^2); trace = 25/7 = d/(1-tau^2)
+[  B4] PASS | B_normalisation  | W_g phi = B_Q p (degree-1)
+          B_Q R^{-1} R p = B_Q p symbolically (degree-1 block only)
+[  B5] PASS | B_normalisation  | feature map inner product = exp(p^T G q)
+          inner product of the truncated feature map = truncated exp(p^T G q)
+[  C1] PASS | C_attention      | q/k dot products = h~
+          both scores equal the source-corrected exponent h~
+[  C2] PASS | C_attention      | exp(h~)=L, self score 0
+          h~ = p^T G q - q^T G q ; self score is identically 0
+[  C3] PASS | C_attention      | head - = -eta L v
+          head - = -eta L v, generic symbolic unit lower triangular L
+[  C4] PASS | C_attention      | head + = +eta (L-I) yhat
+          head + = eta (L-I) yhat ; slot s carries y_{s-1}, key p_{s-1}
+[  C5] PASS | C_attention      | heads + residual = CKD step
+          two heads + residual reproduce eq:direct with A=L
+[  C6] PASS | C_attention      | softmax denominators match
+          Z^- = Z^+ because h~_{tt}=0 and the BOS score is 0
+[  C7] PASS | C_attention      | softmax heads = Lbar update
+          softmax heads = -eta Lbar v and +eta (Lbar-Dbar) yhat
+[  C8] PASS | C_attention      | FP(L)=FP(Lbar)
+          residual_{Lbar} = D^{-1} residual_L, so the zero sets coincide
+[  C9] PASS | C_attention      | I-Lbar split (diagonal + lower)
+          row-softmax operator splits into a diagonal part and a strictly-lower part
+[ C10] PASS | C_attention      | temperature != 1 changes the matrix
+          vartheta=2 keeps diag=1 (still triangular/nilpotent) but changes the fixed point
+[ C11] PASS | C_attention      | literal q/k/v tensor sums = eq:direct (50 dps)
+          literal q/k/v slot sums equal eq:direct at 50 digits
+[  D1] PASS | D_depth          | (I-L)^T = 0 (generic L)
+          (I-L)^T = 0 exactly for T=2..6, any unit lower triangular L
+[  D2] PASS | D_depth          | T layers reach v* exactly
+          exact Fraction arithmetic: |v^(T) - v*| = 0, |v^(T-1)-v*| may be > 0
+[  D3] PASS | D_depth          | T-1 layers suffice when v^0=0
+          T-1 = 4 layers reach v* exactly when v^0 = 0
+[  D4] PASS | D_depth          | 2x2 row-softmax finite-layer counterexample
+          row-softmax error at layer T=2 is -c^3 u/(1+c)^2 != 0; the L-head is exact
+[  D5] PASS | D_depth          | finite-layer error formulas
+          at l=T: ||(I-L)^T|| = 0 but ||(I-Lbar)^T|| > 0 (exact)
+[  D6] PASS | D_depth          | spectral radii
+          rho(I-L)=0 (nilpotent); 0 <= rho(I-Lbar) < 1
+[  D7] PASS | D_depth          | diagonal perturbation destroys nilpotency
+          eps=0 gives 0; eps>0 gives a nonzero T-layer error (exact)
+[  D8] PASS | D_depth          | fixed depth l<T: (I-L)^l != 0 (positive L)
+          every l-th subdiagonal entry of (I-L)^l is a nonzero signed sum (l<T)
+[  D9] PASS | D_depth          | concrete T=4: depth 2 fails, depth 3 exact
+          T=4: depth 2 error (row 4) = -3*sqrt(109)*exp(-147/109)/109 != 0; depth 3 exact
+[  E1] PASS | E_Q_dependence   | weights depend on (d,tau) only
+          weight specification contains only d, tau (no Q, no data)
+[  E2] PASS | E_Q_dependence   | same weights, different data
+          the same (d,tau)-weights see different score tables for different Q
+[  E3] PASS | E_Q_dependence   | HS norm uniform in Q
+          trace = d/(1-tau^2) for Q = rotation, I, -I
+[  E4] PASS | E_Q_dependence   | no circularity (Q only via data)
+          fixed points differ across Q although the weights are identical
+[  F1] PASS | F_causality      | index audit t=1..4
+          for t=1..4 the largest target index read by head + is t-1
+[  F2] PASS | F_causality      | failure modes if shifted wrongly
+          (a) unshifted value would read x_{t+1}; (b) unshifted key changes the RHS
+[  G1] PASS | G_boundaries     | tau=0 admissible
+          tau=0: A_1=0, G_0=I, orbit energy constant; excluded by Cor.2 without need
+[  G2] PASS | G_boundaries     | p_1=0 undefined
+          p_1=0 => s_tau^2=0; pbar is undefined (0/0). Cor.2 must exclude it
+[  G3] PASS | G_boundaries     | tau->1 budget divergence
+          d/(1-tau^2) increases without bound as |tau| -> 1
+[  G4] PASS | G_boundaries     | Q=+-I
+          Q=+-I satisfy the isometry exactly; A_1=0 resp. A_1=-2*tau*I
+[  H1] PASS | H_numeric_aux    | depth-T equals fixed point (float)
+          float: max|v^(T)-v*| < 1e-6 for T<=40; larger T loses precision (cond L grows)
+[  H2] PASS | H_numeric_aux    | residual energy under budget (float)
+          sum ||r_t||^2 = 4.646596 <= e*d/(1-tau^2) = 5.974246
+[  H3] PASS | H_numeric_aux    | L vs Lbar finite layer (float)
+          same fixed point; L-head exact at T layers; Lbar-head not
+------------------------------------------------------------------------------
+TOTAL 45  PASS 45  FAIL 0
+wrote results.json

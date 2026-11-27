@@ -1,0 +1,10 @@
+ledger: 60 claims -> status_ledger.csv, claims.json
+        status counts: conditional=2, definition=1, proved=47, refuted=1, refuted_as_stated=5, unverified=4
+labels: 72 defined, 51 referenced, 30 claim rows linked
+wrote /tmp/r02_run/results/E_paper_integration/figures/fig_operator_gap_data.csv (120 rows)
+        wrote /tmp/r02_run/results/E_paper_integration/figures/fig_operator_gap.pdf
+        lambda (t=120) = 0.487148824464938   [reference 0.4871488244649378]
+        lower bound       = 0.472269483214501
+checks: checks: 20  pass: 20  fail: 0
+pdflatex: ok, 20 pages, 0 overfull boxes
+BUILD OK

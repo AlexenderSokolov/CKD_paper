@@ -1,0 +1,431 @@
+{
+  "task": "R02 Task D (D_PE_clarification)",
+  "generated_utc": "2026-11-25T02:53:12Z",
+  "environment": {
+    "python": "3.12.13",
+    "numpy": "2.5.3",
+    "sympy": "1.14.0",
+    "platform": "Linux-6.6.95.bck.4-rc5-amd64-x86_64-with-glibc2.35"
+  },
+  "status_semantics": "check-level `status` describes the algebraic fact certified by that check. Proposition-level adjudication lives in `status_table`, using only proved/conditional/unverified/refuted/blocked. A passing script is reproducibility evidence, not a proof; proofs are in proof.md.",
+  "main_theorem": {
+    "statement": "If sum_{s=t}^{t+L-1} u_s u_s^T >= mu I for all t (||u_s||=1), then ||P_{t+L-1}...P_t|| <= (1 - mu/(4L^2))^{1/2} < 1 for all t, hence ||E_t|| <= q^{floor(t/L)} ||E_0|| -> 0 geometrically.",
+    "q": "sqrt(1 - mu/(4 L^2))",
+    "status": "proved",
+    "scope": "all dimensions d>=1; requires (a) exact realizability, (b) fixed-gain projection, (c) bounded kappa_t for operator recovery"
+  },
+  "checks": [
+    {
+      "id": "D0.1",
+      "section": "D0",
+      "claim": "exact symbolic: I - Phi^T Phi = sum_s a_s a_s^T for rational unit vectors (d,L) in {(2,2),(3,3),(3,3)}",
+      "passed": true,
+      "detail": "identity holds exactly on all cases",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "D0.2",
+      "section": "D0",
+      "claim": "numeric: max |(I - Phi^T Phi) - H| over 500 random (d<=5,L<=7)",
+      "passed": true,
+      "detail": "max abs error = 5.551e-16",
+      "exact_arithmetic": false,
+      "auxiliary_numeric": true,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "D1.1",
+      "section": "D1",
+      "claim": "period-4 orbit e1,e2,-e1,-e2: every length-4 window Gram = 2 I exactly",
+      "passed": true,
+      "detail": "G_4 = [[2, 0], [0, 2]]",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "D1.2",
+      "section": "D1",
+      "claim": "D3 => D2: lambda_min(S_T/T) >= (mu/L)(1 - L/T) on all integer T in [L,60) for (L,mu)=(4,2)",
+      "passed": true,
+      "detail": "inequality holds for all tested integer T (exact Rational arithmetic)",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "D2.1",
+      "section": "D2",
+      "claim": "rotation by pi/2 (e1,e2,-e1,-e2): product P_4...P_1 = 0 exactly, so ||Phi||=0",
+      "passed": true,
+      "detail": "Phi = [[0, 0], [0, 0]]",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "D2.2",
+      "section": "D2",
+      "claim": "same orbit satisfies D3 with (L,mu)=(2,1): every 2-window Gram = I",
+      "passed": true,
+      "detail": "G(e1,e2)=G(e2,-e1)=I",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "D3.1",
+      "section": "D3",
+      "claim": "log-t orbit: lambda_min(S_T/T) -> 1/2 - 1/(2 sqrt5) = 0.276393... (D2 holds)",
+      "passed": true,
+      "detail": "numeric T=400000: lambda_min(S_T/T)=0.276393, target=0.276393",
+      "exact_arithmetic": false,
+      "auxiliary_numeric": true,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "D3.2",
+      "section": "D3",
+      "claim": "explicit bound |z_T| <= (T+1)/sqrt5 + 1 + 2 log T holds at T in the sample",
+      "passed": true,
+      "detail": "max(|z_T|-bound) = -8.662",
+      "exact_arithmetic": false,
+      "auxiliary_numeric": true,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "D4.1",
+      "section": "D4",
+      "claim": "log-t orbit violates D3: length-20 window lambda_min <= 20 sin^2(w_t/2) -> 0",
+      "passed": true,
+      "detail": "sample (t, lam_min, L sin^2(w/2)): (10,1.87e+00,5.15e+00); (100,5.56e-02,1.51e-01); (1000,6.53e-04,1.77e-03); (10000,6.64e-06,1.80e-05); (100000,6.65e-08,1.80e-07)",
+      "exact_arithmetic": false,
+      "auxiliary_numeric": true,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "D5.1",
+      "section": "D5",
+      "claim": "block orbit: a length-7 window inside a constant run has Gram = 7 e1 e1^T, lambda_min = 0 exactly (D3 fails for every L that fits a run)",
+      "passed": true,
+      "detail": "G = [[7, 0], [0, 0]]; eigenvalues [7, 0]",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "D5.2",
+      "section": "D5",
+      "claim": "block orbit recovery: prod_k cos^2(delta_k) = exp(-sum delta^2 + O(...)) -> 0 (sum 1/k diverges), so ||E_t|| -> 0 while D3 fails",
+      "passed": true,
+      "detail": "log prod at K=1,10,100,1000,4000: -1.231, -3.262, -5.535, -7.834, -9.220",
+      "exact_arithmetic": false,
+      "auxiliary_numeric": true,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "D6.1",
+      "section": "D6",
+      "claim": "amplitude family: raw length-2 window Gram >= alpha (uniform) but direction window Gram -> 0; hence raw SW-PE does NOT imply direction SW-PE",
+      "passed": true,
+      "detail": "raw min lam=2.0000; dir min lam early=4.996e-03, late=5.556e-08",
+      "exact_arithmetic": false,
+      "auxiliary_numeric": true,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "D7.2",
+      "section": "D7",
+      "claim": "d=2, L=d, u_s=e_s: G=I exactly and Phi=P_d...P_1=0 exactly",
+      "passed": true,
+      "detail": "||Phi||=0, mu=1, q_bound=(1-1/(4*2^2))^0.5=0.9682",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "D7.3",
+      "section": "D7",
+      "claim": "d=3, L=d, u_s=e_s: G=I exactly and Phi=P_d...P_1=0 exactly",
+      "passed": true,
+      "detail": "||Phi||=0, mu=1, q_bound=(1-1/(4*3^2))^0.5=0.9860",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "D7.4",
+      "section": "D7",
+      "claim": "d=4, L=d, u_s=e_s: G=I exactly and Phi=P_d...P_1=0 exactly",
+      "passed": true,
+      "detail": "||Phi||=0, mu=1, q_bound=(1-1/(4*4^2))^0.5=0.9922",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "D8.1",
+      "section": "D8",
+      "claim": "d=2,L=2: at rational angle cos=3/5, lambda_min(G)=1-cos=2/5 and ||P_2 P_1||^2=cos^2=9/25 exactly",
+      "passed": true,
+      "detail": "lambda_min=2/5, ||Phi||^2=9/25",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "D8.2",
+      "section": "D8",
+      "claim": "explicit bound holds and is loose: (1-mu/(4L^2)) = 39/40 >= ||Phi||^2 = 9/25",
+      "passed": true,
+      "detail": "q_bound^2 = 39/40 = 0.9750, ||Phi||^2 = 0.3600",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "D8.3",
+      "section": "D8",
+      "claim": "sharp constant for d=2,L=2: q*(mu) = 1-mu  (attained at the two-direction window)",
+      "passed": true,
+      "detail": "derivation: constraint lambda_min=1-cos(theta)>=mu forces cos(theta)<=1-mu; ||Phi||=cos(theta); so sup = 1-mu",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "D9.1",
+      "section": "D9",
+      "claim": "near-collinear windows (L-1 copies of e1 + one 3-4-5 direction): ||Phi||^2 <= 1 - mu/(4L^2) for L in {2,3,4,8}",
+      "passed": true,
+      "detail": "all pass; smallest slack qb^2-||Phi||^2 = 0.6150",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "D10.1",
+      "section": "D10",
+      "claim": "necessity refutation (structural): block orbit has rank-one windows (D3 fails, D5.1) yet ||E_t|| -> 0 (D5.2); hence 'D3 necessary' is refuted",
+      "passed": true,
+      "detail": "combines exact D5.1 (lambda_min=0 in constant runs) with aux D5.2 (product -> 0); the analytic proof is R9 in proof.md",
+      "exact_arithmetic": false,
+      "auxiliary_numeric": false,
+      "status": "refuted",
+      "status_note": "refuted"
+    },
+    {
+      "id": "D11.1",
+      "section": "D11",
+      "claim": "single direction repeated (mu=0): G = L e1 e1^T (lambda_min=0), Phi = P_e1 is a projection with ||Phi||=1 (no contraction)",
+      "passed": true,
+      "detail": "eigenvalues G=[3, 0], ||Phi||=1",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "D12.1",
+      "section": "D12",
+      "claim": "||P_L...P_1|| = ||P_1...P_L|| exactly (transpose reverses order, norm invariant)",
+      "passed": true,
+      "detail": "norms equal",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "D12.2",
+      "section": "D12",
+      "claim": "right-multiplication recursion E_{(k+1)L} = E_{kL}(P_{kL+1}...P_{(k+1)L}) matches the direct product E_0 P_1...P_{2L}",
+      "passed": true,
+      "detail": "E_2L matches",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "D13.1",
+      "section": "D13",
+      "claim": "d=2,L=2, mu=2/5: q* = 1-mu = 3/5 < q_bound = sqrt(39/40) ~ 0.9874",
+      "passed": true,
+      "detail": "q*=0.6000, q_bound=0.9874",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "D14.1",
+      "section": "D14",
+      "claim": "condition-number bound (correct direction): lambda_max >= L/d => mu/(4L^2) >= 1/(4 d kappa L), hence q <= (1 - 1/(4 d kappa L))^{1/2}",
+      "passed": true,
+      "detail": "kappa=4=4.000, mu/(4L^2)=0.0250 >= 1/(4 d kappa L)=0.0156; lambda_max=8/5 >= L/d=1",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "D14.2",
+      "section": "D14",
+      "claim": "guard: the earlier (wrong-direction) form q <= (1-1/(4 kappa L))^{1/2} is FALSE here: 1 - mu/(4L^2) > 1 - 1/(4 kappa L)",
+      "passed": true,
+      "detail": "1-mu/(4L^2)=0.9750 > 1-1/(4 kappa L)=0.9688",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "D15.1",
+      "section": "D15",
+      "claim": "numeric search over 30000 random windows: lambda_min(H)*(4L^2)/mu >= 1 (i.e. lambda_min(H) >= mu/(4L^2)); smallest observed ratio",
+      "passed": true,
+      "detail": "violations=0; min ratio = 4.0000",
+      "exact_arithmetic": false,
+      "auxiliary_numeric": true,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "D15.2",
+      "section": "D15",
+      "claim": "direct: ||Phi||^2 <= 1 - mu/(4L^2) over 30000 random windows",
+      "passed": true,
+      "detail": "violations=0; max(||Phi||^2 - q_bound^2) = 0.000e+00",
+      "exact_arithmetic": false,
+      "auxiliary_numeric": true,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "D16.1",
+      "section": "D16",
+      "claim": "m=2: any window whose direction set has mod-pi diameter >= 2h satisfies lambda_min(G) >= 2 sin^2 h (D6' => D3), over random sets with L<=11",
+      "passed": true,
+      "detail": "min lambda_min/(2 sin^2 h) = 1.000074 (>=1); equality attained at the two-point window (see D8)",
+      "exact_arithmetic": false,
+      "auxiliary_numeric": true,
+      "status": "proved",
+      "status_note": "proved"
+    }
+  ],
+  "status_table": [
+    {
+      "item": "D3 (norm-one sliding-window PE) definition",
+      "status": "proved",
+      "note": "definition fixed in statement.md Sec.1; quantifiers checked independently of D1"
+    },
+    {
+      "item": "Lemma 1.1 raw vs direction PE",
+      "status": "proved",
+      "note": "equivalence under two-sided norm bounds; separation without upper bound"
+    },
+    {
+      "item": "R1 D3 => D2",
+      "status": "proved"
+    },
+    {
+      "item": "R2 D2 =/=> D3 (log-t)",
+      "status": "proved"
+    },
+    {
+      "item": "R3 D1 strictly weaker",
+      "status": "proved"
+    },
+    {
+      "item": "R4 D3 => D4 (m=2)",
+      "status": "proved"
+    },
+    {
+      "item": "R5 D4 =/=> D3",
+      "status": "proved"
+    },
+    {
+      "item": "R6 D6 =/=> D3 ; D6' (mod-pi diameter) <=> D3 up to 2L (m=2)",
+      "status": "proved"
+    },
+    {
+      "item": "R7 / T1 D3 => D5, geometric recovery (any d)",
+      "status": "proved",
+      "note": "q=(1-mu/(4L^2))^{1/2}"
+    },
+    {
+      "item": "R8 D5 => every window full rank",
+      "status": "proved"
+    },
+    {
+      "item": "R8 D5 => D3",
+      "status": "unverified",
+      "note": "not proved here"
+    },
+    {
+      "item": "R9 D3 is not necessary for recovery",
+      "status": "refuted",
+      "note": "refuted as a necessary condition; counterexample proved"
+    },
+    {
+      "item": "R10 every-window-full-rank not sufficient",
+      "status": "proved"
+    },
+    {
+      "item": "R11 periodic D2 <=> D3",
+      "status": "proved"
+    },
+    {
+      "item": "T2 optimal constant exists (compactness)",
+      "status": "proved"
+    },
+    {
+      "item": "T3 m=2 sharper rate exp(-2h0^2/(L-1))",
+      "status": "proved"
+    },
+    {
+      "item": "F1 finite-horizon T >= (8L^3/mu) log(1/eps)",
+      "status": "proved"
+    },
+    {
+      "item": "F2 L=L(T) uniform rate",
+      "status": "conditional"
+    },
+    {
+      "item": "L -> infinity monotonicity of q*",
+      "status": "unverified"
+    },
+    {
+      "item": "novelty of projection-product contraction",
+      "status": "unverified",
+      "note": "independent proof, not claimed original"
+    }
+  ],
+  "counts": {
+    "total": 29,
+    "passed": 29,
+    "failed": 0
+  }
+}

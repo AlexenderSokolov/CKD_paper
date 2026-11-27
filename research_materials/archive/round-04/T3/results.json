@@ -1,0 +1,439 @@
+{
+  "deliverable": "T3",
+  "date": "2026-11-25",
+  "setting": "finite period P; features phi_t; kappa_t=<phi_t,phi_t>; y_t=W_g phi_t; raw-CKD target h_t=kappa_t y_t",
+  "verdicts": {
+    "T3-1_realisability_criterion": "proved_independent",
+    "T3-2_exact_period_residual": "proved_independent",
+    "T3-3_bounds": "proved_independent",
+    "T3-4_T2_sec4_3_lower_bound": "refuted",
+    "T3-5_no_uniform_lower_bound": "proved_independent",
+    "T3-6_finite_vs_general_orbit": "proved_independent",
+    "T3-7_kappa_constant_corollary": "proved_independent",
+    "T3-8_kappa_nonconst_implies_failure": "refuted"
+  },
+  "examples": {
+    "A_9_7_linear": {
+      "example": "9/7, K=p.q",
+      "period_T": 3,
+      "kappa": [
+        "5",
+        "13",
+        "10"
+      ],
+      "y": [
+        "-3",
+        "1",
+        "2"
+      ],
+      "h": [
+        "-15",
+        "13",
+        "20"
+      ],
+      "gram": [
+        [
+          "5",
+          "-4",
+          "-1"
+        ],
+        [
+          "-4",
+          "13",
+          "-9"
+        ],
+        [
+          "-1",
+          "-9",
+          "10"
+        ]
+      ],
+      "rank_Phi": 2,
+      "dim_V": 2,
+      "dim_N": 1,
+      "realisable": false,
+      "dist2": "108",
+      "dist": 10.392304845413264,
+      "residual": [
+        "9/7",
+        "9/7",
+        "9/7"
+      ],
+      "rnorm2": "243/49",
+      "max_abs_r": 1.2857142857142858,
+      "Wstar": [
+        "-310/49",
+        "-430/49"
+      ],
+      "eigen_G": [
+        2.6546001487029732e-15,
+        7.0,
+        21.0
+      ],
+      "cond_G": Infinity
+    },
+    "A_prime_9_7_affine": {
+      "example": "9/7, K=1+p.q",
+      "period_T": 3,
+      "kappa": [
+        "6",
+        "14",
+        "11"
+      ],
+      "y": [
+        "-3",
+        "1",
+        "2"
+      ],
+      "h": [
+        "-18",
+        "14",
+        "22"
+      ],
+      "gram": [
+        [
+          "6",
+          "-3",
+          "0"
+        ],
+        [
+          "-3",
+          "14",
+          "-8"
+        ],
+        [
+          "0",
+          "-8",
+          "11"
+        ]
+      ],
+      "rank_Phi": 3,
+      "dim_V": 3,
+      "dim_N": 0,
+      "realisable": true,
+      "dist2": "0",
+      "dist": 0.0,
+      "residual": [
+        "0",
+        "0",
+        "0"
+      ],
+      "rnorm2": "0",
+      "max_abs_r": 0.0,
+      "Wstar": [
+        "6",
+        "-8",
+        "-8"
+      ],
+      "eigen_G": [
+        2.9999999999999996,
+        7.000000000000001,
+        21.0
+      ],
+      "cond_G": 7.000000000000001
+    },
+    "B_pm4_5_affine": {
+      "example": "+-4/5, K=1+p.q",
+      "period_T": 6,
+      "kappa": [
+        "6",
+        "3",
+        "6",
+        "6",
+        "3",
+        "6"
+      ],
+      "y": [
+        "-1",
+        "-2",
+        "-1",
+        "1",
+        "2",
+        "1"
+      ],
+      "h": [
+        "-6",
+        "-6",
+        "-6",
+        "6",
+        "6",
+        "6"
+      ],
+      "gram": [
+        [
+          "6",
+          "2",
+          "-3",
+          "-4",
+          "0",
+          "5"
+        ],
+        [
+          "2",
+          "3",
+          "2",
+          "0",
+          "-1",
+          "0"
+        ],
+        [
+          "-3",
+          "2",
+          "6",
+          "5",
+          "0",
+          "-4"
+        ],
+        [
+          "-4",
+          "0",
+          "5",
+          "6",
+          "2",
+          "-3"
+        ],
+        [
+          "0",
+          "-1",
+          "0",
+          "2",
+          "3",
+          "2"
+        ],
+        [
+          "5",
+          "0",
+          "-4",
+          "-3",
+          "2",
+          "6"
+        ]
+      ],
+      "rank_Phi": 3,
+      "dim_V": 3,
+      "dim_N": 3,
+      "realisable": false,
+      "dist2": "24",
+      "dist": 4.898979485566356,
+      "residual": [
+        "-4/5",
+        "4/5",
+        "-4/5",
+        "4/5",
+        "-4/5",
+        "4/5"
+      ],
+      "rnorm2": "96/25",
+      "max_abs_r": 0.8,
+      "Wstar": [
+        "2/5",
+        "64/15",
+        "-44/15"
+      ],
+      "eigen_G": [
+        -4.07349320617767e-15,
+        -4.67541459671538e-16,
+        8.469386766585131e-18,
+        5.999999999999997,
+        6.000000000000001,
+        18.0
+      ],
+      "cond_G": Infinity
+    },
+    "B_prime_pm4_5_linear": {
+      "example": "+-4/5, K=p.q",
+      "period_T": 6,
+      "kappa": [
+        "5",
+        "2",
+        "5",
+        "5",
+        "2",
+        "5"
+      ],
+      "y": [
+        "-1",
+        "-2",
+        "-1",
+        "1",
+        "2",
+        "1"
+      ],
+      "h": [
+        "-5",
+        "-4",
+        "-5",
+        "5",
+        "4",
+        "5"
+      ],
+      "gram": [
+        [
+          "5",
+          "1",
+          "-4",
+          "-5",
+          "-1",
+          "4"
+        ],
+        [
+          "1",
+          "2",
+          "1",
+          "-1",
+          "-2",
+          "-1"
+        ],
+        [
+          "-4",
+          "1",
+          "5",
+          "4",
+          "-1",
+          "-5"
+        ],
+        [
+          "-5",
+          "-1",
+          "4",
+          "5",
+          "1",
+          "-4"
+        ],
+        [
+          "-1",
+          "-2",
+          "-1",
+          "1",
+          "2",
+          "1"
+        ],
+        [
+          "4",
+          "-1",
+          "-5",
+          "-4",
+          "1",
+          "5"
+        ]
+      ],
+      "rank_Phi": 2,
+      "dim_V": 2,
+      "dim_N": 4,
+      "realisable": false,
+      "dist2": "24",
+      "dist": 4.898979485566356,
+      "residual": [
+        "-1",
+        "1",
+        "-1",
+        "1",
+        "-1",
+        "1"
+      ],
+      "rnorm2": "6",
+      "max_abs_r": 1.0,
+      "Wstar": [
+        "10/3",
+        "-5/3"
+      ],
+      "eigen_G": [
+        -1.908052246566718e-15,
+        -5.693827442546745e-16,
+        1.4052011833307367e-16,
+        1.2141814743695328e-15,
+        6.0,
+        18.0
+      ],
+      "cond_G": Infinity
+    }
+  },
+  "checks": [
+    {
+      "id": "CK-01",
+      "name": "h in ran(Ev_P) <=> r = 0 on 300 random exact instances",
+      "status": "PASS",
+      "detail": "300/300 agree; 139/300 are genuine failures (r != 0)"
+    },
+    {
+      "id": "CK-02",
+      "name": "closed form r = Z(Z^T(D+L)Z)^{-1}Z^T h equals exact fixed point of period map",
+      "status": "PASS",
+      "detail": "9/7 linear:ok; 9/7 affine:ok; 4/5 affine:ok; 4/5 linear:ok; 4/5 affine eta=1/2:ok; 4/5 affine eta=3/4:ok; 4/5 affine eta=3/2:ok"
+    },
+    {
+      "id": "CK-03",
+      "name": "60 periods of exact iteration converge to the closed form",
+      "status": "PASS",
+      "detail": "9/7 linear: max|sim-formula|=0.00e+00, 4/5 affine: max|sim-formula|=0.00e+00"
+    },
+    {
+      "id": "CK-04",
+      "name": "constant kappa (all 1) => h realisable and r = 0",
+      "status": "PASS",
+      "detail": "kappa=['1', '1', '1', '1', '1', '1'], rank=2, r=['0', '0', '0', '0', '0', '0']"
+    },
+    {
+      "id": "CK-05",
+      "name": "strictly PD exponential kernel, distinct points: rank=P => r = 0",
+      "status": "PASS",
+      "detail": "P=3: kappa=(148.413,442413,22026.5), rank=3, max|r|=4.44e-16; P=5: rank=5, max|r|=8.88e-16"
+    },
+    {
+      "id": "CK-06",
+      "name": "repeated/collinear points: rank Phi = dim V, not the period length",
+      "status": "PASS",
+      "detail": "8 positions on one line -> rank=1"
+    },
+    {
+      "id": "CK-07",
+      "name": "dist/sigma_max(M_N) <= ||r|| <= dist/sigma_min(M_N)",
+      "status": "PASS",
+      "detail": "9/7 linear: 2.22692 <= 2.22692 <= 2.22692; 4/5 affine: 1.31886 <= 1.95959 <= 1.95959; 4/5 linear: 1.48221 <= 2.44949 <= 4.54355"
+    },
+    {
+      "id": "CK-08",
+      "name": "criterion and residual multiset invariant under cyclic rotation of the period",
+      "status": "PASS",
+      "detail": "r base = ['-4/5', '4/5', '-4/5', '4/5', '-4/5', '4/5']; all 5 rotations give the same multiset"
+    },
+    {
+      "id": "CK-09",
+      "name": "periodic residual independent of the initial W_0",
+      "status": "PASS",
+      "detail": "W_0=[7, -3, 5], max|r-r*|=5.60e-14"
+    },
+    {
+      "id": "CK-10",
+      "name": "for constant step eta in (0,2) the zero/non-zero criterion is unchanged",
+      "status": "PASS",
+      "detail": "eta=1/2 4/5 affine: zero=False, formula=fixedpoint; eta=1/2 9/7 affine: zero=True, formula=fixedpoint; eta=3/4 4/5 affine: zero=False, formula=fixedpoint; eta=3/4 9/7 affine: zero=True, formula=fixedpoint; eta=3/2 4/5 affine: zero=False, formula=fixedpoint; eta=3/2 9/7 affine: zero=True, formula=fixedpoint"
+    },
+    {
+      "id": "CK-11",
+      "name": "post-update identity W_t phi_t = kappa_t y_t holds identically (tautology)",
+      "status": "PASS",
+      "detail": "it cannot be used as evidence of prediction consistency (cf. T1REV C-04)"
+    },
+    {
+      "id": "CK-12",
+      "name": "dist_F(h,ranEv_P) <= ||kappa-kappa_bar||_inf * ||Phi||_2 * ||B||_2",
+      "status": "PASS",
+      "detail": "9/7 linear: dist=10.39 <= 28.08; 4/5 affine: dist=4.899 <= 12"
+    },
+    {
+      "id": "CK-13",
+      "name": "exact identities: 9/7 orbit r=9/7 and 4 r_2+10 r_3=18; 4/5 orbit r=(+-4/5)",
+      "status": "PASS",
+      "detail": "r97=['9/7', '9/7', '9/7'], r45=['-4/5', '4/5', '-4/5', '4/5', '-4/5', '4/5']"
+    },
+    {
+      "id": "CK-14",
+      "name": "manuscript metric control (G_1/2, 9/7 orbit) has kappa_t=7 and h=7y realisable",
+      "status": "PASS",
+      "detail": "kappa=['7', '7', '7'], interpolant W=['-7', '-7'], all 3 constraints hold=True -> r=0 (Corollary 1.1)"
+    }
+  ],
+  "checks_total": 14,
+  "checks_pass": 14
+}

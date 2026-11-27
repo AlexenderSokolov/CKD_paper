@@ -1,0 +1,96 @@
+==============================================================================
+finite_depth_grid.py -- context length x iteration depth
+==============================================================================
+python : 3.12.13 | numpy: 2.5.3
+platform: Linux-6.6.95.bck.4-rc5-amd64-x86_64-with-glibc2.35
+
+wrote outputs/finite_depth_grid.csv (614 rows)
+wrote outputs/a5_exact_check.csv (117 rows, formula matches 117/117)
+
+B1: lambda = lim ||W_* - W_T||_2 (T=400) = 0.4871488244649378
+    (R01-B archived value 0.4871488244649378; 364/(545*sqrt2) = 0.4722694832145014)
+
+B1 grid highlights (source-normalized, eta=1):
+  T   ell  finite-layer err_inf   pred.err(last)   operator err   op.err(fixed point)
+    8    1  7.599e+00        7.599e+00        16.783710      0.487149
+    8    4  2.261e+01        2.261e+01        19.317841      0.487149
+    8    7  1.110e-15        1.235e-05        0.487149      0.487149
+    8    8  1.110e-15        1.235e-05        0.487149      0.487149
+   16    1  1.700e+01        1.700e+01        78.819739      0.487149
+   16    4  1.327e+03        1.327e+03        2438.984978      0.487149
+   16   15  6.128e-14        3.166e-11        0.487149      0.487149
+   16   16  5.596e-14        3.154e-11        0.487149      0.487149
+   24    1  2.640e+01        2.640e+01        186.115649      0.487149
+   24    4  9.308e+03        9.308e+03        26138.817713      0.487149
+   24   23  1.512e-11        1.512e-11        0.487149      0.487149
+   24   24  1.512e-11        1.512e-11        0.487149      0.487149
+  -> finite-layer error is 0 for ell >= T, while the operator error stays
+     at the fixed-point value lambda > 0: depth convergence != operator recovery.
+
+AFFINE grid highlights (raw vs source, last position):
+  variant          T  ell  finite-layer err_inf   pred.err(last)   fp pred.err(last)
+  affine_raw      12    1  1.458e+00        0.500000         0.678706
+  affine_raw      12   12  1.074e+01        11.414413         0.678706
+  affine_source   12    1  2.132e+00        1.333333         0.191864
+  affine_source   12   12  8.882e-16        0.191864         0.191864
+  affine_raw      24    1  7.194e+00        3.500000         0.796525
+  affine_raw      24   24  2.544e+04        25441.679665         0.796525
+  affine_source   24    1  8.995e+00        4.666667         0.005509
+  affine_source   24   24  1.776e-15        0.005509         0.005509
+  -> raw: the finite-layer iterate reaches v*, but v* itself misses y by 4/5;
+     source: both go to 0.  Depth cannot repair a wrong fixed point.
+
+D0 companion (one Q, tau=0.4, eta=0.25):
+  variant                T  ell  finite-layer err_inf
+  companion_exp           12   11  6.331e-02
+  companion_rowsoftmax    12   11  2.519e-01
+  companion_exp           16   15  3.916e-02
+  companion_rowsoftmax    16   15  2.449e-01
+  -> exp head is nilpotent (0 for ell>=T); row-softmax converges geometrically,
+     which is why the two heads are reported separately.
+
+AFFINE deep probe (T=24): depth -> infinity reaches v*, not y
+  variant        ell   finite-layer err_inf   pred.err(last)   fp pred.err(last)
+  affine_raw        1   7.194e+00        3.500000         0.796525
+  affine_raw        2   1.056e+01        9.250000         0.796525
+  affine_raw        4   1.173e+02        118.117188         0.796525
+  affine_raw        8   6.143e+03        6143.996902         0.796525
+  affine_raw       16   5.671e+04        56715.484841         0.796525
+  affine_raw       32   3.115e+03        3116.094729         0.796525
+  affine_raw       64   3.932e-03        0.800457         0.796525
+  affine_raw      128   1.202e-11        0.796525         0.796525
+  affine_raw      256   1.202e-11        0.796525         0.796525
+  affine_raw      512   1.202e-11        0.796525         0.796525
+  affine_source     1   8.995e+00        4.666667         0.005509
+  affine_source     2   1.656e+01        14.222222         0.005509
+  affine_source     4   9.666e+01        96.658951         0.005509
+  affine_source     8   3.259e+01        6.837702         0.005509
+  affine_source    16   2.057e-02        0.011741         0.005509
+  affine_source    32   1.776e-15        0.005509         0.005509
+  affine_source    64   1.776e-15        0.005509         0.005509
+  affine_source   128   1.776e-15        0.005509         0.005509
+  affine_source   256   1.776e-15        0.005509         0.005509
+  affine_source   512   1.776e-15        0.005509         0.005509
+
+T-sweep of the FIXED POINT (infinite depth):
+  family        variant         T     pred.err(last)   operator err
+  B1_SWEEP      source_exp        4   7.856267e-03      4.871498e-01
+  B1_SWEEP      source_exp        8   1.234602e-05      4.871488e-01
+  B1_SWEEP      source_exp       16   3.160050e-11      4.871488e-01
+  B1_SWEEP      source_exp       32   3.330669e-15      4.871488e-01
+  B1_SWEEP      source_exp       64   3.330669e-15      4.871488e-01
+  B1_SWEEP      source_exp      128   1.132427e-14      4.871488e-01
+  B1_SWEEP      source_exp      256   1.132427e-14      4.871488e-01
+  AFFINE_SWEEP  affine_raw       12   6.787059e-01      nan
+  AFFINE_SWEEP  affine_source    12   1.918640e-01      nan
+  AFFINE_SWEEP  affine_raw       24   7.965251e-01      nan
+  AFFINE_SWEEP  affine_source    24   5.509449e-03      nan
+  AFFINE_SWEEP  affine_raw       48   7.999985e-01      nan
+  AFFINE_SWEEP  affine_source    48   2.374533e-06      nan
+  AFFINE_SWEEP  affine_raw       96   8.000000e-01      nan
+  AFFINE_SWEEP  affine_source    96   9.124146e-12      nan
+  AFFINE_SWEEP  affine_raw      192   8.000000e-01      nan
+  AFFINE_SWEEP  affine_source   192   4.229950e-14      nan
+
+wrote outputs/finite_depth_grid.json
+STATUS: PASS
