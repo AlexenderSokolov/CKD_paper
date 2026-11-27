@@ -1,0 +1,386 @@
+{
+  "script": "reproduce_table1.py",
+  "kind": "reconstruction_from_text (generator absent from source package)",
+  "protocol": {
+    "d": 4,
+    "taus": [
+      0.2,
+      0.4,
+      0.7
+    ],
+    "seed": 20260919,
+    "n_prompts": 16,
+    "n_positions": 200,
+    "prefix": 12,
+    "layers": 8,
+    "eta": 0.25,
+    "depth_layers": 12,
+    "eta_depth": 1.0,
+    "qr_convention": "Q * sign(diag(R))",
+    "initial_pair": "g ~ N(0,I_8), p1 = g / sqrt(g^T G_tau g)",
+    "draw_order": "tau outer; per prompt: 4x4 matrix then 8-vector pair",
+    "kernel": "exp(p_t^T G p_s - log kappa_s), diag pinned to 0",
+    "aggregation": "max over prompts and over positions/coords/layers"
+  },
+  "environment": {
+    "python": "3.12.13",
+    "numpy": "2.5.3",
+    "platform": "Linux-6.6.95.bck.4-rc5-amd64-x86_64-with-glibc2.35"
+  },
+  "aggregate": {
+    "0.2": {
+      "isometry": 4.2006663592133067e-16,
+      "energy": 6.294964549624638e-14,
+      "projection": 0.0,
+      "head": 1.1102230246251565e-16,
+      "head_exp": 0.0,
+      "head_softmax": 1.1102230246251565e-16,
+      "depth": 5.176414852314792e-15
+    },
+    "0.4": {
+      "isometry": 5.780979996931107e-16,
+      "energy": 4.451994328746878e-14,
+      "projection": 0.0,
+      "head": 8.326672684688674e-17,
+      "head_exp": 0.0,
+      "head_softmax": 8.326672684688674e-17,
+      "depth": 6.38378239159465e-16
+    },
+    "0.7": {
+      "isometry": 5.558801549321635e-16,
+      "energy": 4.39648317751562e-14,
+      "projection": 0.0,
+      "head": 5.551115123125783e-17,
+      "head_exp": 0.0,
+      "head_softmax": 5.551115123125783e-17,
+      "depth": 7.216449660063518e-16
+    }
+  },
+  "vs_archived_geometry_csv": {
+    "reference": "/workspace/rethos/01M88JWZV0C2T8C84DH5A6H78B/work/results/D_experiments/outputs/reference/geometry.csv",
+    "per_tau": {
+      "0.2": {
+        "isometry": {
+          "archived": 4.028508069747231e-16,
+          "reconstructed": 4.2006663592133067e-16,
+          "abs_diff": 1.721582894660758e-17,
+          "rel_diff": 0.04273499928147789,
+          "bitwise_equal": false
+        },
+        "energy": {
+          "archived": 5.240252676230739e-14,
+          "reconstructed": 6.294964549624638e-14,
+          "abs_diff": 1.0547118733938987e-14,
+          "rel_diff": 0.20127118644067796,
+          "bitwise_equal": false
+        },
+        "projection": {
+          "archived": 0.0,
+          "reconstructed": 0.0,
+          "abs_diff": 0.0,
+          "rel_diff": 0.0,
+          "bitwise_equal": true
+        },
+        "head": {
+          "archived": 1.1102230246251565e-16,
+          "reconstructed": 1.1102230246251565e-16,
+          "abs_diff": 0.0,
+          "rel_diff": 0.0,
+          "bitwise_equal": true
+        },
+        "depth": {
+          "archived": 2.0261570199409107e-15,
+          "reconstructed": 5.176414852314792e-15,
+          "abs_diff": 3.1502578323738817e-15,
+          "rel_diff": 1.5547945205479452,
+          "bitwise_equal": false
+        }
+      },
+      "0.4": {
+        "isometry": {
+          "archived": 5.090581322041666e-16,
+          "reconstructed": 5.780979996931107e-16,
+          "abs_diff": 6.903986748894407e-17,
+          "rel_diff": 0.13562275724779982,
+          "bitwise_equal": false
+        },
+        "energy": {
+          "archived": 5.3179682879545e-14,
+          "reconstructed": 4.451994328746878e-14,
+          "abs_diff": 8.659739592076221e-15,
+          "rel_diff": 0.162839248434238,
+          "bitwise_equal": false
+        },
+        "projection": {
+          "archived": 0.0,
+          "reconstructed": 0.0,
+          "abs_diff": 0.0,
+          "rel_diff": 0.0,
+          "bitwise_equal": true
+        },
+        "head": {
+          "archived": 1.1102230246251565e-16,
+          "reconstructed": 8.326672684688674e-17,
+          "abs_diff": 2.7755575615628914e-17,
+          "rel_diff": 0.25,
+          "bitwise_equal": false
+        },
+        "depth": {
+          "archived": 9.43689570931383e-16,
+          "reconstructed": 6.38378239159465e-16,
+          "abs_diff": 3.0531133177191805e-16,
+          "rel_diff": 0.3235294117647059,
+          "bitwise_equal": false
+        }
+      },
+      "0.7": {
+        "isometry": {
+          "archived": 5.466314393123825e-16,
+          "reconstructed": 5.558801549321635e-16,
+          "abs_diff": 9.248715619781031e-18,
+          "rel_diff": 0.016919472526891532,
+          "bitwise_equal": false
+        },
+        "energy": {
+          "archived": 5.062616992290714e-14,
+          "reconstructed": 4.39648317751562e-14,
+          "abs_diff": 6.661338147750939e-15,
+          "rel_diff": 0.13157894736842105,
+          "bitwise_equal": false
+        },
+        "projection": {
+          "archived": 0.0,
+          "reconstructed": 0.0,
+          "abs_diff": 0.0,
+          "rel_diff": 0.0,
+          "bitwise_equal": true
+        },
+        "head": {
+          "archived": 1.1102230246251565e-16,
+          "reconstructed": 5.551115123125783e-17,
+          "abs_diff": 5.551115123125783e-17,
+          "rel_diff": 0.5,
+          "bitwise_equal": false
+        },
+        "depth": {
+          "archived": 9.43689570931383e-16,
+          "reconstructed": 7.216449660063518e-16,
+          "abs_diff": 2.220446049250313e-16,
+          "rel_diff": 0.23529411764705882,
+          "bitwise_equal": false
+        }
+      }
+    },
+    "n_bitwise_equal_cells": 4
+  },
+  "ensemble": [
+    {
+      "variant": "canonical",
+      "tau": 0.2,
+      "isometry": 4.2006663592133067e-16,
+      "energy": 6.294964549624638e-14,
+      "projection": 0.0,
+      "head": 1.1102230246251565e-16,
+      "head_exp": 0.0,
+      "head_softmax": 1.1102230246251565e-16,
+      "depth": 5.176414852314792e-15
+    },
+    {
+      "variant": "canonical",
+      "tau": 0.4,
+      "isometry": 5.780979996931107e-16,
+      "energy": 4.451994328746878e-14,
+      "projection": 0.0,
+      "head": 8.326672684688674e-17,
+      "head_exp": 0.0,
+      "head_softmax": 8.326672684688674e-17,
+      "depth": 6.38378239159465e-16
+    },
+    {
+      "variant": "canonical",
+      "tau": 0.7,
+      "isometry": 5.558801549321635e-16,
+      "energy": 4.39648317751562e-14,
+      "projection": 0.0,
+      "head": 5.551115123125783e-17,
+      "head_exp": 0.0,
+      "head_softmax": 5.551115123125783e-17,
+      "depth": 7.216449660063518e-16
+    },
+    {
+      "variant": "pair_first",
+      "tau": 0.2,
+      "isometry": 4.33631110505658e-16,
+      "energy": 3.9745984281580604e-14,
+      "projection": 0.0,
+      "head": 2.7755575615628914e-16,
+      "head_exp": 0.0,
+      "head_softmax": 2.7755575615628914e-16,
+      "depth": 6.938893903907228e-16
+    },
+    {
+      "variant": "pair_first",
+      "tau": 0.4,
+      "isometry": 7.836155275820083e-16,
+      "energy": 5.184741524999481e-14,
+      "projection": 0.0,
+      "head": 5.551115123125783e-17,
+      "head_exp": 0.0,
+      "head_softmax": 5.551115123125783e-17,
+      "depth": 2.67841304690819e-15
+    },
+    {
+      "variant": "pair_first",
+      "tau": 0.7,
+      "isometry": 7.10839297983421e-16,
+      "energy": 9.703349235223868e-14,
+      "projection": 0.0,
+      "head": 5.551115123125783e-17,
+      "head_exp": 0.0,
+      "head_softmax": 5.551115123125783e-17,
+      "depth": 4.510281037539698e-16
+    },
+    {
+      "variant": "two_vectors",
+      "tau": 0.2,
+      "isometry": 4.2006663592133067e-16,
+      "energy": 6.294964549624638e-14,
+      "projection": 0.0,
+      "head": 1.1102230246251565e-16,
+      "head_exp": 0.0,
+      "head_softmax": 1.1102230246251565e-16,
+      "depth": 5.176414852314792e-15
+    },
+    {
+      "variant": "two_vectors",
+      "tau": 0.4,
+      "isometry": 5.780979996931107e-16,
+      "energy": 4.451994328746878e-14,
+      "projection": 0.0,
+      "head": 8.326672684688674e-17,
+      "head_exp": 0.0,
+      "head_softmax": 8.326672684688674e-17,
+      "depth": 6.38378239159465e-16
+    },
+    {
+      "variant": "two_vectors",
+      "tau": 0.7,
+      "isometry": 5.558801549321635e-16,
+      "energy": 4.39648317751562e-14,
+      "projection": 0.0,
+      "head": 5.551115123125783e-17,
+      "head_exp": 0.0,
+      "head_softmax": 5.551115123125783e-17,
+      "depth": 7.216449660063518e-16
+    },
+    {
+      "variant": "block_per_tau",
+      "tau": 0.2,
+      "isometry": 4.2006663592133067e-16,
+      "energy": 4.529709940470639e-14,
+      "projection": 0.0,
+      "head": 5.551115123125783e-17,
+      "head_exp": 0.0,
+      "head_softmax": 5.551115123125783e-17,
+      "depth": 8.881784197001252e-16
+    },
+    {
+      "variant": "block_per_tau",
+      "tau": 0.4,
+      "isometry": 7.836155275820083e-16,
+      "energy": 5.340172748447003e-14,
+      "projection": 0.0,
+      "head": 5.551115123125783e-17,
+      "head_exp": 0.0,
+      "head_softmax": 5.551115123125783e-17,
+      "depth": 6.661338147750939e-16
+    },
+    {
+      "variant": "block_per_tau",
+      "tau": 0.7,
+      "isometry": 4.2587926178187316e-16,
+      "energy": 4.107825191113079e-14,
+      "projection": 0.0,
+      "head": 5.551115123125783e-17,
+      "head_exp": 0.0,
+      "head_softmax": 5.551115123125783e-17,
+      "depth": 7.771561172376096e-16
+    },
+    {
+      "variant": "all_matrices_first",
+      "tau": 0.2,
+      "isometry": 4.2006663592133067e-16,
+      "energy": 3.7636560534792807e-14,
+      "projection": 0.0,
+      "head": 8.326672684688674e-17,
+      "head_exp": 0.0,
+      "head_softmax": 8.326672684688674e-17,
+      "depth": 1.1102230246251565e-15
+    },
+    {
+      "variant": "all_matrices_first",
+      "tau": 0.4,
+      "isometry": 4.583013164740658e-16,
+      "energy": 3.530509218307998e-14,
+      "projection": 0.0,
+      "head": 5.551115123125783e-17,
+      "head_exp": 0.0,
+      "head_softmax": 5.551115123125783e-17,
+      "depth": 4.440892098500626e-16
+    },
+    {
+      "variant": "all_matrices_first",
+      "tau": 0.7,
+      "isometry": 8.783428766880725e-16,
+      "energy": 9.248157795127554e-14,
+      "projection": 0.0,
+      "head": 6.938893903907228e-17,
+      "head_exp": 0.0,
+      "head_softmax": 6.938893903907228e-17,
+      "depth": 4.440892098500626e-15
+    },
+    {
+      "variant": "legacy",
+      "tau": 0.2,
+      "isometry": 4.678721767198703e-16,
+      "energy": 5.295763827461997e-14,
+      "projection": 0.0,
+      "head": 1.1102230246251565e-16,
+      "head_exp": 0.0,
+      "head_softmax": 1.1102230246251565e-16,
+      "depth": 2.7755575615628914e-16
+    },
+    {
+      "variant": "legacy",
+      "tau": 0.4,
+      "isometry": 5.763477222116458e-16,
+      "energy": 4.374278717023117e-14,
+      "projection": 0.0,
+      "head": 1.1102230246251565e-16,
+      "head_exp": 0.0,
+      "head_softmax": 1.1102230246251565e-16,
+      "depth": 1.3513495877859327e-15
+    },
+    {
+      "variant": "legacy",
+      "tau": 0.7,
+      "isometry": 5.31636851723011e-16,
+      "energy": 7.038813976123492e-14,
+      "projection": 0.0,
+      "head": 6.938893903907228e-17,
+      "head_exp": 0.0,
+      "head_softmax": 6.938893903907228e-17,
+      "depth": 1.4155343563970746e-15
+    }
+  ],
+  "ensemble_ranges": {
+    "isometry_min": 4.2006663592133067e-16,
+    "isometry_max": 8.783428766880725e-16,
+    "energy_min": 3.530509218307998e-14,
+    "energy_max": 9.703349235223868e-14,
+    "head_min": 5.551115123125783e-17,
+    "head_max": 2.7755575615628914e-16,
+    "depth_min": 2.7755575615628914e-16,
+    "depth_max": 5.176414852314792e-15
+  }
+}

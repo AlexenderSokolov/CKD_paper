@@ -1,0 +1,864 @@
+{
+  "task": "R02 Task A (A_corrections)",
+  "generated_utc": "2026-11-25T02:26:50Z",
+  "environment": {
+    "python": "3.12.13",
+    "numpy": "2.5.3",
+    "sympy": "1.14.0",
+    "platform": "Linux-6.6.95.bck.4-rc5-amd64-x86_64-with-glibc2.35"
+  },
+  "status_semantics": "check-level `status` describes the algebraic fact certified by that check (almost always 'proved': the identity / counterexample / bound was verified). Proposition-level adjudication of the manuscript and R01 claims lives in `status_table`, using only proved/conditional/unverified/refuted/blocked.",
+  "checks": [
+    {
+      "id": "A1.1",
+      "section": "A1",
+      "claim": "symbolic: v*=A^{-1}b is a fixed point of v -> v-eta(Av-b) for all eta!=0",
+      "passed": true,
+      "detail": "v*-(v*-eta(Av*-b)) simplifies to 0 for generic 3x3 lower-triangular A",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A1.2",
+      "section": "A1",
+      "claim": "uniqueness: det A = a11 a22 a33, so A invertible iff the diagonal is nonzero",
+      "passed": true,
+      "detail": "det(A) = a11*a22*a33",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A1.3",
+      "section": "A1",
+      "claim": "Hessian of Phi(v)=1/2||Av-b||^2 equals A^T A identically",
+      "passed": true,
+      "detail": "symbolic Hessian == A^T A for generic 3x3 A",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A1.4",
+      "section": "A1",
+      "claim": "grad Phi(v*) = A^T(Av*-b) = 0, and Phi(v*) = 0",
+      "passed": true,
+      "detail": "grad vanishes and optimal value is 0 (feasibility objective, not prediction risk)",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A1.5",
+      "section": "A1",
+      "claim": "exact: for rational nonsymmetric A, all leading minors of A^T A are > 0",
+      "passed": true,
+      "detail": "A=[[2,0,0],[1,3,0],[-1/2,5,7]], leading minors of A^T A = [21/4, 713/4, 1764]",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A1.6",
+      "section": "A1",
+      "claim": "exact: the normal-equation solution of the LS problem equals A^{-1}b",
+      "passed": true,
+      "detail": "x_LS = [1/2, -5/6, 89/84] = A^-1 b",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A1.7",
+      "section": "A1",
+      "claim": "symmetric A: Phi(v)=v^T A v/2 - b^T v has grad Phi = A v - b",
+      "passed": true,
+      "detail": "symbolic identity for a symmetric 3x3 A",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A1.8",
+      "section": "A1",
+      "claim": "nonsymmetric A: closed-loop integral of g=Av-b around the unit square = A21-A12 = l != 0",
+      "passed": true,
+      "detail": "closed 1-form test: loop integral = l (Green: A21-A12); a gradient field would give 0",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A1.9",
+      "section": "A1",
+      "claim": "2x2 Jordan block A=[[1,0],[l,1]]: MA symmetric forces m22*l=0, so no SPD M exists",
+      "passed": true,
+      "detail": "MA-(MA)^T off-diagonal entry = -l*m22; with l!=0 it forces m22=0 (M singular)",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A1.10",
+      "section": "A1",
+      "claim": "diagonalisable A: M=P^{-T}P^{-1} is SPD and M A is symmetric",
+      "passed": true,
+      "detail": "A=[[1,1],[0,2]] (diag 1,2), M=[[1, -1], [-1, 2]], leading minors [1, 1], MA symmetric",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A1.11",
+      "section": "A1",
+      "claim": "Psi=1/2(v-y)^T A(v-y): stationarity gives v=y (not v*), so Psi is NOT a potential for the fixed point",
+      "passed": true,
+      "detail": "stationary point of Psi is [{x: y1, y: y2}]; true fixed point v*=[0, l*y1]; differ e.g. y=(1,0),l=1: v*=(0,1)",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A1.12",
+      "section": "A1",
+      "claim": "instance: A=[[1,0],[1,1]], y=(1,0) => v*=(0,1) but the Psi-stationary point is (1,0)",
+      "passed": true,
+      "detail": "v* = [0, 1]",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A1.13",
+      "section": "A1",
+      "claim": "non-normal A: ||I-A||_2 = c can exceed 1 while rho(I-A) = 0 (transient growth)",
+      "passed": true,
+      "detail": "||(I-A)e0||/||e0|| = c; spectrum of I-A = {0} (nilpotent) => converges in 2 steps but the error norm grows for c>1",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A1.14",
+      "section": "A1",
+      "claim": "instance c=2: e0=(1,0) -> ||e1||=2||e0||, then e2=0 exactly",
+      "passed": true,
+      "detail": "e1=[0, -2], e2=0",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A1.15",
+      "section": "A1",
+      "claim": "closed form v* = y - C^{-1}K^{-1} diag(kappa) C y reproduces A^{-1}(A-D_A)y exactly",
+      "passed": true,
+      "detail": "v* = ['0', '1/3', '0']",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A1.16",
+      "section": "A1",
+      "claim": "Lemma-1 algebra: h_t - W_{t-1}phi_t = kappa_t c_t (y_t - v_t*) = kappa_t c_t r_t, hence dW_t = c_t r_t phi_t^*",
+      "passed": true,
+      "detail": "so W_t is eventually constant iff r_t = 0 eventually (definitional, not a theorem about optimisation)",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A2.1",
+      "section": "A2",
+      "claim": "symbolic: C^T G_tau C matches the manuscript block formula (eq:block)",
+      "passed": true,
+      "detail": "generic 2x2 blocks, symbolic tau",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A2.2",
+      "section": "A2",
+      "claim": "tau=0: the (1,1) block of C^T C - I is A1^T A1, whose diagonal entries are sums of two squares",
+      "passed": true,
+      "detail": "diag entries minus 1 = [p1**2 + p3**2, p2**2 + p4**2] = row sums of squares of A1",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A2.3",
+      "section": "A2",
+      "claim": "tau=0 over the reals: trace(A1^T A1) = ||A1||_F^2 is a sum of squares, so A1^T A1 = 0 forces A1 = 0",
+      "passed": true,
+      "detail": "trace(A1^T A1) = r1**2 + r2**2 + r3**2 + r4**2 = sum of the four squared entries; a sum of real squares vanishes only at 0",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A2.4",
+      "section": "A2",
+      "claim": "counterexample: tau=0, Q=[[0,-1],[1,0]] satisfies C^T G_0 C = G_0 exactly",
+      "passed": true,
+      "detail": "isometry defect = 0 (integer arithmetic); Q in O(2)",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A2.5",
+      "section": "A2",
+      "claim": "counterexample: Q=[[0,-1],[1,0]] is neither +I nor -I",
+      "passed": true,
+      "detail": "Q != +/- I, so the P6 conclusion 'Q in {I,-I}' fails while the isometry holds",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A2.6",
+      "section": "A2",
+      "claim": "tau=0: A1 = 0*A2 (zero multiple) but there is no NONZERO c with A1 = c A2",
+      "passed": true,
+      "detail": "solutions of A1 = c A2: [{c: 0}]; with c=0 every Q in O(d) qualifies",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A2.7",
+      "section": "A2",
+      "claim": "tau=1/2, exact rational orthogonal Q: A1=cA2 iff Q in {+I,-I} (c=0 resp. c=2 tau)",
+      "passed": true,
+      "detail": "I:A1=cA2(c=0); -I:A1=cA2(c=1); rot90:A1=not; reflect:A1=not; pyth:A1=not",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A2.8",
+      "section": "A2",
+      "claim": "tau!=0 symbolic: the off-diagonal equations read (tau-c)Q_12 = 0 and (tau-c)Q_21 = 0",
+      "passed": true,
+      "detail": "if c != tau both off-diagonal entries vanish, Q = q I; then orthogonality gives q = +-1 and c in {0, 2 tau}",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A2.9",
+      "section": "A2",
+      "claim": "old H5 recomputed at tau=0: the least-squares fit reports 'collinear' for every Q (found==total)",
+      "passed": true,
+      "detail": "found 5/5 at tau=0, so a tau=0 sample would have FAILED old H5's assertion found==0",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A2.10",
+      "section": "A2",
+      "claim": "tau->0: isometry identity holds exactly for every tau tested and ||A1(tau)||_F -> 0 linearly in tau",
+      "passed": true,
+      "detail": "tau=1/10: ||A1||_F=1/5; tau=1/100: ||A1||_F=1/50; tau=1/1000000: ||A1||_F=1/500000; limit A1=0 at tau=0",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A2.11",
+      "section": "A2",
+      "claim": "at Q=-I the collinearity multiplier is c=2 tau for tau!=0 and c=0 at tau=0 (value jump of the representation)",
+      "passed": true,
+      "detail": "(tau,c) = [(1/2, 1), (1/10, 1/5), (1/100, 1/50), (0, 0)]",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A2.12",
+      "section": "A2",
+      "claim": "tau=0: the orbit splits, p_{t+2} = (Q xor Q) p_t exactly (parity decoupling absent for tau!=0)",
+      "passed": true,
+      "detail": "verified exactly for Q=rot90 and an integer initial pair",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A2.13",
+      "section": "A2",
+      "claim": "for tau!=0 the one-step map has A1 != 0, so no p_{t+2}=(Q xor Q)p_t decoupling",
+      "passed": true,
+      "detail": "A1(tau=1/2) = [[-1/2, -1/2], [1/2, -1/2]]",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A3.1",
+      "section": "A3",
+      "claim": "periodic orbit theta_t=2 pi t/8: every length-8 window Gram equals (L/2) I = 4 I exactly",
+      "passed": true,
+      "detail": "window Gram = [[4, 0], [0, 4]] = 4 I; so D3 holds with L=8, mu=4",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A3.2",
+      "section": "A3",
+      "claim": "D3 => D2: summing over disjoint windows gives lambda_min(S_T/T) >= mu*floor(T/L)/T",
+      "passed": true,
+      "detail": "lower bounds [(8, 0.5), (16, 0.5), (64, 0.5), (1000, 0.5)] >= (mu/L)(1-O(1/T)) = 1/2 - O(1/T)",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A3.3",
+      "section": "A3",
+      "claim": "log-t orbit: empirical covariance lambda_min(S_T/T) stays above 0.27 (D2 holds)",
+      "passed": true,
+      "detail": "lambda_min = [(100, 0.274548), (1000, 0.276109), (10000, 0.276393), (100000, 0.276394)]; predicted limit 1/2 - 1/(2 sqrt5) = 0.276393",
+      "exact_arithmetic": false,
+      "auxiliary_numeric": true,
+      "status": "proved",
+      "status_note": "proved (analytic bound, numeric illustration)"
+    },
+    {
+      "id": "A3.4",
+      "section": "A3",
+      "claim": "log-t orbit: elementary sum-integral bound |z_T| <= (T+1)/sqrt5 + 1 + 2 ln T holds",
+      "passed": true,
+      "detail": "(T, |z_T|/T, bound/T) = [(100, np.float64(0.450905), 0.553789), (1000, np.float64(0.447782), 0.462476), (10000, np.float64(0.447214), 0.4492), (100000, np.float64(0.447213), 0.447458), (1000000, np.float64(0.447214), 0.447243)]",
+      "exact_arithmetic": false,
+      "auxiliary_numeric": true,
+      "status": "proved",
+      "status_note": "proved (bound is analytic; tested numerically)"
+    },
+    {
+      "id": "A3.5",
+      "section": "A3",
+      "claim": "log-t orbit: every length-20 window has lambda_min <= L sin^2(width/2) -> 0, so (D3) fails",
+      "passed": true,
+      "detail": "(t0, lambda_min, analytic bound) = [(100, 0.055584362268, 0.150917627974), (1000, 0.000652559753, 0.001771239873), (10000, 6.637385e-06, 1.8015759e-05), (100000, 6.6487e-08, 1.80466e-07)]",
+      "exact_arithmetic": false,
+      "auxiliary_numeric": true,
+      "status": "proved",
+      "status_note": "proved (analytic); numeric illustration"
+    },
+    {
+      "id": "A3.6",
+      "section": "A3",
+      "claim": "same multiset, different order: sum Delta^2 = eps^2 (blocked) vs (2N-1) eps^2 (alternating)",
+      "passed": true,
+      "detail": "identical empirical covariance (both give S_T/T -> (1/2)(u0 u0^T + ue ue^T)), so covariance-type PE cannot see the difference",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A3.7",
+      "section": "A3",
+      "claim": "covariance is a plain sum: permuting the sequence leaves S_T (and hence D2) unchanged",
+      "passed": true,
+      "detail": "S_A - S_B = 0 identically",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A3.8",
+      "section": "A3",
+      "claim": "sparse-return orbit: sum Delta^2 diverges (D4) while lambda_min(S_T/T) -> 0 (D2 fails)",
+      "passed": true,
+      "detail": "sum Delta^2 partials at [4000, 8000, 16000, 32000, 161199] = [9.409, 10.109, 10.819, 11.512, 13.137] (log-like growth, unbounded); lambda_min at T=[40300, 80600, 161200] = [0.002817, 0.001985, 0.001398] (analytic scale 1/(2K) = 1.25e-03); prod|cos Delta| = 9.905e-04",
+      "exact_arithmetic": false,
+      "auxiliary_numeric": true,
+      "status": "proved",
+      "status_note": "proved (construction); numeric illustration"
+    },
+    {
+      "id": "A3.9",
+      "section": "A3",
+      "claim": "angle-spread lemma: vectors in an arc of half-width h give lambda_min <= L sin^2 h",
+      "passed": true,
+      "detail": "with the bisector along e1, e2^T S e2 = sum sin^2(theta_s) <= L sin^2 h (3-point instance: 2 sin^2 h)",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A3.10",
+      "section": "A3",
+      "claim": "window-PE periodic orbit has sum Delta^2 = T (2pi/8)^2 -> infinity (consistent with D3 => D4)",
+      "passed": true,
+      "detail": "sum Delta^2 = 1233.0837 vs (T-1)(pi/4)^2 = 1233.0837",
+      "exact_arithmetic": false,
+      "auxiliary_numeric": true,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A3.11",
+      "section": "A3",
+      "claim": "m=2 compression: window Gram >= mu I gives per-window product <= exp(-2h0^2/(L-1)) < 1",
+      "passed": true,
+      "detail": "L=8, mu=4.0: h0=0.785398, q_bound=0.838414, actual product=0.088388",
+      "exact_arithmetic": false,
+      "auxiliary_numeric": true,
+      "status": "proved",
+      "status_note": "proved (bound is analytic)"
+    },
+    {
+      "id": "A4.1",
+      "section": "A4",
+      "claim": "literal Eq.(7) coordinate sum equals A v - (A - diag A) y identically",
+      "passed": true,
+      "detail": "generic 4x4 causal A, symbolic v and y",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A4.2",
+      "section": "A4",
+      "claim": "2x2: correct fixed point is (I+B)^{-1}B y = (0,1); C's iteration has fixed point y = (1,0)",
+      "passed": true,
+      "detail": "correct v*=[0, 1], wrong v**=[1, 0] (y=(1,0), L=[[1,0],[1,1]])",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A4.3",
+      "section": "A4",
+      "claim": "from v0=0 the two iterations already differ at the first step: (0,1) vs (1,1)",
+      "passed": true,
+      "detail": "correct v1=[0, 1], wrong v1=[1, 1]",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A4.4",
+      "section": "A4",
+      "claim": "audit form v - L v + (L - diag L) y equals the literal Eq.(7) one-step map at eta=1",
+      "passed": true,
+      "detail": "symbolic identity for a generic 4x4 causal A; so Eq.(7) itself already contains (L-diag L)y",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A4.5",
+      "section": "A4",
+      "claim": "unit lower-triangular L: (I-L)^T = 0 exactly (T=2..5, rational entries)",
+      "passed": true,
+      "detail": "T=2: (I-L)^T=0; T=3: (I-L)^T=0; T=4: (I-L)^T=0; T=5: (I-L)^T=0",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A4.6",
+      "section": "A4",
+      "claim": "exact: T steps reach v* from any v0, and T-1 steps reach it from v0=0",
+      "passed": true,
+      "detail": "T=2: ok; T=3: ok; T=4: ok; T=5: ok",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A4.7",
+      "section": "A4",
+      "claim": "the wrong iteration has the SAME error matrix I-L (about y) => same depth, different limit",
+      "passed": true,
+      "detail": "e^{l+1}=(I-eta A)e^l for e=v-v* and e'=v-y alike; only the centre differs",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A4.8",
+      "section": "A4",
+      "claim": "for triangular A, (I-eta A) is nilpotent iff eta A_tt = 1 for every t",
+      "passed": true,
+      "detail": "T=2,eta=1: nil=True; T=2,eta=1/2: nil=False; T=2,eta=2/3: nil=False; T=3,eta=1: nil=True; T=3,eta=1/2: nil=False; T=3,eta=2/3: nil=False (generic entries: only eta=1 with unit diagonal works)",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A4.9",
+      "section": "A4",
+      "claim": "if A is STRICTLY lower triangular (D_A=0) the two forms coincide (the only reading under which C is right)",
+      "passed": true,
+      "detail": "identity holds only when diag(A)=0; for A=L the diagonal is 1",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    },
+    {
+      "id": "A4.10",
+      "section": "A4",
+      "claim": "with C's iteration ||v_T^{(T)} - y_T|| = 0 identically, whereas the true r_T = y_T - v_T* = (1,-1)/... != 0",
+      "passed": true,
+      "detail": "wrong: v_T-y = [0, 0]; correct: r_T = [1, -1] (so the identity would be vacuous, not proved)",
+      "exact_arithmetic": true,
+      "auxiliary_numeric": false,
+      "status": "proved",
+      "status_note": "proved"
+    }
+  ],
+  "summary": {
+    "total": 50,
+    "passed": 50,
+    "failed": 0,
+    "auxiliary_numeric": 6
+  },
+  "status_table": [
+    {
+      "id": "A1-P1",
+      "object": "fixed point = unique solution of the causal linear system",
+      "status": "proved",
+      "placement": "appendix (supports Lemma 1)",
+      "note": ""
+    },
+    {
+      "id": "A1-P2",
+      "object": "fixed point = unique global min of 1/2||Av-b||^2; Hessian A^T A > 0",
+      "status": "proved",
+      "placement": "main text, 2-3 sentences",
+      "note": ""
+    },
+    {
+      "id": "A1-P3",
+      "object": "Euclidean gradient flow iff A = A^T (integrability / curl-free)",
+      "status": "proved",
+      "placement": "main text remark",
+      "note": ""
+    },
+    {
+      "id": "A1-P4",
+      "object": "constant-metric gradient iff A diagonalisable over R; fails for every L != I",
+      "status": "proved",
+      "placement": "appendix",
+      "note": "needs constant (state-independent) metric"
+    },
+    {
+      "id": "A1-P5",
+      "object": "Psi=1/2(v-y)^T A (v-y) has stationary point y, not v*",
+      "status": "proved",
+      "placement": "appendix footnote",
+      "note": ""
+    },
+    {
+      "id": "A1-P6",
+      "object": "no monotone Euclidean energy for non-normal A (transient growth)",
+      "status": "proved",
+      "placement": "appendix remark",
+      "note": ""
+    },
+    {
+      "id": "A1-R1",
+      "object": "R01: 'the fixed point minimises no loss at all'",
+      "status": "refuted",
+      "placement": "must be removed",
+      "note": ""
+    },
+    {
+      "id": "A1-R2",
+      "object": "R01: 'a convex objective exists only for symmetric A'",
+      "status": "refuted",
+      "placement": "must be removed",
+      "note": ""
+    },
+    {
+      "id": "A1-R3",
+      "object": "R01: 'a scalar objective shares the fixed point only in degenerate cases'",
+      "status": "refuted",
+      "placement": "must be removed",
+      "note": ""
+    },
+    {
+      "id": "A1-R4",
+      "object": "the update direction is not the gradient of Phi_CKD",
+      "status": "proved",
+      "placement": "main text (keep)",
+      "note": "this is the part of R01 A-P1 that survives"
+    },
+    {
+      "id": "A1-R5",
+      "object": "R01: 'W_t does not converge to a constant'",
+      "status": "unverified",
+      "placement": "not for main text; hand to E",
+      "note": "ambiguous: reading (a) trivial-true, reading (b) unsupported"
+    },
+    {
+      "id": "A2-P1",
+      "object": "Theorem 3 holds verbatim at tau=0 and for every real tau",
+      "status": "proved",
+      "placement": "no change to thm:geometry",
+      "note": ""
+    },
+    {
+      "id": "A2-P2",
+      "object": "R01 C-P6 (A1 prop A2 iff Q in {I,-I}) is false at tau=0",
+      "status": "refuted",
+      "placement": "must add tau!=0",
+      "note": ""
+    },
+    {
+      "id": "A2-P3",
+      "object": "corrected P6: for tau!=0, A1=cA2 iff Q in {I,-I}, c=0 or 2tau",
+      "status": "proved",
+      "placement": "main text",
+      "note": ""
+    },
+    {
+      "id": "A2-P4",
+      "object": "tau=0 dichotomy: with zero multiples all Q; with nonzero multiples none",
+      "status": "proved",
+      "placement": "main text, one sentence",
+      "note": ""
+    },
+    {
+      "id": "A2-P5",
+      "object": "tau->0: isometry continuous, multiplier jumps, parity decoupling",
+      "status": "proved",
+      "placement": "appendix remark",
+      "note": ""
+    },
+    {
+      "id": "A2-P6",
+      "object": "cor:fixedtau's 0<|tau| excludes tau=0 unnecessarily",
+      "status": "proved",
+      "placement": "presentation fix",
+      "note": "algebraic ingredients only; Task B owns the construction"
+    },
+    {
+      "id": "A2-P7",
+      "object": "old H5 could not detect tau=0 (never sampled; would misfire)",
+      "status": "proved",
+      "placement": "report only",
+      "note": "code fact"
+    },
+    {
+      "id": "A3-T1",
+      "object": "D3 => D2",
+      "status": "proved",
+      "placement": "main text (PE section)",
+      "note": ""
+    },
+    {
+      "id": "A3-T2",
+      "object": "D2 does not imply D3 (log-t orbit, analytic)",
+      "status": "proved",
+      "placement": "main text, counterexample",
+      "note": ""
+    },
+    {
+      "id": "A3-T3",
+      "object": "D3 => D4 in the plane (angle-spread lemma)",
+      "status": "proved",
+      "placement": "appendix",
+      "note": ""
+    },
+    {
+      "id": "A3-T4",
+      "object": "D4 does not imply D2 (sparse-return orbit)",
+      "status": "proved",
+      "placement": "appendix counterexample",
+      "note": ""
+    },
+    {
+      "id": "A3-T5",
+      "object": "D2 does not imply D4 (log-t)",
+      "status": "proved",
+      "placement": "main text",
+      "note": ""
+    },
+    {
+      "id": "A3-T6",
+      "object": "D1 is strictly weaker than D2 and D3",
+      "status": "proved",
+      "placement": "main text",
+      "note": ""
+    },
+    {
+      "id": "A3-T7",
+      "object": "no permutation-invariant condition implies recovery",
+      "status": "proved",
+      "placement": "main text remark",
+      "note": "two-orderings witness"
+    },
+    {
+      "id": "A3-T8",
+      "object": "D4 does not imply D3",
+      "status": "proved",
+      "placement": "appendix",
+      "note": ""
+    },
+    {
+      "id": "A3-T9",
+      "object": "D3 => uniform angular coverage (D6)",
+      "status": "proved",
+      "placement": "main text, one sentence",
+      "note": ""
+    },
+    {
+      "id": "A3-T9b",
+      "object": "converse D6 => D3 / D5",
+      "status": "unverified",
+      "placement": "Task D",
+      "note": ""
+    },
+    {
+      "id": "A3-T10",
+      "object": "D2 => operator recovery (fixed-gain projection)",
+      "status": "refuted",
+      "placement": "main text: precise negative statement",
+      "note": ""
+    },
+    {
+      "id": "A3-T11",
+      "object": "D3 => operator recovery, m=2 (per-window compression)",
+      "status": "proved",
+      "placement": "appendix",
+      "note": ""
+    },
+    {
+      "id": "A3-T11b",
+      "object": "D3 => operator recovery, m>2",
+      "status": "unverified",
+      "placement": "Task D",
+      "note": ""
+    },
+    {
+      "id": "A3-T12",
+      "object": "PE is a property of the orbit; recovery also needs (a)(b)(c)",
+      "status": "proved",
+      "placement": "main text",
+      "note": ""
+    },
+    {
+      "id": "A4-P1",
+      "object": "Eq. (7) is correct; no diagonal term is missing from the manuscript",
+      "status": "proved",
+      "placement": "no change to Eq. (7)",
+      "note": ""
+    },
+    {
+      "id": "A4-P2",
+      "object": "R01-C's matrix form v - L(v - yhat) is a different map",
+      "status": "refuted",
+      "placement": "must be corrected",
+      "note": ""
+    },
+    {
+      "id": "A4-P3",
+      "object": "the two fixed points differ: (I+B)^{-1}B y vs y",
+      "status": "proved",
+      "placement": "appendix",
+      "note": ""
+    },
+    {
+      "id": "A4-P4",
+      "object": "corrected error recursion and T-step termination (T-1 from v0=0)",
+      "status": "proved",
+      "placement": "appendix proof of Cor 2",
+      "note": ""
+    },
+    {
+      "id": "A4-P5",
+      "object": "the omission changes the limit but not the error matrix / depth",
+      "status": "proved",
+      "placement": "report + appendix",
+      "note": ""
+    },
+    {
+      "id": "A4-P6",
+      "object": "C's formula is right only when diag(A)=0",
+      "status": "proved",
+      "placement": "footnote",
+      "note": ""
+    }
+  ],
+  "definitions": [
+    {
+      "id": "A3-D1",
+      "object": "prefix covariance full rank: exists T with lambda_min(S_T) > 0"
+    },
+    {
+      "id": "A3-D2",
+      "object": "liminf_T lambda_min(S_T/T) > 0 (asymptotic covariance PE)"
+    },
+    {
+      "id": "A3-D3",
+      "object": "uniform sliding-window PE: forall t, sum over [t,t+L) >= mu I"
+    },
+    {
+      "id": "A3-D4",
+      "object": "angle: sum_s Delta_s^2 = infinity (m=2, lifted angles)"
+    },
+    {
+      "id": "A3-D5",
+      "object": "block compression: ||P_{t+L-1}...P_t|| <= 1-gamma"
+    },
+    {
+      "id": "A3-D6",
+      "object": "uniform angular coverage: every window spread >= 2h"
+    }
+  ],
+  "elapsed_seconds": 0.55
+}

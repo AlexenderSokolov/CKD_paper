@@ -1,0 +1,38 @@
+{
+  "branches": 9,
+  "branch_file_occurrences": 204,
+  "branch_unique_blobs": 52,
+  "original_packages": [
+    {
+      "source_id": "package-round-01",
+      "round": "round-01",
+      "files": 62,
+      "package_path": "archive/packages/CKD_R01_RESULTS_v2.zip"
+    },
+    {
+      "source_id": "package-round-02",
+      "round": "round-02",
+      "files": 74,
+      "package_path": "archive/packages/CKD_R02_RESULTS.zip"
+    },
+    {
+      "source_id": "package-round-03",
+      "round": "round-03",
+      "files": 81,
+      "package_path": "archive/packages/CKD_R03_RESULTS_as_uploaded.zip"
+    },
+    {
+      "source_id": "package-round-04",
+      "round": "round-04",
+      "files": 84,
+      "package_path": "archive/packages/CKD_R04_RESULTS_v2_as_uploaded.zip"
+    }
+  ],
+  "package_member_occurrences": 301,
+  "bundle_files": 403,
+  "all_source_occurrences": 926,
+  "unique_source_files": 353,
+  "duplicate_occurrences_merged": 573,
+  "source_bytes_before": 28406219,
+  "source_bytes_after": 10537235
+}

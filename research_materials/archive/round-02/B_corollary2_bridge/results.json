@@ -1,0 +1,671 @@
+{
+  "round": "R02",
+  "task": "B (Corollary 2 bridge)",
+  "script": "check_heads.py",
+  "generated_utc": "2026-11-25T02:29:30.148697+00:00",
+  "environment": {
+    "python": "3.12.13",
+    "sympy": "1.14.0"
+  },
+  "precision_policy": {
+    "sympy": "exact symbolic identities, generic matrices",
+    "exact": "fractions.Fraction, no rounding",
+    "float": "auxiliary illustration only; never certifies a claim"
+  },
+  "summary": {
+    "total": 45,
+    "pass": 45,
+    "fail": 0,
+    "failed_ids": []
+  },
+  "checks": [
+    {
+      "id": "A1",
+      "group": "A_geometry",
+      "claim": "eq:block four-block identity",
+      "status": "PASS",
+      "method": "sympy",
+      "detail": "C^T G C equals the four-block expression of eq:block",
+      "values": {}
+    },
+    {
+      "id": "A2",
+      "group": "A_geometry",
+      "claim": "Theorem 3 forward (Q in O(d))",
+      "status": "PASS",
+      "method": "sympy",
+      "detail": "C^T G C - G simplifies to 0 under c^2+s^2=1",
+      "values": {}
+    },
+    {
+      "id": "A3",
+      "group": "A_geometry",
+      "claim": "Theorem 3 converse blocks",
+      "status": "PASS",
+      "method": "sympy",
+      "detail": "(1,1) = I + tau^2(A2^T A2 - I); A2^T(A1+tau I)=tau I forces A1=tau(A2-I)",
+      "values": {}
+    },
+    {
+      "id": "A4",
+      "group": "A_geometry",
+      "claim": "R = G_tau^{1/2} closed form",
+      "status": "PASS",
+      "method": "sympy",
+      "detail": "R^2 = G_tau and R = R^T (explicit, no equation solving)",
+      "values": {}
+    },
+    {
+      "id": "A5",
+      "group": "A_geometry",
+      "claim": "eigenvalues 1+-tau",
+      "status": "PASS",
+      "method": "sympy",
+      "detail": "eigenvalues {1+tau (x3), 1-tau (x3)}, positive iff |tau|<1",
+      "values": {}
+    },
+    {
+      "id": "A6",
+      "group": "A_geometry",
+      "claim": "p_t^T G p_t constant, exact",
+      "status": "PASS",
+      "method": "exact",
+      "detail": "C^TG C=G and p_t^T G p_t = s_tau^2 exactly for 4 rational Q",
+      "values": {
+        "rot(3/5,4/5)": {
+          "isometry_exact": true,
+          "orbit_exact": true,
+          "s2": "127/50"
+        },
+        "rot(-4/5,3/5)": {
+          "isometry_exact": true,
+          "orbit_exact": true,
+          "s2": "127/50"
+        },
+        "I": {
+          "isometry_exact": true,
+          "orbit_exact": true,
+          "s2": "127/50"
+        },
+        "-I": {
+          "isometry_exact": true,
+          "orbit_exact": true,
+          "s2": "127/50"
+        }
+      }
+    },
+    {
+      "id": "A7",
+      "group": "A_geometry",
+      "claim": "G_tau PD iff |tau|<1",
+      "status": "PASS",
+      "method": "exact",
+      "detail": "1-tau^2 > 0 on the tested grid; G_tau PD iff |tau|<1",
+      "values": {
+        "0": {
+          "minor1": "1",
+          "minor2": "1",
+          "pd": true
+        },
+        "1/3": {
+          "minor1": "1",
+          "minor2": "8/9",
+          "pd": true
+        },
+        "-2/5": {
+          "minor1": "1",
+          "minor2": "21/25",
+          "pd": true
+        },
+        "9/10": {
+          "minor1": "1",
+          "minor2": "19/100",
+          "pd": true
+        }
+      }
+    },
+    {
+      "id": "B1",
+      "group": "B_normalisation",
+      "claim": "pbar unit, h~_{tt}=0",
+      "status": "PASS",
+      "method": "exact",
+      "detail": "pbar_t^T G pbar_t = 1 and h~_{tt} = 0 exactly for t=1..6",
+      "values": {}
+    },
+    {
+      "id": "B2",
+      "group": "B_normalisation",
+      "claim": "y_t = B_Q p_t",
+      "status": "PASS",
+      "method": "exact",
+      "detail": "y_t = B_Q p_t = x_{t+1} exactly for t=1..5",
+      "values": {}
+    },
+    {
+      "id": "B3",
+      "group": "B_normalisation",
+      "claim": "tr(B_Q G^-1 B_Q^T)=d/(1-tau^2)",
+      "status": "PASS",
+      "method": "exact",
+      "detail": "B_Q G^-1 B_Q^T = I/(1-tau^2); trace = 25/7 = d/(1-tau^2)",
+      "values": {
+        "trace": "25/7",
+        "d_over_1mtau2": "25/7"
+      }
+    },
+    {
+      "id": "B4",
+      "group": "B_normalisation",
+      "claim": "W_g phi = B_Q p (degree-1)",
+      "status": "PASS",
+      "method": "sympy",
+      "detail": "B_Q R^{-1} R p = B_Q p symbolically (degree-1 block only)",
+      "values": {}
+    },
+    {
+      "id": "B5",
+      "group": "B_normalisation",
+      "claim": "feature map inner product = exp(p^T G q)",
+      "status": "PASS",
+      "method": "sympy",
+      "detail": "inner product of the truncated feature map = truncated exp(p^T G q)",
+      "values": {}
+    },
+    {
+      "id": "C1",
+      "group": "C_attention",
+      "claim": "q/k dot products = h~",
+      "status": "PASS",
+      "method": "sympy",
+      "detail": "both scores equal the source-corrected exponent h~",
+      "values": {}
+    },
+    {
+      "id": "C2",
+      "group": "C_attention",
+      "claim": "exp(h~)=L, self score 0",
+      "status": "PASS",
+      "method": "sympy",
+      "detail": "h~ = p^T G q - q^T G q ; self score is identically 0",
+      "values": {}
+    },
+    {
+      "id": "C3",
+      "group": "C_attention",
+      "claim": "head - = -eta L v",
+      "status": "PASS",
+      "method": "sympy",
+      "detail": "head - = -eta L v, generic symbolic unit lower triangular L",
+      "values": {}
+    },
+    {
+      "id": "C4",
+      "group": "C_attention",
+      "claim": "head + = +eta (L-I) yhat",
+      "status": "PASS",
+      "method": "sympy",
+      "detail": "head + = eta (L-I) yhat ; slot s carries y_{s-1}, key p_{s-1}",
+      "values": {}
+    },
+    {
+      "id": "C5",
+      "group": "C_attention",
+      "claim": "heads + residual = CKD step",
+      "status": "PASS",
+      "method": "sympy",
+      "detail": "two heads + residual reproduce eq:direct with A=L",
+      "values": {}
+    },
+    {
+      "id": "C6",
+      "group": "C_attention",
+      "claim": "softmax denominators match",
+      "status": "PASS",
+      "method": "sympy",
+      "detail": "Z^- = Z^+ because h~_{tt}=0 and the BOS score is 0",
+      "values": {}
+    },
+    {
+      "id": "C7",
+      "group": "C_attention",
+      "claim": "softmax heads = Lbar update",
+      "status": "PASS",
+      "method": "sympy",
+      "detail": "softmax heads = -eta Lbar v and +eta (Lbar-Dbar) yhat",
+      "values": {}
+    },
+    {
+      "id": "C8",
+      "group": "C_attention",
+      "claim": "FP(L)=FP(Lbar)",
+      "status": "PASS",
+      "method": "sympy",
+      "detail": "residual_{Lbar} = D^{-1} residual_L, so the zero sets coincide",
+      "values": {}
+    },
+    {
+      "id": "C9",
+      "group": "C_attention",
+      "claim": "I-Lbar split (diagonal + lower)",
+      "status": "PASS",
+      "method": "sympy",
+      "detail": "row-softmax operator splits into a diagonal part and a strictly-lower part",
+      "values": {}
+    },
+    {
+      "id": "C10",
+      "group": "C_attention",
+      "claim": "temperature != 1 changes the matrix",
+      "status": "PASS",
+      "method": "sympy",
+      "detail": "vartheta=2 keeps diag=1 (still triangular/nilpotent) but changes the fixed point",
+      "values": {
+        "fp_difference": "Matrix([[0, (1 - E)*exp(-2), -(1 - exp(3))*exp(-4)]])"
+      }
+    },
+    {
+      "id": "C11",
+      "group": "C_attention",
+      "claim": "literal q/k/v tensor sums = eq:direct (50 dps)",
+      "status": "PASS",
+      "method": "hiprec",
+      "detail": "literal q/k/v slot sums equal eq:direct at 50 digits",
+      "values": {
+        "max_dev_one_layer": 0.0,
+        "max_denominator_dev": 2.6727647100921956e-51
+      }
+    },
+    {
+      "id": "D1",
+      "group": "D_depth",
+      "claim": "(I-L)^T = 0 (generic L)",
+      "status": "PASS",
+      "method": "sympy",
+      "detail": "(I-L)^T = 0 exactly for T=2..6, any unit lower triangular L",
+      "values": {}
+    },
+    {
+      "id": "D2",
+      "group": "D_depth",
+      "claim": "T layers reach v* exactly",
+      "status": "PASS",
+      "method": "exact",
+      "detail": "exact Fraction arithmetic: |v^(T) - v*| = 0, |v^(T-1)-v*| may be > 0",
+      "values": {
+        "err_by_layer": {
+          "1": "236205344/5733372645",
+          "2": "10034588/1647520875",
+          "3": "48121/76039425",
+          "4": "1/31185",
+          "5": "0",
+          "6": "0"
+        }
+      }
+    },
+    {
+      "id": "D3",
+      "group": "D_depth",
+      "claim": "T-1 layers suffice when v^0=0",
+      "status": "PASS",
+      "method": "exact",
+      "detail": "T-1 = 4 layers reach v* exactly when v^0 = 0",
+      "values": {}
+    },
+    {
+      "id": "D4",
+      "group": "D_depth",
+      "claim": "2x2 row-softmax finite-layer counterexample",
+      "status": "PASS",
+      "method": "sympy",
+      "detail": "row-softmax error at layer T=2 is -c^3 u/(1+c)^2 != 0; the L-head is exact",
+      "values": {
+        "Lbar_err_component2": "-c**3*u/(c**2 + 2*c + 1)",
+        "Lbar_error_L": "Matrix([[0], [0]])"
+      }
+    },
+    {
+      "id": "D5",
+      "group": "D_depth",
+      "claim": "finite-layer error formulas",
+      "status": "PASS",
+      "method": "exact",
+      "detail": "at l=T: ||(I-L)^T|| = 0 but ||(I-Lbar)^T|| > 0 (exact)",
+      "values": {
+        "1": {
+          "norm_I_minus_L_pow": "1/5",
+          "norm_I_minus_Lbar_pow": "183/623"
+        },
+        "2": {
+          "norm_I_minus_L_pow": "1/20",
+          "norm_I_minus_Lbar_pow": "33489/388129"
+        },
+        "3": {
+          "norm_I_minus_L_pow": "1/125",
+          "norm_I_minus_Lbar_pow": "20963061064/679228466903"
+        },
+        "4": {
+          "norm_I_minus_L_pow": "0",
+          "norm_I_minus_Lbar_pow": "250070218358048/22427444748670157"
+        }
+      }
+    },
+    {
+      "id": "D6",
+      "group": "D_depth",
+      "claim": "spectral radii",
+      "status": "PASS",
+      "method": "exact",
+      "detail": "rho(I-L)=0 (nilpotent); 0 <= rho(I-Lbar) < 1",
+      "values": {
+        "Z": [
+          "1",
+          "3/2",
+          "17/10",
+          "9/5",
+          "158/85"
+        ],
+        "rho_L": "0",
+        "rho_Lbar": "73/158"
+      }
+    },
+    {
+      "id": "D7",
+      "group": "D_depth",
+      "claim": "diagonal perturbation destroys nilpotency",
+      "status": "PASS",
+      "method": "exact",
+      "detail": "eps=0 gives 0; eps>0 gives a nonzero T-layer error (exact)",
+      "values": {
+        "0": "0",
+        "1/100": "1927/5500000",
+        "1/20": "527/220000"
+      }
+    },
+    {
+      "id": "D8",
+      "group": "D_depth",
+      "claim": "fixed depth l<T: (I-L)^l != 0 (positive L)",
+      "status": "PASS",
+      "method": "sympy",
+      "detail": "every l-th subdiagonal entry of (I-L)^l is a nonzero signed sum (l<T)",
+      "values": {
+        "(1,0)@1": "1 positive terms",
+        "(2,1)@1": "1 positive terms",
+        "(3,2)@1": "1 positive terms",
+        "(4,3)@1": "1 positive terms",
+        "(2,0)@2": "1 positive terms",
+        "(3,1)@2": "1 positive terms",
+        "(4,2)@2": "1 positive terms",
+        "(3,0)@3": "1 positive terms",
+        "(4,1)@3": "1 positive terms",
+        "(4,0)@4": "1 positive terms"
+      }
+    },
+    {
+      "id": "D9",
+      "group": "D_depth",
+      "claim": "concrete T=4: depth 2 fails, depth 3 exact",
+      "status": "PASS",
+      "method": "sympy",
+      "detail": "T=4: depth 2 error (row 4) = -3*sqrt(109)*exp(-147/109)/109 != 0; depth 3 exact",
+      "values": {
+        "err_depth2_row4": "-3*sqrt(109)*exp(-147/109)/109",
+        "err_depth3": "Matrix([[0, 0, 0, 0]])"
+      }
+    },
+    {
+      "id": "E1",
+      "group": "E_Q_dependence",
+      "claim": "weights depend on (d,tau) only",
+      "status": "PASS",
+      "method": "exact",
+      "detail": "weight specification contains only d, tau (no Q, no data)",
+      "values": {
+        "weights": {
+          "R_depends_on": "['d', 'tau']",
+          "ell": "1",
+          "eta": "1",
+          "temperature": "1",
+          "bos_key": "0",
+          "bos_value": "0"
+        }
+      }
+    },
+    {
+      "id": "E2",
+      "group": "E_Q_dependence",
+      "claim": "same weights, different data",
+      "status": "PASS",
+      "method": "exact",
+      "detail": "the same (d,tau)-weights see different score tables for different Q",
+      "values": {}
+    },
+    {
+      "id": "E3",
+      "group": "E_Q_dependence",
+      "claim": "HS norm uniform in Q",
+      "status": "PASS",
+      "method": "exact",
+      "detail": "trace = d/(1-tau^2) for Q = rotation, I, -I",
+      "values": {
+        "rot": "50/21",
+        "I": "50/21",
+        "-I": "50/21"
+      }
+    },
+    {
+      "id": "E4",
+      "group": "E_Q_dependence",
+      "claim": "no circularity (Q only via data)",
+      "status": "PASS",
+      "method": "exact",
+      "detail": "fixed points differ across Q although the weights are identical",
+      "values": {
+        "Q=I": {
+          "v_star_last": "(1 - exp(338/139))*(3*sqrt(278)*exp(-169/139)/278 + 5*sqrt(278)/139)*exp(-338/139) - (3*sqrt(278)/278 + 10*sqrt(278)*exp(-169/139)/139)*exp(-169/139) + 5*sqrt(278)*(-1 + exp(338/139))*exp(-676/139)/139 + 3*sqrt(278)*exp(-169/139)/139 + 10*sqrt(278)/139",
+          "target_last": "5*sqrt(278)/139"
+        },
+        "Q=-I": {
+          "v_star_last": "-5*sqrt(278)/139 + 3*sqrt(278)*exp(-3)/278 - 5*sqrt(278)*(1 - exp(2))*exp(-4)/139 + 5*sqrt(278)*exp(-2)/139",
+          "target_last": "-5*sqrt(278)/139"
+        }
+      }
+    },
+    {
+      "id": "F1",
+      "group": "F_causality",
+      "claim": "index audit t=1..4",
+      "status": "PASS",
+      "method": "exact",
+      "detail": "for t=1..4 the largest target index read by head + is t-1",
+      "values": {
+        "1": {
+          "minus_slots": [
+            1
+          ],
+          "plus_real_slots": [],
+          "y_indices": [],
+          "max_y": null,
+          "causal": true
+        },
+        "2": {
+          "minus_slots": [
+            1,
+            2
+          ],
+          "plus_real_slots": [
+            2
+          ],
+          "y_indices": [
+            1
+          ],
+          "max_y": 1,
+          "causal": true
+        },
+        "3": {
+          "minus_slots": [
+            1,
+            2,
+            3
+          ],
+          "plus_real_slots": [
+            2,
+            3
+          ],
+          "y_indices": [
+            1,
+            2
+          ],
+          "max_y": 2,
+          "causal": true
+        },
+        "4": {
+          "minus_slots": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "plus_real_slots": [
+            2,
+            3,
+            4
+          ],
+          "y_indices": [
+            1,
+            2,
+            3
+          ],
+          "max_y": 3,
+          "causal": true
+        }
+      }
+    },
+    {
+      "id": "F2",
+      "group": "F_causality",
+      "claim": "failure modes if shifted wrongly",
+      "status": "PASS",
+      "method": "sympy",
+      "detail": "(a) unshifted value would read x_{t+1}; (b) unshifted key changes the RHS",
+      "values": {
+        "future_index_would_be": 3,
+        "rhs_difference": "Matrix([[-1, 1, -1]])"
+      }
+    },
+    {
+      "id": "G1",
+      "group": "G_boundaries",
+      "claim": "tau=0 admissible",
+      "status": "PASS",
+      "method": "exact",
+      "detail": "tau=0: A_1=0, G_0=I, orbit energy constant; excluded by Cor.2 without need",
+      "values": {}
+    },
+    {
+      "id": "G2",
+      "group": "G_boundaries",
+      "claim": "p_1=0 undefined",
+      "status": "PASS",
+      "method": "exact",
+      "detail": "p_1=0 => s_tau^2=0; pbar is undefined (0/0). Cor.2 must exclude it",
+      "values": {
+        "s2": "0"
+      }
+    },
+    {
+      "id": "G3",
+      "group": "G_boundaries",
+      "claim": "tau->1 budget divergence",
+      "status": "PASS",
+      "method": "exact",
+      "detail": "d/(1-tau^2) increases without bound as |tau| -> 1",
+      "values": {
+        "0": "2",
+        "1/2": "8/3",
+        "3/4": "32/7",
+        "9/10": "200/19",
+        "99/100": "20000/199"
+      }
+    },
+    {
+      "id": "G4",
+      "group": "G_boundaries",
+      "claim": "Q=+-I",
+      "status": "PASS",
+      "method": "exact",
+      "detail": "Q=+-I satisfy the isometry exactly; A_1=0 resp. A_1=-2*tau*I",
+      "values": {
+        "I": {
+          "A1_00": "0",
+          "isometry": true
+        },
+        "-I": {
+          "A1_00": "-4/5",
+          "isometry": true
+        }
+      }
+    },
+    {
+      "id": "H1",
+      "group": "H_numeric_aux",
+      "claim": "depth-T equals fixed point (float)",
+      "status": "PASS",
+      "method": "float",
+      "detail": "float: max|v^(T)-v*| < 1e-6 for T<=40; larger T loses precision (cond L grows)",
+      "values": {
+        "5": {
+          "max_err": 1.0408340855860843e-16,
+          "cond_L": 3.62781579667601
+        },
+        "10": {
+          "max_err": 8.326672684688674e-17,
+          "cond_L": 5.9977657894252
+        },
+        "20": {
+          "max_err": 3.3306690738754696e-15,
+          "cond_L": 11.249152238272972
+        },
+        "40": {
+          "max_err": 4.854616708627191e-12,
+          "cond_L": 22.142316371868255
+        },
+        "80": {
+          "max_err": 8.373235635239507e-06,
+          "cond_L": 43.34317655030675
+        },
+        "160": {
+          "max_err": 24902514.460850872,
+          "cond_L": 85.46358906723346
+        }
+      }
+    },
+    {
+      "id": "H2",
+      "group": "H_numeric_aux",
+      "claim": "residual energy under budget (float)",
+      "status": "PASS",
+      "method": "float",
+      "detail": "sum ||r_t||^2 = 4.646596 <= e*d/(1-tau^2) = 5.974246",
+      "values": {
+        "sum_r2": 4.646595778477267,
+        "bound": 5.974245776833066,
+        "r_norm_at_T": 0.049204472253041524
+      }
+    },
+    {
+      "id": "H3",
+      "group": "H_numeric_aux",
+      "claim": "L vs Lbar finite layer (float)",
+      "status": "PASS",
+      "method": "float",
+      "detail": "same fixed point; L-head exact at T layers; Lbar-head not",
+      "values": {
+        "fp_diff": 2.220446049250313e-16,
+        "L_err": 1.1102230246251565e-16,
+        "Lbar_err": 0.08488714275342962
+      }
+    }
+  ]
+}

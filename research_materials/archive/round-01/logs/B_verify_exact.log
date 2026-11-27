@@ -1,0 +1,61 @@
+# D5 rerun
+# date_utc: 2026-11-24T17:05:12Z
+# cwd: /workspace/rethos/01M878471F4V67X1QJBQDF8BRQ/work/CKD_R01/results/B_operator_gap
+# command: python3 -I verify_exact.py --out results/exact_verify.json
+# python: Python 3.12.13
+# ---- stdout+stderr ----
+{
+  "script": "verify_exact.py",
+  "arithmetic": "fractions.Fraction (exact rational); sqrt handled by squaring + integer isqrt",
+  "python": "3.12.13",
+  "platform": "Linux-6.6.95.bck.4-rc5-amd64-x86_64-with-glibc2.35",
+  "N_MAIN": 160,
+  "N_PROD": 60,
+  "n_checks": 18,
+  "n_pass": 18,
+  "n_fail": 0,
+  "elapsed_s": 4.968,
+  "lambda_bracket": [
+    "0.487148824464937867947365430250639933026564563",
+    "0.487148824464937867947365430250639933026564563"
+  ],
+  "candidate_constant_364_over_545sqrt2": "0.4722694832145014658383621"
+}
+
+--- checks ---
+[PASS] E1: x_t = 47/40 - (7/8)5^{-t} for 0<=t<=N_MAIN (exact)
+        N_MAIN=160
+[PASS] E2: 0 < x_{t-1} < x_t < 47/40 ; x_0=3/10, x_1=1
+        x_N=1.17499999999999999999
+[PASS] E3: kappa_t increasing, 109/100 <= kappa_t < 2209/800, x_t-x_{t-1}=(7/10)5^{-(t-1)}
+[PASS] E4: det[p1,p2] = 329/500 != 0  => rank P_T = 2 for all T>=2
+        det=329/500
+[PASS] E5: r_t = E_{t-1} p_t  and  W_t p_t = y_t (exact, t<=N_MAIN)
+        r_1=57/50, r_2=-4606/13625
+[PASS] E6: E_t = E_0 prod_{s<=t}(I - u_s u_s^T)  (exact, t<=N_PROD)
+        N_PROD=60
+[PASS] E7: ||E_{t-1}||^2 - ||E_t||^2 = r_t^2/kappa_t (exact, per step)
+[PASS] E8: sum_{t<=N} r_t^2/kappa_t = 37/25 - ||E_N||^2 (exact)
+        sum=1.2426860228224291525765800
+[PASS] E9: sqrt2*B_t = E_t[1]-E_t[2] >= 364/545 and nondecreasing (exact, t<=N_MAIN)
+        min=0.6678899082568807339449541
+[PASS] E10: sqrt2*A_1 = -196/545, sqrt2*B_1 = 364/545
+        A1*rt2=-196/545, B1*rt2=364/545, E_1=(Fraction(84, 545), Fraction(-56, 109))
+[PASS] E11: ||E_1||^2 = 85456/297025 = (28 sqrt109/545)^2 (exact integer check)
+        ||E_1||^2=784/2725
+[PASS] E12: rigorous bracket of lambda with width < 1e-50, inside (364/(545sqrt2), 28sqrt109/545)
+        lambda in [0.487148824464937867947365430250639933026564563, 0.487148824464937867947365430250639933026564563] (bracket width < 1e-50; lower end = B_N/sqrt2, upper end = ||E_N||)
+[PASS] E13: ||E_t||^2 = ||E_1||^2 prod cos^2(Delta_s)  (exact rational, t<=N_PROD)
+[PASS] E14: 364/545 < sqrt2*B_N  (candidate constant below the true limit)
+        B_N/B_1 = 1.031506040045
+[PASS] E15: 37/25 - lambda^2 matches the historical final_cumulative_budget 1.2426860228224292 (tol 1e-15)
+        gap in [1.242686022822429152, 1.242686022822429152]
+[PASS] E16: r_1 = 57/50, r_2 = -4606/13625 (exact)
+        r_1=57/50, r_2=-4606/13625
+[PASS] E17: A_t < 0 and B_t > 0 for 1<=t<=N_MAIN (exact)
+        max A = -0.000000000000
+[PASS] E18: ||E_t||^2 strictly decreasing for 1<=t<=N_MAIN (exact)
+        ||E_1||^2=0.28770642201834862385, ||E_N||^2=0.23731397717757084742
+
+wrote results/exact_verify.json
+# ---- exit code: 0 ----

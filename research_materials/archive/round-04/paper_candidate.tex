@@ -1,0 +1,474 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{assumption}[theorem]{Assumption}
+\newcommand{\HS}{\mathrm{HS}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Hcal}{\mathcal{H}}
+\newcommand{\ran}{\operatorname{ran}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\Ev}{\mathrm{Ev}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\diag}{\operatorname{diag}}
+\title{Candidate draft: target mismatch, shared geometry, and operator recovery\\
+in lifted causal kernel descent}
+\author{Private candidate manuscript --- \emph{not for submission}}
+\date{25 November 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Causal kernel descent (CKD) is a fixed-weight attention construction for in-context
+next-token prediction whose fixed point interpolates the observed targets. When a
+second-order recurrence is represented by lifting the state to a pair, the self-kernel
+along the lifted orbit need not be constant, and the unnormalised recursion then fits a
+rescaled target. This draft collects, in one place and with explicit hypotheses, the
+statements that survived an independent re-derivation: a residual budget identity, a
+periodic gap formula and its quantitative lower bound, a window persistence lemma, an
+exact finite-period compatibility criterion for the rescaled target, an explicit
+operator-gap computation on one orbit, and a finite-depth boundary. It also records a
+negative result: on the exponential kernel used by the theory, every finite periodic
+orbit with distinct points has full feature rank, so the unnormalised periodic residual
+vanishes; the mismatch exhibited by the two standard examples is a low-rank-feature
+effect, not a consequence of a varying self-kernel. Several statements are conditional
+and are marked as such. Nothing here is claimed as new relative to the Kaczmarz and
+projection-product literature; the purpose is to separate what is proved from what is
+merely plausible, and to identify the one theorem that is still missing.
+\end{abstract}
+
+\section{Introduction}
+
+\paragraph{The object.}
+Let $x_0,x_1$ be observed and $p_t=(x_t,x_{t-1})\in\R^{2d}$, $y_t=x_{t+1}$. A positive
+semidefinite kernel $K$ on $\R^{2d}$ with feature map $\phi$ defines
+$\phi_t=\phi(p_t)$ and $\kappa_t=K(p_t,p_t)=\langle\phi_t,\phi_t\rangle>0$. The target is
+assumed linearly representable, $y_t=W_g\phi_t$, with $W_g$ Hilbert--Schmidt. Causal kernel
+descent with source normalisation ($c_t=1/\kappa_t$) is
+\begin{equation}\label{eq:ckd}
+W_0=0,\qquad r_t=y_t-W_{t-1}\phi_t,\qquad
+W_t=W_{t-1}+\frac{r_t}{\kappa_t}\phi_t^{*}.
+\end{equation}
+The unnormalised version ($c_t=1$) fits $h_t=\kappa_t y_t$ instead; the one-line algebra
+is Lemma~\ref{lem:target} below.
+
+\paragraph{Why lifting matters.}
+The in-context learning analysis of Sander and Peyr\'e assumes a unit-norm token
+sequence, so that $\kappa_t$ is constant along the orbit. Lifting a second-order
+recurrence to $p_t=(x_t,x_{t-1})$ destroys this: $\kappa_t=\|x_t\|^2+\|x_{t-1}\|^2$ in
+general varies, even on a bounded orbit. The question of this draft is what survives of
+the CKD analysis in that case, and what does not.
+
+\paragraph{What this draft contains.}
+Section~\ref{sec:setup} fixes notation. Section~\ref{sec:budget} gives the residual budget
+identity and the periodic gap formula, with an explicit quantitative lower bound.
+Section~\ref{sec:pe} gives a window persistence lemma and its converse, stated as a
+qualitative equivalence only. Section~\ref{sec:mismatch} gives an exact compatibility
+criterion for the rescaled target on a finite periodic orbit, an exact residual formula,
+and a proof that no $\kappa$-only uniform lower bound can exist.
+Section~\ref{sec:recovery} records an explicit orbit on which prediction is consistent
+while the operator does not converge, and Section~\ref{sec:depth} gives a finite-depth
+boundary. Section~\ref{sec:prior} states precisely which parts are prior work, and
+Section~\ref{sec:limits} lists the open items. No statement below is claimed as new; the
+attribution in Section~\ref{sec:prior} is part of the content.
+
+\section{Setting and notation}\label{sec:setup}
+
+$\Hcal$ is a real Hilbert space. For a unit vector $\nu$, $P_\nu=I-\nu\nu^{*}$ is the
+orthogonal projection onto $\nu^{\perp}$. We write $E_t=W_g-W_t$ (a row operator), so
+that $E_t=E_{t-1}P_{\nu_t}$; this is the error recursion of the Kaczmarz algorithm with
+unit regressors. For a finite window of unit vectors $u_1,\dots,u_L$,
+\begin{equation}\label{eq:pe-defs}
+G_{t,L}=\sum_{s=t}^{t+L-1}u_su_s^{\top},\qquad
+\Phi(t,L)=P_{u_{t+L-1}}\cdots P_{u_t},
+\end{equation}
+with the largest index on the left. The transpose relation
+$E_{t+L-1}=E_{t-1}\Phi(t,L)^{\top}$ is the correct one; $E_{t-1}\Phi(t,L)$ is false as a
+matrix identity when the projections do not commute.
+
+\begin{lemma}[Fixed-point target; algebraic]\label{lem:target}
+With $A_{t,s}=\mathbf{1}_{s\le t}d_tK(p_t,p_s)c_s$, $c_t,d_t>0$, and
+$W_t=\sum_{s\le t}c_sr_s\phi_s^{*}$, the fixed-point equation is equivalent to
+\[
+v_t^{*}=\frac{W_{t-1}\phi_t}{\kappa_tc_t},\qquad h_t=\kappa_tc_ty_t,\qquad
+W_t=W_{t-1}+\frac{h_t-W_{t-1}\phi_t}{\kappa_t}\phi_t^{*}.
+\]
+In particular $c_t=1$ fits $h_t=\kappa_ty_t$ and $c_t=1/\kappa_t$ fits $h_t=y_t$.
+\end{lemma}
+\begin{proof}
+Divide the $t$-th fixed-point equation by $d_t$: $\kappa_tc_tv_t^{*}=\sum_{s<t}K(p_t,p_s)c_sr_s=W_{t-1}\phi_t$.
+Subtract from $\kappa_tc_ty_t$ and substitute into $W_t-W_{t-1}$.
+\end{proof}
+
+\section{Residual budget and the periodic gap}\label{sec:budget}
+
+\begin{proposition}[Budget identity, unconditional]\label{prop:budget}
+Under \eqref{eq:ckd}, for every $N$,
+\[
+\|W_g-W_N\|_{\HS}^2=\|W_g\|_{\HS}^2-\sum_{t=1}^{N}\frac{\|r_t\|^2}{\kappa_t},
+\qquad
+\Delta:=\lim_{N\to\infty}\|W_g-W_N\|_{\HS}^2\ge0,
+\]
+and $\Delta=0$ iff $W_N\to W_g$ in Hilbert--Schmidt norm iff
+$\sum_{t\ge1}\|r_t\|^2/\kappa_t=\|W_g\|_{\HS}^2$.
+\end{proposition}
+\begin{proof}
+Since $r_t=(W_g-W_{t-1})\phi_t=E_{t-1}\phi_t$ and $\phi_t\phi_t^{*}/\kappa_t=\nu_t\nu_t^{*}$,
+\[
+E_t=E_{t-1}-\frac{r_t}{\kappa_t}\phi_t^{*}=E_{t-1}(I-\nu_t\nu_t^{*})=E_{t-1}P_{\nu_t}.
+\]
+As $P_{\nu_t}$ is an orthogonal projection,
+$\|E_{t-1}\|^2-\|E_t\|^2=\|E_{t-1}\nu_t\|^2=\|r_t\|^2/\kappa_t$. Summing gives the identity;
+monotonicity gives the limit.
+\end{proof}
+
+\begin{assumption}[Periodic orbit]\label{ass:period}
+There is $P\ge1$ such that $p_{t+P}=p_t$ for all $t\ge1$, and $P$ is minimal. The kernel
+is strictly positive definite on $\R^{2d}$.
+\end{assumption}
+
+\begin{proposition}[Periodic gap]\label{prop:gap}
+Under Assumption~\ref{ass:period}, $\dim V=P$ for $V=\overline{\mathrm{span}}\{\phi_t\}$;
+$V$ and $V^{\perp}$ are invariant under every $P_{\nu_t}$; with
+$R_0=P_{\nu_1}\cdots P_{\nu_P}=(R_0|_V)\oplus I_{V^{\perp}}$ one has
+$\rho:=\|R_0|_V\|<1$, and for $N=kP+r$, $0\le r<P$,
+\[
+\|Q_N-P_{V^{\perp}}\|\le\rho^{\lfloor N/P\rfloor},\qquad
+W_N\longrightarrow W_gP_V\quad(\HS),\qquad
+\Delta=\|W_g(I-P_V)\|_{\HS}^2 .
+\]
+\end{proposition}
+\begin{proof}
+Distinct points have distinct features, and strict positive definiteness makes
+$\phi_1,\dots,\phi_P$ linearly independent (a finite exponential sum vanishing on an open
+set has zero coefficients), so $\dim V=P$. Invariance is immediate from $\nu_t\in V$.
+For $\rho<1$: if $\|R_0v\|=\|v\|=1$ with $v\in V$, put $z_0=v$, $z_k=P_{\nu_k}z_{k-1}$.
+Every step is a contraction and all inequalities are equalities, so
+$\|P_{\nu_k}z\|=\|z\|$ forces $z\perp\nu_k$ (note $\ker(I-P_{\nu_k})=\nu_k^{\perp}$, not
+$\mathrm{span}\{\nu_k\}$). Hence $z_k=v$ for all $k$ and $v\perp\nu_k$ for all $k$; since
+$v\in V=\overline{\mathrm{span}}\{\nu_k\}$, $v=0$, a contradiction. The rate follows from
+$Q_{kP+r}=R_0^kQ_r$ and $Q_r=I$ on $V^{\perp}$. Finally $W_N=W_g(I-Q_N)$, so
+$W_N-W_gP_V=W_g(P_{V^{\perp}}-Q_N)\to0$ and
+$\Delta=\|W_gP_{V^{\perp}}\|_{\HS}^2$.
+\end{proof}
+
+\begin{proposition}[Recovery criterion]\label{prop:criterion}
+In the setting of Proposition~\ref{prop:gap} (more generally, whenever
+$Q_N\to P_{V^{\perp}}$ in operator norm),
+\[
+\Delta=0\iff \ran(W_g^{*})\subseteq V\iff V^{\perp}\subseteq\ker W_g .
+\]
+\end{proposition}
+\begin{proof}
+$\Delta=\|W_gP_{V^{\perp}}\|_{\HS}^2$, so $\Delta=0$ iff $W_gP_{V^{\perp}}=0$ iff
+$V^{\perp}\subseteq\ker W_g$; and $(\ker W_g)^{\perp}=\overline{\ran(W_g^{*})}$.
+\end{proof}
+
+\begin{proposition}[Quantitative gap]\label{prop:quantgap}
+Assume $W_g=B_QR^{-1}\pi_1$ with $\pi_1$ the projection onto the degree-one
+sector $H_1\cong\R^{2d}$, $R=G_\tau^{1/2}\succ0$. Let
+$C_V=\pi_1P_V\iota_1$ and $c=\|P_V|_{H_1}\|\in[0,1]$. Then
+\[
+\Delta\ge(1-c^2)\|W_g\|_{\HS}^2,\qquad
+c<1\iff V\cap H_1=\{0\}.
+\]
+\end{proposition}
+\begin{proof}
+$W_g^{*}W_g=\pi_1M\pi_1$ with $M=R^{-1}B_Q^{\top}B_QR^{-1}\succeq0$ and
+$\|W_g\|_{\HS}^2=\tr M$. Thus
+$\Delta=\tr(W_gP_{V^{\perp}}W_g^{*})=\tr(M\pi_1P_{V^{\perp}}\pi_1)=\tr(M(I-C_V))$, and
+$0\preceq C_V\preceq I$ with $\lambda_{\max}(C_V)=c^2$ gives
+$I-C_V\succeq(1-c^2)I$. The equivalence is the definition of the operator norm of
+$P_V$ restricted to $H_1$.
+\end{proof}
+
+\begin{remark}
+Propositions~\ref{prop:gap}--\ref{prop:quantgap} are conditional on the periodic
+hypothesis; without $Q_N\to P_{V^{\perp}}$ the identity
+$\Delta=\|W_g(I-P_V)\|^2$ fails. Two counterexamples are recorded in the supplementary
+material: a non-periodic orbit in the exponential kernel with $\Delta\ne\|W_g(I-P_V)\|^2$,
+and a finite-dimensional slow rotation with $V=\R^2$ and $\Delta>0$.
+\end{remark}
+
+\section{Window persistence}\label{sec:pe}
+
+The following is the abstract unit-vector statement; it is used only as a sufficient
+condition for geometric contraction, not as a characterisation of recovery.
+
+\begin{proposition}[Window Gram implies contraction]\label{prop:pe-fwd}
+Let $u_t\in\R^m$ be unit vectors and $L\ge1$. If
+$G_{t,L}\succeq\mu I$ for all $t$ and some $\mu>0$, then with
+$S_L=\sum_{k=0}^{L-1}(1+\sqrt{k})^2$,
+\[
+\|\Phi(t,L)\|_2\le q:=\Bigl(1-\frac{\mu}{S_L}\Bigr)^{1/2}
+\le\Bigl(1-\frac{\mu}{2L^2}\Bigr)^{1/2}<1,
+\qquad
+\|E_t\|_2\le q^{\lfloor t/L\rfloor}\|E_0\|_2 .
+\]
+\end{proposition}
+\begin{proof}[Proof sketch]
+For unit $v$, set $z_0=v$, $z_s=P_{u_{t+s-1}}z_{s-1}$ and $d_s=z_{s-1}^{\top}u_{t+s-1}$.
+Then $1-\|\Phi v\|^2=\sum_s d_s^2=:\delta$, and
+$v-z_{s-1}=\sum_{r<s}d_ru_r$ gives
+$|v^{\top}u_s|\le\sqrt{\delta}(1+\sqrt{s-1})$. Hence
+$\langle v,Gv\rangle\le\delta S_L$; combined with $\langle v,Gv\rangle\ge\mu$ this yields
+$\delta\ge\mu/S_L$. The bound $S_L\le2L^2$ follows from
+$\sum_{k\le L}\sqrt{k}\le\frac23L^{3/2}$ and $\frac43\sqrt{L}+\frac12\le\frac32L$ for
+$L\ge2$ (and directly for $L=1$). The block iteration is
+$E_{kL}\le q^kE_0$.
+\end{proof}
+
+\begin{proposition}[Contraction implies window Gram]\label{prop:pe-rev}
+If $\|\Phi(t,L)\|_2\le1-\gamma$ for all $t$ and some $\gamma\in(0,1]$, then
+\[
+G_{t,L}\succeq\frac{\gamma^2}{(2^L-1)^2}I .
+\]
+\end{proposition}
+\begin{proof}[Proof sketch]
+With $a_s=P_{u_1}\cdots P_{u_{s-1}}u_s$ and $b_s=v^{\top}a_s$, the expansion
+$u_s=a_s+\sum_{r<s}(u_r^{\top}u_s)a_r$ gives
+$|b_s|\le\sqrt{\varepsilon}+\sum_{r<s}|b_r|$ for
+$\varepsilon=v^{\top}Gv$. Hence $\sum_{s\le L}|b_s|\le(2^L-1)\sqrt{\varepsilon}$.
+Since $v-\Phi v=\sum_sb_su_s$ and $1-\|\Phi v\|\ge\gamma$, the claim follows.
+\end{proof}
+
+\begin{remark}
+The two constants are not comparable: $\gamma\gtrsim\mu/L^2$ but
+$\mu\asymp\gamma^2/4^L$. The equivalence is therefore qualitative only (fixed $L$,
+existence of a positive constant), and its priority relative to the projection-product
+literature is not settled in this draft. If $L<m$, both hypotheses are impossible:
+the common orthogonal complement of $L$ unit vectors is nontrivial and $\Phi$ acts as the
+identity there.
+\end{remark}
+
+\section{Target mismatch on finite periodic orbits}\label{sec:mismatch}
+
+Consider the unnormalised recursion \eqref{eq:ckd} with target $h_t=\kappa_ty_t$; that is,
+$r_t=y_t-W_{t-1}\phi_t/\kappa_t$ and $W_t=W_{t-1}+r_t\phi_t^{*}$.
+
+\begin{proposition}[Compatibility criterion]\label{prop:compat}
+Let $p_{t+P}=p_t$ for all $t$, let $\Phi_P$ be the $P\times n$ feature matrix,
+$V_P=\mathrm{span}\{\phi_1,\dots,\phi_P\}$, $r_P=\rank\Phi_P$,
+$N_P=\ker\Phi_P^{\top}$, and let $Z$ be a $P\times(P-r_P)$ basis of $N_P$. Define
+$\Ev_P(W)=(W\phi_1,\dots,W\phi_P)$ and $Q_\kappa=Z^{\top}D_\kappa\Phi_P$ with
+$D_\kappa=\diag(\kappa_t)$. Then
+\[
+h\in\ran\Ev_P\iff Z^{\top}h=0\iff Q_\kappa B^{\top}=0,
+\]
+where $B$ is the matrix of $W_g|_{V_P}$ in the basis $\{\phi_t\}$.
+\end{proposition}
+\begin{proof}
+$\Ev_P(W)=\Phi_PW^{\top}$, so $\ran\Ev_P=(\mathrm{col}\,\Phi_P)^d=(N_P^{\perp})^d$.
+Thus $h\in\ran\Ev_P$ iff every column of $h$ is orthogonal to $N_P$, i.e.\ $Z^{\top}h=0$.
+Substituting $h_t=\kappa_tB\phi_t$ gives $Z^{\top}h=Z^{\top}D_\kappa\Phi_PB^{\top}$.
+\end{proof}
+
+\begin{corollary}[Constant self-kernel]\label{cor:const}
+If $\kappa_t\equiv\kappa$ on a period, then $h\in\ran\Ev_P$ and the periodic residual
+vanishes.
+\end{corollary}
+\begin{proof}
+$Q_\kappa=\kappa Z^{\top}\Phi_P=0$, so $h\in\ran\Ev_P$. Let $W_h$ satisfy
+$\Ev_P(W_h)=h$. Then $W_h\phi_t=h_t=\kappa_ty_t$ gives
+$W_h\nu_t=\sqrt{\kappa_t}\,y_t$ and hence $W_hP_{\nu_t}=W_h-y_t\phi_t^{*}$, so
+$W_hP_{\nu_t}+y_t\phi_t^{*}=W_h$: $W_h$ is a fixed point of every one-step update. The period
+map is a strict contraction on the $V_P$-component (the argument of
+Proposition~\ref{prop:gap}; $V_P$ is finite-dimensional and spanned by the $\nu_t$), so every
+periodic steady state agrees with $W_h$ on $V_P$; therefore
+$r_t=y_t-W_0\phi_t/\kappa_t=0$.
+\end{proof}
+
+\begin{corollary}[Full rank]\label{cor:fullrank}
+If $K$ is strictly positive definite and $p_1,\dots,p_P$ are distinct, then
+$\rank\Phi_P=P$ and $h\in\ran\Ev_P$ for every $h$; in particular the unnormalised periodic
+residual vanishes. For the exponential kernel $K(p,q)=e^{p^{\top}Gq}$ with $G\succ0$ this
+applies to every finite periodic orbit with distinct points.
+\end{corollary}
+\begin{proof}
+$G=\Phi_P\Phi_P^{\top}\succ0$ implies row rank $P$, so $N_P=\{0\}$ and the criterion is
+vacuous. For the exponential kernel, $\sum_tc_t\phi_t=0$ implies $Gc=0$ by testing against
+$\phi_s$, hence $c=0$.
+\end{proof}
+
+\begin{proposition}[No uniform lower bound]\label{prop:nolb}
+There is no constant $c>0$ such that every mismatched instance satisfies
+$\sup_t\|r_t\|\ge c\|h\|_\infty$.
+\end{proposition}
+\begin{proof}
+Take $P=3$, $0<b<1$, $\phi_1=(1,0)$, $\phi_2=(-1/2,b)$,
+$\phi_3=-\phi_1-\phi_2$, $B=(1,0)$. Then $y=(1,-1/2,-1/2)$,
+$\kappa=(1,\frac14+b^2,\frac14+b^2)$, $N_P=\mathrm{span}\{(1,1,1)\}$, and for
+$z=(1,1,1)$,
+\[
+z^{\top}h=\frac34-b^2,\qquad z^{\top}(D+L)z=\frac34+b^2,\qquad
+r_t=\frac{\frac34-b^2}{\frac34+b^2},\qquad \|h\|_\infty=1 .
+\]
+Letting $b^2\to3/4$ makes $\sup_t|r_t|\to0$ while $\|h\|_\infty=1$.
+\end{proof}
+
+\begin{remark}[A refuted candidate]
+A stronger proposal --- a lower bound $c(\kappa)\|B\|_{\mathrm{op}}^2$ depending only on
+$\max\kappa/\min\kappa$ and $\mathrm{cond}(G)$ --- is false. The affine kernel
+$K(p,q)=1+p^{\top}q$ on the three-periodic orbit generated by
+$x_{t+1}=-x_t-x_{t-1}$, $(x_0,x_1)=(1,2)$ has $P=3$, $\kappa=(6,14,11)$,
+$B=(0,1,-1)\neq0$, $\rank\Phi_P=3$, and residual $r\equiv0$; the left side is zero while the
+right side is $2c>0$ for every $c>0$. The correct replacement bounds the distance of $h$
+to $\ran\Ev_P$, not $\|B\|$ alone.
+\end{remark}
+
+The two standard examples illustrate the scope. On the same affine kernel, the $9/7$
+orbit (period $3$, full rank) has zero residual after adding the intercept, while the
+$\pm4/5$ orbit (period $6$, rank $3<6$) has residual alternating $\mp4/5$. The mismatch
+is controlled by the feature rank, not by the variation of $\kappa$.
+
+\section{Prediction consistency versus operator recovery}\label{sec:recovery}
+
+\begin{proposition}[An explicit gap]\label{prop:lambda}
+Let $x_0=3/10$, $x_1=1$, $x_{t+1}=\frac65x_t-\frac15x_{t-1}$, $p_t=(x_t,x_{t-1})$,
+$\kappa_t=\|p_t\|^2$, and run \eqref{eq:ckd} with $W_0=0$. Then
+$x_t=\frac{47}{40}-\frac78 5^{-t}$, and with $E_t=W_g-W_t$,
+\[
+\lambda:=\lim_{t\to\infty}\|E_t\|_2=0.4871488244649378679\ldots>0,
+\]
+while the pre-update residual satisfies $r_t\to0$ and
+$\sum_{t\le N}r_t^2/\kappa_t=\|E_0\|^2-\|E_N\|^2$ with $\|E_0\|^2=37/25$. Moreover, in the
+unit basis $v=(1,1)/\sqrt2$, $w=(1,-1)/\sqrt2$,
+\[
+B_1=E_1w=\frac{364}{545\sqrt2},\qquad
+\|E_t\|_2\ge B_t\ge B_1\ \ (t\ge1),
+\]
+with equality at $t=1$; the constant $\lambda$ is the sharp limit of $\|E_t\|_2$ and is
+not attained at finite $t$.
+\end{proposition}
+\begin{proof}[Proof sketch]
+The closed form is checked by induction. The scalar recursions for
+$A_t=E_tv$, $B_t=E_tw$ are explicit; $B_t$ is increasing with
+$B_t-B_1\ge s_ts_{t-1}B_1(k_1^2-1/5)>0$, and
+$|A_t|\le\frac{7\sqrt{37}}{65}5^{-(t-1)}\to0$. Hence
+$\|E_t\|=\sqrt{A_t^2+B_t^2}\to\lim B_t=:\lambda$, and
+$0\le\|E_t\|-B_t\le A_t^2/(2B_1)\le11.4\cdot25^{-t}$. A $60$-digit rational bracket gives
+the displayed value. Prediction consistency is the statement $r_t\to0$, which follows
+from the budget identity and $\|E_t\|\to\lambda$ together with
+$r_t=E_{t-1}p_t$; the post-update identity $W_tp_t=y_t$ is true by construction and is
+not used.
+\end{proof}
+
+\begin{remark}
+This is a single-orbit computation, not a theorem about a class. The value
+$364/(545\sqrt2)$ is sharp for the scalar observable $|E_tw|$, but not for the operator
+norm $\|E_t\|_2$; mixing the normalised and unnormalised bases produces a spurious factor
+$\sqrt2$.
+\end{remark}
+
+\section{Finite-depth boundary}\label{sec:depth}
+
+\begin{proposition}[Exact depth formula]\label{prop:depth}
+Take $d=1$, $Q=I$, $|\tau|<1$, the constant orbit $x_t\equiv a=1/\sqrt{2(1+\tau)}$ (so
+$p_t$ is $G_\tau$-unit and the self-kernel is $1$), step size $\eta=1$, $v^{0}=0$, and the
+source-only unnormalised exponential head, so that the kernel matrix is the all-ones lower
+triangle $L_{ts}=1$ for $s\le t$. Then the fixed point is
+$v^{\star}=a(0,1,\dots,1)^{\top}$, and for every $T\ge2$, $\ell\ge1$ and
+$t\in\{2,\dots,T\}$,
+\[
+[v^{(\ell)}-v^{\star}]_t=(-1)^{\ell+1}a\binom{t-2}{\ell},
+\]
+with $\binom{n}{k}=0$ for $k>n$. In particular the last coordinate is
+$(-1)^{\ell+1}a\binom{T-2}{\ell}$, which is nonzero exactly when $1\le\ell\le T-2$.
+\end{proposition}
+\begin{proof}
+The fixed-point equations give $v^{\star}_1=0$ and, by induction,
+$v^{\star}_t=a$ for $t\ge2$. The error satisfies
+$e^{(\ell+1)}=(I-L)e^{(\ell)}$, hence
+$e^{(\ell)}=(-1)^{\ell+1}(L-I)^{\ell}v^{\star}$. Since
+$((L-I)^{\ell})_{ts}=\binom{t-s-1}{\ell-1}$ for $t-s\ge\ell$, the hockey-stick identity
+gives the formula.
+\end{proof}
+
+\begin{corollary}[No depth-independent exact termination]\label{cor:nodepth}
+For every $\ell\ge1$ there is $T=\ell+2$ with $|[v^{(\ell)}-v^{\star}]_T|=a$. Hence no
+$\ell$ independent of $T$ reaches the fixed point exactly for all $T$ in this family.
+\end{corollary}
+
+\begin{remark}
+The statement concerns exact fixed-point termination only. It does not assert that
+finite depth fails to predict consistently, and it is not available for non-constant
+orbits: a period-two orbit in the same family produces non-unit entries in $L$ and the
+binomial formula fails.
+\end{remark}
+
+\section{Relation to prior work}\label{sec:prior}
+
+The following attributions are part of the content, not a disclaimer.
+
+\emph{Normalisation.} Source normalisation restores the unit-regressor hypothesis of the
+Kaczmarz algorithm (Haller--Szwarc 2005, p.~123; Kwapie\'n--Mycielski 2001, pp.~75 and
+77). The step size $1/\kappa$ is Proposition~2 of Sander and Peyr\'e (2025, p.~7), under
+the assumption that the self-kernel is constant. Thus the observation that the
+unnormalised recursion fits $\kappa_ty_t$ is a one-line consequence of the fixed-point
+algebra, not a new theorem.
+
+\emph{Shared geometry.} The two-head construction, one update per layer, and exactness
+for $n\ge t$ are Theorem~1 (p.~5), Proposition~5 (p.~9) and Appendix~A.8 of Sander and
+Peyr\'e (2025). The characterisation $C^{\top}G_\tau C=G_\tau\iff A_2\in O(d)$,
+$A_1=\tau(A_2-I)$ is a block computation inside the classical theory of $G$-orthogonal
+(companion) matrices (Tisseur--Meerbergen 2001, \S3.4, pp.~252--253).
+
+\emph{Prediction versus recovery.} The recursion $E_t=E_{t-1}P_{\nu_t}$ is equation~(1)
+of Haller--Szwarc (2005, p.~123) with $x=W_g$; the budget identity is the energy identity
+of Kwapie\'n--Mycielski (2001, p.~77); the dichotomy between effectiveness and strong
+effectiveness is Theorems~1 and~2 of Haller--Szwarc (pp.~126 and 129). The qualitative
+remark that prediction convergence does not by itself give operator convergence appears
+in Sander and Peyr\'e (2025, p.~7, where $W_t\to W$ is called a stronger result, and
+p.~8, where pointwise convergence for arbitrary $x$ is not guaranteed).
+
+\emph{Finite depth.} The positive form --- exactness after $n\ge t$ layers --- is the last
+sentence of Theorem~1 in Sander and Peyr\'e (2025, p.~5); the negative form above is its
+contrapositive together with nilpotency of a strictly lower triangular matrix.
+
+\section{Limitations and open problems}\label{sec:limits}
+
+\begin{enumerate}[leftmargin=1.4em]
+\item \textbf{The central positive theorem is missing.} On the exponential kernel, every
+finite periodic orbit with distinct points has zero unnormalised residual
+(Corollary~\ref{cor:fullrank}). The mismatch phenomenon therefore lives on non-periodic
+orbits, where no quantitative lower bound on $\Delta$ is proved here. The example of
+Proposition~\ref{prop:lambda} is a single orbit.
+\item \textbf{Conditional statements.} Proposition~\ref{prop:criterion} requires
+$Q_N\to P_{V^{\perp}}$; the reverse direction of the finite-window equivalence in
+Section~\ref{sec:pe} is qualitative; the correspondence between the two failure modes at
+finite depth depends on an un-fixed readout convention and is not stated as a theorem
+here.
+\item \textbf{Priority is not settled.} The projection-product literature, the
+relaxed/weighted Kaczmarz limit theory, and the indefinite-inner-product references were
+not read in full. The compatibility criterion of Proposition~\ref{prop:compat} is
+classical linear algebra; the residual formula of Corollary~\ref{cor:const} belongs to the
+classical theory of cyclic projections.
+\item \textbf{Numerics.} All exact statements were checked with rational arithmetic; the
+$60$-digit value of $\lambda$ is bracketed analytically. Floating-point checks are
+sanity checks only.
+\item \textbf{Scope.} Noise, multiple outputs, and architectures other than the
+fixed-weight construction are outside this draft.
+\end{enumerate}
+
+\begin{thebibliography}{9}
+\bibitem{HS2005} S.~Haller and R.~Szwarc. Kaczmarz algorithm in Hilbert space.
+\emph{Studia Mathematica} 169(2):123--132, 2005.
+\bibitem{KM2001} S.~Kwapie\'n and J.~Mycielski. On the Kaczmarz algorithm of approximation
+in infinite-dimensional spaces. \emph{Studia Mathematica} 148(1):75--86, 2001.
+\bibitem{SP2025} M.~Sander and G.~Peyr\'e. Towards understanding the universality of
+transformers for next-token prediction. \emph{ICLR} 2025. arXiv:2410.03011.
+\bibitem{S2024} M.~Sander, R.~Giryes, T.~Suzuki, M.~Blondel and G.~Peyr\'e. How do
+transformers perform in-context autoregressive learning? \emph{ICML} 2024,
+PMLR 235:43235--43254.
+\bibitem{TM2001} F.~Tisseur and K.~Meerbergen. The quadratic eigenvalue problem.
+\emph{SIAM Review} 43(2):235--286, 2001.
+\end{thebibliography}
+
+\end{document}

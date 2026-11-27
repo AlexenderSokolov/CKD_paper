@@ -1,0 +1,10 @@
+# D5 rerun
+# date_utc: 2026-11-24T17:05:04Z
+# cwd: /workspace/rethos/01M878471F4V67X1QJBQDF8BRQ/work/CKD_R01/results/C_shared_geometry
+# command: python3 -I build_results.py
+# python: Python 3.12.13
+# ---- stdout+stderr ----
+wrote results.json 59877 bytes
+paper_unmodified: True
+status_counts: {'proved': 18, 'conditional': 1, 'refuted': 1, 'unverified': 1}
+# ---- exit code: 0 ----

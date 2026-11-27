@@ -1,0 +1,12 @@
+# D5 integrity scan (full results/ tree)
+# date_utc: 2026-11-24T17:10:34Z
+# command: python3 -I results/00_integrity_check.py .
+# ---- stdout ----
+{
+  "n_files": 59,
+  "total_bytes": 964265,
+  "paper_unmodified": true,
+  "ok": true,
+  "failures": []
+}
+# ---- exit code: 0 ----

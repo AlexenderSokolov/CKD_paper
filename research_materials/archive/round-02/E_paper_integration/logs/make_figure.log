@@ -1,0 +1,4 @@
+wrote /tmp/r02_run/results/E_paper_integration/figures/fig_operator_gap_data.csv (120 rows)
+wrote /tmp/r02_run/results/E_paper_integration/figures/fig_operator_gap.pdf
+lambda (t=120) = 0.487148824464938   [reference 0.4871488244649378]
+lower bound       = 0.472269483214501

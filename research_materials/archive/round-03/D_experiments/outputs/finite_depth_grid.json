@@ -1,0 +1,21 @@
+{
+  "script": "finite_depth_grid.py",
+  "families": {
+    "B1": "x_t=47/40-(7/8)5^-t, source linear kernel, eta=1",
+    "A5": "constant orbit, L=all-ones lower triangular, eta=1, exact integers a=1",
+    "AFFINE": "K=1+p^T q, x_{t+1}=x_t-x_{t-1}, period 6, eta_raw=0.25 eta_src=1",
+    "D0_COMPANION": "one random Q, tau=0.4, eta=0.25, exp vs row-softmax"
+  },
+  "b1_lambda_T400": 0.48714882446493785,
+  "a5_formula_matches": "117/117",
+  "rows": 614,
+  "environment": {
+    "python": "3.12.13",
+    "numpy": "2.5.3",
+    "platform": "Linux-6.6.95.bck.4-rc5-amd64-x86_64-with-glibc2.35"
+  },
+  "caveats": [
+    "Numerical values are consistency checks, not proofs.",
+    "B1 operator error uses W^(ell) built from the finite-layer residuals; it is a definition, not a theorem."
+  ]
+}

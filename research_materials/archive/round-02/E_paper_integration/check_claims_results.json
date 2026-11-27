@@ -1,0 +1,301 @@
+{
+ "schema": "d6.claim_checks.v1",
+ "python": "3.12.13",
+ "checks": [
+  {
+   "id": "E01",
+   "claim": "Eq.(7) coordinate form equals v - eta(Av - (A-diag A)yhat); no omitted term",
+   "arithmetic": "exact",
+   "role": "assert",
+   "status": "PASS",
+   "detail": "50 random causal 5x5 exact-rational instances; mismatches=0",
+   "numbers": {
+    "instances": 50,
+    "mismatches": 0
+   }
+  },
+  {
+   "id": "E02",
+   "claim": "2x2: (7) gives (0,1); R01-C's v-L(v-yhat) gives (1,1); fixed points (0,1) vs (1,0)",
+   "arithmetic": "exact",
+   "role": "assert",
+   "status": "PASS",
+   "detail": "step7=[Fraction(0, 1), Fraction(1, 1)], stepC=[Fraction(1, 1), Fraction(1, 1)], v*=[Fraction(0, 1), Fraction(1, 1)], yhat=[Fraction(1, 1), Fraction(0, 1)]",
+   "numbers": {
+    "step7": [
+     "0",
+     "1"
+    ],
+    "stepC": [
+     "1",
+     "1"
+    ]
+   }
+  },
+  {
+   "id": "E03",
+   "claim": "v*=A^{-1}b is the unique minimiser of Phi=1/2||Av-b||^2 for every invertible A; Phi_CKD(v*)=0; the prediction loss is minimised at v=y != v* (so the minimisation claim carries no information about CKD)",
+   "arithmetic": "auxiliary_numeric",
+   "role": "assert",
+   "status": "PASS",
+   "detail": "max Phi at v* over 200 random A: 1.20e-28; min eig(A^T A)=3.04e-06; Phi_CKD(v*)=0.00e+00; ||y-v*||=2.5080",
+   "numbers": {
+    "max_phi_at_vstar": 1.1985909453097301e-28,
+    "min_hess_eig": 3.0362245747399153e-06,
+    "phi_ckd_at_vstar": 0.0,
+    "dist_y_vstar": 2.5079872407968904
+   }
+  },
+  {
+   "id": "E04",
+   "claim": "For L=[[1,0],[l,1]] (Jordan block, l!=0), ML symmetric forces c=0, so M is not PD: no constant inner product makes the update a gradient flow",
+   "arithmetic": "exact",
+   "role": "assert",
+   "status": "PASS",
+   "detail": "symmetry defect = -c*l; solution c=[0]; det(M)|_(c=0) = -b**2",
+   "numbers": {
+    "symmetry_defect": "-c*l",
+    "c_solution": "[0]",
+    "det_with_c0": "-b**2"
+   }
+  },
+  {
+   "id": "E05",
+   "claim": "tau=0, Q=rot90: C^T G_0 C = G_0, Q != +-I, A1 = 0 = 0*A2  (R01 C-P6 is false at tau=0)",
+   "arithmetic": "exact",
+   "role": "assert",
+   "status": "PASS",
+   "detail": "C^T G_0 C == G_0: True; A1 == 0: True",
+   "numbers": {
+    "isometry_holds": true
+   }
+  },
+  {
+   "id": "E06",
+   "claim": "tau!=0: A1 = c A2 iff Q in {I,-I}, with c=0 (Q=I) and c=2tau (Q=-I); tau=0: predicate true for all Q (zero multiplier) or for none (nonzero multiplier)",
+   "arithmetic": "exact",
+   "role": "assert",
+   "status": "PASS",
+   "detail": "solutions by Q: {'I': ['0'], '-I': ['3/5'], 'rot90': [], 'reflection': [], 'rot_3_4_5': []}; tau=0 reading Z all true: True; reading N has a nonzero multiplier: False",
+   "numbers": {
+    "solutions": {
+     "I": [
+      "0"
+     ],
+     "-I": [
+      "3/5"
+     ],
+     "rot90": [],
+     "reflection": [],
+     "rot_3_4_5": []
+    }
+   }
+  },
+  {
+   "id": "E07",
+   "claim": "log t orbit: liminf lambda_min(S_T/T) = 1/2 - 1/(2 sqrt5) = 0.276393 > 0 while inf_t lambda_min(window L=20) = 0",
+   "arithmetic": "auxiliary_numeric",
+   "role": "assert",
+   "status": "PASS",
+   "detail": "prefix: {10: 0.284049, 100: 0.274548, 1000: 0.276109, 10000: 0.276393, 100000: 0.276394}; windows: {1: '5.489e+00', 10: '1.872e+00', 100: '5.558e-02', 1000: '6.526e-04', 10000: '6.637e-06'}",
+   "numbers": {
+    "prefix": {
+     "10": 0.2840485551427201,
+     "100": 0.2745477184741395,
+     "1000": 0.2761090780829994,
+     "10000": 0.27639304924388697,
+     "100000": 0.27639356987409697
+    },
+    "windows": {
+     "1": 5.4891987494870484,
+     "10": 1.8717645828967422,
+     "100": 0.05558436226820662,
+     "1000": 0.0006525597529059013,
+     "10000": 6.63738473657971e-06
+    }
+   }
+  },
+  {
+   "id": "E08",
+   "claim": "block orbit: a fixed window eventually sits inside one half-block, so lambda_min = 0 (PE-3 fails) while sum Delta^2 = 2 sum 1/k = infinity (PE-4 holds)",
+   "arithmetic": "auxiliary_numeric",
+   "role": "assert",
+   "status": "PASS",
+   "detail": "window lambda_min at block k: {10: '0.00e+00', 100: '0.00e+00', 1000: '0.00e+00'}; partial sums of Delta^2: [5.8579365079365076, 10.374755035279241, 14.97094172110069]",
+   "numbers": {
+    "window_lambda": {
+     "10": 0.0,
+     "100": 0.0,
+     "1000": 0.0
+    },
+    "partial_sums": [
+     5.8579365079365076,
+     10.374755035279241,
+     14.97094172110069
+    ]
+   }
+  },
+  {
+   "id": "E09",
+   "claim": "(I-L)^T = 0 but (I-L)^{T-1} != 0 for a unit lower triangular L with all strictly positive entries: depth T is exact, depth T-1 is not (for generic v^0)",
+   "arithmetic": "auxiliary_numeric",
+   "role": "assert",
+   "status": "PASS",
+   "detail": "T=6: ||(I-L)^T||=0.00e+00, ||(I-L)^(T-1)||=1.25e-02",
+   "numbers": {
+    "norm_T": 0.0,
+    "norm_Tm1": 0.012486885470320692
+   }
+  },
+  {
+   "id": "E10",
+   "claim": "row-softmax: v*=(0,cu), (I-Lbar)^2 E0 = (0, -c^3 u/(1+c)^2) != 0 while (I-L)^2 E0 = 0",
+   "arithmetic": "exact",
+   "role": "assert",
+   "status": "PASS",
+   "detail": "(I-Lbar)^2 E0 = Matrix([[0, -c**3*u/(c**2 + 2*c + 1)]]); (I-L)^2 E0 = Matrix([[0, 0]])",
+   "numbers": {
+    "rowsoftmax_error": "-c**3*u/(c**2 + 2*c + 1)"
+   }
+  },
+  {
+   "id": "E11",
+   "claim": "ledger: sum_t ||r_t||^2/kappa_t = ||W_g - W_0||_HS^2 - ||W_g - W_N||_HS^2 (exact under exact realisability, kappa_t > 0, W_0 = 0)",
+   "arithmetic": "auxiliary_numeric",
+   "role": "assert",
+   "status": "PASS",
+   "detail": "100 random instances (T=7,m=4,d=2); max |lhs-rhs| = 5.33e-15",
+   "numbers": {
+    "max_abs_error": 5.329070518200751e-15
+   }
+  },
+  {
+   "id": "E12",
+   "claim": "two-scale example: L_21 = e^-6, Lbar_21 = e^-3/2, r_2 = 2e^-6, s rbar_2 = 2e^-3/2, ratio e^-9/2, and L_21 = (Lbar_21)^{s^2}",
+   "arithmetic": "exact",
+   "role": "assert",
+   "status": "PASS",
+   "detail": "p1'Gp2=-2.0, s=2.0, r2=0.00495750435333, s*rbar2=0.446260320297, ratio=0.0111089965382",
+   "numbers": {
+    "L21": 0.0024787521766663585,
+    "Lbar21": 0.22313016014842982,
+    "r2": 0.004957504353332717,
+    "s_rbar2": 0.44626032029685964
+   }
+  },
+  {
+   "id": "E13",
+   "claim": "tr(B_Q G^-1 B_Q^T) = ||Q||_F^2 + tau^2 d/(1-tau^2), and = d/(1-tau^2) for Q orthogonal",
+   "arithmetic": "exact",
+   "role": "assert",
+   "status": "PASS",
+   "detail": "orthogonal case reduces to -2/(tau**2 - 1); general-Q identity: True",
+   "numbers": {
+    "orthogonal_value": "d/(1-tau^2)"
+   }
+  },
+  {
+   "id": "E14",
+   "claim": "literal thm:budget counterexample: phi=1, kappa=1, W_g=0, y_t=(-1)^t gives sum r^2 = 21 while the right-hand side equals -1",
+   "arithmetic": "exact",
+   "role": "assert",
+   "status": "PASS",
+   "detail": "r=['-1', '2', '-2', '2', '-2', '2'], sum r^2=21, rhs=-1",
+   "numbers": {
+    "sum_r2": 21,
+    "rhs": -1
+   }
+  },
+  {
+   "id": "E15",
+   "claim": "window Gram G >= mu I(L) => ||P_L...P_1||_2 <= (1 - mu/(4L^2))^{1/2}",
+   "arithmetic": "auxiliary_numeric",
+   "role": "assert",
+   "status": "PASS",
+   "detail": "2250 random windows, m in {2,3,5}, L in {2,4,8}; max(||Phi|| - q) = 6.66e-16; max ratio ||Phi||/q = 1.0000",
+   "numbers": {
+    "trials": 2250,
+    "max_excess": 6.661338147750939e-16,
+    "max_ratio": 1.0000000000000007
+   }
+  },
+  {
+   "id": "E16",
+   "claim": "m=2: ||P_{theta_L}...P_{theta_1}||_2 = prod |cos(theta_{s+1}-theta_s)|",
+   "arithmetic": "auxiliary_numeric",
+   "role": "assert",
+   "status": "PASS",
+   "detail": "200 random angle sequences, L=7; max deviation 4.44e-16",
+   "numbers": {
+    "max_dev": 4.440892098500626e-16
+   }
+  },
+  {
+   "id": "E17",
+   "claim": "log t orbit: every window has full-rank Gram, yet inf_t lambda_min = 0 and ||E_t|| stays above e^{-pi^2/6}||E_1||: full rank per window is not sufficient",
+   "arithmetic": "auxiliary_numeric",
+   "role": "assert",
+   "status": "PASS",
+   "detail": "window lambda_min {1: '2.84e+00', 100: '7.56e-03', 10000: '8.24e-07'}; prod|cos| at t=20000 = 0.598058, e^-pi^2/6 = 0.193025",
+   "numbers": {
+    "window_lambda": {
+     "1": 2.8404855514272014,
+     "100": 0.007559258716750894,
+     "10000": 8.242580542827671e-07
+    },
+    "product": 0.5980582151832027,
+    "bound": 0.19302528913989805
+   }
+  },
+  {
+   "id": "E18",
+   "claim": "separation orbit x_t = 47/40 - (7/8)5^-t: r_t -> 0 and ||E_t|| -> lambda = 0.4871488244..., with lambda^2 = 37/25 - sum r^2/kappa bracketed to 1e-20; B_1 = 364/545",
+   "arithmetic": "exact",
+   "role": "assert",
+   "status": "PASS",
+   "detail": "lambda in [0.48714882446493790, 0.48714882446493790], reference 0.4871488244649378; B_1 = 0.472269483214502, 364/(545 sqrt2) = 0.472269483214501; |r_99|=3.06e-69",
+   "numbers": {
+    "lambda_lo": 0.4871488244649379,
+    "lambda_hi": 0.4871488244649379,
+    "lambda_ref": 0.4871488244649378,
+    "B1": 0.47226948321450163,
+    "sum_r2_kappa_N40": 1.2426860228224292,
+    "min_err_sq_after_20": 0.23731397717757086
+   }
+  },
+  {
+   "id": "E20",
+   "claim": "manuscript Proposition 2 orbit: r_1 = -3, 4r_{3m+2}+10r_{3m+3} = 18 exactly for every m, r_t -> 9/7; and the companion matrix of this orbit is not similar to that of the 0.4871 orbit (characteristic polynomials lam^2+lam+1 vs lam^2-(6/5)lam+1/5)",
+   "arithmetic": "exact",
+   "role": "assert",
+   "status": "PASS",
+   "detail": "identity holds for m=0..18; lim r_t = 1.285714285714 (9/7=1.285714285714); charpolys lam**2 + lam + 1 vs (lam - 1)*(5*lam - 1)/5",
+   "numbers": {
+    "identity_values": [
+     "18",
+     "18",
+     "18",
+     "18"
+    ],
+    "limit_residual": 1.2857142857142858,
+    "nine_sevenths": 1.2857142857142858
+   }
+  },
+  {
+   "id": "E21",
+   "claim": "figure 1 is generated by make_figure.py from exact rational arithmetic (no value is read off a rendered image)",
+   "arithmetic": "exact",
+   "role": "assert",
+   "status": "PASS",
+   "detail": "/workspace/rethos/01M88A3HWVXKQAZ4F9648DD1JV/work/results/E_paper_integration/figures/fig_operator_gap_data.csv with 120 rows",
+   "numbers": {
+    "rows": 120
+   }
+  }
+ ],
+ "summary": {
+  "n": 20,
+  "pass": 20,
+  "fail": 0
+ }
+}

@@ -1,0 +1,1299 @@
+% =====================================================================
+%  CKD Round 02 -- D6 / Task E : paper insertion candidates
+%  ---------------------------------------------------------------------
+%  STATUS OF THIS FILE
+%    This is NOT the manuscript.  It is a self-contained candidate pack:
+%    statements, proofs, captions, insertion points and status labels for
+%    the results that survived the Round-02 independent review (D4).
+%    Nothing here has been written into paper/.
+%
+%    Every theorem-like block is followed by a grey editorial block
+%    (\meta) giving
+%         Status  -- proved / conditional / refuted_as_stated / unverified
+%         Evidence-- source deliverable + proof section
+%         Checks  -- verification script and check ids
+%         Placement-- main text / appendix / do not use
+%    DELETE ALL \meta BLOCKS BEFORE INSERTION.  They are integration
+%    metadata, not part of any theorem.
+%
+%    Chinese annotations are kept in comments (the target class has no CJK
+%    support); the .md companions carry the full Chinese discussion.
+%
+%  Compile:  pdflatex paper_candidates.tex   (twice, for cross-references)
+%  or:       python3 build_paper_candidates.py
+% =====================================================================
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{bm}
+\usepackage{booktabs,longtable,array}
+\usepackage{graphicx}
+\usepackage{xcolor}
+
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+
+% ---------------------------------------------------------------- macros
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Ocal}{\mathrm{O}}
+\newcommand{\Hcal}{\mathcal{H}}
+\newcommand{\trans}{^{\mathsf{T}}}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\HS}{\mathrm{HS}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\spec}{\operatorname{spec}}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\D}{\Delta_{\mathrm{bud}}}
+\newcommand{\Dang}{\Delta_{\mathrm{ang}}}
+\newcommand{\Lbar}{\overline{L}}
+\newcommand{\Ltr}{L^{(S)}}
+\newcommand{\ps}{p^{(S)}}
+\newcommand{\bzero}{\mathbf{0}}
+
+\definecolor{r02gray}{gray}{0.38}
+\definecolor{r02rule}{gray}{0.80}
+
+% editorial metadata block -- delete on insertion
+\newcommand{\meta}[4]{%
+  \par\vspace{0.2em}\noindent
+  \begingroup\footnotesize\color{r02gray}%
+  \begin{tabular}{@{}l@{\hspace{0.7em}}p{0.80\linewidth}@{}}
+  \textbf{Status} & #1\\[1pt]
+  \textbf{Evidence} & #2\\[1pt]
+  \textbf{Checks} & #3\\[1pt]
+  \textbf{Placement} & #4
+  \end{tabular}%
+  \endgroup\par\vspace{0.6em}}
+
+% ------------------------------------------------------------- theorem envs
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}[section]
+\newtheorem*{definition*}{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem*{remark*}{Remark}
+
+\title{Paper insertion candidates for the corrected CKD results\\
+\large (Round 02, Deliverable D6 / Task E)}
+\author{}
+\date{2026-11-25}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent
+This pack contains the statements, proofs, captions and insertion points that the Round-02
+work can support in the manuscript, together with an explicit list of statements that must
+\emph{not} be written.  Every item carries a status label that was fixed by the independent
+review (D4), not by the deliverable that first proposed it.  The one substantive change of
+emphasis relative to earlier drafts is that the variational description of the fixed point is
+demoted to a remark: it holds for every invertible matrix and says nothing about the kernel,
+the features or the residual budget.  What is substantive is the \emph{negative} statement:
+the update field of causal kernel descent is not a gradient field in any constant inner
+product once the coupling matrix differs from the identity.
+\end{abstract}
+
+\tableofcontents
+
+% =====================================================================
+\section{How to read this pack}
+% =====================================================================
+
+Three conventions govern everything below.
+
+\begin{enumerate}
+\item \textbf{Status is not inherited.}  A result is labelled \emph{proved} here only if
+      (i) its statement is written with all hypotheses explicit, and (ii) a proof is given in
+      Appendix~\ref{app:proofs} or cited to a proof that the independent review verified.
+      Results whose printed form lacks a hypothesis are labelled \emph{conditional} and are
+      restated, not patched in place.
+\item \textbf{Two different questions about optimality.}  ``Does the fixed point have a
+      variational description?'' and ``Is the algorithm a gradient descent on that
+      description?'' are answered differently.  The first has a trivial yes (Remark~\ref{rem:r02-feasibility}),
+      the second has a substantive no (Theorem~\ref{thm:r02-no-gradient}).  Writing the first
+      as a contribution is a mistake that a referee will catch.
+\item \textbf{Numbers belong to objects.}  The residual $9/7$ of Proposition~2 of the
+      manuscript and the operator error $0.4871\ldots$ of the separation theorem are limits of
+      two different recurrences on two different orbits.  They are never combined
+      (Remark~\ref{rem:r02-two-ar2}).
+\end{enumerate}
+
+\begin{table}[htbp]
+\centering\small
+\caption{Status vocabulary used in this pack.}
+\label{tab:r02-status}
+\begin{tabular}{@{}lp{0.72\linewidth}@{}}
+\toprule
+Label & Meaning \\
+\midrule
+\texttt{proved} & Statement with all hypotheses explicit; complete proof available. \\
+\texttt{proved\_with\_H3} & True once the missing hypothesis (exact realisability) is added;
+                              false as printed.  Recorded as \texttt{refuted\_as\_stated} for the
+                              printed form. \\
+\texttt{conditional} & True only under hypotheses that the printed statement does not carry,
+                        or whose proof depends on an unverified step. \\
+\texttt{refuted\_as\_stated} & The printed sentence is false; a corrected version is given. \\
+\texttt{unverified} & No proof and no counterexample in this round; must not appear as a result. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% =====================================================================
+\section{Fixed points, feasible functionals, and the absence of a gradient structure}
+\label{sec:r02-fixed}
+% =====================================================================
+
+Throughout, $T\ge1$ is a prefix length, $A\in\R^{T\times T}$ is \emph{causal}
+($A_{ts}=0$ for $s>t$) with positive diagonal, and
+\begin{equation}
+  D_A:=\diag(A_{11},\dots,A_{TT}),\qquad B_A:=A-D_A,\qquad
+  \hat y_s:=y_s\ (s\le T-1),
+  \label{eq:r02-DA}
+\end{equation}
+the last coordinate of $\hat y$ being unused.  Write
+\begin{equation}
+  v_t^{\ell+1}=v_t^\ell-\eta\sum_{s\le t}A_{t,s}\bigl(v_s^\ell-\ind_{s<t}y_s\bigr),
+  \qquad v_t^\ell\in\R^d,
+  \label{eq:r02-direct}
+\end{equation}
+for the update of the manuscript (Eq.~(7) there; label \texttt{eq:direct}).
+
+\begin{lemma}[Matrix form of the update]\label{lem:r02-matrix-form}
+For every causal $A$, every $v,y\in\R^T$ and every $\eta$,
+\begin{equation}
+  v^{\ell+1}=v^\ell-\eta\bigl(Av^\ell-B_A\hat y\bigr)
+            =v^\ell-\eta\bigl(Av^\ell-(A-D_A)\hat y\bigr).
+  \label{eq:r02-matrix}
+\end{equation}
+In particular, for $A=L$ and $\eta=1$,
+$v^{\ell+1}=v^\ell-Lv^\ell+(L-\diag L)\hat y$.
+\end{lemma}
+
+\begin{proof}
+Expand coordinate $t$ of \eqref{eq:r02-direct}: the indicator $\ind_{s<t}$ removes exactly the
+$s=t$ term $A_{tt}y_t$, so the sum equals $(Av^\ell)_t-\sum_{s<t}A_{t,s}y_s=(Av^\ell)_t-(B_A\hat y)_t$.
+\end{proof}
+
+\meta{proved}{\texttt{A4-P1} $\cdot$ D1 \texttt{proof.md}~\S4.1; manuscript \texttt{eq:direct} has \emph{no} omitted term (the error was in R01-C's matrix form)}{\texttt{check\_corrections.py} A4.1, A4.4; \texttt{check\_claims.py} E01}{Appendix, immediately before Appendix~\ref{app:proof-a1}}
+
+\begin{proposition}[Fixed point]\label{prop:r02-fixed-point}
+Assume $A_{tt}>0$ for all $t$.  Then \eqref{eq:r02-matrix} has exactly one fixed point,
+\begin{equation}
+  v^\star \;=\; A^{-1}B_A\hat y \;=\; A^{-1}(A-D_A)\hat y ,
+  \label{eq:r02-vstar}
+\end{equation}
+independently of $\eta\ne0$ and of $v^0$.
+\end{proposition}
+
+\begin{proof}
+A fixed point satisfies $\eta(Av-B_A\hat y)=0$, i.e.\ $Av=B_A\hat y$.  A triangular matrix with
+positive diagonal is invertible, and $A^{-1}$ is again lower triangular.
+\end{proof}
+
+\meta{proved}{\texttt{A1-P1} $\cdot$ D1 \texttt{proof.md}~\S1.1}{\texttt{check\_corrections.py} A1.1--A1.2, A1.15}{Appendix; supports \texttt{lem:target}}
+
+\begin{remark}[The feasibility functional is trivial, and it is not a prediction loss]
+\label{rem:r02-feasibility}
+Let $A\in\R^{T\times T}$ be \emph{any} invertible matrix and $b\in\R^T$.  Then
+\begin{equation}
+  \Phi(v)=\tfrac12\|Av-b\|_2^2,\qquad
+  \nabla\Phi(v)=A\trans(Av-b),\qquad
+  \nabla^2\Phi\equiv A\trans A\succeq\sigma_{\min}(A)^2 I_T\succ0 ,
+  \label{eq:r02-phi}
+\end{equation}
+so $\Phi$ is strongly convex with the unique minimiser $A^{-1}b$, at which $\Phi=0$.
+With $b=B_A\hat y$ this says that $v^\star$ minimises $\Phi_{\mathrm{CKD}}$.
+
+This statement is true for every invertible $A$ and every right-hand side.  It contains none of
+$\phi_t$, $K$, $\kappa_t$, $W_g$; it is identically zero at its own minimiser; and it is not the
+residual energy of the budget,
+$\sum_t\|y_t-v_t^\star\|^2/\kappa_t$, which is strictly positive at the fixed point in every
+non-trivial instance.  Moreover the prediction loss
+$J(v)=\sum_{t}\|y_t-v_t\|_2^2=\|y-v\|_2^2$ is minimised at $v=y$, and $v^\star=y$ if and only if
+$D_A\hat y=0$.  Consequently the sentence ``CKD minimises $\Phi_{\mathrm{CKD}}$'' carries no
+information about causal kernel descent and must not be presented as a property of it.
+\end{remark}
+
+\meta{proved (and trivial)}{\texttt{A1-P2} $\cdot$ D1 \texttt{proof.md}~\S1.2; D4 \S2 (S2) requires the demotion}{\texttt{check\_claims.py} E03; D4 \texttt{review\_checks.py} RC-01 (same instance: $\Phi_{\mathrm{CKD}}(v^\star)=6\times10^{-33}$ vs.\ budget energy $8.39$)}{Footnote or Remark only. \textbf{Never} a numbered result}
+
+\begin{theorem}[No gradient structure]\label{thm:r02-no-gradient}
+Let $g(v)=Av-b$ be the (negative) update field of \eqref{eq:r02-matrix}.  Then:
+\begin{enumerate}
+\item[(i)] there is $\Phi\in C^1(\R^T)$ with $\nabla\Phi=g$ if and only if $A=A\trans$;
+\item[(ii)] for $M\succ0$ with $\langle u,w\rangle_M=u\trans Mw$, the flow $\dot v=-g(v)$ is the
+            $M$-gradient flow of some $\Phi$ if and only if $MA$ is symmetric;
+\item[(iii)] there exists $M\succ0$ with $MA$ symmetric if and only if $A$ is diagonalisable over
+            $\R$ (real spectrum, diagonalisable);
+\item[(iv)] for $A=L$ with $L_{tt}=1$ one has $L$ diagonalisable over $\R$ if and only if $L=I_T$.
+             Hence, if $L\ne I_T$, \eqref{eq:r02-matrix} is not the gradient flow of any scalar
+             potential in any constant inner product.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+See Appendix~\ref{app:proof-a1}.
+\end{proof}
+
+\meta{proved}{\texttt{A1-P3}, \texttt{A1-P4} $\cdot$ D1 \texttt{proof.md}~\S1.3--1.4; D4 confirms; RC-02}{\texttt{check\_corrections.py} A1.7--A1.10; \texttt{check\_claims.py} E04}{Main text, one paragraph after Proposition~\ref{prop:r02-fixed-point}. This is the substantive statement about optimality}
+
+\begin{remark}[A Lyapunov function is not a potential]\label{rem:r02-lyapunov}
+If $\rho(I-\eta A)<1$ there is $P\succ0$ with $(I-\eta A)\trans P(I-\eta A)\prec P$, so
+$V_P(v)=(v-v^\star)\trans P(v-v^\star)$ decreases along the iteration.  Such a quadratic Lyapunov
+function always exists under the convergence criterion and says nothing about gradient structure.
+In the Euclidean metric, $V(v)=\|v-v^\star\|_2^2$ decreases for all $v\ne v^\star$ if and only if
+$\|I-\eta A\|_2<1$, which is strictly stronger than $\rho(I-\eta A)=\max_t|1-\eta A_{tt}|<1$:
+for $A=\begin{psmallmatrix}1&0\\2&1\end{psmallmatrix}$ and $\eta=1$ one has $\rho=0$ but
+$\|I-A\|_2=2$.
+\end{remark}
+
+\meta{proved}{\texttt{A1-P6} $\cdot$ D1 \texttt{proof.md}~\S1.6 (quantifier corrected to $v\ne v^\star$ per D4 S8)}{\texttt{check\_corrections.py} A1.13--A1.14}{Appendix Remark}
+
+% =====================================================================
+\section{The endpoint \texorpdfstring{$\tau=0$}{tau=0} of the companion family}
+\label{sec:r02-tau0}
+% =====================================================================
+
+Let
+\begin{equation}
+  C=\begin{pmatrix}A_1&A_2\\ I_d&0\end{pmatrix},\qquad
+  G_\tau=\begin{pmatrix}I_d&\tau I_d\\ \tau I_d&I_d\end{pmatrix}.
+  \label{eq:r02-CG}
+\end{equation}
+
+\begin{proposition}[The isometry equivalence holds for every real $\tau$]
+\label{prop:r02-tau-zero-isometry}
+For every $d\ge1$ and every $\tau\in\R$,
+\begin{equation}
+  C\trans G_\tau C=G_\tau
+  \quad\Longleftrightarrow\quad
+  A_2\in\Ocal(d)\ \text{ and }\ A_1=\tau(A_2-I_d).
+  \label{eq:r02-geometry}
+\end{equation}
+At $\tau=0$ this reads $C\trans C=I_{2d}\iff A_1=0,\ A_2\in\Ocal(d)$, with no exception.  The
+restriction $\tau\in(-1,1)$ in the manuscript's Theorem~3 serves only to make $G_\tau$ positive
+definite; it plays no role in the equivalence.
+\end{proposition}
+
+\begin{proof}
+See Appendix~\ref{app:proof-a2}.
+\end{proof}
+
+\meta{proved}{\texttt{A2-P1} $\cdot$ D1 \texttt{proof.md}~\S2.1; D4 confirms (\S3.1); RC-03}{\texttt{check\_corrections.py} A2.1--A2.4; \texttt{check\_claims.py} E05}{Main text: one sentence after \texttt{thm:geometry}}
+
+\begin{proposition}[Collinearity of the two lags; corrected form]
+\label{prop:r02-collinear}
+Let $\tau\ne0$, $d\ge1$, $Q\in\Ocal(d)$, and set $A_2=Q$, $A_1=\tau(Q-I_d)$.  Then
+\begin{equation}
+  \exists c\in\R:\ A_1=cA_2
+  \quad\Longleftrightarrow\quad
+  Q\in\{I_d,-I_d\},
+  \label{eq:r02-collinear}
+\end{equation}
+with $c=0$ for $Q=I_d$ and $c=2\tau$ for $Q=-I_d$.  The hypothesis $\tau\ne0$ is essential.
+\end{proposition}
+
+\begin{proof}
+$A_1=cA_2$ reads $(\tau-c)Q=\tau I_d$.  If $c=\tau$ this forces $\tau=0$, a contradiction; hence
+$Q=\frac{\tau}{\tau-c}I_d$ is a scalar multiple of the identity.  Orthogonality gives
+$|\tau/(\tau-c)|=1$, i.e.\ $c\in\{0,2\tau\}$, and the two cases give $Q=I_d$, $Q=-I_d$.
+\end{proof}
+
+\meta{proved}{\texttt{A2-P3} $\cdot$ D1 \texttt{proof.md}~\S2.3; D4 confirms; RC-03}{\texttt{check\_corrections.py} A2.7--A2.8; \texttt{check\_claims.py} E06}{Main text, replacing the R01 collinearity claim; must carry $\tau\ne0$}
+
+\begin{remark}[What happens at $\tau=0$]\label{rem:r02-tau-zero}
+At $\tau=0$ one has $A_1\equiv0$.  If a zero multiplier is allowed, $A_1=0\cdot A_2$ holds for
+\emph{every} $Q\in\Ocal(d)$ --- for instance $Q=\begin{psmallmatrix}0&-1\\1&0\end{psmallmatrix}$ ---
+so the predicate is identically true; if a non-zero multiplier is required, it is identically
+false because $A_2$ is invertible.  In neither reading is the solution set $\{I_d,-I_d\}$.  The
+correct response is to state Proposition~\ref{prop:r02-collinear} with $\tau\ne0$, not to add a
+separate case at $\tau=0$.
+
+The dynamics also changes qualitatively: at $\tau=0$ the recursion is $x_{t+1}=Qx_{t-1}$, so the
+orbit decouples into its even and odd subsequences,
+\begin{equation}
+  p_{t+2}=(Q\oplus Q)\,p_t ,
+  \label{eq:r02-parity}
+\end{equation}
+an identity with no counterpart for $\tau\ne0$.  Algebra and residual limits are continuous in
+$\tau$ at $0$; dynamical conclusions are not.
+\end{remark}
+
+\meta{proved}{\texttt{A2-P4}, \texttt{A2-P5}, \texttt{A2-P6} $\cdot$ D1 \texttt{proof.md}~\S2.4--2.5; D4 X-06}{\texttt{check\_corrections.py} A2.6, A2.10--A2.13; \texttt{check\_claims.py} E05, E06}{Main-text footnote plus an appendix sentence; pairs with Remark~\ref{rem:r02-cor2-printed}}
+
+% =====================================================================
+\section{Persistent excitation: six conditions, what they imply, what they do not}
+\label{sec:r02-pe}
+% =====================================================================
+
+Let $u_t\in\R^m$ be unit vectors (in the application $u_t=\varphi_t/\|\varphi_t\|$, the direction
+of the regression vector), and put
+\begin{equation}
+  S_T=\sum_{t\le T}u_tu_t\trans,\qquad
+  G_{t,L}=\sum_{s=t}^{t+L-1}u_su_s\trans,\qquad
+  P_t=I-u_tu_t\trans,\qquad
+  E_t=E_0P_1\cdots P_t .
+  \label{eq:r02-pe-objects}
+\end{equation}
+The ambient dimension is written $m$ here; $d$ is reserved for the output dimension.
+
+\begin{definition*}[PE-1: prefix full rank]
+$\exists T\ge1$ with $\lambda_{\min}(S_T)>0$.
+\end{definition*}
+
+\begin{definition*}[PE-2: asymptotic covariance]
+$\displaystyle \liminf_{T\to\infty}\lambda_{\min}(S_T/T)>0$, equivalently $S_T\succeq\mu TI$ for
+some $\mu>0$ and all large $T$.
+\end{definition*}
+
+\begin{definition*}[PE-3: uniform sliding-window]
+$\exists L\ge1$, $\exists\mu>0$, $\forall t\ge1$: $G_{t,L}\succeq\mu I$.
+\end{definition*}
+
+\begin{definition*}[PE-4: square-summable angles, $m=2$]
+Write $u_t=(\cos\theta_t,\sin\theta_t)$ and $\Dang{}_s=\theta_{s+1}-\theta_s$ for the unwrapped
+angle.  The condition is $\sum_{s\ge1}(\Dang{}_s)^2=\infty$.
+\end{definition*}
+
+\begin{definition*}[PE-5: uniform product compression]
+$\exists L\ge1$, $\exists\gamma\in(0,1]$, $\forall t\ge1$:
+$\|P_{t+L-1}\cdots P_t\|_2\le1-\gamma$.  The norm is the spectral norm throughout.
+\end{definition*}
+
+\begin{definition*}[PE-6 and PE-6$'$: angular coverage, $m=2$]
+PE-6: $\exists L,h>0$ such that every window of length $L$ has angular span $\ge2h$ in the
+\emph{unwrapped} angle.  PE-6$'$: the same with the span replaced by the diameter in the
+circular distance modulo $\pi$.
+\end{definition*}
+
+\meta{definitions}{\texttt{A3-D1..D6} $\cdot$ D1 \texttt{statement.md}~\S3.2, renamed PE-1\dots PE-6 per D4 S1 (the old labels collided with the deliverable names D1--D6); PE-5 norm fixed to spectral per D4 S5}{---}{Main text, a compact subsection. Six definitions, no theorem}
+
+\begin{theorem}[Separations]\label{thm:r02-pe-separations}
+The following hold.
+\begin{enumerate}
+\item[(a)] PE-3 $\Rightarrow$ PE-2, with $\lambda_{\min}(S_T/T)\ge\frac{\mu}{L}\bigl(1-\frac LT\bigr)$.
+\item[(b)] PE-3 $\Rightarrow$ PE-4 when $m=2$.
+\item[(c)] PE-2 $\not\Rightarrow$ PE-3: the orbit $u_t=(\cos\varphi_t,\sin\varphi_t)$,
+            $\varphi_t=\log t+0.3$, satisfies PE-2 and violates PE-3 for every $L$.
+\item[(d)] PE-2 $\not\Rightarrow$ PE-4, and PE-4 $\not\Rightarrow$ PE-2, hence
+            PE-4 $\not\Rightarrow$ PE-3.
+\item[(e)] PE-1 is strictly weaker than PE-2 and than PE-3.
+\item[(f)] PE-1 and PE-2 are invariant under permutations of $(u_t)$; PE-3 and PE-4 are not.
+            Consequently a permutation-invariant condition that holds for \emph{both} orderings of
+            one multiset cannot by itself imply recovery: the two orderings have the same $S_T$ but
+            different error products.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+See Appendix~\ref{app:proof-pe}.
+\end{proof}
+
+\meta{proved}{\texttt{A3-T1..T8} $\cdot$ D1 \texttt{proof.md}~\S3.1--3.5; D4 confirms for PE-1..PE-4; RC-05, RC-06}{\texttt{check\_corrections.py} A3.1--A3.10; \texttt{check\_claims.py} E07, E08}{Main text: statement (a)--(b) and the $\log t$ counterexample; the rest in the appendix}
+
+\begin{theorem}[Window PE suffices for geometric compression, any $m$]
+\label{thm:r02-pe-suffices}
+Assume PE-3 with $(L,\mu)$ and let
+$q=q(L,\mu)=\bigl(1-\mu/(4L^2)\bigr)^{1/2}<1$.  Then for every $t\ge0$,
+\begin{equation}
+  \|E_t\|_2\;\le\;q^{\lfloor t/L\rfloor}\,\|E_0\|_2 ,
+  \label{eq:r02-compression}
+\end{equation}
+so $\|E_t\|_2\to0$ geometrically, with $T$-uniform rate at most $q^{1/L}$ per step.  In particular
+PE-3 $\Rightarrow$ PE-5 with $\gamma=1-q$.  Writing
+$\operatorname{cond}(G)=\lambda_{\max}(G_{t,L})/\lambda_{\min}(G_{t,L})$ for the window condition
+number gives $q\le\bigl(1-\frac{1}{4m\,\operatorname{cond}(G)L}\bigr)^{1/2}$.
+\end{theorem}
+
+\begin{proof}
+See Appendix~\ref{app:proof-pe}.
+\end{proof}
+
+\meta{proved}{\texttt{D-T1}, \texttt{D-T2}, \texttt{D-R7} $\cdot$ D5 \texttt{proof.md}~\S2.1--2.2; D5 is the Round-02 deliverable that carries the $m>2$ case (D1 had it as \texttt{unverified})}{\texttt{check\_windows.py} D0--D14; \texttt{check\_claims.py} E15}{Main text: the inequality \eqref{eq:r02-compression} and one sentence; the lemma behind it in the appendix}
+
+\begin{theorem}[The two-dimensional case is sharp]\label{thm:r02-pe-two-dim}
+Let $m=2$, $u_s=(\cos\theta_s,\sin\theta_s)$.  Then
+\begin{equation}
+  \bigl\|P_{\theta_L}\cdots P_{\theta_1}\bigr\|_2
+  =\prod_{s=1}^{L-1}\bigl|\cos(\theta_{s+1}-\theta_s)\bigr| .
+  \label{eq:r02-cosproduct}
+\end{equation}
+If PE-3 holds with $(L,\mu)$ and $h_0=\arcsin\sqrt{\mu/L}$, then for $L\ge2$
+\begin{equation}
+  \|E_{t+L-1}\|_2\;\le\;e^{-2h_0^2/(L-1)}\,\|E_t\|_2 .
+  \label{eq:r02-2drate}
+\end{equation}
+Moreover, for $m=2$, PE-3 holds if and only if PE-6$'$ holds, with constants differing by at most
+a factor $2L$.
+\end{theorem}
+
+\begin{proof}
+See Appendix~\ref{app:proof-pe}.
+\end{proof}
+
+\meta{proved}{\texttt{D-T3}, \texttt{D-R6} $\cdot$ D5 \texttt{proof.md}~\S2.3; independently re-proved from D1 A3-T11 (RC-07 notes $q=0.9997<1$ in the $m=2$ case)}{\texttt{check\_windows.py} D8, D9, D16; \texttt{check\_claims.py} E16}{Appendix; the product formula may also go to the main text as a one-line identity}
+
+\begin{proposition}[PE-3 is sufficient but not necessary]\label{prop:r02-pe-not-necessary}
+There is an orbit with $\|E_t\|_2\to0$ (at a polynomial rate) for which PE-3 fails for every
+fixed $L$.  Consequently ``PE-3 is necessary for recovery'' is false.
+\end{proposition}
+
+\begin{proof}
+See Appendix~\ref{app:proof-pe}.
+\end{proof}
+
+\meta{proved}{\texttt{D-R9} $\cdot$ D5 \texttt{proof.md}~\S1.3}{\texttt{check\_windows.py} D5; \texttt{check\_claims.py} E08}{Main text: one sentence, because it is the precise meaning of ``PE is not necessary''}
+
+\begin{proposition}[Full rank in every window is not sufficient]\label{prop:r02-pe-fullrank}
+For the orbit $u_t=(\cos\varphi_t,\sin\varphi_t)$, $\varphi_t=\log t+0.3$, every window of length
+$L\ge2$ has $G_{t,L}\succ0$, yet $\inf_t\lambda_{\min}(G_{t,L})=0$ and
+$\|E_t\|_2\ge e^{-\pi^2/6}\|E_1\|_2>0$ for all $t$.  Hence replacing the constant $\mu$ in PE-3 by
+a window-dependent $\mu_t\to0$ destroys the conclusion.
+\end{proposition}
+
+\begin{proof}
+See Appendix~\ref{app:proof-pe}.
+\end{proof}
+
+\meta{proved}{\texttt{D-R10} $\cdot$ D5 \texttt{proof.md}~\S1.3; D4 \S2 (S5) asks for exactly this clarification}{\texttt{check\_windows.py} D3, D4; \texttt{check\_claims.py} E17}{Main text: pairs with Proposition~\ref{prop:r02-pe-not-necessary} as the two halves of ``what insufficient means''}
+
+\begin{proposition}[What a recovery theorem still needs]\label{prop:r02-pe-scope}
+Suppose $y_t=W_g\varphi_t+e_t$ and $W_t=W_{t-1}+\kappa_t^{-1}(y_t-W_{t-1}\varphi_t)\varphi_t\trans$
+with $\kappa_t=\|\varphi_t\|^2>0$.  With $E_t=W_g-W_t$ and $P_t=I-u_tu_t\trans$,
+\begin{equation}
+  E_t=E_{t-1}P_t-\kappa_t^{-1}e_t\varphi_t\trans,
+  \qquad
+  E_t=E_0P_1\cdots P_t-\sum_{s\le t}\kappa_s^{-1}e_s\varphi_s\trans P_{s+1}\cdots P_t .
+  \label{eq:r02-noise}
+\end{equation}
+Thus every condition in PE-1\dots PE-6 is a condition on $(u_t)$ alone and controls only the
+homogeneous product.  A recovery statement for $W_t$ requires, in addition, exact realisability
+($e\equiv0$), the fixed-gain projection form of the update, and two-sided bounds on
+$\kappa_t$; none of these is part of the definition of persistent excitation.
+\end{proposition}
+
+\begin{proof}
+The identity is a direct computation: subtract $W_{t-1}P_t$ from $W_g-W_{t-1}$ and use
+$r_t=E_{t-1}\varphi_t+e_t$.  Iterating gives the second form.
+\end{proof}
+
+\meta{proved (elementary identity)}{\texttt{A3-T12}, \texttt{D-T4} $\cdot$ D1 \texttt{proof.md}~\S3.8; D5 \texttt{proof.md}~\S2.4}{--- (algebra; no numeric check needed)}{Main text Remark, three lines}
+
+\begin{remark}[What ``PE is not enough'' may and may not mean]\label{rem:r02-pe-scope}
+Only PE-2 fails to imply recovery: the $\log t$ orbit satisfies PE-2 while
+$\|E_t\|_2\ge e^{-\pi^2/6}\|E_1\|_2$.  PE-3, by contrast, \emph{does} imply recovery
+(Theorem~\ref{thm:r02-pe-suffices}).  The blanket phrase ``classical PE is insufficient'' is
+therefore unsupported: it is true for the Ces\`aro-average notion and false for the uniform
+window notion.
+\end{remark}
+
+\meta{proved}{\texttt{A3-T10} and the correction of R01-B P7 $\cdot$ D1 \texttt{proof.md}~\S3.6; D5 \S1.2}{\texttt{check\_corrections.py} A3.3; \texttt{check\_claims.py} E07, E17}{Main text: required, to prevent the over-general statement}
+
+% =====================================================================
+\section{The residual budget: one identity, two trajectories}
+\label{sec:r02-budget}
+% =====================================================================
+
+\begin{lemma}[Exact residual ledger]\label{lem:r02-ledger}
+Let $\Hcal$ be a real Hilbert space, $\phi_t\in\Hcal$ with
+$\kappa_t=\langle\phi_t,\phi_t\rangle\in(0,\infty)$, and $W_0,W_g:\Hcal\to\R^d$
+Hilbert--Schmidt.  Assume exact realisability
+\begin{equation}
+  y_t=W_g\phi_t\qquad\text{for all }t\ge1 .
+  \label{eq:r02-realizable}
+\end{equation}
+Set $r_t=y_t-W_{t-1}\phi_t$ and $W_t=W_{t-1}+\kappa_t^{-1}r_t\langle\phi_t,\cdot\rangle$.  Then for
+every $N\ge1$,
+\begin{equation}
+  \sum_{t=1}^{N}\frac{\|r_t\|^2}{\kappa_t}
+  =\|W_g-W_0\|_{\HS}^2-\|W_g-W_N\|_{\HS}^2 .
+  \label{eq:r02-ledger}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+See Appendix~\ref{app:proof-budget}.
+\end{proof}
+
+\meta{proved}{\texttt{C-L1} $\cdot$ D3 \texttt{proof.md}~\S1 (two independent proofs)}{\texttt{check\_scale.py} C1, C5, C11; \texttt{check\_claims.py} E11}{Appendix; the identity itself may appear in the main text as one displayed line}
+
+\begin{theorem}[Two budgets for the companion family]\label{thm:r02-budget}
+Fix $d\ge1$, $|\tau|<1$, $Q\in\Ocal(d)$, and set $A_1=\tau(Q-I_d)$, $A_2=Q$,
+$B_Q=[\,A_1\ A_2\,]$, $p_t=C^{t-1}p_1$ with $p_1\ne0$, $y_t=B_Qp_t$,
+$s_\tau=(p_1\trans G_\tau p_1)^{1/2}$.  Let $K(p,q)=\exp(p\trans G_\tau q)$, let
+$\phi_G(p)=\bigoplus_{m\ge0}(Rp)^{\otimes m}/\sqrt{m!}$ with $R=G_\tau^{1/2}$ be its feature map,
+and let $W_g=B_QR^{-1}$ on the degree-one block and $0$ elsewhere.
+\begin{enumerate}
+\item[(U)] \emph{Unscaled trajectory.}  With $\kappa_t=e^{s_\tau^2}$, the fixed-point residuals
+$r_t=y_t-v_t^\star$ satisfy, for every $N$,
+\begin{equation}
+  \sum_{t=1}^{N}\frac{\|r_t\|^2}{\kappa_t}
+  =\frac{d}{1-\tau^2}-\|W_g-W_N\|_{\HS}^2\le\frac{d}{1-\tau^2},
+  \qquad
+  \sum_{t\ge1}\|r_t\|^2\le e^{s_\tau^2}\frac{d}{1-\tau^2},
+  \label{eq:r02-budget-U}
+\end{equation}
+and $\|r_t\|\to0$.
+\item[(S)] \emph{Unit-energy trajectory.}  With $\bar p_t=p_t/s_\tau$, $\bar y_t=y_t/s_\tau$ and
+$\bar\kappa_t=e$, the residuals $\bar r_t=\bar y_t-\bar v_t^\star$ satisfy, for every $N$,
+\begin{equation}
+  \sum_{t=1}^{N}\frac{\|\bar r_t\|^2}{\bar\kappa_t}
+  =\frac{d}{1-\tau^2}-\|W_g-\bar W_N\|_{\HS}^2\le\frac{d}{1-\tau^2},
+  \qquad
+  \sum_{t\ge1}\|\bar r_t\|^2\le e\,\frac{d}{1-\tau^2},
+  \label{eq:r02-budget-S}
+\end{equation}
+and $\|\bar r_t\|\to0$.  The physical-unit error $\varepsilon_t=y_t-s_\tau\bar v_t^\star=s_\tau\bar r_t$ obeys
+$\sum_{t\ge1}\|\varepsilon_t\|^2\le s_\tau^2e\,d/(1-\tau^2)$.
+\end{enumerate}
+The right-hand sides depend on $(d,\tau,s_\tau)$ only, not on $Q$.
+\end{theorem}
+
+\begin{proof}
+See Appendix~\ref{app:proof-budget}.
+\end{proof}
+
+\meta{proved}{\texttt{C-T1}, \texttt{C-T2}, \texttt{C-L3}, \texttt{C-L4} $\cdot$ D3 \texttt{proof.md}~\S4--6; D4 confirms constants (\S3.3); RC-14, RC-15, RC-17}{\texttt{check\_scale.py} A1--A4, B1--B3, C1--C7; \texttt{check\_claims.py} E11, E13}{Main text: a corollary with the four inequalities; derivation in the appendix}
+
+\begin{proposition}[The two trajectories are not related by the scale factor]
+\label{prop:r02-two-scales}
+For $s\le t$ the source-normalised weights of the two trajectories satisfy
+\begin{equation}
+  L_{t,s}=\bigl(\Ltr_{t,s}\bigr)^{s_\tau^2},
+  \qquad L_{t,s}=e^{p_t\trans G_\tau p_s-s_\tau^2},\quad
+  \Ltr_{t,s}=e^{\bar p_t\trans G_\tau\bar p_s-1}.
+  \label{eq:r02-power}
+\end{equation}
+Moreover $r_2-s_\tau\bar r_2=(\Ltr_{21}-L_{21})y_1$, so if $y_1\ne0$ and $p_2\ne p_1$ then
+$r_2=s_\tau\bar r_2$ if and only if $s_\tau=1$.  An exact instance: $d=1$, $\tau=1/2$, $Q=-1$,
+$p_1=(2,0)$ gives $L_{21}=e^{-6}$, $\Ltr_{21}=e^{-3/2}$,
+$r_2=2e^{-6}$ and $s_\tau\bar r_2=2e^{-3/2}$, a ratio $e^{-9/2}$.
+\end{proposition}
+
+\begin{proof}
+See Appendix~\ref{app:proof-budget}.
+\end{proof}
+
+\meta{proved}{\texttt{C-T3} $\cdot$ D3 \texttt{proof.md}~\S7; D4 confirms; RC-14}{\texttt{check\_scale.py} C8--C10; \texttt{check\_claims.py} E12}{Main text: required. The phrase ``multiply by $s_\tau^2$ to return to physical units'' is correct only \emph{within} trajectory S}
+
+\begin{proposition}[Budget gap and operator recovery]\label{prop:r02-gap}
+In the setting of Theorem~\ref{thm:r02-budget} put
+\begin{equation}
+  \D:=\|W_g\|_{\HS}^2-\sum_{t\ge1}\frac{\|r_t\|^2}{\kappa_t}
+  =\lim_{N\to\infty}\|W_g-W_N\|_{\HS}^2\;\ge0 .
+  \label{eq:r02-gap}
+\end{equation}
+Then $\D=0$ if and only if $W_N\to W_g$ in Hilbert--Schmidt norm.  If in addition the orbit is
+periodic from the start, $p_{t+P}=p_t$ for some $P\ge1$ and all $t\ge1$, then
+$W_N\to W_gP_V$ with $P_V$ the orthogonal projection onto
+$V=\overline{\operatorname{span}}\{\phi_G(p_t)\}$, and
+\begin{equation}
+  \D=\|W_g(I-P_V)\|_{\HS}^2 .
+  \label{eq:r02-gap-periodic}
+\end{equation}
+In the companion family the right-hand side vanishes if and only if the degree-one sector is
+contained in $V$.
+\end{proposition}
+
+\begin{proof}
+See Appendix~\ref{app:proof-budget}.
+\end{proof}
+
+\meta{proved (equality and periodic orbit); \texttt{conditional} for a general orbit (the von Neumann product-projection limit is not claimed)}{\texttt{C-P1} $\cdot$ D3 \texttt{proof.md}~\S8}{\texttt{check\_scale.py} F1, F2, F4, F5}{Appendix. Do not state the general-orbit case as a theorem}
+
+\begin{remark}[The hypothesis the budget actually needs]\label{rem:r02-hypotheses}
+Lemma~\ref{lem:r02-ledger} uses three hypotheses that the manuscript's Theorem~2 does not list:
+exact realisability \eqref{eq:r02-realizable}, $\kappa_t>0$, and $W_0=0$.  Without
+\eqref{eq:r02-realizable} the identity fails.  Take $\Hcal=\R$, $\phi_t\equiv1$, $\kappa_t=1$,
+$W_g=0$ and $y_t=(-1)^t$; then $r=(-1,2,-2,2,-2,2)$ and $\sum_{t\le6}r_t^2=21$, while the
+right-hand side of \eqref{eq:r02-ledger} equals $-1$.  The correct reading is that the
+\emph{hypothesis table is incomplete}, not that the theorem's content is wrong: with
+\eqref{eq:r02-realizable} added, \eqref{eq:r02-ledger} is proved.  A one-line repair is to insert
+``and $y_t=g(p_t)$ for all $t$, with $\kappa_t>0$ and $W_0=0$'' into the statement of
+Theorem~2, or ``by \texttt{eq:features}, $y_t=W_g\phi_t$'' at the start of its proof.
+\end{remark}
+
+\meta{proved}{\texttt{C-P3} $\cdot$ D3 \texttt{proof.md}~\S3; D4 S4 requires the status split \texttt{refuted\_as\_stated} / \texttt{proved\_with\_H3}}{\texttt{check\_scale.py} D1, D2; \texttt{check\_claims.py} E14; D4 RC-13}{Main text: one sentence plus the repair. This is a correction to the hypothesis list, not a refutation of the theorem}
+
+\begin{remark}[The budget gives no rate]\label{rem:r02-no-rate}
+\eqref{eq:r02-budget-U}--\eqref{eq:r02-budget-S} are energy identities.  They yield
+$\|r_t\|\to0$ and nothing faster.  For every $\beta>0$ there is an instance satisfying all
+hypotheses of Lemma~\ref{lem:r02-ledger} with
+$\|W_g-W_t\|_{\HS}\asymp t^{-\beta/2}$ and $\|r_t\|\asymp t^{-(\beta+1)/2}$ (take angle
+increments $\Dang{}_t=\sqrt{\beta/t}$ in $\R^2$); such an instance is \emph{not} in the companion
+family, so this is a statement about the hypothesis class, not about Theorem~\ref{thm:r02-budget}.
+A positive gap is compatible with $r_t\to0$, so the budget does not imply operator recovery.
+\end{remark}
+
+\meta{proved}{\texttt{C-P2} $\cdot$ D3 \texttt{proof.md}~\S9; D4 confirms and notes the family is outside Theorem 3 (RC-16)}{\texttt{check\_scale.py} F3; D4 RC-16}{Main text: one sentence in the discussion of the budget}
+
+% =====================================================================
+\section{The fixed-\texorpdfstring{$\tau$}{tau} causal realisation (Corollary 2)}
+\label{sec:r02-cor2}
+% =====================================================================
+
+\begin{definition}[Exact prepared tokens and the two-head layer]
+\label{def:r02-prepared}
+Fix $d$, $\tau$, $T$.  The token at slot $s\in\{1,\dots,T\}$ carries
+\[
+  \mathrm{tok}_s=(p_s,\;p_{s-1},\;x_s,\;\ell_s,\;\ell_{s-1},\;\mathrm{flag}_s,\;v_s^0),
+\]
+with $p_0=\ell_0=\bot$ at $s=1$, $\mathrm{flag}_s=\ind\{s=1\}$ and $v_s^0=0$; all fields are
+functions of $x_{s-2},x_{s-1},x_s$.  A layer with shared query $q_t=(Rp_t,1)$, temperature
+$\vartheta=1$ and no row denominator maps $v\mapsto v'$ by
+\begin{equation}
+  v'_t=v_t+\sum_{s\le t}e^{\langle q_t,k_s^-\rangle}a_s^-+\sum_{s\le t}e^{\langle q_t,k_s^+\rangle}a_s^+,
+  \label{eq:r02-layer}
+\end{equation}
+where $k_s^-=(Rp_s,-\ell_s)$, $a_s^-=-\eta v_s$; $k_s^+=(Rp_{s-1},-\ell_{s-1})$,
+$a_s^+=\eta x_s$ for $s\ge2$; and $(k_1^+,a_1^+)=(0,0)$.
+\end{definition}
+
+\begin{theorem}[Fixed-$\tau$ causal realisation; corrected form]
+\label{thm:r02-cor2}
+Fix $d\ge1$ and $\tau\in(-1,1)$.  For every $Q\in\Ocal(d)$ and every prefix length $T\ge1$ there
+is a $T$-layer, two-head, exact-prepared-token network $N_{d,\tau,T}$ as in
+Definition~\ref{def:r02-prepared}, whose per-layer weights depend on $(d,\tau)$ only --- in
+particular not on $Q$ --- such that, fed the $G_\tau$-unit trajectory
+$\bar p_1,\dots,\bar p_T$ generated by $x_{t+1}=\tau(Q-I_d)x_t+Qx_{t-1}$ and normalised by
+$s_\tau=(p_1\trans G_\tau p_1)^{1/2}$, its position-$T$ output at depth $T$ satisfies, with
+$\eta=1$, $\vartheta=1$ and source-only heads,
+\begin{equation}
+  v_T^{(T)}=v_T^\star
+  \qquad\text{and}\qquad
+  \bigl\|v_T^{(T)}-\bar x_{T+1}\bigr\|=\|r_T\|\longrightarrow0\quad(T\to\infty),
+  \label{eq:r02-cor2}
+\end{equation}
+and
+\begin{equation}
+  \sum_{t\ge1}\|r_t\|^2\;\le\;\frac{e\,d}{1-\tau^2}.
+  \label{eq:r02-cor2-budget}
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+See Appendix~\ref{app:proof-cor2}.
+\end{proof}
+
+\meta{proved}{\texttt{B-P12} $\cdot$ D2 \texttt{proof.md}~\S13; D4 confirms the chain under X1--X3 (\S3.2); RC-09, RC-11, RC-17. The three hypotheses are \emph{explicit} here: exact prepared tokens, depth $=T$ (a family $\{N_{d,\tau,T}\}_T$), source-only heads}{\texttt{check\_heads.py} 45/45; \texttt{check\_claims.py} E09; D4 RC-09 (80-digit), RC-11}{Main text: replaces \texttt{cor:fixedtau} in place. \textbf{The quantifier ``for each $T$ a $T$-layer network'' is part of the theorem}, not a remark}
+
+\begin{proposition}[Source-only versus row-softmax: same fixed point, different depth]
+\label{prop:r02-lbar-layers}
+Let $L$ be unit lower triangular with $L_{t,s}=e^{\tilde h_{t,s}}$ and
+$\Lbar=D^{-1}L$, $D=\diag(Z)$, $Z_t=\sum_{r\le t}L_{t,r}$.  Then:
+\begin{enumerate}
+\item[(i)] $L$ and $\Lbar$ have the same fixed point:
+$Lv=(L-I)\hat y\iff\Lbar v=(\Lbar-\bar D)\hat y$, $\bar D=\diag(\Lbar)$;
+\item[(ii)] $I-\Lbar=D^{-1}(D-I)+D^{-1}(I-L)$;
+\item[(iii)] $(I-L)^T=0$, so $T$ layers are exact for $A=L$; for $A=\Lbar$ one has
+            $(I-\Lbar)^T\ne0$ whenever some $Z_t>1$, and the $T$-layer output differs from
+            $v^\star$ in general.  The $2\times2$ instance $L=\begin{psmallmatrix}1&0\\c&1\end{psmallmatrix}$,
+            $\hat y=(u,0)$, $v^0=0$ gives
+            $\bigl[(I-\Lbar)^2(v^0-v^\star)\bigr]_2=-c^3u/(1+c)^2\ne0$ while the $L$-version is
+            exactly $0$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+See Appendix~\ref{app:proof-cor2}.
+\end{proof}
+
+\meta{proved}{\texttt{B-P6}, \texttt{B-P9} $\cdot$ D2 \texttt{proof.md}~\S7, \S10; D4 confirms; RC-10}{\texttt{check\_heads.py} C8--C9, D4--D6; \texttt{check\_claims.py} E10}{Appendix, next to \texttt{prop:depth}}
+
+\begin{proposition}[No fixed depth suffices]\label{prop:r02-no-fixed-depth}
+There is no depth $\ell$ independent of $T$ for which the $T$-layer exactness of
+Theorem~\ref{thm:r02-cor2} holds for all $T$.  Concretely, for the exponential kernel the entries
+of $L$ are strictly positive, so the $\ell$-th subdiagonal of $(I-L)^\ell$ is non-zero and
+$(I-L)^\ell\ne0$; hence for $T>\ell$ there are initial vectors whose $\ell$-layer output is not
+the fixed point.
+\end{proposition}
+
+\begin{proof}
+See Appendix~\ref{app:proof-cor2}.
+\end{proof}
+
+\meta{proved (a refutation)}{\texttt{B-P15} $\cdot$ D2 \texttt{proof.md}~\S15; D4 calls this the most important limitation of the task; RC-11}{\texttt{check\_heads.py} D5, D8, D9; \texttt{check\_claims.py} E09}{Main text: one sentence after Theorem~\ref{thm:r02-cor2}. Prevents the reading ``one Transformer implements Corollary 2''}
+
+\begin{remark}[Where $Q$ enters]\label{rem:r02-q-dependence}
+Every per-layer object --- $R=G_\tau^{1/2}$ (closed form), $\ell_s=1$ after normalisation,
+$\vartheta=1$, $\eta=1$, the BOS slot, the key-shift rule --- depends on $(d,\tau)$ only.
+$Q$ enters through the input trajectory $x_t$ and through the target $\bar y_t=B_Q\bar p_t$.  The
+implementing operator $W_g=B_QR^{-1}$ does depend on $Q$, but it is the object being predicted,
+not an attention weight, and $\|W_g\|_{\HS}^2=d/(1-\tau^2)$ is independent of $Q$.  There is no
+circularity: the weights can be instantiated before $Q$ or the data are seen.
+\end{remark}
+
+\meta{proved}{\texttt{B-P11} $\cdot$ D2 \texttt{proof.md}~\S12; D4 confirms no circularity (RC-09, RC-17)}{\texttt{check\_heads.py} E1--E4}{Main text Remark, three lines; directly answers the ``parameters do not depend on $Q$'' claim}
+
+\begin{remark}[What the printed sentence needs]\label{rem:r02-cor2-printed}
+The manuscript's \texttt{cor:fixedtau} already contains, as adjectives, ``prepared-token'',
+``exact-token'', ``source-normalized'' and $\eta=1$, and its $v_T^{(T)}$ carries the layer count as
+a superscript.  What it does not do is (i) write the quantifier ``for each $T$, a $T$-layer
+network''; (ii) write the three conditions as hypotheses; (iii) prove that the parameters do not
+depend on $Q$; (iv) state the hidden hypothesis of the budget.  Read as printed, the sentence is
+therefore \emph{conditional}; read with (i)--(iv) supplied, it is
+Theorem~\ref{thm:r02-cor2}.  The domain $0<|\tau|<1$ can be relaxed to $|\tau|<1$ for the
+algebra and the residual limit; for the dynamics see Remark~\ref{rem:r02-tau-zero}.
+\end{remark}
+
+\meta{conditional as printed; proved once X1--X3 are made explicit}{\texttt{B-P16} $\cdot$ D2 \texttt{proof.md}~\S13; D4 S3 requires exactly this downgrade (B-P16 was \texttt{proved}, should be \texttt{conditional})}{---}{Not a paper statement: it is the bridge between the printed corollary and Theorem~\ref{thm:r02-cor2}}
+
+% =====================================================================
+\section{Prediction consistency without operator recovery}
+\label{sec:r02-separation}
+% =====================================================================
+
+The following result is from Round~01 (Task~B, \texttt{R01-B-T3}/\texttt{T5}).  It was not
+re-reviewed in Round~02 (D4 reviewed Tasks A/B/C of Round~02 only); its proof was read and its
+constants were re-computed for this pack.  It is included because the figure caption requested by
+the task specification belongs to it, and because it is the cleanest statement of the gap that
+Theorem~\ref{thm:r02-budget} leaves open.
+
+\begin{proposition}[Prediction consistency without operator recovery]
+\label{prop:r02-separation}
+Let $x_0=\tfrac3{10}$, $x_1=1$, $x_{t+1}=\tfrac65x_t-\tfrac15x_{t-1}$, so that
+$x_t=\tfrac{47}{40}-\tfrac78 5^{-t}$.  Put $p_t=(x_t,x_{t-1})$, $y_t=x_{t+1}$,
+$W_\star=(6/5,-1/5)$, and $W_t=W_{t-1}+(y_t-W_{t-1}p_t)p_t\trans/\|p_t\|^2$ with $W_0=0$.  Let
+$E_t=W_\star-W_t$ and $r_t=y_t-W_{t-1}p_t$.  Then:
+\begin{enumerate}
+\item[(i)] $r_t\to0$, with $|r_t|\le12\cdot5^{-t}$ for $t\ge2$;
+\item[(ii)] $\|E_t\|_2\downarrow\lambda=0.4871488244649378\ldots>0$, and
+            $\|E_t\|_2\ge364/(545\sqrt2)=0.4722694832\ldots$ for all $t\ge1$;
+\item[(iii)] $E_t\to\lambda w\trans$ with $w=(1,-1)\trans/\sqrt2$, so
+            $W_\infty q-W_\star q=-\lambda(q_1-q_2)/\sqrt2$ for every query $q$.
+\end{enumerate}
+The constant $\lambda$ is the sharp limit and is not attained; $364/(545\sqrt2)$ is a valid but
+non-sharp bound.
+\end{proposition}
+
+\meta{proved (R01); not re-reviewed in R02}{\texttt{R01-B-T3}, \texttt{R01-B-T5} $\cdot$ R01 \texttt{B\_operator\_gap/proof.md}~\S4, \S6}{\texttt{R01 verify\_exact.py} E9--E14; \texttt{check\_claims.py} E18--E20 (exact rationals, $\lambda^2$ bracketed to $10^{-19}$)}{Appendix, or main text if a second separation example is wanted. \textbf{Not} to be merged with Proposition~2 of the manuscript}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.72\linewidth]{figures/fig_operator_gap.pdf}
+\caption{Prediction consistency without operator recovery, on the orbit
+$x_t=\tfrac{47}{40}-\tfrac78 5^{-t}$ of Proposition~\ref{prop:r02-separation}
+($x_{t+1}=\tfrac65x_t-\tfrac15x_{t-1}$, source-normalised projection update, $W_0=0$).
+\textbf{(a)}~The prediction residual $|r_t|=|y_t-W_{t-1}p_t|$ (solid), which decays
+geometrically; the dotted line is the envelope $12\cdot5^{-t}$.
+\textbf{(b)}~The operator error $\|E_t\|_2=\|W_\star-W_t\|_2$ (solid, linear scale blown up to
+$[0.462,0.545]$), which decreases to $\lambda=0.4871488\ldots>0$ (dashed) and therefore never
+vanishes; the dash-dotted line is the valid but non-sharp bound $364/(545\sqrt2)=0.4722695\ldots$.
+Every plotted value is computed in exact rational arithmetic (\texttt{make\_figure.py}; data in
+\texttt{figures/fig\_operator\_gap\_data.csv}); the gap
+$\lambda^2=\|W_\star\|^2-\sum_t r_t^2/\|p_t\|^2$ is the budget gap of
+Proposition~\ref{prop:r02-gap}.  \emph{This is not the AR(2) orbit of Proposition~2 of the
+manuscript}: that orbit obeys $x_{t+1}=-x_t-x_{t-1}$ with an unnormalised Euclidean kernel and has
+residual limit $9/7$, a different object with a different companion matrix (see
+Remark~\ref{rem:r02-two-ar2}).  The two numbers must not be combined.}
+\label{fig:r02-operator-gap}
+\end{figure}
+
+\meta{proved}{\texttt{R01 Fig.~12} (legacy evidence) $\cdot$ data regenerated by \texttt{make\_figure.py}}{\texttt{check\_claims.py} E18, E21}{Main text if the separation theorem is kept; otherwise appendix. The old figure number 12 is an internal R01 label and does not exist in the manuscript}
+
+\begin{remark}[$9/7$ and $0.4871\ldots$ are two different objects]\label{rem:r02-two-ar2}
+The residual $9/7$ of the manuscript's Proposition~2 belongs to
+$x_{t+1}=-x_t-x_{t-1}$, $x_0=1$, $x_1=2$, with the \emph{unnormalised} Euclidean kernel
+$A_{t,s}=\ind_{s\le t}p_t\trans p_s$; its companion matrix has characteristic polynomial
+$\lambda^2+\lambda+1$ and the orbit is $3$-periodic.  The constant $\lambda=0.4871\ldots$ belongs
+to $x_{t+1}=\tfrac65x_t-\tfrac15x_{t-1}$ with the \emph{source-normalised} kernel; its companion
+matrix has characteristic polynomial $\lambda^2-\tfrac65\lambda+\tfrac15$, the orbit is monotone
+and converges to $47/40$.  The two companion matrices are not similar, so no change of basis or
+time rescaling relates the two constants.  Any sentence that puts $9/7$ and $0.4871$ in the same
+comparison is comparing two different theorems.
+\end{remark}
+
+\meta{proved}{\texttt{R01-B} \S1.3 (non-similarity) $\cdot$ re-checked here}{\texttt{check\_claims.py} E20}{Main text paragraph adjacent to Figure~\ref{fig:r02-operator-gap}}
+
+% =====================================================================
+\section{Statements that must not appear}
+\label{sec:r02-donotwrite}
+% =====================================================================
+
+Table~\ref{tab:r02-donotwrite} is the negative half of the deliverable.  Each row records a
+sentence that earlier drafts contained or that a reader may expect, the reason it is not
+supported, and the sentence that may be written instead.
+
+\begin{longtable}{@{}p{0.30\linewidth}p{0.31\linewidth}p{0.31\linewidth}@{}}
+\caption{Sentences that must not be written, and their replacements.}
+\label{tab:r02-donotwrite}\\
+\toprule
+Must not be written & Why & Write instead \\
+\midrule
+\endfirsthead
+\toprule
+Must not be written & Why & Write instead \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+``CKD minimises the least-squares functional $\Phi_{\mathrm{CKD}}$'', or ``CKD has a least-squares objective''.
+&
+$\Phi_{\mathrm{CKD}}$ is a feasibility functional that vanishes at $v^\star$ for \emph{every}
+invertible $A$; it contains no kernel, feature or budget quantity (Remark~\ref{rem:r02-feasibility}).
+&
+``$v^\star$ is the unique solution of the causal linear system $Av=(A-D_A)\hat y$; the
+\emph{update} is not a gradient descent on this or any other potential
+(Theorem~\ref{thm:r02-no-gradient}).''
+\\
+``Only symmetric $A$ admits a convex objective'' (R01 A-P1).
+&
+False: $A\trans A\succ0$ for every invertible $A$ (Remark~\ref{rem:r02-feasibility}).
+&
+``Symmetry of $A$ is equivalent to the \emph{update} being a Euclidean gradient field.''
+\\
+``CKD never optimises'', ``the fixed point minimises no loss'', ``only in degenerate cases does a scalar objective share the fixed point''.
+&
+True only under a literal universal quantifier; the substantive content is the non-gradient
+statement.
+&
+``The fixed point admits a variational description, but the algorithm is not the gradient flow
+of that description in any constant inner product when $L\ne I$.''
+\\
+``R01's collinearity claim holds'' / ``$A_1\parallel A_2$ iff $Q=\pm I$'' without a hypothesis.
+&
+False at $\tau=0$: $A_1\equiv0$ (Remark~\ref{rem:r02-tau-zero}).
+&
+Proposition~\ref{prop:r02-collinear}, with $\tau\ne0$ in the statement.
+\\
+``Covariance PE implies operator recovery'' / ``classical PE is insufficient''.
+&
+The first is false; the second is false for the uniform window notion, which does imply recovery
+(Theorem~\ref{thm:r02-pe-suffices}).
+&
+``Ces\`aro-average PE does not imply recovery; uniform sliding-window PE does.''
+\\
+``PE is a necessary condition for recovery.''
+&
+Refuted by Proposition~\ref{prop:r02-pe-not-necessary}.
+&
+``Uniform window PE is sufficient, not necessary.''
+\\
+``Every window has full rank, hence recovery.''
+&
+Refuted by Proposition~\ref{prop:r02-pe-fullrank}.
+&
+``A \emph{uniform} window bound is needed; per-window rank is not enough.''
+\\
+``The budget gives a rate'' / ``a unified rate'' / ``the geometry accelerates convergence''.
+&
+The budget is an identity; for every $\beta>0$ there is an admissible family with rate
+$t^{-\beta/2}$ (Remark~\ref{rem:r02-no-rate}).
+&
+``The budget yields $\|r_t\|\to0$ and an energy bound, with no rate.''
+\\
+``Theorem~3 implies operator recovery'' / ``a positive budget gap is impossible''.
+&
+$\D>0$ is compatible with $r_t\to0$ (Proposition~\ref{prop:r02-gap}).
+&
+``The budget gap is $\lim_N\|W_g-W_N\|_{\HS}^2\ge0$; it vanishes iff the operator is recovered.''
+\\
+``The two budgets differ by the factor $s_\tau^2$'' (read as converting one residual sequence into the other).
+&
+They are two different input sequences; $L_{t,s}=(\Ltr_{t,s})^{s_\tau^2}$
+(Proposition~\ref{prop:r02-two-scales}).
+&
+``The factor $s_\tau^2$ converts the units of the normalised run; it does not map $\bar r_t$ to $r_t$.''
+\\
+``The manuscript's Eq.~(7) omits the diagonal term'' / ``Eq.~(7) is wrong''.
+&
+Eq.~(7) is correct: $\ind_{s<t}$ is the diagonal exclusion.  The error was in a Round-01
+\emph{matrix reformulation} (Lemma~\ref{lem:r02-matrix-form}).
+&
+``Eq.~(7) is correct; a matrix form $v-L(v-\hat y)$ is a different map.''
+\\
+``The budget theorem is false.''
+&
+Only its hypothesis table is incomplete; with exact realisability it is proved
+(Remark~\ref{rem:r02-hypotheses}).
+&
+``The budget requires exact realisability, $\kappa_t>0$ and $W_0=0$; with these it holds.''
+\\
+``A single fixed-depth Transformer implements Corollary~2.''
+&
+Refuted by Proposition~\ref{prop:r02-no-fixed-depth}; the result is a family
+$\{N_{d,\tau,T}\}_T$.
+&
+``For each $T$ there is a $T$-layer network \ldots''
+\\
+``Row-softmax also terminates exactly at depth $T$.''
+&
+$(I-\Lbar)$ is not nilpotent; the $2\times2$ error is $-c^3u/(1+c)^2$
+(Proposition~\ref{prop:r02-lbar-layers}).
+&
+``Row-softmax shares the fixed point but not the depth-$T$ exactness.''
+\\
+``$\tau=0$ follows by continuity, including the dynamics.''
+&
+The orbit decouples into even and odd subsequences, $p_{t+2}=(Q\oplus Q)p_t$
+(Remark~\ref{rem:r02-tau-zero}).
+&
+``Algebra and residual limits extend to $\tau=0$; the dynamical conclusions do not.''
+\\
+``$9/7$ and $0.4871$ measure the same phenomenon.''
+&
+Different recurrences, different normalisations, non-similar companion matrices
+(Remark~\ref{rem:r02-two-ar2}).
+&
+Quote each constant with its own orbit.
+\\
+``These results are new'' / ``we are the first to \ldots''.
+&
+No systematic literature comparison was performed in this round.
+&
+Nothing.  Novelty is \texttt{unverified} for every item in this pack.
+\\
+\end{longtable}
+
+% =====================================================================
+\appendix
+\section{Proofs}
+\label{app:proofs}
+% =====================================================================
+
+\subsection{Proofs for Section~\ref{sec:r02-fixed}}
+\label{app:proof-a1}
+
+\begin{proof}[Proof of Theorem~\ref{thm:r02-no-gradient}]
+Write $g(v)=Av-b$; its Jacobian is $A$.
+
+\emph{(i)} If $g=\nabla\Phi$ with $\Phi\in C^1$ then, by Schwarz's theorem, the Jacobian is
+symmetric, so $A=A\trans$.  Conversely, if $A=A\trans$ then
+$\Phi(v)=\tfrac12v\trans Av-b\trans v$ satisfies $\nabla\Phi=Av-b$.
+
+\emph{(ii)} In the metric $\langle u,w\rangle_M=u\trans Mw$ the gradient of $\Phi$ is
+$M^{-1}\nabla\Phi$, so $\dot v=-g$ is the $M$-gradient flow of some $\Phi$ exactly when
+$g=M^{-1}\nabla\Phi$, i.e.\ $\nabla\Phi=Mg$.  This requires the Jacobian $MA$ of $Mg$ to be
+symmetric, and if it is, $\Phi(v)=\tfrac12v\trans MAv-b\trans Mv$ works.
+
+\emph{(iii)} If $MA$ is symmetric for some $M\succ0$, then
+$A=M^{-1}(MA)$ is similar to $M^{1/2}AM^{-1/2}=M^{-1/2}(MA)M^{-1/2}$, which is symmetric; hence
+$A$ has a real spectrum and is diagonalisable.  Conversely, if $A=P\Lambda P^{-1}$ with
+$\Lambda$ real diagonal, take $M=P^{-\trans}P^{-1}\succ0$; then
+$MA=P^{-\trans}\Lambda P^{-1}$ is symmetric.
+
+\emph{(iv)} A lower-triangular matrix has its diagonal as spectrum, so $\spec(L)=\{1\}$ when
+$L_{tt}=1$.  If $L$ is diagonalisable with the single eigenvalue $1$ then $L=I$.  Conversely
+$L=I$ is trivially a gradient system ($g=0$).
+\end{proof}
+
+\begin{proof}[Proof of the bound in Remark~\ref{rem:r02-lyapunov}]
+$V(v^{\ell+1})=\|(I-\eta A)(v^\ell-v^\star)\|_2^2$, so $V$ decreases at every $v\ne v^\star$ iff
+$\|I-\eta A\|_2<1$.  The spectral radius controls convergence, and
+$\rho(I-\eta A)=\max_t|1-\eta A_{tt}|$ for triangular $A$.  For
+$A=\begin{psmallmatrix}1&0\\2&1\end{psmallmatrix}$, $\eta=1$: $I-A=\begin{psmallmatrix}0&0\\-2&0\end{psmallmatrix}$
+is nilpotent ($\rho=0$) with $\|I-A\|_2=2$.
+\end{proof}
+
+\subsection{Proofs for Section~\ref{sec:r02-tau0}}
+\label{app:proof-a2}
+
+\begin{proof}[Proof of Proposition~\ref{prop:r02-tau-zero-isometry}]
+A block multiplication gives
+\begin{equation}
+  C\trans G_\tau C=
+  \begin{pmatrix}
+    A_1\trans A_1+\tau(A_1\trans+A_1)+I_d & (A_1\trans+\tau I_d)A_2\\
+    A_2\trans(A_1+\tau I_d) & A_2\trans A_2
+  \end{pmatrix}.
+  \label{eq:r02-block}
+\end{equation}
+Equality with $G_\tau$ gives $A_2\trans A_2=I_d$ from the $(2,2)$ block, hence $A_2$ is invertible
+with $A_2^{-1}=A_2\trans$.  The $(2,1)$ block then gives $A_2\trans(A_1+\tau I_d)=\tau I_d$, i.e.\
+$A_1+\tau I_d=\tau A_2^{-\trans}=\tau A_2$, so $A_1=\tau(A_2-I_d)$.  Substituting this into the
+$(1,1)$ and $(1,2)$ blocks returns $I_d$ and $\tau I_d$ respectively, so the equivalence holds.
+Nothing in the argument uses $\tau\in(-1,1)$; that interval only makes $G_\tau$ positive definite.
+At $\tau=0$ the $(1,1)$ block reads $A_1\trans A_1=0$, which over $\R$ forces $A_1=0$.
+\end{proof}
+
+\subsection{Proofs for Section~\ref{sec:r02-pe}}
+\label{app:proof-pe}
+
+Throughout, $\|u_s\|=1$ and $P_s=I-u_su_s\trans$.
+
+\begin{proof}[Proof of Theorem~\ref{thm:r02-pe-separations}]
+\emph{(a)} Partition $\{1,\dots,\lfloor T/L\rfloor L\}$ into disjoint windows of length $L$; each
+contributes at least $\mu I$, so $S_T\succeq\mu\lfloor T/L\rfloor I$ and
+$\lambda_{\min}(S_T/T)\ge\frac{\mu}{L}(1-L/T)$.
+
+\emph{(b)} The angles of a window of length $L$ lie in an arc of half-width $h$; the unit vector
+$w^\perp$ orthogonal to the arc's midpoint then gives
+$w^{\perp\trans}G_{t,L}w^\perp=\sum_s\sin^2(\theta_s-\phi)\le L\sin^2h$.  If $L\sin^2h<\mu$ this
+contradicts $G_{t,L}\succeq\mu I$, so every window spans an arc of half-width $h_0=\arcsin\sqrt{\mu/L}$.
+The span is at most the sum of the absolute increments inside the window, and summing over
+disjoint windows gives $\sum_{s\le T}|\Dang{}_s|\ge2h_0\lfloor T/L\rfloor$.  Cauchy--Schwarz then
+yields $\sum_{s\le T}(\Dang{}_s)^2\ge\frac{1}{T}(2h_0\lfloor T/L\rfloor)^2\to\infty$.
+
+\emph{(c)} With $\varphi_t=\log t+0.3$ write $z_T=\sum_{t\le T}t^{2i}e^{0.6i}$.  Since
+$u_tu_t\trans=\tfrac12I+\tfrac12\begin{psmallmatrix}\cos2\varphi_t&\sin2\varphi_t\\ \sin2\varphi_t&-\cos2\varphi_t\end{psmallmatrix}$,
+$S_T=\tfrac T2I+\tfrac12\begin{psmallmatrix}\Re z_T&\Im z_T\\ \Im z_T&-\Re z_T\end{psmallmatrix}$, whose
+eigenvalues are $\tfrac T2\pm\tfrac12|z_T|$; hence
+$\lambda_{\min}(S_T/T)=\tfrac12-|z_T|/(2T)$.  Euler--Maclaurin gives
+$|z_T|\le\frac{T+1}{\sqrt5}+1+2\log T$, so the lower limit is $\tfrac12-\tfrac1{2\sqrt5}=0.276393\ldots>0$.
+For the windows: all angles in $[t,t+L-1]$ lie in an arc of width $\log\frac{t+L-1}{t}\le\frac{L-1}{t}$,
+and $L$ unit vectors in an arc of half-width $h$ satisfy $\lambda_{\min}\le L\sin^2h$; hence
+$\lambda_{\min}(G_{t,L})\le L\sin^2\bigl(\tfrac12\log\tfrac{t+L-1}{t}\bigr)\to0$ for every fixed $L$.
+
+\emph{(d)} Along the same orbit $\Dang{}_s=\log(1+1/s)$, so
+$\sum_s(\Dang{}_s)^2\le\sum_s s^{-2}=\pi^2/6<\infty$: PE-4 fails while PE-2 holds.  For the converse
+direction, split time into blocks of length $2k$ whose first half has angle $0$ and second half
+angle $\delta_k=k^{-1/2}$.  Then $\sum_s(\Dang{}_s)^2=2\sum_k1/k=\infty$, so PE-4 holds; but the two
+directions occupy half the time each and $\delta_k\to0$, so $S_T/T\to u_0u_0\trans$ is rank one
+and PE-2 fails.  Every fixed window eventually lies inside one half-block, where the Gram matrix is
+$Lu_0u_0\trans$ and $\lambda_{\min}=0$, so PE-3 fails too.
+
+\emph{(e)} Take $u_1=e_1$, $u_2=e_2$, $u_t=e_1$ for $t\ge3$: $S_2=I$, so PE-1 holds with $T=2$,
+while $S_T/T\to\tfrac12e_1e_1\trans$ and every window with $t\ge3$ is rank one.
+
+\emph{(f)} $S_T$ is an unordered sum, so PE-1 and PE-2 are invariant under permutations of
+$(u_t)$; PE-3 depends on windows and PE-4 on consecutive increments, so neither is.  For the
+minimal pair, take $N$ angles $0$ and $N$ angles $\varepsilon$.  In the order
+$(0,\dots,0,\varepsilon,\dots,\varepsilon)$ one has $\sum\Dang^2=\varepsilon^2$; in the
+alternating order $\sum\Dang^2=(2N-1)\varepsilon^2$; the two multisets, hence $S_{2N}$, coincide.
+Recovery is a property of the order.  Hence any permutation-invariant condition that is satisfied
+by both orderings --- in particular any condition that depends on the multiset only through $S_T$
+--- fails to determine whether recovery occurs.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:r02-pe-suffices}]
+\emph{Step 1 (an identity).}  For a window $u_1,\dots,u_L$ put
+$\Phi=P_L\cdots P_1$ and $a_s=P_1\cdots P_{s-1}u_s$ (so $a_1=u_1$).  For arbitrary $v$ let
+$z_1=v$, $z_{s+1}=P_sz_s$, $c_s=\langle z_s,u_s\rangle$.  Then
+$\|z_{s+1}\|^2=\|z_s\|^2-c_s^2$, so $\|v\|^2-\|\Phi v\|^2=\sum_sc_s^2$.  Moreover
+$c_s=\langle P_{s-1}\cdots P_1v,u_s\rangle=\langle v,P_1\cdots P_{s-1}u_s\rangle=\langle v,a_s\rangle$
+using symmetry of the projections and reversal of the product order.  Hence
+$I-\Phi\trans\Phi=\sum_sa_sa_s\trans=:H$ as quadratic forms.
+
+\emph{Step 2 (a lower bound on $\lambda_{\min}H$).}  Put $\delta=\sum_sc_s^2=\langle v,Hv\rangle$.
+Since $\|v-z_s\|\le\sum_{r<s}|c_r|\le\sqrt{(s-1)\delta}$, we get
+$|\langle v,u_s\rangle|\le|c_s|+\|v-z_s\|\le\sqrt\delta\,(1+\sqrt{s-1})$.  Using
+$(1+\sqrt k)^2\le4L$ for $0\le k\le L-1$,
+\[
+  \langle v,Gv\rangle=\sum_{s}\langle v,u_s\rangle^2
+  \le\delta\sum_{k=0}^{L-1}(1+\sqrt k)^2\le4L^2\delta .
+\]
+For $\|v\|=1$ the left side is at least $\mu$, so $\delta\ge\mu/(4L^2)$; as $v$ was arbitrary,
+$\lambda_{\min}(H)\ge\mu/(4L^2)$ and
+$\|\Phi\|_2^2=\lambda_{\max}(I-H)=1-\lambda_{\min}(H)\le1-\mu/(4L^2)=q^2$.
+
+\emph{Step 3 (block iteration).}  With $B_k=P_{kL+1}\cdots P_{(k+1)L}$ one has
+$E_{(k+1)L}=E_{kL}B_k$.  Each window satisfies PE-3, so by Steps 1--2
+$\|B_k\|_2=\|B_k\trans\|_2=\|P_{(k+1)L}\cdots P_{kL+1}\|_2\le q$; note the transposition, which
+reverses the order and is why the product must be read as $P_{kL+1}\cdots P_{(k+1)L}$ on the
+right.  Hence $\|E_{kL}\|\le q^k\|E_0\|$, and for general $t$,
+$\|E_t\|\le\|E_{\lfloor t/L\rfloor L}\|\le q^{\lfloor t/L\rfloor}\|E_0\|$ because each $P_s$ is a
+projection.  Finally $\lambda_{\max}(G_{t,L})\ge\tr G_{t,L}/m=L/m$ gives
+$\mu\ge L/(m\operatorname{cond}(G))$ and hence $q\le(1-1/(4m\operatorname{cond}(G)L))^{1/2}$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:r02-pe-two-dim}]
+In $\R^2$, $P_\theta=w_\theta w_\theta\trans$ with $w_\theta=(-\sin\theta,\cos\theta)$.  Hence
+$P_{\theta_{s+1}}P_{\theta_s}=(w_{\theta_{s+1}}\cdot w_{\theta_s})w_{\theta_{s+1}}w_{\theta_s}\trans$,
+and the product is rank one with
+$\|P_{\theta_L}\cdots P_{\theta_1}\|_2=\prod_{s=1}^{L-1}|\cos(\theta_{s+1}-\theta_s)|$.
+
+For the rate: by the arc argument of Theorem~\ref{thm:r02-pe-separations}(b), PE-3 forces the
+\emph{line} direction (angle modulo $\pi$) of every window to have span --- the length of the
+minimal enclosing arc --- at least $2h_0$; hence
+$\sum_s\tilde{\Delta}_{\mathrm{ang},s}^{\,2}\ge(2h_0)^2/(L-1)$ for the modulo-$\pi$ increments $\tilde\Dang{}_s$ inside the
+window.  Since $|\cos\Dang{}_s|=\cos\tilde{\Delta}_{\mathrm{ang},s}$ and $-\log\cos x\ge x^2/2$ for $|x|\le\pi/2$,
+the product is at most $\exp(-\tfrac12\sum\tilde\Dang{}_s^2)\le e^{-2h_0^2/(L-1)}$.
+
+For the equivalence with PE-6$'$: if two directions in a window have circular distance
+$d\ge2h$, then for every unit $v$ with angle $\alpha_v$, the identity
+$\cos^2A+\cos^2B=1+\cos(A+B)\cos(A-B)$ with $A=\theta_a-\alpha_v$, $B=\theta_b-\alpha_v$ and
+$|A-B|\equiv d \pmod\pi$ gives
+$\cos^2A+\cos^2B\ge1-|\cos d|=1-\cos d=2\sin^2(d/2)\ge2\sin^2h$ whenever $d\le\pi/2$.  Hence
+$G_{t,L}\succeq2\sin^2h\,I$.  Conversely, if the diameter of a window were less than $2h$, all its
+directions would lie in an arc of half-width $2h$ and the arc bound would give
+$\lambda_{\min}\le L\sin^2(2h)$; choosing $h=\tfrac12\arcsin\sqrt{\mu/L}$ makes this equal $\mu$,
+a contradiction.  The constants therefore differ by at most the factor implicit in
+$\mu\leftrightarrow2\sin^2h$ with $h=\tfrac12\arcsin\sqrt{\mu/L}$.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:r02-pe-not-necessary}]
+Use the block orbit of Theorem~\ref{thm:r02-pe-separations}(d).  By
+Theorem~\ref{thm:r02-pe-two-dim},
+\[
+  \|E_t\|_2=\|E_1\|_2\prod_{s<t}|\cos\Dang{}_s| .
+\]
+Inside a block the direction is constant, so the corresponding factors equal $1$; only the at most two increments
+$\delta_k=k^{-1/2}$ at the boundaries of block $k$ differ from $0$.  Hence
+\[
+  \|E_t\|_2\le\|E_1\|_2\prod_{k\le K(t)}\cos^2\delta_k
+  \le\|E_1\|_2\exp\Bigl(-\sum_{k\le K(t)}\delta_k^2\Bigr)=\|E_1\|_2\,e^{-H_{K(t)}}\longrightarrow0,
+\]
+where $H_K$ is the $K$-th harmonic number, using $-\log\cos x\ge x^2/2$.  The decay is polynomial
+in $K(t)$, not geometric.  PE-3 fails by part (d) of the same theorem.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:r02-pe-fullrank}]
+For $\varphi_t=\log t+0.3$ the angles in any window of length $L\ge2$ are distinct, so the Gram
+matrix of $L\ge2$ distinct directions is positive definite: every window has full rank.  But by
+Theorem~\ref{thm:r02-pe-separations}(c), $\lambda_{\min}(G_{t,L})\le L\sin^2(\tfrac12\log\frac{t+L-1}{t})\to0$,
+so the infimum over $t$ is $0$ and the constant $\mu$ of PE-3 does not exist.  For the error, the
+cosine product and $\sum_s\Dang{}_s^2\le\pi^2/6$ give
+$\|E_t\|_2\ge\|E_1\|_2e^{-\pi^2/6}>0$.
+\end{proof}
+
+\subsection{Proofs for Section~\ref{sec:r02-budget}}
+\label{app:proof-budget}
+
+\begin{proof}[Proof of Lemma~\ref{lem:r02-ledger}]
+Put $\nu_t=\phi_t/\sqrt{\kappa_t}$ and $P_t=I-\nu_t\nu_t^*$, an orthogonal projection.  By
+\eqref{eq:r02-realizable}, $r_t=(W_g-W_{t-1})\phi_t=E_{t-1}\phi_t$ with $E_t=W_g-W_t$, hence
+$E_t=E_{t-1}P_t$.  Since $P_t$ is an orthogonal projection,
+$\|E_{t-1}\|_{\HS}^2=\|E_{t-1}P_t\|_{\HS}^2+\|E_{t-1}(I-P_t)\|_{\HS}^2$, and
+$E_{t-1}(I-P_t)=E_{t-1}\nu_t\nu_t^*$ has squared Hilbert--Schmidt norm
+$\|E_{t-1}\nu_t\|^2=\|r_t\|^2/\kappa_t$.  Therefore
+$\|E_{t-1}\|_{\HS}^2-\|E_t\|_{\HS}^2=\|r_t\|^2/\kappa_t$; summing over $t\le N$ telescopes.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:r02-budget}]
+By Proposition~\ref{prop:r02-tau-zero-isometry} (or the manuscript's Theorem~3),
+$C\trans G_\tau C=G_\tau$, so induction gives $p_t\trans G_\tau p_t=p_1\trans G_\tau p_1=s_\tau^2$
+and $\kappa_t=e^{s_\tau^2}$; for the normalised trajectory $\bar\kappa_t=e$.
+
+The target operator $W_g=B_QR^{-1}$ on the degree-one block satisfies
+$W_g\phi_G(p)=B_QR^{-1}Rp=B_Qp$, so $y_t=W_g\phi_G(p_t)$ and
+$\bar y_t=B_Q\bar p_t=W_g\phi_G(\bar p_t)$: exact realisability holds in both trajectories.  Next,
+\begin{equation}
+  B_QG_\tau^{-1}B_Q\trans
+  =\frac{1}{1-\tau^2}\begin{pmatrix}\tau(Q-I_d)&Q\end{pmatrix}
+   \begin{pmatrix}I_d&-\tau I_d\\ -\tau I_d&I_d\end{pmatrix}
+   \begin{pmatrix}\tau(Q\trans-I_d)\\ Q\trans\end{pmatrix}
+  =\frac{I_d}{1-\tau^2},
+  \label{eq:r02-trace}
+\end{equation}
+using $QQ\trans=I_d$; hence
+$\|W_g\|_{\HS}^2=\|B_QR^{-1}\|_F^2=\tr(B_QG_\tau^{-1}B_Q\trans)=d/(1-\tau^2)$, independent of $Q$.
+Lemma~\ref{lem:r02-ledger} with $W_0=0$ now gives the two identities.  Multiplying by
+$\kappa_t=e^{s_\tau^2}$ (respectively $\bar\kappa_t=e$) and using monotone convergence of the
+non-negative partial sums gives the two inequalities, and a convergent series has terms tending to
+zero.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:r02-two-scales}]
+With $p=s_\tau\bar p$,
+$p_t\trans G_\tau p_s-s_\tau^2=s_\tau^2(\bar p_t\trans G_\tau\bar p_s-1)$, which is
+\eqref{eq:r02-power}.  For the two-step identity, $v_1^\star=\bar v_1^\star=0$, so
+$r_2=y_2-L_{21}y_1$ and $s_\tau\bar r_2=y_2-\Ltr_{21}y_1$, giving
+$r_2-s_\tau\bar r_2=(\Ltr_{21}-L_{21})y_1$.  If $y_1\ne0$, equality holds iff
+$L_{21}=\Ltr_{21}$.  By \eqref{eq:r02-power} this means $(\Ltr_{21})^{s_\tau^2}=\Ltr_{21}$, i.e.\
+$\Ltr_{21}\in\{0,1\}$ or $s_\tau=1$; and $\Ltr_{21}=1$ means
+$\bar p_1\trans G_\tau\bar p_2=1$, which by Cauchy--Schwarz with both vectors of unit
+$G_\tau$-norm is equivalent to $\bar p_2=\bar p_1$.  The instance is checked by direct substitution in
+\texttt{check\_claims.py} E12.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:r02-gap}]
+$\|W_g-W_N\|_{\HS}^2$ is non-increasing and bounded below by $0$, and
+Lemma~\ref{lem:r02-ledger} identifies its decrement with $\|r_t\|^2/\kappa_t$; hence the limit
+exists and equals \eqref{eq:r02-gap}.  If the orbit is periodic from the start, the features take
+finitely many values and $V$ is their span.  One period of $Q_N=\prod_{t\le N}P_t$ is a strict
+contraction on $V$: otherwise a unit vector of $V$ would be fixed by every $P_t$, hence orthogonal
+to every $\nu_t$ and therefore to $V$, a contradiction.  On $V^\perp$ every $P_t$ acts as the
+identity.  Thus $Q_N\to P_{V^\perp}$ in norm, $W_N=W_g(I-Q_N)\to W_gP_V$ in Hilbert--Schmidt
+norm, and \eqref{eq:r02-gap-periodic} follows.  Since $W_g$ is supported on the degree-one sector
+and $B_Q$ has rank $d$, the restriction of $W_g$ to that sector is injective, so
+$\D=0$ iff $(I-P_V)$ vanishes there, i.e.\ iff the sector is contained in $V$.
+\end{proof}
+
+\begin{proof}[Proof of the numerical claims in Remark~\ref{rem:r02-hypotheses}]
+With $\Hcal=\R$, $\phi_t=1$, $\kappa_t=1$, $W_g=0$ and $y_t=(-1)^t$: $L_{t,s}=1$, so
+$v_t^\star=\sum_{s<t}r_s$ and $r_t=y_t-\sum_{s<t}r_s$, giving
+$r=(-1,2,-2,2,-2,2)$ and $\sum_{t\le6}r_t^2=21$, while
+$\|W_g\|_{\HS}^2-\|W_g-W_6\|_{\HS}^2=-\|W_6\|^2=-1$ because $W_6=\sum_{s\le6}r_s=1$.
+\end{proof}
+
+\subsection{Proofs for Section~\ref{sec:r02-cor2}}
+\label{app:proof-cor2}
+
+\begin{proof}[Proof of Theorem~\ref{thm:r02-cor2}]
+\emph{Step 1 (geometry).}  By Proposition~\ref{prop:r02-tau-zero-isometry},
+$C\trans G_\tau C=G_\tau$; since $p_{t+1}=Cp_t$, induction gives
+$p_t\trans G_\tau p_t=s_\tau^2$, so $\bar p_t\trans G_\tau\bar p_t=1$, $\bar\kappa_t=e$ and
+$\ell_t=1$.  Also $\tilde h_{t,t}=\bar p_t\trans G_\tau\bar p_t-\ell_t=0$.
+
+\emph{Step 2 (realisability).}  With $R=G_\tau^{1/2}$ and
+$\phi_G(p)=\bigoplus_{m\ge0}(Rp)^{\otimes m}/\sqrt{m!}$ one has
+$\langle\phi_G(p),\phi_G(q)\rangle=e^{p\trans G_\tau q}$; on the degree-one block
+$W_g=B_QR^{-1}$ gives $W_g\phi_G(\bar p_t)=B_Q\bar p_t=\bar y_t$, and
+$\|W_g\|_{\HS}^2=d/(1-\tau^2)$ by \eqref{eq:r02-trace}.
+
+\emph{Step 3 (one layer is one CKD step).}  With the construction of
+Definition~\ref{def:r02-prepared}, the scores are
+$\langle q_t,k_s^-\rangle=\bar p_t\trans G_\tau\bar p_s-\ell_s=\tilde h_{t,s}$, so
+$e^{\langle q_t,k_s^-\rangle}=L_{t,s}$, and likewise
+$e^{\langle q_t,k_s^+\rangle}=L_{t,s-1}$ for $s\ge2$, while the $s=1$ slot of the shifted head
+contributes $e^0\cdot0=0$.  Hence
+\[
+  v_t'=v_t-\eta(Lv)_t+\eta\sum_{r<t}L_{t,r}\bar y_r=v_t-\eta\bigl(Lv^\ell-(L-I)\hat y\bigr)_t,
+\]
+because $\diag L=I$.  This is \eqref{eq:r02-matrix} with $A=L$, so each layer is one CKD step.
+
+\emph{Step 4 (exact termination).}  $I-L$ is strictly lower triangular, hence $(I-L)^T=0$, and
+the error obeys $v^{(\ell)}-v^\star=(I-L)^\ell(v^0-v^\star)$; therefore $v^{(T)}=v^\star$ for every
+$v^0$ (and $T-1$ layers suffice when $v^0=0$, since $v_1^\star=0$).
+
+\emph{Step 5 (residual limit).}  By Lemma~\ref{lem:r02-ledger} and
+Theorem~\ref{thm:r02-budget}(S), $\sum_t\|r_t\|^2\le ed/(1-\tau^2)$, so $\|r_T\|\to0$; and
+$v_T^{(T)}-\bar x_{T+1}=v_T^\star-\bar y_T=-r_T$.
+
+Steps 1--5 use only $(d,\tau)$ for the weights: $R$ is a closed form in $\tau$, $\ell=1$,
+$\vartheta=\eta=1$, the BOS slot is a constant, and the key shift is an index rule.  $Q$ enters
+only through the input trajectory and the target.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:r02-lbar-layers}]
+(i) $\Lbar v-(\Lbar-\bar D)\hat y=D^{-1}Lv-D^{-1}(L-I)\hat y=D^{-1}\bigl(Lv-(L-I)\hat y\bigr)$,
+and $D^{-1}$ is invertible.
+(ii) $D^{-1}(D-I)+D^{-1}(I-L)=D^{-1}(D-L)=I-D^{-1}L=I-\Lbar$.
+(iii) $I-L$ is strictly lower triangular, hence nilpotent with $(I-L)^T=0$.  By (ii),
+$I-\Lbar$ has the diagonal $1-1/Z_t$, which is non-zero as soon as $Z_t>1$; a triangular matrix
+with a non-zero diagonal entry is not nilpotent.  For the instance, $Z_1=1$, $Z_2=1+c$,
+$\Lbar=\begin{psmallmatrix}1&0\\ c/(1+c)&1/(1+c)\end{psmallmatrix}$,
+$I-\Lbar=\begin{psmallmatrix}0&0\\ -b&b\end{psmallmatrix}$ with $b=c/(1+c)$, and
+$(I-\Lbar)^2=\begin{psmallmatrix}0&0\\ -b^2&b^2\end{psmallmatrix}$.  With
+$v^\star=(0,cu)$ and $v^0=0$, the initial error is $(0,-cu)$, so the second component after two
+layers is $b^2\cdot(-cu)=-c^3u/(1+c)^2$.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:r02-no-fixed-depth}]
+For the exponential kernel all entries of $L$ are strictly positive (they are exponentials of
+finite scores).  The entry of $(I-L)^\ell$ in position $(t,t-\ell)$ is $(-1)^\ell$ times a sum of
+products of $\ell$ strictly positive entries over monotone paths, hence non-zero.  Therefore
+$(I-L)^\ell\ne0$ for every $\ell\le T-1$, and choosing $v^0$ so that
+$(I-L)^\ell(v^0-v^\star)\ne0$ gives a non-zero error after $\ell$ layers.  For $T>\ell$ the same
+network therefore fails.  A concrete instance is recorded in the checks
+($d=1$, $\tau=0$, $Q=1$, $T=4$: the second layer leaves error $-3\sqrt{109}e^{-147/109}/109$,
+the third is exact).
+\end{proof}
+
+\subsection{Notes on the separation theorem (Section~\ref{sec:r02-separation})}
+\label{app:proof-sep}
+
+\begin{proof}[Sketch of Proposition~\ref{prop:r02-separation}, as re-derived here]
+Write $x_t=c-b\rho^t$ with $c=47/40$, $b=7/8$, $\rho=1/5$, and use the orthonormal pair
+$v=(1,1)\trans/\sqrt2$, $w=(1,-1)\trans/\sqrt2$.  The projection update gives
+$r_t=E_{t-1}p_t$ and $E_t=E_{t-1}(I-u_tu_t\trans)$ with $u_t=p_t/\|p_t\|$, hence
+$\|E_t\|_F^2=\|W_\star\|^2-\sum_{s\le t}r_s^2/\|p_s\|^2$; the right-hand side decreases to
+$\lambda^2$, and $r_t\to0$.  Since $p_t/\|p_t\|\to v$, the component of $E_t$ along $v$ vanishes and
+the component along $w$ is frozen, which is the content of (iii), and
+$\|E_t\|\downarrow\lambda>0$ is (ii).  The bound $364/(545\sqrt2)=|E_1w|$ is the first-step value
+of that frozen component.  The full proof, including the exact infinite product for $\lambda$ and
+the two-sided estimates, is R01 \texttt{B\_operator\_gap/proof.md} \S4 and \S6; the constants were
+recomputed here in exact rational arithmetic.
+\end{proof}
+
+\end{document}

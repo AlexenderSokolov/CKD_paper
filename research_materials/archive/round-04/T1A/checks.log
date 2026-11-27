@@ -1,0 +1,90 @@
+T1-A checks.py  ::  exact-rational + 60-digit mpmath ; floats only tagged NUMERIC
+
+=== A. forward theorem: G >= mu I => ||Phi||^2 <= 1 - mu/(4L^2) ===
+[PASS] EXACT    A L=2 m=2 mu0=30769230769/1000000000000  :: 4L^2-bound PSD=True, 2L^2-bound PSD=True
+[PASS] EXACT    A L=2 m=2 mu0=4524886877/1000000000000  :: 4L^2-bound PSD=True, 2L^2-bound PSD=True
+[PASS] EXACT    A L=2 m=2 mu0=5294117647/250000000000  :: 4L^2-bound PSD=True, 2L^2-bound PSD=True
+[PASS] EXACT    A L=2 m=2 mu0=1724137931/250000000000  :: 4L^2-bound PSD=True, 2L^2-bound PSD=True
+[PASS] EXACT    A L=2 m=2 mu0=35534062237/250000000000  :: 4L^2-bound PSD=True, 2L^2-bound PSD=True
+[PASS] EXACT    A L=3 m=2 mu0=1566561067/50000000000  :: 4L^2-bound PSD=True, 2L^2-bound PSD=True
+[PASS] EXACT    A L=3 m=2 mu0=112397657461/1000000000000  :: 4L^2-bound PSD=True, 2L^2-bound PSD=True
+[PASS] EXACT    A L=3 m=3 mu0=111111111111/1000000000000  :: 4L^2-bound PSD=True, 2L^2-bound PSD=True
+[PASS] EXACT    A L=3 m=3 mu0=16581632653/62500000000  :: 4L^2-bound PSD=True, 2L^2-bound PSD=True
+[PASS] EXACT    A L=4 m=3 mu0=111111111111/1000000000000  :: 4L^2-bound PSD=True, 2L^2-bound PSD=True
+[PASS] EXACT    A L=3 m=3 mu0=13/25  :: 4L^2-bound PSD=True, 2L^2-bound PSD=True
+[PASS] EXACT    A L=4 m=4 mu0=1  :: 4L^2-bound PSD=True, 2L^2-bound PSD=True
+[PASS] EXACT    A L=5 m=4 mu0=1  :: 4L^2-bound PSD=True, 2L^2-bound PSD=True
+[PASS] EXACT    A L=4 m=2 mu0=30769230769/500000000000  :: 4L^2-bound PSD=True, 2L^2-bound PSD=True
+[PASS] NUMERIC  A2 S_L <= 2L^2 and <= 4L^2 for L=1..20000  :: viol(2L^2)=0, viol(4L^2)=0
+
+=== B. error recursion: transpose, order, boundary ===
+[PASS] EXACT    B recursion equality L=3 m=2  :: E*Phi^T == forward product: True
+[PASS] EXACT    B literal (no transpose) differs L=3 m=2  :: E*Phi != forward product (so the printed identity needs ^T)
+[PASS] EXACT    B recursion equality L=4 m=3  :: E*Phi^T == forward product: True
+[PASS] EXACT    B literal (no transpose) differs L=4 m=3  :: E*Phi != forward product (so the printed identity needs ^T)
+[PASS] EXACT    B recursion equality L=3 m=4  :: E*Phi^T == forward product: True
+[PASS] EXACT    B literal (no transpose) differs L=3 m=4  :: E*Phi != forward product (so the printed identity needs ^T)
+[PASS] EXACT    B boundary t=1 (E_0 * Phi(1,L)^T)  :: window starting at t=1 uses E_{t-1}=E_0
+[PASS] EXACT    B L=1 (E_{t}=E_{t-1}P_t)  :: L=1 reduces to a single projection
+[PASS] EXACT    B dimensions (1xm)(mxm)=(1xm)  :: E_t is a 1xm row vector
+
+=== C. reverse candidate (exact validity + sharpness) ===
+[PASS] EXACT    C instance L=2 m=2 gamma_lb=0.0308  :: mu0=0.03077 >= gamma_lb^2/(2^L-1)^2=1.052e-04
+[PASS] EXACT    C instance L=2 m=2 gamma_lb=0.0045  :: mu0=0.00452 >= gamma_lb^2/(2^L-1)^2=2.275e-06
+[PASS] EXACT    C instance L=2 m=2 gamma_lb=0.1117  :: mu0=0.11172 >= gamma_lb^2/(2^L-1)^2=1.387e-03
+[PASS] EXACT    C instance L=3 m=2 gamma_lb=0.0478  :: mu0=0.03672 >= gamma_lb^2/(2^L-1)^2=4.672e-05
+[PASS] EXACT    C instance L=3 m=2 gamma_lb=0.0081  :: mu0=0.01540 >= gamma_lb^2/(2^L-1)^2=1.337e-06
+[PASS] EXACT    C instance L=3 m=3 gamma_lb=0.0604  :: mu0=0.11111 >= gamma_lb^2/(2^L-1)^2=7.435e-05
+[PASS] EXACT    C instance L=3 m=3 gamma_lb=0.1614  :: mu0=0.26531 >= gamma_lb^2/(2^L-1)^2=5.317e-04
+[PASS] EXACT    C instance L=4 m=3 gamma_lb=0.2426  :: mu0=0.23717 >= gamma_lb^2/(2^L-1)^2=2.616e-04
+[PASS] EXACT    C instance L=4 m=4 gamma_lb=1.0000  :: mu0=1.00000 >= gamma_lb^2/(2^L-1)^2=4.444e-03
+[PASS] EXACT    C1b 2D sharp exact L=2 gamma=0.03077  :: mu0=0.030769 >= gamma^2/(2^L-1)^2=1.052e-04 (gamma exact)
+[PASS] EXACT    C1b 2D sharp exact L=2 gamma=0.00452  :: mu0=0.004525 >= gamma^2/(2^L-1)^2=2.275e-06 (gamma exact)
+[PASS] EXACT    C1b 2D sharp exact L=2 gamma=0.02118  :: mu0=0.021176 >= gamma^2/(2^L-1)^2=4.983e-05 (gamma exact)
+[PASS] EXACT    C1b 2D sharp exact L=2 gamma=0.11172  :: mu0=0.111724 >= gamma^2/(2^L-1)^2=1.387e-03 (gamma exact)
+[PASS] EXACT    C1b 2D sharp exact L=2 gamma=0.14214  :: mu0=0.142136 >= gamma^2/(2^L-1)^2=2.245e-03 (gamma exact)
+[PASS] EXACT    C1b 2D sharp exact L=2 gamma=0.05568  :: mu0=0.055683 >= gamma^2/(2^L-1)^2=3.445e-04 (gamma exact)
+[PASS] EXACT    C1b 2D sharp exact L=3 gamma=0.04785  :: mu0=0.036725 >= gamma^2/(2^L-1)^2=4.672e-05 (gamma exact)
+[PASS] EXACT    C1b 2D sharp exact L=3 gamma=0.00809  :: mu0=0.015400 >= gamma^2/(2^L-1)^2=1.337e-06 (gamma exact)
+[PASS] EXACT    C1b 2D sharp exact L=4 gamma=0.05559  :: mu0=0.068962 >= gamma^2/(2^L-1)^2=1.373e-05 (gamma exact)
+[PASS] NUMERIC  C2 random counterexample search (120k windows)  :: violations=0/85508; min mu(2^L-1)^2/gamma^2=9.000314 at m=2,L=2
+[PASS] NUMERIC  C3 m>=3 stress (near-parallel / clusters / random)  :: min ratio=65.9735, n=2899
+[PASS] NUMERIC  C4 sharpness of the constant (numeric)  :: inf mu/gamma in 2D -> 1/2 ; candidate only guarantees mu/gamma^2 >= 1/(2^L-1)^2
+[PASS] EXACT    C5 L=1 vacuous (||P_t||=1)  :: no gamma in (0,1] satisfies ||P_t||<=1-gamma
+[PASS] NUMERIC  C5b L=2 m=2 mu == gamma (exact identity)  :: mu=0.235158, gamma=0.235158
+[PASS] NUMERIC  C6 proof chain: B^2 <= (2^L-1)^2 eps, 1-||Phi v|| <= B <= gamma  :: min slack (2^L-1)^2 eps / B^2 = 2.000
+
+=== D. G = A T T^T A^T, H = A A^T, conditional sharpening ===
+[PASS] EXACT    D1 G=A T T^T A^T L=3 m=2  :: exact rational identity
+[PASS] EXACT    D2 H=A A^T = I - Phi^T Phi L=3 m=2
+[PASS] EXACT    D3 G >= lam_min(TT^T) H L=3 m=2  :: lam_min(TT^T) >= 0.3161
+[PASS] EXACT    D1 G=A T T^T A^T L=3 m=3  :: exact rational identity
+[PASS] EXACT    D2 H=A A^T = I - Phi^T Phi L=3 m=3
+[PASS] EXACT    D3 G >= lam_min(TT^T) H L=3 m=3  :: lam_min(TT^T) >= 0.3573
+[PASS] EXACT    D1 G=A T T^T A^T L=3 m=3  :: exact rational identity
+[PASS] EXACT    D2 H=A A^T = I - Phi^T Phi L=3 m=3
+[PASS] EXACT    D3 G >= lam_min(TT^T) H L=3 m=3  :: lam_min(TT^T) >= 0.4360
+[PASS] EXACT    D1 G=A T T^T A^T L=4 m=4  :: exact rational identity
+[PASS] EXACT    D2 H=A A^T = I - Phi^T Phi L=4 m=4
+[PASS] EXACT    D3 G >= lam_min(TT^T) H L=4 m=4  :: lam_min(TT^T) >= 1.0000
+[PASS] EXACT    D1 G=A T T^T A^T L=4 m=2  :: exact rational identity
+[PASS] EXACT    D2 H=A A^T = I - Phi^T Phi L=4 m=2
+[PASS] EXACT    D3 G >= lam_min(TT^T) H L=4 m=2  :: lam_min(TT^T) >= 0.3006
+[PASS] NUMERIC  D4 max |T^{-1}_{rs}| <= 1 (60k random)  :: observed max |entry| = 1.000000
+[PASS] NUMERIC  D5 min lam_min(TT^T) (60k random) >= 1/4  :: observed min = 0.258438
+
+=== F. AR(2) pair-state constant trajectory: prediction ok, PE-3 fails ===
+[PASS] EXACT    F1 x_t=1 solves the AR(2)
+[PASS] EXACT    F2 y_t = W_* p_t exactly
+[PASS] EXACT    F3 W_t -> (1/2,1/2), E_t = (-1,1) != 0  :: E_1=..=E_9=(-1,1)
+[PASS] EXACT    F4 prediction residual r_t = 0 for t>=2  :: r_1=1
+[PASS] EXACT    F5 PE-3 fails (G = L u u^T, lambda_min=0)  :: constant direction
+
+=== G. non-vacuity: L < m makes both PE-3 and PE-5 fail ===
+[PASS] EXACT    G L=2 m=3: rank(G)=2, L<m=True, ||Phi||>=0.99  :: PE-3 and PE-5 both fail when L<m
+[PASS] EXACT    G L=4 m=3: rank(G)=3, L<m=False, ||Phi||>=0.99  :: (L>=m, hypothesis possible)
+[PASS] EXACT    G L=2 m=4: rank(G)=2, L<m=True, ||Phi||>=0.99  :: PE-3 and PE-5 both fail when L<m
+[PASS] EXACT    G L=2 m=2: rank(G)=2, L<m=False, ||Phi||>=0.99  :: (L>=m, hypothesis possible)
+
+SUMMARY: {'A': True, 'B': True, 'C': True, 'D': True, 'F': True, 'G': True, 'all': True, 'n_checks': 74, 'n_fail': 0}
+wrote results.json

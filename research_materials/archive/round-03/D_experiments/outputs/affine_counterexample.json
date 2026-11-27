@@ -1,0 +1,85 @@
+{
+  "script": "matched_affine_counterexample.py",
+  "family": {
+    "orbit": "x_{t+1}=x_t-x_{t-1}, x0=2, x1=1 (period 6)",
+    "kernel": "K(p,q)=1+p^T q, phi=(1,p), kappa=1+||p||^2 in {3,6}",
+    "raw_rule": "v*=W phi/kappa, W+=r phi^T",
+    "source_rule": "v*=W phi, W+=r phi^T/kappa"
+  },
+  "exact": {
+    "M": [
+      [
+        "-1399/11664",
+        "1151/11664",
+        "31/2916"
+      ],
+      [
+        "31/2916",
+        "-359/2916",
+        "41/729"
+      ],
+      [
+        "1151/11664",
+        "1721/11664",
+        "-359/2916"
+      ]
+    ],
+    "c": [
+      "113/1944",
+      "2407/486",
+      "-7705/1944"
+    ],
+    "norm_inf": "359/972",
+    "norm_1": "359/972",
+    "Sstar": [
+      "2/5",
+      "64/15",
+      "-44/15"
+    ],
+    "periodic_residuals": [
+      "-4/5",
+      "4/5",
+      "-4/5",
+      "4/5",
+      "-4/5",
+      "4/5"
+    ],
+    "contraction": true,
+    "amplitude": 0.8,
+    "candidate_4_5_confirmed": true,
+    "exact_prefix_terms": 60,
+    "exact_prefix_tail_dev_from_4_5": 1.0586164309600576e-06
+  },
+  "float": {
+    "T": 600,
+    "raw_tail_last6": [
+      -0.8000000000000002,
+      0.7999999999999994,
+      -0.7999999999999999,
+      0.7999999999999998,
+      -0.7999999999999994,
+      0.7999999999999999
+    ],
+    "source_tail_last6": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "raw_tail_dev_from_4_5": 6.661338147750939e-16,
+    "source_tail_max_abs": 0.0,
+    "source_budget_sum": 2.0,
+    "source_budget_bound": 2.0
+  },
+  "environment": {
+    "python": "3.12.13",
+    "numpy": "2.5.3",
+    "platform": "Linux-6.6.95.bck.4-rc5-amd64-x86_64-with-glibc2.35"
+  },
+  "status": {
+    "raw_failure": "exact (rational contraction certificate)",
+    "source_repair": "theory (budget theorem) + numerical consistency"
+  }
+}

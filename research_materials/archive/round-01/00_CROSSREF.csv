@@ -1,0 +1,49 @@
+task,id,title_cn,status,statement,proof_location,verification_script,check_ids,log
+A,A-P1,固定点闭式与三角方程 K(c·r)=h,proved,A_normalization/statement.md §3 P1,A_normalization/proof.md §2,A_normalization/checks.py,P1|EX,logs/A_checks.log
+A,A-P2,行标度不变性与四格配对 FP(RA)=FP(A),proved,A_normalization/statement.md §3 P2,A_normalization/proof.md §3,A_normalization/checks.py,P2|EX,logs/A_checks.log
+A,A-P3,"列标度敏感性与显式差 [K^-1,diag κ]y",proved,A_normalization/statement.md §3 P3,A_normalization/proof.md §4,A_normalization/checks.py,P3,logs/A_checks.log
+A,A-P4,深度迭代=Richardson 与精确收敛判据,proved,A_normalization/statement.md §3 P4,A_normalization/proof.md §5,A_normalization/checks.py,P4,logs/A_checks.log
+A,A-P5,行归一化对角性范围（含反例 C1/C2）,proved,A_normalization/statement.md §3 P5,A_normalization/proof.md §6,A_normalization/checks.py,P5,logs/A_checks.log
+A,A-REF-1,原稿"row-normalized 正对角≤1"的无限定读法（有符号核）,refuted,A_normalization/limitations.md §5 S1,A_normalization/proof.md §6,A_normalization/checks.py,P5|C1,logs/A_checks.log
+A,A-P6,双头 softmax 分母匹配充要条件,proved,A_normalization/statement.md §3 P6,A_normalization/proof.md §7,A_normalization/checks.py,P6,logs/A_checks.log
+A,A-REF-2,未经核校正的双头自动实现 raw row-softmax,refuted,A_normalization/statement.md §3 P6 推论,A_normalization/proof.md §7 推论7.3,A_normalization/checks.py,P6|C3,logs/A_checks.log
+A,A-P7,失配时固定点多出的目标侧项,proved,A_normalization/statement.md §3 P7,A_normalization/proof.md §8,A_normalization/checks.py,P7,logs/A_checks.log
+A,A-P8,温度极限（精确 vs 一阶）,proved,A_normalization/statement.md §3 P8,A_normalization/proof.md §9,A_normalization/checks.py,P8,logs/A_checks.log
+A,A-P9,指数头实现对象与两个障碍（含增广 BOS）,proved,A_normalization/statement.md §3 P9,A_normalization/proof.md §10,A_normalization/checks.py,P9,logs/A_checks.log
+A,A-P10,退化核与边界（零核/秩一/ηA_tt=2）,proved,A_normalization/statement.md §3 P10,A_normalization/proof.md §11,A_normalization/checks.py,P10,logs/A_checks.log
+A,A-EX,2x2 四格与 3x3 深度的有理数精确解,proved,A_normalization/statement.md §3,A_normalization/proof.md §12,A_normalization/checks.py,EX,logs/A_checks.log
+B,B-T1,轨迹闭式/有界/满秩,proved,B_operator_gap/statement.md §3 T1,B_operator_gap/proof.md §2,B_operator_gap/verify_exact.py,E1-E4,logs/B_verify_exact.log
+B,B-T2,投影递推与能量账本,proved,B_operator_gap/statement.md §3 T2,B_operator_gap/proof.md §3,B_operator_gap/verify_exact.py,E5-E8,logs/B_verify_exact.log
+B,B-T3,分离定理 r_t→0 而 ‖E_t‖→λ>0,proved,B_operator_gap/statement.md §3 T3,B_operator_gap/proof.md §4,B_operator_gap/verify_exact.py,E5-E18,logs/B_verify_exact.log
+B,B-T4,2 维余弦乘积公式与充要判据,proved,B_operator_gap/statement.md §3 T4,B_operator_gap/proof.md §5,B_operator_gap/verify_exact.py,E13,logs/B_verify_exact.log
+B,B-T5,下界 364/(545√2) 与锐性,proved,B_operator_gap/statement.md §3 T5,B_operator_gap/proof.md §6,B_operator_gap/verify_exact.py,E9-E12|E14,logs/B_verify_exact.log
+B,B-T6,参数族 x_t=c-bρ^t 的逐点不恢复,proved,B_operator_gap/statement.md §3 T6,B_operator_gap/proof.md §7,B_operator_gap/verify_numeric.py,N4|N10,logs/B_verify_numeric.log
+B,B-REF-1,族上一致正下界 inf λ>0,refuted,B_operator_gap/statement.md §3 T6(6),B_operator_gap/proof.md §7(6),B_operator_gap/verify_numeric.py,N5,logs/B_verify_numeric.log
+B,B-P7,协方差 PE 不足以保证恢复（φ_t=log t）,proved,B_operator_gap/statement.md §3 P7,B_operator_gap/proof.md §8.1,B_operator_gap/verify_numeric.py,N7|N8,logs/B_verify_numeric.log
+B,B-P8,角度覆盖/块压缩 ⇒ 几何恢复,proved,B_operator_gap/statement.md §3 P8,B_operator_gap/proof.md §8.2,B_operator_gap/verify_numeric.py,N6,logs/B_verify_numeric.log
+B,B-P9,一般维数子空间 confinement ⇒ 不恢复,proved,B_operator_gap/statement.md §3 P9,B_operator_gap/proof.md §8.3,-,-,-
+B,B-N1,364/(545√2) 的历史出处,unverified,B_operator_gap/limitations.md §3,B_operator_gap/limitations.md §3,-,-,-
+B,B-N2,旧 JSON 字段定义（block_min_eigenvalue 等）,unverified,B_operator_gap/limitations.md §3,B_operator_gap/limitations.md §3,B_operator_gap/verify_numeric.py,N2,logs/B_verify_numeric.log
+B,B-N3,新颖性（2 维判据与 PE 反例）,unverified,B_operator_gap/limitations.md §5,B_operator_gap/limitations.md §5,-,-,-
+C,C-T3,Theorem 3（thm:geometry）及补证,proved,C_shared_geometry/statement.md §0 T3,C_shared_geometry/proof.md §3,C_shared_geometry/check_blocks.py,A1|A2|B1-B3|C-*|D1-D4,logs/C_check_blocks.log
+C,C-P1,"欧氏正交 ⇔ A1=0,A2∈O(d)",proved,C_shared_geometry/statement.md §0 P1,C_shared_geometry/proof.md §2,C_shared_geometry/check_blocks.py,H1|H2,logs/C_check_blocks.log
+C,C-P2,闭式 defect identity,proved,C_shared_geometry/statement.md §0 P2,C_shared_geometry/proof.md §3.1,C_shared_geometry/check_blocks.py,B1-B3,logs/C_check_blocks.log
+C,C-P3,解集 ≅ O(d),proved,C_shared_geometry/statement.md §0 P3,C_shared_geometry/proof.md §3.3,C_shared_geometry/check_blocks.py,C-*,logs/C_check_blocks.log
+C,C-P4,可对角化/谱在单位圆/保体积,proved,C_shared_geometry/statement.md §0 P4,C_shared_geometry/proof.md §3.4,C_shared_geometry/check_blocks.py,H4|I5,logs/C_check_blocks.log
+C,C-P5,|τ|=1 的 Jordan 块与无界轨道,proved,C_shared_geometry/statement.md §0 P5,C_shared_geometry/proof.md §3.5,C_shared_geometry/check_blocks.py,H3,logs/C_check_blocks.log
+C,C-P6,族内 A1∝A2 ⇔ Q∈{±I},proved,C_shared_geometry/statement.md §0 P6,C_shared_geometry/proof.md §3.6,C_shared_geometry/check_blocks.py,H5,logs/C_check_blocks.log
+C,C-G1,G_τ 的谱/正定/仿射/退化,proved,C_shared_geometry/statement.md §0 G1,C_shared_geometry/proof.md §4.1,C_shared_geometry/check_blocks.py,I1|I2|I6,logs/C_check_blocks.log
+C,C-G2,和差分解与显式平方根 R,proved,C_shared_geometry/statement.md §0 G2,C_shared_geometry/proof.md §4.2,C_shared_geometry/check_blocks.py,I3|I4,logs/C_check_blocks.log
+C,C-G3,RCR^-1∈O(2d) 共享白化,proved,C_shared_geometry/statement.md §0 G3,C_shared_geometry/proof.md §4.2,C_shared_geometry/check_blocks.py,I5,logs/C_check_blocks.log
+C,C-G4,轨道能量与自核常数 e^β,proved,C_shared_geometry/statement.md §0 G4,C_shared_geometry/proof.md §4.3,C_shared_geometry/check_blocks.py,F-*,logs/C_check_blocks.log
+C,C-G5,重参数化律 S^-T G S^-1,proved,C_shared_geometry/statement.md §0 G5,C_shared_geometry/proof.md §4.4,C_shared_geometry/check_blocks.py,I5,logs/C_check_blocks.log
+C,C-G6,G_τ 不是参数/Fisher/数据度量,proved,C_shared_geometry/statement.md §0 G6,C_shared_geometry/proof.md §4.5,-,-,-
+C,C-G7,整族公共不变型唯一,proved,C_shared_geometry/statement.md §0 G7,C_shared_geometry/proof.md §4.6,C_shared_geometry/check_blocks.py,J1|J2,logs/C_check_blocks.log
+C,C-B1,B_Q G^-1 B_Q^T=I/(1-τ^2),proved,C_shared_geometry/statement.md §5.1,C_shared_geometry/proof.md §5.1,C_shared_geometry/check_blocks.py,E-*,logs/C_check_blocks.log
+C,C-B2,‖W_g‖_HS^2=d/(1-τ^2) 与 Q 无关,proved,C_shared_geometry/statement.md §5.2,C_shared_geometry/proof.md §5.2,C_shared_geometry/check_blocks.py,E-*|G-*,logs/C_check_blocks.log
+C,C-B3,整族统一残差预算（新增，原稿未陈述）,proved,C_shared_geometry/statement.md §5.3,C_shared_geometry/proof.md §5.4,C_shared_geometry/check_blocks.py,G-*,logs/C_check_blocks.log
+C,C-B4,预算缺口=lim‖E_N‖^2；族内正缺口判定,proved,C_shared_geometry/statement.md §5.5,C_shared_geometry/proof.md §5.5,C_shared_geometry/check_blocks.py,G2|G3,logs/C_check_blocks.log
+C,C-U1,族内正缺口的一般判据,unverified,C_shared_geometry/statement.md §8 U1,C_shared_geometry/limitations.md §2.1,C_shared_geometry/check_blocks.py,G3,logs/C_check_blocks.log
+C,C-C2,cor:fixedtau 的注意力构造与误差界,conditional,C_shared_geometry/statement.md §6,C_shared_geometry/proof.md §6,-,-,-
+C,C-REF-1,"核校正/等距族是必要的"读法,refuted,C_shared_geometry/statement.md §6.3,C_shared_geometry/statement.md §6.3,-,-,-
+C,C-U2,速率/算子恢复/"更优"陈述,unverified,C_shared_geometry/statement.md §5.7,C_shared_geometry/limitations.md §2.2,-,-,-

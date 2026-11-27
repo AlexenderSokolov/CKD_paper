@@ -1,0 +1,92 @@
+[
+  {
+    "branch": "docs/ckd-four-round-synthesis-20261125",
+    "commit": "c5b9c866739e0f87698d0b5a185da3bef3f767db",
+    "tree": "153f4a511998f12b0f178af1cd1d29fff4c17774",
+    "date": "2026-11-25T12:51:58Z",
+    "message": "Add confidential CKD coauthor discussion: docs/CKD_FOUR_ROUND_SYNTHESIS_AND_MANUSCRIPT_PLAN_2026-11-25.md",
+    "parents": [
+      "ecfe000a1149952471b719b31f9a8b665d1370c3"
+    ]
+  },
+  {
+    "branch": "docs/original-and-rounds-map-20261126",
+    "commit": "99719a8d683071e61e94ffdeec8a39aa5cdae4c4",
+    "tree": "345bdae8253ee71a2adc5cc2011334937653b1bb",
+    "date": "2026-11-26T08:47:05Z",
+    "message": "Fix Round 03 exact evidence paths in source index",
+    "parents": [
+      "b1453690ad9e6e508179920c72342534b7622f09"
+    ]
+  },
+  {
+    "branch": "main",
+    "commit": "8d0414a544d90751ce9dbe70d647232ca51b187c",
+    "tree": "b5abaafd6d2231e72d191f7583ebb1cddb7041ff",
+    "date": "2026-11-25T12:30:15Z",
+    "message": "Correct stale Round 04 preflight row in current CKD project status",
+    "parents": [
+      "2ba32cf9616bc6f5af339cb81442ea676f57600e"
+    ]
+  },
+  {
+    "branch": "maintenance/latex-preflight-20261125",
+    "commit": "5c9ffaa8da169185f08b91ed565c5866bd5534ff",
+    "tree": "5eb29bd1712ae3810bff1657c81eb2a99b4e6adc",
+    "date": "2026-11-25T06:42:35Z",
+    "message": "Document reproducible LaTeX preflight and remaining BibTeX limitation",
+    "parents": [
+      "d62064e82975463e85b2e1fcdddab11a7f24bcbb"
+    ]
+  },
+  {
+    "branch": "research/round-01-proof-audit",
+    "commit": "92e3896ac2864c2d2520ff431ca3d1c7d691df0d",
+    "tree": "0ca45701efb345bf5cc1e068173f679847e18661",
+    "date": "2026-11-24T15:50:16Z",
+    "message": "Switch CKD workflow to ChatGPT-managed repo and offline DeepSeek handoffs: docs/RESEARCH_LEDGER.md",
+    "parents": [
+      "58e31d4aa336d4789b11d47e08adb0d68349739e"
+    ]
+  },
+  {
+    "branch": "research/round-01-review-and-round-02",
+    "commit": "0c120098aa57cda3a8ab680ff283400f4b6bf7d4",
+    "tree": "414a8b24305c02fe8471469a321be617b69e1a82",
+    "date": "2026-11-25T01:49:59Z",
+    "message": "Update CKD ledger after independent Round 01 audit; assign Round 02",
+    "parents": [
+      "ad2d9e0db55d88c532d983abb99aab89b77e4f2d"
+    ]
+  },
+  {
+    "branch": "research/round-02-review-round-03",
+    "commit": "f9b50f6e5df907bf12464acc7280722304efcc3c",
+    "tree": "aa10b9c69588c22393a0cd80cbd4d406a5143b28",
+    "date": "2026-11-25T04:31:46Z",
+    "message": "Record Round 02 artifact, independent falsification checks and Round 03 gates",
+    "parents": [
+      "5f34a80ef9f430a98268cec53f24118ab8fd0230"
+    ]
+  },
+  {
+    "branch": "research/round-03-review-round-04",
+    "commit": "d658f573729898c1babee7391dcff9f5dd554cea",
+    "tree": "5139e048533cd5da33e06597594ae2095c62a718",
+    "date": "2026-11-25T06:50:00Z",
+    "message": "Document replayed Round 03 experiment sources and numerical evidence scope",
+    "parents": [
+      "a3b8400c01bbf7612ba62aafc447ede1cd2ad22a"
+    ]
+  },
+  {
+    "branch": "research/round-04-scientific-audit",
+    "commit": "ffa002bc843b2b69de609da060483c0996adb3a9",
+    "tree": "b9c5fd6bb314157cdaec130f701615c82130e76a",
+    "date": "2026-11-25T12:29:22Z",
+    "message": "Add independent Round 04 manager audit and raw-Kaczmarz mathematical correction",
+    "parents": [
+      "b2808840b854750a4f74ccfe1db35549d80ced1e"
+    ]
+  }
+]

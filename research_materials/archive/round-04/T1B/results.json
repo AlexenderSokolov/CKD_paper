@@ -1,0 +1,169 @@
+{
+  "deliverable": "T1B",
+  "task": "Round 04 T1-B — 周期轨道、预测误差预算缺口与真实算子恢复的独立数学审查",
+  "date": "2026-11-25",
+  "language": "zh",
+  "inputs_verified": {
+    "handoff_a_sha256": "0348f4a2bbf5178d1bcd804c1c8220de7e3b7d1277ffb9533efea60ed9de7a42",
+    "handoff_b_sha256": "fe472d1aff50730973590b051a49158da351c98a9f7f268c69ee94665644b580",
+    "round04_prep_check_sha256": "0e867bca13160d6cb1a94d51b3310ca870a1b9179d2389b77cdf41262571743d",
+    "verify_inputs_exit_code": 0,
+    "verify_inputs_output": "input_files 10 failures 0",
+    "modified_inputs": false,
+    "network_access_to_github_or_notion": false
+  },
+  "claims": [
+    {
+      "id": "T1B-1",
+      "statement": "rank(B_Q)=d, ker dim d; W_g|H_1 = B_Q R^{-1}: R^{2d}->R^d has rank d and d-dimensional kernel, hence is not injective; 'rank d => injective' is invalid since 2d>d.",
+      "status": "proved_independent",
+      "conditions": "Q in O(d), |tau|<1, d>=1",
+      "proof": "proof.md §2 Prop 2.1, Cor 2.2",
+      "check": "checks.py CK-01a/b/c",
+      "counterexample": "counterexamples.py CE-01"
+    },
+    {
+      "id": "T1B-2",
+      "statement": "E_t=E_{t-1}P_t, W_N=W_g(I-Q_N), Delta = ||W_g||_HS^2 - sum_t ||r_t||^2/kappa_t, Delta=0 iff W_N->W_g.",
+      "status": "proved_independent",
+      "conditions": "y_t=W_g phi_t, W_0=0; no periodicity, no finite dimension",
+      "proof": "proof.md §0 L-1/L-2, §1 Prop 1.1",
+      "check": "checks.py CK-03/CK-04"
+    },
+    {
+      "id": "T1B-3",
+      "statement": "Under minimal period P: dim V=P, ||Q_N - P_{V^perp}|| <= rho^{floor(N/P)} with rho=||R_0|_V||<1, hence W_N->W_g P_V and Delta=||W_g(I-P_V)||_HS^2.",
+      "status": "proved_independent",
+      "conditions": "periodic from t=1, minimal P, exponential kernel strictly positive definite",
+      "proof": "proof.md §3 L-3/L-4/Thm 3.1/Thm 3.2",
+      "check": "checks.py CK-02/CK-08",
+      "new_vs_r03": "quantitative rate rho^{floor(N/P)} (R03 proved convergence only)"
+    },
+    {
+      "id": "T1B-4",
+      "statement": "Delta=0 iff ran(W_g*) subset V iff V^perp subset ker W_g; equivalent finite form Delta = tr(M(I_2d - C_V)).",
+      "status": "proved_independent",
+      "conditions": "conditional: requires Q_N -> P_{V^perp} (periodicity suffices); the unconditional form is refuted by CE-04",
+      "proof": "proof.md §4 Thm 4.1, Prop 4.3",
+      "check": "checks.py CK-05/CK-06",
+      "counterexample": "counterexamples.py CE-04"
+    },
+    {
+      "id": "T1B-5",
+      "statement": "Delta >= (1-c^2)||W_g||_HS^2 with c=||P_V|_{H_1}||; c<1 iff V cap H_1={0}.",
+      "status": "proved_independent",
+      "conditions": "same as T1B-4",
+      "proof": "proof.md §4 Prop 4.4, L-4.5",
+      "check": "checks.py CK-07 (equality in symmetric examples)",
+      "new_vs_r03": "quantitative constant; R03 only had Delta>0"
+    },
+    {
+      "id": "T1B-6",
+      "statement": "Finitely many distinct orbit points => dim V=P and V cap H_1={0}.",
+      "status": "proved_independent",
+      "conditions": "exponential kernel with G>0, distinct points (merge duplicates; zero point handled by L-5 item 3)",
+      "proof": "proof.md §5 L-5, Thm 5.1",
+      "check": "checks.py CK-02, CK-05; counterexamples.py CE-05"
+    },
+    {
+      "id": "T1B-7",
+      "statement": "If the orbit is contained in {q=0} for a quadratic q with q(0)!=0 then V cap H_1={0}; all companion orbits satisfy this, hence ran(W_g*) not subset V and Delta>= (1-c^2)||W_g||^2>0 whenever the limit exists.",
+      "status": "proved_independent",
+      "conditions": "exponential kernel; companion: C^T G C = G",
+      "proof": "proof.md §5 Thm 5.2, Cor 5.3",
+      "check": "checks.py CK-09, CK-10",
+      "new_vs_r03": "extends R03 Cor A3-4 from periodic to all companion orbits"
+    },
+    {
+      "id": "T1B-8",
+      "statement": "The identity Delta=||W_g(I-P_V)||^2 is equivalent to Q_N -> P_{V^perp} on the finite set of eigenvectors of M; it fails for non-periodic orbits (CE-03: 1-1/e vs 0.7071718) and for summable-rotation orbits (CE-04: 0 vs 0.9193954).",
+      "status": "proved_independent (necessity); refuted (unconditional identity)",
+      "proof": "proof.md §6 Prop 6.1, CE-03, CE-04",
+      "check": "counterexamples.py CE-03, CE-04"
+    },
+    {
+      "id": "T1B-9",
+      "statement": "One-step prediction consistency (r_t->0) is strictly weaker than HS operator recovery (Delta=0); they are linked exactly by the budget identity; classical counterpart is the Kaczmarz effectiveness theorem.",
+      "status": "proved_independent",
+      "conditions": "none",
+      "proof": "proof.md §7",
+      "prior_work": "prior_work_overlap at the level of the identity (Kaczmarz 1937; Kwapien-Mycielski 2001; Haller-Szwarc 2005) — citations unverified this round"
+    }
+  ],
+  "dimension_table": {
+    "H": "direct sum of tensor powers, infinite-dimensional separable",
+    "H_1": {"dim": "2d", "identification": "degree-1 block, phi(p) has component Rp"},
+    "R": {"domain": "R^{2d}", "codomain": "R^{2d}", "rank": "2d", "kernel": 0},
+    "B_Q": {"domain": "R^{2d}", "codomain": "R^d", "rank": "d", "kernel_dim": "d"},
+    "W_g": {"domain": "H", "codomain": "R^d", "rank": "d", "HS": true, "kernel": "infinite-dimensional (contains all m != 1 blocks)"},
+    "W_g_restricted_H1": {"domain": "R^{2d}", "codomain": "R^d", "rank": "d", "kernel_dim": "d", "injective": false},
+    "W_g_adjoint_range": {"space": "H_1 subset H", "dim": "d", "form": "R^{-1} B_Q^T R^d"},
+    "V_periodic": {"dim": "P (number of distinct points)", "note": "strictly positive definite kernel"},
+    "P_V": {"rank": "P (periodic)"},
+    "C_V": {"space": "2d x 2d compression of P_V", "spectrum": "[0,1]", "lambda_max": "c^2"},
+    "M": {"space": "2d x 2d", "rank": "d", "psd": true, "range": "ran(W_g*)"}
+  },
+  "numerical_values": {
+    "periodic_tau_0.5_Q_-1": {
+      "Wg_norm_sq": "1.33333333333333333333",
+      "WgPV_norm_sq": "0.947081280029431642721",
+      "Delta": "0.386252053303901690612",
+      "Delta_closed_form": "4/3 - 2/(e - e^{-1/2})",
+      "c_sq": "0.710310960022073732041",
+      "rho": "0.326043693883476514",
+      "bound_slack": "0 (equality)"
+    },
+    "periodic_tau_0.5_Q_1": {
+      "Delta": "0.75135662646400690895",
+      "Delta_closed_form": "4/3 - 1/(e-1)",
+      "c_sq": "0.46748171141208243026",
+      "bound": "0.71002438478389009298"
+    },
+    "periodic_tau_0.2_Q_-1": {
+      "Delta": "0.36882387605717893366",
+      "c_sq": "0.82767083360838978622",
+      "bound": "0.17950954832459397351"
+    },
+    "dense_tau_-cos1_Q_-1": {
+      "Wg_norm_sq": "1.412282927437392",
+      "WgPV_norm_sq": "1.24945605357900 (= ||Wg||^2/(2 I_1(1)))",
+      "Delta_closed_form": "0.1628268738583885",
+      "Delta_num_N16000": "0.162929383",
+      "c_sq": "0.884706618840291 (= 1/(2 I_1(1)))",
+      "note": "beta-02 numerical; closed form verified independently by the 32-point Gram approximation"
+    },
+    "CE03": {
+      "Wg_I_minus_PV_norm_sq": "0.6321205588285577 (= 1-1/e, exact)",
+      "Delta_actual": "0.7071718039",
+      "r_t_limit": "0"
+    },
+    "CE04": {
+      "Delta": "0.919395388264 (= prod_{t>=1} cos^2(2^{-(t+1)}))",
+      "Wg_I_minus_PV_norm_sq": "0 (V=R^2, P_V=I)"
+    }
+  },
+  "counterexamples": [
+    {"id": "CE-01", "type": "exact rational", "refutes": "Delta=0 => H_1 subset V; B^T B ≻ 0 step", "files": "counterexamples.py"},
+    {"id": "CE-02", "type": "high precision", "refutes": "old iff criterion is vacuous in the companion family", "files": "counterexamples.py"},
+    {"id": "CE-03", "type": "truncated basis + exact projection", "refutes": "Delta = ||W_g(I-P_V)||^2 without the product-limit hypothesis", "files": "counterexamples.py"},
+    {"id": "CE-04", "type": "exact product + simulation", "refutes": "Delta=0 iff ran(W_g*) subset V without the product-limit hypothesis", "files": "counterexamples.py"},
+    {"id": "CE-05", "type": "exact", "refutes": "period length as dim V; zero point edge case", "files": "counterexamples.py"}
+  ],
+  "checks": {"checks.py": "12/12 PASS", "counterexamples.py": "5/5 PASS"},
+  "outputs": [
+    "results/T1B/statement.md",
+    "results/T1B/proof.md",
+    "results/T1B/checks.py",
+    "results/T1B/checks.log",
+    "results/T1B/counterexamples.py",
+    "results/T1B/counterexamples.log",
+    "results/T1B/results.json",
+    "results/T1B/limitations.md",
+    "results/T1B/signoff_questions.md"
+  ],
+  "not_done": [
+    "Full-text verification of Kaczmarz / Kwapien-Mycielski / Haller-Szwarc: literature services were rate-limited or timed out; citations are by name only (unverified).",
+    "A rigorous proof that the Kaczmarz product converges for the dense companion orbit (equidistribution argument sketched, not formalised).",
+    "The exact value of the CE-03 limit 0.7071718 has no closed form derived here (numerical, truncation-stable to 1e-10)."
+  ]
+}

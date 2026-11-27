@@ -1,0 +1,1889 @@
+{
+  "meta": {
+    "task": "CKD Round 01 / Task C (C_shared_geometry)",
+    "script": "check_blocks.py",
+    "python": "3.12.13",
+    "numpy": "2.5.3",
+    "sympy": "1.14.0",
+    "platform": "Linux-6.6.95.bck.4-rc5-amd64-x86_64-with-glibc2.35",
+    "timestamp_utc": "2026-11-24T17:01:07.952836+00:00",
+    "argv": [
+      "check_blocks.py",
+      "--json",
+      "check_blocks_output.json",
+      "--log",
+      "check_blocks.log"
+    ]
+  },
+  "summary": {
+    "total": 123,
+    "pass": 123,
+    "fail": 0,
+    "elapsed_s": 0.665
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "desc": "symbolic block formula C^T G_tau C for d=1",
+      "status": "PASS",
+      "detail": "(matches appendix eq. block)",
+      "data": null
+    },
+    {
+      "id": "A2",
+      "desc": "symbolic block formula C^T G_tau C for d=2",
+      "status": "PASS",
+      "detail": "(matches appendix eq. block)",
+      "data": null
+    },
+    {
+      "id": "B1",
+      "desc": "defect identity [[tau I],[I]] D [tau I,I] for d=1",
+      "status": "PASS",
+      "detail": "C^TGC-G = [[tauI],[I]](A2^T A2-I)[tauI,I] when A1=tau(A2-I)",
+      "data": null
+    },
+    {
+      "id": "B2",
+      "desc": "defect identity [[tau I],[I]] D [tau I,I] for d=2",
+      "status": "PASS",
+      "detail": "C^TGC-G = [[tauI],[I]](A2^T A2-I)[tauI,I] when A1=tau(A2-I)",
+      "data": null
+    },
+    {
+      "id": "B3",
+      "desc": "defect identity [[tau I],[I]] D [tau I,I] for d=3",
+      "status": "PASS",
+      "detail": "C^TGC-G = [[tauI],[I]](A2^T A2-I)[tauI,I] when A1=tau(A2-I)",
+      "data": null
+    },
+    {
+      "id": "C-1--7/10-I",
+      "desc": "Thm3 forward exact d=1 tau=-7/10 Q=I",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-1--7/10--I",
+      "desc": "Thm3 forward exact d=1 tau=-7/10 Q=-I",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-1--7/10-blockrot",
+      "desc": "Thm3 forward exact d=1 tau=-7/10 Q=blockrot",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-1-0-I",
+      "desc": "Thm3 forward exact d=1 tau=0 Q=I",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-1-0--I",
+      "desc": "Thm3 forward exact d=1 tau=0 Q=-I",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-1-0-blockrot",
+      "desc": "Thm3 forward exact d=1 tau=0 Q=blockrot",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-1-2/5-I",
+      "desc": "Thm3 forward exact d=1 tau=2/5 Q=I",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-1-2/5--I",
+      "desc": "Thm3 forward exact d=1 tau=2/5 Q=-I",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-1-2/5-blockrot",
+      "desc": "Thm3 forward exact d=1 tau=2/5 Q=blockrot",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-1-7/10-I",
+      "desc": "Thm3 forward exact d=1 tau=7/10 Q=I",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-1-7/10--I",
+      "desc": "Thm3 forward exact d=1 tau=7/10 Q=-I",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-1-7/10-blockrot",
+      "desc": "Thm3 forward exact d=1 tau=7/10 Q=blockrot",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-2--7/10-I",
+      "desc": "Thm3 forward exact d=2 tau=-7/10 Q=I",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-2--7/10--I",
+      "desc": "Thm3 forward exact d=2 tau=-7/10 Q=-I",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-2--7/10-blockrot",
+      "desc": "Thm3 forward exact d=2 tau=-7/10 Q=blockrot",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-2--7/10-perm",
+      "desc": "Thm3 forward exact d=2 tau=-7/10 Q=perm",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-2-0-I",
+      "desc": "Thm3 forward exact d=2 tau=0 Q=I",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-2-0--I",
+      "desc": "Thm3 forward exact d=2 tau=0 Q=-I",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-2-0-blockrot",
+      "desc": "Thm3 forward exact d=2 tau=0 Q=blockrot",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-2-0-perm",
+      "desc": "Thm3 forward exact d=2 tau=0 Q=perm",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-2-2/5-I",
+      "desc": "Thm3 forward exact d=2 tau=2/5 Q=I",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-2-2/5--I",
+      "desc": "Thm3 forward exact d=2 tau=2/5 Q=-I",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-2-2/5-blockrot",
+      "desc": "Thm3 forward exact d=2 tau=2/5 Q=blockrot",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-2-2/5-perm",
+      "desc": "Thm3 forward exact d=2 tau=2/5 Q=perm",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-2-7/10-I",
+      "desc": "Thm3 forward exact d=2 tau=7/10 Q=I",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-2-7/10--I",
+      "desc": "Thm3 forward exact d=2 tau=7/10 Q=-I",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-2-7/10-blockrot",
+      "desc": "Thm3 forward exact d=2 tau=7/10 Q=blockrot",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-2-7/10-perm",
+      "desc": "Thm3 forward exact d=2 tau=7/10 Q=perm",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-4--7/10-I",
+      "desc": "Thm3 forward exact d=4 tau=-7/10 Q=I",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-4--7/10--I",
+      "desc": "Thm3 forward exact d=4 tau=-7/10 Q=-I",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-4--7/10-blockrot",
+      "desc": "Thm3 forward exact d=4 tau=-7/10 Q=blockrot",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-4--7/10-perm",
+      "desc": "Thm3 forward exact d=4 tau=-7/10 Q=perm",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-4--7/10-house",
+      "desc": "Thm3 forward exact d=4 tau=-7/10 Q=house",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-4-0-I",
+      "desc": "Thm3 forward exact d=4 tau=0 Q=I",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-4-0--I",
+      "desc": "Thm3 forward exact d=4 tau=0 Q=-I",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-4-0-blockrot",
+      "desc": "Thm3 forward exact d=4 tau=0 Q=blockrot",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-4-0-perm",
+      "desc": "Thm3 forward exact d=4 tau=0 Q=perm",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-4-0-house",
+      "desc": "Thm3 forward exact d=4 tau=0 Q=house",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-4-2/5-I",
+      "desc": "Thm3 forward exact d=4 tau=2/5 Q=I",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-4-2/5--I",
+      "desc": "Thm3 forward exact d=4 tau=2/5 Q=-I",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-4-2/5-blockrot",
+      "desc": "Thm3 forward exact d=4 tau=2/5 Q=blockrot",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-4-2/5-perm",
+      "desc": "Thm3 forward exact d=4 tau=2/5 Q=perm",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-4-2/5-house",
+      "desc": "Thm3 forward exact d=4 tau=2/5 Q=house",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-4-7/10-I",
+      "desc": "Thm3 forward exact d=4 tau=7/10 Q=I",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-4-7/10--I",
+      "desc": "Thm3 forward exact d=4 tau=7/10 Q=-I",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-4-7/10-blockrot",
+      "desc": "Thm3 forward exact d=4 tau=7/10 Q=blockrot",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-4-7/10-perm",
+      "desc": "Thm3 forward exact d=4 tau=7/10 Q=perm",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "C-4-7/10-house",
+      "desc": "Thm3 forward exact d=4 tau=7/10 Q=house",
+      "status": "PASS",
+      "detail": "max|defect|=0",
+      "data": null
+    },
+    {
+      "id": "D1",
+      "desc": "converse step 1: (2,2) block of defect equals A2^T A2 - I",
+      "status": "PASS",
+      "detail": "max deviation=0.000e+00",
+      "data": null
+    },
+    {
+      "id": "D2",
+      "desc": "converse step 2: with A2 orthogonal, (1,2) defect = E^T A2",
+      "status": "PASS",
+      "detail": "max deviation=8.882e-16",
+      "data": null
+    },
+    {
+      "id": "D3",
+      "desc": "converse step 3: A2 orthogonal => ||E^T A2||=||E||>0 for E!=0",
+      "status": "PASS",
+      "detail": "min ratio=1.000000",
+      "data": null
+    },
+    {
+      "id": "D4",
+      "desc": "generic (A1,A2) is outside the family (defect != 0)",
+      "status": "PASS",
+      "detail": "50/50 outside",
+      "data": null
+    },
+    {
+      "id": "E-1-1/2",
+      "desc": "B_Q G_tau^-1 B_Q^T = I/(1-tau^2), d=1, tau=1/2",
+      "status": "PASS",
+      "detail": "max dev=0; tr=4/3 vs 4/3",
+      "data": null
+    },
+    {
+      "id": "E-2--7/10",
+      "desc": "B_Q G_tau^-1 B_Q^T = I/(1-tau^2), d=2, tau=-7/10",
+      "status": "PASS",
+      "detail": "max dev=0; tr=200/51 vs 200/51",
+      "data": null
+    },
+    {
+      "id": "E-2-0",
+      "desc": "B_Q G_tau^-1 B_Q^T = I/(1-tau^2), d=2, tau=0",
+      "status": "PASS",
+      "detail": "max dev=0; tr=2 vs 2",
+      "data": null
+    },
+    {
+      "id": "E-4-2/5",
+      "desc": "B_Q G_tau^-1 B_Q^T = I/(1-tau^2), d=4, tau=2/5",
+      "status": "PASS",
+      "detail": "max dev=0; tr=100/21 vs 100/21",
+      "data": null
+    },
+    {
+      "id": "E-4-7/10",
+      "desc": "B_Q G_tau^-1 B_Q^T = I/(1-tau^2), d=4, tau=7/10",
+      "status": "PASS",
+      "detail": "max dev=0; tr=400/51 vs 400/51",
+      "data": null
+    },
+    {
+      "id": "E-4--3/10",
+      "desc": "B_Q G_tau^-1 B_Q^T = I/(1-tau^2), d=4, tau=-3/10",
+      "status": "PASS",
+      "detail": "max dev=0; tr=400/91 vs 400/91",
+      "data": null
+    },
+    {
+      "id": "F-1-1/2",
+      "desc": "orbit energy p_t^T G_tau p_t constant, d=1 tau=1/2",
+      "status": "PASS",
+      "detail": "energy=7, max deviation=0",
+      "data": null
+    },
+    {
+      "id": "F-2--7/10",
+      "desc": "orbit energy p_t^T G_tau p_t constant, d=2 tau=-7/10",
+      "status": "PASS",
+      "detail": "energy=8, max deviation=0",
+      "data": null
+    },
+    {
+      "id": "F-2-0",
+      "desc": "orbit energy p_t^T G_tau p_t constant, d=2 tau=0",
+      "status": "PASS",
+      "detail": "energy=2, max deviation=0",
+      "data": null
+    },
+    {
+      "id": "F-4-2/5",
+      "desc": "orbit energy p_t^T G_tau p_t constant, d=4 tau=2/5",
+      "status": "PASS",
+      "detail": "energy=96/5, max deviation=0",
+      "data": null
+    },
+    {
+      "id": "F-paper",
+      "desc": "paper counterexample: G_{1/2}-energy == 7 while Euclidean varies 5,13,10",
+      "status": "PASS",
+      "detail": "G-energy=['7', '7', '7', '7', '7', '7'], euclid=['5', '13', '10', '5', '13', '10']",
+      "data": null
+    },
+    {
+      "id": "G-1--0.7-1",
+      "desc": "budget identity+bound d=1 tau=-0.7 seed=1",
+      "status": "PASS",
+      "detail": "lhs=0.276167 <= d/(1-tau^2)=1.96078; identity_gap=1.11e-16; gap=1.685",
+      "data": null
+    },
+    {
+      "id": "G-1--0.7-2",
+      "desc": "budget identity+bound d=1 tau=-0.7 seed=2",
+      "status": "PASS",
+      "detail": "lhs=1.87514 <= d/(1-tau^2)=1.96078; identity_gap=1.02e-14; gap=0.08564",
+      "data": null
+    },
+    {
+      "id": "G-1--0.7-3",
+      "desc": "budget identity+bound d=1 tau=-0.7 seed=3",
+      "status": "PASS",
+      "detail": "lhs=0.229086 <= d/(1-tau^2)=1.96078; identity_gap=5.55e-17; gap=1.732",
+      "data": null
+    },
+    {
+      "id": "G-1-0.0-1",
+      "desc": "budget identity+bound d=1 tau=0.0 seed=1",
+      "status": "PASS",
+      "detail": "lhs=0.850918 <= d/(1-tau^2)=1; identity_gap=7.77e-16; gap=0.1491",
+      "data": null
+    },
+    {
+      "id": "G-1-0.0-2",
+      "desc": "budget identity+bound d=1 tau=0.0 seed=2",
+      "status": "PASS",
+      "detail": "lhs=0.428369 <= d/(1-tau^2)=1; identity_gap=0.00e+00; gap=0.5716",
+      "data": null
+    },
+    {
+      "id": "G-1-0.0-3",
+      "desc": "budget identity+bound d=1 tau=0.0 seed=3",
+      "status": "PASS",
+      "detail": "lhs=0.850918 <= d/(1-tau^2)=1; identity_gap=3.89e-15; gap=0.1491",
+      "data": null
+    },
+    {
+      "id": "G-1-0.4-1",
+      "desc": "budget identity+bound d=1 tau=0.4 seed=1",
+      "status": "PASS",
+      "detail": "lhs=0.681522 <= d/(1-tau^2)=1.19048; identity_gap=2.22e-16; gap=0.509",
+      "data": null
+    },
+    {
+      "id": "G-1-0.4-2",
+      "desc": "budget identity+bound d=1 tau=0.4 seed=2",
+      "status": "PASS",
+      "detail": "lhs=0.257331 <= d/(1-tau^2)=1.19048; identity_gap=9.44e-16; gap=0.9331",
+      "data": null
+    },
+    {
+      "id": "G-1-0.4-3",
+      "desc": "budget identity+bound d=1 tau=0.4 seed=3",
+      "status": "PASS",
+      "detail": "lhs=0.367086 <= d/(1-tau^2)=1.19048; identity_gap=5.55e-17; gap=0.8234",
+      "data": null
+    },
+    {
+      "id": "G-1-0.7-1",
+      "desc": "budget identity+bound d=1 tau=0.7 seed=1",
+      "status": "PASS",
+      "detail": "lhs=0.186612 <= d/(1-tau^2)=1.96078; identity_gap=8.33e-17; gap=1.774",
+      "data": null
+    },
+    {
+      "id": "G-1-0.7-2",
+      "desc": "budget identity+bound d=1 tau=0.7 seed=2",
+      "status": "PASS",
+      "detail": "lhs=1.87 <= d/(1-tau^2)=1.96078; identity_gap=4.88e-15; gap=0.09079",
+      "data": null
+    },
+    {
+      "id": "G-1-0.7-3",
+      "desc": "budget identity+bound d=1 tau=0.7 seed=3",
+      "status": "PASS",
+      "detail": "lhs=0.564229 <= d/(1-tau^2)=1.96078; identity_gap=5.55e-16; gap=1.397",
+      "data": null
+    },
+    {
+      "id": "G-2--0.7-1",
+      "desc": "budget identity+bound d=2 tau=-0.7 seed=1",
+      "status": "PASS",
+      "detail": "lhs=1.64358 <= d/(1-tau^2)=3.92157; identity_gap=1.33e-15; gap=2.278",
+      "data": null
+    },
+    {
+      "id": "G-2--0.7-2",
+      "desc": "budget identity+bound d=2 tau=-0.7 seed=2",
+      "status": "PASS",
+      "detail": "lhs=1.39078 <= d/(1-tau^2)=3.92157; identity_gap=3.33e-15; gap=2.531",
+      "data": null
+    },
+    {
+      "id": "G-2--0.7-3",
+      "desc": "budget identity+bound d=2 tau=-0.7 seed=3",
+      "status": "PASS",
+      "detail": "lhs=1.72663 <= d/(1-tau^2)=3.92157; identity_gap=5.77e-15; gap=2.195",
+      "data": null
+    },
+    {
+      "id": "G-2-0.0-1",
+      "desc": "budget identity+bound d=2 tau=0.0 seed=1",
+      "status": "PASS",
+      "detail": "lhs=0.964745 <= d/(1-tau^2)=2; identity_gap=1.44e-15; gap=1.035",
+      "data": null
+    },
+    {
+      "id": "G-2-0.0-2",
+      "desc": "budget identity+bound d=2 tau=0.0 seed=2",
+      "status": "PASS",
+      "detail": "lhs=0.954107 <= d/(1-tau^2)=2; identity_gap=2.22e-15; gap=1.046",
+      "data": null
+    },
+    {
+      "id": "G-2-0.0-3",
+      "desc": "budget identity+bound d=2 tau=0.0 seed=3",
+      "status": "PASS",
+      "detail": "lhs=0.749691 <= d/(1-tau^2)=2; identity_gap=2.89e-15; gap=1.25",
+      "data": null
+    },
+    {
+      "id": "G-2-0.4-1",
+      "desc": "budget identity+bound d=2 tau=0.4 seed=1",
+      "status": "PASS",
+      "detail": "lhs=1.15551 <= d/(1-tau^2)=2.38095; identity_gap=4.22e-15; gap=1.225",
+      "data": null
+    },
+    {
+      "id": "G-2-0.4-2",
+      "desc": "budget identity+bound d=2 tau=0.4 seed=2",
+      "status": "PASS",
+      "detail": "lhs=1.48704 <= d/(1-tau^2)=2.38095; identity_gap=6.66e-16; gap=0.8939",
+      "data": null
+    },
+    {
+      "id": "G-2-0.4-3",
+      "desc": "budget identity+bound d=2 tau=0.4 seed=3",
+      "status": "PASS",
+      "detail": "lhs=1.34126 <= d/(1-tau^2)=2.38095; identity_gap=7.99e-15; gap=1.04",
+      "data": null
+    },
+    {
+      "id": "G-2-0.7-1",
+      "desc": "budget identity+bound d=2 tau=0.7 seed=1",
+      "status": "PASS",
+      "detail": "lhs=1.08265 <= d/(1-tau^2)=3.92157; identity_gap=4.44e-16; gap=2.839",
+      "data": null
+    },
+    {
+      "id": "G-2-0.7-2",
+      "desc": "budget identity+bound d=2 tau=0.7 seed=2",
+      "status": "PASS",
+      "detail": "lhs=2.02962 <= d/(1-tau^2)=3.92157; identity_gap=1.15e-14; gap=1.892",
+      "data": null
+    },
+    {
+      "id": "G-2-0.7-3",
+      "desc": "budget identity+bound d=2 tau=0.7 seed=3",
+      "status": "PASS",
+      "detail": "lhs=1.456 <= d/(1-tau^2)=3.92157; identity_gap=7.77e-15; gap=2.466",
+      "data": null
+    },
+    {
+      "id": "G-4--0.7-1",
+      "desc": "budget identity+bound d=4 tau=-0.7 seed=1",
+      "status": "PASS",
+      "detail": "lhs=3.08331 <= d/(1-tau^2)=7.84314; identity_gap=1.33e-15; gap=4.76",
+      "data": null
+    },
+    {
+      "id": "G-4--0.7-2",
+      "desc": "budget identity+bound d=4 tau=-0.7 seed=2",
+      "status": "PASS",
+      "detail": "lhs=4.0634 <= d/(1-tau^2)=7.84314; identity_gap=8.88e-15; gap=3.78",
+      "data": null
+    },
+    {
+      "id": "G-4--0.7-3",
+      "desc": "budget identity+bound d=4 tau=-0.7 seed=3",
+      "status": "PASS",
+      "detail": "lhs=3.53059 <= d/(1-tau^2)=7.84314; identity_gap=1.64e-14; gap=4.313",
+      "data": null
+    },
+    {
+      "id": "G-4-0.0-1",
+      "desc": "budget identity+bound d=4 tau=0.0 seed=1",
+      "status": "PASS",
+      "detail": "lhs=2.36799 <= d/(1-tau^2)=4; identity_gap=1.38e-14; gap=1.632",
+      "data": null
+    },
+    {
+      "id": "G-4-0.0-2",
+      "desc": "budget identity+bound d=4 tau=0.0 seed=2",
+      "status": "PASS",
+      "detail": "lhs=2.47402 <= d/(1-tau^2)=4; identity_gap=1.33e-15; gap=1.526",
+      "data": null
+    },
+    {
+      "id": "G-4-0.0-3",
+      "desc": "budget identity+bound d=4 tau=0.0 seed=3",
+      "status": "PASS",
+      "detail": "lhs=2.26685 <= d/(1-tau^2)=4; identity_gap=3.11e-15; gap=1.733",
+      "data": null
+    },
+    {
+      "id": "G-4-0.4-1",
+      "desc": "budget identity+bound d=4 tau=0.4 seed=1",
+      "status": "PASS",
+      "detail": "lhs=3.40786 <= d/(1-tau^2)=4.7619; identity_gap=1.29e-14; gap=1.354",
+      "data": null
+    },
+    {
+      "id": "G-4-0.4-2",
+      "desc": "budget identity+bound d=4 tau=0.4 seed=2",
+      "status": "PASS",
+      "detail": "lhs=3.66891 <= d/(1-tau^2)=4.7619; identity_gap=1.47e-14; gap=1.093",
+      "data": null
+    },
+    {
+      "id": "G-4-0.4-3",
+      "desc": "budget identity+bound d=4 tau=0.4 seed=3",
+      "status": "PASS",
+      "detail": "lhs=2.6265 <= d/(1-tau^2)=4.7619; identity_gap=5.33e-15; gap=2.135",
+      "data": null
+    },
+    {
+      "id": "G-4-0.7-1",
+      "desc": "budget identity+bound d=4 tau=0.7 seed=1",
+      "status": "PASS",
+      "detail": "lhs=6.15531 <= d/(1-tau^2)=7.84314; identity_gap=1.24e-14; gap=1.688",
+      "data": null
+    },
+    {
+      "id": "G-4-0.7-2",
+      "desc": "budget identity+bound d=4 tau=0.7 seed=2",
+      "status": "PASS",
+      "detail": "lhs=5.39181 <= d/(1-tau^2)=7.84314; identity_gap=9.77e-15; gap=2.451",
+      "data": null
+    },
+    {
+      "id": "G-4-0.7-3",
+      "desc": "budget identity+bound d=4 tau=0.7 seed=3",
+      "status": "PASS",
+      "detail": "lhs=3.44977 <= d/(1-tau^2)=7.84314; identity_gap=7.99e-15; gap=4.393",
+      "data": null
+    },
+    {
+      "id": "G2",
+      "desc": "gap = ||W_g||^2 - sum r_t^2/kappa_t is a non-negative monotone limit",
+      "status": "PASS",
+      "detail": "gap=1.40936, resid(400)=5.789e-03",
+      "data": null
+    },
+    {
+      "id": "G3",
+      "desc": "family example: r_t -> machine zero while the budget gap stays positive",
+      "status": "PASS",
+      "detail": "d=1,tau=0.5,Q=-1: gap=0.386252, resid(400)=0.00e+00, kappa=2.718282",
+      "data": null
+    },
+    {
+      "id": "H1",
+      "desc": "tau=0: A1=0, A2 orthogonal => C^T C = I_{2d}",
+      "status": "PASS",
+      "detail": "",
+      "data": null
+    },
+    {
+      "id": "H2",
+      "desc": "tau=0: any A1 != 0 violates C^T C = I",
+      "status": "PASS",
+      "detail": "min recorded defect=7.500e-01 (all > 0)",
+      "data": null
+    },
+    {
+      "id": "H3",
+      "desc": "tau=1, Q=-I: C is defective and the orbit grows linearly",
+      "status": "PASS",
+      "detail": "rank(C+I)=1 (<2); |x_30|/|x_10|=3.73",
+      "data": null
+    },
+    {
+      "id": "H4",
+      "desc": "|tau|<1: spectrum on |z|=1 and C diagonalisable (cond(V) bounded)",
+      "status": "PASS",
+      "detail": "max||ev|-1|=2.44e-15, max cond(V)=2.380e+00",
+      "data": null
+    },
+    {
+      "id": "H5",
+      "desc": "inside the family A1 = c A2 only for Q in {I,-I}",
+      "status": "PASS",
+      "detail": "random collinear members=0/400; Q=I gives A1=0; Q=-I gives A1=2tau A2",
+      "data": null
+    },
+    {
+      "id": "H6",
+      "desc": "A1=A2=0: C is nilpotent, C^T C != I (outside family)",
+      "status": "PASS",
+      "detail": "||C^T C - I||=1.000, C^2=0.0e+00",
+      "data": null
+    },
+    {
+      "id": "H7",
+      "desc": "Task B AR(2) (A1=6/5, A2=-1/5) is outside the family",
+      "status": "PASS",
+      "detail": "||C^T G C - G||=3.050; |A2|=0.2 != 1",
+      "data": null
+    },
+    {
+      "id": "I1",
+      "desc": "G_tau eigenvalues are 1+tau and 1-tau, each with multiplicity d",
+      "status": "PASS",
+      "detail": "checked d in {1,2,4}, tau in {-0.7,0,0.4,0.7}",
+      "data": null
+    },
+    {
+      "id": "I2",
+      "desc": "cond(G_tau) = (1+|tau|)/(1-|tau|)",
+      "status": "PASS",
+      "detail": "all grid points",
+      "data": null
+    },
+    {
+      "id": "I3",
+      "desc": "p^T G_tau p = (1+tau)/2||x+y||^2 + (1-tau)/2||x-y||^2",
+      "status": "PASS",
+      "detail": "max deviation=1.78e-15",
+      "data": null
+    },
+    {
+      "id": "I4",
+      "desc": "G_tau^{1/2} = [[aI,bI],[bI,aI]] with a,b above",
+      "status": "PASS",
+      "detail": "max deviation=6.47e-16",
+      "data": null
+    },
+    {
+      "id": "I5",
+      "desc": "R C R^{-1} is Euclidean orthogonal (R = G_tau^{1/2})",
+      "status": "PASS",
+      "detail": "max ||O^T O - I||=1.41e-15",
+      "data": null
+    },
+    {
+      "id": "I6",
+      "desc": "G_tau not Loewner-monotone in tau (G_0.4 - G_0.2 indefinite)",
+      "status": "PASS",
+      "detail": "eig(G_0.4-G_0.2) in [-0.200,0.200]",
+      "data": null
+    },
+    {
+      "id": "I7",
+      "desc": "level-set axes: p^T G p = (1+-tau)||p||^2 along (u,+-u)",
+      "status": "PASS",
+      "detail": "max deviation=1.78e-15",
+      "data": null
+    },
+    {
+      "id": "J1",
+      "desc": "single member: invariant symmetric forms have dim > 1 (d>=2)",
+      "status": "PASS",
+      "detail": "dims={'d1_Q=-I': 1, 'd1_Q=I': 2, 'd2_Q=I': 6}",
+      "data": null
+    },
+    {
+      "id": "J2",
+      "desc": "whole family {C_Q}: common invariant forms are 1-dimensional (span G_tau)",
+      "status": "PASS",
+      "detail": "common dim=1 of 10",
+      "data": null
+    },
+    {
+      "id": "K1",
+      "desc": "Table 1 reconstruction: isometry/energy defects at float64 level",
+      "status": "PASS",
+      "detail": "tau=0.2: iso=4.20e-16, E=6.34e-14; tau=0.4: iso=5.78e-16, E=4.45e-14; tau=0.7: iso=5.56e-16, E=4.41e-14  (paper: {0.2: (4.03e-16, 5.24e-14), 0.4: (5.09e-16, 5.32e-14), 0.7: (5.47e-16, 5.06e-14)})",
+      "data": null
+    }
+  ],
+  "tables": {
+    "theorem3_forward": [
+      {
+        "d": 1,
+        "tau": "-7/10",
+        "Q": "I",
+        "max_defect": "0"
+      },
+      {
+        "d": 1,
+        "tau": "-7/10",
+        "Q": "-I",
+        "max_defect": "0"
+      },
+      {
+        "d": 1,
+        "tau": "-7/10",
+        "Q": "blockrot",
+        "max_defect": "0"
+      },
+      {
+        "d": 1,
+        "tau": "0",
+        "Q": "I",
+        "max_defect": "0"
+      },
+      {
+        "d": 1,
+        "tau": "0",
+        "Q": "-I",
+        "max_defect": "0"
+      },
+      {
+        "d": 1,
+        "tau": "0",
+        "Q": "blockrot",
+        "max_defect": "0"
+      },
+      {
+        "d": 1,
+        "tau": "2/5",
+        "Q": "I",
+        "max_defect": "0"
+      },
+      {
+        "d": 1,
+        "tau": "2/5",
+        "Q": "-I",
+        "max_defect": "0"
+      },
+      {
+        "d": 1,
+        "tau": "2/5",
+        "Q": "blockrot",
+        "max_defect": "0"
+      },
+      {
+        "d": 1,
+        "tau": "7/10",
+        "Q": "I",
+        "max_defect": "0"
+      },
+      {
+        "d": 1,
+        "tau": "7/10",
+        "Q": "-I",
+        "max_defect": "0"
+      },
+      {
+        "d": 1,
+        "tau": "7/10",
+        "Q": "blockrot",
+        "max_defect": "0"
+      },
+      {
+        "d": 2,
+        "tau": "-7/10",
+        "Q": "I",
+        "max_defect": "0"
+      },
+      {
+        "d": 2,
+        "tau": "-7/10",
+        "Q": "-I",
+        "max_defect": "0"
+      },
+      {
+        "d": 2,
+        "tau": "-7/10",
+        "Q": "blockrot",
+        "max_defect": "0"
+      },
+      {
+        "d": 2,
+        "tau": "-7/10",
+        "Q": "perm",
+        "max_defect": "0"
+      },
+      {
+        "d": 2,
+        "tau": "0",
+        "Q": "I",
+        "max_defect": "0"
+      },
+      {
+        "d": 2,
+        "tau": "0",
+        "Q": "-I",
+        "max_defect": "0"
+      },
+      {
+        "d": 2,
+        "tau": "0",
+        "Q": "blockrot",
+        "max_defect": "0"
+      },
+      {
+        "d": 2,
+        "tau": "0",
+        "Q": "perm",
+        "max_defect": "0"
+      },
+      {
+        "d": 2,
+        "tau": "2/5",
+        "Q": "I",
+        "max_defect": "0"
+      },
+      {
+        "d": 2,
+        "tau": "2/5",
+        "Q": "-I",
+        "max_defect": "0"
+      },
+      {
+        "d": 2,
+        "tau": "2/5",
+        "Q": "blockrot",
+        "max_defect": "0"
+      },
+      {
+        "d": 2,
+        "tau": "2/5",
+        "Q": "perm",
+        "max_defect": "0"
+      },
+      {
+        "d": 2,
+        "tau": "7/10",
+        "Q": "I",
+        "max_defect": "0"
+      },
+      {
+        "d": 2,
+        "tau": "7/10",
+        "Q": "-I",
+        "max_defect": "0"
+      },
+      {
+        "d": 2,
+        "tau": "7/10",
+        "Q": "blockrot",
+        "max_defect": "0"
+      },
+      {
+        "d": 2,
+        "tau": "7/10",
+        "Q": "perm",
+        "max_defect": "0"
+      },
+      {
+        "d": 4,
+        "tau": "-7/10",
+        "Q": "I",
+        "max_defect": "0"
+      },
+      {
+        "d": 4,
+        "tau": "-7/10",
+        "Q": "-I",
+        "max_defect": "0"
+      },
+      {
+        "d": 4,
+        "tau": "-7/10",
+        "Q": "blockrot",
+        "max_defect": "0"
+      },
+      {
+        "d": 4,
+        "tau": "-7/10",
+        "Q": "perm",
+        "max_defect": "0"
+      },
+      {
+        "d": 4,
+        "tau": "-7/10",
+        "Q": "house",
+        "max_defect": "0"
+      },
+      {
+        "d": 4,
+        "tau": "0",
+        "Q": "I",
+        "max_defect": "0"
+      },
+      {
+        "d": 4,
+        "tau": "0",
+        "Q": "-I",
+        "max_defect": "0"
+      },
+      {
+        "d": 4,
+        "tau": "0",
+        "Q": "blockrot",
+        "max_defect": "0"
+      },
+      {
+        "d": 4,
+        "tau": "0",
+        "Q": "perm",
+        "max_defect": "0"
+      },
+      {
+        "d": 4,
+        "tau": "0",
+        "Q": "house",
+        "max_defect": "0"
+      },
+      {
+        "d": 4,
+        "tau": "2/5",
+        "Q": "I",
+        "max_defect": "0"
+      },
+      {
+        "d": 4,
+        "tau": "2/5",
+        "Q": "-I",
+        "max_defect": "0"
+      },
+      {
+        "d": 4,
+        "tau": "2/5",
+        "Q": "blockrot",
+        "max_defect": "0"
+      },
+      {
+        "d": 4,
+        "tau": "2/5",
+        "Q": "perm",
+        "max_defect": "0"
+      },
+      {
+        "d": 4,
+        "tau": "2/5",
+        "Q": "house",
+        "max_defect": "0"
+      },
+      {
+        "d": 4,
+        "tau": "7/10",
+        "Q": "I",
+        "max_defect": "0"
+      },
+      {
+        "d": 4,
+        "tau": "7/10",
+        "Q": "-I",
+        "max_defect": "0"
+      },
+      {
+        "d": 4,
+        "tau": "7/10",
+        "Q": "blockrot",
+        "max_defect": "0"
+      },
+      {
+        "d": 4,
+        "tau": "7/10",
+        "Q": "perm",
+        "max_defect": "0"
+      },
+      {
+        "d": 4,
+        "tau": "7/10",
+        "Q": "house",
+        "max_defect": "0"
+      }
+    ],
+    "BQ_identity": [
+      {
+        "d": 1,
+        "tau": "1/2",
+        "max_dev": "0",
+        "fro2": "4/3",
+        "expected": "4/3"
+      },
+      {
+        "d": 2,
+        "tau": "-7/10",
+        "max_dev": "0",
+        "fro2": "200/51",
+        "expected": "200/51"
+      },
+      {
+        "d": 2,
+        "tau": "0",
+        "max_dev": "0",
+        "fro2": "2",
+        "expected": "2"
+      },
+      {
+        "d": 4,
+        "tau": "2/5",
+        "max_dev": "0",
+        "fro2": "100/21",
+        "expected": "100/21"
+      },
+      {
+        "d": 4,
+        "tau": "7/10",
+        "max_dev": "0",
+        "fro2": "400/51",
+        "expected": "400/51"
+      },
+      {
+        "d": 4,
+        "tau": "-3/10",
+        "max_dev": "0",
+        "fro2": "400/91",
+        "expected": "400/91"
+      }
+    ],
+    "budget": [
+      {
+        "d": 1,
+        "tau": -0.7,
+        "seed": 1,
+        "s2": 1.3313919028737464,
+        "kappa": 3.7863098971103053,
+        "lhs": 0.2761665435583166,
+        "Wg2": 1.9607843137254901,
+        "gap": 1.6846177701671734,
+        "identity_gap": 1.1102230246251565e-16,
+        "ratio": 0.14084493721474148,
+        "resid_first": 0.9697521410805378,
+        "resid_last": 0.0
+      },
+      {
+        "d": 1,
+        "tau": -0.7,
+        "seed": 2,
+        "s2": 0.5995690877995918,
+        "kappa": 1.821333796314892,
+        "lhs": 1.8751407877692259,
+        "Wg2": 1.9607843137254901,
+        "gap": 0.08564352595626423,
+        "identity_gap": 1.021405182655144e-14,
+        "ratio": 0.9563218017623052,
+        "resid_first": 0.5342576351915057,
+        "resid_last": 0.0013441085886557458
+      },
+      {
+        "d": 1,
+        "tau": -0.7,
+        "seed": 3,
+        "s2": 1.5141784759553676,
+        "kappa": 4.545685202786621,
+        "lhs": 0.22908646833737484,
+        "Wg2": 1.9607843137254901,
+        "gap": 1.7316978453881153,
+        "identity_gap": 5.551115123125783e-17,
+        "ratio": 0.11683409885206117,
+        "resid_first": 0.4008960875979379,
+        "resid_last": 0.0
+      },
+      {
+        "d": 1,
+        "tau": 0.0,
+        "seed": 1,
+        "s2": 0.9999999999999999,
+        "kappa": 2.718281828459045,
+        "lhs": 0.8509181282393209,
+        "Wg2": 1.0,
+        "gap": 0.1490818717606791,
+        "identity_gap": 7.771561172376096e-16,
+        "ratio": 0.8509181282393209,
+        "resid_first": 0.9737399338986651,
+        "resid_last": 1.7014167852380524e-13
+      },
+      {
+        "d": 1,
+        "tau": 0.0,
+        "seed": 2,
+        "s2": 1.0,
+        "kappa": 2.718281828459045,
+        "lhs": 0.4283690151564761,
+        "Wg2": 1.0,
+        "gap": 0.5716309848435239,
+        "identity_gap": 0.0,
+        "ratio": 0.4283690151564761,
+        "resid_first": 0.9969614055831633,
+        "resid_last": 0.0
+      },
+      {
+        "d": 1,
+        "tau": 0.0,
+        "seed": 3,
+        "s2": 1.0000000000000002,
+        "kappa": 2.718281828459046,
+        "lhs": 0.8509181282393212,
+        "Wg2": 1.0,
+        "gap": 0.14908187176067877,
+        "identity_gap": 3.885780586188048e-15,
+        "ratio": 0.8509181282393212,
+        "resid_first": 0.44346974625112573,
+        "resid_last": 9.348077867343818e-14
+      },
+      {
+        "d": 1,
+        "tau": 0.4,
+        "seed": 1,
+        "s2": 0.7485404279666791,
+        "kappa": 2.1139123564732305,
+        "lhs": 0.6815224196368452,
+        "Wg2": 1.1904761904761905,
+        "gap": 0.5089537708393452,
+        "identity_gap": 2.220446049250313e-16,
+        "ratio": 0.57247883249495,
+        "resid_first": 0.33339974514687365,
+        "resid_last": 0.0
+      },
+      {
+        "d": 1,
+        "tau": 0.4,
+        "seed": 2,
+        "s2": 1.3972776570321248,
+        "kappa": 4.044175334954923,
+        "lhs": 0.2573307836251216,
+        "Wg2": 1.1904761904761905,
+        "gap": 0.933145406851069,
+        "identity_gap": 9.43689570931383e-16,
+        "ratio": 0.2161578582451021,
+        "resid_first": 0.7471514492732279,
+        "resid_last": 0.049072996114560063
+      },
+      {
+        "d": 1,
+        "tau": 0.4,
+        "seed": 3,
+        "s2": 1.3123936474750881,
+        "kappa": 3.715055611385665,
+        "lhs": 0.3670860114027857,
+        "Wg2": 1.1904761904761905,
+        "gap": 0.8233901790734048,
+        "identity_gap": 5.551115123125783e-17,
+        "ratio": 0.30835224957833995,
+        "resid_first": 0.43327192170638845,
+        "resid_last": 9.612007989545646e-08
+      },
+      {
+        "d": 1,
+        "tau": 0.7,
+        "seed": 1,
+        "s2": 1.6960492269835088,
+        "kappa": 5.452363732222288,
+        "lhs": 0.18661206037765984,
+        "Wg2": 1.9607843137254901,
+        "gap": 1.7741722533478304,
+        "identity_gap": 8.326672684688674e-17,
+        "ratio": 0.09517215079260652,
+        "resid_first": 0.6685452037851416,
+        "resid_last": 0.06244693502817322
+      },
+      {
+        "d": 1,
+        "tau": 0.7,
+        "seed": 2,
+        "s2": 0.6125233157734622,
+        "kappa": 1.8450812524174887,
+        "lhs": 1.869998384373135,
+        "Wg2": 1.9607843137254901,
+        "gap": 0.09078592935235519,
+        "identity_gap": 4.884981308350689e-15,
+        "ratio": 0.9536991760302989,
+        "resid_first": 0.5525316172803256,
+        "resid_last": 2.9142808732007808e-05
+      },
+      {
+        "d": 1,
+        "tau": 0.7,
+        "seed": 3,
+        "s2": 1.3594729550540166,
+        "kappa": 3.8941403738471005,
+        "lhs": 0.5642286324485485,
+        "Wg2": 1.9607843137254901,
+        "gap": 1.3965556812769417,
+        "identity_gap": 5.551115123125783e-16,
+        "ratio": 0.28775660254875973,
+        "resid_first": 0.9638646088399044,
+        "resid_last": 1.880653283103939e-08
+      },
+      {
+        "d": 2,
+        "tau": -0.7,
+        "seed": 1,
+        "s2": 1.3588349539878897,
+        "kappa": 3.891656700514416,
+        "lhs": 1.6435774513854629,
+        "Wg2": 3.9215686274509802,
+        "gap": 2.2779911760655174,
+        "identity_gap": 1.3322676295501878e-15,
+        "ratio": 0.41911225010329306,
+        "resid_first": 1.4912822147942335,
+        "resid_last": 0.05123185062461756
+      },
+      {
+        "d": 2,
+        "tau": -0.7,
+        "seed": 2,
+        "s2": 0.3664112123784033,
+        "kappa": 1.4425483144302698,
+        "lhs": 1.3907825649063927,
+        "Wg2": 3.9215686274509802,
+        "gap": 2.5307860625445873,
+        "identity_gap": 3.3306690738754696e-15,
+        "ratio": 0.3546495540511302,
+        "resid_first": 0.5852423738282784,
+        "resid_last": 0.08312475790333071
+      },
+      {
+        "d": 2,
+        "tau": -0.7,
+        "seed": 3,
+        "s2": 1.4206922967780504,
+        "kappa": 4.139985547040253,
+        "lhs": 1.726634274101308,
+        "Wg2": 3.9215686274509802,
+        "gap": 2.194934353349672,
+        "identity_gap": 5.773159728050814e-15,
+        "ratio": 0.4402917398958336,
+        "resid_first": 1.4815325750273873,
+        "resid_last": 0.002762159727322067
+      },
+      {
+        "d": 2,
+        "tau": 0.0,
+        "seed": 1,
+        "s2": 1.0,
+        "kappa": 2.718281828459072,
+        "lhs": 0.9647452681441827,
+        "Wg2": 2.0,
+        "gap": 1.0352547318558174,
+        "identity_gap": 1.4432899320127035e-15,
+        "ratio": 0.48237263407209136,
+        "resid_first": 0.9588787934042485,
+        "resid_last": 1.1102230246251565e-16
+      },
+      {
+        "d": 2,
+        "tau": 0.0,
+        "seed": 2,
+        "s2": 1.0,
+        "kappa": 2.718281828459045,
+        "lhs": 0.9541072785027946,
+        "Wg2": 2.0,
+        "gap": 1.0458927214972054,
+        "identity_gap": 2.220446049250313e-15,
+        "ratio": 0.4770536392513973,
+        "resid_first": 0.20280145005475927,
+        "resid_last": 1.1102230246251565e-15
+      },
+      {
+        "d": 2,
+        "tau": 0.0,
+        "seed": 3,
+        "s2": 1.0,
+        "kappa": 2.718281828459045,
+        "lhs": 0.7496905550183213,
+        "Wg2": 2.0,
+        "gap": 1.2503094449816787,
+        "identity_gap": 2.886579864025407e-15,
+        "ratio": 0.37484527750916063,
+        "resid_first": 0.735274249469726,
+        "resid_last": 1.220842320900651e-07
+      },
+      {
+        "d": 2,
+        "tau": 0.4,
+        "seed": 1,
+        "s2": 0.8462473129804403,
+        "kappa": 2.330883343191628,
+        "lhs": 1.155506410199617,
+        "Wg2": 2.380952380952381,
+        "gap": 1.2254459707527638,
+        "identity_gap": 4.218847493575595e-15,
+        "ratio": 0.48531269228383916,
+        "resid_first": 0.5726339303523538,
+        "resid_last": 0.06033526797417309
+      },
+      {
+        "d": 2,
+        "tau": 0.4,
+        "seed": 2,
+        "s2": 1.336582725325097,
+        "kappa": 3.806015058282861,
+        "lhs": 1.4870399216510743,
+        "Wg2": 2.380952380952381,
+        "gap": 0.8939124593013066,
+        "identity_gap": 6.661338147750939e-16,
+        "ratio": 0.6245567670934512,
+        "resid_first": 1.1728778058913252,
+        "resid_last": 0.030971339791221603
+      },
+      {
+        "d": 2,
+        "tau": 0.4,
+        "seed": 3,
+        "s2": 0.8572362290231069,
+        "kappa": 2.3566384758765957,
+        "lhs": 1.341262285831014,
+        "Wg2": 2.380952380952381,
+        "gap": 1.039690095121367,
+        "identity_gap": 7.993605777301127e-15,
+        "ratio": 0.5633301600490258,
+        "resid_first": 0.925719900196103,
+        "resid_last": 0.008667372366234457
+      },
+      {
+        "d": 2,
+        "tau": 0.7,
+        "seed": 1,
+        "s2": 1.4016426183396626,
+        "kappa": 4.061866586538139,
+        "lhs": 1.0826487943707566,
+        "Wg2": 3.9215686274509802,
+        "gap": 2.8389198330802237,
+        "identity_gap": 4.440892098500626e-16,
+        "ratio": 0.2760754425645429,
+        "resid_first": 0.9736292794216493,
+        "resid_last": 0.016513203580947634
+      },
+      {
+        "d": 2,
+        "tau": 0.7,
+        "seed": 2,
+        "s2": 1.6522351135128568,
+        "kappa": 5.218631034187369,
+        "lhs": 2.0296181958095074,
+        "Wg2": 3.9215686274509802,
+        "gap": 1.8919504316414728,
+        "identity_gap": 1.1546319456101628e-14,
+        "ratio": 0.5175526399314244,
+        "resid_first": 1.6668163427451248,
+        "resid_last": 0.16945822631921895
+      },
+      {
+        "d": 2,
+        "tau": 0.7,
+        "seed": 3,
+        "s2": 0.6745606898646822,
+        "kappa": 1.9631703458723706,
+        "lhs": 1.4560002843666264,
+        "Wg2": 3.9215686274509802,
+        "gap": 2.465568343084354,
+        "identity_gap": 7.771561172376096e-15,
+        "ratio": 0.37128007251348977,
+        "resid_first": 0.32934666719935224,
+        "resid_last": 0.03500732809783233
+      },
+      {
+        "d": 4,
+        "tau": -0.7,
+        "seed": 1,
+        "s2": 0.7507407750341811,
+        "kappa": 2.118568818365193,
+        "lhs": 3.0833074303985666,
+        "Wg2": 7.8431372549019605,
+        "gap": 4.759829824503393,
+        "identity_gap": 1.3322676295501878e-15,
+        "ratio": 0.39312169737581726,
+        "resid_first": 0.48970023393384515,
+        "resid_last": 0.10402616814265438
+      },
+      {
+        "d": 4,
+        "tau": -0.7,
+        "seed": 2,
+        "s2": 0.6408984103472704,
+        "kappa": 1.8981854629434558,
+        "lhs": 4.0633950929091345,
+        "Wg2": 7.8431372549019605,
+        "gap": 3.779742161992826,
+        "identity_gap": 8.881784197001252e-15,
+        "ratio": 0.5180828743459147,
+        "resid_first": 0.9918229557131725,
+        "resid_last": 0.15713934956001346
+      },
+      {
+        "d": 4,
+        "tau": -0.7,
+        "seed": 3,
+        "s2": 1.1978512723483212,
+        "kappa": 3.3129905547518623,
+        "lhs": 3.5305853679802275,
+        "Wg2": 7.8431372549019605,
+        "gap": 4.312551886921733,
+        "identity_gap": 1.6431300764452317e-14,
+        "ratio": 0.450149634417479,
+        "resid_first": 1.2385435982037445,
+        "resid_last": 0.159913264258987
+      },
+      {
+        "d": 4,
+        "tau": 0.0,
+        "seed": 1,
+        "s2": 1.0000000000000002,
+        "kappa": 2.718281828459046,
+        "lhs": 2.3679940821030234,
+        "Wg2": 4.0,
+        "gap": 1.6320059178969766,
+        "identity_gap": 1.3766765505351941e-14,
+        "ratio": 0.5919985205257559,
+        "resid_first": 0.7847156501094935,
+        "resid_last": 0.04806979180465206
+      },
+      {
+        "d": 4,
+        "tau": 0.0,
+        "seed": 2,
+        "s2": 1.0000000000000002,
+        "kappa": 2.718281828459046,
+        "lhs": 2.474024025768918,
+        "Wg2": 4.0,
+        "gap": 1.5259759742310819,
+        "identity_gap": 1.3322676295501878e-15,
+        "ratio": 0.6185060064422295,
+        "resid_first": 0.3469110183384365,
+        "resid_last": 0.03730429722016059
+      },
+      {
+        "d": 4,
+        "tau": 0.0,
+        "seed": 3,
+        "s2": 0.9999999999999998,
+        "kappa": 2.7182818284590446,
+        "lhs": 2.2668504979124693,
+        "Wg2": 4.0,
+        "gap": 1.7331495020875307,
+        "identity_gap": 3.1086244689504383e-15,
+        "ratio": 0.5667126244781173,
+        "resid_first": 0.9450060576998267,
+        "resid_last": 0.020081003663338277
+      },
+      {
+        "d": 4,
+        "tau": 0.4,
+        "seed": 1,
+        "s2": 1.089227692779952,
+        "kappa": 2.9719779060095783,
+        "lhs": 3.4078638743874587,
+        "Wg2": 4.761904761904762,
+        "gap": 1.3540408875173031,
+        "identity_gap": 1.2878587085651816e-14,
+        "ratio": 0.7156514136213663,
+        "resid_first": 0.8399213377929274,
+        "resid_last": 0.12418168248865578
+      },
+      {
+        "d": 4,
+        "tau": 0.4,
+        "seed": 2,
+        "s2": 0.9313494678656924,
+        "kappa": 2.537931725097885,
+        "lhs": 3.6689051408299767,
+        "Wg2": 4.761904761904762,
+        "gap": 1.0929996210747852,
+        "identity_gap": 1.4654943925052066e-14,
+        "ratio": 0.7704700795742951,
+        "resid_first": 0.7801781669204765,
+        "resid_last": 0.03299234054590898
+      },
+      {
+        "d": 4,
+        "tau": 0.4,
+        "seed": 3,
+        "s2": 0.9758984344303205,
+        "kappa": 2.6535501811964424,
+        "lhs": 2.626501845921272,
+        "Wg2": 4.761904761904762,
+        "gap": 2.13540291598349,
+        "identity_gap": 5.329070518200751e-15,
+        "ratio": 0.5515653876434671,
+        "resid_first": 0.869410179061131,
+        "resid_last": 0.04896104018152687
+      },
+      {
+        "d": 4,
+        "tau": 0.7,
+        "seed": 1,
+        "s2": 0.7168703750204842,
+        "kappa": 2.048013655788448,
+        "lhs": 6.155306112710821,
+        "Wg2": 7.8431372549019605,
+        "gap": 1.6878311421911398,
+        "identity_gap": 1.2434497875801753e-14,
+        "ratio": 0.7848015293706296,
+        "resid_first": 1.0410446777677536,
+        "resid_last": 0.03010142616770334
+      },
+      {
+        "d": 4,
+        "tau": 0.7,
+        "seed": 2,
+        "s2": 1.304826964585585,
+        "kappa": 3.6870510480983523,
+        "lhs": 5.391807174974497,
+        "Wg2": 7.8431372549019605,
+        "gap": 2.4513300799274633,
+        "identity_gap": 9.769962616701378e-15,
+        "ratio": 0.6874554148092484,
+        "resid_first": 1.3768217454991059,
+        "resid_last": 0.1797483264638707
+      },
+      {
+        "d": 4,
+        "tau": 0.7,
+        "seed": 3,
+        "s2": 1.6150463679696836,
+        "kappa": 5.02812106182867,
+        "lhs": 3.4497665325299867,
+        "Wg2": 7.8431372549019605,
+        "gap": 4.393370722371974,
+        "identity_gap": 7.993605777301127e-15,
+        "ratio": 0.4398452328975733,
+        "resid_first": 1.534283855320162,
+        "resid_last": 0.1489615696564083
+      }
+    ],
+    "family_positive_gap_example": {
+      "d": 1,
+      "tau": 0.5,
+      "Q": -1,
+      "p1": "[2,1]/sqrt(7)",
+      "s2": 0.9999999999999999,
+      "kappa": 2.7182818284590446,
+      "lhs": 0.9470812800294316,
+      "Wg2": 1.3333333333333333,
+      "gap": 0.38625205330390167,
+      "resid_last": 0.0,
+      "identity_gap": 1.3322676295501878e-15
+    },
+    "Gtau": [
+      {
+        "d": 1,
+        "tau": -0.7,
+        "eig_min": 0.30000000000000004,
+        "eig_max": 1.7,
+        "det": 0.51,
+        "cond": 5.666666666666666,
+        "vol_proxy": 1.4002800840280099,
+        "expected_cond": 5.666666666666666
+      },
+      {
+        "d": 1,
+        "tau": 0.0,
+        "eig_min": 1.0,
+        "eig_max": 1.0,
+        "det": 1.0,
+        "cond": 1.0,
+        "vol_proxy": 1.0,
+        "expected_cond": 1.0
+      },
+      {
+        "d": 1,
+        "tau": 0.4,
+        "eig_min": 0.6,
+        "eig_max": 1.4,
+        "det": 0.84,
+        "cond": 2.3333333333333335,
+        "vol_proxy": 1.0910894511799618,
+        "expected_cond": 2.3333333333333335
+      },
+      {
+        "d": 1,
+        "tau": 0.7,
+        "eig_min": 0.30000000000000004,
+        "eig_max": 1.7,
+        "det": 0.51,
+        "cond": 5.666666666666666,
+        "vol_proxy": 1.4002800840280099,
+        "expected_cond": 5.666666666666666
+      },
+      {
+        "d": 2,
+        "tau": -0.7,
+        "eig_min": 0.30000000000000004,
+        "eig_max": 1.7,
+        "det": 0.2601,
+        "cond": 5.666666666666666,
+        "vol_proxy": 1.9607843137254901,
+        "expected_cond": 5.666666666666666
+      },
+      {
+        "d": 2,
+        "tau": 0.0,
+        "eig_min": 1.0,
+        "eig_max": 1.0,
+        "det": 1.0,
+        "cond": 1.0,
+        "vol_proxy": 1.0,
+        "expected_cond": 1.0
+      },
+      {
+        "d": 2,
+        "tau": 0.4,
+        "eig_min": 0.6,
+        "eig_max": 1.4,
+        "det": 0.7055999999999999,
+        "cond": 2.3333333333333335,
+        "vol_proxy": 1.1904761904761905,
+        "expected_cond": 2.3333333333333335
+      },
+      {
+        "d": 2,
+        "tau": 0.7,
+        "eig_min": 0.30000000000000004,
+        "eig_max": 1.7,
+        "det": 0.2601,
+        "cond": 5.666666666666666,
+        "vol_proxy": 1.9607843137254901,
+        "expected_cond": 5.666666666666666
+      },
+      {
+        "d": 4,
+        "tau": -0.7,
+        "eig_min": 0.30000000000000004,
+        "eig_max": 1.7,
+        "det": 0.06765200999999998,
+        "cond": 5.666666666666666,
+        "vol_proxy": 3.8446751249519417,
+        "expected_cond": 5.666666666666666
+      },
+      {
+        "d": 4,
+        "tau": 0.0,
+        "eig_min": 1.0,
+        "eig_max": 1.0,
+        "det": 1.0,
+        "cond": 1.0,
+        "vol_proxy": 1.0,
+        "expected_cond": 1.0
+      },
+      {
+        "d": 4,
+        "tau": 0.4,
+        "eig_min": 0.6,
+        "eig_max": 1.4,
+        "det": 0.49787135999999993,
+        "cond": 2.3333333333333335,
+        "vol_proxy": 1.417233560090703,
+        "expected_cond": 2.3333333333333335
+      },
+      {
+        "d": 4,
+        "tau": 0.7,
+        "eig_min": 0.30000000000000004,
+        "eig_max": 1.7,
+        "det": 0.06765200999999998,
+        "cond": 5.666666666666666,
+        "vol_proxy": 3.8446751249519417,
+        "expected_cond": 5.666666666666666
+      }
+    ],
+    "invariant_forms": {
+      "single": {
+        "d1_Q=-I": 1,
+        "d1_Q=I": 2,
+        "d2_Q=I": 6
+      },
+      "family_common_dim": 1
+    },
+    "table1_reconstruction": [
+      {
+        "tau": 0.2,
+        "iso_defect": 4.2006663592133067e-16,
+        "energy_error": 6.339373470609644e-14
+      },
+      {
+        "tau": 0.4,
+        "iso_defect": 5.780979996931107e-16,
+        "energy_error": 4.451994328746878e-14
+      },
+      {
+        "tau": 0.7,
+        "iso_defect": 5.558801549321635e-16,
+        "energy_error": 4.4075854077618715e-14
+      }
+    ]
+  }
+}

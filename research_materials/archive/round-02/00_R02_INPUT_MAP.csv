@@ -1,0 +1,7 @@
+﻿r02_dir,r01_source,new_content,deliverable
+A_corrections,"R01-RESULTS/A_normalization/ (statement.md, proof.md, checks.py, results.json)",A1–A4 修正版陈述与独立证明；Eq.(7) 澄清；tau=0 解集与奇偶解耦；PE-1..PE-6 定义与分离；2x2 反例,D1
+B_corollary2_bridge,R01-RESULTS/C_shared_geometry/ (cor:fixedtau 部分),依赖图（到 label）；逐参数 Q 依赖表；L vs Lbar 的 2x2 闭式反例；无固定深度命题,D2
+C_budget_scale,R01-RESULTS/C_shared_geometry/ (预算) + B_operator_gap/ (抽象引理),两套轨迹的预算与常数；轨迹不可混用；缺口判据（周期轨道）；每个 beta>0 的慢速率族,D3
+D_PE_clarification,R01-RESULTS/B_operator_gap/ (P7 log t 例子),PE-3 => 任意 m 的几何压缩 q=(1-mu/(4L^2))^{1/2}；必要性反例；每窗满秩反例；二维乘积公式,D5
+E_paper_integration,R01-RESULTS 全部 + R01-B T3/T5,60 条 Claim-Evidence 台账；英文论文候选（20 页）；符号统一表；Fig.1；不可写入清单,D6
+04_INDEPENDENT_REVIEW,D1/D2/D3 交付（本轮）,第二审稿人复核：S1-S10、X-01..X-06、RC-01..RC-19、76 行矩阵,D4

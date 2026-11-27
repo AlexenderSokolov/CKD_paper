@@ -1,0 +1,111 @@
+{
+  "checks": [
+    {
+      "id": "X1",
+      "pass": true,
+      "detail": "A(P1,c=1/kappa) and B(2.1) agree exactly for t<=14 (max|dW|=0)"
+    },
+    {
+      "id": "X2",
+      "pass": true,
+      "detail": "P3 difference [K^-1,diag kappa]y reproduces v_src-v_raw exactly (max err 0); max|v_src-v_raw|=12410496/15666025"
+    },
+    {
+      "id": "X3",
+      "pass": true,
+      "detail": "on the source-normalised prefix the fixed-point prediction differs from W_*p_t by up to 1.140000 (fixed point != operator recovery)"
+    },
+    {
+      "id": "X4",
+      "pass": true,
+      "detail": "C(B1) B_Q G^-1 B_Q^T = I/(1-tau^2) on d in {1,2}, tau in {0,0.4,-0.7} (max|err|=2.22e-16)"
+    },
+    {
+      "id": "X5",
+      "pass": true,
+      "detail": "C(B3): ||B_Q R^-1||_F^2=1.190476190476=d/(1-tau^2)=1.190476190476; running budget after T=400: 0.729404568 <= 1.190476190"
+    },
+    {
+      "id": "X6",
+      "pass": true,
+      "detail": "37/25 - lambda^2 = 1.2426860228224292 matches historical final_cumulative_budget 1.2426860228224292 (delta=0.0e+00); B status=all checks pass"
+    },
+    {
+      "id": "X7",
+      "pass": true,
+      "detail": "B's AR(2) outside C's family: min_tau ||C^T G_tau C-G_tau||=1.110>1, value at tau=1/2 = 3.050"
+    },
+    {
+      "id": "X8",
+      "pass": true,
+      "detail": "status-word census {'proved': 94, 'conditional': 18, 'unverified': 19, 'refuted': 19, 'blocked': 6, 'candidate': 7}; 7 non-spec 'candidate' usages recorded"
+    }
+  ],
+  "status_census": {
+    "proved": 94,
+    "conditional": 18,
+    "unverified": 19,
+    "refuted": 19,
+    "blocked": 6,
+    "candidate": 7
+  },
+  "anomalies": [
+    "A_normalization/limitations.md:153: 'candidate' used as a status token (outside the five spec labels)",
+    "B_operator_gap/statement.md:5: 'candidate' used as a status token (outside the five spec labels)",
+    "B_operator_gap/statement.md:24: 'candidate' used as a status token (outside the five spec labels)",
+    "B_operator_gap/limitations.md:93: 'candidate' used as a status token (outside the five spec labels)",
+    "B_operator_gap/limitations.md:101: 'candidate' used as a status token (outside the five spec labels)",
+    "B_operator_gap/limitations.md:150: 'candidate' used as a status token (outside the five spec labels)",
+    "B_operator_gap/limitations.md:157: 'candidate' used as a status token (outside the five spec labels)"
+  ],
+  "status_census_per_file": {
+    "A_normalization/statement.md": {
+      "proved": 25,
+      "conditional": 1,
+      "unverified": 1,
+      "refuted": 2,
+      "blocked": 1
+    },
+    "A_normalization/limitations.md": {
+      "candidate": 1,
+      "proved": 2,
+      "refuted": 2
+    },
+    "A_normalization/proof.md": {
+      "refuted": 2
+    },
+    "B_operator_gap/statement.md": {
+      "candidate": 2,
+      "proved": 14,
+      "refuted": 4,
+      "unverified": 2
+    },
+    "B_operator_gap/limitations.md": {
+      "unverified": 3,
+      "refuted": 1,
+      "candidate": 4,
+      "blocked": 2
+    },
+    "B_operator_gap/proof.md": {
+      "refuted": 2
+    },
+    "C_shared_geometry/statement.md": {
+      "proved": 44,
+      "conditional": 8,
+      "unverified": 7,
+      "refuted": 5,
+      "blocked": 1
+    },
+    "C_shared_geometry/limitations.md": {
+      "proved": 9,
+      "unverified": 6,
+      "conditional": 7,
+      "refuted": 1,
+      "blocked": 2
+    },
+    "C_shared_geometry/proof.md": {
+      "conditional": 2
+    }
+  },
+  "ok": true
+}

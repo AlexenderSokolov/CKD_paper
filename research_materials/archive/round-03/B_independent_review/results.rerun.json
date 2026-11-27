@@ -1,0 +1,335 @@
+{
+  "script": "results/B_independent_review/checks.py",
+  "python": "3.12.13",
+  "platform": "Linux-6.6.95.bck.4-rc5-amd64-x86_64-with-glibc2.35",
+  "numpy": "2.5.3",
+  "sympy": "1.14.0",
+  "mpmath": "1.3.0",
+  "generated_utc": "2026-11-25T06:24:46Z",
+  "n_checks": 33,
+  "n_pass": 33,
+  "n_fail": 0,
+  "exit_code": 0,
+  "evidence_classes": {
+    "exact": "exact rational/symbolic arithmetic",
+    "numeric": "finite floating-point evidence only, never a proof",
+    "theorem+numeric": "proved in independent_proofs.md; numeric check is an illustration"
+  },
+  "upstream_runs": {
+    "note": "run manually by the reviewer; not invoked from this script (it would overwrite sources/)",
+    "R01-B verify_exact.py": {
+      "cmd": "python -I src_r01/results/B_operator_gap/verify_exact.py --out /tmp/b_exact.json",
+      "exit_code": 0,
+      "checks": "18/18 PASS"
+    },
+    "R01-B verify_numeric.py": {
+      "cmd": "python -I src_r01/results/B_operator_gap/verify_numeric.py --out /tmp/b_num.json",
+      "exit_code": 0,
+      "checks": "11/11 PASS"
+    },
+    "R02-D check_windows.py": {
+      "cmd": "python -I src_r02/results/D_PE_clarification/check_windows.py",
+      "exit_code": 0,
+      "checks": "29/29 PASS"
+    }
+  },
+  "checks": [
+    {
+      "id": "B1-01",
+      "part": "B1",
+      "claim": "x_t = 47/40-(7/8)5^{-t} solves x_{t+1}=(6/5)x_t-(1/5)x_{t-1}, x_0=3/10,x_1=1",
+      "passed": true,
+      "detail": "checked t<= 220; x_0=3/10, x_1=1",
+      "evidence": "exact",
+      "note": ""
+    },
+    {
+      "id": "B1-02",
+      "part": "B1",
+      "claim": "x_t strictly increasing in (3/10,47/40); kappa_t strictly increasing in [109/100,2209/800)",
+      "passed": true,
+      "detail": "kappa_1=109/100, kappa_N=2.761250 < 2209/800=2.761250",
+      "evidence": "exact",
+      "note": ""
+    },
+    {
+      "id": "B1-03",
+      "part": "B1",
+      "claim": "det[p1 p2]=329/500 != 0  => rank P_T = 2 for every T>=2",
+      "passed": true,
+      "detail": "p1=(Fraction(1, 1), Fraction(3, 10)), p2=(Fraction(57, 50), Fraction(1, 1)), det=329/500",
+      "evidence": "exact",
+      "note": ""
+    },
+    {
+      "id": "B1-04",
+      "part": "B1",
+      "claim": "y_t = W* p_t (identity) and r_t = E_{t-1} p_t for t<=220",
+      "passed": true,
+      "detail": "r_1=57/50, r_2=-4606/13625",
+      "evidence": "exact",
+      "note": ""
+    },
+    {
+      "id": "B1-05",
+      "part": "B1",
+      "claim": "E_t = E_0 P_1...P_t with P_t = I - p_t p_t^T/||p_t||^2 (exact)",
+      "passed": true,
+      "detail": "t<=60 (bit growth; identity already follows from the derivation)",
+      "evidence": "exact",
+      "note": ""
+    },
+    {
+      "id": "B1-06",
+      "part": "B1",
+      "claim": "||E_{t-1}||^2-||E_t||^2 = r_t^2/kappa_t and sum_{t<=N} = 37/25 - ||E_N||^2",
+      "passed": true,
+      "detail": "budget partial sum = 1.2426860228224292",
+      "evidence": "exact",
+      "note": ""
+    },
+    {
+      "id": "B1-07",
+      "part": "B1",
+      "claim": "r_1=57/50 and |r_t| <= 12*5^{-t} for 2<=t<=220 (exact inequality)",
+      "passed": true,
+      "detail": "max_t |r_t|*5^t = 8.451376 <= 12",
+      "evidence": "exact",
+      "note": ""
+    },
+    {
+      "id": "B1-08",
+      "part": "B1",
+      "claim": "B_1^{(w)}=364/545, A_1^{(w)}=-196/545, ||E_1||^2=85456/297025=(28 sqrt109/545)^2",
+      "passed": true,
+      "detail": "B_1^(w)=364/545, A_1^(w)=-196/545, ||E_1||=0.5363827197238448",
+      "evidence": "exact",
+      "note": ""
+    },
+    {
+      "id": "B1-09",
+      "part": "B1",
+      "claim": "B_t^{(w)} non-decreasing and B_t^{(w)} >= B_1^{(w)}=364/545 for t<=220 (exact)",
+      "passed": true,
+      "detail": "min B^(w)=0.6678899082568808 = B_1, max=0.6889324744524253",
+      "evidence": "exact",
+      "note": ""
+    },
+    {
+      "id": "B1-10",
+      "part": "B1",
+      "claim": "lambda = 0.4871488244649378... lies in (364/(545 sqrt2), 28 sqrt109/545); lambda/cand = 1.0315060",
+      "passed": true,
+      "detail": "lambda=0.48714882446493786794736543025063993302656456334881; cand=0.47226948321450146584; upper=0.53638271972384477988",
+      "evidence": "exact",
+      "note": ""
+    },
+    {
+      "id": "B1-11",
+      "part": "B1",
+      "claim": "E_t -> lambda w^T = (0.3444662372,-0.3444662372); W_inf=(0.8555337628,0.1444662372)",
+      "passed": true,
+      "detail": "E_260=0.34446623722621267039,-0.34446623722621267039; W_inf=0.8555337627737873,0.1444662372262127",
+      "evidence": "exact",
+      "note": ""
+    },
+    {
+      "id": "B1-12",
+      "part": "B1",
+      "claim": "sum r_t^2/kappa_t = 37/25 - lambda^2 = 1.2426860228224292...",
+      "passed": true,
+      "detail": "gap=1.24268602282242915257658",
+      "evidence": "exact",
+      "note": ""
+    },
+    {
+      "id": "B1-13",
+      "part": "B1",
+      "claim": "(3.6): ||E_t||_2 - lambda <= 2.03*25^{-t} for 2<=t<=60 (NUMERICAL ONLY; no proof in proof.md)",
+      "passed": true,
+      "detail": "max over t<=60 = 0.446352 at t=2; asymptotic ratio ~0.36",
+      "evidence": "numeric",
+      "note": "statement.md:161 asserts this; no proof found in proof.md -- see limitations.md L-B1-1"
+    },
+    {
+      "id": "B1-14",
+      "part": "B1",
+      "claim": "E_t is 1x2; 'lambda w w^T' (D6-57) is 2x2; the correct limit object is the row lambda w^T (1x2)",
+      "passed": true,
+      "detail": "lambda w w^T has shape (2, 2); lambda w^T has shape (1,2); E_t shape (1,2)",
+      "evidence": "exact",
+      "note": ""
+    },
+    {
+      "id": "B1-15",
+      "part": "B1",
+      "claim": "sqrt2 conflict: 364/545, 364/(545 sqrt2) under one symbol B_1; proof.md:229 'B_1/sqrt2=364/(545 sqrt2)' is a second, incompatible normalisation",
+      "passed": true,
+      "detail": "364/545=0.667889908; 364/(545 sqrt2)=0.472269483; ratio=1.414213562=sqrt2; under proof's B_1, 'B_1/sqrt2' would be 0.333944954 != 0.472269483",
+      "evidence": "exact",
+      "note": "resolution in independent_proofs.md Sec. B1.7"
+    },
+    {
+      "id": "B1-16",
+      "part": "B1",
+      "claim": "family x_t=c-b rho^t: lambda>0 at 40 random interior points; corner (b->c,rho->0) gives lambda->0; E_1=0 impossible (W*_2=-rho<0, p_1>0)",
+      "passed": true,
+      "detail": "min interior lambda=0.2836; corner lambdas=['0.177', '0.0145', '0.00142', '0.000141']",
+      "evidence": "exact",
+      "note": ""
+    },
+    {
+      "id": "B1-17",
+      "part": "B1",
+      "claim": "family: B_t >= B_1 numerically over 30 random parameter points and 300 steps (NOT proved in proof.md for the general family)",
+      "passed": true,
+      "detail": "min_t B_t/B_1 = 1.000000000000",
+      "evidence": "numeric",
+      "note": "proof.md Sec.7(4)-(5) proves lambda>0 but not B_t>=B_1 for general (c,b,rho)"
+    },
+    {
+      "id": "B1-18",
+      "part": "B1",
+      "claim": "9/7 object and 0.4871 object have different characteristic polynomials, hence are not similar",
+      "passed": true,
+      "detail": "charpoly(i)=lambda**2 + lambda + 1; charpoly(ii)=(lambda - 1)*(5*lambda - 1)/5",
+      "evidence": "exact",
+      "note": ""
+    },
+    {
+      "id": "B2-01",
+      "part": "B2",
+      "claim": "I - Phi^T Phi = sum_s a_s a_s^T, a_s = P_1...P_{s-1} u_s (exact, sympy)",
+      "passed": true,
+      "detail": "4 exact rational configurations, d<=3, L<=4",
+      "evidence": "exact",
+      "note": ""
+    },
+    {
+      "id": "B2-02",
+      "part": "B2",
+      "claim": "lambda_min(H) >= mu/(4L^2) on 3000 random windows d<=4, L<=8 (numeric spot test of the proved lemma)",
+      "passed": true,
+      "detail": "violations=0; min ratio 4L^2 lambda_min(H)/mu = 16.339739",
+      "evidence": "theorem+numeric",
+      "note": ""
+    },
+    {
+      "id": "B2-03",
+      "part": "B2",
+      "claim": "||Phi||_2 <= q = (1-mu/(4L^2))^{1/2} (spectral norm), random windows",
+      "passed": true,
+      "detail": "max(||Phi||-q) = 0.000e+00",
+      "evidence": "theorem+numeric",
+      "note": ""
+    },
+    {
+      "id": "B2-04a",
+      "part": "B2",
+      "claim": "correct index/order: E_{t+L-1} = E_{t-1} Phi(t,L)^T with Phi=P_{t+L-1}...P_t; ||Phi||=||Phi^T||",
+      "passed": true,
+      "detail": "residual <=1e-9 for t=1..24; transpose norm equality over 200 windows",
+      "evidence": "exact",
+      "note": ""
+    },
+    {
+      "id": "B2-04b",
+      "part": "B2",
+      "claim": "displayed identity (0.1) 'E_{t+L-1}=E_{t-1}Phi(t,L)' is FALSE as a matrix identity (missing transpose)",
+      "passed": true,
+      "detail": "E_{t-1}Phi differs from E_{t+L-1} by O(1) (non-commuting projections); norm bound unaffected",
+      "evidence": "exact",
+      "note": "see independent_proofs.md Sec. B2.3 -- CORRECTED"
+    },
+    {
+      "id": "B2-05",
+      "part": "B2",
+      "claim": "block iteration: ||E_t||_2 <= q^{floor(t/L)} ||E_0||_2 on a D3-consistent rotation sequence",
+      "passed": true,
+      "detail": "L=3, mu=0.022252, q=0.999690903",
+      "evidence": "theorem+numeric",
+      "note": ""
+    },
+    {
+      "id": "B2-06",
+      "part": "B2",
+      "claim": "spectral and Frobenius norms differ for d_out>1; the PE window bound is a SPECTRAL statement",
+      "passed": true,
+      "detail": "||B||_2=1.0000 vs ||B||_F=1.1180",
+      "evidence": "exact",
+      "note": ""
+    },
+    {
+      "id": "B2-07",
+      "part": "B2",
+      "claim": "the contraction uses u_t = p_t/||p_t||; I - p p^T is not a projection and ||I-pp^T||>1",
+      "passed": true,
+      "detail": "||I-p p^T||_2=24.000; ||P||_2=1.000000",
+      "evidence": "exact",
+      "note": ""
+    },
+    {
+      "id": "B2-08",
+      "part": "B2",
+      "claim": "2D: ||E_t||=||E_1|| prod|cos Delta_s|; and ||E_{t+L-1}|| <= e^{-2h0^2/(L-1)}||E_t|| on D3 spike sequences",
+      "passed": true,
+      "detail": "L=3: mu=1.066e-03, h0=0.0189, bound=0.999644529, max_t=0.999200107, max_(t-1)=0.998400853 | L=4: mu=1.200e-03, h0=0.0173, bound=0.999800047, max_t=0.999200107, max_(t-1)=0.998400853 | L=5: mu=1.280e-03, h0=0.0160, bound=0.999872033, max_t=0.999200107, max_(t-1)=0.998400853",
+      "evidence": "theorem+numeric",
+      "note": ""
+    },
+    {
+      "id": "B2-09",
+      "part": "B2",
+      "claim": "long-dwell block orbit: ||E_t||->0 (polynomial) while every fixed-L window violates PE-3",
+      "passed": true,
+      "detail": "||E_T|| = 0.000e+00 at T=4000; min window lambda_min ~ 0",
+      "evidence": "numeric",
+      "note": ""
+    },
+    {
+      "id": "B2-10",
+      "part": "B2",
+      "claim": "log-t orbit: every 3-window has full rank but inf_t lambda_min = 0 and ||E_t|| stays > 0",
+      "passed": true,
+      "detail": "min lambda_min(late)=5.542e-09; ||E_T||/||E_1||=0.1767",
+      "evidence": "numeric",
+      "note": ""
+    },
+    {
+      "id": "B2-11",
+      "part": "B2",
+      "claim": "PE-5 => PE-3: if ||Phi|| <= 1-gamma then lambda_min(G) >= gamma^2/(2^L-1)^2 (new proof; numeric check)",
+      "passed": true,
+      "detail": "tested=4756; violations=0; min ratio 9.012080 (bound is very loose)",
+      "evidence": "theorem+numeric",
+      "note": ""
+    },
+    {
+      "id": "B2-12",
+      "part": "B2",
+      "claim": "D6' => PE-3: mod-pi diameter >= 2h implies lambda_min(G) >= 2 sin^2 h",
+      "passed": true,
+      "detail": "min ratio lambda_min/(2 sin^2 h) = 1.000000",
+      "evidence": "theorem+numeric",
+      "note": ""
+    },
+    {
+      "id": "B2-13",
+      "part": "B2",
+      "claim": "condition-number form: mu >= L/(d kappa), hence q <= (1-1/(4 d kappa L))^{1/2}",
+      "passed": true,
+      "detail": "min mu*d*kappa/L = 1.006788",
+      "evidence": "theorem+numeric",
+      "note": ""
+    },
+    {
+      "id": "B2-14",
+      "part": "B2",
+      "claim": "F1: T >= 8L^3/mu log(1/eps) guarantees ||E_T|| <= eps ||E_0||",
+      "passed": true,
+      "detail": "L=3, mu=0.2: q=0.997218, T=14920.8, q^floor(T/L)=9.638e-07",
+      "evidence": "theorem+numeric",
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,418 @@
+{
+  "task": "T1-C",
+  "generated_by": "results/T1C/checks.py",
+  "python": "3.12.13",
+  "platform": "Linux-6.6.95.bck.4-rc5-amd64-x86_64-with-glibc2.35",
+  "n_exact": 60,
+  "checks": [
+    {
+      "id": "S1-01",
+      "desc": "闭形式 x_t = 47/40-(7/8)5^{-t} 与递推逐项相等（t=0..N）",
+      "status": "PASS",
+      "detail": "202 项全等；x_0=3/10, x_1=1"
+    },
+    {
+      "id": "S1-02",
+      "desc": "初值 x_0 = 3/10, x_1 = 1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S1-03",
+      "desc": "x_t 严格递增且 3/10 <= x_t < 47/40",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S1-04",
+      "desc": "差分 x_t - x_{t-1} = (7/10) 5^{-(t-1)}",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S1-05",
+      "desc": "y_t = W_* p_t = x_{t+1} 精确成立（H1，无噪声）",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S1-06",
+      "desc": "det[p_1 p_2] = 329/500 != 0（每个 T>=2 满行秩）",
+      "status": "PASS",
+      "detail": "det=329/500"
+    },
+    {
+      "id": "S1-07",
+      "desc": "kappa_t 严格递增，109/100 = kappa_1 <= kappa_t < 2209/800",
+      "status": "PASS",
+      "detail": "kappa_1 = 109/100"
+    },
+    {
+      "id": "S2-01",
+      "desc": "a_0 = sqrt2 A_0 = 1, b_0 = sqrt2 B_0 = 7/5",
+      "status": "PASS",
+      "detail": "a0=1, b0=7/5"
+    },
+    {
+      "id": "S2-02",
+      "desc": "坐标递推 a_t=s_t^2 a_{t-1}-k_t s_t b_{t-1}, b_t=k_t^2 b_{t-1}-k_t s_t a_{t-1}",
+      "status": "PASS",
+      "detail": "t <= 60 全部与直接更新精确一致"
+    },
+    {
+      "id": "S2-03",
+      "desc": "||E_t||_2^2 = (a_t^2+b_t^2)/2 = E_{t,1}^2+E_{t,2}^2（1x2 行向量）",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S2-04",
+      "desc": "A_t < 0 < B_1 <= B_t（t <= N，精确）",
+      "status": "PASS",
+      "detail": "b_1 = 364/545"
+    },
+    {
+      "id": "S2-05",
+      "desc": "B_t 严格递增（t <= N，等价于 b_t 严格递增）",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S2-06",
+      "desc": "||E_t||_2 严格递减（t <= N，精确比较平方）",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S2-07",
+      "desc": "k_1^2 = 169/218 > rho = 1/5（B_t >= B_1 归纳的关键不等式）",
+      "status": "PASS",
+      "detail": "k1^2 = 0.775229357798"
+    },
+    {
+      "id": "S2-08",
+      "desc": "|A_t| <= (7sqrt37/65) 5^{-(t-1)} <= 3.28*5^{-t}（t <= N，平方后精确比较）",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S4-01",
+      "desc": "精确余弦乘积 ||E_t||^2/||E_1||^2 = prod cos^2(Delta_s)（t <= N，有理恒等式）",
+      "status": "PASS",
+      "detail": "cos(Delta_s) = (x_{s+1}x_s+x_s x_{s-1})/sqrt(kappa_{s+1}kappa_s)"
+    },
+    {
+      "id": "S3-01",
+      "desc": "B_N <= lambda <= ||E_N||（单调 + 极限，区间精确）",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S3-02",
+      "desc": "区间宽度 <= 11.4 * 25^{-N}（显式误差界）",
+      "status": "PASS",
+      "detail": "width = 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000 ~ 1e-85, bound = 0.0000000000000000000000000000000000000000"
+    },
+    {
+      "id": "S3-03",
+      "desc": "lambda 的 55 位十进制上下界在截断后相等",
+      "status": "PASS",
+      "detail": "0.487148824464937867947365430250639933026564563348807452857404"
+    },
+    {
+      "id": "S3-04",
+      "desc": "mpmath 170 位独立迭代与精确夹逼一致（一致性检查，非证明）",
+      "status": "PASS",
+      "detail": "mpmath = 0.487148824464937867947365430250639933026564563348807452857404"
+    },
+    {
+      "id": "S5-01",
+      "desc": "B_1^(w) := E_1.(1,-1) = 364/545（精确，未归一化 w 坐标）",
+      "status": "PASS",
+      "detail": "= 0.66788990825688073394"
+    },
+    {
+      "id": "S5-02",
+      "desc": "B_1^(u) := E_1.w = 364/(545 sqrt2)（单位 w 坐标；平方后与 364^2/(545^2*2) 精确比对）",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S5-03",
+      "desc": "364/(545 sqrt2) = 0.4722694832145014...（下界取证）",
+      "status": "PASS",
+      "detail": "0.47226948321450146583"
+    },
+    {
+      "id": "S5-04",
+      "desc": "A_1 = -196/(545 sqrt2)：等价于 a_1 = sqrt2 A_1 = -196/545（精确有理）",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S5-05",
+      "desc": "||E_1|| = 28 sqrt109 / 545（平方精确）",
+      "status": "PASS",
+      "detail": "||E_1||^2 = 0.2877064220183486"
+    },
+    {
+      "id": "S5-06",
+      "desc": "常数复原 b_1 = k_1^2 b_0 - k_1s_1 a_0 = 364/545（k_1^2=169/218, k_1s_1=91/218）",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S5-07",
+      "desc": "B_t >= B_1 对 t <= N 成立；等号仅在 t=1（|E_t w| 的锐下界）",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S5-08",
+      "desc": "lambda > 364/(545 sqrt2) 严格，比值 >= 1.03（非锐）",
+      "status": "PASS",
+      "detail": "lambda/B_1 >= 1.03150604"
+    },
+    {
+      "id": "S5-09",
+      "desc": "链条 '||E_t|| >= B_t^(u)/sqrt2 >= 364/(545 sqrt2)' 为假：182/545=0.3339 < 0.4723",
+      "status": "PASS",
+      "detail": "B_1^(w)/2 = 0.3339449541"
+    },
+    {
+      "id": "S6-01",
+      "desc": "E_t, W_t, W_* 均为 1x2 行向量（输出维数 1）",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S6-02",
+      "desc": "lambda w^T = (lambda/sqrt2, -lambda/sqrt2)，1x2 行向量",
+      "status": "PASS",
+      "detail": "= (0.344466237226, -0.344466237226)"
+    },
+    {
+      "id": "S6-03",
+      "desc": "lambda w w^T 是 2x2（对角 lambda/2 = 0.2436），不等于 E_inf = lambda w^T（入口 0.3445）",
+      "status": "PASS",
+      "detail": "D6-57 的 'lambda w w^T' 维度错误；paper_candidates 的 lambda w^T 正确"
+    },
+    {
+      "id": "S6-04",
+      "desc": "恒等式 ||E_t||_2^2 = |E_t v|^2 + |E_t w|^2（1x2，精确）",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S6-05",
+      "desc": "|E_t w| <= ||E_t||_2 <= |E_t v| + |E_t w|（逐点，平方精确比较）",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S6-06",
+      "desc": "有限步 |E_t w| < ||E_t||（A_t != 0），极限处取等（A_t -> 0）",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S7-01",
+      "desc": "逐点公式 [v^(l)-v*]_t = (-1)^{l+1} a C(t-2,l)（2<=T<=14, 1<=l<=T+1, a=1,3/7）",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S7-02",
+      "desc": "l >= T-1 时 v^(l) = v*（精确终止；因 v*_1=0，比 nilpotency 的 T 层早一层）",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S7-03",
+      "desc": "对每个固定 l，T=l+2 时末端误差 = (-1)^{l+1}a，绝对值恰为 a（否定固定深度）",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S7-04",
+      "desc": "族可行性 tau=-1/2, a=1: p^T G_tau p = 2a^2(1+tau) = 1 = ell_s，score = 0 => L 全 1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S7-05",
+      "desc": "G_tau 正定：1 - tau^2 = 3/4 > 0（|tau|<1 是族的前提）",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S7-06",
+      "desc": "固定点方程 sum_{s<=t} v*_s = sum_{s<t} yhat_s  =>  v*_t = yhat_{t-1}",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S8-01",
+      "desc": "T=6, l=4：精确终止失败（末端偏差 -1），前 5 个可观察位置预测精确一致",
+      "status": "PASS",
+      "detail": "dev = ['0', '0', '0', '0', '0', '-1']"
+    },
+    {
+      "id": "S8-02",
+      "desc": "T=6, l=1：两种失败同时发生（位置 3..6 偏差 +1,+2,+3,+4）",
+      "status": "PASS",
+      "detail": "dev = ['0', '0', '1', '2', '3', '4']"
+    },
+    {
+      "id": "S8-03",
+      "desc": "T=6, l=5=T-1：两者都成立（该族 T-1 层已精确终止）",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S8-04",
+      "desc": "对齐敏感性：若改读 '位置 t <-> yhat_{t-1}'，T=6,l=4 的末端偏差即 yhat_5 的预测误差",
+      "status": "PASS",
+      "detail": "故 (D1)/(D2) 的分离依赖候选稿 'yhat_T 未用' 的约定（见 limitations.md §3）"
+    },
+    {
+      "id": "S8-05",
+      "desc": "AR(2)：更新后 W_t p_t = y_t 精确（每观测点一步预测残差 0），而 ||E_t|| >= 364/(545 sqrt2)（算子/固定点从未达到）",
+      "status": "PASS",
+      "detail": "无对齐歧义的'预测一致但终止失败'例（见 counterexamples.py C6）"
+    },
+    {
+      "id": "S9-01",
+      "desc": "|A_t| <= s_t||E_{t-1}||（2<=t<=200，平方后精确）",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S9-02",
+      "desc": "b_t-b_1 >= s_t s_{t-1} b_1 (k_1^2-rho)（引理 3.3 的显式余量，t<=200，平方后精确）",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S9-03",
+      "desc": "A_t^2/(2B_1) <= 11.4*25^{-t}（命题 4.3 的误差界，t<=200，平方后精确）",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S9-04",
+      "desc": "||E_t|| 严格递减（t<=200）",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S9-05",
+      "desc": "tan^2(theta_s) <= (49/169)25^{-(s-1)}（引理 3.1，t<=200）",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S9-06",
+      "desc": "sum_{s<=200} tan^2(theta_s) <= 1225/4056（命题 7.2 的几何界）",
+      "status": "PASS",
+      "detail": "部分和 = 0.2943738130 <= 0.302022"
+    },
+    {
+      "id": "S9-07",
+      "desc": "k_t = alpha_t/n_t 单调不减（t<=200）",
+      "status": "PASS",
+      "detail": ""
+    }
+  ],
+  "summary": {
+    "pass": 53,
+    "fail": 0,
+    "total": 53,
+    "seconds": 18.393
+  },
+  "lambda": {
+    "lambda_mpmath_60": "0.487148824464937867947365430250639933026564563348807452857404",
+    "lambda_lower_60": "0.487148824464937867947365430250639933026564563348807452857404",
+    "lambda_upper_60": "0.487148824464937867947365430250639933026564563348807452857404",
+    "lambda_bracket_width": "0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000718178  (<= 11.4*25^{-60} ~ 1.6e-83)",
+    "N": 60,
+    "error_bound": "|lambda - B_t| <= 11.4 * 25^{-t}, t >= 1（proof.md 命题 4.3）"
+  },
+  "bound_364": {
+    "B1_w": "364/545",
+    "B1_u": "364/(545 sqrt2)",
+    "B1_u_decimal": "0.47226948321450146583",
+    "lambda_over_B1_lower": "1.03150604",
+    "relative_gap_percent_lower": "3.1506",
+    "sharp_for": "|E_t w|（t=1 取等）；对 ||E_t|| 不锐（锐常数是 lambda，有限步不取到）"
+  },
+  "dimension": {
+    "limit_row": "(lambda/sqrt2, -lambda/sqrt2) = (0.344466237226, -0.344466237226)",
+    "identities": [
+      "||E_t||_2^2 = |E_t v|^2 + |E_t w|^2",
+      "|E_t w| <= ||E_t||_2",
+      "||E_t||_2 <= |E_t v| + |E_t w|",
+      "||E_t||_2 = row Euclidean norm = Frobenius (output dim 1)"
+    ]
+  },
+  "fixed_depth": {
+    "formula": "(v^(l)-v*)_t = (-1)^(l+1) a C(t-2,l), 约定 C(n,k)=0 (k>n)",
+    "family": "d=1, Q=I, |tau|<1, x_t=a=1/sqrt(2(1+tau)), eta=1, v0=0, L=全1下三角"
+  },
+  "two_failures": {
+    "cases": [
+      {
+        "T": 6,
+        "ell": 4,
+        "deviation": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "termination": false,
+        "prefix_prediction": true,
+        "note": "termination fails, prefix predictions exact"
+      },
+      {
+        "T": 6,
+        "ell": 1,
+        "deviation": [
+          "0",
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "termination": false,
+        "prefix_prediction": false,
+        "note": "both fail"
+      },
+      {
+        "T": 6,
+        "ell": 5,
+        "deviation": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "termination": true,
+        "prefix_prediction": true,
+        "note": "both hold"
+      }
+    ],
+    "ar2_zero_residual": true
+  },
+  "stress": {
+    "N_stress": 200,
+    "tan_sum_200": "0.294373813036",
+    "bound": "1225/4056 = 0.302022"
+  },
+  "method_note": "所有判据为精确有理数等式/不等式；sqrt 用整数平方根有理夹逼；mpmath/floating 仅在 S3-04 作一致性检查，不承担证明。"
+}

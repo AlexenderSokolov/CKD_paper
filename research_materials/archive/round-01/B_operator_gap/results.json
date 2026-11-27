@@ -1,0 +1,358 @@
+{
+  "task": "B · prediction consistency vs operator recovery (old Fig.12)",
+  "status": "all checks pass",
+  "generated_utc": "2026-11-24T17:05:22Z",
+  "environment": {
+    "python": "3.12.13",
+    "platform": "Linux-6.6.95.bck.4-rc5-amd64-x86_64-with-glibc2.35",
+    "numpy": "2.5.3"
+  },
+  "inputs": {
+    "package_zip": "/workspace/rethos/01M878471F4V67X1QJBQDF8BRQ/work/CKD_R01/inputs/CKD_Round01_DeepSeek_Offline_v2.zip",
+    "package_zip_sha256": "637f1e415d5a3dd09a52860b987fbceeda2884b1f47409a5e90f9d9636cfb42c",
+    "paper_labels_used": [
+      "prop:counterexample (contrast only)",
+      "thm:budget",
+      "thm:geometry"
+    ],
+    "old_evidence_files": [
+      "evidence/fig12_residual_operator_summary.json",
+      "evidence/fig12_original_old.png"
+    ]
+  },
+  "commands": {
+    "exact": "python -I verify_exact.py --out results/exact_verify.json",
+    "numeric": "python -I verify_numeric.py --out results/numeric_verify.json --seed 20261124",
+    "assemble": "python -I run_all.py",
+    "runtime_s": 0.0
+  },
+  "seeds": {
+    "numeric_random": 20261124,
+    "note": "all theorems are deterministic; the seed only drives N10's random family draws"
+  },
+  "exact_checks": {
+    "n": 18,
+    "pass": 18,
+    "fail": 0,
+    "lambda_bracket": [
+      "0.487148824464937867947365430250639933026564563",
+      "0.487148824464937867947365430250639933026564563"
+    ],
+    "candidate_constant": "0.4722694832145014658383621",
+    "items": [
+      {
+        "id": "E1",
+        "desc": "x_t = 47/40 - (7/8)5^{-t} for 0<=t<=N_MAIN (exact)",
+        "status": "PASS",
+        "detail": "N_MAIN=160"
+      },
+      {
+        "id": "E2",
+        "desc": "0 < x_{t-1} < x_t < 47/40 ; x_0=3/10, x_1=1",
+        "status": "PASS",
+        "detail": "x_N=1.17499999999999999999"
+      },
+      {
+        "id": "E3",
+        "desc": "kappa_t increasing, 109/100 <= kappa_t < 2209/800, x_t-x_{t-1}=(7/10)5^{-(t-1)}",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "E4",
+        "desc": "det[p1,p2] = 329/500 != 0  => rank P_T = 2 for all T>=2",
+        "status": "PASS",
+        "detail": "det=329/500"
+      },
+      {
+        "id": "E5",
+        "desc": "r_t = E_{t-1} p_t  and  W_t p_t = y_t (exact, t<=N_MAIN)",
+        "status": "PASS",
+        "detail": "r_1=57/50, r_2=-4606/13625"
+      },
+      {
+        "id": "E6",
+        "desc": "E_t = E_0 prod_{s<=t}(I - u_s u_s^T)  (exact, t<=N_PROD)",
+        "status": "PASS",
+        "detail": "N_PROD=60"
+      },
+      {
+        "id": "E7",
+        "desc": "||E_{t-1}||^2 - ||E_t||^2 = r_t^2/kappa_t (exact, per step)",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "E8",
+        "desc": "sum_{t<=N} r_t^2/kappa_t = 37/25 - ||E_N||^2 (exact)",
+        "status": "PASS",
+        "detail": "sum=1.2426860228224291525765800"
+      },
+      {
+        "id": "E9",
+        "desc": "sqrt2*B_t = E_t[1]-E_t[2] >= 364/545 and nondecreasing (exact, t<=N_MAIN)",
+        "status": "PASS",
+        "detail": "min=0.6678899082568807339449541"
+      },
+      {
+        "id": "E10",
+        "desc": "sqrt2*A_1 = -196/545, sqrt2*B_1 = 364/545",
+        "status": "PASS",
+        "detail": "A1*rt2=-196/545, B1*rt2=364/545, E_1=(Fraction(84, 545), Fraction(-56, 109))"
+      },
+      {
+        "id": "E11",
+        "desc": "||E_1||^2 = 85456/297025 = (28 sqrt109/545)^2 (exact integer check)",
+        "status": "PASS",
+        "detail": "||E_1||^2=784/2725"
+      },
+      {
+        "id": "E12",
+        "desc": "rigorous bracket of lambda with width < 1e-50, inside (364/(545sqrt2), 28sqrt109/545)",
+        "status": "PASS",
+        "detail": "lambda in [0.487148824464937867947365430250639933026564563, 0.487148824464937867947365430250639933026564563] (bracket width < 1e-50; lower end = B_N/sqrt2, upper end = ||E_N||)"
+      },
+      {
+        "id": "E13",
+        "desc": "||E_t||^2 = ||E_1||^2 prod cos^2(Delta_s)  (exact rational, t<=N_PROD)",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "E14",
+        "desc": "364/545 < sqrt2*B_N  (candidate constant below the true limit)",
+        "status": "PASS",
+        "detail": "B_N/B_1 = 1.031506040045"
+      },
+      {
+        "id": "E15",
+        "desc": "37/25 - lambda^2 matches the historical final_cumulative_budget 1.2426860228224292 (tol 1e-15)",
+        "status": "PASS",
+        "detail": "gap in [1.242686022822429152, 1.242686022822429152]"
+      },
+      {
+        "id": "E16",
+        "desc": "r_1 = 57/50, r_2 = -4606/13625 (exact)",
+        "status": "PASS",
+        "detail": "r_1=57/50, r_2=-4606/13625"
+      },
+      {
+        "id": "E17",
+        "desc": "A_t < 0 and B_t > 0 for 1<=t<=N_MAIN (exact)",
+        "status": "PASS",
+        "detail": "max A = -0.000000000000"
+      },
+      {
+        "id": "E18",
+        "desc": "||E_t||^2 strictly decreasing for 1<=t<=N_MAIN (exact)",
+        "status": "PASS",
+        "detail": "||E_1||^2=0.28770642201834862385, ||E_N||^2=0.23731397717757084742"
+      }
+    ]
+  },
+  "numeric_checks": {
+    "n": 11,
+    "pass": 11,
+    "fail": 0,
+    "headline_numbers": {
+      "lambda_limit": 0.48714882446493785,
+      "operator_error_at_T399": 0.4871488244649379,
+      "cumulative_budget_T399": 1.2426860228224292,
+      "theoretical_budget": 1.48,
+      "projection_product_norm": 0.9082112576552526,
+      "candidate_364_over_545sqrt2": 0.4722694832145014,
+      "ratio_lambda_to_candidate": 1.031506040045527
+    },
+    "items": [
+      {
+        "id": "N1",
+        "desc": "old Fig.12 degenerate_coverage reproduced (W_T, budget, operator error, residual=0)",
+        "status": "PASS",
+        "detail": "max|dW|=2.78e-17, budget=1.2426860228224292, op_err=0.48714882446493790, r_T=0.0e+00"
+      },
+      {
+        "id": "N2",
+        "desc": "old JSON projection_product_norm = ||prod_{s<=T}(I-u_s u_s^T)||_2",
+        "status": "PASS",
+        "detail": "recomputed=0.90821125765525257 json=0.9082112576552522"
+      },
+      {
+        "id": "N3",
+        "desc": "FP64: r_t = E_{t-1}p_t, energy ledger, ||E_t|| = ||E_1|| prod|cos Delta|",
+        "status": "PASS",
+        "detail": "err_r=2.5e-16, err_ledger=6.9e-17, err_cos=2.2e-16"
+      },
+      {
+        "id": "N4",
+        "desc": "family sweep (77 points): lambda>0, min_t sqrt2*B_t = B_1, residual->0",
+        "status": "PASS",
+        "detail": "min lambda=7.838081e-03, n=77"
+      },
+      {
+        "id": "N5",
+        "desc": "family corner rho->0 & c/b->1 : lambda -> 0 (no uniform lower bound)",
+        "status": "PASS",
+        "detail": "rho=0.1,eps=0.1:1.77e-01 | rho=0.1,eps=0.01:8.37e-02 | rho=0.1,eps=0.0001:7.40e-02 | rho=0.01,eps=0.1:8.66e-02 | rho=0.01,eps=0.01:1.45e-02 | rho=0.01,eps=0.0001:7.18e-03"
+      },
+      {
+        "id": "N6",
+        "desc": "contrast: source-normalised CKD on the Proposition-2 orbit RECOVERS W*=(-1,-1)",
+        "status": "PASS",
+        "detail": "||E_1||=0.4472 -> ||E_58||=0.00e+00; per-step ratios=[0.49614, 0.78935, 0.14142, 0.49614, 0.78935]"
+      },
+      {
+        "id": "N7",
+        "desc": "counter-example phi=log t: covariance-PE holds (lambda_min>=0.27) yet ||E|| stalls, r->0",
+        "status": "PASS",
+        "detail": "||E_1||=0.295520 -> ||E_T||=0.176738; |r_T|=8.84e-06; eig(C)=[0.276381,0.723619]"
+      },
+      {
+        "id": "N8",
+        "desc": "counter-example phi=pi/4+t^-1/2: ||E_T||/||E_1|| stays ~0.94, r->0",
+        "status": "PASS",
+        "detail": "ratio=0.942855, |r_T|=1.63e-07"
+      },
+      {
+        "id": "N9",
+        "desc": "no elementary closed form found for lambda (PSLQ/identify, 60 dps, denom<=1e8)",
+        "status": "PASS",
+        "detail": "{\"identify(lam, [sqrt2,sqrt5,pi,log2,e])\": \"None\", \"identify(lam^2, [sqrt2,sqrt5,pi,log2,e])\": \"None\", \"pslq([lam^2,1],1e8)\": \"None\", \"pslq([lam,1],1e8)\": \"None\"}"
+      },
+      {
+        "id": "N10",
+        "desc": "random family points (seeded): lambda > 0 in all 20 draws",
+        "status": "PASS",
+        "detail": "seed=20261124, min lambda=2.0060e-01"
+      },
+      {
+        "id": "N11",
+        "desc": "frozen limit operator: prediction error -0.2411 at p_1 (21.2% rel.), -0.0482 at p_2, worst case lambda at q=w",
+        "status": "PASS",
+        "detail": "e(p1)=-0.241126, e(p2)=-0.048225, e(w)=-0.487149, rel(p1)=0.2115"
+      }
+    ]
+  },
+  "conclusions": [
+    {
+      "id": "T1",
+      "status": "proved",
+      "claim": "x_t = 47/40 - (7/8)5^{-t}; 3/10 <= x_t < 47/40; det[p1,p2]=329/500 != 0 so rank P_T = 2 for T>=2",
+      "evidence": [
+        "exact E1-E4"
+      ]
+    },
+    {
+      "id": "T2",
+      "status": "proved",
+      "claim": "r_t = E_{t-1}p_t, E_t = E_{t-1}(I-u_tu_t^T), sum r_t^2/kappa_t = 37/25 - ||E_N||^2",
+      "evidence": [
+        "proof.md §3",
+        "exact E5-E8"
+      ]
+    },
+    {
+      "id": "T3",
+      "status": "proved",
+      "claim": "r_t -> 0 but ||E_t||_2 -> lambda = 0.4871488244649378... > 0 (prediction consistency without operator recovery)",
+      "evidence": [
+        "proof.md §4",
+        "exact E5-E18",
+        "numeric N1"
+      ]
+    },
+    {
+      "id": "T4",
+      "status": "proved",
+      "claim": "2D exact identity ||E_t||_2 = ||E_1||_2 prod|cos Delta_s|; recovery <=> sum Delta_s^2 = infinity",
+      "evidence": [
+        "proof.md §5",
+        "exact E13",
+        "numeric N3"
+      ]
+    },
+    {
+      "id": "T5",
+      "status": "proved",
+      "claim": "||E_t||_2 >= 364/(545 sqrt2) for all t>=1; the candidate constant equals B_1 = |E_1 w|; NOT sharp (sharp constant is lambda, not attained)",
+      "evidence": [
+        "proof.md §6",
+        "exact E9-E12, E14"
+      ]
+    },
+    {
+      "id": "T6",
+      "status": "proved",
+      "claim": "family x_t=c-b rho^t: lambda>0 for every c>b>0, 0<rho<1 (no recovery); boundary lambda->0 at (rho->0, c/b->1)",
+      "evidence": [
+        "proof.md §7",
+        "numeric N4, N5, N10"
+      ]
+    },
+    {
+      "id": "T6-uniform-bound",
+      "status": "refuted",
+      "claim": "no uniform positive lower bound for lambda on the open parameter region",
+      "evidence": [
+        "proof.md §7(6)",
+        "numeric N5"
+      ]
+    },
+    {
+      "id": "P7",
+      "status": "proved",
+      "claim": "covariance persistence of excitation (lambda_min >= 0.276) does NOT imply operator recovery; counter-example phi_t = log t",
+      "evidence": [
+        "proof.md §8.1",
+        "numeric N7, N8"
+      ]
+    },
+    {
+      "id": "P8",
+      "status": "proved",
+      "claim": "angular-coverage / block-contraction condition DOES imply geometric operator recovery",
+      "evidence": [
+        "proof.md §8.2",
+        "numeric N6"
+      ]
+    },
+    {
+      "id": "P9",
+      "status": "proved",
+      "claim": "general d: asymptotic subspace confinement with small total deviation keeps ||E_inf|| > 0 (conditional quantitative form)",
+      "evidence": [
+        "proof.md §8.3"
+      ]
+    },
+    {
+      "id": "N1-provenance",
+      "status": "unverified",
+      "claim": "historical derivation of 364/(545 sqrt2): no script or note in the package; the constant itself is reconstructed exactly as B_1",
+      "evidence": [
+        "limitations.md §3"
+      ]
+    },
+    {
+      "id": "N2-json-fields",
+      "status": "unverified",
+      "claim": "definitions of projection_product_coverage / final_block_min_eigenvalue in the old JSON; projection_product_norm itself is reproduced as ||prod(I-uu^T)||_2",
+      "evidence": [
+        "limitations.md §3",
+        "numeric N2"
+      ]
+    },
+    {
+      "id": "N3-novelty",
+      "status": "candidate",
+      "claim": "novelty of the exact 2D cosine-product criterion and of the PE-insufficiency example is a candidate pending literature confirmation",
+      "evidence": [
+        "statement.md §9 (limitations.md §5)"
+      ]
+    }
+  ],
+  "version": "B_operator_gap v1.0 (2026-11-24)",
+  "not_proved_here": [
+    "the limit statements are proved analytically in proof.md; the scripts check finite prefixes",
+    "novelty is a candidate, pending literature confirmation (limitations.md §5)",
+    "no closed form is known for lambda (numeric N9); lambda is given by an exact infinite product"
+  ]
+}

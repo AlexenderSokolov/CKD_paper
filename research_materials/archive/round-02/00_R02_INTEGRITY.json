@@ -1,0 +1,266 @@
+{
+  "schema": "ckd-r02-integrity/1",
+  "generated_utc": "2026-11-25T03:31:29Z",
+  "round": "Round 02 (D7 final delivery)",
+  "not_modified": [
+    "paper/",
+    "GitHub",
+    "Notion"
+  ],
+  "inputs": {
+    "verify_inputs_py": {
+      "exit_code": 0,
+      "result": "PASS: 9 immutable inputs verified",
+      "log": "verify_inputs.log",
+      "manifest": "input_manifest.json"
+    },
+    "source_paper_zip_sha256": "637f1e415d5a3dd09a52860b987fbceeda2884b1f47409a5e90f9d9636cfb42c",
+    "r01_results_zip_sha256": "ea8f24f304bff90a77f7bbdef37ddf8dbc48633f2b56e164164d12929597a9d5"
+  },
+  "paper_unmodified": {
+    "statement": "paper/ was extracted from sources/CKD_Round01_Input_v2.zip (hash above) and was not edited; no .aux/.log/.pdf was written into it.",
+    "hash_method": "sha256 of every file under paper/ before and after the round; two runs identical",
+    "files": [
+      {
+        "path": "ckd_two_lag_revised.tex",
+        "sha256": "e1ebf93aa7ac9fda750e63685b9d1ec2f63e6efd8d0b52d73dbd8c246c2f81db",
+        "bytes": 2511
+      },
+      {
+        "path": "data/geometry.csv",
+        "sha256": "a17e656f7c9776e6df6ed07942b512dee6d55b07a7927ef2c9d15b8942553bc9",
+        "bytes": 415
+      },
+      {
+        "path": "data/normalization.csv",
+        "sha256": "16aae90b518111a4395e5df5e614aabe2c24bfc4367fb7fc53e109bc5479d7e6",
+        "bytes": 38086
+      },
+      {
+        "path": "references.bib",
+        "sha256": "a8a7f3636f3f369189e5379399bd57b8f138bab575bf9afb0ce290bce859d5d9",
+        "bytes": 11449
+      },
+      {
+        "path": "sections/01_introduction.tex",
+        "sha256": "a6de017b7478fe79441e36a5c50f07e97cb28ee766312065349772f1913de085",
+        "bytes": 2499
+      },
+      {
+        "path": "sections/02_framework.tex",
+        "sha256": "98b076b4fe3f2ae87b9094ee43fc8063e538f26bbb17d57c1efbc82e680790e4",
+        "bytes": 3570
+      },
+      {
+        "path": "sections/03_main_results.tex",
+        "sha256": "8e0a2ae90d74032e0ca2dff417d6bae9937e5638cee277397fc02298b3fd40b7",
+        "bytes": 5952
+      },
+      {
+        "path": "sections/04_numerical_illustration.tex",
+        "sha256": "87631e84b91728e42d16508ac59c4d0f4c0308b803188a62a04bdc60adf2bbed",
+        "bytes": 1544
+      },
+      {
+        "path": "sections/appendix_core.tex",
+        "sha256": "ea5cd0c81102f0736b4af06d4e95c0357d1489375600f3d33bded73038cb375e",
+        "bytes": 5811
+      },
+      {
+        "path": "sections/geometry_rows.tex",
+        "sha256": "18a92259f8a3a1ee15992790cb2a208cd449debe18cd2faae3b23bafd899aeac",
+        "bytes": 334
+      }
+    ]
+  },
+  "paper_compile": {
+    "location": "copy under /tmp (paper/ itself untouched)",
+    "commands": [
+      "pdflatex (pass1)",
+      "bibtex",
+      "pdflatex (pass2)",
+      "pdflatex (pass3)"
+    ],
+    "exit_codes": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "errors": [
+      "! LaTeX Error: There's no line here to end.  at ckd_two_lag_revised.tex:39 (\\date{})"
+    ],
+    "output": "ckd_two_lag_revised.pdf, 7 pages",
+    "citations": "resolved after bibtex; no undefined citation in final pass",
+    "action": "recorded only; manuscript not edited"
+  },
+  "label_to_number": {
+    "eq:direct": "Eq. (7)",
+    "thm:budget": "Theorem 2",
+    "thm:geometry": "Theorem 3",
+    "cor:fixedtau": "Corollary 2",
+    "prop:attention": "Proposition 1",
+    "prop:depth": "Proposition 3",
+    "prop:counterexample": "Proposition 2 (9/7)"
+  },
+  "scripts": [
+    {
+      "script": "A_corrections/check_corrections.py",
+      "command": "python3 -I check_corrections.py",
+      "exit_code": 0,
+      "result": "50/50 PASS (auxiliary numeric 6)",
+      "log": "A_corrections/logs/check_corrections.log"
+    },
+    {
+      "script": "B_corollary2_bridge/check_heads.py",
+      "command": "python3 -I check_heads.py",
+      "exit_code": 0,
+      "result": "45/45 PASS",
+      "log": "B_corollary2_bridge/logs/check_heads.log"
+    },
+    {
+      "script": "C_budget_scale/check_scale.py",
+      "command": "python3 -I check_scale.py",
+      "exit_code": 0,
+      "result": "50/50 PASS",
+      "log": "C_budget_scale/logs/check_scale.rerun.log"
+    },
+    {
+      "script": "D_PE_clarification/check_windows.py",
+      "command": "python3 -I check_windows.py",
+      "exit_code": 0,
+      "result": "29/29 PASS",
+      "log": "D_PE_clarification/logs/check_windows.log"
+    },
+    {
+      "script": "E_paper_integration/check_claims.py",
+      "command": "python3 -I check_claims.py",
+      "exit_code": 0,
+      "result": "20/20 PASS",
+      "log": "E_paper_integration/logs/check_claims.log"
+    },
+    {
+      "script": "E_paper_integration/make_figure.py",
+      "command": "python3 -I make_figure.py",
+      "exit_code": 0,
+      "result": "120-row CSV + PDF",
+      "log": "E_paper_integration/logs/make_figure.log"
+    },
+    {
+      "script": "E_paper_integration/make_claim_table.py",
+      "command": "python3 -I make_claim_table.py",
+      "exit_code": 0,
+      "result": "245 lines / 60 claims",
+      "log": "E_paper_integration/logs/make_claim_table.log"
+    },
+    {
+      "script": "E_paper_integration/build_paper_candidates.py",
+      "command": "python3 -I build_paper_candidates.py",
+      "exit_code": 0,
+      "result": "ledger+figure+checks+pdflatex: 20 pages, 0 overfull",
+      "log": "E_paper_integration/logs/build_paper_candidates.log"
+    },
+    {
+      "script": "04_INDEPENDENT_REVIEW/review_checks.py",
+      "command": "python3 -I review_checks.py",
+      "exit_code": 0,
+      "result": "19/19 decisive PASS",
+      "log": "04_INDEPENDENT_REVIEW/logs/review_checks.rerun.log"
+    }
+  ],
+  "claim_status_counts": {
+    "proved": 47,
+    "refuted_as_stated": 5,
+    "refuted": 1,
+    "conditional": 2,
+    "unverified": 4,
+    "definition": 1,
+    "total": 60
+  },
+  "paper_position_counts": {
+    "main": 21,
+    "appendix": 19,
+    "footnote": 3,
+    "excluded": 12,
+    "deferred": 5
+  },
+  "not_independently_reviewed": {
+    "count": 12,
+    "ids": [
+      "D6-25",
+      "D6-26",
+      "D6-27",
+      "D6-28",
+      "D6-29",
+      "D6-30",
+      "D6-31",
+      "D6-32",
+      "D6-33",
+      "D6-57",
+      "D6-58",
+      "D6-59"
+    ],
+    "by_status": {
+      "proved": 10,
+      "unverified": 1,
+      "conditional": 1
+    },
+    "reason": "D4 §8.2 states it did not review Task D or Task E. D6-25..D6-33 are D5 (windowed PE); D6-57/58/59 are R01-B content that D6 recomputed constants for but did not independently re-derive."
+  },
+  "files_per_dir": {
+    "note": "counts exclude 00_R02_INTEGRITY.json and 00_R02_MANIFEST.csv (a file cannot hash itself); total counted = 71; the delivered ZIP has 73 files (the two metadata files plus results/pack_results.log were added after the 70-file packing run)",
+    "counts": {
+      "(root)": 6,
+      "04_INDEPENDENT_REVIEW": 9,
+      "A_corrections": 7,
+      "B_corollary2_bridge": 7,
+      "C_budget_scale": 12,
+      "D_PE_clarification": 7,
+      "E_paper_integration": 23
+    }
+  },
+  "known_deviations": [
+    {
+      "id": "DRIFT-1",
+      "file": "E_paper_integration/claim_evidence_table.md",
+      "what": "one cell (D6-23) is the shortened sentence; claims.py / status_ledger.csv carry the long sentence",
+      "impact": "none on status (proved), position (main) or evidence; delivered D6 file kept verbatim",
+      "long_sentence": "PE-1 and PE-2 depend only on the multiset of directions; PE-3 and PE-4 do not. Two orderings of the same multiset have the same S_T but different error products, so a permutation-invariant condition satisfied by both cannot decide recovery."
+    },
+    {
+      "id": "FLOAT-1",
+      "file": "04_INDEPENDENT_REVIEW/review_results.json",
+      "check": "RC-19",
+      "what": "float-only replication of D2 H1 differs across BLAS/platform",
+      "delivered": [
+        1.42e-12,
+        2.45e-06,
+        7300000.0
+      ],
+      "rerun": [
+        4.85e-12,
+        8.37e-06,
+        24900000.0
+      ],
+      "impact": "RC-19 is already flagged needs-fix/auxiliary; qualitative conclusion (float error explodes with T) unchanged; quote only an order of magnitude"
+    },
+    {
+      "id": "PATH-1",
+      "file": "E_paper_integration/check_claims_results.json",
+      "what": "one detail string contains the absolute path of the D6 generation directory",
+      "impact": "cosmetic only; verdicts unaffected"
+    }
+  ],
+  "packaging": {
+    "tool": "pack_results.py (unmodified, from the handoff root)",
+    "prepack": {
+      "files": 70,
+      "zip_sha256": "e0b5ec4ea2a3678e94933e098699207ffdf130ce7cdba4575a24ca267ba137e9"
+    },
+    "final": {
+      "files": 73,
+      "note": "final ZIP includes this file, 00_R02_MANIFEST.csv and results/pack_results.log; its SHA-256 is in CKD_R02_RESULTS.zip.sha256 (outside the ZIP, to avoid self-reference)"
+    },
+    "results_pack_log_note": "results/pack_results.log is the real output of the 70-file run (annotated); the authoritative final run log is the sibling pack_results.log outside the ZIP"
+  }
+}

@@ -1,0 +1,136 @@
+==============================================================================
+R02 Task D -- check_windows.py
+python 3.12.13   numpy 2.5.3   sympy 1.14.0
+platform Linux-6.6.95.bck.4-rc5-amd64-x86_64-with-glibc2.35
+started 2026-11-25T02:53:04Z
+==============================================================================
+
+==============================================================================
+== D0  compression identity I - Phi^T Phi = sum_s a_s a_s^T
+==============================================================================
+[PASS] D0.1   (exact) exact symbolic: I - Phi^T Phi = sum_s a_s a_s^T for rational unit vectors (d,L) in {(2,2),(3,3),(3,3)}
+        -> identity holds exactly on all cases
+[PASS] D0.2   (aux  ) numeric: max |(I - Phi^T Phi) - H| over 500 random (d<=5,L<=7)
+        -> max abs error = 5.551e-16
+
+==============================================================================
+== D1  periodic orbit (period 4): D3 holds, D3 => D2
+==============================================================================
+[PASS] D1.1   (exact) period-4 orbit e1,e2,-e1,-e2: every length-4 window Gram = 2 I exactly
+        -> G_4 = [[2, 0], [0, 2]]
+[PASS] D1.2   (exact) D3 => D2: lambda_min(S_T/T) >= (mu/L)(1 - L/T) on all integer T in [L,60) for (L,mu)=(4,2)
+        -> inequality holds for all tested integer T (exact Rational arithmetic)
+
+==============================================================================
+== D2  rotation family: D3 holds exactly, Phi = 0
+==============================================================================
+[PASS] D2.1   (exact) rotation by pi/2 (e1,e2,-e1,-e2): product P_4...P_1 = 0 exactly, so ||Phi||=0
+        -> Phi = [[0, 0], [0, 0]]
+[PASS] D2.2   (exact) same orbit satisfies D3 with (L,mu)=(2,1): every 2-window Gram = I
+        -> G(e1,e2)=G(e2,-e1)=I
+
+==============================================================================
+== D3/D4  log-t orbit: D2 holds, D3 fails for every fixed L
+==============================================================================
+[PASS] D3.1   (aux  ) log-t orbit: lambda_min(S_T/T) -> 1/2 - 1/(2 sqrt5) = 0.276393... (D2 holds)
+        -> numeric T=400000: lambda_min(S_T/T)=0.276393, target=0.276393
+[PASS] D3.2   (aux  ) explicit bound |z_T| <= (T+1)/sqrt5 + 1 + 2 log T holds at T in the sample
+        -> max(|z_T|-bound) = -8.662
+[PASS] D4.1   (aux  ) log-t orbit violates D3: length-20 window lambda_min <= 20 sin^2(w_t/2) -> 0
+        -> sample (t, lam_min, L sin^2(w/2)): (10,1.87e+00,5.15e+00); (100,5.56e-02,1.51e-01); (1000,6.53e-04,1.77e-03); (10000,6.64e-06,1.80e-05); (100000,6.65e-08,1.80e-07)
+
+==============================================================================
+== D5  block orbit: rank-one windows (D3 fails) but product -> 0 (recovery)
+==============================================================================
+[PASS] D5.1   (exact) block orbit: a length-7 window inside a constant run has Gram = 7 e1 e1^T, lambda_min = 0 exactly (D3 fails for every L that fits a run)
+        -> G = [[7, 0], [0, 0]]; eigenvalues [7, 0]
+[PASS] D5.2   (aux  ) block orbit recovery: prod_k cos^2(delta_k) = exp(-sum delta^2 + O(...)) -> 0 (sum 1/k diverges), so ||E_t|| -> 0 while D3 fails
+        -> log prod at K=1,10,100,1000,4000: -1.231, -3.262, -5.535, -7.834, -9.220
+
+==============================================================================
+== D6  amplitude family: raw PE holds, direction PE fails
+==============================================================================
+[PASS] D6.1   (aux  ) amplitude family: raw length-2 window Gram >= alpha (uniform) but direction window Gram -> 0; hence raw SW-PE does NOT imply direction SW-PE
+        -> raw min lam=2.0000; dir min lam early=4.996e-03, late=5.556e-08
+
+==============================================================================
+== D7  orthonormal basis L=d: Phi = 0, G = I exactly
+==============================================================================
+[PASS] D7.2   (exact) d=2, L=d, u_s=e_s: G=I exactly and Phi=P_d...P_1=0 exactly
+        -> ||Phi||=0, mu=1, q_bound=(1-1/(4*2^2))^0.5=0.9682
+[PASS] D7.3   (exact) d=3, L=d, u_s=e_s: G=I exactly and Phi=P_d...P_1=0 exactly
+        -> ||Phi||=0, mu=1, q_bound=(1-1/(4*3^2))^0.5=0.9860
+[PASS] D7.4   (exact) d=4, L=d, u_s=e_s: G=I exactly and Phi=P_d...P_1=0 exactly
+        -> ||Phi||=0, mu=1, q_bound=(1-1/(4*4^2))^0.5=0.9922
+
+==============================================================================
+== D8  d=2, L=2 pair: ||Phi||^2 = cos^2(theta), lambda_min = 1-cos(theta)
+==============================================================================
+[PASS] D8.1   (exact) d=2,L=2: at rational angle cos=3/5, lambda_min(G)=1-cos=2/5 and ||P_2 P_1||^2=cos^2=9/25 exactly
+        -> lambda_min=2/5, ||Phi||^2=9/25
+[PASS] D8.2   (exact) explicit bound holds and is loose: (1-mu/(4L^2)) = 39/40 >= ||Phi||^2 = 9/25
+        -> q_bound^2 = 39/40 = 0.9750, ||Phi||^2 = 0.3600
+[PASS] D8.3   (exact) sharp constant for d=2,L=2: q*(mu) = 1-mu  (attained at the two-direction window)
+        -> derivation: constraint lambda_min=1-cos(theta)>=mu forces cos(theta)<=1-mu; ||Phi||=cos(theta); so sup = 1-mu
+
+==============================================================================
+== D9  near-collinear windows: explicit bound holds, gap measured
+==============================================================================
+[PASS] D9.1   (exact) near-collinear windows (L-1 copies of e1 + one 3-4-5 direction): ||Phi||^2 <= 1 - mu/(4L^2) for L in {2,3,4,8}
+        -> all pass; smallest slack qb^2-||Phi||^2 = 0.6150
+
+==============================================================================
+== D10  necessity: D3 is not necessary for recovery
+==============================================================================
+[PASS] D10.1  (num  ) necessity refutation (structural): block orbit has rank-one windows (D3 fails, D5.1) yet ||E_t|| -> 0 (D5.2); hence 'D3 necessary' is refuted
+        -> combines exact D5.1 (lambda_min=0 in constant runs) with aux D5.2 (product -> 0); the analytic proof is R9 in proof.md
+
+==============================================================================
+== D11  boundary mu=0: no contraction
+==============================================================================
+[PASS] D11.1  (exact) single direction repeated (mu=0): G = L e1 e1^T (lambda_min=0), Phi = P_e1 is a projection with ||Phi||=1 (no contraction)
+        -> eigenvalues G=[3, 0], ||Phi||=1
+
+==============================================================================
+== D12  product transpose and right-multiplication order
+==============================================================================
+[PASS] D12.1  (exact) ||P_L...P_1|| = ||P_1...P_L|| exactly (transpose reverses order, norm invariant)
+        -> norms equal
+[PASS] D12.2  (exact) right-multiplication recursion E_{(k+1)L} = E_{kL}(P_{kL+1}...P_{(k+1)L}) matches the direct product E_0 P_1...P_{2L}
+        -> E_2L matches
+
+==============================================================================
+== D13  sharp q* vs explicit bound (d=2,L=2)
+==============================================================================
+[PASS] D13.1  (exact) d=2,L=2, mu=2/5: q* = 1-mu = 3/5 < q_bound = sqrt(39/40) ~ 0.9874
+        -> q*=0.6000, q_bound=0.9874
+
+==============================================================================
+== D14  condition-number form q <= (1 - 1/(4 kappa L))^{1/2}
+==============================================================================
+[PASS] D14.1  (exact) condition-number bound (correct direction): lambda_max >= L/d => mu/(4L^2) >= 1/(4 d kappa L), hence q <= (1 - 1/(4 d kappa L))^{1/2}
+        -> kappa=4=4.000, mu/(4L^2)=0.0250 >= 1/(4 d kappa L)=0.0156; lambda_max=8/5 >= L/d=1
+[PASS] D14.2  (exact) guard: the earlier (wrong-direction) form q <= (1-1/(4 kappa L))^{1/2} is FALSE here: 1 - mu/(4L^2) > 1 - 1/(4 kappa L)
+        -> 1-mu/(4L^2)=0.9750 > 1-1/(4 kappa L)=0.9688
+
+==============================================================================
+== D15  Lemma 2.2 constant: lambda_min(H) >= mu/(4 L^2)
+==============================================================================
+[PASS] D15.1  (aux  ) numeric search over 30000 random windows: lambda_min(H)*(4L^2)/mu >= 1 (i.e. lambda_min(H) >= mu/(4L^2)); smallest observed ratio
+        -> violations=0; min ratio = 4.0000
+[PASS] D15.2  (aux  ) direct: ||Phi||^2 <= 1 - mu/(4L^2) over 30000 random windows
+        -> violations=0; max(||Phi||^2 - q_bound^2) = 0.000e+00
+
+==============================================================================
+== D16  D6' (mod-pi diameter >= 2h) => D3 (lambda_min >= 2 sin^2 h)
+==============================================================================
+[PASS] D16.1  (aux  ) m=2: any window whose direction set has mod-pi diameter >= 2h satisfies lambda_min(G) >= 2 sin^2 h (D6' => D3), over random sets with L<=11
+        -> min lambda_min/(2 sin^2 h) = 1.000074 (>=1); equality attained at the two-point window (see D8)
+
+==============================================================================
+== SUMMARY
+==============================================================================
+checks: 29   passed: 29   failed: 0
+elapsed: 8.18s
+wrote /workspace/rethos/01M889798QCKM9XT50ZG18VK45/work/results/D_PE_clarification/results.json
+==============================================================================

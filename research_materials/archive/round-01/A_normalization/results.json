@@ -1,0 +1,1050 @@
+{
+  "task": "CKD Round 01 / Task A",
+  "generated_utc": "2026-11-24T17:04:52Z",
+  "command": "python3 -I results/A_normalization/checks.py",
+  "environment": {
+    "python": "3.12.13",
+    "numpy": "2.5.3",
+    "platform": "Linux-6.6.95.bck.4-rc5-amd64-x86_64-with-glibc2.35",
+    "machine": "x86_64",
+    "seed": 20261125
+  },
+  "tolerances": "absolute max-coordinate differences; exact checks use Fraction",
+  "summary": {
+    "n_checks": 75,
+    "n_pass": 75,
+    "n_fail": 0,
+    "all_pass": true,
+    "wall_seconds": 0.047
+  },
+  "exact_results": {
+    "P1_kappa": [
+      1.3875429574555929,
+      0.592955223592755,
+      1.273724245296176,
+      2.21418180821102,
+      1.0753320875632448,
+      0.5292413397695801
+    ],
+    "P2_cells": {
+      "raw": [
+        2.3279732693216835e-16,
+        -3.506063796743485,
+        -0.22918388352195596,
+        0.04448825299317476,
+        2.667816673306118,
+        3.2823686554045395,
+        -3.108008959026549
+      ],
+      "row(raw)": [
+        0.0,
+        -3.506063796743485,
+        -0.22918388352195584,
+        0.044488252993174895,
+        2.667816673306118,
+        3.28236865540454,
+        -3.10800895902655
+      ],
+      "source": [
+        -1.364752619734877e-18,
+        -3.937474002684799,
+        -0.2976951532293142,
+        -0.26586275685734045,
+        6.14709598741911,
+        4.66906199911281,
+        -6.008326886376557
+      ],
+      "row(source)": [
+        0.0,
+        -3.9374740026847976,
+        -0.29769515322931406,
+        -0.26586275685734123,
+        6.147095987419108,
+        4.6690619991128095,
+        -6.008326886376557
+      ]
+    },
+    "P3_example_delta": 2.056770234652493,
+    "P5_signed": {
+      "k21": -3.0,
+      "kappa2": 5.0,
+      "row_sum": 2.0,
+      "Lbar_diag": 2.5
+    },
+    "P6_kappa": [
+      2.475742705830627,
+      2.3692512243776402,
+      1.1969668825364395,
+      1.1742015192191404,
+      6.997262827700707,
+      3.3436177191853607,
+      1.2661324632849629
+    ],
+    "P8_rows": [
+      {
+        "tau": 0.5,
+        "max_abs_rho_minus_1": 0.8221188003905096
+      },
+      {
+        "tau": 1.0,
+        "max_abs_rho_minus_1": 0.3498588075760032
+      },
+      {
+        "tau": 2.0,
+        "max_abs_rho_minus_1": 0.16183424272828306
+      },
+      {
+        "tau": 5.0,
+        "max_abs_rho_minus_1": 0.06183654654535964
+      },
+      {
+        "tau": 20.0,
+        "max_abs_rho_minus_1": 0.01511306461571893
+      },
+      {
+        "tau": 100.0,
+        "max_abs_rho_minus_1": 0.003004504503377081
+      }
+    ],
+    "EX_A_2x2_four_cells": {
+      "K": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "1",
+          "2"
+        ]
+      ],
+      "y": [
+        "1",
+        "0"
+      ],
+      "L": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "1",
+          "1"
+        ]
+      ],
+      "FP": {
+        "raw": [
+          "0",
+          "1/2"
+        ],
+        "row(raw)": [
+          "0",
+          "1/2"
+        ],
+        "source": [
+          "0",
+          "1"
+        ],
+        "row(source)": [
+          "0",
+          "1"
+        ]
+      }
+    },
+    "EX_B_2x2_depth": {
+      "L": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "1",
+          "1"
+        ]
+      ],
+      "row(L)": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "1/2",
+          "1/2"
+        ]
+      ],
+      "depth1_L": [
+        "0",
+        "1"
+      ],
+      "depth1_rowL": [
+        "0",
+        "1/2"
+      ],
+      "depth2_rowL": [
+        "0",
+        "3/4"
+      ]
+    },
+    "EX_C_3x3_depth": {
+      "L": [
+        [
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "2",
+          "1",
+          "0"
+        ],
+        [
+          "-1",
+          "3/4",
+          "1"
+        ]
+      ],
+      "row_sums": [
+        "1",
+        "3",
+        "3/4"
+      ],
+      "rowL_diag": [
+        "1",
+        "1/3",
+        "4/3"
+      ],
+      "FP_source": [
+        "0",
+        "2",
+        "-17/8"
+      ],
+      "steps": {
+        "L_d1": [
+          "0",
+          "2",
+          "-5/8"
+        ],
+        "L_d2": [
+          "0",
+          "2",
+          "-17/8"
+        ],
+        "L_d3": [
+          "0",
+          "2",
+          "-17/8"
+        ],
+        "rowL_d1": [
+          "0",
+          "2/3",
+          "-5/6"
+        ],
+        "rowL_d2": [
+          "0",
+          "10/9",
+          "-11/9"
+        ],
+        "rowL_d3": [
+          "0",
+          "38/27",
+          "-83/54"
+        ]
+      }
+    }
+  },
+  "checks": [
+    {
+      "prop": "P1",
+      "check": "master == forward substitution (source)",
+      "pass": true,
+      "detail": {
+        "max_abs_diff": 1.7763568394002505e-15
+      },
+      "tol": 1e-12
+    },
+    {
+      "prop": "P1",
+      "check": "master == direct triangular solve with random d (source)",
+      "pass": true,
+      "detail": {
+        "max_abs_diff": 3.552713678800501e-15
+      },
+      "tol": 1e-11
+    },
+    {
+      "prop": "P1",
+      "check": "master == direct solve (raw)",
+      "pass": true,
+      "detail": {
+        "max_abs_diff": 1.3322676295501878e-15
+      },
+      "tol": 1e-11
+    },
+    {
+      "prop": "P1",
+      "check": "residual solves K(c.*r)=h  (source)",
+      "pass": true,
+      "detail": {
+        "max_abs_diff": 4.440892098500626e-16
+      },
+      "tol": 1e-12
+    },
+    {
+      "prop": "P1",
+      "check": "residual solves K(c.*r)=h  (raw)",
+      "pass": true,
+      "detail": {
+        "max_abs_diff": 8.326672684688674e-16
+      },
+      "tol": 1e-12
+    },
+    {
+      "prop": "P1",
+      "check": "d_t does not appear in v*",
+      "pass": true,
+      "detail": {
+        "max_abs_diff": 5.329070518200751e-15
+      },
+      "tol": 1e-11
+    },
+    {
+      "prop": "P1",
+      "check": "v* = y - r",
+      "pass": true,
+      "detail": {
+        "max_abs_diff": 8.881784197001252e-16
+      },
+      "tol": 1e-14
+    },
+    {
+      "prop": "P2",
+      "check": "FP(R A) = FP(A) for 5 random positive diagonals x 3 c",
+      "pass": true,
+      "detail": {
+        "max_abs_diff": 7.105427357601002e-15
+      },
+      "tol": 1e-10
+    },
+    {
+      "prop": "P2",
+      "check": "raw = row(raw)",
+      "pass": true,
+      "detail": {
+        "max_abs_diff": 8.881784197001252e-16
+      },
+      "tol": 1e-10
+    },
+    {
+      "prop": "P2",
+      "check": "source = row(source)",
+      "pass": true,
+      "detail": {
+        "max_abs_diff": 2.6645352591003757e-15
+      },
+      "tol": 1e-10
+    },
+    {
+      "prop": "P2",
+      "check": "raw != source (this instance)",
+      "pass": true,
+      "detail": {
+        "max_abs_diff": 3.479279314112992
+      },
+      "tol": null
+    },
+    {
+      "prop": "P2",
+      "check": "FP(correct(row(raw))) = FP(source)",
+      "pass": true,
+      "detail": {
+        "max_abs_diff": 1.7763568394002505e-15
+      },
+      "tol": 1e-10
+    },
+    {
+      "prop": "P2",
+      "check": "correct(row(raw)) matrix != row(source) matrix (fixed points still equal)",
+      "pass": true,
+      "detail": {
+        "max_abs_diff": 1.2441656152647433
+      },
+      "tol": null
+    },
+    {
+      "prop": "P3",
+      "check": "closed form raw  v* = y - K^{-1} diag(kappa) y",
+      "pass": true,
+      "detail": {
+        "max_abs_diff": 8.881784197001252e-16
+      },
+      "tol": 1e-12
+    },
+    {
+      "prop": "P3",
+      "check": "closed form source  v* = y - diag(kappa) K^{-1} y",
+      "pass": true,
+      "detail": {
+        "max_abs_diff": 5.551115123125783e-16
+      },
+      "tol": 1e-12
+    },
+    {
+      "prop": "P3",
+      "check": "v_src - v_raw = [K^{-1}, diag(kappa)] y",
+      "pass": true,
+      "detail": {
+        "max_abs_diff": 7.979727989493313e-17
+      },
+      "tol": 1e-12
+    },
+    {
+      "prop": "P3",
+      "check": "commutator nonzero on this instance",
+      "pass": true,
+      "detail": {
+        "commutator_inf_norm": 1.9072632965185248
+      },
+      "tol": null
+    },
+    {
+      "prop": "P3",
+      "check": "kappa constant => raw FP = source FP",
+      "pass": true,
+      "detail": {
+        "max_abs_diff": 2.220446049250313e-16
+      },
+      "tol": 1e-12
+    },
+    {
+      "prop": "P3",
+      "check": "T=2 iff (kappa1==kappa2 or k21==0) for (1.00,2.00,0.50)",
+      "pass": true,
+      "detail": {
+        "same": false,
+        "expected": false
+      },
+      "tol": 1e-12
+    },
+    {
+      "prop": "P3",
+      "check": "T=2 iff (kappa1==kappa2 or k21==0) for (2.00,2.00,0.50)",
+      "pass": true,
+      "detail": {
+        "same": true,
+        "expected": true
+      },
+      "tol": 1e-12
+    },
+    {
+      "prop": "P3",
+      "check": "T=2 iff (kappa1==kappa2 or k21==0) for (1.00,3.00,0.00)",
+      "pass": true,
+      "detail": {
+        "same": true,
+        "expected": true
+      },
+      "tol": 1e-12
+    },
+    {
+      "prop": "P4",
+      "check": "A_tt = 1 for A = diag(1/kappa) K",
+      "pass": true,
+      "detail": {
+        "diag": [
+          1.0,
+          0.9999999999999999,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "tol": 1e-14
+    },
+    {
+      "prop": "P4",
+      "check": "(I-A)^T = 0 when A_tt=1",
+      "pass": true,
+      "detail": {
+        "norm": 4.914959674321739e-19
+      },
+      "tol": 1e-12
+    },
+    {
+      "prop": "P4",
+      "check": "T layers at eta=1 hit the fixed point exactly",
+      "pass": true,
+      "detail": {
+        "max_abs_diff": 4.440892098500626e-16
+      },
+      "tol": 1e-12
+    },
+    {
+      "prop": "P4",
+      "check": "v0=0: T-1 layers already suffice (v*_1 = 0)",
+      "pass": true,
+      "detail": {
+        "max_abs_diff": 4.440892098500626e-16
+      },
+      "tol": 1e-12
+    },
+    {
+      "prop": "P4",
+      "check": "generic v0: T-1 layers do not suffice",
+      "pass": true,
+      "detail": {
+        "max_abs_diff": 0.0008485881244395532
+      },
+      "tol": null
+    },
+    {
+      "prop": "P4",
+      "check": "rho(I-Abar) = max_t |1 - Abar_tt|",
+      "pass": true,
+      "detail": {
+        "rho": 0.6471013671635635,
+        "max_diag": 0.6471013671635635
+      },
+      "tol": 1e-09
+    },
+    {
+      "prop": "P4",
+      "check": "(I-Abar)^T != 0 when Abar_tt != 1",
+      "pass": true,
+      "detail": {
+        "norm": 0.09113663440051639
+      },
+      "tol": null
+    },
+    {
+      "prop": "P4",
+      "check": "eta*A_tt=2: iterates do not converge (oscillate, eigenvalue -1)",
+      "pass": true,
+      "detail": {
+        "last_norms": [
+          2.8500000000000014,
+          3.1400636936215176,
+          3.0000000000000018
+        ]
+      },
+      "tol": null
+    },
+    {
+      "prop": "P5",
+      "check": "exponential kernel: L>0 on the causal block and 0 < Lbar_tt <= 1",
+      "pass": true,
+      "detail": {
+        "min_Lbar_diag": 0.08156435892560095,
+        "max_Lbar_diag": 1.0,
+        "max_rowsum": 12.260256969740318
+      },
+      "tol": null
+    },
+    {
+      "prop": "P5",
+      "check": "row(L) != row(K) as matrices, but FP(row(L)) = FP(K) = FP(L)",
+      "pass": true,
+      "detail": {
+        "matrix_diff": 0.9066437357486965,
+        "fp_diff": 2.220446049250313e-16
+      },
+      "tol": 1e-10
+    },
+    {
+      "prop": "P5",
+      "check": "signed kernel: Lbar_22 = 2.5 > 1 and rho(I-Lbar)=1.5 (eta=1 diverges)",
+      "pass": true,
+      "detail": {
+        "Lbar": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            -1.5,
+            2.5
+          ]
+        ],
+        "rho": 1.5
+      },
+      "tol": 1e-12
+    },
+    {
+      "prop": "P5",
+      "check": "signed kernel: depth iteration at eta=1 diverges geometrically",
+      "pass": true,
+      "detail": {
+        "v2_after_25": -15151.30097642541
+      },
+      "tol": null
+    },
+    {
+      "prop": "P5",
+      "check": "zero row sum: row(K) undefined (0/0)",
+      "pass": true,
+      "detail": {
+        "row_sum": 0.0
+      },
+      "tol": null
+    },
+    {
+      "prop": "P6",
+      "check": "exp(tilde h) = L = K/kappa_s",
+      "pass": true,
+      "detail": {
+        "max_abs_diff": 2.220446049250313e-16
+      },
+      "tol": 1e-12
+    },
+    {
+      "prop": "P6",
+      "check": "self score tilde h_tt = 0",
+      "pass": true,
+      "detail": {
+        "max_abs_diag": 1.1102230246251565e-16
+      },
+      "tol": 1e-14
+    },
+    {
+      "prop": "P6",
+      "check": "matched denominators Z^- = Z^+",
+      "pass": true,
+      "detail": {
+        "max_abs_diff": 2.220446049250313e-16
+      },
+      "tol": 1e-12
+    },
+    {
+      "prop": "P6",
+      "check": "softmax weights = row-normalised L",
+      "pass": true,
+      "detail": {
+        "max_abs_diff": 5.551115123125783e-17
+      },
+      "tol": 1e-12
+    },
+    {
+      "prop": "P6",
+      "check": "uncorrected: self score = log kappa_t (varies)",
+      "pass": true,
+      "detail": {
+        "log_kappa": [
+          0.9065404341685963,
+          0.8625739661466092,
+          0.17979075913916073,
+          0.1605883584804792,
+          1.9455190479710691,
+          1.2070533702621755,
+          0.23596694959523906
+        ]
+      },
+      "tol": null
+    },
+    {
+      "prop": "P6",
+      "check": "uncorrected with BOS b=0: mismatch e^{log kappa_t}-1 = kappa_t-1",
+      "pass": true,
+      "detail": {
+        "max_abs": 5.997262827700707
+      },
+      "tol": null
+    },
+    {
+      "prop": "P6",
+      "check": "no single BOS bias b matches all t (score is log kappa_t)",
+      "pass": true,
+      "detail": {
+        "best_b": 0.7854332693947613,
+        "max_abs_resid": 4.803905778327575
+      },
+      "tol": null
+    },
+    {
+      "prop": "P7",
+      "check": "mismatch FP = W^{-1} R W_< yhat",
+      "pass": true,
+      "detail": {
+        "max_abs_diff": 1.1102230246251565e-16
+      },
+      "tol": 1e-09
+    },
+    {
+      "prop": "P7",
+      "check": "extra term v_mismatch - v_matched = W^{-1}(R-I)W_< yhat",
+      "pass": true,
+      "detail": {
+        "max_abs_diff": 2.498001805406602e-16
+      },
+      "tol": 1e-09
+    },
+    {
+      "prop": "P7",
+      "check": "mismatch changes the fixed point (this instance)",
+      "pass": true,
+      "detail": {
+        "max_abs_diff": 0.16175521188651565
+      },
+      "tol": null
+    },
+    {
+      "prop": "P7",
+      "check": "rho_t != 1 on this instance",
+      "pass": true,
+      "detail": {
+        "rho": [
+          0.44932896411722156,
+          0.5134806441383913,
+          0.5790092738793406,
+          0.6936814834448788,
+          0.7851772179475728,
+          0.7958041245306533,
+          0.7882507305523583
+        ]
+      },
+      "tol": null
+    },
+    {
+      "prop": "P7",
+      "check": "constant rho != 1 is not a null operation (scales v*)",
+      "pass": true,
+      "detail": {
+        "note": "W v* = rho W_< yhat  =>  v* = rho v*_matched"
+      },
+      "tol": null
+    },
+    {
+      "prop": "P8",
+      "check": "rho_t -> 1 as tau -> infinity",
+      "pass": true,
+      "detail": {
+        "tau": 100.0,
+        "max_abs_rho_minus_1": 0.003004504503377081
+      },
+      "tol": 0.01
+    },
+    {
+      "prop": "P8",
+      "check": "rho_t = 1 + (u_tt-b)/(tau*t) + O(tau^-2)  [tau=2000]",
+      "pass": true,
+      "detail": {
+        "max_abs_diff": 2.2989578463139537e-08
+      },
+      "tol": 1e-05
+    },
+    {
+      "prop": "P8",
+      "check": "tau*(rho_t-1) -> (u_tt-b)/t",
+      "pass": true,
+      "detail": {
+        "lead": [
+          0.3000225011251523,
+          0.15004597915702078,
+          0.1000337110159677,
+          0.07501302698287304,
+          0.0600080354122845,
+          0.050006798714363754
+        ]
+      },
+      "tol": 0.0001
+    },
+    {
+      "prop": "P8",
+      "check": "tau -> 0 with b!=0: rho_t degenerates (|rho-1| large), not 1",
+      "pass": true,
+      "detail": {
+        "max_abs_rho_minus_1": 1.4035922178529933e+217
+      },
+      "tol": null
+    },
+    {
+      "prop": "P8",
+      "check": "tau->0 with b!=0 but a dominant past source: rho_t -> 1 (masked, not matched)",
+      "pass": true,
+      "detail": {
+        "rho": [
+          22026.465794806765,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "b": -0.5,
+        "tau": 0.05
+      },
+      "tol": 1e-06
+    },
+    {
+      "prop": "P9",
+      "check": "linear kernel has negative entries (so no positive weights)",
+      "pass": true,
+      "detail": {
+        "min_entry": -10.25830357520528,
+        "K21": 2.304334859135911
+      },
+      "tol": null
+    },
+    {
+      "prop": "P9",
+      "check": "exp(score) != K entrywise",
+      "pass": true,
+      "detail": {
+        "max_abs_diff": 132036.03519282912
+      },
+      "tol": null
+    },
+    {
+      "prop": "P9",
+      "check": "d=2: log|p_t.p_s| not additively separable (cross-difference != 0)",
+      "pass": true,
+      "detail": {
+        "cross_difference": 2.2426387198349236
+      },
+      "tol": null
+    },
+    {
+      "prop": "P9",
+      "check": "d=1, p>0: log(p_t p_s) is additively separable",
+      "pass": true,
+      "detail": {
+        "cross_difference": -2.220446049250313e-16
+      },
+      "tol": 1e-12
+    },
+    {
+      "prop": "P9",
+      "check": "source-corrected score is bilinear + column constant (separable)",
+      "pass": true,
+      "detail": {
+        "note": "tilde h_ts = p_t^T G p_s - log kappa_s"
+      },
+      "tol": null
+    },
+    {
+      "prop": "P9",
+      "check": "augmented BOS (score kappa_t) matches raw-score denominators exactly",
+      "pass": true,
+      "detail": {
+        "max_abs_diff": 0.0
+      },
+      "tol": 1e-12
+    },
+    {
+      "prop": "P9",
+      "check": "raw scores + softmax = row(K) exactly (exponential kernel)",
+      "pass": true,
+      "detail": {
+        "max_abs_diff": 0.0
+      },
+      "tol": 1e-12
+    },
+    {
+      "prop": "P10",
+      "check": "zero kernel: update is the identity, every v is a fixed point",
+      "pass": true,
+      "detail": {
+        "max_abs_diff": 0.0
+      },
+      "tol": 1e-15
+    },
+    {
+      "prop": "P10",
+      "check": "zero kernel violates kappa_t > 0",
+      "pass": true,
+      "detail": {
+        "kappa": 0.0
+      },
+      "tol": null
+    },
+    {
+      "prop": "P10",
+      "check": "rank-one kernel: v*_t = u_{t-1} y_{t-1}/u_t (raw)",
+      "pass": true,
+      "detail": {
+        "max_abs_diff": 4.440892098500626e-16
+      },
+      "tol": 1e-12
+    },
+    {
+      "prop": "P10",
+      "check": "rank-one: r_t=0 for t>=2 iff u_t y_t is constant (y_t = c/u_t)",
+      "pass": true,
+      "detail": {
+        "r": [
+          3.0,
+          0.0,
+          0.0,
+          -4.440892098500626e-16
+        ]
+      },
+      "tol": 1e-12
+    },
+    {
+      "prop": "P10",
+      "check": "rank-one kernel: v*_t = u_t y_{t-1}/u_{t-1} (source)",
+      "pass": true,
+      "detail": {
+        "max_abs_diff": 5.551115123125783e-17
+      },
+      "tol": 1e-12
+    },
+    {
+      "prop": "EX",
+      "check": "2x2 FP raw = (0,1/2)",
+      "pass": true,
+      "detail": {
+        "got": [
+          "0",
+          "1/2"
+        ]
+      },
+      "tol": null
+    },
+    {
+      "prop": "EX",
+      "check": "2x2 FP row(raw) = FP raw",
+      "pass": true,
+      "detail": {
+        "got": [
+          "0",
+          "1/2"
+        ]
+      },
+      "tol": null
+    },
+    {
+      "prop": "EX",
+      "check": "2x2 FP source = (0,1)",
+      "pass": true,
+      "detail": {
+        "got": [
+          "0",
+          "1"
+        ]
+      },
+      "tol": null
+    },
+    {
+      "prop": "EX",
+      "check": "2x2 FP row(source) = FP source",
+      "pass": true,
+      "detail": {
+        "got": [
+          "0",
+          "1"
+        ]
+      },
+      "tol": null
+    },
+    {
+      "prop": "EX",
+      "check": "2x2 depth1 with L = (0,1) = FP(source) (unit diagonal, eta=1)",
+      "pass": true,
+      "detail": {
+        "got": [
+          "0",
+          "1"
+        ]
+      },
+      "tol": null
+    },
+    {
+      "prop": "EX",
+      "check": "2x2 depth1 with row(L) = (0,1/2) != FP",
+      "pass": true,
+      "detail": {
+        "got": [
+          "0",
+          "1/2"
+        ]
+      },
+      "tol": null
+    },
+    {
+      "prop": "EX",
+      "check": "2x2 depth2 with row(L) = (0,3/4) != FP",
+      "pass": true,
+      "detail": {
+        "got": [
+          "0",
+          "3/4"
+        ]
+      },
+      "tol": null
+    },
+    {
+      "prop": "EX",
+      "check": "3x3 FP(source) = (0,2,-17/8)",
+      "pass": true,
+      "detail": {
+        "got": [
+          "0",
+          "2",
+          "-17/8"
+        ]
+      },
+      "tol": null
+    },
+    {
+      "prop": "EX",
+      "check": "3x3 depth3 with L equals FP (nilpotent, A_tt=1)",
+      "pass": true,
+      "detail": {
+        "got": [
+          "0",
+          "2",
+          "-17/8"
+        ]
+      },
+      "tol": null
+    },
+    {
+      "prop": "EX",
+      "check": "3x3 depth1 with L != FP",
+      "pass": true,
+      "detail": {
+        "L_d1": [
+          "0",
+          "2",
+          "-5/8"
+        ]
+      },
+      "tol": null
+    },
+    {
+      "prop": "EX",
+      "check": "3x3 depth1 with row(L) != depth1 with L",
+      "pass": true,
+      "detail": {
+        "L": [
+          "0",
+          "2",
+          "-5/8"
+        ],
+        "rowL": [
+          "0",
+          "2/3",
+          "-5/6"
+        ]
+      },
+      "tol": null
+    },
+    {
+      "prop": "EX",
+      "check": "3x3 depth3 with row(L) != FP",
+      "pass": true,
+      "detail": {
+        "rowL_d3": [
+          "0",
+          "38/27",
+          "-83/54"
+        ],
+        "FP": [
+          "0",
+          "2",
+          "-17/8"
+        ]
+      },
+      "tol": null
+    }
+  ]
+}

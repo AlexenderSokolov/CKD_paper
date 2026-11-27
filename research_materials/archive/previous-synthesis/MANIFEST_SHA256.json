@@ -1,0 +1,2011 @@
+{
+  "scope": "Content files, except manifest itself and verifier",
+  "file_count": 401,
+  "files": [
+    {
+      "path": "00_总图与索引/00_原稿与新增_一张总图.png",
+      "size": 449800,
+      "sha256": "43f188c4b423169b5f6057650ad1a4d25a6c1fe219eaf07b499932e753822f4a"
+    },
+    {
+      "path": "00_总图与索引/00_原稿与新增_一张总图.svg",
+      "size": 11096,
+      "sha256": "4d92990052b90ca88e581d4e36643b69f94147233c2da781c73205c8d8188b59"
+    },
+    {
+      "path": "00_总图与索引/01_新增定理完整目录_附公式.md",
+      "size": 10522,
+      "sha256": "e89633c0492da09b3ae01635b5ca2a1e792c714b653c2eb30d2ed64e08e15646"
+    },
+    {
+      "path": "00_总图与索引/01_新增定理完整目录_附公式.pdf",
+      "size": 218341,
+      "sha256": "ec68b9eb5bfc40937699de7a72252a13507eec170105624dcd35ec4c0286abd5"
+    },
+    {
+      "path": "00_总图与索引/02_原稿逐定理扩充表.md",
+      "size": 3066,
+      "sha256": "fc27861ca68942d0f9ac11a46c08c400a347692a75102dca2b5c3f009e6fb116"
+    },
+    {
+      "path": "00_总图与索引/03_已撤回和必须限定的论断.md",
+      "size": 3361,
+      "sha256": "f12938e0c2380f3f99ab2a6a48805be304bdb42a2e761dfeb03f2ecc76ef6ca5"
+    },
+    {
+      "path": "00_总图与索引/04_查看完整数学材料的入口.md",
+      "size": 2365,
+      "sha256": "c987216c5e7765b5fa968b6d743b57b4a4b55d8bc3f75bb6db1b9d04d1a04a32"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/A1_目标失配与归一化_R01/checks.py",
+      "size": 33981,
+      "sha256": "15113fa131946aaa63d2f78dd43e4c1a883423e931462ffa42182c00573db733"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/A1_目标失配与归一化_R01/limitations.md",
+      "size": 14790,
+      "sha256": "5c737948bfe8069145837ef25b755b1e23a5287c29f0c5e97370b22f86b80828"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/A1_目标失配与归一化_R01/paper_candidate.md",
+      "size": 1655,
+      "sha256": "ed554213a3cf47112f4e76d7c5c24da3eba918a8e387975e057809e835291999"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/A1_目标失配与归一化_R01/proof.md",
+      "size": 25196,
+      "sha256": "b54f13c773fc9975284fccea70117576aa993106c84c99650000093bf0070d9c"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/A1_目标失配与归一化_R01/statement.md",
+      "size": 22372,
+      "sha256": "998185abcf06d350bc83e4e30a8115160c66ea33fbabe27e6355d28a50899976"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/A2_固定点优化表述勘误_R02/check_corrections.py",
+      "size": 41684,
+      "sha256": "88ad50b4a3e6dc801a750252a1b69e081457e0a7c18ad937251ed038e79f9251"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/A2_固定点优化表述勘误_R02/limitations.md",
+      "size": 9316,
+      "sha256": "126c821e5646c14db49caed2f558fba5b6db1ad7c6b1bd49435a2471dad1ef4d"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/A2_固定点优化表述勘误_R02/paper_candidate.tex",
+      "size": 9912,
+      "sha256": "110f62f72bfbe9e93edd54389cc7404a667c2db92f2f710e93505bc41f4f9c90"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/A2_固定点优化表述勘误_R02/proof.md",
+      "size": 28661,
+      "sha256": "0cd92fabf9fdc5908c67f07c2083b25618a915dfb3936b02d99940d5d6efd17e"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/A2_固定点优化表述勘误_R02/statement.md",
+      "size": 36455,
+      "sha256": "b0630bcaccb490829737c9df70333fdd3ed09f4b8f24354bb051b7cad59583a2"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/B1_有限周期失配判据与稳态残差_R04/STOP.md",
+      "size": 5171,
+      "sha256": "1f94b18072fd5892e46bc71fcec740d90ae750c2f5a76125a1f8ea00709ae352"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/B1_有限周期失配判据与稳态残差_R04/checks.py",
+      "size": 20989,
+      "sha256": "cf76bfa20df85c4e2f2f9ec23715934248400f0f059e86f84bb2ea9b594fca96"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/B1_有限周期失配判据与稳态残差_R04/counterexamples.py",
+      "size": 16181,
+      "sha256": "beb7ca1234fec4600386965a61ed0c4ad8cbc0749672f6420e351af0790098dc"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/B1_有限周期失配判据与稳态残差_R04/limitations.md",
+      "size": 6829,
+      "sha256": "1abfd18e5df6619df655e34602dc77fbea863d4e08b82afe6f4fc42a6c002a16"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/B1_有限周期失配判据与稳态残差_R04/proof.md",
+      "size": 18702,
+      "sha256": "ae018eec25d5671a08494f6f81aabb96a505dcccbfed64649aa895013e6059fc"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/B1_有限周期失配判据与稳态残差_R04/signoff_questions.md",
+      "size": 3860,
+      "sha256": "b09d2666b5b08e154ce14e1a9ec75669531f584dbef2da46d71eb586697e3385"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/B1_有限周期失配判据与稳态残差_R04/statement.md",
+      "size": 25347,
+      "sha256": "9ac3abc8c77106ee2c7550ab47b4507cc8fbc3b2ef930579c6658803f8c4456c"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/C1_二阶共享几何结构_R01/check_blocks.py",
+      "size": 31627,
+      "sha256": "66584f8b30c3425cb38ee99b4d448231d76913f7493e6ac19cfcb48d0ec1e6ca"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/C1_二阶共享几何结构_R01/limitations.md",
+      "size": 10408,
+      "sha256": "5a73aa125b5d23d8bbaae3c814c104b5790416a82b6fcb02f38fc7678b13b211"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/C1_二阶共享几何结构_R01/paper_candidate.md",
+      "size": 5546,
+      "sha256": "01b139d222c723f867b05e9499a4c202c2d11275db5a104e9da90cdcc1b03441"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/C1_二阶共享几何结构_R01/proof.md",
+      "size": 26358,
+      "sha256": "3f822b0e387b6c7728ed0f44b38e9034d6a067ea1362d31ea19b432b1580c084"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/C1_二阶共享几何结构_R01/statement.md",
+      "size": 43969,
+      "sha256": "7e9f37f71a1e1c244101310c4c12dee15d0abd76d8f03cd3802f15b5a00b9dff"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/C2_双头实现及深度条件_R02/check_heads.py",
+      "size": 55638,
+      "sha256": "bc5fbc22537cfb12147263a05222adb95153ca210e3105638797bfe82cd993d1"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/C2_双头实现及深度条件_R02/limitations.md",
+      "size": 11641,
+      "sha256": "c2151f98d4e22d7bcc3ad6f70de508b5e4d567813be82d8f7a6935294e348f3d"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/C2_双头实现及深度条件_R02/paper_candidate.tex",
+      "size": 9980,
+      "sha256": "fa4ed61814dd70cf1136d9b686ccf4189e2b21365845a912c506cdb58391097d"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/C2_双头实现及深度条件_R02/proof.md",
+      "size": 26884,
+      "sha256": "d07b53abca522a888c4b60751d13e28b11f321056fc409b3d568cab8e7f531c9"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/C2_双头实现及深度条件_R02/statement.md",
+      "size": 20566,
+      "sha256": "a9bf7c085bf7cc5ae7bec2b5b169284e6e6003dac5a472a5c2676d91032cabbf"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/C3_共享几何误差预算_R02/check_scale.py",
+      "size": 54560,
+      "sha256": "fcc291308c2a2f56a335dfc92a607c6d9b384dbe657dbf725728cc5015187b48"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/C3_共享几何误差预算_R02/limitations.md",
+      "size": 7962,
+      "sha256": "6dc29ea7a6b2ac87ad07dcc23ab8e56e4eb0703ceec2f7e53ff8042cd066b579"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/C3_共享几何误差预算_R02/paper_candidate.tex",
+      "size": 10143,
+      "sha256": "af91477f508efa89355d7442b61b6969fe7b8a4168589bbbc8d8148dd40637a4"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/C3_共享几何误差预算_R02/proof.md",
+      "size": 31211,
+      "sha256": "dc1da812a9ed929e68c785634e069974b736290ddcc1ba9b7f8dd529d2344b98"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/C3_共享几何误差预算_R02/statement.md",
+      "size": 34137,
+      "sha256": "7a01eacc9bb3da089c10f1c10b31e831176023f01e7c449c1dac45d0f074e79c"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/D1_预测一致但算子不恢复_R01/limitations.md",
+      "size": 13307,
+      "sha256": "5f477b616fd42df42ba26286deba0996d400824d334f7f2ccf7ce4596355f2d5"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/D1_预测一致但算子不恢复_R01/paper_candidate.md",
+      "size": 4675,
+      "sha256": "90d3aadbc3ed8ce7a0754f39e97fca4d16c9f690631eda78261941a4c2e11c8e"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/D1_预测一致但算子不恢复_R01/proof.md",
+      "size": 22944,
+      "sha256": "23c513969597247dbf3eae8fc1e32dfbca3a08376806e0c79ba3a43f56b81062"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/D1_预测一致但算子不恢复_R01/statement.md",
+      "size": 25596,
+      "sha256": "ba37ce91a1ed89925f6d77daa24639c9eeb75a9a25ffa530e26562b6436c3d50"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/D1_预测一致但算子不恢复_R01/verify_exact.py",
+      "size": 12873,
+      "sha256": "c7757947409c9b8eae234559938988f76e4fe6b66b7ba973bee84e2c51499d09"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/D1_预测一致但算子不恢复_R01/verify_numeric.py",
+      "size": 14243,
+      "sha256": "786d7bea378abe16b831d341c659b5c2063443005f6cf15e586e0a54d7474940"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/D2_算子极限与固定深度核验_R04/ERRATA.md",
+      "size": 1614,
+      "sha256": "ccd88637d4c5bb5a29eff0d0c557b9e34fdf4bcb9293eec9fe96d16fd3dc4d8f"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/D2_算子极限与固定深度核验_R04/counterexamples.py",
+      "size": 15798,
+      "sha256": "0474d3654bd00f866cb6f83e336f1d76704a03720563237f4693251d19d00b3d"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/D2_算子极限与固定深度核验_R04/limitations.md",
+      "size": 9952,
+      "sha256": "fc886bd3c6c4f420018da7fc9cbf13c555afed47ea885a2d418b61a64663fc17"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/D2_算子极限与固定深度核验_R04/proof.md",
+      "size": 28835,
+      "sha256": "26df2faa32787fea3e4593b14b6a9dedf0dcd02f82e9a8938e83da10017c029d"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/D2_算子极限与固定深度核验_R04/statement.md",
+      "size": 19566,
+      "sha256": "aec0bfe098b6ad36ad3f11dc954b4f19483e92098bcec2e95aa835c396ad1ec7"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/D3_周期缺口与RKHS二次曲面判据_R04/ERRATA.md",
+      "size": 1175,
+      "sha256": "1e83b9cce563758855b2dc874828d3b690d064b2afab3ca1e1520b88c8d79fb8"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/D3_周期缺口与RKHS二次曲面判据_R04/counterexamples.py",
+      "size": 12094,
+      "sha256": "b87458631f0202cbfaf9f61da79e3297d19f2eb8c479d7a398b6175fdbeba5d0"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/D3_周期缺口与RKHS二次曲面判据_R04/limitations.md",
+      "size": 5662,
+      "sha256": "8de432cbc18658abd5015ae864025b05d4b31441107f5bc5322659b841de60ce"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/D3_周期缺口与RKHS二次曲面判据_R04/proof.md",
+      "size": 25166,
+      "sha256": "76d9ee049bc647b22b04e252cd838672e9f442c68a4784606ff8161bba7c6d6f"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/D3_周期缺口与RKHS二次曲面判据_R04/signoff_questions.md",
+      "size": 7519,
+      "sha256": "9695cde0021c069f09f1acb4521145e645e18a085acb0eedd6485caf31c13703"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/D3_周期缺口与RKHS二次曲面判据_R04/statement.md",
+      "size": 19645,
+      "sha256": "0bfcfb1559ed325a350b81f9128424f765577840a307270b9263eeb3692d1693"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/D4_算子与PE第二审/R03_二次证明原文.md",
+      "size": 14494,
+      "sha256": "f33cf9ec3024d567e3f96df3c95921dde90d62321b643753cba22de967542e8c"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/D4_算子与PE第二审/R04_二次证明原文.md",
+      "size": 32255,
+      "sha256": "c149d4af45fee1b77c1f82eeee4766331fe568b4ceb28b84c232943c0d95168a"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/E1_持续激励与投影积_R04/checks.py",
+      "size": 28185,
+      "sha256": "6885cd99e04a6ed8846a667aa3f8d9121bd44cdc814c5d33d7281e12839761a5"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/E1_持续激励与投影积_R04/limitations.md",
+      "size": 6569,
+      "sha256": "77107d9e0ddb49baca0e78aade7e5f5c2a880d332590160e11bcbeec89f33ddb"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/E1_持续激励与投影积_R04/proof.md",
+      "size": 25358,
+      "sha256": "cb3138628032a94de035a9cc3c07c565fbf384b16140c2d7e28dfa6aab9c591e"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/E1_持续激励与投影积_R04/signoff_questions.md",
+      "size": 5024,
+      "sha256": "f8cb59004ade7267bd0dc9ac96878e08d2300e83cdd801aaab69b4bc6fecd937"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/E1_持续激励与投影积_R04/statement.md",
+      "size": 16224,
+      "sha256": "87cc76d834b8fa249e39cec7644535ac72dc41918f5c040cf299be0be4edb1f9"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/E2_持续激励初始定理_R02/check_windows.py",
+      "size": 28707,
+      "sha256": "08ae1e60ae2096520b325f0b476909270d0ead698b39c9fb0ea254354be2c7a1"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/E2_持续激励初始定理_R02/limitations.md",
+      "size": 7936,
+      "sha256": "d9271af503f75bcc267101f3db9558827e1bbb5d2da9a52c3c7bbb4322786ef2"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/E2_持续激励初始定理_R02/proof.md",
+      "size": 32771,
+      "sha256": "e15361a09e8fdee390ae8a688ff0e0e9b0b8eb878de8ee631c2a04b45298c3c0"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/E2_持续激励初始定理_R02/statement.md",
+      "size": 12442,
+      "sha256": "339a45b429b0770ac5e67d7d74492b8ca8496e0608dda02b4220b26b840ce167"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/F1_旧稿证明修正_R03/limitations.md",
+      "size": 8149,
+      "sha256": "8eb10ca1185dbac4732460971f540aeb25377d1dd2156ba389efcceea3c4e4b3"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/F1_旧稿证明修正_R03/patch_suggestions.tex",
+      "size": 23036,
+      "sha256": "c8871cc910b1f517464dc64431cf289d296d16ec501f36d83acb489005054144"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/F1_旧稿证明修正_R03/proof.md",
+      "size": 33926,
+      "sha256": "dac5d2d8a2ae2308783ce8c1433d6aa27d8eb886fab03ff67b817c76f8ca94d7"
+    },
+    {
+      "path": "01_按新增定理分组_陈述与完整证明/F1_旧稿证明修正_R03/statement.md",
+      "size": 22876,
+      "sha256": "fd25a096b89deabbfc71002261ba0cdb6a9d573a339e95840f6e43c55008bd89"
+    },
+    {
+      "path": "02_完整数学证明合订本.md",
+      "size": 676041,
+      "sha256": "3f8a5cdc09495ffe337694f348052532b06c45e22227b05163d0b428a06786c7"
+    },
+    {
+      "path": "03_实验源码与证明核验/README_实验协议原文.md",
+      "size": 12683,
+      "sha256": "efd53efe1fba5143fd435212d853bb66e5d697fd5be03dce86a3512fc438c9d3"
+    },
+    {
+      "path": "03_实验源码与证明核验/finite_depth_grid.py",
+      "size": 21215,
+      "sha256": "9270b71ebdb3e814026eb0fdd7427bd57e5f350c2754c89ce002d29b10f68ffa"
+    },
+    {
+      "path": "03_实验源码与证明核验/matched_affine_counterexample.py",
+      "size": 12379,
+      "sha256": "ebb76d67cc596b7bb44298795433cb0db2b04d91fae51cd7559e02304b3ce03a"
+    },
+    {
+      "path": "03_实验源码与证明核验/reproduce_fig1.py",
+      "size": 12794,
+      "sha256": "e70ef41265ab2a14643ec6e4a525f36c4a95fbcc3674103db3783926c4931487"
+    },
+    {
+      "path": "03_实验源码与证明核验/reproduce_table1.py",
+      "size": 18098,
+      "sha256": "5cbdf0a71f32d60a4a044ea4db76fc35f0742627c0b82e76714bd0020bb4aa0c"
+    },
+    {
+      "path": "03_实验源码与证明核验/原始输出/a5_exact_check.csv",
+      "size": 3607,
+      "sha256": "8bfdb311539f8c55b65b1815ebee68d40644fc866bc59118021828443bb6c079"
+    },
+    {
+      "path": "03_实验源码与证明核验/原始输出/affine_counterexample.csv",
+      "size": 27993,
+      "sha256": "a70ccfc1ee602abfd455f1889c59db020123a3bc29e94ada15ea271b8e9bb801"
+    },
+    {
+      "path": "03_实验源码与证明核验/原始输出/affine_counterexample.json",
+      "size": 1799,
+      "sha256": "e6b6fbc6f3495cceac46a114a302ac921e2ac6b361c798ba9ea2b769b2553d3b"
+    },
+    {
+      "path": "03_实验源码与证明核验/原始输出/fig1_comparison.json",
+      "size": 1953,
+      "sha256": "cca6f72a2c6e343f9e7ea7e763baae6be5f2d5949c173777706d096bbfef37a4"
+    },
+    {
+      "path": "03_实验源码与证明核验/原始输出/fig1_reproduced.csv",
+      "size": 27747,
+      "sha256": "0b993703bf6fb59f673e7155a0ed0556e4120a81ff27d3d8ca905faae3b21eed"
+    },
+    {
+      "path": "03_实验源码与证明核验/原始输出/finite_depth_grid.csv",
+      "size": 83743,
+      "sha256": "462e6fd4853a56507ef2ce33e4560185ceb3058fb816d096e9767da9716a049e"
+    },
+    {
+      "path": "03_实验源码与证明核验/原始输出/finite_depth_grid.json",
+      "size": 783,
+      "sha256": "825e44bb90a672dc84006b4bc7b2034a358a50ba3ca29e5bccd4a91509a19213"
+    },
+    {
+      "path": "03_实验源码与证明核验/原始输出/geometry.csv",
+      "size": 415,
+      "sha256": "a17e656f7c9776e6df6ed07942b512dee6d55b07a7927ef2c9d15b8942553bc9"
+    },
+    {
+      "path": "03_实验源码与证明核验/原始输出/normalization.csv",
+      "size": 38086,
+      "sha256": "16aae90b518111a4395e5df5e614aabe2c24bfc4367fb7fc53e109bc5479d7e6"
+    },
+    {
+      "path": "03_实验源码与证明核验/原始输出/table1_comparison.json",
+      "size": 11336,
+      "sha256": "f978fb7591b58884d6d137e94c4735bc84a2e33a3e54c441d07c40814f941322"
+    },
+    {
+      "path": "03_实验源码与证明核验/原始输出/table1_ensemble.csv",
+      "size": 2024,
+      "sha256": "295a35f1d956e2c1b555cf2214f72adc9809054d0ed857516ff3ed0ff4541c3d"
+    },
+    {
+      "path": "03_实验源码与证明核验/原始输出/table1_per_prompt.csv",
+      "size": 5035,
+      "sha256": "d240a11151fdb6dffe9acae83a472a7c4881a157addc73a5af1fe025775e3b9f"
+    },
+    {
+      "path": "03_实验源码与证明核验/原始输出/table1_reproduced.csv",
+      "size": 334,
+      "sha256": "2e512a28693a7f9dcfd565969d65f967fada0d18c586d6c5f52f879eeb74d709"
+    },
+    {
+      "path": "03_实验源码与证明核验/验证命令与运行范围.md",
+      "size": 1176,
+      "sha256": "2f4119e1745cce100d8ff89fd4e9b9f31f4b6202bfbb3087fb3581e1cb836643"
+    },
+    {
+      "path": "04_数学合作者审阅/R04_逐命题判定.csv",
+      "size": 14752,
+      "sha256": "e345ff17f0bc9e5312a9285e6dd070ff65202710f570e96293a8a981efb2fd7e"
+    },
+    {
+      "path": "04_数学合作者审阅/ROUND04_SIGNOFF_PACKET_全文.md",
+      "size": 23791,
+      "sha256": "87965b011a35a0575a8280f2ce03cf3047cbb3275482f3e8319ec1a87f1f33a1"
+    },
+    {
+      "path": "04_数学合作者审阅/ROUND04_SIGNOFF_PACKET_全文.pdf",
+      "size": 244064,
+      "sha256": "6bc63a8ef2d414b1291ef4fef612ba893297334fcad0f7b0659662942395556f"
+    },
+    {
+      "path": "04_数学合作者审阅/发送说明与核查优先级.md",
+      "size": 2176,
+      "sha256": "606b7681a6eb8e7b420c14c4e721f88b18d09e56a2e60057af9f289a36fd8d1e"
+    },
+    {
+      "path": "05_论文候选LaTeX/R02_论文候选全稿.tex",
+      "size": 69385,
+      "sha256": "a1fafcd8eae2ee870a33203a2e440ced6206c68d68e178010d6b0aaadd7c5f4e"
+    },
+    {
+      "path": "05_论文候选LaTeX/R03_八页结构方案.md",
+      "size": 12764,
+      "sha256": "d7becacc1841db11168ffa098e8bbc3ba9eaab97cc38fd1d3f03598947b6538f"
+    },
+    {
+      "path": "05_论文候选LaTeX/R04_论文候选全稿.tex",
+      "size": 23559,
+      "sha256": "bd2eb4b219489c83901f303aed40bc9d1cfd2744c396a5577a5ad60c67d78bc9"
+    },
+    {
+      "path": "06_审查与论文定位/R01_独立审查.md",
+      "size": 6823,
+      "sha256": "ee9da8c3264401d6fcd42c910c13ca9e6fb9131075c07625a1932f5c6307dd24"
+    },
+    {
+      "path": "06_审查与论文定位/R02_独立审查.md",
+      "size": 7491,
+      "sha256": "7bce516f82f03b4c3bba243ef3b80fcd8faf6d0b5b97fe2461fa300274ff2f8c"
+    },
+    {
+      "path": "06_审查与论文定位/R03_独立审查.md",
+      "size": 8608,
+      "sha256": "fe472d1aff50730973590b051a49158da351c98a9f7f268c69ee94665644b580"
+    },
+    {
+      "path": "06_审查与论文定位/R04_修正清单.md",
+      "size": 2824,
+      "sha256": "77d780f43d0b1c6be7b4e32bae8259f85fd0f622db257d6d7461eb9ce5dcf5f6"
+    },
+    {
+      "path": "06_审查与论文定位/R04_文献优先权结论.md",
+      "size": 22157,
+      "sha256": "d4839b5302175597f9a797157ad07873c998cb800457115a6fa2c52aeccfe509"
+    },
+    {
+      "path": "06_审查与论文定位/R04_经理独立纠错.md",
+      "size": 7741,
+      "sha256": "15f82ea1c8eb8f0a0f5521c40f0f3244ad5b7638d89768693809b36587e9379a"
+    },
+    {
+      "path": "07_原论文源码_完整/ckd_two_lag_revised.tex",
+      "size": 2511,
+      "sha256": "e1ebf93aa7ac9fda750e63685b9d1ec2f63e6efd8d0b52d73dbd8c246c2f81db"
+    },
+    {
+      "path": "07_原论文源码_完整/data/geometry.csv",
+      "size": 415,
+      "sha256": "a17e656f7c9776e6df6ed07942b512dee6d55b07a7927ef2c9d15b8942553bc9"
+    },
+    {
+      "path": "07_原论文源码_完整/data/normalization.csv",
+      "size": 38086,
+      "sha256": "16aae90b518111a4395e5df5e614aabe2c24bfc4367fb7fc53e109bc5479d7e6"
+    },
+    {
+      "path": "07_原论文源码_完整/references.bib",
+      "size": 11449,
+      "sha256": "a8a7f3636f3f369189e5379399bd57b8f138bab575bf9afb0ce290bce859d5d9"
+    },
+    {
+      "path": "07_原论文源码_完整/sections/01_introduction.tex",
+      "size": 2499,
+      "sha256": "a6de017b7478fe79441e36a5c50f07e97cb28ee766312065349772f1913de085"
+    },
+    {
+      "path": "07_原论文源码_完整/sections/02_framework.tex",
+      "size": 3570,
+      "sha256": "98b076b4fe3f2ae87b9094ee43fc8063e538f26bbb17d57c1efbc82e680790e4"
+    },
+    {
+      "path": "07_原论文源码_完整/sections/03_main_results.tex",
+      "size": 5952,
+      "sha256": "8e0a2ae90d74032e0ca2dff417d6bae9937e5638cee277397fc02298b3fd40b7"
+    },
+    {
+      "path": "07_原论文源码_完整/sections/04_numerical_illustration.tex",
+      "size": 1544,
+      "sha256": "87631e84b91728e42d16508ac59c4d0f4c0308b803188a62a04bdc60adf2bbed"
+    },
+    {
+      "path": "07_原论文源码_完整/sections/appendix_core.tex",
+      "size": 5811,
+      "sha256": "ea5cd0c81102f0736b4af06d4e95c0357d1489375600f3d33bded73038cb375e"
+    },
+    {
+      "path": "07_原论文源码_完整/sections/geometry_rows.tex",
+      "size": 334,
+      "sha256": "18a92259f8a3a1ee15992790cb2a208cd449debe18cd2faae3b23bafd899aeac"
+    },
+    {
+      "path": "07_原论文源码_完整/原论文PDF.pdf",
+      "size": 292275,
+      "sha256": "ee83253b767fc25ed728086eb54fb880289b721e983978ca0b3d4555143ce855"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/00_CROSSREF.csv",
+      "size": 8393,
+      "sha256": "f823012b68295bab4b0ff2763985350134283be4fb3d5f3ba1328834777a001d"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/00_D5_EXEC_SUMMARY.md",
+      "size": 4044,
+      "sha256": "1ce03dbe43b3709049bacc68719df2e774c4ffcdaa9dd62b325787dacd57a90c"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/00_SOURCE_AUDIT.csv",
+      "size": 7076,
+      "sha256": "e36b2dce6577ca90f599af44532060318513488187431624cedeadc4aeef870e"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/00_WORK_MAP.md",
+      "size": 62978,
+      "sha256": "9665a05e0ff9d795c7d756cf9e054b9e6e4941f81dea929a145ea8cf461a2065"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/00_audit_checks.json",
+      "size": 2886,
+      "sha256": "46bc94ec28ddbf0e3f6e85fa6866d672102035728396a5744c51f6ab0c569ec2"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/00_audit_checks.py",
+      "size": 9755,
+      "sha256": "3c9fbf8beaa63a5190afd06714a07e94fb85d87f3043f0fd50dd387dccd9d146"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/00_cross_task_check.json",
+      "size": 3454,
+      "sha256": "ea2ab619fbaaa30e9c02701427d45018c617106145fa757a49c0027d56ccca6d"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/00_cross_task_check.py",
+      "size": 10556,
+      "sha256": "121f7e78bbf9f7e19cbb96c5fb447b4ec88e19fc4382c154adce8e11363afbdd"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/00_integrity_check.json",
+      "size": 21872,
+      "sha256": "df920ceca8210f4795507d36de18512cc47881ba4b1cefb9cd3bc1dd282d5cf2"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/00_integrity_check.py",
+      "size": 6886,
+      "sha256": "bf8ce0f66ca57aff79b07fd0c7b1feef96698a983c12d0ea9cd003915fc30c7c"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/A_normalization/00_SUMMARY.md",
+      "size": 12523,
+      "sha256": "404ff3a42779240081c6348cd9026e8b88c9730921d6e4c26c9c920acb500cd2"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/A_normalization/checks.py",
+      "size": 33981,
+      "sha256": "15113fa131946aaa63d2f78dd43e4c1a883423e931462ffa42182c00573db733"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/A_normalization/limitations.md",
+      "size": 14790,
+      "sha256": "5c737948bfe8069145837ef25b755b1e23a5287c29f0c5e97370b22f86b80828"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/A_normalization/paper_candidate.md",
+      "size": 1655,
+      "sha256": "ed554213a3cf47112f4e76d7c5c24da3eba918a8e387975e057809e835291999"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/A_normalization/proof.md",
+      "size": 25196,
+      "sha256": "b54f13c773fc9975284fccea70117576aa993106c84c99650000093bf0070d9c"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/A_normalization/results.json",
+      "size": 21588,
+      "sha256": "739cb0919a415273a14d6a30b473ab220bd3281ee735095ae24078ba5f466e09"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/A_normalization/run.log",
+      "size": 4360,
+      "sha256": "3cc1e6a0ded6b40613e7fb6cb270499ea8f9b68111c697c80bbf30710d7de97e"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/A_normalization/statement.md",
+      "size": 22372,
+      "sha256": "998185abcf06d350bc83e4e30a8115160c66ea33fbabe27e6355d28a50899976"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/B_operator_gap/README.md",
+      "size": 2265,
+      "sha256": "54ec206a111be6f77845defea53810a182ef6d0c33b0704858a6a098b05e44a3"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/B_operator_gap/exact_verify.log",
+      "size": 2625,
+      "sha256": "c280a1c070e651e15127e10dc63cf3bd87983668b256ef5c35280b5bbbfdf7b7"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/B_operator_gap/limitations.md",
+      "size": 13307,
+      "sha256": "5f477b616fd42df42ba26286deba0996d400824d334f7f2ccf7ce4596355f2d5"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/B_operator_gap/numeric_verify.log",
+      "size": 2650,
+      "sha256": "95d564dea21a30d1c0060fadc2a1422e85fb9a281e32fca9d5ddf005bb444591"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/B_operator_gap/paper_candidate.md",
+      "size": 4675,
+      "sha256": "90d3aadbc3ed8ce7a0754f39e97fca4d16c9f690631eda78261941a4c2e11c8e"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/B_operator_gap/proof.md",
+      "size": 22944,
+      "sha256": "23c513969597247dbf3eae8fc1e32dfbca3a08376806e0c79ba3a43f56b81062"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/B_operator_gap/results/exact_verify.json",
+      "size": 3899,
+      "sha256": "7d29d4e116bd784f0914703c9c16c2f8fcb8e59c3d3b89998f66b3ea40f5f972"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/B_operator_gap/results/numeric_verify.json",
+      "size": 3414,
+      "sha256": "1c59320ae40414cb583358122ba87edf04b5c607b3a83dd2bd757e5474c89bcc"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/B_operator_gap/results.json",
+      "size": 12189,
+      "sha256": "d1a8798bad4b97b89991e414ae890980ca0f75f10a22ad9e527486886a59c6e3"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/B_operator_gap/run_all.py",
+      "size": 8031,
+      "sha256": "56b509ceca435d661dd530f27083224dbec66b7f61aa1b2bc2e0432319dd6efe"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/B_operator_gap/statement.md",
+      "size": 25596,
+      "sha256": "ba37ce91a1ed89925f6d77daa24639c9eeb75a9a25ffa530e26562b6436c3d50"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/B_operator_gap/summary.md",
+      "size": 8895,
+      "sha256": "15362571c09116383411b3a6c41ce858323f7808abbc632f8bc571c38f441647"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/B_operator_gap/verify_exact.py",
+      "size": 12873,
+      "sha256": "c7757947409c9b8eae234559938988f76e4fe6b66b7ba973bee84e2c51499d09"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/B_operator_gap/verify_numeric.py",
+      "size": 14243,
+      "sha256": "786d7bea378abe16b831d341c659b5c2063443005f6cf15e586e0a54d7474940"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/C_shared_geometry/SUMMARY.md",
+      "size": 9634,
+      "sha256": "15b762d86dcf1dad0de75fa85cad6fde983f852aff891cac0c9426b739e4a02a"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/C_shared_geometry/build_results.py",
+      "size": 10168,
+      "sha256": "e1d7265957ce766e4837fe027f541b0abff3f08dcf9fc887b10528d9b3349056"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/C_shared_geometry/check_blocks.log",
+      "size": 49322,
+      "sha256": "8905c7f33b8d8412bbd3ec50e758889b4cb3424202878159a635f51f2b6014a8"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/C_shared_geometry/check_blocks.py",
+      "size": 31627,
+      "sha256": "66584f8b30c3425cb38ee99b4d448231d76913f7493e6ac19cfcb48d0ec1e6ca"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/C_shared_geometry/check_blocks_output.json",
+      "size": 49322,
+      "sha256": "8905c7f33b8d8412bbd3ec50e758889b4cb3424202878159a635f51f2b6014a8"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/C_shared_geometry/limitations.md",
+      "size": 10408,
+      "sha256": "5a73aa125b5d23d8bbaae3c814c104b5790416a82b6fcb02f38fc7678b13b211"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/C_shared_geometry/paper_candidate.md",
+      "size": 5546,
+      "sha256": "01b139d222c723f867b05e9499a4c202c2d11275db5a104e9da90cdcc1b03441"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/C_shared_geometry/proof.md",
+      "size": 26358,
+      "sha256": "3f822b0e387b6c7728ed0f44b38e9034d6a067ea1362d31ea19b432b1580c084"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/C_shared_geometry/results.json",
+      "size": 59877,
+      "sha256": "fe3428bee9b503dc9efb3e34c77503d2aff72bad9241da2cfc462d54b763c010"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/C_shared_geometry/statement.md",
+      "size": 43969,
+      "sha256": "7e9f37f71a1e1c244101310c4c12dee15d0abd76d8f03cd3802f15b5a00b9dff"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/ROUND_01_REPORT.md",
+      "size": 49325,
+      "sha256": "7df2b7604e99819e538cc72e68d3ba438dec7d42d4000c39065d7b8ff6ddb745"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/logs/00_cross_task_check.log",
+      "size": 1315,
+      "sha256": "316307fa0d7ca9880b307234da83d88d14a8219e1cf994b3f509a6903c884b4e"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/logs/00_integrity_check.log",
+      "size": 277,
+      "sha256": "29c6b876c639cc46576e1d3dddfee7a3c34c013a6f8bc77ddf3b6ee5b130db43"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/logs/00_verify_inputs.log",
+      "size": 271,
+      "sha256": "5d457a6827c7941d6070d41e759194d6f3e61b985f1f5abc82f1d2eb3a80e895"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/logs/A_checks.log",
+      "size": 4356,
+      "sha256": "a17180b8c7e57cbf15af9bb1cd136ef7e29b4417346a83e250cbad012afd2999"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/logs/B_run_all.log",
+      "size": 326,
+      "sha256": "f3bc5b119567efcfb5b7465f3535b06b2b9c81784d67efc2e94c22f644950840"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/logs/B_verify_exact.log",
+      "size": 2904,
+      "sha256": "d7b735d16fe2f36f059b2d03ceac4f8ef5ddd808bbf60b0e4c89b9c1a687e89b"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/logs/B_verify_numeric.log",
+      "size": 2949,
+      "sha256": "8450882d73919b2e2bb828c64183e72e882fcd58c2bdeb354e4b905601230c2c"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/logs/C_build_results.log",
+      "size": 383,
+      "sha256": "b3d19ab0880a621c6036097a78dbad7e1f454413e278a2d4fde76fa7db3d5d1c"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/logs/C_check_blocks.log",
+      "size": 62174,
+      "sha256": "a539bed505fddd91dd7ab8d20f6d4c84cd5f6ed01d26668a470d521ff89fabc9"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/logs/D1_audit_checks.log",
+      "size": 3178,
+      "sha256": "021d5554a2d2b0f6e1ddea14a1af83368898836d7a4805a6ef3a3406ee266f08"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/logs/snapshots_D1_D4/A_results.D2.json",
+      "size": 21588,
+      "sha256": "5c6fe340d55b2f2e7f342a7cf3003809def04c69a781b6847c18b95f8586ba97"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/logs/snapshots_D1_D4/A_run.D2.log",
+      "size": 4360,
+      "sha256": "3cc1e6a0ded6b40613e7fb6cb270499ea8f9b68111c697c80bbf30710d7de97e"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/logs/snapshots_D1_D4/B_exact_verify.D3.log",
+      "size": 2625,
+      "sha256": "c280a1c070e651e15127e10dc63cf3bd87983668b256ef5c35280b5bbbfdf7b7"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/logs/snapshots_D1_D4/B_numeric_verify.D3.log",
+      "size": 2650,
+      "sha256": "95d564dea21a30d1c0060fadc2a1422e85fb9a281e32fca9d5ddf005bb444591"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/logs/snapshots_D1_D4/B_results.D3.json",
+      "size": 12183,
+      "sha256": "0416377c5baa9b0fd223ab780595d5aff4b0c1dea823f10168ca5b101c280758"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/logs/snapshots_D1_D4/C_check_blocks.D4.log",
+      "size": 49322,
+      "sha256": "14c25e25aa13d3d5094aec654eb736321a05ca9f07dd1d07ee935e99381ec528"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/logs/snapshots_D1_D4/C_results.D4.json",
+      "size": 59877,
+      "sha256": "94fd7f7581399b8c642ba1e33b4db87549f62a3a12117536b6bbc1f2f8e28083"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R01/logs/snapshots_D1_D4/D1_00_audit_checks.json",
+      "size": 2886,
+      "sha256": "46bc94ec28ddbf0e3f6e85fa6866d672102035728396a5744c51f6ab0c569ec2"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/00_R02_EXEC_SUMMARY.md",
+      "size": 3193,
+      "sha256": "96344ee8f0c276f23a31ec1d2c3f1479b5abb2d8cf31683ae48716ca8c31dd55"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/00_R02_INPUT_MAP.csv",
+      "size": 1143,
+      "sha256": "02f7639a9bba604dd37ce4720425f72a10da641b97ee464b5d660ed2fa79f49e"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/00_R02_INTEGRITY.json",
+      "size": 8965,
+      "sha256": "fafd5d0c2bf8d815e06ee961229c72c0ecbfe526014c41b6f4c5ab3d1d880a02"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/00_R02_MANIFEST.csv",
+      "size": 9526,
+      "sha256": "b90f279cf94cbd37f1fdd78527be9944f83621f10bfc398f15e3d92b6d141cf0"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/00_R02_VERIFICATION.csv",
+      "size": 1558,
+      "sha256": "fe19b10697997e3343e07f2301db2f8366ed7a081b8615ed025c13b33b02024f"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/04_INDEPENDENT_REVIEW/REVIEW_MATRIX.csv",
+      "size": 9752,
+      "sha256": "58f04978ede0cc8bd76b3da30e3876c3e38a095e54b945c4901da84a791c82b0"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/04_INDEPENDENT_REVIEW/REVIEW_REPORT.md",
+      "size": 27575,
+      "sha256": "9535ca803c87c59515dfedf0ccb07d0d70f1e41f806e6afc13118ddfc64df67e"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/04_INDEPENDENT_REVIEW/logs/d1_check_corrections.log",
+      "size": 11964,
+      "sha256": "b4a62441d4c0d3168d46c0153a3e3ab4e75a2b16ea4e41f1970c17723d887a66"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/04_INDEPENDENT_REVIEW/logs/d2_check_heads.log",
+      "size": 6259,
+      "sha256": "f50eaa54126596ad90a371e29ab777aee09b1a37ab0b95416d1a44560dc92a19"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/04_INDEPENDENT_REVIEW/logs/d3_check_scale.log",
+      "size": 8147,
+      "sha256": "1e9f9045a7024e1a323fb0882ad2a2f56634570c75f2342b7c56ee6757b00fbf"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/04_INDEPENDENT_REVIEW/logs/review_checks.rerun.log",
+      "size": 3045,
+      "sha256": "84b5c09e24004be1faf70930365a2f238f9c800bfa595bf5d30e61a95a31a2eb"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/04_INDEPENDENT_REVIEW/review_checks.log",
+      "size": 3045,
+      "sha256": "bdc173bae63a12d6b4b2c792e93f9ed879f13e018fa94d802425cc213a989ebd"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/04_INDEPENDENT_REVIEW/review_checks.py",
+      "size": 36597,
+      "sha256": "45f502c7dd777c46869855ec5316c5c27eecb4f86c1a2899af02367e8534bc07"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/04_INDEPENDENT_REVIEW/review_results.json",
+      "size": 10758,
+      "sha256": "83f453fac48868e66ccc0c38eddd1f6fe932aa2d0fb53ce4ecaede0cf3e370cc"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/A_corrections/check_corrections.py",
+      "size": 41684,
+      "sha256": "88ad50b4a3e6dc801a750252a1b69e081457e0a7c18ad937251ed038e79f9251"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/A_corrections/limitations.md",
+      "size": 9316,
+      "sha256": "126c821e5646c14db49caed2f558fba5b6db1ad7c6b1bd49435a2471dad1ef4d"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/A_corrections/logs/check_corrections.log",
+      "size": 11941,
+      "sha256": "bdcdf4b861c1a8f9f048cb9a3840c549e1a4abaab294ae5547725d052d36133b"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/A_corrections/paper_candidate.tex",
+      "size": 9912,
+      "sha256": "110f62f72bfbe9e93edd54389cc7404a667c2db92f2f710e93505bc41f4f9c90"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/A_corrections/proof.md",
+      "size": 28661,
+      "sha256": "0cd92fabf9fdc5908c67f07c2083b25618a915dfb3936b02d99940d5d6efd17e"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/A_corrections/results.json",
+      "size": 28968,
+      "sha256": "5eafbb1ec173841ad07992623b88aa45dc22c6de53635b259ff830ebf3127d3e"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/A_corrections/statement.md",
+      "size": 36455,
+      "sha256": "b0630bcaccb490829737c9df70333fdd3ed09f4b8f24354bb051b7cad59583a2"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/B_corollary2_bridge/check_heads.py",
+      "size": 55638,
+      "sha256": "bc5fbc22537cfb12147263a05222adb95153ca210e3105638797bfe82cd993d1"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/B_corollary2_bridge/limitations.md",
+      "size": 11641,
+      "sha256": "c2151f98d4e22d7bcc3ad6f70de508b5e4d567813be82d8f7a6935294e348f3d"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/B_corollary2_bridge/logs/check_heads.log",
+      "size": 6259,
+      "sha256": "edc154e1a7a9575a4e2b047c4816dd23d598897b9b1c9d47320426aa663e2e00"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/B_corollary2_bridge/paper_candidate.tex",
+      "size": 9980,
+      "sha256": "fa4ed61814dd70cf1136d9b686ccf4189e2b21365845a912c506cdb58391097d"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/B_corollary2_bridge/proof.md",
+      "size": 26884,
+      "sha256": "d07b53abca522a888c4b60751d13e28b11f321056fc409b3d568cab8e7f531c9"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/B_corollary2_bridge/results.json",
+      "size": 17945,
+      "sha256": "3d6403c30fcd07ff5811d43c32286aace345a0b77c9422d7a0d58728021fd14d"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/B_corollary2_bridge/statement.md",
+      "size": 20566,
+      "sha256": "a9bf7c085bf7cc5ae7bec2b5b169284e6e6003dac5a472a5c2676d91032cabbf"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/C_budget_scale/README.md",
+      "size": 1684,
+      "sha256": "8663d198e1f115fd89de678c6394d608f8e91b04bf89ffbfb0c898b1d82f7dca"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/C_budget_scale/check_scale.log",
+      "size": 8147,
+      "sha256": "1e9f9045a7024e1a323fb0882ad2a2f56634570c75f2342b7c56ee6757b00fbf"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/C_budget_scale/check_scale.py",
+      "size": 54560,
+      "sha256": "fcc291308c2a2f56a335dfc92a607c6d9b384dbe657dbf725728cc5015187b48"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/C_budget_scale/limitations.md",
+      "size": 7962,
+      "sha256": "6dc29ea7a6b2ac87ad07dcc23ab8e56e4eb0703ceec2f7e53ff8042cd066b579"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/C_budget_scale/logs/check_scale.rerun.log",
+      "size": 8183,
+      "sha256": "47e50dde82e6c5306224fa5d95f5fe97501cd99b0bd8c102cb9ea5f891219965"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/C_budget_scale/paper_candidate.pdf",
+      "size": 181458,
+      "sha256": "8c89e45dfc1b1349990fb4e949cffc571cd51d06a7bcd0f623db5d28b5d0fca9"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/C_budget_scale/paper_candidate.tex",
+      "size": 10143,
+      "sha256": "af91477f508efa89355d7442b61b6969fe7b8a4168589bbbc8d8148dd40637a4"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/C_budget_scale/proof.md",
+      "size": 31211,
+      "sha256": "dc1da812a9ed929e68c785634e069974b736290ddcc1ba9b7f8dd529d2344b98"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/C_budget_scale/results.json",
+      "size": 19389,
+      "sha256": "f211bd24cc3c4cce2a173156abf8889a212f029da8cf5c9390aa6ce4d140bafa"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/C_budget_scale/results_manifest.json",
+      "size": 1403,
+      "sha256": "d8eeba3080f9eae868624aef6333e1fb5ca5f7d2ba4bd1a068526a43e5c14282"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/C_budget_scale/run.log",
+      "size": 8384,
+      "sha256": "57642a28a960cf9b518cb3d9bed17e3b3e53cedbafeff6eefd924f06481c1c01"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/C_budget_scale/statement.md",
+      "size": 34137,
+      "sha256": "7a01eacc9bb3da089c10f1c10b31e831176023f01e7c449c1dac45d0f074e79c"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/D_PE_clarification/check_windows.py",
+      "size": 28707,
+      "sha256": "08ae1e60ae2096520b325f0b476909270d0ead698b39c9fb0ea254354be2c7a1"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/D_PE_clarification/limitations.md",
+      "size": 7936,
+      "sha256": "d9271af503f75bcc267101f3db9558827e1bbb5d2da9a52c3c7bbb4322786ef2"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/D_PE_clarification/logs/check_windows.log",
+      "size": 9404,
+      "sha256": "187015c544393c5bf44b23e747c8a12577217e7d55021a41921992c2373d0da2"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/D_PE_clarification/proof.md",
+      "size": 32771,
+      "sha256": "e15361a09e8fdee390ae8a688ff0e0e9b0b8eb878de8ee631c2a04b45298c3c0"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/D_PE_clarification/results.json",
+      "size": 14419,
+      "sha256": "d5946c870eed476254d13e41bd391c4dfa65e430de5f8ed71b956b08106380f7"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/D_PE_clarification/run.log",
+      "size": 9441,
+      "sha256": "3ed10042e0946cc8e4de0a2e75045488153d9884dc1765bf2fbdb8f065943b61"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/D_PE_clarification/statement.md",
+      "size": 12442,
+      "sha256": "339a45b429b0770ac5e67d7d74492b8ca8496e0608dda02b4220b26b840ce167"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/E_paper_integration/00_SUMMARY.md",
+      "size": 8353,
+      "sha256": "f1ad1d4b083d87ea10ff653e5841d623f11bf923ef00151d7916f26b793cfccc"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/E_paper_integration/Makefile",
+      "size": 799,
+      "sha256": "f3b54ff315a6eb16388420e6362684f65c08e12eaba8f129dc374ca5f8ae2330"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/E_paper_integration/README.md",
+      "size": 3873,
+      "sha256": "821948077b0581660bf8766ec3782092990706c20b83ed5443fcfb01270be0c7"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/E_paper_integration/build_paper_candidates.py",
+      "size": 5443,
+      "sha256": "aaa17c215109e0c9e6f601f82b56c3dbaf724fbe2efa7242b1a0c8cf2cfb35c1"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/E_paper_integration/check_claims.py",
+      "size": 30752,
+      "sha256": "262e29c057f61fb4c5978226dedb941b84615c04a4d5bbf919e3a8b1531d54f5"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/E_paper_integration/check_claims_results.json",
+      "size": 9907,
+      "sha256": "6ee6771d32b684b9e40056f2a11f6678ba73d5f1190e397d85906eec5224726d"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/E_paper_integration/claim_evidence_table.md",
+      "size": 31195,
+      "sha256": "42adaa17c387a8cd21b12b3e79de883dc47fedac20371c496f5deedced1b2428"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/E_paper_integration/claims.json",
+      "size": 43825,
+      "sha256": "d053ad58131877afbad90ded2572fce328be5def0efc48e710d0adc38f5b1791"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/E_paper_integration/claims.py",
+      "size": 44093,
+      "sha256": "ef153d75f9ec5db16cc203aea33423c55d6d4289f027e59589e3ef02bfc413f0"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/E_paper_integration/figures/fig_operator_gap.pdf",
+      "size": 22082,
+      "sha256": "4c62a417ade9f9bfb23e030348258e135c431a8c38b48ea365c3bf067f6f4a59"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/E_paper_integration/figures/fig_operator_gap_data.csv",
+      "size": 5459,
+      "sha256": "12b61a8d680136a1f2a774e77e3d4d935129a27bacea8725a81dc695c074a838"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/E_paper_integration/logs/build_paper_candidates.log",
+      "size": 602,
+      "sha256": "c2f891cd8897ddd11e4e1eb0cf148cf2f76a006938cbff657df487acf3551888"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/E_paper_integration/logs/check_claims.log",
+      "size": 3036,
+      "sha256": "454c94d0df23589a21e95fdd31eb2962ea27a61d324be6bbd96789d980b19f77"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/E_paper_integration/logs/make_claim_table.log",
+      "size": 94,
+      "sha256": "0bbf0ba4d9db77157fd85ac4f3139cdb5cd40ff8612261fbb3534936a65ea6d1"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/E_paper_integration/logs/make_figure.log",
+      "size": 274,
+      "sha256": "f16cce5bade8b1d6a621b0dcfc45ce0c1e0b80aa1d7266ba2460877532b17578"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/E_paper_integration/make_claim_table.py",
+      "size": 13266,
+      "sha256": "25bec0356376d86c55243d9484ac0e04c0a21cc521e5eaa6cf327a80972ed938"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/E_paper_integration/make_figure.py",
+      "size": 3852,
+      "sha256": "65825ee217df5fbd3ad9bd8002a87ee3a95bd5455a6d634b7d7eb01741879473"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/E_paper_integration/notation_map.md",
+      "size": 9595,
+      "sha256": "d1dc603be9add063f380dd3a2a08574b9654cd2c7d709de47b4c5155ffb9a90a"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/E_paper_integration/open_questions.md",
+      "size": 10455,
+      "sha256": "b6b809f05c1e17083bca740df9feb2f2f8b40b2547a7d14d018f329fb9f9cf5f"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/E_paper_integration/paper_candidates.pdf",
+      "size": 487150,
+      "sha256": "ff38b2b4e76adb146e499dd35bf8f4a390fe5f043037eb07004ee3974e0af7f8"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/E_paper_integration/paper_candidates.tex",
+      "size": 69385,
+      "sha256": "a1fafcd8eae2ee870a33203a2e440ced6206c68d68e178010d6b0aaadd7c5f4e"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/E_paper_integration/related_work_comparison.md",
+      "size": 8257,
+      "sha256": "99dccead7cb5ce06242cf0b6908604d4c64f92923d8a9d623fa204444523a9b2"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/E_paper_integration/status_ledger.csv",
+      "size": 30945,
+      "sha256": "a45085769fb6795994a579ec98bf0840013b1ed616692f1e8adff3daf5e21406"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/ROUND_02_REPORT.md",
+      "size": 30369,
+      "sha256": "83c31cd75e3c8be872e9c1b2c4b6cbff5b028b06f8ff1aa2699852c0ea7e1712"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/pack_results.log",
+      "size": 927,
+      "sha256": "08a0daf26ecf3aedf4e31ebd46ff8aaeac1a9e12e6861f2af218dc643523c1fd"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R02/verify_inputs.log",
+      "size": 34,
+      "sha256": "193520299e5ab93b7cd4694ba76a9d1e9875dca8e0ae88fb579f50f1c1421754"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/A_proof_repairs/PROVENANCE_D1.md",
+      "size": 5286,
+      "sha256": "3c11c4245efaa4f9c1a5c47d4541400f7c15590e93bafcda2edcc2be4e2cbd32"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/A_proof_repairs/counterexamples.log",
+      "size": 11860,
+      "sha256": "a0d24ce8bcf1dfd6c2ce44ea1eab14c0d894eeabf69f05704f0faa3182bc54f0"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/A_proof_repairs/counterexamples.py",
+      "size": 16928,
+      "sha256": "eb0a5ea15242ed4fbeb59954534228b252ec04aad186e6a0993c343034d66030"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/A_proof_repairs/counterexamples_out.json",
+      "size": 11823,
+      "sha256": "826b4319e2a38542a4fdadbc9cdd347b01305dcc3083ff6957886d049e711c79"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/A_proof_repairs/limitations.md",
+      "size": 8149,
+      "sha256": "8eb10ca1185dbac4732460971f540aeb25377d1dd2156ba389efcceea3c4e4b3"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/A_proof_repairs/original_run.log",
+      "size": 11860,
+      "sha256": "a0d24ce8bcf1dfd6c2ce44ea1eab14c0d894eeabf69f05704f0faa3182bc54f0"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/A_proof_repairs/patch_suggestions.tex",
+      "size": 23036,
+      "sha256": "c8871cc910b1f517464dc64431cf289d296d16ec501f36d83acb489005054144"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/A_proof_repairs/proof.md",
+      "size": 33926,
+      "sha256": "dac5d2d8a2ae2308783ce8c1433d6aa27d8eb886fab03ff67b817c76f8ca94d7"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/A_proof_repairs/results.json",
+      "size": 28991,
+      "sha256": "87b9e4f06692533af0fc3ed9a09ec2fdf0bd4824eb5dcada15713f40dd82d98c"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/A_proof_repairs/statement.md",
+      "size": 22876,
+      "sha256": "fd25a096b89deabbfc71002261ba0cdb6a9d573a339e95840f6e43c55008bd89"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/A_proof_repairs/superseded_reconstruction/README.md",
+      "size": 739,
+      "sha256": "65a6fa3be1fd61ade2c6c09a218ae130cfa21baa15c55f95556788cc35d7ae96"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/A_proof_repairs/superseded_reconstruction/counterexamples_out.reconstructed.json",
+      "size": 5709,
+      "sha256": "8a669bebb61127d500af470db67c34977ccb94c5628566c8e472a4095ad0fc6e"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/A_proof_repairs/superseded_reconstruction/counterexamples_reconstructed.log",
+      "size": 1869,
+      "sha256": "5971aab79095b138b84f1206afeaef0ae7ab3a1924100c0ee980b53bda1e3980"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/A_proof_repairs/superseded_reconstruction/counterexamples_reconstructed.py",
+      "size": 14343,
+      "sha256": "17ff47f1f3f3a7f33f047e451140f85071d83969bb9145453f7c7433ff35778b"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/B_independent_review/PROVENANCE_D2.md",
+      "size": 3691,
+      "sha256": "cdede879eaa757f57232494e471f583dfac0d34f56ec3f5ac341cdd05b3f3b12"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/B_independent_review/checks.py",
+      "size": 31066,
+      "sha256": "20377fcfd61d5b3b6d3e120f51ec9d32f40cba14c50054c8dac5717f76c12077"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/B_independent_review/independent_proofs.md",
+      "size": 14494,
+      "sha256": "f33cf9ec3024d567e3f96df3c95921dde90d62321b643753cba22de967542e8c"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/B_independent_review/limitations.md",
+      "size": 11364,
+      "sha256": "f11b3ac50a832100440f1de61df7f03d2ef16f949bd5920d1ba46f84876fe518"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/B_independent_review/original_run.log",
+      "size": 7278,
+      "sha256": "0a74021cea573f127811fe1d335959c0b2b0940493cc9b5b403225855c393866"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/B_independent_review/results.json",
+      "size": 11823,
+      "sha256": "771d60a10ac6c347ba9cff9a3854b66e73b05b850b48d1c2fbd08c3848660b81"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/B_independent_review/results.original_D2.json",
+      "size": 11823,
+      "sha256": "771d60a10ac6c347ba9cff9a3854b66e73b05b850b48d1c2fbd08c3848660b81"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/B_independent_review/results.rerun.json",
+      "size": 11823,
+      "sha256": "d84e97cd60a385888405bd2a53b8140ed3eaeaa4b2fa5ae35854d7712a031fe2"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/B_independent_review/review_matrix.csv",
+      "size": 7983,
+      "sha256": "63ddb796f4ada45e926c32666b52d8466698866902ce9e699791bacc5221e126"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/B_independent_review/superseded_reconstruction/README.md",
+      "size": 568,
+      "sha256": "c16b68dc78ad3c7ddd53bde49ceba56e88b8281bd41253ff1074201425c59b2c"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/B_independent_review/superseded_reconstruction/checks_out.reconstructed.json",
+      "size": 2985,
+      "sha256": "6786d6ccd60812fbb7fdaaee28434cddd0948e328e8a7e6675acf092de14a4a0"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/B_independent_review/superseded_reconstruction/checks_reconstructed.log",
+      "size": 1786,
+      "sha256": "df69314d233a3692f68240babe940665bdaebd0d83656cc3e2e072516e235950"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/B_independent_review/superseded_reconstruction/checks_reconstructed.py",
+      "size": 10476,
+      "sha256": "a4716387780d9ac088fb98c4d0fee5841630ae945a67d672f67346835c2de8f2"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/CLAIM_STATUS_DIFF.csv",
+      "size": 20256,
+      "sha256": "60052ee932fdf47124fee437fef562b5041a6f6c9caaee39dd5e41ea063a05d7"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/C_story_and_claims/build_claim_gate.py",
+      "size": 13650,
+      "sha256": "f0d3a2c44611c79d3f0cd003b6e99e81e9327ffde1b14f232383ccc0492b7c7a"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/C_story_and_claims/central_idea.md",
+      "size": 23501,
+      "sha256": "3e85d3a3bbc224fee54133df4501e36381adf3d34828020815aa6da00f59007f"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/C_story_and_claims/claim_gate.csv",
+      "size": 9321,
+      "sha256": "c113082836f85c142506c4b86881679c613e84676478c07a3f234d3aded16486"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/C_story_and_claims/figure_plan.md",
+      "size": 7380,
+      "sha256": "5479f70bf4f9ec6c05b18a2b1cdc70432c3ffa2dd39e4ada242bf36aedc215f2"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/C_story_and_claims/ledger_routing.csv",
+      "size": 2990,
+      "sha256": "e07965a3e4e63b8bc292496e45085f8f002436645e59b3556a079c7729900da6"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/C_story_and_claims/limitations.md",
+      "size": 11250,
+      "sha256": "573c6acef184b34e67ed9cae526fb6aa79c49c11b167faecfbe835957f507189"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/C_story_and_claims/manuscript_outline.md",
+      "size": 12764,
+      "sha256": "d7becacc1841db11168ffa098e8bbc3ba9eaab97cc38fd1d3f03598947b6538f"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/C_story_and_claims/required_edits.pdf",
+      "size": 400044,
+      "sha256": "339f929c40b2bf779611926619175028ed1d170664b93cf660669c05993fe30a"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/C_story_and_claims/required_edits.tex",
+      "size": 35597,
+      "sha256": "8fd696752f88a973a9928a68b96deea80b72d7aad842658456b873509dac2d72"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/C_story_and_claims/status_ledger.csv",
+      "size": 30945,
+      "sha256": "a45085769fb6795994a579ec98bf0840013b1ed616692f1e8adff3daf5e21406"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/C_story_and_claims/verify_C.log",
+      "size": 16,
+      "sha256": "c5c94495ab8f879372796f2ded8fcf11c5e362cbb05da258a22e1c691fafdff4"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/C_story_and_claims/verify_C.py",
+      "size": 6235,
+      "sha256": "83f4d7e3d6363772087d1723ab25c6d721fe448d70f0d564154c6f8a5ceede8d"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/D_experiments/PROTOCOL.md",
+      "size": 12683,
+      "sha256": "efd53efe1fba5143fd435212d853bb66e5d697fd5be03dce86a3512fc438c9d3"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/D_experiments/RESULTS.md",
+      "size": 17578,
+      "sha256": "277c71a6663f8d07222ef5f34c246512413886e41b7d32b4e1a61589b235e20c"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/D_experiments/finite_depth_grid.py",
+      "size": 21215,
+      "sha256": "9270b71ebdb3e814026eb0fdd7427bd57e5f350c2754c89ce002d29b10f68ffa"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/D_experiments/matched_affine_counterexample.py",
+      "size": 12379,
+      "sha256": "ebb76d67cc596b7bb44298795433cb0db2b04d91fae51cd7559e02304b3ce03a"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/D_experiments/outputs/a5_exact_check.csv",
+      "size": 3607,
+      "sha256": "8bfdb311539f8c55b65b1815ebee68d40644fc866bc59118021828443bb6c079"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/D_experiments/outputs/affine_counterexample.csv",
+      "size": 27993,
+      "sha256": "a70ccfc1ee602abfd455f1889c59db020123a3bc29e94ada15ea271b8e9bb801"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/D_experiments/outputs/affine_counterexample.json",
+      "size": 1799,
+      "sha256": "e6b6fbc6f3495cceac46a114a302ac921e2ac6b361c798ba9ea2b769b2553d3b"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/D_experiments/outputs/fig1_comparison.json",
+      "size": 1953,
+      "sha256": "cca6f72a2c6e343f9e7ea7e763baae6be5f2d5949c173777706d096bbfef37a4"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/D_experiments/outputs/fig1_reproduced.csv",
+      "size": 27747,
+      "sha256": "0b993703bf6fb59f673e7155a0ed0556e4120a81ff27d3d8ca905faae3b21eed"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/D_experiments/outputs/fig1_reproduced.png",
+      "size": 71489,
+      "sha256": "270d25a2857144d447c7194172f5c2d285d4d666a7edb84e7ad8201cf1c71ffc"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/D_experiments/outputs/finite_depth_grid.csv",
+      "size": 83743,
+      "sha256": "462e6fd4853a56507ef2ce33e4560185ceb3058fb816d096e9767da9716a049e"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/D_experiments/outputs/finite_depth_grid.json",
+      "size": 783,
+      "sha256": "825e44bb90a672dc84006b4bc7b2034a358a50ba3ca29e5bccd4a91509a19213"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/D_experiments/outputs/finite_depth_grid.log",
+      "size": 5714,
+      "sha256": "b2eac5444a5d897411f386de1e572276c13f6aa772026fa2e5a503df5d98a0d2"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/D_experiments/outputs/geometry.csv",
+      "size": 415,
+      "sha256": "a17e656f7c9776e6df6ed07942b512dee6d55b07a7927ef2c9d15b8942553bc9"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/D_experiments/outputs/matched_affine_counterexample.log",
+      "size": 1454,
+      "sha256": "827a4f65b2112fc76c336b9a1b2254c67078896b35df8a1680295617dd308926"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/D_experiments/outputs/normalization.csv",
+      "size": 38086,
+      "sha256": "16aae90b518111a4395e5df5e614aabe2c24bfc4367fb7fc53e109bc5479d7e6"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/D_experiments/outputs/reproduce_fig1.log",
+      "size": 1405,
+      "sha256": "b26c5e3c642568d44bf1c1a6602fc74a32ffd71f5b9060d713be0b6587034e5d"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/D_experiments/outputs/reproduce_table1.log",
+      "size": 3782,
+      "sha256": "b65c412ec849c4f1b04a3cab2d1b28d6c6927341e09af9d58b0286b13a162661"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/D_experiments/outputs/table1_comparison.json",
+      "size": 11336,
+      "sha256": "f978fb7591b58884d6d137e94c4735bc84a2e33a3e54c441d07c40814f941322"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/D_experiments/outputs/table1_ensemble.csv",
+      "size": 2024,
+      "sha256": "295a35f1d956e2c1b555cf2214f72adc9809054d0ed857516ff3ed0ff4541c3d"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/D_experiments/outputs/table1_per_prompt.csv",
+      "size": 5035,
+      "sha256": "d240a11151fdb6dffe9acae83a472a7c4881a157addc73a5af1fe025775e3b9f"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/D_experiments/outputs/table1_reproduced.csv",
+      "size": 334,
+      "sha256": "2e512a28693a7f9dcfd565969d65f967fada0d18c586d6c5f52f879eeb74d709"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/D_experiments/reproduce_fig1.py",
+      "size": 12794,
+      "sha256": "e70ef41265ab2a14643ec6e4a525f36c4a95fbcc3674103db3783926c4931487"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/D_experiments/reproduce_table1.py",
+      "size": 18098,
+      "sha256": "5cbdf0a71f32d60a4a044ea4db76fc35f0742627c0b82e76714bd0020bb4aa0c"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/D_experiments/run_all.sh",
+      "size": 508,
+      "sha256": "9360baca1d28069e3b24eaef26741c82053c7455032e557793104001e8feda28"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/E_novelty_audit/bibliography.bib",
+      "size": 5056,
+      "sha256": "fc73c83ac0dbd3b7553d3f60b7a09b2cd65d547e3ac5344d92c6aa09705ee7a1"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/E_novelty_audit/limitations.md",
+      "size": 10954,
+      "sha256": "874ea330cd6c175d3b78b8a8b23f8afa5a1f4754c3cb91aba59a0ca15c8c4037"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/E_novelty_audit/priority_notes.md",
+      "size": 10343,
+      "sha256": "c6a0c8de5587dbac7b5a82130f7887732bbe2d7f2d55afac110d19631be4a4da"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/E_novelty_audit/related_work_matrix.md",
+      "size": 26927,
+      "sha256": "83df152a6bb869fdba9e34ae4606d9a71d893e123d7f5c159d36d2c0b2db8a5b"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/NEXT_TASKS.md",
+      "size": 12948,
+      "sha256": "b8fea8ad7990ef5e6d3ddf95a366161f3587abdd7c19c4e90a79978cfa666d83"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/ROUND_03_REPORT.md",
+      "size": 30390,
+      "sha256": "5df8a80e5280cb9825322266bc90660ba079888b0010855d65ce80570587bf88"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R03/SMOKE_TEST.md",
+      "size": 9594,
+      "sha256": "fca3043aebd5df478c656f310bea1f1c2e4880e82cb3409aa288c8fd58abc4ef"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/CLAIM_DECISION.csv",
+      "size": 14752,
+      "sha256": "e345ff17f0bc9e5312a9285e6dd070ff65202710f570e96293a8a981efb2fd7e"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/CORRECTIONS_FROM_T1REV.md",
+      "size": 2824,
+      "sha256": "77d780f43d0b1c6be7b4e32bae8259f85fd0f622db257d6d7461eb9ce5dcf5f6"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/OPEN_QUESTIONS.md",
+      "size": 8774,
+      "sha256": "27d0f56dc58c9a41df90ac073479eb693d6a8b9a547216dd98e38f68add77906"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/PACKAGING.md",
+      "size": 5775,
+      "sha256": "b0e30efe8b04d2b5e0d6951f22cedd51bc7ce4ed12bdc108b8b5ff9df94d7eea"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/RERUN_LOG.txt",
+      "size": 481,
+      "sha256": "cba75aaaa57a66b01b7a5c88a47998a9113e601c5271d01c6f24cdaf154eac60"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/ROUND_04_REPORT.md",
+      "size": 9230,
+      "sha256": "bde18312c709178ce1ffaf7ca5c52010b08ffb920b404152e361cad0ce965cdf"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/SIGNOFF_PACKET.md",
+      "size": 23791,
+      "sha256": "87965b011a35a0575a8280f2ce03cf3047cbb3275482f3e8319ec1a87f1f33a1"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T1A/T1A_SUMMARY.md",
+      "size": 4151,
+      "sha256": "b1c802d5b1ff2373c8210251a796b128482e67f16ba742ae08af2d8de0018567"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T1A/checks.log",
+      "size": 7352,
+      "sha256": "fff6df9b56cac4c5ec654bd4d54fc5872c33d35b680c3a2ded297b63f2a0c488"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T1A/checks.py",
+      "size": 28185,
+      "sha256": "6885cd99e04a6ed8846a667aa3f8d9121bd44cdc814c5d33d7281e12839761a5"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T1A/limitations.md",
+      "size": 6569,
+      "sha256": "77107d9e0ddb49baca0e78aade7e5f5c2a880d332590160e11bcbeec89f33ddb"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T1A/proof.md",
+      "size": 25358,
+      "sha256": "cb3138628032a94de035a9cc3c07c565fbf384b16140c2d7e28dfa6aab9c591e"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T1A/results.json",
+      "size": 14179,
+      "sha256": "0dfbbb4c388129859d7b512e0d7bbf900d2dd6fe276d02549fc0f7b4443469a0"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T1A/signoff_questions.md",
+      "size": 5024,
+      "sha256": "f8cb59004ade7267bd0dc9ac96878e08d2300e83cdd801aaab69b4bc6fecd937"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T1A/statement.md",
+      "size": 16224,
+      "sha256": "87cc76d834b8fa249e39cec7644535ac72dc41918f5c040cf299be0be4edb1f9"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T1B/ERRATA.md",
+      "size": 1175,
+      "sha256": "1e83b9cce563758855b2dc874828d3b690d064b2afab3ca1e1520b88c8d79fb8"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T1B/counterexamples.log",
+      "size": 3173,
+      "sha256": "dc0d64ce3ef0cfaa13db524b2570322093c44f96722a58f5e4cf887e3edbf12e"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T1B/counterexamples.py",
+      "size": 12094,
+      "sha256": "b87458631f0202cbfaf9f61da79e3297d19f2eb8c479d7a398b6175fdbeba5d0"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T1B/limitations.md",
+      "size": 5662,
+      "sha256": "8de432cbc18658abd5015ae864025b05d4b31441107f5bc5322659b841de60ce"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T1B/proof.md",
+      "size": 25166,
+      "sha256": "76d9ee049bc647b22b04e252cd838672e9f442c68a4784606ff8161bba7c6d6f"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T1B/results.json",
+      "size": 8864,
+      "sha256": "53b48928b381f42ff4b0fbd985b1bb05eb8f15e8db8e043befee8191f2100a64"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T1B/signoff_questions.md",
+      "size": 7519,
+      "sha256": "9695cde0021c069f09f1acb4521145e645e18a085acb0eedd6485caf31c13703"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T1B/statement.md",
+      "size": 19645,
+      "sha256": "0bfcfb1559ed325a350b81f9128424f765577840a307270b9263eeb3692d1693"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T1C/ERRATA.md",
+      "size": 1614,
+      "sha256": "ccd88637d4c5bb5a29eff0d0c557b9e34fdf4bcb9293eec9fe96d16fd3dc4d8f"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T1C/counterexamples.log",
+      "size": 3879,
+      "sha256": "a1ebd0c78ace5323a72a5784ae0397fa8713e2cd6c4345301f4555e7a4c49121"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T1C/counterexamples.py",
+      "size": 15798,
+      "sha256": "0474d3654bd00f866cb6f83e336f1d76704a03720563237f4693251d19d00b3d"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T1C/limitations.md",
+      "size": 9952,
+      "sha256": "fc886bd3c6c4f420018da7fc9cbf13c555afed47ea885a2d418b61a64663fc17"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T1C/proof.md",
+      "size": 28835,
+      "sha256": "26df2faa32787fea3e4593b14b6a9dedf0dcd02f82e9a8938e83da10017c029d"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T1C/results.json",
+      "size": 12554,
+      "sha256": "ed31f62a6f9c1d08968ec55df801aa9160341dae0b618447a71ed717dcc54941"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T1C/signoff_questions.md",
+      "size": 5811,
+      "sha256": "584d90c4cb77fd4936b555b47d739c6c155903441f27531e9313e1bca936eb2f"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T1C/statement.md",
+      "size": 19566,
+      "sha256": "aec0bfe098b6ad36ad3f11dc954b4f19483e92098bcec2e95aa835c396ad1ec7"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T1REV/P0_VERDICT.md",
+      "size": 5781,
+      "sha256": "068411a84aa1cf694e3fe56e961ff7f995a72205433df193723164c8ea013c24"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T1REV/checks.log",
+      "size": 4264,
+      "sha256": "236d5dd78b3da7f57f6f8dd57cfa90aae71050f0b6c8fadeb40fadededda739c"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T1REV/checks.py",
+      "size": 20889,
+      "sha256": "aa2fa4833173ed525659a7985234ae8c9c76d852b654272f4f7d81b422c96eee"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T1REV/checks.rerun.log",
+      "size": 4264,
+      "sha256": "236d5dd78b3da7f57f6f8dd57cfa90aae71050f0b6c8fadeb40fadededda739c"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T1REV/citation_spotcheck.md",
+      "size": 7982,
+      "sha256": "47f194493c2992ee2f281745f5b7dcabf9d42492372eb2de466824a84f48c917"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T1REV/independent_review.md",
+      "size": 32255,
+      "sha256": "c149d4af45fee1b77c1f82eeee4766331fe568b4ceb28b84c232943c0d95168a"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T1REV/limitations.md",
+      "size": 5426,
+      "sha256": "233d439c8a4846573a93cd5a06e4c52abb3c387846ab8affbf5f45784979a37d"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T1REV/review_matrix.csv",
+      "size": 23287,
+      "sha256": "81ca2a0e0ae31df78e4f8ff89afb978be12b2e9e4d18a3eb9de46ec4369ff188"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T2_novelty/CORRECTIONS.md",
+      "size": 2364,
+      "sha256": "6aeb153c191fcec551fcb389c121ddb3ea482ebfd9610e84563d6bf3640993ea"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T2_novelty/PRIORITY_VERDICT.md",
+      "size": 22157,
+      "sha256": "d4839b5302175597f9a797157ad07873c998cb800457115a6fa2c52aeccfe509"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T2_novelty/PRIOR_ART_MATRIX.csv",
+      "size": 9541,
+      "sha256": "368d9973ed7c120f04d066bc26ba6d93c8e1902a97a6e07ea0baf5032652eaa5"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T2_novelty/README.md",
+      "size": 2554,
+      "sha256": "13b757095173d1c421b9dedba449a14b96328bd43484d3ddb28feded0d7a4244"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T2_novelty/bibliography.bib",
+      "size": 9064,
+      "sha256": "c52b87bcb8840679ba017fb34a239d1c1733b04795f6d01d0c90027288cefdfe"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T2_novelty/build_matrix.py",
+      "size": 14427,
+      "sha256": "6283e67d73f8946df79a94d3aa3574a87e866402f54f0d1c3efeafcc6e950aba"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T2_novelty/limitations.md",
+      "size": 8872,
+      "sha256": "dc39b63a5126bf2c880b1cb4fe7d5a20f8ea0ce3277c8f911212feb7cede7293"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T2_novelty/notes/W0_internal_R01_R03.md",
+      "size": 4369,
+      "sha256": "34b80a6ce2386ab9f02625dcc459f24db6ce9df952ef680d7cec5e22d5d8da80"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T2_novelty/notes/W1_sander_peyre_2025.md",
+      "size": 6835,
+      "sha256": "587e3d6e6cdb6a6d14c5275fdb2c4113291e4f0cb2f8bd929351b9b5efba3eb5"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T2_novelty/notes/W2_sander_2024.md",
+      "size": 5145,
+      "sha256": "0ddd4099b3a4b18cdbdbf8d5ca1e0bce9273108e927a94a19304798f31f2a35b"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T2_novelty/notes/W3_haller_szwarc_2005.md",
+      "size": 5722,
+      "sha256": "167091086bf1846b287f76daaf6b653571286e7cca4a1913a594da8fb769c0cb"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T2_novelty/notes/W4_kwapien_mycielski_2001.md",
+      "size": 4780,
+      "sha256": "6a3d3fb8700028d6bd2fec47d3e9a9942cb9e519cc4ced57f5fd84cab08e4b40"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T2_novelty/notes/W5_zou_2026.md",
+      "size": 3448,
+      "sha256": "b33c92b7e4afa3cc41268182cdfb0422a1e86c3d4dcc2248bd6766650ec49c6b"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T2_novelty/notes/W6_tisseur_meerbergen_2001.md",
+      "size": 4547,
+      "sha256": "a2ae219bb1bae63ff2026de96bdd7307e280d9e70776b1eceacc0749fc6c05df"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T2_novelty/notes/W7_not_reviewed.md",
+      "size": 4544,
+      "sha256": "001ff28c3d9850e78bbb19c5cdb0c73327187e449a638493cbe1060d2164df4d"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T3/README.md",
+      "size": 1218,
+      "sha256": "5c3bbe59538839d8444edaa38c7de9fd43f5084da9386159b5b17a73e2ae4e92"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T3/STOP.md",
+      "size": 5171,
+      "sha256": "1f94b18072fd5892e46bc71fcec740d90ae750c2f5a76125a1f8ea00709ae352"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T3/T3_REPORT.md",
+      "size": 12977,
+      "sha256": "768f9c3490e80b02791e3513e69e70f7f67e7c9b0dcf85bab97b57513a916b8f"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T3/checks.log",
+      "size": 2996,
+      "sha256": "a5dfb352911ca09b424899087f017da67f1f1ff2ffdea3bc50f1606ecb30a4f6"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T3/checks.py",
+      "size": 20989,
+      "sha256": "cf76bfa20df85c4e2f2f9ec23715934248400f0f059e86f84bb2ea9b594fca96"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T3/checks.rerun.log",
+      "size": 2996,
+      "sha256": "a5dfb352911ca09b424899087f017da67f1f1ff2ffdea3bc50f1606ecb30a4f6"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T3/counterexamples.json",
+      "size": 4018,
+      "sha256": "41ee6bb5afe2d251cb4a2d6e4698d7fd9e91ab6d30f5cfe9d7b1dae651cdc97f"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T3/counterexamples.log",
+      "size": 5632,
+      "sha256": "ccd6d267a7c0725d78420a4c7e960956114e53ff71017134196b64f4aae05a21"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T3/counterexamples.py",
+      "size": 16181,
+      "sha256": "beb7ca1234fec4600386965a61ed0c4ad8cbc0749672f6420e351af0790098dc"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T3/counterexamples.rerun.log",
+      "size": 5632,
+      "sha256": "ccd6d267a7c0725d78420a4c7e960956114e53ff71017134196b64f4aae05a21"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T3/limitations.md",
+      "size": 6829,
+      "sha256": "1abfd18e5df6619df655e34602dc77fbea863d4e08b82afe6f4fc42a6c002a16"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T3/proof.md",
+      "size": 18702,
+      "sha256": "ae018eec25d5671a08494f6f81aabb96a505dcccbfed64649aa895013e6059fc"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T3/results.json",
+      "size": 9485,
+      "sha256": "634790f91cfa4e1745ebba8aaacfa3052891239f1ea6f020a31c3923e9bc7f52"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T3/run_all.sh",
+      "size": 259,
+      "sha256": "0a6471931fbe55d3bfa60694ed82832586739653f8abdfc1d66eacbf0c76b52b"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T3/signoff_questions.md",
+      "size": 3860,
+      "sha256": "b09d2666b5b08e154ce14e1a9ec75669531f584dbef2da46d71eb586697e3385"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T3/statement.md",
+      "size": 25347,
+      "sha256": "9ac3abc8c77106ee2c7550ab47b4507cc8fbc3b2ef930579c6658803f8c4456c"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/T4_EXECUTIVE_SUMMARY.md",
+      "size": 2546,
+      "sha256": "f950c21e557ccc41194d278b74d34e63d2d42fc85898d5c397b89031b2b3c0c7"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/paper_candidate.compile.log",
+      "size": 5962,
+      "sha256": "83b05e89931d8bfeb5c0ff7bd1089e1d5538eda5bfa53f2148b056162678dd05"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/paper_candidate.pdf",
+      "size": 265711,
+      "sha256": "83f122b8a22586f35c0bc33cceb1d622299f8215f253e4f0542ebc3d2158be06"
+    },
+    {
+      "path": "08_四轮全部原始研究产物/R04/paper_candidate.tex",
+      "size": 23559,
+      "sha256": "bd2eb4b219489c83901f303aed40bc9d1cfd2744c396a5577a5ad60c67d78bc9"
+    },
+    {
+      "path": "09_原始压缩包_字节保留/R01_原交付.zip",
+      "size": 327534,
+      "sha256": "ea8f24f304bff90a77f7bbdef37ddf8dbc48633f2b56e164164d12929597a9d5"
+    },
+    {
+      "path": "09_原始压缩包_字节保留/R02_原交付.zip",
+      "size": 1051048,
+      "sha256": "f7cae64d31931c744259de148c36a0f4ce5cb26d593e80331422a2123cc3805b"
+    },
+    {
+      "path": "09_原始压缩包_字节保留/R03_原交付.zip",
+      "size": 783793,
+      "sha256": "5c472f07dcf5de1f0247435829f90301c9d6b61f0373d1a24f85fbb243ad508e"
+    },
+    {
+      "path": "09_原始压缩包_字节保留/R04_原交付.zip",
+      "size": 662744,
+      "sha256": "5bb330dc891f1e263dd9c9c5ce5eb54e44fdd547b919622ebbadf86a79ed260a"
+    },
+    {
+      "path": "09_原始压缩包_字节保留/作者原始源码.zip",
+      "size": 21260,
+      "sha256": "e89ee07bc40dde83684963a0e956e1d05034cde2fedfd24ecdeaab935623b0ab"
+    },
+    {
+      "path": "README.md",
+      "size": 3245,
+      "sha256": "6e701c0c881602c7f5f3ce519ad9daf2fb86e0c2a422b8024b452ecb9a272448"
+    }
+  ]
+}
