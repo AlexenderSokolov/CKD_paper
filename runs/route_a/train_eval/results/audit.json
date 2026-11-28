@@ -1,0 +1,26 @@
+{
+  "state": "verified",
+  "release_sha256": "92fd1ce772b3c5595336803f96791a402512e8fa3f283d845006d26826226710",
+  "raw_archives": 1515,
+  "counts": {
+    "T_CONST": {
+      "tuning_planned": 42,
+      "tuning_complete": 42,
+      "tuning_failed": 0,
+      "formal_planned": 35,
+      "formal_complete": 35,
+      "formal_failed": 0,
+      "mechanism_archives": 0
+    },
+    "T_VAR": {
+      "tuning_planned": 42,
+      "tuning_complete": 42,
+      "tuning_failed": 0,
+      "formal_planned": 35,
+      "formal_complete": 35,
+      "formal_failed": 0,
+      "mechanism_archives": 1000
+    }
+  },
+  "raw_rehashed": true
+}
