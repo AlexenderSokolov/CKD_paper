@@ -1,0 +1,21 @@
+{
+  "grid_cells": 120,
+  "numeric_comparisons": 360,
+  "max_abs_gap": 1.1546319456101628e-14,
+  "anchor": {
+    "rho": 0.2,
+    "a": 0.3,
+    "n": 399,
+    "k": 32,
+    "early_abs_cos": 0.9095427012159679,
+    "late_abs_cos": 1.0,
+    "expected_alternating": 0.02269303859088375,
+    "measured_alternating": 0.02269303859088421,
+    "expected_blocked": 0.39012147497981897,
+    "measured_blocked": 0.39012147497981914,
+    "expected_late": 0.4871488244649379,
+    "measured_late": 0.4871488244649379,
+    "max_abs_gap": 4.579669976578771e-16
+  },
+  "quantity": "post-hoc analytical check on the preregistered frozen replay traces"
+}

@@ -1,0 +1,44 @@
+{
+  "controls": {
+    "max_abs": {
+      "simple_rebuild": 0.0,
+      "shared_layer_scaled": 2.7284841053187847e-11,
+      "shared_layer_row": 7.7021722333370235e-16,
+      "short_online_direct": 4.773959005888173e-15,
+      "paired_oracle_independent": 3.608224830031759e-16,
+      "paired_true_separation": 3.3306690738754696e-16,
+      "paired_snapshot_ols": 0.0
+    },
+    "auxiliary_simple_wall_seconds_384": {
+      "zero": 0.0017565999587532133,
+      "oracle": 0.0031467000153497793,
+      "persistence": 0.001223099996423116,
+      "lag2": 0.0009594999864930287,
+      "historical_mean": 0.009382499993080273
+    }
+  },
+  "high_precision": {
+    "decimal_digits": 90,
+    "duplicate_krr_condition": 2051958997.985902,
+    "duplicate_stress": "Artificial contradictory repeated input, intentionally ill conditioned",
+    "chol_vs_90_digit": 7.045237638550125e-08,
+    "dense_vs_90_digit": 7.383748223954711e-08,
+    "ols_max_retained_condition": {
+      "prompt": "1_1_0_17_1.npz",
+      "history": 16,
+      "condition": 3803861.4556534733,
+      "max_abs_90_digit_vs_stored_labels": 1.5727003033205733e-13,
+      "max_abs_fp64_vs_90_digit": 5.792033519469442e-13,
+      "max_abs_fp64_vs_stored_labels": 7.302422555532928e-13
+    },
+    "first2d_frozen_max_abs": {
+      "prompt": "1_1_2_00_1.npz",
+      "history": 16,
+      "condition": 652898.4488549673,
+      "max_abs_90_digit_vs_stored_labels": 5.855482765326769e-12,
+      "max_abs_fp64_vs_90_digit": 1.6377899036967847e-11,
+      "max_abs_fp64_vs_stored_labels": 1.7815054986769496e-11
+    }
+  },
+  "audit_cpu_s": 1.875
+}

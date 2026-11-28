@@ -1,0 +1,43 @@
+{
+  "run_id": "ar2_residual_operator_v1",
+  "command": "runs/route_a/m1r1_archive/experiments/run_residual_operator_diagnostic.py --output reproduced --T 400 --block-size 6",
+  "python": "3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:27:10) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "numpy": "2.4.4",
+  "config": {
+    "output": "reproduced",
+    "T": 400,
+    "block_size": 6
+  },
+  "cases": {
+    "persistent_coverage": {
+      "coefficients": [
+        1.0,
+        -1.0
+      ],
+      "initial": [
+        0.3,
+        1.0
+      ]
+    },
+    "degenerate_coverage": {
+      "coefficients": [
+        1.2,
+        -0.2
+      ],
+      "initial": [
+        0.3,
+        1.0
+      ]
+    }
+  },
+  "source_sha256": {
+    "experiments\\run_residual_operator_diagnostic.py": "fd2da350b228f36dcc6a3741de7b59926f2694ae3a02efdeff909edb63cf551f",
+    "tests\\test_residual_operator_diagnostic.py": "441fe879d31dfad4d5a0c8332beff5b391ee6d25595dc7800a9433ab34da8d5d"
+  },
+  "outputs": [
+    "curves.npz",
+    "metrics.json",
+    "run_manifest.json"
+  ]
+}

@@ -1,0 +1,701 @@
+{
+  "causal": [
+    {
+      "prompt": "S1_I",
+      "method": "raw",
+      "forward_online": 0.0,
+      "future_replacement_max": 0,
+      "prefix_scaled_max": 4.3299942636493387e-16,
+      "matrix_prefix_absolute_max": 4.656612873077393e-10
+    },
+    {
+      "prompt": "S1_I",
+      "method": "source",
+      "forward_online": 4.440892098500626e-16,
+      "future_replacement_max": 0,
+      "prefix_scaled_max": 1.522715235158387e-16,
+      "matrix_prefix_absolute_max": 4.440892098500626e-16
+    },
+    {
+      "prompt": "S1_I",
+      "method": "row_raw",
+      "forward_online": 4.440892098500626e-16,
+      "future_replacement_max": 0,
+      "prefix_scaled_max": 6.802135203788641e-17,
+      "matrix_prefix_absolute_max": 1.1102230246251565e-16
+    },
+    {
+      "prompt": "S1_I",
+      "method": "row_source",
+      "forward_online": 4.440892098500626e-16,
+      "future_replacement_max": 0,
+      "prefix_scaled_max": 3.0574337413671554e-16,
+      "matrix_prefix_absolute_max": 8.881784197001252e-16
+    },
+    {
+      "prompt": "S1_II",
+      "method": "raw",
+      "forward_online": 0.0,
+      "future_replacement_max": 0,
+      "prefix_scaled_max": 4.73252480508412e-16,
+      "matrix_prefix_absolute_max": 1.1368683772161603e-13
+    },
+    {
+      "prompt": "S1_II",
+      "method": "source",
+      "forward_online": 4.440892098500626e-16,
+      "future_replacement_max": 0,
+      "prefix_scaled_max": 5.869372574329313e-16,
+      "matrix_prefix_absolute_max": 2.220446049250313e-15
+    },
+    {
+      "prompt": "S1_II",
+      "method": "row_raw",
+      "forward_online": 5.551115123125783e-16,
+      "future_replacement_max": 0,
+      "prefix_scaled_max": 1.3748405575395132e-16,
+      "matrix_prefix_absolute_max": 2.7755575615628914e-16
+    },
+    {
+      "prompt": "S1_II",
+      "method": "row_source",
+      "forward_online": 2.220446049250313e-16,
+      "future_replacement_max": 0,
+      "prefix_scaled_max": 1.525657103433655e-16,
+      "matrix_prefix_absolute_max": 3.608224830031759e-16
+    },
+    {
+      "prompt": "A5",
+      "method": "raw",
+      "forward_online": 0.0,
+      "future_replacement_max": 0,
+      "prefix_scaled_max": 4.1633260532499115e-16,
+      "matrix_prefix_absolute_max": 0.125
+    },
+    {
+      "prompt": "A5",
+      "method": "source",
+      "forward_online": 0.0,
+      "future_replacement_max": 0,
+      "prefix_scaled_max": 0.0,
+      "matrix_prefix_absolute_max": 0.0
+    },
+    {
+      "prompt": "A5",
+      "method": "row_raw",
+      "forward_online": 0.0,
+      "future_replacement_max": 0,
+      "prefix_scaled_max": 5.4904292850500526e-17,
+      "matrix_prefix_absolute_max": 1.1102230246251565e-16
+    },
+    {
+      "prompt": "A5",
+      "method": "row_source",
+      "forward_online": 0.0,
+      "future_replacement_max": 0,
+      "prefix_scaled_max": 2.1261651440629167e-16,
+      "matrix_prefix_absolute_max": 4.440892098500626e-16
+    },
+    {
+      "prompt": "S2_dev_0_1",
+      "method": "raw",
+      "forward_online": 2.220446049250313e-16,
+      "future_replacement_max": 0,
+      "prefix_scaled_max": 0.0,
+      "matrix_prefix_absolute_max": 0.0
+    },
+    {
+      "prompt": "S2_dev_0_1",
+      "method": "source",
+      "forward_online": 3.3306690738754696e-16,
+      "future_replacement_max": 0,
+      "prefix_scaled_max": 0.0,
+      "matrix_prefix_absolute_max": 0.0
+    },
+    {
+      "prompt": "S2_dev_0_1",
+      "method": "row_raw",
+      "forward_online": 3.3306690738754696e-16,
+      "future_replacement_max": 0,
+      "prefix_scaled_max": 0.0,
+      "matrix_prefix_absolute_max": 0.0
+    },
+    {
+      "prompt": "S2_dev_0_1",
+      "method": "row_source",
+      "forward_online": 4.440892098500626e-16,
+      "future_replacement_max": 0,
+      "prefix_scaled_max": 1.4376592510264284e-16,
+      "matrix_prefix_absolute_max": 0.0
+    }
+  ],
+  "rational_row_anchor": {
+    "c": "3/2",
+    "y": "4/3",
+    "fixed": "2",
+    "row_source_depth2": "32/25",
+    "signed_gap": "-18/25"
+  },
+  "rational_ols": {
+    "S1_I": {
+      "rank": 2,
+      "design": [
+        [
+          "2",
+          "-3"
+        ],
+        [
+          "1",
+          "2"
+        ]
+      ],
+      "estimator": [
+        [
+          "-1",
+          "-1"
+        ]
+      ],
+      "all_heldout_residuals": [
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ]
+      ]
+    },
+    "S1_II": {
+      "rank": 2,
+      "design": [
+        [
+          "1",
+          "-1"
+        ],
+        [
+          "2",
+          "1"
+        ]
+      ],
+      "estimator": [
+        [
+          "1",
+          "-1"
+        ]
+      ],
+      "all_heldout_residuals": [
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ]
+      ]
+    },
+    "S2_rational": {
+      "rank": 4,
+      "design": [
+        [
+          "1",
+          "-1",
+          "2/5",
+          "-39/25"
+        ],
+        [
+          "0",
+          "1",
+          "1/5",
+          "-2/25"
+        ],
+        [
+          "0",
+          "1",
+          "-1",
+          "2/5"
+        ],
+        [
+          "1",
+          "0",
+          "1",
+          "1/5"
+        ]
+      ],
+      "estimator": [
+        [
+          "-1/5",
+          "-2/5",
+          "3/5",
+          "-4/5"
+        ],
+        [
+          "2/5",
+          "-1/5",
+          "4/5",
+          "3/5"
+        ]
+      ],
+      "all_heldout_residuals": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ]
+    },
+    "S2_rank_deficient": {
+      "rank": 1,
+      "design": [
+        [
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "estimator": [
+        [
+          "1/2",
+          "0",
+          "1/2",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "all_heldout_residuals": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ]
+    }
+  },
+  "reversal": {
+    "energy": [
+      1.0,
+      100.0
+    ],
+    "sse": [
+      [
+        0.0,
+        20.0
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "mean_ratios": [
+      0.1,
+      0.5
+    ],
+    "energy_weighted": [
+      0.19801980198019803,
+      0.009900990099009901
+    ]
+  }
+}

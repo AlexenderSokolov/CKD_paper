@@ -1,0 +1,29 @@
+{
+  "max_abs_or_positive_violations": {
+    "isometry": 5.640333287210561e-16,
+    "energy_drift": 1.2634338020234281e-13,
+    "B_norm_identity": 2.0678646239370312e-15,
+    "budget_identity": 8.171241461241152e-14,
+    "budget_violation": 0.0,
+    "shared_raw_source": 1.0935696792557792e-14,
+    "oracle": 4.440892098500626e-16,
+    "ols_after_2d": 4.8905324234738146e-14,
+    "frozen_2d_ols_after_2d": 1.7815054986769496e-11,
+    "tau0_source": 3.3306690738754696e-15,
+    "tau0_raw": 2.7755575615628914e-15,
+    "tau0_krr": 3.096778389277688e-11,
+    "query_unit_energy": 2.220446049250313e-16,
+    "lag1_pair_difference": 0.0,
+    "lag1_bound_violation": 5.551115123125783e-16,
+    "delta0_consistency": 0.0,
+    "rank1_step_identity": 2.192690473634684e-15
+  },
+  "n_dev": 96,
+  "n_test": 288,
+  "q_per_cell": 24,
+  "boundary_prompts": 40,
+  "nonfinite_main_predictions": 0,
+  "zero_test_windows": 0,
+  "methods_including_oracle": 17,
+  "report_cpu_s": 6.875
+}

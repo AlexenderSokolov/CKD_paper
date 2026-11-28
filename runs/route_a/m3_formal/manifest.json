@@ -1,0 +1,172 @@
+{
+  "protocol": "route-a-v1.1-M3",
+  "prompts": [
+    "S1_I",
+    "S1_II",
+    "A5",
+    "S2_dev_0_1",
+    "S2_dev_0_2",
+    "S2_dev_1_1",
+    "S2_dev_1_2",
+    "S2_dev_2_1",
+    "S2_dev_2_2",
+    "S2_dev_3_1",
+    "S2_dev_3_2",
+    "S2_test_0_1",
+    "S2_test_0_2",
+    "S2_test_1_1",
+    "S2_test_1_2",
+    "S2_test_2_1",
+    "S2_test_2_2",
+    "S2_test_3_1",
+    "S2_test_3_2"
+  ],
+  "code_sha256": {
+    "m3.py": "af50885bb0956a2dd70b57e3550acc7b4acd38a3b0a4d9298113f94bc719305f",
+    "m3_core.py": "b6bee434ffbe37880ecc985247864e7e3d75690324fd0eee169b664e082d7c83",
+    "m3_e0.py": "3b7e11dee7638207e26d4a30791693a76605d4ce5d63621cefc66f8099c4e36d",
+    "m3_precision.py": "c484bc7517be888e36b2d78e7ad321cd17b07ef55f919d37794ed404cee9e80b"
+  },
+  "files_sha256": {
+    "A5.npz": "2d650c91705237b2ffc9a3352292f6971ccc47517d0748b8dc8977499962af17",
+    "a5_integer_certificate.csv": "6bfd36bca0e1ddb53e8d87aae851d5fa8363cb0e854cdb3189ab5b0b2eec05f6",
+    "e0_checks.json": "4473f5e532f42975e4a3e5680c1fa96a5e7d214ad48fa6102e84aa1b9c936f78",
+    "fixed_checks.csv": "32bb33cdc93b61ed9f59dcf8310975993001a6d6f5c83dc19738b73861f7d3e9",
+    "layer_checks.csv": "a8b140a218ba7ab87526282b0d7a4168cfafe3dcec7bf80778cf2fdaa78a91a0",
+    "metrics.csv": "2ee22c4884339031721c777da2bdbb19683aff3f76a9fed4c484aade209ebcc8",
+    "numerical_cases.csv": "fd84f717bf4c245f97e67c4d7128abd6f631c6b63ec025ab0d3aee7ec51b4014",
+    "precision.csv": "44406e1e27edea6fea018260f126116f331923c8033bad7aa78fb8245aa92cd2",
+    "S1_I.npz": "4872264fc9afbdebb49af3f53daa76d34b8626baa3bec64f6abf2999ab409a06",
+    "S1_II.npz": "c66a0ef933ea5a9589a103f5c315ecd3e06009e7cbd1f267e912edae2ce859f4",
+    "S2_dev_0_1.npz": "efda9020273ea2f3ec4b88b81bee80060e3285874c8810d38b02f80bd5b70260",
+    "S2_dev_0_2.npz": "f6bf574327b4f31c853ec4abdf6e2d15ab6a73d231bc518f7f30a8fb533f8627",
+    "S2_dev_1_1.npz": "c6a1e01b7d9c7404d6583a619730a3dd4946f5d518af6a0d580eb47b397c1fba",
+    "S2_dev_1_2.npz": "96ccc6744306b9b1e2ad911ee2b2ad67d73f2174385247307b298f4d838a9ed9",
+    "S2_dev_2_1.npz": "18131b0ac30035011e06d3477fea7df642ddfeded6f5ee79f8e01e458109cecb",
+    "S2_dev_2_2.npz": "741f1947c02f0b3964a204e044b3bacc3a8596389d87cfab070abf5c337119d5",
+    "S2_dev_3_1.npz": "e870ea380e1a363adf27ead1f84d41316e946efd0ddb1724791afd3760a7da88",
+    "S2_dev_3_2.npz": "ceb04af0a8b58c9d2d5c5b427986c07c0fb030f1f6c7c5a6a1d6a34261ba938f",
+    "S2_test_0_1.npz": "d6ad091220d9efb300eac1277d86de083df213281564bc8ed9b570818f4a6661",
+    "S2_test_0_2.npz": "aa30c6bfffa2827dd2648f240dfb3f922fdf96a75ee203dd1b4cef1fe2a74a76",
+    "S2_test_1_1.npz": "5762739df43d90ffc80d51709cfa6d1ed1625921471523e7aba73aab7c0d65ca",
+    "S2_test_1_2.npz": "fbc287523f5d9f00bed2e75bcb9e37f7af281a6e7c753815192a7baa5d5c39a4",
+    "S2_test_2_1.npz": "e86757de87aa050f5f3428f19ed9a328b5574e8aff56546e9e8d9abf728dda7d",
+    "S2_test_2_2.npz": "5a842f92c224b4e920952f4b2fe0427e7820b887701862883cf76d5e11045820",
+    "S2_test_3_1.npz": "9aaccee5cafd6b4990c141cb804ef38b2e4b912d7676b2c64fe5a452db26f36a",
+    "S2_test_3_2.npz": "a206a77a78a04b12664cb66c4417bdff77ca965b49649b55bf9d60fafe7ad7f1"
+  },
+  "reference_ids": [
+    "426b41f6f15281a3899dcb3b963d8a51",
+    "425b41f6f152814aa376da208d0317b6",
+    "426b41f6f152815bbe9aff3c8432054a"
+  ],
+  "T": [
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "depth": {
+    "4": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      8,
+      16
+    ],
+    "8": [
+      0,
+      1,
+      2,
+      4,
+      6,
+      7,
+      8,
+      16,
+      32
+    ],
+    "16": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      14,
+      15,
+      16,
+      32,
+      64
+    ],
+    "32": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      16,
+      30,
+      31,
+      32,
+      64,
+      128
+    ],
+    "64": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      16,
+      62,
+      63,
+      64,
+      128,
+      256
+    ]
+  },
+  "eta": [
+    0.25,
+    1
+  ],
+  "row_modes": [
+    "source",
+    "row_source"
+  ],
+  "s2_rng": "PCG64(SeedSequence([78431,split,0,2,Q,stream]))",
+  "units": "original trajectory units; S2 starts at unit G energy; A5 a=1",
+  "value_axes": [
+    "requested_depth",
+    "path:matrix64/token64/token32",
+    "position 1..T",
+    "coordinate"
+  ],
+  "controls": "raw_control: S2 eta/e unnormalized; row(raw) ordinary row matrix in all rows. wrong_control: at T8 source, S2 raw with unscaled eta; others unit kernel unscaled labels.",
+  "split_policy": "E0, all anchors and dev checks before test; fixed source hashes across all splits",
+  "numerical_eq_fp64": 1e-10,
+  "numerical_eq_fp32": 2e-05,
+  "threshold_scale": "1+max|reference|",
+  "high_precision": "100 decimal digits; from exact binary prompt; direct log-kernel/source evaluation",
+  "git_commit": null,
+  "platform": "Windows-10-10.0.26300-SP0",
+  "python": "3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:27:10) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.4.4",
+  "scipy": "1.15.3",
+  "sympy": "1.14.0",
+  "threadpool": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "C:\\Users\\20600\\.conda\\envs\\ai_research_torch28_py311\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-63c857e738469261263c764a36be9436.dll",
+      "version": "0.3.31.188.0",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    }
+  ],
+  "cpu_seconds": 12.359375,
+  "wall_seconds": 12.906173699997453
+}

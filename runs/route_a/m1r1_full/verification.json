@@ -1,0 +1,53 @@
+{
+ "status": "passed",
+ "errors": {
+  "m1_table_vs_arrays": 0.0,
+  "r1_operator_from_query_predictions": 4.440892098500626e-16
+ },
+ "scripts": {
+  "m1r1_analyze.py": "cc8795a4941faeb3b3b65cdf81e81d9dd088dfc675e571331863c454b25610ad",
+  "m1r1_periodic.py": "dd6d4cd46e4459af50e3648666f8b8c1c57ada92f49857a02fdaf0509e3c42a2",
+  "m1r1_README.md": "6f3f62d20a1b88a6113436f0a7866817dcf1cdf6a46404be0bdfd76dbd8f53ca",
+  "m1r1_recovery.py": "e6d5ef1e18187aee24d6f43a8786e0b53166df564544c58713fe0eb0456e1cf8",
+  "m1r1_run.py": "ac0b62904a689b8cf116a1b200e6850a29fca64bb2e6bf08526529da3b3198d7",
+  "m1r1_verify.py": "c6db3840980053fc2dc1a2706863ba988cdb90cae734f60669a837438957f87f"
+ },
+ "artifact_sha256": {
+  "m1_arrays.npz": "3b6f4ada7f8b384cc32afa945b49d85b2049bf2d7359e0eb76d5d8b266c80472",
+  "m1_finite.npz": "c4a243c4a9d02d75bed50818eb06cc2be4c08642af80d394fd94149859980907",
+  "m1_manifest.json": "b90192f63c4a92f8afa1c44379f164f296a791dab7845a26ec841dbda3326722",
+  "m1_precision.json": "a09b630b6bd69f24652440220969a307a68fc2b7c4b448c8aae6d0a2cc8d87a8",
+  "m1_records.json": "756ec661b8bf2148728e835a249f7e9cde35334f88f6fb09dd3f32e9540b121d",
+  "r1_arrays.npz": "164d911b4ac7ff84f30c1dd0e8cd225ce5b0dcafab60d30eef59e4da4a7ce496",
+  "r1_audit.json": "c9ed5ef2c769823c49339c88ff7b3c3774dd5197efdfa3938e6ea923dd190c0d",
+  "r1_manifest.json": "1f8b2bc9d036b2bad2e23ee1f3c2a87dfaecc8b34e84040d8255104835331c4c",
+  "r1_records.json": "355851e52bfa76fec43d554e6688606eb405be496d660f2d0555a9ab829a4767",
+  "RESULTS.md": "6730481658a34bf79967206e29d37dbdd38fcad103b750bdc9ccd72b75a91c2c",
+  "summary.json": "9f06637f928be92bd91b086e677bb0c15acba714a87158bfe52e3ed521a2cdf3",
+  "figures/m1_finite_integer_six.pdf": "04031e7077143fec7e3ad992dd4f7526b77be71721c08d0382473fa0c74857d0",
+  "figures/m1_finite_integer_six.png": "df436cecac779ae83a009231f10ab81ae7f093e96059fee5c204c7d1eb180e3e",
+  "figures/m1_finite_integer_three.pdf": "dc31a6822c69e1753defcc113f08af1c4b767f28fabbd81bc1352d65bfe75d41",
+  "figures/m1_finite_integer_three.png": "6323f497bb291ac17a6bb41d9dabfa7855bf37f4b6d5f71aed61592bad1caaf7",
+  "figures/m1_initial_conditions.pdf": "b3cbae095a48466dca53961bca675cd8751c0611c1dec3fcbeed3f266130abc3",
+  "figures/m1_initial_conditions.png": "1f45337bd740512c0780596540f41580e84a2aadc20845e4eb14f37e40bb9c46",
+  "figures/m1_integer_kernels.pdf": "ea33670f036b79d211c6c7e55863deeee5f49f5cdbb19e8738261b1ac6fe845c",
+  "figures/m1_integer_kernels.png": "65652b84cbbd497497858fbab55fc316c9a3111ab61c991b6fc368f44abf2b50",
+  "figures/m1_period_amplitude.pdf": "2ce62503a596fb79c028a9fe0f0307e91d3515462613a1aca16cf65625674739",
+  "figures/m1_period_amplitude.png": "fa7d0b043e0b6ce6562e5416530ab56738fdbb14b74ef584dbe869057de7f598",
+  "figures/r1_coverage_windows.pdf": "906c664050a0bbbdbc65ca2d9cf760d642e8629e01a25c4e2210a8ccfffb9723",
+  "figures/r1_coverage_windows.png": "787b049e9abfc6ebbe84b334e643746511b82642c4775dc86cb9514686d78098",
+  "figures/r1_decay_family.pdf": "bb806fdc1a7aac8f740e7a6cac01b64dbdfbaa9a02acfdd47ca311d179102b83",
+  "figures/r1_decay_family.png": "c05d754564e1f78794329c9568b286becfcbf2e75ed1b2e5e679c95531e7884a",
+  "figures/r1_frozen.pdf": "274c829ac360113a149d14bbae8b3ea1ef2ab5d16a914bad2dea2f95595e5c92",
+  "figures/r1_frozen.png": "0834adbb8fafc524507be7fd859357a4fc3182c08e48a02388ac8e1940cee4bb",
+  "figures/r1_replay_content_order.pdf": "5cd6ef1aa2c26655c9dba2d6fb59fc46879382a843aeab3cd2963e6a56472693",
+  "figures/r1_replay_content_order.png": "3b5eea3776bd63fd441d2882480c58a8dc56933c89dbd9f051d27462cb765ff3",
+  "tables/m1_baselines.csv": "add6690e5ec2d0a2c899bff33e6e20ee2b8c49e4e09cf4e2ae3186d61900e591",
+  "tables/m1_cubic_doubling.csv": "3bc89010d653312b4ade6d3f905f6d245a717696f5dfde01f62d10824cd1eae6",
+  "tables/m1_directed_six.csv": "53bced73a107952a1842669303217660beec39d6e00ed38d38c95935b25b9162",
+  "tables/m1_grid_18.csv": "14ccf72c8001de059329ea0ed0c4f79922fa25459b3249872d3e18a0161b2139",
+  "tables/m1_selected_cycles.csv": "55de4557182ba9057b2424a0c21251649c40c2b5dfc0f2b6ca7f4f0352845dbe",
+  "tables/r1_anchors.csv": "8dae9d3e79b43fe970135a7a672460a8294343a6091083494556c3a62de095a7",
+  "tables/r1_decay_grid.csv": "0cdeba0ad08fec6e479616bcec61bc1b81f4ffd61ff94e0580fc61af1ba68141"
+ }
+}
