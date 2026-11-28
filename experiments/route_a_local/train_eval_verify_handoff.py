@@ -17,6 +17,7 @@ from train_models import make_model
 
 
 def gate(root, refs):
+    root = root.resolve()
     old_root = evaluation.ROOT
     evaluation.ROOT = root
     try:
@@ -56,8 +57,11 @@ def gate(root, refs):
         (root/"prereg").mkdir()
         lock=root/"prereg"/"training.json"
         rates=[.0001,.0003,.001]
-        atomic_json(lock,{"arguments":{"arms":["T_CONST","T_VAR"],"models":list(MODELS),"train_Q":1,"rates":rates},
-                          "gpu_limit_hours":96})
+        original=root/"old_refs.json"
+        atomic_json(original,{"fixture":"superseded"})
+        frozen={"arguments":{"arms":["T_CONST","T_VAR"],"models":list(MODELS),"train_Q":1,"rates":rates},
+                "gpu_limit_hours":96,"refs_sha256":sha(original),"sealed_hashes_sha256":sha(seals)}
+        atomic_json(lock,frozen)
         atomic_json(root/"gpu_ledger.json",{"cumulative_worker_seconds":.01})
         for arm in ("T_CONST","T_VAR"):
             for m in MODELS:
@@ -73,8 +77,6 @@ def gate(root, refs):
         torch.save({"model":make_model("tied_exact",2001).state_dict()},model_path)
         def pin(path):
             return {"path":str(path.resolve()),"sha256":sha(path)}
-        original=root/"old_refs.json"
-        atomic_json(original,{"fixture":"superseded"})
         def config():
             return dict(train_Q=1,include_small=False,train_clean_rms=.37,
                 runs=[dict(method=m,seed=s,**({"status":"complete","best":pin(model_path)}
@@ -83,6 +85,19 @@ def gate(root, refs):
         release=dict(training_lock=pin(lock),refs_lock=pin(original),sealed_hashes=pin(seals),
                      arms={a:config() for a in ("T_CONST","T_VAR")})
         path=root/"release.json"
+        rejected=[]
+        for field in ("refs_sha256","sealed_hashes_sha256"):
+            wrong=root/"prereg"/"mismatch.json"
+            atomic_json(wrong,{**frozen,field:"0"*64})
+            atomic_json(path,{**release,"training_lock":pin(wrong)})
+            try:
+                evaluation.validate_release(path)
+            except ValueError as exc:
+                message="original reference pin" if field=="refs_sha256" else "preregistered fingerprint set"
+                assert message in str(exc)
+                rejected.append(field)
+            else:
+                raise AssertionError(f"mismatched {field} accepted")
         incomplete=dict(release,arms={"T_CONST":release["arms"]["T_CONST"]})
         atomic_json(path,incomplete)
         try:
@@ -122,7 +137,7 @@ def gate(root, refs):
                     original_reference_sha=sha(original),amended_reference_sha=sha(refs),artifacts=before,
                     raw_archives=done["raw_archives"],failed_synthetic_runs=done["failed_runs_by_arm"],
                     complete_marker=True,repeat_rebuild_bit_identical=True,lock_exclusion=True,
-                    independent_post_completion_audit=audit["state"])
+                    independent_post_completion_audit=audit["state"],mismatched_frozen_pins_rejected=rejected)
     finally:
         evaluation.ROOT = old_root
 

@@ -23,6 +23,8 @@ python -m experiments.route_a_local.train_recover --stage all --resume
 
 The restoration command verifies all regenerated archives against the recorded byte hashes. It supports --training-only and --out for an isolated rehearsal. A fresh temporary rehearsal verified all eight training and pilot data archives and all fourteen pilot result JSONs. The unmodified test materializer can independently reconstruct the seven blind archives. The evaluator verifies release hashes before scoring.
 
+The final fixture evidence is in train_eval/fixture_final. In a synthetic single-system run, both intentionally mismatched preregistration pins were rejected. The valid handoff produced 233 raw archives, passed the independent audit, and rebuilt four summary artifacts byte for byte. The supplied relative output path was also exercised. No research test scores were used.
+
 The all-stage worker dispatches evaluation after releasing its registered checkpoints. To rerun the evaluator from an existing release or rebuild its tables from saved arrays, use the following commands.
 
 ```powershell

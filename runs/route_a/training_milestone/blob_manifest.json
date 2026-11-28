@@ -1,5 +1,5 @@
 {
-  "parent": "ef8060a9265b9012fb04d92251d7a9177786bffa",
+  "parent": "0906635b71f5a2cfe3217c5b187d8ac7c780468c",
   "files": [
     {
       "path": "experiments/route_a_local/train_audit.py",
@@ -93,9 +93,9 @@
     },
     {
       "path": "experiments/route_a_local/train_eval_verify_handoff.py",
-      "bytes": 7095,
-      "sha256": "952a976b026a850af376b60c9eaae043fb418631c9ebb69f401e152d08676100",
-      "git_blob": "50f61b0b07782644e326d3595789db75dbc48655"
+      "bytes": 7873,
+      "sha256": "4ef2e10b1783147d288392aa0575e4cabd46ae1dcd2f6559a98483fc1b2b77c6",
+      "git_blob": "688134d45d03f63537d52d11c201645e06bbe0f3"
     },
     {
       "path": "experiments/route_a_local/train_models.py",
@@ -231,6 +231,42 @@
     },
     {
       "path": "runs/route_a/train_eval/fixture/fixture_statistics.npz",
+      "bytes": 5376,
+      "sha256": "3961c0868220759d19ace99e0cb29af15a75af8644a4799dfe38e4c8275ba432",
+      "git_blob": "adc7b19ebc7f067916a4acc73dd87fe7564705d8"
+    },
+    {
+      "path": "runs/route_a/train_eval/fixture_final/acceptance.json",
+      "bytes": 4293,
+      "sha256": "90eafd706f74c29c99b7c39d45089ef4534bee76cae93d038e0c18aa89a014b3",
+      "git_blob": "2c01119d98cffd0b6fe8462ff3192392b6425054"
+    },
+    {
+      "path": "runs/route_a/train_eval/fixture_final/bootstrap_fixture_draws.npz",
+      "bytes": 210766,
+      "sha256": "7976b9af7794ce881186b388ebea459e18e212ee0a7d55ff7f6c2f9fb05b5a4b",
+      "git_blob": "7678b00a7f4e951342e1f0dd17bc8f2e3ae3abe8"
+    },
+    {
+      "path": "runs/route_a/train_eval/fixture_final/cpu_fixture_costs.csv",
+      "bytes": 4325,
+      "sha256": "2c43b47fabeef3bd51088e171881e7c7bf1a49e7fdaa8d5280274257ac4fbe5e",
+      "git_blob": "a78ac70b147fc2cf37b2cf2d54db89e4f11ed663"
+    },
+    {
+      "path": "runs/route_a/train_eval/fixture_final/dispatch_acceptance.json",
+      "bytes": 1056,
+      "sha256": "c4a0af7c4752e826265ece1ce1e4cec9eac41d783ae0c079e8112e6aba680fcf",
+      "git_blob": "266deba7e4d506fab91ba5f5e0057d49a6a189d8"
+    },
+    {
+      "path": "runs/route_a/train_eval/fixture_final/fixture_interventions.npz",
+      "bytes": 34382,
+      "sha256": "3ace4fc684fffb29c0da09ad4e342405c0d43694fd1272f576ab9760e2b20355",
+      "git_blob": "3893bea0693e95837abea31bfbdaa6dfe6a90e98"
+    },
+    {
+      "path": "runs/route_a/train_eval/fixture_final/fixture_statistics.npz",
       "bytes": 5376,
       "sha256": "3961c0868220759d19ace99e0cb29af15a75af8644a4799dfe38e4c8275ba432",
       "git_blob": "adc7b19ebc7f067916a4acc73dd87fe7564705d8"
@@ -483,9 +519,9 @@
     },
     {
       "path": "runs/route_a/training_milestone/README.md",
-      "bytes": 3822,
-      "sha256": "85d322b65ab8d1ea29b3d11309a17b337cb3b79013cfbefdbd04386090436082",
-      "git_blob": "471d9bbec5e58973d9702ca8b833cd8fe0d9d1b4"
+      "bytes": 4196,
+      "sha256": "ad36a06dc9bf4165677f59916a06140d04d6ad637a592a7d8209aa41dd1153d6",
+      "git_blob": "d5ea1b69e46a476143da9152e5d53be42f68c060"
     },
     {
       "path": "runs/route_a/training_milestone/pilot_results.zip",
