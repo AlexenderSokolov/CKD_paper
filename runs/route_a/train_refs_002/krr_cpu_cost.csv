@@ -1,0 +1,5 @@
+implementation,T,median_seconds,q25_seconds,q75_seconds,max_pair_abs,batch,unit
+refit_each_prefix,32,0.000448199998572818,0.00043237499903625576,0.00046239999937824905,7.216449660063518e-16,1,"all causal queries with precomputed Gram, CPU FP64"
+append_cholesky,32,0.0004640499992092373,0.000456375000794651,0.00047724999785714317,7.216449660063518e-16,1,"all causal queries with precomputed Gram, CPU FP64"
+refit_each_prefix,128,0.006064000001060776,0.005925800000113668,0.006240974998945603,9.00390872971002e-14,1,"all causal queries with precomputed Gram, CPU FP64"
+append_cholesky,128,0.0021314000005077105,0.002031524999438261,0.002226900000096066,9.00390872971002e-14,1,"all causal queries with precomputed Gram, CPU FP64"

@@ -1,0 +1,14 @@
+{
+  "decimal_precision": 75,
+  "first_absolute_error_above_1e_minus_10": {
+    "coordinate": 0,
+    "layer": 5,
+    "t": 114
+  },
+  "input": "exact binary64 source weights and labels embedded via Decimal.from_float",
+  "intermediate_high_precision_peak": 5.007981938485357e+19,
+  "max_high_precision_final_vs_triangular": 6.106226635438361e-15,
+  "max_original_fp64_final_vs_high_precision": 18116.42337974548,
+  "max_reordered_fp64_final_vs_triangular": 6.5503158452884236e-15,
+  "scope": "first independent dev Q, direction 0, T_CONST, beta=1, ell=T=128"
+}

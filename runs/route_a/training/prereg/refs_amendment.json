@@ -1,0 +1,11 @@
+{
+  "protocol": "route-A-20261128-v1.1",
+  "created_utc": "2026-11-28T09:37:30Z",
+  "old_path": "../train_refs_001/lock.json",
+  "old_sha256": "0fef29c591473c9266229143bc9cb7103a8b5bee74e4f47b210475b384c40d9f",
+  "new_path": "../train_refs_002/lock.json",
+  "new_sha256": "53244ad811bc55967a0ccf858691d861bcf62af8c83d07cdce4d6bec40f420db",
+  "reason": "At empty history the deterministic Procrustes orthogonal extension is the identity. The first predicted state is the previous state. The amended reference also exports the explicit depth-T source computation alongside its triangular reference.",
+  "scope": "Evaluator references only. Both selections used the identical validation window, grid and metric. Model fitting, LR selection, and checkpoint decisions use only model validation and do not depend on the deterministic references.",
+  "evidence": "../train_refs_002/amendment.md"
+}
