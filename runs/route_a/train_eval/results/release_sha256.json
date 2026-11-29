@@ -1,0 +1,22 @@
+{
+  "release": "92fd1ce772b3c5595336803f96791a402512e8fa3f283d845006d26826226710",
+  "protocol": "protocol-v1-revised-20261128",
+  "release_path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\train_eval\\results\\release_eval.json",
+  "code_shas": {
+    "train_cache_bench.py": "f406e25071f48c541fea6abf1b32a6789e6dcea34c70c5bd68382ef45e853d6d",
+    "train_data.py": "90ee8cc77475103c8cb06a9167fd26dc44b577be3397faa7a4762e5918955ce7",
+    "train_eval_audit.py": "a9f51639b07e74434ff89bfbd6281535fe9fb363dafd8599d6d27f53fd5a87f5",
+    "train_eval_cost.py": "e62d8da2ae2656a36609448997b70e7f3aefdddb68e0589993ff3126e17409fd",
+    "train_eval_data.py": "69735dae4891375a5f037e7ec96f529693415a93500f40c1001748cccca9695c",
+    "train_eval_dispatch.py": "f1da5abe968188a77713ce881879f6861fc648c501bee1ce75ff211eb24ecd53",
+    "train_eval_function.py": "cad2ee03eda1a13c0762f2ea83e31ff3889eb5ea4a40c7f8105fbf8e930e97b3",
+    "train_eval_interventions.py": "c523c82e41994e55e185010c492077945df94ed70673cbc93b326d820a6b550d",
+    "train_eval_run.py": "1f66727170d7652d21fe2d591c49ef4300dfe7bcbe9df711c82978a23316c78a",
+    "train_eval_split.py": "40f07c393ccb4b831e10864c571ea809967389204e29c99beba091613c0a7499",
+    "train_eval_stats.py": "8341effa47a3daf16b32417989d6c1f2247afe87cda36bb2733ef8d7aa954eb4",
+    "train_eval_verify.py": "df15c7cd2f401b02d024029bbac1fa6f9eb2216669b76353233fe3f49b374e04",
+    "train_eval_verify_handoff.py": "4ef2e10b1783147d288392aa0575e4cabd46ae1dcd2f6559a98483fc1b2b77c6",
+    "train_models.py": "55824437456ad756fdf92517bce051cd815b8647f9d52e32282f74f61096f4f7",
+    "train_refs.py": "6f40c5aec2577b8e1bfe674b2b35de99eed97fa79cf462abf4ef5d31958c17e0"
+  }
+}

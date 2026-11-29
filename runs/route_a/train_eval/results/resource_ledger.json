@@ -1,0 +1,8 @@
+{
+  "training_worker_seconds_including_pilot": 10886.20399999999,
+  "evaluator_wall_seconds": 1472.9697859287262,
+  "evaluator_device": "cuda",
+  "conservative_gpu_seconds": 12359.173785928717,
+  "cap_seconds": 345600,
+  "cuda_deterministic_workspace": ":4096:8"
+}
