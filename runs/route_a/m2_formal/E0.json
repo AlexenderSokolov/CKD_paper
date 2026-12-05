@@ -1,0 +1,19 @@
+{
+  "False_unscaled_direct": 4.0419056990259605e-16,
+  "False_unscaled_backward": 4.3128641750185283e-17,
+  "False_row_direct": 5.551115123125783e-16,
+  "False_row_backward": 3.7476075522506044e-17,
+  "False_expansion": 4.440892098500626e-16,
+  "False_leak": 0.0,
+  "False_prefix": 0.0,
+  "True_unscaled_direct": 4.440892098500626e-16,
+  "True_unscaled_backward": 4.1198898185152805e-17,
+  "True_row_direct": 2.220446049250313e-16,
+  "True_row_backward": 2.27706506554648e-17,
+  "True_expansion": 3.3306690738754696e-16,
+  "True_leak": 0.0,
+  "True_prefix": 0.0,
+  "krr_direct_duplicate_abs": 7.556201242486793e-08,
+  "krr_direct_duplicate_condition": 2051958997.985902,
+  "krr_clean_direct": 7.7021722333370235e-16
+}

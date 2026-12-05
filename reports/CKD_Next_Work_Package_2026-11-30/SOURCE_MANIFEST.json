@@ -1,0 +1,1006 @@
+{
+  "package": "CKD_Next_Work_Package_2026-11-30",
+  "date": "2026-11-30",
+  "repository": "AlexenderSokolov/CKD_paper",
+  "frozen_experiment_commit": "68dfcbe609d47c9437132970b9fb252772a807f4",
+  "theory_input_library_file_id": "libfile_25f9ab2bba4c81918b79056fcd00f423",
+  "inference_weight_count": 70,
+  "inference_weight_bytes": 23805625,
+  "file_count_excluding_this_manifest": 142,
+  "files": [
+    {
+      "path": "CKD_Next_Work_Brief_2026-11-30.md",
+      "bytes": 7254,
+      "sha256": "f3380a0d20ea403fde1cdf43500b2be82e5a2c925e8629ea99cd9f24e91a9ea4",
+      "origin": "new_handoff",
+      "source": null
+    },
+    {
+      "path": "CKD_Next_Work_Plan_2026-11-30.md",
+      "bytes": 23384,
+      "sha256": "648fd053b81bd22107e8dd21dc03034ee19f94e9d6eb8189973979c69919862f",
+      "origin": "new_handoff",
+      "source": null
+    },
+    {
+      "path": "CKD_Next_Work_Prompt_2026-11-30.md",
+      "bytes": 4136,
+      "sha256": "68d817beac2e691a894c30f1a5174e4b30ecdc50e4124810953b7b9f05051174",
+      "origin": "new_handoff",
+      "source": null
+    },
+    {
+      "path": "PACKAGE_VALIDATION.json",
+      "bytes": 664,
+      "sha256": "785510481b4b73df7742cf2e2597237b1baae9a5f33ebc38103908759fc1688d",
+      "origin": "new_handoff",
+      "source": null
+    },
+    {
+      "path": "README.md",
+      "bytes": 3254,
+      "sha256": "49d39648a5c91fec6aa0536f2ab0714e79ae4fe62dd48c3273986afa5f104aab",
+      "origin": "new_handoff",
+      "source": null
+    },
+    {
+      "path": "materials/experiment_baseline/FROZEN_SOURCE_MANIFEST.json",
+      "bytes": 31387,
+      "sha256": "9fff2b0dad2be87327a68da2b0fa2ad9b40d621d48132d07a313ea7d5b1f35d1",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/FROZEN_SOURCE_MANIFEST.json"
+    },
+    {
+      "path": "materials/experiment_baseline/experiments/route_a_local/README.md",
+      "bytes": 3493,
+      "sha256": "c3b57c539621e09a112d185aa0c4d016d81f6de4f69f4a31bcfd0d3b8dd285a5",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/experiments/route_a_local/README.md"
+    },
+    {
+      "path": "materials/experiment_baseline/experiments/route_a_local/m1r1_periodic.py",
+      "bytes": 10798,
+      "sha256": "dd6d4cd46e4459af50e3648666f8b8c1c57ada92f49857a02fdaf0509e3c42a2",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/experiments/route_a_local/m1r1_periodic.py"
+    },
+    {
+      "path": "materials/experiment_baseline/experiments/route_a_local/m1r1_recovery.py",
+      "bytes": 13593,
+      "sha256": "e6d5ef1e18187aee24d6f43a8786e0b53166df564544c58713fe0eb0456e1cf8",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/experiments/route_a_local/m1r1_recovery.py"
+    },
+    {
+      "path": "materials/experiment_baseline/experiments/route_a_local/m2.py",
+      "bytes": 14513,
+      "sha256": "277917f381916a368d13b23ea7cd975f9ac688a3a8f3aa81d84f53d376a4be5b",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/experiments/route_a_local/m2.py"
+    },
+    {
+      "path": "materials/experiment_baseline/experiments/route_a_local/m3_core.py",
+      "bytes": 4887,
+      "sha256": "b6bee434ffbe37880ecc985247864e7e3d75690324fd0eee169b664e082d7c83",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/experiments/route_a_local/m3_core.py"
+    },
+    {
+      "path": "materials/experiment_baseline/experiments/route_a_local/m3_precision.py",
+      "bytes": 1659,
+      "sha256": "c484bc7517be888e36b2d78e7ad321cd17b07ef55f919d37794ed404cee9e80b",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/experiments/route_a_local/m3_precision.py"
+    },
+    {
+      "path": "materials/experiment_baseline/experiments/route_a_local/periodic.py",
+      "bytes": 5483,
+      "sha256": "4ac40a89c85df8ce5d90461b7d46a96607b2d23a6d392f4450f4b1131b441183",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/experiments/route_a_local/periodic.py"
+    },
+    {
+      "path": "materials/experiment_baseline/experiments/route_a_local/recovery.py",
+      "bytes": 3718,
+      "sha256": "ad35b8ae54294d9687e38eddbd4adbcb144aaaa3a826f23dd11bd33cfc4d1ab5",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/experiments/route_a_local/recovery.py"
+    },
+    {
+      "path": "materials/experiment_baseline/experiments/route_a_local/replay_angles.py",
+      "bytes": 4408,
+      "sha256": "b788a167871cb35b0080af2fd03e94f0c06f02efcb797efa2c7c83a615a40a0c",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/experiments/route_a_local/replay_angles.py"
+    },
+    {
+      "path": "materials/experiment_baseline/experiments/route_a_local/replay_frozen.py",
+      "bytes": 2758,
+      "sha256": "b56b641b0db702dac5a5846cf5623763a562ad805f40a18f3de5b09ce7215151",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/experiments/route_a_local/replay_frozen.py"
+    },
+    {
+      "path": "materials/experiment_baseline/experiments/route_a_local/train_data.py",
+      "bytes": 3222,
+      "sha256": "90ee8cc77475103c8cb06a9167fd26dc44b577be3397faa7a4762e5918955ce7",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/experiments/route_a_local/train_data.py"
+    },
+    {
+      "path": "materials/experiment_baseline/experiments/route_a_local/train_eval_data.py",
+      "bytes": 3082,
+      "sha256": "69735dae4891375a5f037e7ec96f529693415a93500f40c1001748cccca9695c",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/experiments/route_a_local/train_eval_data.py"
+    },
+    {
+      "path": "materials/experiment_baseline/experiments/route_a_local/train_eval_interventions.py",
+      "bytes": 4236,
+      "sha256": "c523c82e41994e55e185010c492077945df94ed70673cbc93b326d820a6b550d",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/experiments/route_a_local/train_eval_interventions.py"
+    },
+    {
+      "path": "materials/experiment_baseline/experiments/route_a_local/train_eval_readme.md",
+      "bytes": 4993,
+      "sha256": "f6905480ea1e08df22ffb9506ef6f67743b13c5aea8b43a7fe5f99e5799ebd92",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/experiments/route_a_local/train_eval_readme.md"
+    },
+    {
+      "path": "materials/experiment_baseline/experiments/route_a_local/train_eval_stats.py",
+      "bytes": 5440,
+      "sha256": "8341effa47a3daf16b32417989d6c1f2247afe87cda36bb2733ef8d7aa954eb4",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/experiments/route_a_local/train_eval_stats.py"
+    },
+    {
+      "path": "materials/experiment_baseline/experiments/route_a_local/train_models.py",
+      "bytes": 6382,
+      "sha256": "55824437456ad756fdf92517bce051cd815b8647f9d52e32282f74f61096f4f7",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/experiments/route_a_local/train_models.py"
+    },
+    {
+      "path": "materials/experiment_baseline/experiments/route_a_local/train_refs.py",
+      "bytes": 7913,
+      "sha256": "6f40c5aec2577b8e1bfe674b2b35de99eed97fa79cf462abf4ef5d31958c17e0",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/experiments/route_a_local/train_refs.py"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/README.md",
+      "bytes": 15793,
+      "sha256": "923efc11c8d2911f77ec218a72185c0d9ebac19a7ac190cd82626da253ad96d9",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/README.md"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/m1r1_full/RESULTS.md",
+      "bytes": 3843,
+      "sha256": "6730481658a34bf79967206e29d37dbdd38fcad103b750bdc9ccd72b75a91c2c",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/m1r1_full/RESULTS.md"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/m1r1_full/tables/m1_directed_six.csv",
+      "bytes": 1410,
+      "sha256": "53bced73a107952a1842669303217660beec39d6e00ed38d38c95935b25b9162",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/m1r1_full/tables/m1_directed_six.csv"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/m2_formal/RESULTS.md",
+      "bytes": 7635,
+      "sha256": "4c643aa4c4732f31c2f060d2a6d82cf4cf6f4e0c636da40a855fdd53337ac9ec",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/m2_formal/RESULTS.md"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/m3_formal/RESULTS.md",
+      "bytes": 6624,
+      "sha256": "09a132e89ba1edc5ab4704ea61fa92e180dd71f3e4c529b84b5d05831e52a469",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/m3_formal/RESULTS.md"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/replay_angles_001/summary.json",
+      "bytes": 652,
+      "sha256": "bdfee6f7511e7089e3dbd506e066ac194c2dde1c7ff443d7e91f3709a629fcd7",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/replay_angles_001/summary.json"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/formal_seed_nmse.csv",
+      "bytes": 3523,
+      "sha256": "7c3b6f6153eff44cba5690cca620ad366e215a0c9a0429de0176aaaefec0dfff",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/formal_seed_nmse.csv"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/intervention_response_by_seed.csv",
+      "bytes": 7511,
+      "sha256": "dcbb3beb43e10d3d8eb3aeb28d4749ce5308af97810e1506cf4b382ea45d3d70",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/intervention_response_by_seed.csv"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/length_generalization.csv",
+      "bytes": 3597,
+      "sha256": "d3ce214976080a3244533961dd65dbb49a444d5edcd16b8f0976bc88aae60901",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/length_generalization.csv"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weight_replay.csv",
+      "bytes": 7166,
+      "sha256": "f364721e97fb8eb117948e588d688ca5f688c85104b1fd5eed7e88a02125d3b3",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weight_replay.csv"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_CONST/tied_exact__2001.npz",
+      "bytes": 2233,
+      "sha256": "0d3c647dec31536dd39d6900059ca7f1c919f063469433f224c0a92f95cb9762",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_CONST/tied_exact__2001.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_CONST/tied_exact__2002.npz",
+      "bytes": 2237,
+      "sha256": "aec21c6e7e990c6b1947f07a934a3961d27e6a81e52b530c577d6c4bb203f73c",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_CONST/tied_exact__2002.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_CONST/tied_exact__2003.npz",
+      "bytes": 2231,
+      "sha256": "2587154ea50bd737d22a60d0abf4d5fe632b262d48483fe68a3792e8f98e354c",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_CONST/tied_exact__2003.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_CONST/tied_exact__2004.npz",
+      "bytes": 2234,
+      "sha256": "93875fa436e6b1bf3be1e2b97630d81e89b79717bc668c9bb23714e3ea6689aa",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_CONST/tied_exact__2004.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_CONST/tied_exact__2005.npz",
+      "bytes": 2236,
+      "sha256": "c15854f34a5cc9a92b803e0e2b1e3d50cb5dd1020c1fd9bee8c592beff0c9c0d",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_CONST/tied_exact__2005.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_CONST/tied_perturbed__2001.npz",
+      "bytes": 2245,
+      "sha256": "21e1308ee1f8e817a9ea1e3815461cd7eade6683fae80811524b62d601906a17",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_CONST/tied_perturbed__2001.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_CONST/tied_perturbed__2002.npz",
+      "bytes": 2246,
+      "sha256": "9b26269c453694da22e4430c5b5c72c33624cb7b1081d7f57d076355500e9fd6",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_CONST/tied_perturbed__2002.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_CONST/tied_perturbed__2003.npz",
+      "bytes": 2244,
+      "sha256": "5349a877e28a25a32d3134f6da5cee73364fe89df244b1bb35a042ccbffb3196",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_CONST/tied_perturbed__2003.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_CONST/tied_perturbed__2004.npz",
+      "bytes": 2250,
+      "sha256": "36d019e8f728fdded089c0a39a6ba15e9f686f9feaa4ce809245e75b0eb9750d",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_CONST/tied_perturbed__2004.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_CONST/tied_perturbed__2005.npz",
+      "bytes": 2246,
+      "sha256": "8d9acfefd5d7314290102703e3af2f01d12d017c40e54f9cd010c5e6043304c1",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_CONST/tied_perturbed__2005.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_CONST/tied_xavier__2001.npz",
+      "bytes": 2246,
+      "sha256": "581ed2bb949381203f565e7cad32b6856db5d285d4d49da926333df7d7e67c1d",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_CONST/tied_xavier__2001.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_CONST/tied_xavier__2002.npz",
+      "bytes": 2246,
+      "sha256": "451726ecc3b73dc7663509ac7b5db22004a92d33465d5f67e722058f9f246d65",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_CONST/tied_xavier__2002.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_CONST/tied_xavier__2003.npz",
+      "bytes": 2249,
+      "sha256": "230fc90bc0aadf09dbc5f5579c208a6d8469761c7c6b9ab0424b1b17ded179e4",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_CONST/tied_xavier__2003.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_CONST/tied_xavier__2004.npz",
+      "bytes": 2248,
+      "sha256": "7e47dcbc3660f0772550e87d9e53eefe254bb1cb672518d9bed6da8a9ba59a95",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_CONST/tied_xavier__2004.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_CONST/tied_xavier__2005.npz",
+      "bytes": 2251,
+      "sha256": "1fc186cf9fea22f147dc9380976791af4427e05dd1688a33b46cc31a3a2dd5f7",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_CONST/tied_xavier__2005.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_pair__2001.npz",
+      "bytes": 785907,
+      "sha256": "ca6e3ef0a1da5d8b56008c580bf9e116131d3b86cae45a8b989ff2e8269521a6",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_pair__2001.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_pair__2002.npz",
+      "bytes": 786101,
+      "sha256": "12fbc4339be33cf10efc6799d36a6f7026cddf86f168f1b463e37227f08e85b3",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_pair__2002.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_pair__2003.npz",
+      "bytes": 785864,
+      "sha256": "8dd20a6623771edd10b69cddaf6410b4c7497b1f23c76bf8877416b7cfcc19fd",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_pair__2003.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_pair__2004.npz",
+      "bytes": 785759,
+      "sha256": "934267c6bddcdae75823e0a25cb32d013898034e7e0358e8a59d49c22fa15482",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_pair__2004.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_pair__2005.npz",
+      "bytes": 785760,
+      "sha256": "973ec249814ad4446226747385de86592ebe90f45afc3b7b03168fff92c0614c",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_pair__2005.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_prepared__2001.npz",
+      "bytes": 789181,
+      "sha256": "1ba7e8d2866c18c31a1dbc1ddcd58dd05a6fbdbcccfde5c0cc50a6b4bee41b65",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_prepared__2001.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_prepared__2002.npz",
+      "bytes": 789397,
+      "sha256": "2714b1ad51865e998f7605517660ee73294fd86d5e79d993c1c33330fe942013",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_prepared__2002.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_prepared__2003.npz",
+      "bytes": 789503,
+      "sha256": "23a27c01c028c44a25708c8ae26e08b92f70f6fe397271b27a5513d8ca2fe25a",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_prepared__2003.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_prepared__2004.npz",
+      "bytes": 789374,
+      "sha256": "580d77e1e9a050ad33332d8831408c3235839ac2ebf7d3b77da3d889a8ded835",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_prepared__2004.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_prepared__2005.npz",
+      "bytes": 789263,
+      "sha256": "aeccbfc697a9b3582ca9cf2e09df0cfa3c6a529725ab562ca35ee29704bf2aff",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_prepared__2005.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_prepared_small__2001.npz",
+      "bytes": 12077,
+      "sha256": "f983f5d29a064da52a0abff5f671032ea5696de77a36ca1aaadb91357465a2e7",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_prepared_small__2001.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_prepared_small__2002.npz",
+      "bytes": 12081,
+      "sha256": "0e3ed7c3c4614af1229a8c69a9f8d92024fa6e64c01f0ac6ff367be23e59bfd4",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_prepared_small__2002.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_prepared_small__2003.npz",
+      "bytes": 12083,
+      "sha256": "87d0cfc5ef660a7b771c6640e159e6e6d1d3e1444f06c6a22265db2d2eb3f4e6",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_prepared_small__2003.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_prepared_small__2004.npz",
+      "bytes": 12085,
+      "sha256": "3e534eb65178d55caa35848bae38b7e3f7f830cee18d3d3487908ff2b5018ef2",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_prepared_small__2004.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_prepared_small__2005.npz",
+      "bytes": 12073,
+      "sha256": "a1ee68e40103b5c60b771a29cdc130c81c07df3f8c3a3ce26f9e56fdeeb05397",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_prepared_small__2005.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_raw__2001.npz",
+      "bytes": 785079,
+      "sha256": "1bd87ebd1f44471479a5e92540d7d48bc739250294079663d5bb8ec4fb363991",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_raw__2001.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_raw__2002.npz",
+      "bytes": 785071,
+      "sha256": "c0e771394512da3c2fae7c4f3c80ed62e795866d845d45c0682d634da5e7fbd6",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_raw__2002.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_raw__2003.npz",
+      "bytes": 785099,
+      "sha256": "1021cce4e1c6f6e3764e671e9f140f1c4f48426e1a321c5e113f36f1d92923b2",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_raw__2003.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_raw__2004.npz",
+      "bytes": 784747,
+      "sha256": "08ecfbce065501ff8314385ea42ddaa2e9bd681a857b4a4683b894cfdaf1e98f",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_raw__2004.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_raw__2005.npz",
+      "bytes": 785019,
+      "sha256": "1a9ecc7eb3d24b2a35ee2f4ce866d31c030f105781526487ee9b5bd3182a7c8b",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_CONST/transformer_raw__2005.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_VAR/tied_exact__2001.npz",
+      "bytes": 2249,
+      "sha256": "53e893e3ad86651e3d959f886c6e11854761a70ff82b2d0f31793900ba46ff78",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_VAR/tied_exact__2001.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_VAR/tied_exact__2002.npz",
+      "bytes": 2248,
+      "sha256": "192778390094ec7044d81c73b74b335a57ebf285b6cf00baf43378fa93087279",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_VAR/tied_exact__2002.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_VAR/tied_exact__2003.npz",
+      "bytes": 2247,
+      "sha256": "a0d8070f8f853e379cba48a0959e24c837aa0c310dddf1a40639705abb43d063",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_VAR/tied_exact__2003.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_VAR/tied_exact__2004.npz",
+      "bytes": 2248,
+      "sha256": "308e4fe1ffefce55647fd7908b4c8f2e047809b07c89745cc0fd885ffb0605b3",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_VAR/tied_exact__2004.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_VAR/tied_exact__2005.npz",
+      "bytes": 2249,
+      "sha256": "1e8f360bfff2028def0ad6772ade2ed84fe6183d6ea32cec997f5dc2369b88fa",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_VAR/tied_exact__2005.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_VAR/tied_perturbed__2001.npz",
+      "bytes": 2247,
+      "sha256": "aaee3247391c6fc1f76c09ee32ddc8e2982697b8c9b45f142f2c9919b95ecc74",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_VAR/tied_perturbed__2001.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_VAR/tied_perturbed__2002.npz",
+      "bytes": 2249,
+      "sha256": "cc47a757d65f462c4e9a66f520800d992c9fae4c23952f273bcc03f9f02737a9",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_VAR/tied_perturbed__2002.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_VAR/tied_perturbed__2003.npz",
+      "bytes": 2248,
+      "sha256": "90f6471fd7c1b7b9d3c76bbd3a6ff6033a19ce182ce6c05be0dd220d98b983b4",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_VAR/tied_perturbed__2003.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_VAR/tied_perturbed__2004.npz",
+      "bytes": 2248,
+      "sha256": "11ba3da232b0a04f77069d5ae4f7394306722b27ebf903676fef5b45ec57765d",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_VAR/tied_perturbed__2004.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_VAR/tied_perturbed__2005.npz",
+      "bytes": 2252,
+      "sha256": "d3b50ff8c2a8886c357df90ea54ec908741ff256c022cdac64343a87f339ea70",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_VAR/tied_perturbed__2005.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_VAR/tied_xavier__2001.npz",
+      "bytes": 2247,
+      "sha256": "d8f55160ea6b8a625ce444d8f67345aff1d791a26ee86924e5d8c6ef0004dde3",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_VAR/tied_xavier__2001.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_VAR/tied_xavier__2002.npz",
+      "bytes": 2244,
+      "sha256": "07a7b56b508ef249e005cb5da4d63a5ff0e1a175a7ef051359de225a6b06ce34",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_VAR/tied_xavier__2002.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_VAR/tied_xavier__2003.npz",
+      "bytes": 2248,
+      "sha256": "56f213b5351e3c16a549d982d60285091073f1a79c1ac6ddea06cf15be3938dc",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_VAR/tied_xavier__2003.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_VAR/tied_xavier__2004.npz",
+      "bytes": 2245,
+      "sha256": "7e156eef989d9d102f3921470aa9e6efd90891594c0ca5b2a165c903584ec199",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_VAR/tied_xavier__2004.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_VAR/tied_xavier__2005.npz",
+      "bytes": 2246,
+      "sha256": "2d3b37613dd6a51a8717d86ff78596091255d5ce6140cd042eb89afb48fa2fcc",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_VAR/tied_xavier__2005.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_pair__2001.npz",
+      "bytes": 786835,
+      "sha256": "e272d3106de0fcc569188e47729ba02cc9967dc08285a22b90f15cf51de557cb",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_pair__2001.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_pair__2002.npz",
+      "bytes": 786917,
+      "sha256": "9aaf5798df67001c78b402875f2bc7d1923952718637df5c58e703459ed37fec",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_pair__2002.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_pair__2003.npz",
+      "bytes": 786896,
+      "sha256": "8e3deae9bf730589ac7f55c6c413d6cb7dba53baf15822f71c3e7e1b59d362b1",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_pair__2003.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_pair__2004.npz",
+      "bytes": 787107,
+      "sha256": "62813735b899dc274905acfecbde40a5c8456c9d39c21d56755787f5065cd986",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_pair__2004.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_pair__2005.npz",
+      "bytes": 786787,
+      "sha256": "de6d67295e8c98a66b48be4cbc4cbdc7f50e4bb3b402aa416c397c11ed0ac5a2",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_pair__2005.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_prepared__2001.npz",
+      "bytes": 790406,
+      "sha256": "9118334c98b71a4f55944eceeef52a335f3947ae718d5a4060d5610c5c30bc9f",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_prepared__2001.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_prepared__2002.npz",
+      "bytes": 790410,
+      "sha256": "d3ec996330df2b080109f7bb508f34a02247fe836a76fce7a8ff976e636a3941",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_prepared__2002.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_prepared__2003.npz",
+      "bytes": 790522,
+      "sha256": "2d6e631b0c4c83c2e7248e4a9b43e23bf8b9b3495df9c07063ac528cf859ee84",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_prepared__2003.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_prepared__2004.npz",
+      "bytes": 790342,
+      "sha256": "3a127be11d773e777c919f94b27419f3357a0ff424d49f5aae0470c5a872ae7b",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_prepared__2004.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_prepared__2005.npz",
+      "bytes": 790401,
+      "sha256": "0e1f76e43b1ce0b052fe96a5c1aa7b2d8d545f90db652598750a16bd8f50b163",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_prepared__2005.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_prepared_small__2001.npz",
+      "bytes": 12082,
+      "sha256": "3ca45d829d40779ae62edb9aa3bfbd01648a937b95f51de034828f30cac1de0b",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_prepared_small__2001.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_prepared_small__2002.npz",
+      "bytes": 12091,
+      "sha256": "f87c64c34b16f28b39a8b57c013905282d14c3ee9c47673819d4118b341f4c40",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_prepared_small__2002.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_prepared_small__2003.npz",
+      "bytes": 12082,
+      "sha256": "51173223ae7ca1bf33ec039ac5e7e6805469ef44fe95ffc1cbdeeed218970fb4",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_prepared_small__2003.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_prepared_small__2004.npz",
+      "bytes": 12081,
+      "sha256": "646922a93f88b2bf49bb73ded44b1786f2d694ad39168c64b344ec7cff6ceb1b",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_prepared_small__2004.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_prepared_small__2005.npz",
+      "bytes": 12088,
+      "sha256": "486fc059d68d3cb79a7616730ab9364b43ec077c8893c6e650d8fab02d7bd734",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_prepared_small__2005.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_raw__2001.npz",
+      "bytes": 786011,
+      "sha256": "5ed00ef54575a1e55cf6d7c8e954f8bbdb65b20e0c845e62f627d7c263b7f236",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_raw__2001.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_raw__2002.npz",
+      "bytes": 785792,
+      "sha256": "5acaf71d538f84dd789376fbd1733b2b2b78bcef4c029314145e9ad5bc6811c8",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_raw__2002.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_raw__2003.npz",
+      "bytes": 786021,
+      "sha256": "d3164fdb7e6f3f2b14267ee86bd4add73ead93ea8024e34c82450dc9796ac8b6",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_raw__2003.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_raw__2004.npz",
+      "bytes": 785841,
+      "sha256": "8a0b7fce52bd7dc9453ae7b264e7e92269e836b9465c145e5c93ef6ff6aef377",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_raw__2004.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_raw__2005.npz",
+      "bytes": 786033,
+      "sha256": "e6395b8368f06e1a6e9cc409101cb60e1f98c4b9ca567236a9963613ece0a5b6",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights/T_VAR/transformer_raw__2005.npz"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/final_review/weights_index.csv",
+      "bytes": 14441,
+      "sha256": "c448ab5f36fcd150cff83e1af99fd83630cb34a28db578bdbec01ed22f6e5773",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/final_review/weights_index.csv"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/results/primary_table.csv",
+      "bytes": 5382,
+      "sha256": "40ec389204e20186248c4665d036b1e359f544ca1c333edfb45ec8968472ac10",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/results/primary_table.csv"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_eval/results/summary.md",
+      "bytes": 7002,
+      "sha256": "966e9fea6278d372dc6181539b376dcf1833d43229aaa3434c5776bffb7ea8b7",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/results/summary.md"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/train_refs_002/lock.json",
+      "bytes": 3839,
+      "sha256": "53244ad811bc55967a0ccf858691d861bcf62af8c83d07cdce4d6bec40f420db",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_refs_002/lock.json"
+    },
+    {
+      "path": "materials/experiment_baseline/runs/route_a/training/prereg/locked_spec.json",
+      "bytes": 13087,
+      "sha256": "4971187cd4726797878b2ffa007b177c78e9ac654cdb2ef262cad5b91e9b18f3",
+      "origin": "frozen_experiment_snapshot",
+      "source": "AlexenderSokolov/CKD_paper@68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/training/prereg/locked_spec.json"
+    },
+    {
+      "path": "materials/prior_context/CKD_Theory_Context_2026-11-30.md",
+      "bytes": 481714,
+      "sha256": "814b3a1dc521ba28c86e610a06afce58a3d3eb4c3bc2a6d0739d7593149b14df",
+      "origin": "unchanged_previous_input",
+      "source": "CKD_Theory_Results_2026-11-30.zip/source_snapshot/CKD_Theory_Context_2026-11-30.md"
+    },
+    {
+      "path": "materials/prior_context/CKD_Theory_Work_Plan_2026-11-30.md",
+      "bytes": 35193,
+      "sha256": "b85be602729f5669ef07c683cb7df5dc65e7863fafd5c6d066a1a2cce29f54e4",
+      "origin": "unchanged_previous_input",
+      "source": "CKD_Theory_Results_2026-11-30.zip/source_snapshot/CKD_Theory_Work_Plan_2026-11-30.md"
+    },
+    {
+      "path": "materials/prior_context/SOURCE_MANIFEST.json",
+      "bytes": 9310,
+      "sha256": "6199a5c16143ea424c3d09e8137db7c5579a394adc65d0398f7337b41b6424b9",
+      "origin": "unchanged_previous_input",
+      "source": "CKD_Theory_Results_2026-11-30.zip/source_snapshot/SOURCE_MANIFEST.json"
+    },
+    {
+      "path": "materials/theory_results/00_overview.md",
+      "bytes": 3313,
+      "sha256": "e99ae08b8a10f218d4d78a46c2ee5114400be05653e50a0d698fb4d6e7054986",
+      "origin": "unchanged_previous_theory_result",
+      "source": "CKD_Theory_Results_2026-11-30.zip/research_materials/theory_work/2026-11-30/00_overview.md"
+    },
+    {
+      "path": "materials/theory_results/01_definitions_and_baseline.md",
+      "bytes": 9067,
+      "sha256": "05bf4a90d996beb277b40ba127867749a3ddf117780af1ef889c6a6b22d4023b",
+      "origin": "unchanged_previous_theory_result",
+      "source": "CKD_Theory_Results_2026-11-30.zip/research_materials/theory_work/2026-11-30/01_definitions_and_baseline.md"
+    },
+    {
+      "path": "materials/theory_results/02_target_compatibility.md",
+      "bytes": 13192,
+      "sha256": "9a7a2227efea1e770f28efcb6f2b6b5001a69918054a511036ef7ca5dd84bb9a",
+      "origin": "unchanged_previous_theory_result",
+      "source": "CKD_Theory_Results_2026-11-30.zip/research_materials/theory_work/2026-11-30/02_target_compatibility.md"
+    },
+    {
+      "path": "materials/theory_results/03_finite_precision.md",
+      "bytes": 19427,
+      "sha256": "67b3758ad88b6e351bd63ed21bc56c696ebd8bbce46e4cd2f38aaba92193d438",
+      "origin": "unchanged_previous_theory_result",
+      "source": "CKD_Theory_Results_2026-11-30.zip/research_materials/theory_work/2026-11-30/03_finite_precision.md"
+    },
+    {
+      "path": "materials/theory_results/04_depth_and_length.md",
+      "bytes": 11629,
+      "sha256": "20c9185d0c33541a642e93306a055b43193cb302f40aa4dd2550c4e8c6fe2b00",
+      "origin": "unchanged_previous_theory_result",
+      "source": "CKD_Theory_Results_2026-11-30.zip/research_materials/theory_work/2026-11-30/04_depth_and_length.md"
+    },
+    {
+      "path": "materials/theory_results/05_operator_recovery.md",
+      "bytes": 19191,
+      "sha256": "433c4f34ee1fd8ee787a6b7b69d9be3e16f433ba4d4610680a1dc71f32659087",
+      "origin": "unchanged_previous_theory_result",
+      "source": "CKD_Theory_Results_2026-11-30.zip/research_materials/theory_work/2026-11-30/05_operator_recovery.md"
+    },
+    {
+      "path": "materials/theory_results/06_noise_and_information.md",
+      "bytes": 19030,
+      "sha256": "10896b59e6182fd75ea1807490f5ccfbf87adb6a84fe29dde32b91ba66db9e9c",
+      "origin": "unchanged_previous_theory_result",
+      "source": "CKD_Theory_Results_2026-11-30.zip/research_materials/theory_work/2026-11-30/06_noise_and_information.md"
+    },
+    {
+      "path": "materials/theory_results/07_next_experiments.md",
+      "bytes": 13519,
+      "sha256": "f3899ed82674cad83a006a9925d5fab3aa8a8f386bdead2f47bcb82f1cb1916b",
+      "origin": "unchanged_previous_theory_result",
+      "source": "CKD_Theory_Results_2026-11-30.zip/research_materials/theory_work/2026-11-30/07_next_experiments.md"
+    },
+    {
+      "path": "materials/theory_results/08_author_decisions.md",
+      "bytes": 2310,
+      "sha256": "980b48544b803d4cbe277c147dfc95b9fc0c2a894d3995286e440074298228f7",
+      "origin": "unchanged_previous_theory_result",
+      "source": "CKD_Theory_Results_2026-11-30.zip/research_materials/theory_work/2026-11-30/08_author_decisions.md"
+    },
+    {
+      "path": "materials/theory_results/RETURN_TO_CHAT.md",
+      "bytes": 3992,
+      "sha256": "5e5e2b6e9d7e904ca58a23a34884fd44dc089bd104c3012ad1031fa93a67cc4f",
+      "origin": "unchanged_previous_theory_result",
+      "source": "CKD_Theory_Results_2026-11-30.zip/research_materials/theory_work/2026-11-30/RETURN_TO_CHAT.md"
+    },
+    {
+      "path": "materials/theory_results/bibliography_notes.md",
+      "bytes": 2145,
+      "sha256": "07f3c95c5c972ba1d2cb0fe5a4075ab73142265bea32271a97df794e0101c217",
+      "origin": "unchanged_previous_theory_result",
+      "source": "CKD_Theory_Results_2026-11-30.zip/research_materials/theory_work/2026-11-30/bibliography_notes.md"
+    },
+    {
+      "path": "materials/theory_results/claim_ledger.csv",
+      "bytes": 15939,
+      "sha256": "4b13a0a3f769ce8326756a10cbe839d830a83221abf6a1ecd8910bffdd9364ac",
+      "origin": "unchanged_previous_theory_result",
+      "source": "CKD_Theory_Results_2026-11-30.zip/research_materials/theory_work/2026-11-30/claim_ledger.csv"
+    },
+    {
+      "path": "materials/theory_results/evidence_index.csv",
+      "bytes": 7923,
+      "sha256": "5c2deca3b030d8806cca9cc708bcc0d5de14a090b71473caa786032fb8b93825",
+      "origin": "unchanged_previous_theory_result",
+      "source": "CKD_Theory_Results_2026-11-30.zip/research_materials/theory_work/2026-11-30/evidence_index.csv"
+    },
+    {
+      "path": "materials/theory_results/open_questions.md",
+      "bytes": 2893,
+      "sha256": "6eb5dc76ad5a0ae756d85b9e472f625b15b041d943f10307df404a4b393631bc",
+      "origin": "unchanged_previous_theory_result",
+      "source": "CKD_Theory_Results_2026-11-30.zip/research_materials/theory_work/2026-11-30/open_questions.md"
+    },
+    {
+      "path": "materials/theory_results/proof_review.md",
+      "bytes": 2325,
+      "sha256": "cc782c2870d4d1b4670da438e7f6ad2589457dac1cc2932ae1e6e7b6e2016768",
+      "origin": "unchanged_previous_theory_result",
+      "source": "CKD_Theory_Results_2026-11-30.zip/research_materials/theory_work/2026-11-30/proof_review.md"
+    },
+    {
+      "path": "materials/theory_results/references.bib",
+      "bytes": 2563,
+      "sha256": "b3f80c615deef7ba0908c836978d1570e2be49186be8ff361d6149ca94bb9708",
+      "origin": "unchanged_previous_theory_result",
+      "source": "CKD_Theory_Results_2026-11-30.zip/research_materials/theory_work/2026-11-30/references.bib"
+    },
+    {
+      "path": "materials/theory_results/verification/README.md",
+      "bytes": 1431,
+      "sha256": "5fc6a0102a1778d5964b023ec850531d9563bf4437abf7ea9e28016c764d8031",
+      "origin": "unchanged_previous_theory_result",
+      "source": "CKD_Theory_Results_2026-11-30.zip/research_materials/theory_work/2026-11-30/verification/README.md"
+    },
+    {
+      "path": "materials/theory_results/verification/check_t1.py",
+      "bytes": 14354,
+      "sha256": "273b765b0c94bbc0fa4faddb654daa2512b397688c98b2aa5f44d9c1f529fcbc",
+      "origin": "unchanged_previous_theory_result",
+      "source": "CKD_Theory_Results_2026-11-30.zip/research_materials/theory_work/2026-11-30/verification/check_t1.py"
+    },
+    {
+      "path": "materials/theory_results/verification/check_t2.py",
+      "bytes": 18239,
+      "sha256": "5f689d41841881deb52d5d4f07538a3b2d1a7f5f096f4266947cec4f85b23b94",
+      "origin": "unchanged_previous_theory_result",
+      "source": "CKD_Theory_Results_2026-11-30.zip/research_materials/theory_work/2026-11-30/verification/check_t2.py"
+    },
+    {
+      "path": "materials/theory_results/verification/check_t3.py",
+      "bytes": 14477,
+      "sha256": "cacac26e8859b631b0f2a5fe7904f3bf086c9cab2c6971024df9324b04244e14",
+      "origin": "unchanged_previous_theory_result",
+      "source": "CKD_Theory_Results_2026-11-30.zip/research_materials/theory_work/2026-11-30/verification/check_t3.py"
+    },
+    {
+      "path": "materials/theory_results/verification/check_t4.py",
+      "bytes": 15175,
+      "sha256": "a5ac14d71023822be551fe01eaaf032e65746dc8a196d93111eca2b579c58df3",
+      "origin": "unchanged_previous_theory_result",
+      "source": "CKD_Theory_Results_2026-11-30.zip/research_materials/theory_work/2026-11-30/verification/check_t4.py"
+    },
+    {
+      "path": "materials/theory_results/verification/check_t5.py",
+      "bytes": 13007,
+      "sha256": "1814c5829c4094e4efd5439abeb783391d16dbd6119e462d72a106a44f2d61cb",
+      "origin": "unchanged_previous_theory_result",
+      "source": "CKD_Theory_Results_2026-11-30.zip/research_materials/theory_work/2026-11-30/verification/check_t5.py"
+    },
+    {
+      "path": "materials/theory_results/verification/checks.py",
+      "bytes": 1919,
+      "sha256": "ed575a2febcce61c60fecbc4d53b606a8fb50b0542be52c901e4731133fd8493",
+      "origin": "unchanged_previous_theory_result",
+      "source": "CKD_Theory_Results_2026-11-30.zip/research_materials/theory_work/2026-11-30/verification/checks.py"
+    },
+    {
+      "path": "materials/theory_results/verification/results.json",
+      "bytes": 174015,
+      "sha256": "7f2f75ba5685b16d280d3e9f50993a941c9e66bb82f198353d90345f47af20d6",
+      "origin": "unchanged_previous_theory_result",
+      "source": "CKD_Theory_Results_2026-11-30.zip/research_materials/theory_work/2026-11-30/verification/results.json"
+    },
+    {
+      "path": "materials/theory_results/verification/review_t0_t2.md",
+      "bytes": 9028,
+      "sha256": "b672adf3eec60b9ff4b3abaa5bd00dbaed5df796f0b2abf1089de379dc53b6f8",
+      "origin": "unchanged_previous_theory_result",
+      "source": "CKD_Theory_Results_2026-11-30.zip/research_materials/theory_work/2026-11-30/verification/review_t0_t2.md"
+    },
+    {
+      "path": "materials/theory_results/verification/review_t1_t3.md",
+      "bytes": 9000,
+      "sha256": "4a2539430308586c35d77c91d7c41a1803635b8242ea161e7f60abfe09bbe28b",
+      "origin": "unchanged_previous_theory_result",
+      "source": "CKD_Theory_Results_2026-11-30.zip/research_materials/theory_work/2026-11-30/verification/review_t1_t3.md"
+    },
+    {
+      "path": "materials/theory_results/verification/review_t4_t5.md",
+      "bytes": 8836,
+      "sha256": "f5bb2e24bc6af69ea4f9ded5cbf291cd6f92791b2768d9825235ccbc35b6963f",
+      "origin": "unchanged_previous_theory_result",
+      "source": "CKD_Theory_Results_2026-11-30.zip/research_materials/theory_work/2026-11-30/verification/review_t4_t5.md"
+    },
+    {
+      "path": "materials/theory_results/verification/review_t6.md",
+      "bytes": 4685,
+      "sha256": "50d95555435cf8f34bd4cecd4f09ad1a610c302784b271ee9460b9b145c0787d",
+      "origin": "unchanged_previous_theory_result",
+      "source": "CKD_Theory_Results_2026-11-30.zip/research_materials/theory_work/2026-11-30/verification/review_t6.md"
+    },
+    {
+      "path": "scripts/verify_package.py",
+      "bytes": 3094,
+      "sha256": "8eae7ff0222906e099a6650ad27104f7caef704cb61117b0cf436cc59b419a65",
+      "origin": "new_handoff",
+      "source": null
+    },
+    {
+      "path": "specs/EXPERIMENT_PROTOCOLS.md",
+      "bytes": 17148,
+      "sha256": "46bea38a7d3367ca481ce3b932aaa0982ed47dbc6de7ca81bee2ed40b9a17fad",
+      "origin": "new_handoff",
+      "source": null
+    },
+    {
+      "path": "specs/THEORY_TASKS.md",
+      "bytes": 9313,
+      "sha256": "7912e11545e4e1d3e9f7ea239375324e6890844b97141ef3f1b9763c5e83bac3",
+      "origin": "new_handoff",
+      "source": null
+    }
+  ]
+}

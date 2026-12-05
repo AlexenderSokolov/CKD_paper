@@ -1,0 +1,103 @@
+{
+  "status": "completed",
+  "checks": {
+    "observation_case_count": true,
+    "classification_case_count": true,
+    "process_case_count": true,
+    "paired_noise_and_fresh_evaluation_inputs_identical": true,
+    "M1_fits_identical": true,
+    "equal_budget_legal_rows": true,
+    "strict_information_at_all_integer_M_at_least_2": true,
+    "finite_fits_and_scores": true,
+    "BCLS_zero_fallback_retained": true,
+    "T5_1_process_conditional_identities": true
+  },
+  "started_utc": "2026-11-30T10:26:11.106043+00:00",
+  "finished_utc": "2026-11-30T10:26:13.213918+00:00",
+  "check_kind": "exact rational KL comparison and numerical design checks in float64",
+  "process_max_absolute_identity_residuals": {
+    "t5_1_parameter_identity_abs_residual": 2.220446049250313e-16,
+    "t5_1_prediction_identity_abs_residual": 4.440892098500626e-16,
+    "t5_1_injection_identity_abs_residual": 1.3877787807814457e-17
+  },
+  "reproduction_command": "python experiments/ckd_next_work_20261130/run.py --task N6 --mode primary --device cpu --input-root <materials> --output-root <output>",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "device_requested": "cpu",
+  "device_used": "cpu",
+  "dtype": "float64",
+  "mode": "primary",
+  "candidate_b": [
+    "1/4",
+    "13/50"
+  ],
+  "sensor_sigma": "1/50",
+  "readout_budgets_M": [
+    1,
+    4,
+    16,
+    64,
+    256
+  ],
+  "replicates": 128,
+  "process_steps": 64,
+  "data_seed_range": [
+    61000,
+    61127
+  ],
+  "evaluation_seed_range": [
+    71000,
+    71127
+  ],
+  "process_seed_range": [
+    81000,
+    81127
+  ],
+  "rng": "numpy.random.default_rng (PCG64)",
+  "initial_state_observation": [
+    0,
+    1
+  ],
+  "initial_state_process": [
+    1,
+    1
+  ],
+  "initial_weights_process": [
+    0,
+    0
+  ],
+  "evaluation_times": [
+    4,
+    32
+  ],
+  "asset_files_consumed": [],
+  "assets_root": "/workspace/scratch/5ed15bd5d1fb/next_input/CKD_Next_Work_Package_2026-11-30/materials",
+  "source_sha256": "50f68b943ba7297c74dbdcef5d1107b482159505cfd33b4e3825ecc63f15d1f9",
+  "artifact_inventory": {
+    "tables/n6_noise_replicates.csv": {
+      "sha256": "866275b2aeafb79175fd05a7e12c03451b604332bb84f73068a94d01ec6fd7a8",
+      "rows": 5120
+    },
+    "tables/n6_risk_summary.csv": {
+      "sha256": "ef9d5382dd73247fb9c0d8b5d21517b40a59fe02acf9067232646ce5ccf25f69",
+      "rows": 720
+    },
+    "tables/n6_classification_replicates.csv": {
+      "sha256": "7f02f980ec9d6c2082909cc0b9d61eeef73229248ef320b05eff439342e74018",
+      "rows": 2560
+    },
+    "tables/n6_information.csv": {
+      "sha256": "659870430a0f30b3599117d85f8b3a2e0714d525e16e0c47f3674a5c650d4544",
+      "rows": 6
+    },
+    "tables/n6_process_replicates.csv": {
+      "sha256": "fa77434d95ce5bccf2bea5401008e8faeba8bba5030bb0b83d168140de181a1d",
+      "rows": 16384
+    },
+    "tables/n6_process_summary.csv": {
+      "sha256": "3a1d36225beacaee2bc66b3cac95da0487a8f8ab7acd0f141504687bf5b1aebc",
+      "rows": 1024
+    }
+  }
+}

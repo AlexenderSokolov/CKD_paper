@@ -1,0 +1,156 @@
+{
+  "old": {
+    "transformer_raw:2001": {
+      "history_state_maxabs": 4.6629367034256575e-15,
+      "history_weights_maxabs": 9.71445146547012e-16,
+      "conditional_weights_maxabs": 8.049116928532385e-16,
+      "odds_mixed_error": 8.328488386443728e-15
+    },
+    "transformer_raw:2002": {
+      "history_state_maxabs": 4.440892098500626e-15,
+      "history_weights_maxabs": 9.992007221626409e-16,
+      "conditional_weights_maxabs": 7.771561172376096e-16,
+      "odds_mixed_error": 8.123024743066617e-15
+    },
+    "transformer_raw:2003": {
+      "history_state_maxabs": 4.440892098500626e-15,
+      "history_weights_maxabs": 1.0269562977782698e-15,
+      "conditional_weights_maxabs": 8.049116928532385e-16,
+      "odds_mixed_error": 8.084270030353935e-15
+    },
+    "transformer_raw:2004": {
+      "history_state_maxabs": 4.440892098500626e-15,
+      "history_weights_maxabs": 1.0269562977782698e-15,
+      "conditional_weights_maxabs": 8.326672684688674e-16,
+      "odds_mixed_error": 8.098661488690555e-15
+    },
+    "transformer_raw:2005": {
+      "history_state_maxabs": 4.884981308350689e-15,
+      "history_weights_maxabs": 9.71445146547012e-16,
+      "conditional_weights_maxabs": 7.494005416219807e-16,
+      "odds_mixed_error": 8.113832389455157e-15
+    },
+    "transformer_pair:2001": {
+      "history_state_maxabs": 4.6629367034256575e-15,
+      "history_weights_maxabs": 9.43689570931383e-16,
+      "conditional_weights_maxabs": 8.049116928532385e-16,
+      "odds_mixed_error": 7.994736898553452e-15
+    },
+    "transformer_pair:2002": {
+      "history_state_maxabs": 4.6629367034256575e-15,
+      "history_weights_maxabs": 9.71445146547012e-16,
+      "conditional_weights_maxabs": 8.049116928532385e-16,
+      "odds_mixed_error": 8.119120061054707e-15
+    },
+    "transformer_pair:2003": {
+      "history_state_maxabs": 4.6629367034256575e-15,
+      "history_weights_maxabs": 9.992007221626409e-16,
+      "conditional_weights_maxabs": 7.494005416219807e-16,
+      "odds_mixed_error": 8.109956004756441e-15
+    },
+    "transformer_pair:2004": {
+      "history_state_maxabs": 4.884981308350689e-15,
+      "history_weights_maxabs": 9.992007221626409e-16,
+      "conditional_weights_maxabs": 8.604228440844963e-16,
+      "odds_mixed_error": 7.98424090726109e-15
+    },
+    "transformer_pair:2005": {
+      "history_state_maxabs": 4.440892098500626e-15,
+      "history_weights_maxabs": 9.992007221626409e-16,
+      "conditional_weights_maxabs": 8.326672684688674e-16,
+      "odds_mixed_error": 8.115484637704393e-15
+    },
+    "legal_endpoint_maxabs": 2.886579864025407e-15,
+    "delta_H_plus_P_maxabs": 4.218847493575595e-15,
+    "linear_truth_maxabs": 0.0,
+    "archived_source_reproduction_maxabs": 0.0
+  },
+  "new": {
+    "transformer_raw:2001": {
+      "history_state_maxabs": 4.218847493575595e-15,
+      "history_weights_maxabs": 1.1934897514720433e-15,
+      "conditional_weights_maxabs": 7.771561172376096e-16,
+      "odds_mixed_error": 9.929087568841564e-15
+    },
+    "transformer_raw:2002": {
+      "history_state_maxabs": 4.3298697960381105e-15,
+      "history_weights_maxabs": 1.2212453270876722e-15,
+      "conditional_weights_maxabs": 8.049116928532385e-16,
+      "odds_mixed_error": 9.560601170043808e-15
+    },
+    "transformer_raw:2003": {
+      "history_state_maxabs": 4.3298697960381105e-15,
+      "history_weights_maxabs": 1.1934897514720433e-15,
+      "conditional_weights_maxabs": 7.771561172376096e-16,
+      "odds_mixed_error": 9.76680686238817e-15
+    },
+    "transformer_raw:2004": {
+      "history_state_maxabs": 4.218847493575595e-15,
+      "history_weights_maxabs": 1.1657341758564144e-15,
+      "conditional_weights_maxabs": 8.604228440844963e-16,
+      "odds_mixed_error": 9.622178070029882e-15
+    },
+    "transformer_raw:2005": {
+      "history_state_maxabs": 4.218847493575595e-15,
+      "history_weights_maxabs": 1.1934897514720433e-15,
+      "conditional_weights_maxabs": 8.049116928532385e-16,
+      "odds_mixed_error": 9.554792638626168e-15
+    },
+    "transformer_pair:2001": {
+      "history_state_maxabs": 4.218847493575595e-15,
+      "history_weights_maxabs": 1.2212453270876722e-15,
+      "conditional_weights_maxabs": 7.771561172376096e-16,
+      "odds_mixed_error": 9.475712874291723e-15
+    },
+    "transformer_pair:2002": {
+      "history_state_maxabs": 3.9968028886505635e-15,
+      "history_weights_maxabs": 1.2212453270876722e-15,
+      "conditional_weights_maxabs": 7.771561172376096e-16,
+      "odds_mixed_error": 9.32688898711525e-15
+    },
+    "transformer_pair:2003": {
+      "history_state_maxabs": 3.9968028886505635e-15,
+      "history_weights_maxabs": 1.1934897514720433e-15,
+      "conditional_weights_maxabs": 7.355227538141662e-16,
+      "odds_mixed_error": 9.629377440273239e-15
+    },
+    "transformer_pair:2004": {
+      "history_state_maxabs": 3.9968028886505635e-15,
+      "history_weights_maxabs": 1.1379786002407855e-15,
+      "conditional_weights_maxabs": 7.216449660063518e-16,
+      "odds_mixed_error": 9.699986512582918e-15
+    },
+    "transformer_pair:2005": {
+      "history_state_maxabs": 4.107825191113079e-15,
+      "history_weights_maxabs": 1.2212453270876722e-15,
+      "conditional_weights_maxabs": 7.494005416219807e-16,
+      "odds_mixed_error": 9.709963265984595e-15
+    },
+    "legal_endpoint_maxabs": 3.4416913763379853e-15,
+    "delta_H_plus_P_maxabs": 5.218048215738236e-15,
+    "linear_truth_maxabs": 0.0
+  },
+  "Q_overlap": {
+    "previous_fit": 0,
+    "previous_confirmation": 0,
+    "ordinary_development": 0,
+    "ordinary_confirmation": 0,
+    "original_train": 0,
+    "original_validation": 0,
+    "original_test": 0,
+    "original_pilot_train": 0,
+    "original_pilot_validation": 0
+  },
+  "old_network_endpoints_reused": 5120,
+  "new_network_endpoints": 5120,
+  "checkpoints": 10,
+  "frozen_weights_verified": 70,
+  "protocol_sha256": "5f0f3a8d21e880ffa9fa286315f5a9b8c8f7284951e1d64ce6c11730898d8b16",
+  "new_Q_sha256": "2492ce00b0394621f5ea9f5729160dddc7369b3bbdd87a041927a51f4c1c96fd",
+  "new_observed_sha256": "6131b589418f2e478ca3d6dd699f4b9bc93e26e1362324b64fb0a6fd3654c7a4",
+  "seconds": 2.2499758430003567,
+  "outputs": {
+    "new_endpoints.npz": "f49ca5bd1dc2f6c4ff784e1274ce99b0fca2bc8d7b01f682050e5aa97209aea0",
+    "old_endpoints.npz": "c06350d340c5275865a962ede178b733f8849e7b0779e978db0e20cea14ffa06"
+  }
+}

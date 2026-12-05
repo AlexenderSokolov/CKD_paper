@@ -1,0 +1,203 @@
+{
+  "lock_sha256": "14c69c92c8e747270cc6b8d11b77332ba01ef6bcb46818eb7a893910cf7baa14",
+  "confirm_panel": {
+    "Q": "fe9b211191a8ec044b343a668614c4bfb9a6d53ef05141f587dfbbef508304fd",
+    "directions": "2d42e8dba1eb977db18ac35f466eaa4e7cffbdc7ae9af5828451aa41a81ec0e5",
+    "states": "d89a9b740fad5ff39579362166474e38ea83ad75a231dda53bcd7e825304f226",
+    "conditions": "5f07eef034c5a21fedede8ef2f970fefbcc8ea44c02fd970117dacbee5483005"
+  },
+  "axes_sha256": "ee07750fbde56aa209773685c39a76dd7f80c09fe7a9c8230fddc64cb97e8090",
+  "probe_checks": {
+    "recurrence": 1.1102230246251565e-15,
+    "all_time_energy": 1.3988810110276972e-14,
+    "current": 0.0,
+    "truth_delta": 4.440892098500626e-16
+  },
+  "checkpoints": {
+    "transformer_raw__2001": {
+      "weight_sha256": "1bd87ebd1f44471479a5e92540d7d48bc739250294079663d5bb8ec4fb363991",
+      "natural16_radius_max": 1.0120084353505066,
+      "natural16_radius_after_first_max": 0.9779884709102489,
+      "natural32_radius_max": 1.0120084353505066,
+      "natural32_radius_after_first_max": 0.9779884709102489,
+      "natural64_radius_max": 1.0120084353505066,
+      "natural64_radius_after_first_max": 0.9779884709102489,
+      "legal_radius_max": 1.0120084353505066,
+      "legal_radius_after_first_max": 0.977967406138851,
+      "readonly": "not_applicable"
+    },
+    "transformer_raw__2002": {
+      "weight_sha256": "c0e771394512da3c2fae7c4f3c80ed62e795866d845d45c0682d634da5e7fbd6",
+      "natural16_radius_max": 1.0151425344528682,
+      "natural16_radius_after_first_max": 0.9805018256094575,
+      "natural32_radius_max": 1.0151425344528682,
+      "natural32_radius_after_first_max": 0.9805018256094575,
+      "natural64_radius_max": 1.0151425344528682,
+      "natural64_radius_after_first_max": 0.9805018256094575,
+      "legal_radius_max": 1.0151425344528682,
+      "legal_radius_after_first_max": 0.9804804713886077,
+      "readonly": "not_applicable"
+    },
+    "transformer_raw__2003": {
+      "weight_sha256": "1021cce4e1c6f6e3764e671e9f140f1c4f48426e1a321c5e113f36f1d92923b2",
+      "natural16_radius_max": 1.0144714124563832,
+      "natural16_radius_after_first_max": 0.9806890623633004,
+      "natural32_radius_max": 1.0144714124563832,
+      "natural32_radius_after_first_max": 0.9806890623633004,
+      "natural64_radius_max": 1.0144714124563832,
+      "natural64_radius_after_first_max": 0.9806890623633004,
+      "legal_radius_max": 1.0144714124563832,
+      "legal_radius_after_first_max": 0.9806680986388618,
+      "readonly": "not_applicable"
+    },
+    "transformer_raw__2004": {
+      "weight_sha256": "08ecfbce065501ff8314385ea42ddaa2e9bd681a857b4a4683b894cfdaf1e98f",
+      "natural16_radius_max": 1.0127817178238416,
+      "natural16_radius_after_first_max": 0.9787155978084372,
+      "natural32_radius_max": 1.0127817178238416,
+      "natural32_radius_after_first_max": 0.9787155978084372,
+      "natural64_radius_max": 1.0127817178238416,
+      "natural64_radius_after_first_max": 0.9787155978084372,
+      "legal_radius_max": 1.0127817178238416,
+      "legal_radius_after_first_max": 0.9786945099431241,
+      "readonly": "not_applicable"
+    },
+    "transformer_raw__2005": {
+      "weight_sha256": "1a9ecc7eb3d24b2a35ee2f4ce866d31c030f105781526487ee9b5bd3182a7c8b",
+      "natural16_radius_max": 1.0088396939574125,
+      "natural16_radius_after_first_max": 0.9745092558087678,
+      "natural32_radius_max": 1.0088396939574125,
+      "natural32_radius_after_first_max": 0.9745092558087678,
+      "natural64_radius_max": 1.0088396939574125,
+      "natural64_radius_after_first_max": 0.9745092558087678,
+      "legal_radius_max": 1.0088396939574125,
+      "legal_radius_after_first_max": 0.9744880594661318,
+      "readonly": "not_applicable"
+    },
+    "transformer_pair__2001": {
+      "weight_sha256": "ca6e3ef0a1da5d8b56008c580bf9e116131d3b86cae45a8b989ff2e8269521a6",
+      "natural16_radius_max": 1.0101642202518013,
+      "natural16_radius_after_first_max": 0.9758818981140791,
+      "natural32_radius_max": 1.0101642202518013,
+      "natural32_radius_after_first_max": 0.9758818981140791,
+      "natural64_radius_max": 1.0101642202518013,
+      "natural64_radius_after_first_max": 0.9758818981140791,
+      "legal_radius_max": 1.0101642202518013,
+      "legal_radius_after_first_max": 0.9758607197605635,
+      "readonly_native_maxabs": 7.152557373046875e-07
+    },
+    "transformer_pair__2002": {
+      "weight_sha256": "12fbc4339be33cf10efc6799d36a6f7026cddf86f168f1b463e37227f08e85b3",
+      "natural16_radius_max": 1.0078045792430737,
+      "natural16_radius_after_first_max": 0.9733758632737102,
+      "natural32_radius_max": 1.0078045792430737,
+      "natural32_radius_after_first_max": 0.9733758632737102,
+      "natural64_radius_max": 1.0078045792430737,
+      "natural64_radius_after_first_max": 0.9733758632737102,
+      "legal_radius_max": 1.0078045792430737,
+      "legal_radius_after_first_max": 0.973354625514963,
+      "readonly_native_maxabs": 1.043081283569336e-06
+    },
+    "transformer_pair__2003": {
+      "weight_sha256": "8dd20a6623771edd10b69cddaf6410b4c7497b1f23c76bf8877416b7cfcc19fd",
+      "natural16_radius_max": 1.014034971600121,
+      "natural16_radius_after_first_max": 0.9797008136448295,
+      "natural32_radius_max": 1.014034971600121,
+      "natural32_radius_after_first_max": 0.9797008136448295,
+      "natural64_radius_max": 1.014034971600121,
+      "natural64_radius_after_first_max": 0.9797008136448295,
+      "legal_radius_max": 1.014034971600121,
+      "legal_radius_after_first_max": 0.979679600918959,
+      "readonly_native_maxabs": 5.960464477539062e-07
+    },
+    "transformer_pair__2004": {
+      "weight_sha256": "934267c6bddcdae75823e0a25cb32d013898034e7e0358e8a59d49c22fa15482",
+      "natural16_radius_max": 1.0108291127104927,
+      "natural16_radius_after_first_max": 0.9767679045493192,
+      "natural32_radius_max": 1.0108291127104927,
+      "natural32_radius_after_first_max": 0.9767679045493192,
+      "natural64_radius_max": 1.0108291127104927,
+      "natural64_radius_after_first_max": 0.9767679045493192,
+      "legal_radius_max": 1.0108291127104927,
+      "legal_radius_after_first_max": 0.9767468243896364,
+      "readonly_native_maxabs": 7.748603820800781e-07
+    },
+    "transformer_pair__2005": {
+      "weight_sha256": "973ec249814ad4446226747385de86592ebe90f45afc3b7b03168fff92c0614c",
+      "natural16_radius_max": 1.0097291036226093,
+      "natural16_radius_after_first_max": 0.9753472304820183,
+      "natural32_radius_max": 1.0097291036226093,
+      "natural32_radius_after_first_max": 0.9753472304820183,
+      "natural64_radius_max": 1.0097291036226093,
+      "natural64_radius_after_first_max": 0.9753472304820183,
+      "legal_radius_max": 1.0097291036226093,
+      "legal_radius_after_first_max": 0.975326008393842,
+      "readonly_native_maxabs": 5.960464477539062e-07
+    },
+    "tied_exact__2001": {
+      "weight_sha256": "0d3c647dec31536dd39d6900059ca7f1c919f063469433f224c0a92f95cb9762",
+      "natural16_radius_max": 1.0686548361837542,
+      "natural16_radius_after_first_max": 1.0356362876566454,
+      "natural32_radius_max": 1.0686548361837542,
+      "natural32_radius_after_first_max": 1.0356362876566454,
+      "natural64_radius_max": 1.0686548361837542,
+      "natural64_radius_after_first_max": 1.0356362876566454,
+      "legal_radius_max": 1.0686548361837542,
+      "legal_radius_after_first_max": 1.0356155279569972,
+      "readonly_native_maxabs": 7.748603820800781e-07
+    },
+    "tied_exact__2002": {
+      "weight_sha256": "aec21c6e7e990c6b1947f07a934a3961d27e6a81e52b530c577d6c4bb203f73c",
+      "natural16_radius_max": 1.0662686425562211,
+      "natural16_radius_after_first_max": 1.0332764861150014,
+      "natural32_radius_max": 1.0662686425562211,
+      "natural32_radius_after_first_max": 1.0332764861150014,
+      "natural64_radius_max": 1.0662686425562211,
+      "natural64_radius_after_first_max": 1.0332764861150014,
+      "legal_radius_max": 1.0662686425562211,
+      "legal_radius_after_first_max": 1.033255744942032,
+      "readonly_native_maxabs": 7.748603820800781e-07
+    },
+    "tied_exact__2003": {
+      "weight_sha256": "2587154ea50bd737d22a60d0abf4d5fe632b262d48483fe68a3792e8f98e354c",
+      "natural16_radius_max": 1.0677567871375881,
+      "natural16_radius_after_first_max": 1.0346782486899557,
+      "natural32_radius_max": 1.0677567871375881,
+      "natural32_radius_after_first_max": 1.0346782486899557,
+      "natural64_radius_max": 1.0677567871375881,
+      "natural64_radius_after_first_max": 1.0346782486899557,
+      "legal_radius_max": 1.0677567871375881,
+      "legal_radius_after_first_max": 1.0346574635713401,
+      "readonly_native_maxabs": 7.450580596923828e-07
+    },
+    "tied_exact__2004": {
+      "weight_sha256": "93875fa436e6b1bf3be1e2b97630d81e89b79717bc668c9bb23714e3ea6689aa",
+      "natural16_radius_max": 1.0667578654548033,
+      "natural16_radius_after_first_max": 1.0336966652970925,
+      "natural32_radius_max": 1.0667578654548033,
+      "natural32_radius_after_first_max": 1.0336966652970925,
+      "natural64_radius_max": 1.0667578654548033,
+      "natural64_radius_after_first_max": 1.0336966652970925,
+      "legal_radius_max": 1.0667578654548033,
+      "legal_radius_after_first_max": 1.0336758908486052,
+      "readonly_native_maxabs": 7.748603820800781e-07
+    },
+    "tied_exact__2005": {
+      "weight_sha256": "c15854f34a5cc9a92b803e0e2b1e3d50cb5dd1020c1fd9bee8c592beff0c9c0d",
+      "natural16_radius_max": 1.06778639594053,
+      "natural16_radius_after_first_max": 1.0347575985515913,
+      "natural32_radius_max": 1.06778639594053,
+      "natural32_radius_after_first_max": 1.0347575985515913,
+      "natural64_radius_max": 1.06778639594053,
+      "natural64_radius_after_first_max": 1.0347575985515913,
+      "legal_radius_max": 1.06778639594053,
+      "legal_radius_after_first_max": 1.0347368363945657,
+      "readonly_native_maxabs": 8.046627044677734e-07
+    }
+  },
+  "explicit": {
+    "legal_maxabs": 3.1859669258338386e-07,
+    "readonly_native_maxabs": 3.5762786865234375e-07,
+    "readonly_counterfactual_maxabs": 3.2431314267444833e-07
+  }
+}

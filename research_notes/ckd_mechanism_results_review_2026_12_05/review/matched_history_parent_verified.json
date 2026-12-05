@@ -1,0 +1,181 @@
+{
+  "analysis": "Exploratory matched contrasts, using locked model and fitted CKD endpoints",
+  "source_sha256": {
+    "research_materials/ckd_mechanism_fit_20261205/response_vectors.npz": "d75dede4c4d98480d8ba928de07bd8f7028a14dc8876c99707807a5c82b32c03",
+    "experiments/ckd_mechanism_fit_20261205/evaluate.py": "689243ac14a61e0c7a101f9a73fc921d961b26206e6d31e1556ee0f4b467adc4",
+    "experiments/ckd_mechanism_fit_20261205/data_panel.py": "0dcec290a2983c7e11a413c046b0527fd3189caa94de60a2d880166a1afc53c5",
+    "experiments/ckd_mechanism_fit_20261205/decision_table.py": "788fa267aa00dc5815097c3e7e232dc2a1535dc618fd8b057e8a2611f86d29d1",
+    "experiments/ckd_mechanism_fit_20261205/ckd_family.py": "e5d649c32f634573a6772e4bffb4baa837ebe1d1447570f1d7efd1f419821fc5"
+  },
+  "axes": [
+    "training seed",
+    "Q",
+    "initial condition",
+    "query direction",
+    "sign",
+    "output coordinate"
+  ],
+  "endpoint_key": "{model}__{seed}_{interface}_{tag}",
+  "endpoints": {
+    "N": "archived frozen model output",
+    "C": "archived fitted four-step CKD output (tag fit)",
+    "legal": "separate + and - legal histories, with matching + and - final query",
+    "readonly": "one original natural history per initial condition, plus the same + and - final queries",
+    "delta": "float64(plus endpoint) - float64(minus endpoint) for both N and C, separately per interface",
+    "D_N": "delta_N_legal - delta_N_readonly",
+    "D_C": "delta_C_legal - delta_C_readonly",
+    "E_readonly": "delta_C_readonly - delta_N_readonly",
+    "E_history": "D_C - D_N",
+    "E_legal": "delta_C_legal - delta_N_legal = E_readonly + E_history"
+  },
+  "denominator_conventions": {
+    "norm_N_legal": "pooled Euclidean norm of delta_N_legal",
+    "norm_D_N": "pooled Euclidean norm of D_N",
+    "R_readonly": "norm(E_readonly) / norm(delta_N_readonly)",
+    "cos_E_readonly_E_history": "pooled inner product / (norm(E_readonly) * norm(E_history))"
+  },
+  "aggregation": "pool squared lengths or dot products across seeds, Q, initial conditions, directions, and output coordinates before normalization",
+  "bootstrap": {
+    "draws": 4000,
+    "seed_sequence": [
+      20261205,
+      8401,
+      5,
+      64
+    ],
+    "method": "crossed resampling with replacement of 64 systems and 5 training seeds; all within-system entries stay grouped; percentile 95%"
+  },
+  "interpretation": "D contrasts the two interfaces at matched queries. It includes history-query interactions; it does not isolate a history-only main effect.",
+  "results": {
+    "transformer_pair": {
+      "norm_D_N_over_norm_N_legal": {
+        "point": 0.2269456968178016,
+        "ci95": [
+          0.2030861536499367,
+          0.2516362774812429
+        ]
+      },
+      "norm_D_C_over_norm_N_legal": {
+        "point": 0.4635205148724568,
+        "ci95": [
+          0.44784928471114893,
+          0.47982296148600234
+        ]
+      },
+      "norm_D_C_over_norm_D_N": {
+        "point": 2.042429186240901,
+        "ci95": [
+          1.8559952142341296,
+          2.265462800574443
+        ]
+      },
+      "norm_D_C_minus_D_N_over_norm_D_N": {
+        "point": 1.7340381794443243,
+        "ci95": [
+          1.5334533936420565,
+          1.9710696437004267
+        ]
+      },
+      "norm_E_history_over_norm_N_legal": {
+        "point": 0.3935325029426643,
+        "ci95": [
+          0.3778019365740281,
+          0.4094777424283753
+        ]
+      },
+      "norm_E_readonly_over_norm_N_legal": {
+        "point": 0.44379170491149367,
+        "ci95": [
+          0.42740817092571953,
+          0.460393057137663
+        ]
+      },
+      "R_legal": {
+        "point": 0.2902394036137342,
+        "ci95": [
+          0.2737852545977159,
+          0.3066299792740685
+        ]
+      },
+      "R_readonly": {
+        "point": 0.474696554693785,
+        "ci95": [
+          0.4607347207634492,
+          0.4891000627172256
+        ]
+      },
+      "cos_E_readonly_E_history": {
+        "point": -0.7660618948947876,
+        "ci95": [
+          -0.7965615334276591,
+          -0.7324198092375616
+        ]
+      }
+    },
+    "tied_exact": {
+      "norm_D_N_over_norm_N_legal": {
+        "point": 0.44531061858451365,
+        "ci95": [
+          0.43335385055617087,
+          0.4577961313114673
+        ]
+      },
+      "norm_D_C_over_norm_N_legal": {
+        "point": 0.47514359932157196,
+        "ci95": [
+          0.45905138402832535,
+          0.4919877270931371
+        ]
+      },
+      "norm_D_C_over_norm_D_N": {
+        "point": 1.0669936432952956,
+        "ci95": [
+          1.0447473378161851,
+          1.0907939883569335
+        ]
+      },
+      "norm_D_C_minus_D_N_over_norm_D_N": {
+        "point": 0.4547919501888447,
+        "ci95": [
+          0.4279811104176535,
+          0.48450932742698316
+        ]
+      },
+      "norm_E_history_over_norm_N_legal": {
+        "point": 0.20252368466585177,
+        "ci95": [
+          0.19048801661594295,
+          0.21558106753771547
+        ]
+      },
+      "norm_E_readonly_over_norm_N_legal": {
+        "point": 0.2346196187073222,
+        "ci95": [
+          0.2266420640120137,
+          0.2432482752083761
+        ]
+      },
+      "R_legal": {
+        "point": 0.1812103129639663,
+        "ci95": [
+          0.17276203444519408,
+          0.19006366006131872
+        ]
+      },
+      "R_readonly": {
+        "point": 0.2855768041203892,
+        "ci95": [
+          0.2774725495712057,
+          0.2939997180719111
+        ]
+      },
+      "cos_E_readonly_E_history": {
+        "point": -0.66530212267607,
+        "ci95": [
+          -0.7020091810116212,
+          -0.6250431929174707
+        ]
+      }
+    }
+  }
+}

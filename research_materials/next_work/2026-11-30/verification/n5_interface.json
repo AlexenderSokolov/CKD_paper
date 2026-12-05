@@ -1,0 +1,1584 @@
+{
+  "dataset_sha256": "ec7fcd8be711f166a493c0af84aa5f785c3da9352354ca8312eafee7bf095108",
+  "arm": "T_CONST",
+  "split": "test",
+  "methods": [
+    "transformer_raw",
+    "transformer_pair",
+    "tied_exact"
+  ],
+  "q_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "direction_indices": [
+    0,
+    1
+  ],
+  "train_seeds": [
+    2001,
+    2002,
+    2003,
+    2004,
+    2005
+  ],
+  "lengths": [
+    32,
+    128
+  ],
+  "reference_precision": "float64",
+  "model_precision": "float32",
+  "device": "cpu",
+  "model_tolerance": 3e-05,
+  "truth_tolerance": 2e-10,
+  "reference_numerical_separation": 3e-05,
+  "probe_radii": [
+    0.0,
+    0.25,
+    0.5
+  ],
+  "probe_lag_axes": [
+    1,
+    2
+  ],
+  "expected_rows": {
+    "32": {
+      "native": 1024,
+      "readonly": 704
+    },
+    "128": {
+      "native": 1024,
+      "readonly": 704
+    }
+  },
+  "scored_rows": {
+    "32": {
+      "native": 1024,
+      "readonly": 704
+    },
+    "128": {
+      "native": 1024,
+      "readonly": 704
+    }
+  },
+  "raw_readonly_not_scored": 640,
+  "checks": [
+    {
+      "T": 32,
+      "method": "transformer_raw",
+      "seed": 2001,
+      "model_dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "1bd87ebd1f44471479a5e92540d7d48bc739250294079663d5bb8ec4fb363991",
+      "status": "failed",
+      "failed_tests": [
+        "independent_lag_field"
+      ],
+      "reason": "Terminal raw token is x_T. Encoding a new lag changes historical token x_(T-1).",
+      "raw_terminal_token_difference": 0.0,
+      "raw_preprocessing_history_difference": 0.887174129486084,
+      "original_history_sha256": "364a96a89f8134807f82b2f37c88d6b14559955fbb6d8374e65845687355f4c0",
+      "edited_history_sha256": "f9ef83dd98abeb712070b4b100570f9fa81aff0a1a53ca88a361442c385f8a01",
+      "native_feature_fields": [
+        "x_T"
+      ],
+      "max_historical_token": 31,
+      "native_future_label_checks": {
+        "query_label_features_max_abs": 0.0,
+        "query_label_output_max_abs": 0.0,
+        "query_label_exists_in_supported_native_span": true,
+        "future_features_max_abs": 0.0,
+        "future_output_max_abs": 0.0,
+        "future_exists_in_supported_native_span": true
+      },
+      "alternate_native_caching_max_abs": null,
+      "snapshot_sha256_after_entire_probe_grid": null
+    },
+    {
+      "T": 32,
+      "method": "transformer_raw",
+      "seed": 2002,
+      "model_dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "c0e771394512da3c2fae7c4f3c80ed62e795866d845d45c0682d634da5e7fbd6",
+      "status": "failed",
+      "failed_tests": [
+        "independent_lag_field"
+      ],
+      "reason": "Terminal raw token is x_T. Encoding a new lag changes historical token x_(T-1).",
+      "raw_terminal_token_difference": 0.0,
+      "raw_preprocessing_history_difference": 0.887174129486084,
+      "original_history_sha256": "364a96a89f8134807f82b2f37c88d6b14559955fbb6d8374e65845687355f4c0",
+      "edited_history_sha256": "f9ef83dd98abeb712070b4b100570f9fa81aff0a1a53ca88a361442c385f8a01",
+      "native_feature_fields": [
+        "x_T"
+      ],
+      "max_historical_token": 31,
+      "native_future_label_checks": {
+        "query_label_features_max_abs": 0.0,
+        "query_label_output_max_abs": 0.0,
+        "query_label_exists_in_supported_native_span": true,
+        "future_features_max_abs": 0.0,
+        "future_output_max_abs": 0.0,
+        "future_exists_in_supported_native_span": true
+      },
+      "alternate_native_caching_max_abs": null,
+      "snapshot_sha256_after_entire_probe_grid": null
+    },
+    {
+      "T": 32,
+      "method": "transformer_raw",
+      "seed": 2003,
+      "model_dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "1021cce4e1c6f6e3764e671e9f140f1c4f48426e1a321c5e113f36f1d92923b2",
+      "status": "failed",
+      "failed_tests": [
+        "independent_lag_field"
+      ],
+      "reason": "Terminal raw token is x_T. Encoding a new lag changes historical token x_(T-1).",
+      "raw_terminal_token_difference": 0.0,
+      "raw_preprocessing_history_difference": 0.887174129486084,
+      "original_history_sha256": "364a96a89f8134807f82b2f37c88d6b14559955fbb6d8374e65845687355f4c0",
+      "edited_history_sha256": "f9ef83dd98abeb712070b4b100570f9fa81aff0a1a53ca88a361442c385f8a01",
+      "native_feature_fields": [
+        "x_T"
+      ],
+      "max_historical_token": 31,
+      "native_future_label_checks": {
+        "query_label_features_max_abs": 0.0,
+        "query_label_output_max_abs": 0.0,
+        "query_label_exists_in_supported_native_span": true,
+        "future_features_max_abs": 0.0,
+        "future_output_max_abs": 0.0,
+        "future_exists_in_supported_native_span": true
+      },
+      "alternate_native_caching_max_abs": null,
+      "snapshot_sha256_after_entire_probe_grid": null
+    },
+    {
+      "T": 32,
+      "method": "transformer_raw",
+      "seed": 2004,
+      "model_dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "08ecfbce065501ff8314385ea42ddaa2e9bd681a857b4a4683b894cfdaf1e98f",
+      "status": "failed",
+      "failed_tests": [
+        "independent_lag_field"
+      ],
+      "reason": "Terminal raw token is x_T. Encoding a new lag changes historical token x_(T-1).",
+      "raw_terminal_token_difference": 0.0,
+      "raw_preprocessing_history_difference": 0.887174129486084,
+      "original_history_sha256": "364a96a89f8134807f82b2f37c88d6b14559955fbb6d8374e65845687355f4c0",
+      "edited_history_sha256": "f9ef83dd98abeb712070b4b100570f9fa81aff0a1a53ca88a361442c385f8a01",
+      "native_feature_fields": [
+        "x_T"
+      ],
+      "max_historical_token": 31,
+      "native_future_label_checks": {
+        "query_label_features_max_abs": 0.0,
+        "query_label_output_max_abs": 0.0,
+        "query_label_exists_in_supported_native_span": true,
+        "future_features_max_abs": 0.0,
+        "future_output_max_abs": 0.0,
+        "future_exists_in_supported_native_span": true
+      },
+      "alternate_native_caching_max_abs": null,
+      "snapshot_sha256_after_entire_probe_grid": null
+    },
+    {
+      "T": 32,
+      "method": "transformer_raw",
+      "seed": 2005,
+      "model_dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "1a9ecc7eb3d24b2a35ee2f4ce866d31c030f105781526487ee9b5bd3182a7c8b",
+      "status": "failed",
+      "failed_tests": [
+        "independent_lag_field"
+      ],
+      "reason": "Terminal raw token is x_T. Encoding a new lag changes historical token x_(T-1).",
+      "raw_terminal_token_difference": 0.0,
+      "raw_preprocessing_history_difference": 0.887174129486084,
+      "original_history_sha256": "364a96a89f8134807f82b2f37c88d6b14559955fbb6d8374e65845687355f4c0",
+      "edited_history_sha256": "f9ef83dd98abeb712070b4b100570f9fa81aff0a1a53ca88a361442c385f8a01",
+      "native_feature_fields": [
+        "x_T"
+      ],
+      "max_historical_token": 31,
+      "native_future_label_checks": {
+        "query_label_features_max_abs": 0.0,
+        "query_label_output_max_abs": 0.0,
+        "query_label_exists_in_supported_native_span": true,
+        "future_features_max_abs": 0.0,
+        "future_output_max_abs": 0.0,
+        "future_exists_in_supported_native_span": true
+      },
+      "alternate_native_caching_max_abs": null,
+      "snapshot_sha256_after_entire_probe_grid": null
+    },
+    {
+      "T": 32,
+      "method": "transformer_pair",
+      "seed": 2001,
+      "model_dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "ca6e3ef0a1da5d8b56008c580bf9e116131d3b86cae45a8b989ff2e8269521a6",
+      "status": "passed",
+      "failed_tests": [],
+      "absolute_tolerance": 3e-05,
+      "max_abs_errors": {
+        "native_continuation": 4.76837158203125e-07,
+        "layer_history": 0.0,
+        "history_cache": 0.0,
+        "repeated_query": 0.0,
+        "isolated_counterfactual_replay": 5.960464477539062e-07,
+        "native_full_prefix": 0.0,
+        "reversed_order": 0.0,
+        "zero_radius": 0.0,
+        "q_reverse": 0.0,
+        "query_label_feature": 0.0,
+        "query_label_output": 0.0,
+        "future_feature": 0.0,
+        "future_output": 0.0
+      },
+      "layer_history_max_abs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "snapshot_sha256_before": "7fb0fb8c1b9e190c4747abc27f9033d0c9ca66be5935acec3b39d03c600e3f15",
+      "snapshot_sha256_after": "7fb0fb8c1b9e190c4747abc27f9033d0c9ca66be5935acec3b39d03c600e3f15",
+      "future_label_rebuilt_cache_equal": [
+        true,
+        true
+      ],
+      "boundary_no_pseudo_transition": true,
+      "physical_t": 32,
+      "last_revealed_row": 31,
+      "last_revealed_label": "y_(T-1)=x_T",
+      "historical_fields": [
+        "z_s=(x_s,x_(s-1)) for s<T",
+        "layer K/V and position ids 0..T-2"
+      ],
+      "query_fields": [
+        "z_T=(x_T, supplied lag)",
+        "position id T-1",
+        "own self K/V"
+      ],
+      "alternate_native_caching_max_abs": null,
+      "snapshot_sha256_after_entire_probe_grid": "7fb0fb8c1b9e190c4747abc27f9033d0c9ca66be5935acec3b39d03c600e3f15"
+    },
+    {
+      "T": 32,
+      "method": "transformer_pair",
+      "seed": 2002,
+      "model_dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "12fbc4339be33cf10efc6799d36a6f7026cddf86f168f1b463e37227f08e85b3",
+      "status": "passed",
+      "failed_tests": [],
+      "absolute_tolerance": 3e-05,
+      "max_abs_errors": {
+        "native_continuation": 4.172325134277344e-07,
+        "layer_history": 0.0,
+        "history_cache": 0.0,
+        "repeated_query": 0.0,
+        "isolated_counterfactual_replay": 7.152557373046875e-07,
+        "native_full_prefix": 0.0,
+        "reversed_order": 0.0,
+        "zero_radius": 0.0,
+        "q_reverse": 0.0,
+        "query_label_feature": 0.0,
+        "query_label_output": 0.0,
+        "future_feature": 0.0,
+        "future_output": 0.0
+      },
+      "layer_history_max_abs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "snapshot_sha256_before": "ee3ad8893dff508f321570a3d70de8d55449aefbd6306fa60c1de00c59236022",
+      "snapshot_sha256_after": "ee3ad8893dff508f321570a3d70de8d55449aefbd6306fa60c1de00c59236022",
+      "future_label_rebuilt_cache_equal": [
+        true,
+        true
+      ],
+      "boundary_no_pseudo_transition": true,
+      "physical_t": 32,
+      "last_revealed_row": 31,
+      "last_revealed_label": "y_(T-1)=x_T",
+      "historical_fields": [
+        "z_s=(x_s,x_(s-1)) for s<T",
+        "layer K/V and position ids 0..T-2"
+      ],
+      "query_fields": [
+        "z_T=(x_T, supplied lag)",
+        "position id T-1",
+        "own self K/V"
+      ],
+      "alternate_native_caching_max_abs": null,
+      "snapshot_sha256_after_entire_probe_grid": "ee3ad8893dff508f321570a3d70de8d55449aefbd6306fa60c1de00c59236022"
+    },
+    {
+      "T": 32,
+      "method": "transformer_pair",
+      "seed": 2003,
+      "model_dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "8dd20a6623771edd10b69cddaf6410b4c7497b1f23c76bf8877416b7cfcc19fd",
+      "status": "passed",
+      "failed_tests": [],
+      "absolute_tolerance": 3e-05,
+      "max_abs_errors": {
+        "native_continuation": 5.960464477539062e-07,
+        "layer_history": 0.0,
+        "history_cache": 0.0,
+        "repeated_query": 0.0,
+        "isolated_counterfactual_replay": 4.172325134277344e-07,
+        "native_full_prefix": 0.0,
+        "reversed_order": 0.0,
+        "zero_radius": 0.0,
+        "q_reverse": 0.0,
+        "query_label_feature": 0.0,
+        "query_label_output": 0.0,
+        "future_feature": 0.0,
+        "future_output": 0.0
+      },
+      "layer_history_max_abs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "snapshot_sha256_before": "7540fc8374be9588c1a1310a2cae708c90db4d040a7fa64bb3d8361a4e650f77",
+      "snapshot_sha256_after": "7540fc8374be9588c1a1310a2cae708c90db4d040a7fa64bb3d8361a4e650f77",
+      "future_label_rebuilt_cache_equal": [
+        true,
+        true
+      ],
+      "boundary_no_pseudo_transition": true,
+      "physical_t": 32,
+      "last_revealed_row": 31,
+      "last_revealed_label": "y_(T-1)=x_T",
+      "historical_fields": [
+        "z_s=(x_s,x_(s-1)) for s<T",
+        "layer K/V and position ids 0..T-2"
+      ],
+      "query_fields": [
+        "z_T=(x_T, supplied lag)",
+        "position id T-1",
+        "own self K/V"
+      ],
+      "alternate_native_caching_max_abs": null,
+      "snapshot_sha256_after_entire_probe_grid": "7540fc8374be9588c1a1310a2cae708c90db4d040a7fa64bb3d8361a4e650f77"
+    },
+    {
+      "T": 32,
+      "method": "transformer_pair",
+      "seed": 2004,
+      "model_dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "934267c6bddcdae75823e0a25cb32d013898034e7e0358e8a59d49c22fa15482",
+      "status": "passed",
+      "failed_tests": [],
+      "absolute_tolerance": 3e-05,
+      "max_abs_errors": {
+        "native_continuation": 5.364418029785156e-07,
+        "layer_history": 0.0,
+        "history_cache": 0.0,
+        "repeated_query": 0.0,
+        "isolated_counterfactual_replay": 7.152557373046875e-07,
+        "native_full_prefix": 0.0,
+        "reversed_order": 0.0,
+        "zero_radius": 0.0,
+        "q_reverse": 0.0,
+        "query_label_feature": 0.0,
+        "query_label_output": 0.0,
+        "future_feature": 0.0,
+        "future_output": 0.0
+      },
+      "layer_history_max_abs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "snapshot_sha256_before": "1d4f61d2563eb0add3ca9f2aed874ed13ed28f355d1864b4cb066f08c78a28f3",
+      "snapshot_sha256_after": "1d4f61d2563eb0add3ca9f2aed874ed13ed28f355d1864b4cb066f08c78a28f3",
+      "future_label_rebuilt_cache_equal": [
+        true,
+        true
+      ],
+      "boundary_no_pseudo_transition": true,
+      "physical_t": 32,
+      "last_revealed_row": 31,
+      "last_revealed_label": "y_(T-1)=x_T",
+      "historical_fields": [
+        "z_s=(x_s,x_(s-1)) for s<T",
+        "layer K/V and position ids 0..T-2"
+      ],
+      "query_fields": [
+        "z_T=(x_T, supplied lag)",
+        "position id T-1",
+        "own self K/V"
+      ],
+      "alternate_native_caching_max_abs": null,
+      "snapshot_sha256_after_entire_probe_grid": "1d4f61d2563eb0add3ca9f2aed874ed13ed28f355d1864b4cb066f08c78a28f3"
+    },
+    {
+      "T": 32,
+      "method": "transformer_pair",
+      "seed": 2005,
+      "model_dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "973ec249814ad4446226747385de86592ebe90f45afc3b7b03168fff92c0614c",
+      "status": "passed",
+      "failed_tests": [],
+      "absolute_tolerance": 3e-05,
+      "max_abs_errors": {
+        "native_continuation": 4.172325134277344e-07,
+        "layer_history": 0.0,
+        "history_cache": 0.0,
+        "repeated_query": 0.0,
+        "isolated_counterfactual_replay": 6.556510925292969e-07,
+        "native_full_prefix": 0.0,
+        "reversed_order": 0.0,
+        "zero_radius": 0.0,
+        "q_reverse": 0.0,
+        "query_label_feature": 0.0,
+        "query_label_output": 0.0,
+        "future_feature": 0.0,
+        "future_output": 0.0
+      },
+      "layer_history_max_abs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "snapshot_sha256_before": "d9ff7ce1ab31f7af291df76dd6d531d5b7f34ff051dd985d5d10323062726faf",
+      "snapshot_sha256_after": "d9ff7ce1ab31f7af291df76dd6d531d5b7f34ff051dd985d5d10323062726faf",
+      "future_label_rebuilt_cache_equal": [
+        true,
+        true
+      ],
+      "boundary_no_pseudo_transition": true,
+      "physical_t": 32,
+      "last_revealed_row": 31,
+      "last_revealed_label": "y_(T-1)=x_T",
+      "historical_fields": [
+        "z_s=(x_s,x_(s-1)) for s<T",
+        "layer K/V and position ids 0..T-2"
+      ],
+      "query_fields": [
+        "z_T=(x_T, supplied lag)",
+        "position id T-1",
+        "own self K/V"
+      ],
+      "alternate_native_caching_max_abs": null,
+      "snapshot_sha256_after_entire_probe_grid": "d9ff7ce1ab31f7af291df76dd6d531d5b7f34ff051dd985d5d10323062726faf"
+    },
+    {
+      "T": 32,
+      "method": "tied_exact",
+      "seed": 2001,
+      "model_dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "0d3c647dec31536dd39d6900059ca7f1c919f063469433f224c0a92f95cb9762",
+      "status": "passed",
+      "failed_tests": [],
+      "absolute_tolerance": 3e-05,
+      "max_abs_errors": {
+        "native_continuation": 4.76837158203125e-07,
+        "layer_history": 6.556510925292969e-07,
+        "history_cache": 1.7881393432617188e-07,
+        "repeated_query": 0.0,
+        "isolated_counterfactual_replay": 3.8743019104003906e-07,
+        "native_full_prefix": 7.152557373046875e-07,
+        "reversed_order": 0.0,
+        "zero_radius": 0.0,
+        "q_reverse": 0.0,
+        "query_label_feature": 0.0,
+        "query_label_output": 0.0,
+        "future_feature": 0.0,
+        "future_output": 0.0
+      },
+      "layer_history_max_abs": [
+        0.0,
+        2.384185791015625e-07,
+        4.172325134277344e-07,
+        5.364418029785156e-07,
+        6.556510925292969e-07
+      ],
+      "snapshot_sha256_before": "a9cdb2f9da89ccacc05d9a48247f372ed33023a723376331a590c668882d5930",
+      "snapshot_sha256_after": "a9cdb2f9da89ccacc05d9a48247f372ed33023a723376331a590c668882d5930",
+      "future_label_rebuilt_cache_equal": [
+        true,
+        true
+      ],
+      "boundary_no_pseudo_transition": true,
+      "physical_t": 32,
+      "last_revealed_row": 31,
+      "last_revealed_label": "y_(T-1)=x_T",
+      "historical_fields": [
+        "z_s, kappa_s for s<T",
+        "y_s for s<T in shifted positive positions",
+        "zero BOS"
+      ],
+      "query_fields": [
+        "z_T=(x_T, supplied lag)",
+        "kappa_T on negative self only",
+        "constant 1"
+      ],
+      "alternate_native_caching_max_abs": 4.470348358154297e-07,
+      "snapshot_sha256_after_entire_probe_grid": "a9cdb2f9da89ccacc05d9a48247f372ed33023a723376331a590c668882d5930"
+    },
+    {
+      "T": 32,
+      "method": "tied_exact",
+      "seed": 2002,
+      "model_dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "aec21c6e7e990c6b1947f07a934a3961d27e6a81e52b530c577d6c4bb203f73c",
+      "status": "passed",
+      "failed_tests": [],
+      "absolute_tolerance": 3e-05,
+      "max_abs_errors": {
+        "native_continuation": 3.5762786865234375e-07,
+        "layer_history": 7.152557373046875e-07,
+        "history_cache": 1.1920928955078125e-07,
+        "repeated_query": 0.0,
+        "isolated_counterfactual_replay": 2.086162567138672e-07,
+        "native_full_prefix": 5.364418029785156e-07,
+        "reversed_order": 0.0,
+        "zero_radius": 0.0,
+        "q_reverse": 0.0,
+        "query_label_feature": 0.0,
+        "query_label_output": 0.0,
+        "future_feature": 0.0,
+        "future_output": 0.0
+      },
+      "layer_history_max_abs": [
+        0.0,
+        2.384185791015625e-07,
+        4.76837158203125e-07,
+        5.960464477539062e-07,
+        7.152557373046875e-07
+      ],
+      "snapshot_sha256_before": "c31d691175f0af3be368fe883d6f4613243d0363a120687da6aa7b6e53e65b79",
+      "snapshot_sha256_after": "c31d691175f0af3be368fe883d6f4613243d0363a120687da6aa7b6e53e65b79",
+      "future_label_rebuilt_cache_equal": [
+        true,
+        true
+      ],
+      "boundary_no_pseudo_transition": true,
+      "physical_t": 32,
+      "last_revealed_row": 31,
+      "last_revealed_label": "y_(T-1)=x_T",
+      "historical_fields": [
+        "z_s, kappa_s for s<T",
+        "y_s for s<T in shifted positive positions",
+        "zero BOS"
+      ],
+      "query_fields": [
+        "z_T=(x_T, supplied lag)",
+        "kappa_T on negative self only",
+        "constant 1"
+      ],
+      "alternate_native_caching_max_abs": 3.5762786865234375e-07,
+      "snapshot_sha256_after_entire_probe_grid": "c31d691175f0af3be368fe883d6f4613243d0363a120687da6aa7b6e53e65b79"
+    },
+    {
+      "T": 32,
+      "method": "tied_exact",
+      "seed": 2003,
+      "model_dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "2587154ea50bd737d22a60d0abf4d5fe632b262d48483fe68a3792e8f98e354c",
+      "status": "passed",
+      "failed_tests": [],
+      "absolute_tolerance": 3e-05,
+      "max_abs_errors": {
+        "native_continuation": 7.748603820800781e-07,
+        "layer_history": 6.556510925292969e-07,
+        "history_cache": 1.1920928955078125e-07,
+        "repeated_query": 0.0,
+        "isolated_counterfactual_replay": 5.960464477539062e-07,
+        "native_full_prefix": 5.960464477539062e-07,
+        "reversed_order": 0.0,
+        "zero_radius": 0.0,
+        "q_reverse": 0.0,
+        "query_label_feature": 0.0,
+        "query_label_output": 0.0,
+        "future_feature": 0.0,
+        "future_output": 0.0
+      },
+      "layer_history_max_abs": [
+        0.0,
+        1.7881393432617188e-07,
+        4.76837158203125e-07,
+        5.960464477539062e-07,
+        6.556510925292969e-07
+      ],
+      "snapshot_sha256_before": "29eab3272101677b6a3571d702457fc47a6281950f9804fb0337dc8ba7ec7731",
+      "snapshot_sha256_after": "29eab3272101677b6a3571d702457fc47a6281950f9804fb0337dc8ba7ec7731",
+      "future_label_rebuilt_cache_equal": [
+        true,
+        true
+      ],
+      "boundary_no_pseudo_transition": true,
+      "physical_t": 32,
+      "last_revealed_row": 31,
+      "last_revealed_label": "y_(T-1)=x_T",
+      "historical_fields": [
+        "z_s, kappa_s for s<T",
+        "y_s for s<T in shifted positive positions",
+        "zero BOS"
+      ],
+      "query_fields": [
+        "z_T=(x_T, supplied lag)",
+        "kappa_T on negative self only",
+        "constant 1"
+      ],
+      "alternate_native_caching_max_abs": 4.76837158203125e-07,
+      "snapshot_sha256_after_entire_probe_grid": "29eab3272101677b6a3571d702457fc47a6281950f9804fb0337dc8ba7ec7731"
+    },
+    {
+      "T": 32,
+      "method": "tied_exact",
+      "seed": 2004,
+      "model_dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "93875fa436e6b1bf3be1e2b97630d81e89b79717bc668c9bb23714e3ea6689aa",
+      "status": "passed",
+      "failed_tests": [],
+      "absolute_tolerance": 3e-05,
+      "max_abs_errors": {
+        "native_continuation": 4.172325134277344e-07,
+        "layer_history": 7.748603820800781e-07,
+        "history_cache": 1.7881393432617188e-07,
+        "repeated_query": 0.0,
+        "isolated_counterfactual_replay": 2.384185791015625e-07,
+        "native_full_prefix": 5.364418029785156e-07,
+        "reversed_order": 0.0,
+        "zero_radius": 0.0,
+        "q_reverse": 0.0,
+        "query_label_feature": 0.0,
+        "query_label_output": 0.0,
+        "future_feature": 0.0,
+        "future_output": 0.0
+      },
+      "layer_history_max_abs": [
+        0.0,
+        2.384185791015625e-07,
+        4.76837158203125e-07,
+        7.152557373046875e-07,
+        7.748603820800781e-07
+      ],
+      "snapshot_sha256_before": "a70ca3c252aed2d0d437363b8cbcd6c00e483f35d390a068ae0621f9fcbcbabe",
+      "snapshot_sha256_after": "a70ca3c252aed2d0d437363b8cbcd6c00e483f35d390a068ae0621f9fcbcbabe",
+      "future_label_rebuilt_cache_equal": [
+        true,
+        true
+      ],
+      "boundary_no_pseudo_transition": true,
+      "physical_t": 32,
+      "last_revealed_row": 31,
+      "last_revealed_label": "y_(T-1)=x_T",
+      "historical_fields": [
+        "z_s, kappa_s for s<T",
+        "y_s for s<T in shifted positive positions",
+        "zero BOS"
+      ],
+      "query_fields": [
+        "z_T=(x_T, supplied lag)",
+        "kappa_T on negative self only",
+        "constant 1"
+      ],
+      "alternate_native_caching_max_abs": 6.556510925292969e-07,
+      "snapshot_sha256_after_entire_probe_grid": "a70ca3c252aed2d0d437363b8cbcd6c00e483f35d390a068ae0621f9fcbcbabe"
+    },
+    {
+      "T": 32,
+      "method": "tied_exact",
+      "seed": 2005,
+      "model_dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "c15854f34a5cc9a92b803e0e2b1e3d50cb5dd1020c1fd9bee8c592beff0c9c0d",
+      "status": "passed",
+      "failed_tests": [],
+      "absolute_tolerance": 3e-05,
+      "max_abs_errors": {
+        "native_continuation": 4.172325134277344e-07,
+        "layer_history": 4.76837158203125e-07,
+        "history_cache": 1.7881393432617188e-07,
+        "repeated_query": 0.0,
+        "isolated_counterfactual_replay": 3.5762786865234375e-07,
+        "native_full_prefix": 5.960464477539062e-07,
+        "reversed_order": 0.0,
+        "zero_radius": 0.0,
+        "q_reverse": 0.0,
+        "query_label_feature": 0.0,
+        "query_label_output": 0.0,
+        "future_feature": 0.0,
+        "future_output": 0.0
+      },
+      "layer_history_max_abs": [
+        0.0,
+        1.7881393432617188e-07,
+        3.5762786865234375e-07,
+        4.172325134277344e-07,
+        4.76837158203125e-07
+      ],
+      "snapshot_sha256_before": "a94e94d67926a17c8f365f7a30043d3a1a417c10dd3efbaed7cc51703eb28758",
+      "snapshot_sha256_after": "a94e94d67926a17c8f365f7a30043d3a1a417c10dd3efbaed7cc51703eb28758",
+      "future_label_rebuilt_cache_equal": [
+        true,
+        true
+      ],
+      "boundary_no_pseudo_transition": true,
+      "physical_t": 32,
+      "last_revealed_row": 31,
+      "last_revealed_label": "y_(T-1)=x_T",
+      "historical_fields": [
+        "z_s, kappa_s for s<T",
+        "y_s for s<T in shifted positive positions",
+        "zero BOS"
+      ],
+      "query_fields": [
+        "z_T=(x_T, supplied lag)",
+        "kappa_T on negative self only",
+        "constant 1"
+      ],
+      "alternate_native_caching_max_abs": 4.76837158203125e-07,
+      "snapshot_sha256_after_entire_probe_grid": "a94e94d67926a17c8f365f7a30043d3a1a417c10dd3efbaed7cc51703eb28758"
+    },
+    {
+      "T": 32,
+      "method": "explicit_tied",
+      "seed": "specified",
+      "model_dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "c2989f6cb17286c3f3df51e478cbbe6793e1d4ad3430e4675a09ff80775e5392",
+      "status": "passed",
+      "failed_tests": [],
+      "absolute_tolerance": 3e-05,
+      "max_abs_errors": {
+        "native_continuation": 1.1920928955078125e-07,
+        "layer_history": 0.0,
+        "history_cache": 0.0,
+        "repeated_query": 0.0,
+        "isolated_counterfactual_replay": 5.960464477539063e-08,
+        "native_full_prefix": 0.0,
+        "reversed_order": 0.0,
+        "zero_radius": 0.0,
+        "q_reverse": 0.0,
+        "query_label_feature": 0.0,
+        "query_label_output": 0.0,
+        "future_feature": 0.0,
+        "future_output": 0.0
+      },
+      "layer_history_max_abs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "snapshot_sha256_before": "83064bc3c96363b8d9117e7ccfcc8e0595d25b2acd50331b2ee375353a8dfdbe",
+      "snapshot_sha256_after": "83064bc3c96363b8d9117e7ccfcc8e0595d25b2acd50331b2ee375353a8dfdbe",
+      "future_label_rebuilt_cache_equal": [
+        true,
+        true
+      ],
+      "boundary_no_pseudo_transition": true,
+      "physical_t": 32,
+      "last_revealed_row": 31,
+      "last_revealed_label": "y_(T-1)=x_T",
+      "historical_fields": [
+        "z_s, kappa_s for s<T",
+        "y_s for s<T in shifted positive positions",
+        "zero BOS"
+      ],
+      "query_fields": [
+        "z_T=(x_T, supplied lag)",
+        "kappa_T on negative self only",
+        "constant 1"
+      ],
+      "alternate_native_caching_max_abs": 2.086162567138672e-07,
+      "snapshot_sha256_after_entire_probe_grid": "83064bc3c96363b8d9117e7ccfcc8e0595d25b2acd50331b2ee375353a8dfdbe"
+    },
+    {
+      "T": 128,
+      "method": "transformer_raw",
+      "seed": 2001,
+      "model_dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "1bd87ebd1f44471479a5e92540d7d48bc739250294079663d5bb8ec4fb363991",
+      "status": "failed",
+      "failed_tests": [
+        "independent_lag_field"
+      ],
+      "reason": "Terminal raw token is x_T. Encoding a new lag changes historical token x_(T-1).",
+      "raw_terminal_token_difference": 0.0,
+      "raw_preprocessing_history_difference": 0.9106571674346924,
+      "original_history_sha256": "f1975803c1e461cc7672f06cbf235225daa10dbf1438f651f06225e81236942c",
+      "edited_history_sha256": "1d85b7f16b0362ea0f96a42b6d02523f663a504ae169b2cb9b1b73258749efe8",
+      "native_feature_fields": [
+        "x_T"
+      ],
+      "max_historical_token": 127,
+      "native_future_label_checks": {
+        "query_label_features_max_abs": 0.0,
+        "query_label_output_max_abs": 0.0,
+        "query_label_exists_in_supported_native_span": true,
+        "future_features_max_abs": 0.0,
+        "future_output_max_abs": 0.0,
+        "future_exists_in_supported_native_span": false
+      },
+      "alternate_native_caching_max_abs": null,
+      "snapshot_sha256_after_entire_probe_grid": null
+    },
+    {
+      "T": 128,
+      "method": "transformer_raw",
+      "seed": 2002,
+      "model_dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "c0e771394512da3c2fae7c4f3c80ed62e795866d845d45c0682d634da5e7fbd6",
+      "status": "failed",
+      "failed_tests": [
+        "independent_lag_field"
+      ],
+      "reason": "Terminal raw token is x_T. Encoding a new lag changes historical token x_(T-1).",
+      "raw_terminal_token_difference": 0.0,
+      "raw_preprocessing_history_difference": 0.9106571674346924,
+      "original_history_sha256": "f1975803c1e461cc7672f06cbf235225daa10dbf1438f651f06225e81236942c",
+      "edited_history_sha256": "1d85b7f16b0362ea0f96a42b6d02523f663a504ae169b2cb9b1b73258749efe8",
+      "native_feature_fields": [
+        "x_T"
+      ],
+      "max_historical_token": 127,
+      "native_future_label_checks": {
+        "query_label_features_max_abs": 0.0,
+        "query_label_output_max_abs": 0.0,
+        "query_label_exists_in_supported_native_span": true,
+        "future_features_max_abs": 0.0,
+        "future_output_max_abs": 0.0,
+        "future_exists_in_supported_native_span": false
+      },
+      "alternate_native_caching_max_abs": null,
+      "snapshot_sha256_after_entire_probe_grid": null
+    },
+    {
+      "T": 128,
+      "method": "transformer_raw",
+      "seed": 2003,
+      "model_dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "1021cce4e1c6f6e3764e671e9f140f1c4f48426e1a321c5e113f36f1d92923b2",
+      "status": "failed",
+      "failed_tests": [
+        "independent_lag_field"
+      ],
+      "reason": "Terminal raw token is x_T. Encoding a new lag changes historical token x_(T-1).",
+      "raw_terminal_token_difference": 0.0,
+      "raw_preprocessing_history_difference": 0.9106571674346924,
+      "original_history_sha256": "f1975803c1e461cc7672f06cbf235225daa10dbf1438f651f06225e81236942c",
+      "edited_history_sha256": "1d85b7f16b0362ea0f96a42b6d02523f663a504ae169b2cb9b1b73258749efe8",
+      "native_feature_fields": [
+        "x_T"
+      ],
+      "max_historical_token": 127,
+      "native_future_label_checks": {
+        "query_label_features_max_abs": 0.0,
+        "query_label_output_max_abs": 0.0,
+        "query_label_exists_in_supported_native_span": true,
+        "future_features_max_abs": 0.0,
+        "future_output_max_abs": 0.0,
+        "future_exists_in_supported_native_span": false
+      },
+      "alternate_native_caching_max_abs": null,
+      "snapshot_sha256_after_entire_probe_grid": null
+    },
+    {
+      "T": 128,
+      "method": "transformer_raw",
+      "seed": 2004,
+      "model_dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "08ecfbce065501ff8314385ea42ddaa2e9bd681a857b4a4683b894cfdaf1e98f",
+      "status": "failed",
+      "failed_tests": [
+        "independent_lag_field"
+      ],
+      "reason": "Terminal raw token is x_T. Encoding a new lag changes historical token x_(T-1).",
+      "raw_terminal_token_difference": 0.0,
+      "raw_preprocessing_history_difference": 0.9106571674346924,
+      "original_history_sha256": "f1975803c1e461cc7672f06cbf235225daa10dbf1438f651f06225e81236942c",
+      "edited_history_sha256": "1d85b7f16b0362ea0f96a42b6d02523f663a504ae169b2cb9b1b73258749efe8",
+      "native_feature_fields": [
+        "x_T"
+      ],
+      "max_historical_token": 127,
+      "native_future_label_checks": {
+        "query_label_features_max_abs": 0.0,
+        "query_label_output_max_abs": 0.0,
+        "query_label_exists_in_supported_native_span": true,
+        "future_features_max_abs": 0.0,
+        "future_output_max_abs": 0.0,
+        "future_exists_in_supported_native_span": false
+      },
+      "alternate_native_caching_max_abs": null,
+      "snapshot_sha256_after_entire_probe_grid": null
+    },
+    {
+      "T": 128,
+      "method": "transformer_raw",
+      "seed": 2005,
+      "model_dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "1a9ecc7eb3d24b2a35ee2f4ce866d31c030f105781526487ee9b5bd3182a7c8b",
+      "status": "failed",
+      "failed_tests": [
+        "independent_lag_field"
+      ],
+      "reason": "Terminal raw token is x_T. Encoding a new lag changes historical token x_(T-1).",
+      "raw_terminal_token_difference": 0.0,
+      "raw_preprocessing_history_difference": 0.9106571674346924,
+      "original_history_sha256": "f1975803c1e461cc7672f06cbf235225daa10dbf1438f651f06225e81236942c",
+      "edited_history_sha256": "1d85b7f16b0362ea0f96a42b6d02523f663a504ae169b2cb9b1b73258749efe8",
+      "native_feature_fields": [
+        "x_T"
+      ],
+      "max_historical_token": 127,
+      "native_future_label_checks": {
+        "query_label_features_max_abs": 0.0,
+        "query_label_output_max_abs": 0.0,
+        "query_label_exists_in_supported_native_span": true,
+        "future_features_max_abs": 0.0,
+        "future_output_max_abs": 0.0,
+        "future_exists_in_supported_native_span": false
+      },
+      "alternate_native_caching_max_abs": null,
+      "snapshot_sha256_after_entire_probe_grid": null
+    },
+    {
+      "T": 128,
+      "method": "transformer_pair",
+      "seed": 2001,
+      "model_dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "ca6e3ef0a1da5d8b56008c580bf9e116131d3b86cae45a8b989ff2e8269521a6",
+      "status": "passed",
+      "failed_tests": [],
+      "absolute_tolerance": 3e-05,
+      "max_abs_errors": {
+        "native_continuation": 4.172325134277344e-07,
+        "layer_history": 0.0,
+        "history_cache": 0.0,
+        "repeated_query": 0.0,
+        "isolated_counterfactual_replay": 6.258487701416016e-07,
+        "native_full_prefix": 0.0,
+        "reversed_order": 0.0,
+        "zero_radius": 0.0,
+        "q_reverse": 0.0,
+        "query_label_feature": 0.0,
+        "query_label_output": 0.0,
+        "future_feature": 0.0,
+        "future_output": 0.0
+      },
+      "layer_history_max_abs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "snapshot_sha256_before": "d371bc0a46c94f98858ec0572a46d226760904bba1a419818b51aa4c7ec921d1",
+      "snapshot_sha256_after": "d371bc0a46c94f98858ec0572a46d226760904bba1a419818b51aa4c7ec921d1",
+      "future_label_rebuilt_cache_equal": [
+        true,
+        true
+      ],
+      "boundary_no_pseudo_transition": true,
+      "physical_t": 128,
+      "last_revealed_row": 127,
+      "last_revealed_label": "y_(T-1)=x_T",
+      "historical_fields": [
+        "z_s=(x_s,x_(s-1)) for s<T",
+        "layer K/V and position ids 0..T-2"
+      ],
+      "query_fields": [
+        "z_T=(x_T, supplied lag)",
+        "position id T-1",
+        "own self K/V"
+      ],
+      "alternate_native_caching_max_abs": null,
+      "snapshot_sha256_after_entire_probe_grid": "d371bc0a46c94f98858ec0572a46d226760904bba1a419818b51aa4c7ec921d1"
+    },
+    {
+      "T": 128,
+      "method": "transformer_pair",
+      "seed": 2002,
+      "model_dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "12fbc4339be33cf10efc6799d36a6f7026cddf86f168f1b463e37227f08e85b3",
+      "status": "passed",
+      "failed_tests": [],
+      "absolute_tolerance": 3e-05,
+      "max_abs_errors": {
+        "native_continuation": 4.917383193969727e-07,
+        "layer_history": 0.0,
+        "history_cache": 0.0,
+        "repeated_query": 0.0,
+        "isolated_counterfactual_replay": 5.364418029785156e-07,
+        "native_full_prefix": 0.0,
+        "reversed_order": 0.0,
+        "zero_radius": 0.0,
+        "q_reverse": 0.0,
+        "query_label_feature": 0.0,
+        "query_label_output": 0.0,
+        "future_feature": 0.0,
+        "future_output": 0.0
+      },
+      "layer_history_max_abs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "snapshot_sha256_before": "15999c0942c8de9895b4955a348687ccff02a890bdce1d3bcfdd5e20eb797805",
+      "snapshot_sha256_after": "15999c0942c8de9895b4955a348687ccff02a890bdce1d3bcfdd5e20eb797805",
+      "future_label_rebuilt_cache_equal": [
+        true,
+        true
+      ],
+      "boundary_no_pseudo_transition": true,
+      "physical_t": 128,
+      "last_revealed_row": 127,
+      "last_revealed_label": "y_(T-1)=x_T",
+      "historical_fields": [
+        "z_s=(x_s,x_(s-1)) for s<T",
+        "layer K/V and position ids 0..T-2"
+      ],
+      "query_fields": [
+        "z_T=(x_T, supplied lag)",
+        "position id T-1",
+        "own self K/V"
+      ],
+      "alternate_native_caching_max_abs": null,
+      "snapshot_sha256_after_entire_probe_grid": "15999c0942c8de9895b4955a348687ccff02a890bdce1d3bcfdd5e20eb797805"
+    },
+    {
+      "T": 128,
+      "method": "transformer_pair",
+      "seed": 2003,
+      "model_dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "8dd20a6623771edd10b69cddaf6410b4c7497b1f23c76bf8877416b7cfcc19fd",
+      "status": "passed",
+      "failed_tests": [],
+      "absolute_tolerance": 3e-05,
+      "max_abs_errors": {
+        "native_continuation": 3.5762786865234375e-07,
+        "layer_history": 0.0,
+        "history_cache": 0.0,
+        "repeated_query": 0.0,
+        "isolated_counterfactual_replay": 5.066394805908203e-07,
+        "native_full_prefix": 0.0,
+        "reversed_order": 0.0,
+        "zero_radius": 0.0,
+        "q_reverse": 0.0,
+        "query_label_feature": 0.0,
+        "query_label_output": 0.0,
+        "future_feature": 0.0,
+        "future_output": 0.0
+      },
+      "layer_history_max_abs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "snapshot_sha256_before": "63821295a41e5aacecdd9e530a90250743b09dda06baf0da5aca0e4fdfbec612",
+      "snapshot_sha256_after": "63821295a41e5aacecdd9e530a90250743b09dda06baf0da5aca0e4fdfbec612",
+      "future_label_rebuilt_cache_equal": [
+        true,
+        true
+      ],
+      "boundary_no_pseudo_transition": true,
+      "physical_t": 128,
+      "last_revealed_row": 127,
+      "last_revealed_label": "y_(T-1)=x_T",
+      "historical_fields": [
+        "z_s=(x_s,x_(s-1)) for s<T",
+        "layer K/V and position ids 0..T-2"
+      ],
+      "query_fields": [
+        "z_T=(x_T, supplied lag)",
+        "position id T-1",
+        "own self K/V"
+      ],
+      "alternate_native_caching_max_abs": null,
+      "snapshot_sha256_after_entire_probe_grid": "63821295a41e5aacecdd9e530a90250743b09dda06baf0da5aca0e4fdfbec612"
+    },
+    {
+      "T": 128,
+      "method": "transformer_pair",
+      "seed": 2004,
+      "model_dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "934267c6bddcdae75823e0a25cb32d013898034e7e0358e8a59d49c22fa15482",
+      "status": "passed",
+      "failed_tests": [],
+      "absolute_tolerance": 3e-05,
+      "max_abs_errors": {
+        "native_continuation": 7.152557373046875e-07,
+        "layer_history": 0.0,
+        "history_cache": 0.0,
+        "repeated_query": 0.0,
+        "isolated_counterfactual_replay": 5.066394805908203e-07,
+        "native_full_prefix": 0.0,
+        "reversed_order": 0.0,
+        "zero_radius": 0.0,
+        "q_reverse": 0.0,
+        "query_label_feature": 0.0,
+        "query_label_output": 0.0,
+        "future_feature": 0.0,
+        "future_output": 0.0
+      },
+      "layer_history_max_abs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "snapshot_sha256_before": "ccd70e3a7ba1ee373b431862e678568e3d2267fb3e2916ee9b740de033f4629c",
+      "snapshot_sha256_after": "ccd70e3a7ba1ee373b431862e678568e3d2267fb3e2916ee9b740de033f4629c",
+      "future_label_rebuilt_cache_equal": [
+        true,
+        true
+      ],
+      "boundary_no_pseudo_transition": true,
+      "physical_t": 128,
+      "last_revealed_row": 127,
+      "last_revealed_label": "y_(T-1)=x_T",
+      "historical_fields": [
+        "z_s=(x_s,x_(s-1)) for s<T",
+        "layer K/V and position ids 0..T-2"
+      ],
+      "query_fields": [
+        "z_T=(x_T, supplied lag)",
+        "position id T-1",
+        "own self K/V"
+      ],
+      "alternate_native_caching_max_abs": null,
+      "snapshot_sha256_after_entire_probe_grid": "ccd70e3a7ba1ee373b431862e678568e3d2267fb3e2916ee9b740de033f4629c"
+    },
+    {
+      "T": 128,
+      "method": "transformer_pair",
+      "seed": 2005,
+      "model_dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "973ec249814ad4446226747385de86592ebe90f45afc3b7b03168fff92c0614c",
+      "status": "passed",
+      "failed_tests": [],
+      "absolute_tolerance": 3e-05,
+      "max_abs_errors": {
+        "native_continuation": 4.172325134277344e-07,
+        "layer_history": 0.0,
+        "history_cache": 0.0,
+        "repeated_query": 0.0,
+        "isolated_counterfactual_replay": 5.960464477539062e-07,
+        "native_full_prefix": 0.0,
+        "reversed_order": 0.0,
+        "zero_radius": 0.0,
+        "q_reverse": 0.0,
+        "query_label_feature": 0.0,
+        "query_label_output": 0.0,
+        "future_feature": 0.0,
+        "future_output": 0.0
+      },
+      "layer_history_max_abs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "snapshot_sha256_before": "c52831fb4c9b6ada4747716844c40fc856b2f158119f9a01869bb3821c42c11b",
+      "snapshot_sha256_after": "c52831fb4c9b6ada4747716844c40fc856b2f158119f9a01869bb3821c42c11b",
+      "future_label_rebuilt_cache_equal": [
+        true,
+        true
+      ],
+      "boundary_no_pseudo_transition": true,
+      "physical_t": 128,
+      "last_revealed_row": 127,
+      "last_revealed_label": "y_(T-1)=x_T",
+      "historical_fields": [
+        "z_s=(x_s,x_(s-1)) for s<T",
+        "layer K/V and position ids 0..T-2"
+      ],
+      "query_fields": [
+        "z_T=(x_T, supplied lag)",
+        "position id T-1",
+        "own self K/V"
+      ],
+      "alternate_native_caching_max_abs": null,
+      "snapshot_sha256_after_entire_probe_grid": "c52831fb4c9b6ada4747716844c40fc856b2f158119f9a01869bb3821c42c11b"
+    },
+    {
+      "T": 128,
+      "method": "tied_exact",
+      "seed": 2001,
+      "model_dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "0d3c647dec31536dd39d6900059ca7f1c919f063469433f224c0a92f95cb9762",
+      "status": "passed",
+      "failed_tests": [],
+      "absolute_tolerance": 3e-05,
+      "max_abs_errors": {
+        "native_continuation": 3.5762786865234375e-07,
+        "layer_history": 8.344650268554688e-07,
+        "history_cache": 1.7881393432617188e-07,
+        "repeated_query": 0.0,
+        "isolated_counterfactual_replay": 4.470348358154297e-07,
+        "native_full_prefix": 8.940696716308594e-07,
+        "reversed_order": 0.0,
+        "zero_radius": 0.0,
+        "q_reverse": 0.0,
+        "query_label_feature": 0.0,
+        "query_label_output": 0.0,
+        "future_feature": 0.0,
+        "future_output": 0.0
+      },
+      "layer_history_max_abs": [
+        0.0,
+        2.384185791015625e-07,
+        4.76837158203125e-07,
+        7.748603820800781e-07,
+        8.344650268554688e-07
+      ],
+      "snapshot_sha256_before": "72c90d3774f7beb34740ec1e36f190762c2fac4b60762c4cf16a600547b725eb",
+      "snapshot_sha256_after": "72c90d3774f7beb34740ec1e36f190762c2fac4b60762c4cf16a600547b725eb",
+      "future_label_rebuilt_cache_equal": [
+        true,
+        true
+      ],
+      "boundary_no_pseudo_transition": true,
+      "physical_t": 128,
+      "last_revealed_row": 127,
+      "last_revealed_label": "y_(T-1)=x_T",
+      "historical_fields": [
+        "z_s, kappa_s for s<T",
+        "y_s for s<T in shifted positive positions",
+        "zero BOS"
+      ],
+      "query_fields": [
+        "z_T=(x_T, supplied lag)",
+        "kappa_T on negative self only",
+        "constant 1"
+      ],
+      "alternate_native_caching_max_abs": 3.5762786865234375e-07,
+      "snapshot_sha256_after_entire_probe_grid": "72c90d3774f7beb34740ec1e36f190762c2fac4b60762c4cf16a600547b725eb"
+    },
+    {
+      "T": 128,
+      "method": "tied_exact",
+      "seed": 2002,
+      "model_dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "aec21c6e7e990c6b1947f07a934a3961d27e6a81e52b530c577d6c4bb203f73c",
+      "status": "passed",
+      "failed_tests": [],
+      "absolute_tolerance": 3e-05,
+      "max_abs_errors": {
+        "native_continuation": 5.066394805908203e-07,
+        "layer_history": 1.2516975402832031e-06,
+        "history_cache": 1.1920928955078125e-07,
+        "repeated_query": 0.0,
+        "isolated_counterfactual_replay": 3.5762786865234375e-07,
+        "native_full_prefix": 1.1920928955078125e-06,
+        "reversed_order": 0.0,
+        "zero_radius": 0.0,
+        "q_reverse": 0.0,
+        "query_label_feature": 0.0,
+        "query_label_output": 0.0,
+        "future_feature": 0.0,
+        "future_output": 0.0
+      },
+      "layer_history_max_abs": [
+        0.0,
+        2.384185791015625e-07,
+        8.344650268554688e-07,
+        1.0132789611816406e-06,
+        1.2516975402832031e-06
+      ],
+      "snapshot_sha256_before": "598d8af52cff2f0ca08c0737f396d893ad7f7829d9d56bdf8a0b54d708c11101",
+      "snapshot_sha256_after": "598d8af52cff2f0ca08c0737f396d893ad7f7829d9d56bdf8a0b54d708c11101",
+      "future_label_rebuilt_cache_equal": [
+        true,
+        true
+      ],
+      "boundary_no_pseudo_transition": true,
+      "physical_t": 128,
+      "last_revealed_row": 127,
+      "last_revealed_label": "y_(T-1)=x_T",
+      "historical_fields": [
+        "z_s, kappa_s for s<T",
+        "y_s for s<T in shifted positive positions",
+        "zero BOS"
+      ],
+      "query_fields": [
+        "z_T=(x_T, supplied lag)",
+        "kappa_T on negative self only",
+        "constant 1"
+      ],
+      "alternate_native_caching_max_abs": 2.980232238769531e-07,
+      "snapshot_sha256_after_entire_probe_grid": "598d8af52cff2f0ca08c0737f396d893ad7f7829d9d56bdf8a0b54d708c11101"
+    },
+    {
+      "T": 128,
+      "method": "tied_exact",
+      "seed": 2003,
+      "model_dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "2587154ea50bd737d22a60d0abf4d5fe632b262d48483fe68a3792e8f98e354c",
+      "status": "passed",
+      "failed_tests": [],
+      "absolute_tolerance": 3e-05,
+      "max_abs_errors": {
+        "native_continuation": 6.556510925292969e-07,
+        "layer_history": 1.3709068298339844e-06,
+        "history_cache": 1.1920928955078125e-07,
+        "repeated_query": 0.0,
+        "isolated_counterfactual_replay": 4.76837158203125e-07,
+        "native_full_prefix": 1.0132789611816406e-06,
+        "reversed_order": 0.0,
+        "zero_radius": 0.0,
+        "q_reverse": 0.0,
+        "query_label_feature": 0.0,
+        "query_label_output": 0.0,
+        "future_feature": 0.0,
+        "future_output": 0.0
+      },
+      "layer_history_max_abs": [
+        0.0,
+        3.5762786865234375e-07,
+        5.960464477539062e-07,
+        1.0132789611816406e-06,
+        1.3709068298339844e-06
+      ],
+      "snapshot_sha256_before": "f1b09dff02287ee7d332a5f1c86dfb6850dbbb55c7f0becad6cf82038963fe3d",
+      "snapshot_sha256_after": "f1b09dff02287ee7d332a5f1c86dfb6850dbbb55c7f0becad6cf82038963fe3d",
+      "future_label_rebuilt_cache_equal": [
+        true,
+        true
+      ],
+      "boundary_no_pseudo_transition": true,
+      "physical_t": 128,
+      "last_revealed_row": 127,
+      "last_revealed_label": "y_(T-1)=x_T",
+      "historical_fields": [
+        "z_s, kappa_s for s<T",
+        "y_s for s<T in shifted positive positions",
+        "zero BOS"
+      ],
+      "query_fields": [
+        "z_T=(x_T, supplied lag)",
+        "kappa_T on negative self only",
+        "constant 1"
+      ],
+      "alternate_native_caching_max_abs": 3.5762786865234375e-07,
+      "snapshot_sha256_after_entire_probe_grid": "f1b09dff02287ee7d332a5f1c86dfb6850dbbb55c7f0becad6cf82038963fe3d"
+    },
+    {
+      "T": 128,
+      "method": "tied_exact",
+      "seed": 2004,
+      "model_dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "93875fa436e6b1bf3be1e2b97630d81e89b79717bc668c9bb23714e3ea6689aa",
+      "status": "passed",
+      "failed_tests": [],
+      "absolute_tolerance": 3e-05,
+      "max_abs_errors": {
+        "native_continuation": 6.556510925292969e-07,
+        "layer_history": 1.4901161193847656e-06,
+        "history_cache": 1.7881393432617188e-07,
+        "repeated_query": 0.0,
+        "isolated_counterfactual_replay": 4.470348358154297e-07,
+        "native_full_prefix": 1.3113021850585938e-06,
+        "reversed_order": 0.0,
+        "zero_radius": 0.0,
+        "q_reverse": 0.0,
+        "query_label_feature": 0.0,
+        "query_label_output": 0.0,
+        "future_feature": 0.0,
+        "future_output": 0.0
+      },
+      "layer_history_max_abs": [
+        0.0,
+        2.980232238769531e-07,
+        7.152557373046875e-07,
+        1.0132789611816406e-06,
+        1.4901161193847656e-06
+      ],
+      "snapshot_sha256_before": "8bba0d7fe3052000c5b74bbe625f2f27489f5fc75d4d5008492c810ed0303ef6",
+      "snapshot_sha256_after": "8bba0d7fe3052000c5b74bbe625f2f27489f5fc75d4d5008492c810ed0303ef6",
+      "future_label_rebuilt_cache_equal": [
+        true,
+        true
+      ],
+      "boundary_no_pseudo_transition": true,
+      "physical_t": 128,
+      "last_revealed_row": 127,
+      "last_revealed_label": "y_(T-1)=x_T",
+      "historical_fields": [
+        "z_s, kappa_s for s<T",
+        "y_s for s<T in shifted positive positions",
+        "zero BOS"
+      ],
+      "query_fields": [
+        "z_T=(x_T, supplied lag)",
+        "kappa_T on negative self only",
+        "constant 1"
+      ],
+      "alternate_native_caching_max_abs": 4.172325134277344e-07,
+      "snapshot_sha256_after_entire_probe_grid": "8bba0d7fe3052000c5b74bbe625f2f27489f5fc75d4d5008492c810ed0303ef6"
+    },
+    {
+      "T": 128,
+      "method": "tied_exact",
+      "seed": 2005,
+      "model_dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "c15854f34a5cc9a92b803e0e2b1e3d50cb5dd1020c1fd9bee8c592beff0c9c0d",
+      "status": "passed",
+      "failed_tests": [],
+      "absolute_tolerance": 3e-05,
+      "max_abs_errors": {
+        "native_continuation": 4.76837158203125e-07,
+        "layer_history": 1.3113021850585938e-06,
+        "history_cache": 1.7881393432617188e-07,
+        "repeated_query": 0.0,
+        "isolated_counterfactual_replay": 3.5762786865234375e-07,
+        "native_full_prefix": 1.0728836059570312e-06,
+        "reversed_order": 0.0,
+        "zero_radius": 0.0,
+        "q_reverse": 0.0,
+        "query_label_feature": 0.0,
+        "query_label_output": 0.0,
+        "future_feature": 0.0,
+        "future_output": 0.0
+      },
+      "layer_history_max_abs": [
+        0.0,
+        2.980232238769531e-07,
+        7.152557373046875e-07,
+        9.5367431640625e-07,
+        1.3113021850585938e-06
+      ],
+      "snapshot_sha256_before": "55471d5c1c5f2265d9c988cacfa3cdf3b9667e952a46f6f3863c6634ba28a7af",
+      "snapshot_sha256_after": "55471d5c1c5f2265d9c988cacfa3cdf3b9667e952a46f6f3863c6634ba28a7af",
+      "future_label_rebuilt_cache_equal": [
+        true,
+        true
+      ],
+      "boundary_no_pseudo_transition": true,
+      "physical_t": 128,
+      "last_revealed_row": 127,
+      "last_revealed_label": "y_(T-1)=x_T",
+      "historical_fields": [
+        "z_s, kappa_s for s<T",
+        "y_s for s<T in shifted positive positions",
+        "zero BOS"
+      ],
+      "query_fields": [
+        "z_T=(x_T, supplied lag)",
+        "kappa_T on negative self only",
+        "constant 1"
+      ],
+      "alternate_native_caching_max_abs": 5.364418029785156e-07,
+      "snapshot_sha256_after_entire_probe_grid": "55471d5c1c5f2265d9c988cacfa3cdf3b9667e952a46f6f3863c6634ba28a7af"
+    },
+    {
+      "T": 128,
+      "method": "explicit_tied",
+      "seed": "specified",
+      "model_dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "c2989f6cb17286c3f3df51e478cbbe6793e1d4ad3430e4675a09ff80775e5392",
+      "status": "passed",
+      "failed_tests": [],
+      "absolute_tolerance": 3e-05,
+      "max_abs_errors": {
+        "native_continuation": 1.7881393432617188e-07,
+        "layer_history": 0.0,
+        "history_cache": 0.0,
+        "repeated_query": 0.0,
+        "isolated_counterfactual_replay": 8.940696716308594e-08,
+        "native_full_prefix": 0.0,
+        "reversed_order": 0.0,
+        "zero_radius": 0.0,
+        "q_reverse": 0.0,
+        "query_label_feature": 0.0,
+        "query_label_output": 0.0,
+        "future_feature": 0.0,
+        "future_output": 0.0
+      },
+      "layer_history_max_abs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "snapshot_sha256_before": "95213f1e9b8108127ce8f4fbf5242cc34ec8a154288eb35e02d2adc2ca6e42c2",
+      "snapshot_sha256_after": "95213f1e9b8108127ce8f4fbf5242cc34ec8a154288eb35e02d2adc2ca6e42c2",
+      "future_label_rebuilt_cache_equal": [
+        true,
+        true
+      ],
+      "boundary_no_pseudo_transition": true,
+      "physical_t": 128,
+      "last_revealed_row": 127,
+      "last_revealed_label": "y_(T-1)=x_T",
+      "historical_fields": [
+        "z_s, kappa_s for s<T",
+        "y_s for s<T in shifted positive positions",
+        "zero BOS"
+      ],
+      "query_fields": [
+        "z_T=(x_T, supplied lag)",
+        "kappa_T on negative self only",
+        "constant 1"
+      ],
+      "alternate_native_caching_max_abs": 1.4901161193847656e-07,
+      "snapshot_sha256_after_entire_probe_grid": "95213f1e9b8108127ce8f4fbf5242cc34ec8a154288eb35e02d2adc2ca6e42c2"
+    }
+  ],
+  "unexpected_failures": []
+}

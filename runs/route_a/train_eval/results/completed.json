@@ -1,0 +1,42 @@
+{
+  "state": "completed",
+  "formal_rows_complete": true,
+  "failed_runs_by_arm": {
+    "T_CONST": 0,
+    "T_VAR": 0
+  },
+  "release_sha256": "92fd1ce772b3c5595336803f96791a402512e8fa3f283d845006d26826226710",
+  "artifacts": {
+    "metrics.csv": "9f74edb3afa4c8c1c0fc1cb0822c6069412dfe365b8fa1a7562b29bf1b44496c",
+    "primary_table.csv": "40ec389204e20186248c4665d036b1e359f544ca1c333edfb45ec8968472ac10",
+    "paired_contrasts.json": "6073f5cd40edf68bb9bf781cc0bfaedf9fb266429a2030f64359d7c9d1428b03",
+    "paired_contrasts.png": "f230bc1e26717f061b38d9e05f82b95118a53e515330512e48ebd0855495564b",
+    "release_sha256.json": "1dfe20219418c2c7086daab301be36e473ac29816f4f0a059343facb1dca5d99",
+    "cache_benchmark/summary.csv": "615529ee4943000e786aececb7061729cd2e5b5c27ee46f946a49dd3eac41d96",
+    "cache_benchmark/manifest.json": "c9757a60d359f5ef4cbd14706617706ea2cbc32e3efc960088f4732025b1d5b6",
+    "cache_benchmark/failures.csv": "250c2aa45b9cf5a16c797185ac3e17eda8d8ecb7194d06795735900c97723592",
+    "raw_sha256.json": "af0c45167f4454fcf7872ee4c5532293ae71c457f8eedaa98cbdd495952cbcdc",
+    "summary.md": "966e9fea6278d372dc6181539b376dcf1833d43229aaa3434c5776bffb7ea8b7",
+    "audit.json": "70705b2ce141858ddb06f753c38ab90448bfc68605c3b17756e9696f33b2e2cf",
+    "split_fingerprints.json": "096872d6a6d8763b3bdffd81f2741aff8f4e8381c6cb3972b6aafbfb79d877b8",
+    "position_errors.csv": "6dfdfe5040b23aedcfd62e3ab044050ac7fd0956e29550ce6d636b6977acc4fc",
+    "training_resources.csv": "f8dca79986673c681dfb3a20835780f152dfc9a252ca2bf857f998e95916d84c",
+    "functional_distances.csv": "61c203376841ecb51d785f45ceb1c178d87a36964a309b37ffa96dfe9737d895",
+    "costs.csv": "8ee19bae0199dc6244284450ed9b0c44cd04664062e7511ef6623bd74eeaca86",
+    "costs.png": "e489e05c19492b49c3e5358f52b97fc8a5a71f911b4b8a150d7fdd3b7bce4f0f",
+    "resource_ledger.json": "13e14058205f393d51f8be1f0353a5c9607fb090801e6091bede7816e17bd7ee"
+  },
+  "start_unix": 1795881869.1564562,
+  "end_unix": 1795883342.135251,
+  "wall_seconds": 1472.9787948131561,
+  "device": "cuda",
+  "raw_archives": 1515,
+  "resource_accounting": {
+    "training_worker_seconds_including_pilot": 10886.20399999999,
+    "evaluator_wall_seconds": 1472.9697859287262,
+    "evaluator_device": "cuda",
+    "conservative_gpu_seconds": 12359.173785928717,
+    "cap_seconds": 345600,
+    "cuda_deterministic_workspace": ":4096:8"
+  }
+}

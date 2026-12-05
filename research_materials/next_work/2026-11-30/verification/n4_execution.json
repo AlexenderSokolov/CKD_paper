@@ -1,0 +1,33 @@
+{
+  "task_id": "N4",
+  "started_utc": "2026-11-30T10:26:44.950376+00:00",
+  "run_hash": "6ffa7eb5527f0c27858632bc78a928a04d6b433e4695d497e8a1a1bfba5e4978",
+  "mode": "primary",
+  "device": "cpu",
+  "planned": 26080,
+  "completed": 26080,
+  "failed": 0,
+  "not_run": 0,
+  "reason": "",
+  "paths": [
+    "/workspace/scratch/5ed15bd5d1fb/repo/research_materials/next_work/2026-11-30/tables/n4_length_pairs.csv",
+    "/workspace/scratch/5ed15bd5d1fb/repo/research_materials/next_work/2026-11-30/tables/n4_length_effects.csv",
+    "/workspace/scratch/5ed15bd5d1fb/repo/research_materials/next_work/2026-11-30/tables/n4_phase_matches.csv",
+    "/workspace/scratch/5ed15bd5d1fb/repo/research_materials/next_work/2026-11-30/tables/n4_boundary_values.csv",
+    "/workspace/scratch/5ed15bd5d1fb/repo/research_materials/next_work/2026-11-30/tables/n4_head_denominators.csv",
+    "/workspace/scratch/5ed15bd5d1fb/repo/research_materials/next_work/2026-11-30/verification/n4_length_checks.json",
+    "/workspace/scratch/5ed15bd5d1fb/repo/research_materials/next_work/2026-11-30/04_length_diagnosis.md"
+  ],
+  "status": "completed",
+  "finished_utc": "2026-11-30T10:27:22.505987+00:00",
+  "command": "python experiments/ckd_next_work_20261130/run.py --task N4 --mode primary --device cpu --input-root <package>/materials --output-root research_materials/next_work/2026-11-30",
+  "artifacts": [
+    "tables/n4_length_pairs.csv",
+    "tables/n4_length_effects.csv",
+    "tables/n4_phase_matches.csv",
+    "tables/n4_boundary_values.csv",
+    "tables/n4_head_denominators.csv",
+    "verification/n4_length_checks.json",
+    "04_length_diagnosis.md"
+  ]
+}

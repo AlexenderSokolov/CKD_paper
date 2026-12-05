@@ -1,0 +1,23 @@
+{
+  "task_id": "N7",
+  "started_utc": "2026-11-30T10:33:00.631721+00:00",
+  "run_hash": "6ffa7eb5527f0c27858632bc78a928a04d6b433e4695d497e8a1a1bfba5e4978",
+  "mode": "primary",
+  "device": "cpu",
+  "planned": 6,
+  "completed": 6,
+  "failed": 0,
+  "not_run": 0,
+  "artifacts": [
+    "figures/sources.json",
+    "figures/01_recovery_queries.svg",
+    "figures/02_numerics.svg",
+    "figures/03_finite_depth.svg",
+    "figures/04_length_effects.svg",
+    "figures/05_second_lag.svg",
+    "figures/06_noise_information.svg"
+  ],
+  "status": "completed",
+  "finished_utc": "2026-11-30T10:33:03.344797+00:00",
+  "command": "python experiments/ckd_next_work_20261130/run.py --task N7 --mode primary --device cpu --input-root <package>/materials --output-root research_materials/next_work/2026-11-30"
+}

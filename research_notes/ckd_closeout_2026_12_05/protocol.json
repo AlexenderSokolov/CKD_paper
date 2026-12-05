@@ -1,0 +1,40 @@
+{
+  "master": 20261205,
+  "channels": {
+    "Q": 8901,
+    "initial": 8902,
+    "bootstrap": 8903
+  },
+  "systems": 32,
+  "initials": 8,
+  "seeds": [
+    2001,
+    2002,
+    2003,
+    2004,
+    2005
+  ],
+  "models": [
+    "transformer_raw",
+    "transformer_pair"
+  ],
+  "modes": [
+    "source",
+    "raw"
+  ],
+  "depth": 4,
+  "T": 32,
+  "tau": 0.4,
+  "bootstrap_draws": 4000,
+  "primary": [
+    "raw",
+    "H_bar"
+  ],
+  "practical_relative_improvement": 0.1,
+  "stopping": "Both panels once; no parameter selection; close this experimental line for every scientific outcome",
+  "plan_sha256": "bea78b635c591c9d045b862c46a98779a3c261f535c8b6db5705534ed0d8dd5f",
+  "old_endpoints_sha256": "760152e0e704640f2367b276b041a4390530578c8225b113318adec4aaca0080",
+  "params_sha256": "dfbc8d799ad855d51e7e39c799b92ca848732bdef50945bc1a63bbc03c8958e8",
+  "bootstrap_panel_key": "SeedSequence([master, 8903, panel_index]); old=0, new=1",
+  "criterion_definition": "D=R_raw(new, raw-model, H_bar)-R_source(new, raw-model, H_bar); g=1-R_raw/R_source on the new panel; require g>=.10, D_CI_hi<0, delta_P<=0, delta_I<=0"
+}

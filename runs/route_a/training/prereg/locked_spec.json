@@ -1,0 +1,363 @@
+{
+  "protocol": "route-A-20261128-v1.1",
+  "locked_utc": "2026-11-28T09:36:03.537293+00:00",
+  "gpu_limit_hours": 96,
+  "reserved_fraction": 0.15,
+  "selected": {
+    "epochs": 100,
+    "nq": 256,
+    "nd": {
+      "T_CONST": 32,
+      "T_VAR": 4
+    },
+    "small": true,
+    "arms": [
+      "T_CONST",
+      "T_VAR"
+    ],
+    "optimizer_steps": 1066240,
+    "seconds": {
+      "pilot": 94.90800000000309,
+      "training": 9934.31398330722,
+      "validation": 713.1470239973678,
+      "checkpoint": 1447.7951101103429,
+      "evaluation": 220.22760800100514,
+      "performance": 630.6399349166725,
+      "other_io": 770.0
+    },
+    "estimated_hours": 3.8363976834257256,
+    "hours_including_15pct_headroom": 4.513409039324383
+  },
+  "budget_attempts": [
+    {
+      "epochs": 100,
+      "nq": 256,
+      "nd": {
+        "T_CONST": 32,
+        "T_VAR": 4
+      },
+      "small": true,
+      "arms": [
+        "T_CONST",
+        "T_VAR"
+      ],
+      "optimizer_steps": 1066240,
+      "seconds": {
+        "pilot": 94.90800000000309,
+        "training": 9934.31398330722,
+        "validation": 713.1470239973678,
+        "checkpoint": 1447.7951101103429,
+        "evaluation": 220.22760800100514,
+        "performance": 630.6399349166725,
+        "other_io": 770.0
+      },
+      "estimated_hours": 3.8363976834257256,
+      "hours_including_15pct_headroom": 4.513409039324383
+    }
+  ],
+  "per_run_evaluation_reserve": "T_CONST 7, T_VAR 4 sweeps of 2x full validation at T128, factor 4 safety",
+  "data": {
+    "train_T_CONST": {
+      "npz_sha256": "2a04777216c3b29e59b185a8390377c1c21c869d42e30528a632344d4c481238",
+      "array_sha256": {
+        "Q": "0d7bc52cede4d337d6d4fd74740f0b6d694e94bb3c2d0f95cd2d6f1abf84fe51",
+        "directions": "156f0e35498de47970c9c85ae8ada1ee390fad3c536285ff0a9ed47b7edc47aa",
+        "states": "20fa8c3b4119e63802a868ef6f3659750e2d602538442f0c80a37c2e1a22c472",
+        "conditions": "5f07eef034c5a21fedede8ef2f970fefbcc8ea44c02fd970117dacbee5483005"
+      },
+      "shape": [
+        256,
+        32,
+        1,
+        130,
+        4
+      ],
+      "records_sha256": "d79d67c746bec09be47c62e368c92f7754d6173bf08064332ebb5b3a6c0e1849",
+      "clean_rms": 0.3856624838392768
+    },
+    "train_T_VAR": {
+      "npz_sha256": "93c2bc5fb91994e8611115b506bfce010221a2889aab686907a3dae94a3cd947",
+      "array_sha256": {
+        "Q": "0d7bc52cede4d337d6d4fd74740f0b6d694e94bb3c2d0f95cd2d6f1abf84fe51",
+        "directions": "5ddc36c24bd156717eb9eb55aaa6ea623658d12987c974e089766207f6a2f00f",
+        "states": "4ca5b9d9d71e500f05f74ed2bad87a727e82a98407e8fdd92c52d220a36e1996",
+        "conditions": "49f3a4e6ca540d2fc73eaab282997228ae4ee161796598111f967f4118c51c85"
+      },
+      "shape": [
+        256,
+        4,
+        9,
+        130,
+        4
+      ],
+      "records_sha256": "1865298ce8f12eec46daab94c029cd51c4942f9cbda7d7625a3a07e29bd19576",
+      "clean_rms": 0.3916345286889534
+    },
+    "validation_T_CONST": {
+      "npz_sha256": "36b7436e8b0f912fd1b0007777b6db0f4ce4930b8806b5f0489d5ce5a9daa5e1",
+      "array_sha256": {
+        "Q": "94b213a2b6cec05d7f0fe6cebecdf63ff27bec5d85311beec604e87a75138542",
+        "directions": "fd16fcf1ad7a90904055a3128bc1e929776cc4c27dfa068f769cba0c564851ad",
+        "states": "9f6eb36e151502010b8bc07108f89a8ff440ecbedcde1c67f52a436f0d4edf49",
+        "conditions": "5f07eef034c5a21fedede8ef2f970fefbcc8ea44c02fd970117dacbee5483005"
+      },
+      "shape": [
+        64,
+        8,
+        1,
+        130,
+        4
+      ],
+      "records_sha256": "8113278c9361db55680963b181d6874efdabb940ff95056cf17c39a2f2b4c41e"
+    },
+    "validation_T_VAR": {
+      "npz_sha256": "c384d8d6c0fe6e9c307ad696846089f1c377f57422d43096cbe8bba43e7ef29a",
+      "array_sha256": {
+        "Q": "94b213a2b6cec05d7f0fe6cebecdf63ff27bec5d85311beec604e87a75138542",
+        "directions": "fd16fcf1ad7a90904055a3128bc1e929776cc4c27dfa068f769cba0c564851ad",
+        "states": "02cfbf6fd2169a1cf0384f6922e5a88a4a8b36f125fd47c6f1f8970d5e659ae9",
+        "conditions": "49f3a4e6ca540d2fc73eaab282997228ae4ee161796598111f967f4118c51c85"
+      },
+      "shape": [
+        64,
+        8,
+        9,
+        130,
+        4
+      ],
+      "records_sha256": "4e94eb9da677ce0291e9e2a377060653021d2b3a399034a72ede19c09e401afa"
+    },
+    "pilot_train_T_CONST": {
+      "npz_sha256": "77ffffae8689886ba9825e442cff649909394f0843862b26a8f60b88baa3be5b",
+      "array_sha256": {
+        "Q": "035dc2a997ff5f03d4a5f05749d804dddd9ef79a55e9903d6f54de19fbaef147",
+        "directions": "2a0d0ca9de605d11e6017a9b4b8a186bc8a85d330e3bfd15fd3fe4c2edc58e6e",
+        "states": "ba375b70e99aa90631726b0a560fb1c779aaf017c1425fa8e8e12fc1a08533ce",
+        "conditions": "5f07eef034c5a21fedede8ef2f970fefbcc8ea44c02fd970117dacbee5483005"
+      },
+      "shape": [
+        16,
+        4,
+        1,
+        130,
+        4
+      ],
+      "records_sha256": "c4c2fc1649eb3a225eaca054d7583172e525d629c03d5d1876fcde99d50ec8fb"
+    },
+    "pilot_train_T_VAR": {
+      "npz_sha256": "80e408f5c421bd0eb126455d7300a8ecc491b0f36abd085b73dbfdda6892ad85",
+      "array_sha256": {
+        "Q": "035dc2a997ff5f03d4a5f05749d804dddd9ef79a55e9903d6f54de19fbaef147",
+        "directions": "2a0d0ca9de605d11e6017a9b4b8a186bc8a85d330e3bfd15fd3fe4c2edc58e6e",
+        "states": "45867da088dfea6ef06f1ca40ac8d7cee08796761bbdeabeef03912e07269ad5",
+        "conditions": "49f3a4e6ca540d2fc73eaab282997228ae4ee161796598111f967f4118c51c85"
+      },
+      "shape": [
+        16,
+        4,
+        9,
+        130,
+        4
+      ],
+      "records_sha256": "0508b4ef8b08c442c3c5256e6bed0991517f5dd3575732e19387ff011ada96b4"
+    },
+    "pilot_validation_T_CONST": {
+      "npz_sha256": "360d8aff8e3548445cb333d56f6e215fd6b038435e1ba7b557aacd37f729c394",
+      "array_sha256": {
+        "Q": "6fea781f5bae889d522458797e447fe24e1443df61c89447403630ab133055ca",
+        "directions": "d5f742baabfed5786771402e5b5e92f4dcbe5e2032206f658fd82c0ca5839909",
+        "states": "d78b75812ceede15d3ec86cc8bf2a1baf606497ea5e6b49b919fa3ce271bfa66",
+        "conditions": "5f07eef034c5a21fedede8ef2f970fefbcc8ea44c02fd970117dacbee5483005"
+      },
+      "shape": [
+        4,
+        4,
+        1,
+        130,
+        4
+      ],
+      "records_sha256": "09fb63a97315f52d987e3f390b4b7204b61a3e44a8944b38111e36fb9241c429"
+    },
+    "pilot_validation_T_VAR": {
+      "npz_sha256": "5e5a447ac818aad18144fc91322d3bff886765dfa849c6d3a9a856c25cf25271",
+      "array_sha256": {
+        "Q": "6fea781f5bae889d522458797e447fe24e1443df61c89447403630ab133055ca",
+        "directions": "d5f742baabfed5786771402e5b5e92f4dcbe5e2032206f658fd82c0ca5839909",
+        "states": "3fc940c080bf0016a21c8f8f9c097865f0a286590d782fb87fc5261ec2d45c22",
+        "conditions": "49f3a4e6ca540d2fc73eaab282997228ae4ee161796598111f967f4118c51c85"
+      },
+      "shape": [
+        4,
+        4,
+        9,
+        130,
+        4
+      ],
+      "records_sha256": "2c286dff3360311a4cfcc1a1bf5f8dc6464706398e2ce81e530f60ca6787c92b"
+    }
+  },
+  "code_sha256": {
+    "train_data.py": "90ee8cc77475103c8cb06a9167fd26dc44b577be3397faa7a4762e5918955ce7",
+    "train_models.py": "55824437456ad756fdf92517bce051cd815b8647f9d52e32282f74f61096f4f7",
+    "train_engine.py": "1bcdf9a793d3f246a15e568e0d9faa30732616e350cf42b843a16cc5f4c4e149",
+    "train_run.py": "bb3d751ee9ce7649f60700617d8d46cd4129a60755ea5d998020949c35cfd308"
+  },
+  "environment_sha256": "7c213d6c2effa1cb0fc09400b765df444e1fcd758745c9def7dc1346134e62d5",
+  "pilot_hashes": {
+    "T_CONST": {
+      "tied_exact": "aa1b5b493101d7dfc21e04898bf159b4bdbe198545f9b3b075da8df7caf36dd5",
+      "tied_perturbed": "4bb6632fbdd23039a89c7ea9215213547fbdf97875c66acfccd5e6efea562012",
+      "tied_xavier": "b016d8ca0f3cf9c38ab57a6ef5a729e2bd9e4f690af433c2767e779a460d1814",
+      "transformer_raw": "d7677261357ef3143fb0bbae6b34e5b6205aa341a542ea158f5e1942eaf6a6b0",
+      "transformer_pair": "c1a5568f28a608e632045513364f668f3b818ccb5a963cacf57bda205e4a9f79",
+      "transformer_prepared": "1f00da2c8b62e0a8c44568218fd128eebd729d3eaea3eba732f47b8ffae46865",
+      "transformer_prepared_small": "29979aaf2a5349cf40f5a46fa93761c563156ae601b150b8e2343f38ba62f261"
+    },
+    "T_VAR": {
+      "tied_exact": "852aa26bc7040fcff3ac4a041b472fdfe0569888305ec45123b8b3b978cfcc7b",
+      "tied_perturbed": "891994ce6cf24126aed0f3b1bd5f753e422a6ce40ccb8a4c6c5614835083a12e",
+      "tied_xavier": "6b17108c15e179db81b74cc8882c602b2189fa6c9100f54607c0ad5c17d743e0",
+      "transformer_raw": "dcc96e8baac0162aef414f8843be399b92e75d4545173ea788885d4209397f5d",
+      "transformer_pair": "401c037ce63458795f6e6998e61fec4012faa4198c6297f1bc267812c7895001",
+      "transformer_prepared": "b203050c5724e0ae2fb584b4a02613b70ef35bf4ecfdc3a36fe9338b9191826a",
+      "transformer_prepared_small": "59e7d76b4727bd597d31f18befbcbf70169a737d93482ef12506dc042844017a"
+    }
+  },
+  "precision_check_sha256": "047b80189383ecb7a6c157b4721af93262bb8832039746e6c1742c84eda8945d",
+  "sealed_hashes_sha256": "4140e71fea4af80f664501db2bea916b4d0f4c4cacd5720063a3c4abb567aae8",
+  "refs_sha256": "0fef29c591473c9266229143bc9cb7103a8b5bee74e4f47b210475b384c40d9f",
+  "seeds": {
+    "tuning": [
+      1001,
+      1002
+    ],
+    "formal": [
+      2001,
+      2002,
+      2003,
+      2004,
+      2005
+    ],
+    "master": 20261128,
+    "domains": {
+      "train": 101,
+      "validation": 102,
+      "test": 103,
+      "seen": 104,
+      "pilot_train": 201,
+      "pilot_validation": 202,
+      "candidate_dev": 301,
+      "ood": 401
+    },
+    "sampler": "SeedSequence([20261128, 502, seed]); same prompt lengths and order for each model and LR per arm"
+  },
+  "amendments": [
+    "The archived JSON seed-domain table was unavailable. Published fixed seeds are unchanged. Named replacement data streams appear above.",
+    "Primary validation uses the revised equal-Q/equal-direction/equal-condition mean of per-prompt SSE/H. Tuning uses epoch 10. Formal checkpoint selection considers epochs 1 through final, with earlier tie winner.",
+    "Static tied head logits, probabilities, and the immutable positive contribution are evaluated once per forward and reused through four weight-shared layers. Dense MACs count actual executed multiplications.",
+    "Until scoring, only the evaluator owns unseen test/seen/OOD/noise arrays. Training authenticates its separately issued public hash manifest."
+  ],
+  "arguments": {
+    "arms": [
+      "T_CONST",
+      "T_VAR"
+    ],
+    "models": [
+      "tied_exact",
+      "tied_perturbed",
+      "tied_xavier",
+      "transformer_raw",
+      "transformer_pair",
+      "transformer_prepared",
+      "transformer_prepared_small"
+    ],
+    "effective_batch": 64,
+    "precision": "FP32, no TF32/AMP",
+    "rates": [
+      0.0001,
+      0.0003,
+      0.001
+    ],
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "epsilon": 1e-08,
+    "weight_decay": 0.0001,
+    "clip": 1,
+    "warmup": 0.05,
+    "cosine_floor": 0.1,
+    "epochs": 100,
+    "train_Q": 256,
+    "train_directions": {
+      "T_CONST": 32,
+      "T_VAR": 4
+    },
+    "validation_Q": 64,
+    "test_Q": 128,
+    "train_T": [
+      16,
+      32,
+      64
+    ],
+    "validate_T": 32,
+    "validate_tail": 8,
+    "tuning_epochs": 10,
+    "all_prompt_MSE": true
+  },
+  "primary_metric": "mean_Q(mean_direction(mean_condition(tail8 SSE/H)))",
+  "numerical_tolerance": "2e-5*(1+max(abs(fp64_ref)))",
+  "performance_threshold": 0.01,
+  "candidate_separation_threshold": 0.01,
+  "bootstrap_replicates": 10000,
+  "four_contrasts": [
+    "source-only - KRR",
+    "tied_xavier - tied_exact",
+    "transformer_prepared - tied_xavier",
+    "transformer_raw - transformer_pair"
+  ],
+  "cost_models": {
+    "tied_exact": {
+      "T32_MAC": 49808,
+      "trainable_parameters": 293
+    },
+    "tied_perturbed": {
+      "T32_MAC": 49808,
+      "trainable_parameters": 293
+    },
+    "tied_xavier": {
+      "T32_MAC": 49808,
+      "trainable_parameters": 293
+    },
+    "transformer_raw": {
+      "T32_MAC": 7062528,
+      "trainable_parameters": 200644
+    },
+    "transformer_pair": {
+      "T32_MAC": 6840320,
+      "trainable_parameters": 200900
+    },
+    "transformer_prepared": {
+      "T32_MAC": 6871040,
+      "trainable_parameters": 201860
+    },
+    "transformer_prepared_small": {
+      "T32_MAC": 47872,
+      "trainable_parameters": 1116
+    }
+  },
+  "small_width_layers": [
+    8,
+    1
+  ],
+  "optional_disabled": [
+    "historical retraining",
+    "parameter-matched model",
+    "unknown tau training",
+    "dimension change retraining",
+    "query-interface training",
+    "real data",
+    "FlashAttention"
+  ],
+  "evaluator_scope": "Independent release guard and paired held-out evaluation. No test history visible to tuning or checkpoint selection."
+}

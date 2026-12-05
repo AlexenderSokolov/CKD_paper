@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "history_point_improves_at_least_10_percent": false,
+    "history_paired_CI_supports_improvement": false,
+    "current_point_does_not_worsen": false,
+    "interaction_point_does_not_worsen": false
+  },
+  "adopt_row_raw_for_response_comparison": false,
+  "experimental_line_closed": true,
+  "additional_experiments_authorized_by_this_protocol": false,
+  "scope": "Fixed four-step CKD comparator on T32 T_CONST quartet responses; lawful endpoints invariant",
+  "primary": {
+    "panel": "new",
+    "model": "raw",
+    "effect": "H_bar",
+    "delta_R": 0.10351035036727518,
+    "delta_R_lo": 0.08104729551678702,
+    "delta_R_hi": 0.12490009008958937,
+    "relative_improvement": -0.2514599142093594,
+    "relative_improvement_lo": -0.3157226133151502,
+    "relative_improvement_hi": -0.18998358049203662
+  }
+}

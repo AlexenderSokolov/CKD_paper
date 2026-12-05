@@ -1,0 +1,76 @@
+{
+  "protocol": "protocol-v1-revised-20261128",
+  "stage": "sealed_pre_training",
+  "archives": {
+    "test_T_CONST.npz": {
+      "sha256": "a88c93f2cb0dbeb87c40b8796d7c4e217e56c1f9a9272cf19560b6019be51528",
+      "shape": [
+        128,
+        8,
+        1,
+        130,
+        4
+      ]
+    },
+    "test_T_VAR.npz": {
+      "sha256": "f272e58f741e23360fb184f4f913a29c01ca1eea45d03511ea13015feb4e7265",
+      "shape": [
+        128,
+        8,
+        9,
+        130,
+        4
+      ]
+    },
+    "ood_T_VAR.npz": {
+      "sha256": "91dccc4ba33a69f33088a8794ce3c5af1c2983a821bc830142d43f5533f52591",
+      "shape": [
+        128,
+        8,
+        1,
+        130,
+        4
+      ]
+    },
+    "seen_T_CONST.npz": {
+      "sha256": "599dd8a92feae2f45818c54b0d1e4326508981a11327063ec667d07744460fcd",
+      "shape": [
+        256,
+        8,
+        1,
+        130,
+        4
+      ]
+    },
+    "seen_T_VAR.npz": {
+      "sha256": "beef3548ffab03007048c6031ecfa6096603131824f948f1257742bdf1924c98",
+      "shape": [
+        256,
+        8,
+        9,
+        130,
+        4
+      ]
+    },
+    "noise_process.npz": {
+      "sha256": "0c4faa2fd8f391711eb437d5380757736685d5b6f18434f3cb95973eec643d61",
+      "shape": [
+        128,
+        8,
+        1,
+        130,
+        4
+      ]
+    },
+    "noise_observation.npz": {
+      "sha256": "ea9eccca580bf8461651276d48234d0ed2cb8aca87bb0716d9cde07d8b6d5402",
+      "shape": [
+        128,
+        8,
+        1,
+        130,
+        4
+      ]
+    }
+  }
+}

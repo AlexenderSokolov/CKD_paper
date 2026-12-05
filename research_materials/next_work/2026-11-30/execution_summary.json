@@ -1,0 +1,200 @@
+{
+  "tasks": {
+    "N0": {
+      "task_id": "N0",
+      "started_utc": "2026-11-30T10:22:24.431855+00:00",
+      "run_hash": "6ffa7eb5527f0c27858632bc78a928a04d6b433e4695d497e8a1a1bfba5e4978",
+      "mode": "primary",
+      "device": "cpu",
+      "planned": 143,
+      "completed": 143,
+      "failed": 0,
+      "not_run": 0,
+      "artifacts": [
+        "assets.json",
+        "verification/n0_native_*.log"
+      ],
+      "reason": "",
+      "status": "completed",
+      "finished_utc": "2026-11-30T10:22:40.079998+00:00",
+      "command": "python experiments/ckd_next_work_20261130/run.py --task N0 --mode primary --device cpu --input-root <package>/materials --output-root research_materials/next_work/2026-11-30"
+    },
+    "N1": {
+      "task_id": "N1",
+      "started_utc": "2026-11-30T10:24:28.401806+00:00",
+      "run_hash": "6ffa7eb5527f0c27858632bc78a928a04d6b433e4695d497e8a1a1bfba5e4978",
+      "mode": "primary",
+      "device": "cpu",
+      "planned": 800,
+      "completed": 800,
+      "failed": 0,
+      "not_run": 0,
+      "artifacts": [
+        "tables/n1_recovery.csv",
+        "tables/n1_probe_intervals.csv",
+        "verification/n1_certificate.json",
+        "01_recovery_queries.md"
+      ],
+      "status": "completed",
+      "finished_utc": "2026-11-30T10:24:29.150354+00:00",
+      "command": "python experiments/ckd_next_work_20261130/run.py --task N1 --mode primary --device cpu --input-root <package>/materials --output-root research_materials/next_work/2026-11-30"
+    },
+    "N2": {
+      "task_id": "N2",
+      "started_utc": "2026-11-30T10:27:26.171746+00:00",
+      "run_hash": "6ffa7eb5527f0c27858632bc78a928a04d6b433e4695d497e8a1a1bfba5e4978",
+      "mode": "primary",
+      "device": "cpu",
+      "planned": 101,
+      "completed": 101,
+      "failed": 0,
+      "not_run": 0,
+      "reason": "cuda_scalar hardware_pending: no CUDA",
+      "artifacts": [
+        "tables/n2_layer_peaks.csv",
+        "tables/n2_layers.csv",
+        "tables/n2_periodic.csv",
+        "tables/n2_small_intervals.csv",
+        "tables/n2_tied_heads.csv",
+        "verification/n2_certificates.json"
+      ],
+      "status": "completed",
+      "finished_utc": "2026-11-30T10:27:39.336727+00:00",
+      "command": "python experiments/ckd_next_work_20261130/run.py --task N2 --mode primary --device cpu --input-root <package>/materials --output-root research_materials/next_work/2026-11-30"
+    },
+    "N3": {
+      "task_id": "N3",
+      "started_utc": "2026-11-30T10:25:07.407715+00:00",
+      "run_hash": "6ffa7eb5527f0c27858632bc78a928a04d6b433e4695d497e8a1a1bfba5e4978",
+      "mode": "primary",
+      "device": "cpu",
+      "planned": 336,
+      "completed": 336,
+      "failed": 0,
+      "not_run": 0,
+      "paths": [
+        "/workspace/scratch/5ed15bd5d1fb/repo/research_materials/next_work/2026-11-30/tables/n3_depth.csv",
+        "/workspace/scratch/5ed15bd5d1fb/repo/research_materials/next_work/2026-11-30/verification/n3_intervals.json",
+        "/workspace/scratch/5ed15bd5d1fb/repo/research_materials/next_work/2026-11-30/tables/n3_d1_contiguous_l4.csv"
+      ],
+      "reproduction_command": "python experiments/ckd_next_work_20261130/finite_depth.py --mode primary --output-root /workspace/scratch/5ed15bd5d1fb/repo/research_materials/next_work/2026-11-30",
+      "reason": "",
+      "status": "completed",
+      "finished_utc": "2026-11-30T10:25:08.819438+00:00",
+      "command": "python experiments/ckd_next_work_20261130/run.py --task N3 --mode primary --device cpu --input-root <package>/materials --output-root research_materials/next_work/2026-11-30",
+      "artifacts": [
+        "tables/n3_depth.csv",
+        "verification/n3_intervals.json",
+        "tables/n3_d1_contiguous_l4.csv"
+      ]
+    },
+    "N4": {
+      "task_id": "N4",
+      "started_utc": "2026-11-30T10:26:44.950376+00:00",
+      "run_hash": "6ffa7eb5527f0c27858632bc78a928a04d6b433e4695d497e8a1a1bfba5e4978",
+      "mode": "primary",
+      "device": "cpu",
+      "planned": 26080,
+      "completed": 26080,
+      "failed": 0,
+      "not_run": 0,
+      "reason": "",
+      "paths": [
+        "/workspace/scratch/5ed15bd5d1fb/repo/research_materials/next_work/2026-11-30/tables/n4_length_pairs.csv",
+        "/workspace/scratch/5ed15bd5d1fb/repo/research_materials/next_work/2026-11-30/tables/n4_length_effects.csv",
+        "/workspace/scratch/5ed15bd5d1fb/repo/research_materials/next_work/2026-11-30/tables/n4_phase_matches.csv",
+        "/workspace/scratch/5ed15bd5d1fb/repo/research_materials/next_work/2026-11-30/tables/n4_boundary_values.csv",
+        "/workspace/scratch/5ed15bd5d1fb/repo/research_materials/next_work/2026-11-30/tables/n4_head_denominators.csv",
+        "/workspace/scratch/5ed15bd5d1fb/repo/research_materials/next_work/2026-11-30/verification/n4_length_checks.json",
+        "/workspace/scratch/5ed15bd5d1fb/repo/research_materials/next_work/2026-11-30/04_length_diagnosis.md"
+      ],
+      "status": "completed",
+      "finished_utc": "2026-11-30T10:27:22.505987+00:00",
+      "command": "python experiments/ckd_next_work_20261130/run.py --task N4 --mode primary --device cpu --input-root <package>/materials --output-root research_materials/next_work/2026-11-30",
+      "artifacts": [
+        "tables/n4_length_pairs.csv",
+        "tables/n4_length_effects.csv",
+        "tables/n4_phase_matches.csv",
+        "tables/n4_boundary_values.csv",
+        "tables/n4_head_denominators.csv",
+        "verification/n4_length_checks.json",
+        "04_length_diagnosis.md"
+      ]
+    },
+    "N5": {
+      "task_id": "N5",
+      "started_utc": "2026-11-30T10:26:08.385452+00:00",
+      "run_hash": "6ffa7eb5527f0c27858632bc78a928a04d6b433e4695d497e8a1a1bfba5e4978",
+      "mode": "primary",
+      "device": "cpu",
+      "planned": 3456,
+      "completed": 3456,
+      "failed": 0,
+      "not_run": 0,
+      "reason": "Paired predictions by model, training seed, history and probe. Raw read-only is structurally unavailable, audited separately; native raw scored. Lengths [32, 128].",
+      "artifacts": [
+        "tables/n5_lag_pairs.csv",
+        "tables/n5_summary.csv",
+        "tables/n5_tied_layers.csv",
+        "tables/n5_layer_summary.csv",
+        "tables/n5_calibration.csv",
+        "tables/n5_hidden_readout.csv",
+        "verification/n5_interface.json"
+      ],
+      "native_rows": 2048,
+      "readonly_rows": 1408,
+      "unexpected_failures": [],
+      "status": "completed",
+      "finished_utc": "2026-11-30T10:26:23.707513+00:00",
+      "command": "python experiments/ckd_next_work_20261130/run.py --task N5 --mode primary --device cpu --input-root <package>/materials --output-root research_materials/next_work/2026-11-30"
+    },
+    "N6": {
+      "task_id": "N6",
+      "started_utc": "2026-11-30T10:26:11.095410+00:00",
+      "run_hash": "6ffa7eb5527f0c27858632bc78a928a04d6b433e4695d497e8a1a1bfba5e4978",
+      "mode": "primary",
+      "device": "cpu",
+      "planned": 24074,
+      "completed": 24074,
+      "failed": 0,
+      "not_run": 0,
+      "reason": "Paired study and exact finite-budget comparison completed on CPU",
+      "artifacts": [
+        "tables/n6_noise_replicates.csv",
+        "tables/n6_risk_summary.csv",
+        "tables/n6_classification_replicates.csv",
+        "tables/n6_information.csv",
+        "tables/n6_process_replicates.csv",
+        "tables/n6_process_summary.csv",
+        "verification/n6_run.json"
+      ],
+      "status": "completed",
+      "finished_utc": "2026-11-30T10:26:13.241042+00:00",
+      "command": "python experiments/ckd_next_work_20261130/run.py --task N6 --mode primary --device cpu --input-root <package>/materials --output-root research_materials/next_work/2026-11-30"
+    },
+    "N7": {
+      "task_id": "N7",
+      "started_utc": "2026-11-30T10:33:00.631721+00:00",
+      "run_hash": "6ffa7eb5527f0c27858632bc78a928a04d6b433e4695d497e8a1a1bfba5e4978",
+      "mode": "primary",
+      "device": "cpu",
+      "planned": 6,
+      "completed": 6,
+      "failed": 0,
+      "not_run": 0,
+      "artifacts": [
+        "figures/sources.json",
+        "figures/01_recovery_queries.svg",
+        "figures/02_numerics.svg",
+        "figures/03_finite_depth.svg",
+        "figures/04_length_effects.svg",
+        "figures/05_second_lag.svg",
+        "figures/06_noise_information.svg"
+      ],
+      "status": "completed",
+      "finished_utc": "2026-11-30T10:33:03.344797+00:00",
+      "command": "python experiments/ckd_next_work_20261130/run.py --task N7 --mode primary --device cpu --input-root <package>/materials --output-root research_materials/next_work/2026-11-30"
+    }
+  },
+  "run_hash": "6ffa7eb5527f0c27858632bc78a928a04d6b433e4695d497e8a1a1bfba5e4978"
+}

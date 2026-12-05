@@ -1,0 +1,147 @@
+{
+  "status": "pass",
+  "scope": "synthetic + pilot_validation CPU; no formal training or test",
+  "ranking_flip": {
+    "method_a": {
+      "planned": 2,
+      "valid_nmse": 2,
+      "zero_energy": 0,
+      "failed": 0,
+      "failure_rate": 0.0,
+      "missing_nmse_rate": 0.0,
+      "nmse": 0.5,
+      "energy_weighted_nmse": 0.009900990099009901,
+      "rmse": 0.7071067811865476,
+      "mae": 0.5,
+      "sse": 1.0,
+      "target_energy": 101.0
+    },
+    "method_b": {
+      "planned": 2,
+      "valid_nmse": 2,
+      "zero_energy": 0,
+      "failed": 0,
+      "failure_rate": 0.0,
+      "missing_nmse_rate": 0.0,
+      "nmse": 0.02,
+      "energy_weighted_nmse": 0.039603960396039604,
+      "rmse": 1.4142135623730951,
+      "mae": 1.0,
+      "sse": 4.0,
+      "target_energy": 101.0
+    }
+  },
+  "zero_energy": {
+    "planned": 2,
+    "valid_nmse": 1,
+    "zero_energy": 1,
+    "failed": 0,
+    "failure_rate": 0.0,
+    "missing_nmse_rate": 0.5,
+    "nmse": 0.0,
+    "energy_weighted_nmse": 0.04,
+    "rmse": 1.4142135623730951,
+    "mae": 1.0,
+    "sse": 4.0,
+    "target_energy": 100.0
+  },
+  "numerical_failure": {
+    "planned": 2,
+    "valid_nmse": 1,
+    "zero_energy": 0,
+    "failed": 1,
+    "failure_rate": 0.5,
+    "missing_nmse_rate": 0.5,
+    "nmse": null,
+    "energy_weighted_nmse": null,
+    "rmse": null,
+    "mae": null,
+    "sse": null,
+    "target_energy": 101.0
+  },
+  "bootstrap": {
+    "estimate": -0.06354268889134451,
+    "marginal_ci95": [
+      -0.1987153989202853,
+      0.08607716128627216
+    ],
+    "seed_points": [
+      -0.011260211441558799,
+      -0.24706209866869533,
+      -0.006541686149318,
+      -0.03273744561273815,
+      -0.020112002584412286
+    ],
+    "fixed_seed_cluster_ci95": [
+      [
+        -0.19561907992938085,
+        0.21339317171182776
+      ],
+      [
+        -0.4537211429555326,
+        -0.06759651134969678
+      ],
+      [
+        -0.2175076758871635,
+        0.25983155114346035
+      ],
+      [
+        -0.2773552403596219,
+        0.2141059232503115
+      ],
+      [
+        -0.1889582989162023,
+        0.151592201433959
+      ]
+    ],
+    "leave_one_seed": [
+      -0.07661330825379095,
+      -0.017662836447006808,
+      -0.07779293957685116,
+      -0.0712439997109961,
+      -0.07440036046807758
+    ],
+    "valid_replicates": 10000
+  },
+  "models": {
+    "tied_exact": {
+      "causal_future_gap": 0.0,
+      "wrong_bos_output_gap": 0.18966456697225775,
+      "exact_reference_gap": 2.390802948948334e-07
+    },
+    "tied_perturbed": {
+      "causal_future_gap": 0.0
+    },
+    "tied_xavier": {
+      "causal_future_gap": 0.0
+    },
+    "transformer_raw": {
+      "causal_future_gap": 0.0
+    },
+    "transformer_pair": {
+      "causal_future_gap": 0.0
+    },
+    "transformer_prepared": {
+      "causal_future_gap": 0.0
+    }
+  },
+  "benchmarks": 24,
+  "elapsed_s": 3.2195513999977265,
+  "python": "3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:27:10) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "torch": "2.8.0+cu128",
+  "numpy": "2.4.4",
+  "evaluator": {
+    "train_eval_audit.py": "a9f51639b07e74434ff89bfbd6281535fe9fb363dafd8599d6d27f53fd5a87f5",
+    "train_eval_cost.py": "e62d8da2ae2656a36609448997b70e7f3aefdddb68e0589993ff3126e17409fd",
+    "train_eval_data.py": "69735dae4891375a5f037e7ec96f529693415a93500f40c1001748cccca9695c",
+    "train_eval_dispatch.py": "f1da5abe968188a77713ce881879f6861fc648c501bee1ce75ff211eb24ecd53",
+    "train_eval_function.py": "cad2ee03eda1a13c0762f2ea83e31ff3889eb5ea4a40c7f8105fbf8e930e97b3",
+    "train_eval_interventions.py": "c523c82e41994e55e185010c492077945df94ed70673cbc93b326d820a6b550d",
+    "train_eval_run.py": "1f66727170d7652d21fe2d591c49ef4300dfe7bcbe9df711c82978a23316c78a",
+    "train_eval_split.py": "40f07c393ccb4b831e10864c571ea809967389204e29c99beba091613c0a7499",
+    "train_eval_stats.py": "8341effa47a3daf16b32417989d6c1f2247afe87cda36bb2733ef8d7aa954eb4",
+    "train_eval_verify.py": "df15c7cd2f401b02d024029bbac1fa6f9eb2216669b76353233fe3f49b374e04",
+    "train_eval_verify_handoff.py": "4ef2e10b1783147d288392aa0575e4cabd46ae1dcd2f6559a98483fc1b2b77c6"
+  }
+}

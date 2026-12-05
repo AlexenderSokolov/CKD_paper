@@ -1,0 +1,161 @@
+{
+  "checked": 31,
+  "all_match": true,
+  "entries": [
+    {
+      "section": "source",
+      "name": "experiments/ckd_mechanism_fit_20261205/ckd_family.py",
+      "matches": true
+    },
+    {
+      "section": "source",
+      "name": "experiments/ckd_mechanism_fit_20261205/common.py",
+      "matches": true
+    },
+    {
+      "section": "source",
+      "name": "experiments/ckd_mechanism_fit_20261205/data_panel.py",
+      "matches": true
+    },
+    {
+      "section": "source",
+      "name": "experiments/ckd_mechanism_fit_20261205/decision_table.py",
+      "matches": true
+    },
+    {
+      "section": "source",
+      "name": "experiments/ckd_mechanism_fit_20261205/e1/finite_step_decomposition.py",
+      "matches": true
+    },
+    {
+      "section": "source",
+      "name": "experiments/ckd_mechanism_fit_20261205/e1/test_finite_step.py",
+      "matches": true
+    },
+    {
+      "section": "source",
+      "name": "experiments/ckd_mechanism_fit_20261205/evaluate.py",
+      "matches": true
+    },
+    {
+      "section": "source",
+      "name": "experiments/ckd_mechanism_fit_20261205/fit.py",
+      "matches": true
+    },
+    {
+      "section": "source",
+      "name": "experiments/ckd_mechanism_fit_20261205/tests/test_ckd_family.py",
+      "matches": true
+    },
+    {
+      "section": "source",
+      "name": "experiments/ckd_mechanism_fit_20261205/tests/test_fit_and_scores.py",
+      "matches": true
+    },
+    {
+      "section": "files",
+      "name": "E1_Interaction_Decomposition.png",
+      "matches": true
+    },
+    {
+      "section": "files",
+      "name": "EXECUTION_PLAN.md",
+      "matches": true
+    },
+    {
+      "section": "files",
+      "name": "REPRODUCE.md",
+      "matches": true
+    },
+    {
+      "section": "files",
+      "name": "RESULTS.md",
+      "matches": true
+    },
+    {
+      "section": "files",
+      "name": "bound_summary.csv",
+      "matches": true
+    },
+    {
+      "section": "files",
+      "name": "checks_A.json",
+      "matches": true
+    },
+    {
+      "section": "files",
+      "name": "checks_B.json",
+      "matches": true
+    },
+    {
+      "section": "files",
+      "name": "checks_C.json",
+      "matches": true
+    },
+    {
+      "section": "files",
+      "name": "decision_table.csv",
+      "matches": true
+    },
+    {
+      "section": "files",
+      "name": "e1_layer_vectors.npz",
+      "matches": true
+    },
+    {
+      "section": "files",
+      "name": "finite_step_proposition.md",
+      "matches": true
+    },
+    {
+      "section": "files",
+      "name": "fit_lock.json",
+      "matches": true
+    },
+    {
+      "section": "files",
+      "name": "fit_outputs.npz",
+      "matches": true
+    },
+    {
+      "section": "files",
+      "name": "fit_provenance.json",
+      "matches": true
+    },
+    {
+      "section": "files",
+      "name": "fit_search.json",
+      "matches": true
+    },
+    {
+      "section": "files",
+      "name": "fitted_params.csv",
+      "matches": true
+    },
+    {
+      "section": "files",
+      "name": "interaction_summary.csv",
+      "matches": true
+    },
+    {
+      "section": "files",
+      "name": "interaction_terms.csv",
+      "matches": true
+    },
+    {
+      "section": "files",
+      "name": "per_seed_scores.csv",
+      "matches": true
+    },
+    {
+      "section": "files",
+      "name": "recurrence_bounds.csv",
+      "matches": true
+    },
+    {
+      "section": "files",
+      "name": "response_vectors.npz",
+      "matches": true
+    }
+  ]
+}

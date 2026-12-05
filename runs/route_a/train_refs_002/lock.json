@@ -1,0 +1,127 @@
+{
+  "arms": {
+    "T_CONST": {
+      "data": {
+        "Q": {
+          "sha256": "94b213a2b6cec05d7f0fe6cebecdf63ff27bec5d85311beec604e87a75138542",
+          "shape": [
+            64,
+            4,
+            4
+          ]
+        },
+        "conditions": {
+          "sha256": "5f07eef034c5a21fedede8ef2f970fefbcc8ea44c02fd970117dacbee5483005",
+          "shape": [
+            1,
+            2
+          ]
+        },
+        "directions": {
+          "sha256": "fd16fcf1ad7a90904055a3128bc1e929776cc4c27dfa068f769cba0c564851ad",
+          "shape": [
+            64,
+            8,
+            8
+          ]
+        },
+        "states": {
+          "sha256": "9f6eb36e151502010b8bc07108f89a8ff440ecbedcde1c67f52a436f0d4edf49",
+          "shape": [
+            64,
+            8,
+            1,
+            130,
+            4
+          ]
+        }
+      },
+      "methods": {
+        "krr": "krr__b0.5__a1e-08",
+        "krr_b1": "krr__b1__a1e-08",
+        "lag2": "lag2",
+        "ols": "ols",
+        "persistence": "persistence",
+        "procrustes": "procrustes",
+        "ridge": "ridge__a1e-08",
+        "row_raw": "row_raw__b2__d16",
+        "row_raw_b1": "row_raw__b1__d16",
+        "row_raw_d4_b1": "row_raw__b1__d4",
+        "row_source": "row_source__b2__d16",
+        "row_source_b1": "row_source__b1__d16",
+        "row_source_d4_b1": "row_source__b1__d4",
+        "source_depth_T_b1": "source_depth_T_b1",
+        "source_fixedpoint_b1": "source_fixedpoint_b1",
+        "source_only": "source_only__b2__d2",
+        "source_only_b1": "source_only__b1__d2",
+        "zero": "zero"
+      },
+      "scores_sha256": "c9807b4c6ec039b321c4fb11332e2f531162e43d78b170cbe06ee98b6290275b"
+    },
+    "T_VAR": {
+      "data": {
+        "Q": {
+          "sha256": "94b213a2b6cec05d7f0fe6cebecdf63ff27bec5d85311beec604e87a75138542",
+          "shape": [
+            64,
+            4,
+            4
+          ]
+        },
+        "conditions": {
+          "sha256": "49f3a4e6ca540d2fc73eaab282997228ae4ee161796598111f967f4118c51c85",
+          "shape": [
+            9,
+            2
+          ]
+        },
+        "directions": {
+          "sha256": "fd16fcf1ad7a90904055a3128bc1e929776cc4c27dfa068f769cba0c564851ad",
+          "shape": [
+            64,
+            8,
+            8
+          ]
+        },
+        "states": {
+          "sha256": "02cfbf6fd2169a1cf0384f6922e5a88a4a8b36f125fd47c6f1f8970d5e659ae9",
+          "shape": [
+            64,
+            8,
+            9,
+            130,
+            4
+          ]
+        }
+      },
+      "methods": {
+        "krr": "krr__b0.5__a1e-08",
+        "krr_b1": "krr__b1__a1e-08",
+        "lag2": "lag2",
+        "ols": "ols",
+        "persistence": "persistence",
+        "ridge": "ridge__a1e-08",
+        "row_raw": "row_raw__b1__d16",
+        "row_raw_b1": "row_raw__b1__d16",
+        "row_raw_d4_b1": "row_raw__b1__d4",
+        "row_source": "row_source__b2__d16",
+        "row_source_b1": "row_source__b1__d16",
+        "row_source_d4_b1": "row_source__b1__d4",
+        "source_depth_T_b1": "source_depth_T_b1",
+        "source_fixedpoint_b1": "source_fixedpoint_b1",
+        "source_only": "source_only__b2__d2",
+        "source_only_b1": "source_only__b1__d2",
+        "zero": "zero"
+      },
+      "scores_sha256": "88ecc7769e6defe3bc34a85891453905a41dae941f459f1f18c5d060891c635e"
+    }
+  },
+  "protocol_sha256": "3e9413bffc666ede5d2aaf84cbb93aa82f0e7843c6b419b1449086b5640054a8",
+  "references_code_sha256": "6f40c5aec2577b8e1bfe674b2b35de99eed97fa79cf462abf4ef5d31958c17e0",
+  "thresholds": {
+    "candidate_separation": 0.01,
+    "equivalence_abs": 1e-10,
+    "practical_nmse_difference": 0.01
+  },
+  "version": "training-references-v2"
+}

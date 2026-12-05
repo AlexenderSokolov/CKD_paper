@@ -1,0 +1,99 @@
+{
+  "d": [
+    2,
+    8
+  ],
+  "tau": [
+    -0.6,
+    0.0,
+    0.6
+  ],
+  "T": [
+    4,
+    8,
+    16,
+    32,
+    64,
+    128,
+    256
+  ],
+  "query_history": [
+    0,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128,
+    256
+  ],
+  "query": "x=e1/sqrt(2(1-tau^2)), v=e_j/sqrt(2) for j=1,2; both +/- queries; norm v^2=0.5",
+  "delta": [
+    -0.2,
+    -0.1,
+    0.0,
+    0.1,
+    0.2
+  ],
+  "eps": [
+    -0.02,
+    -0.005,
+    0.0,
+    0.005,
+    0.02
+  ],
+  "kernels": [
+    "shared",
+    "euclidean",
+    "matched"
+  ],
+  "krr_grid": [
+    1e-08,
+    1e-05,
+    0.01,
+    1.0
+  ],
+  "krr_selected": [
+    [
+      [
+        1e-08,
+        1e-08,
+        1e-08
+      ],
+      [
+        1e-08,
+        1e-08,
+        1e-08
+      ],
+      [
+        1e-08,
+        1e-08,
+        1e-08
+      ]
+    ],
+    [
+      [
+        1e-08,
+        1e-08,
+        1e-08
+      ],
+      [
+        1e-08,
+        1e-08,
+        1e-08
+      ],
+      [
+        1e-08,
+        1e-08,
+        1e-08
+      ]
+    ]
+  ],
+  "krr_tie": "largest exact minimizer",
+  "primary": "equal Q and then initial conditions, per-prompt tail-8 SSE / energy",
+  "bootstrap": "PCG64(78436), 2000 paired Q resamples per cell, same draws across T/method",
+  "numeric_equivalence": 1e-10,
+  "performance_delta": 0.01,
+  "candidate_separation": 0.01
+}

@@ -1,0 +1,27 @@
+{
+  "attempt": "restore_inputs.py stopped at first SHA mismatch; no regenerated file accepted",
+  "original_environment": "Python 3.11.15 / NumPy 2.4.4 / Windows",
+  "current_environment": "Python 3.12.16 / NumPy 2.3.5 / Linux",
+  "array_hashes": {
+    "Q": {
+      "expected": "0d7bc52cede4d337d6d4fd74740f0b6d694e94bb3c2d0f95cd2d6f1abf84fe51",
+      "actual": "7177a13c061e4584b7d619e4c94b9256ab3e25ccbd476a0fd647f41b6bc67fac",
+      "match": false
+    },
+    "directions": {
+      "expected": "156f0e35498de47970c9c85ae8ada1ee390fad3c536285ff0a9ed47b7edc47aa",
+      "actual": "156f0e35498de47970c9c85ae8ada1ee390fad3c536285ff0a9ed47b7edc47aa",
+      "match": true
+    },
+    "states": {
+      "expected": "20fa8c3b4119e63802a868ef6f3659750e2d602538442f0c80a37c2e1a22c472",
+      "actual": "65bc387754719397378290a55cd7ee381f008f4b80af443bad54947cb82cf9e6",
+      "match": false
+    },
+    "conditions": {
+      "expected": "5f07eef034c5a21fedede8ef2f970fefbcc8ea44c02fd970117dacbee5483005",
+      "actual": "5f07eef034c5a21fedede8ef2f970fefbcc8ea44c02fd970117dacbee5483005",
+      "match": true
+    }
+  }
+}

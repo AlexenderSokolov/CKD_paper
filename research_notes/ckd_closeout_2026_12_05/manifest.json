@@ -1,0 +1,201 @@
+{
+  "disposition": "retain source; close this experimental line",
+  "files": {
+    "reports/CKD_Closeout_Plan_2026-12-05.md": {
+      "bytes": 6923,
+      "sha256": "bea78b635c591c9d045b862c46a98779a3c261f535c8b6db5705534ed0d8dd5f"
+    },
+    "reports/CKD_Closeout_Report_2026-12-05.md": {
+      "bytes": 9835,
+      "sha256": "e2ebaf68174628537c5550577f30bf608e6c550a94eb419800d8aba3198bce8b"
+    },
+    "reports/CKD_Paper_Experiment_Section_2026-12-05.md": {
+      "bytes": 6822,
+      "sha256": "a7f070a044253554cbbd73df9972ce3d7e0fa30e524a83397c07d0b36ee3cbef"
+    },
+    "reports/CKD_Closeout_Results_2026-12-05.png": {
+      "bytes": 204396,
+      "sha256": "03a3ce37295fcd16e574e00f9ee8cc6cdd592f51d394c8d775031abb017a55db"
+    },
+    "reports/CKD_Closeout_Results_2026-12-05.pdf": {
+      "bytes": 79543,
+      "sha256": "17164de64e1b7304ad391cd0726c9d74624dfbf296d6bd8369c8392bdb7eaf8c"
+    },
+    "reports/CKD_Ordinary_Results_Analysis_2026-12-05.md": {
+      "bytes": 17992,
+      "sha256": "bef29534a545d6862186fcdc56f9699333e62144bf95aad112944b683acd65d1"
+    },
+    "reports/CKD_Ordinary_Results_Analysis_2026-12-05.png": {
+      "bytes": 249967,
+      "sha256": "0c5a6bc532b9e38f3990fee73d1bbafdbd310143ac77b07f0ea243dcbf0bb44e"
+    },
+    "research_notes/ckd_closeout_2026_12_05/README.md": {
+      "bytes": 3194,
+      "sha256": "cd1278a38bdeceab6f8ae5137bc024b638eab7d61d3905505baf59ddb96bc9e9"
+    },
+    "research_notes/ckd_closeout_2026_12_05/execution_lock.json": {
+      "bytes": 11231,
+      "sha256": "5c414f313d0abfa831f42354f5dfa8e8bdc5a423771774edd201eab60a69ddef"
+    },
+    "research_notes/ckd_closeout_2026_12_05/probe.py": {
+      "bytes": 1174,
+      "sha256": "16fafedc2d919078a3808ec58322b6ad3eacf8db997cacf55f8f1d70e2556810"
+    },
+    "research_notes/ckd_closeout_2026_12_05/protocol.json": {
+      "bytes": 1109,
+      "sha256": "5f0f3a8d21e880ffa9fa286315f5a9b8c8f7284951e1d64ce6c11730898d8b16"
+    },
+    "research_notes/ckd_closeout_2026_12_05/render_results.py": {
+      "bytes": 3273,
+      "sha256": "f0bcae0823dceb23d7c860995521c7874136d7358ce2faa44a4ec055b4da4529"
+    },
+    "research_notes/ckd_closeout_2026_12_05/results/bootstrap_R.npz": {
+      "bytes": 938429,
+      "sha256": "a488f0e2824e95b1b5810329a179d61179ac4cea9fb4d39252abd2f862a5434e"
+    },
+    "research_notes/ckd_closeout_2026_12_05/results/checks.json": {
+      "bytes": 6336,
+      "sha256": "768b7d53074d2464c3152e57c32c13f28184439b8ca50849c1f495d2a6178d62"
+    },
+    "research_notes/ckd_closeout_2026_12_05/results/decision.json": {
+      "bytes": 830,
+      "sha256": "5463882505becfb6747c4deec9965cf7d44c231198fda396b153bb51152a2577"
+    },
+    "research_notes/ckd_closeout_2026_12_05/results/endpoint_errors.csv": {
+      "bytes": 1182,
+      "sha256": "e499ce2ffb0f88aaeeeb160e418585104fe37ab2ff651a6884222d47ae005d9a"
+    },
+    "research_notes/ckd_closeout_2026_12_05/results/new_endpoints.npz": {
+      "bytes": 787963,
+      "sha256": "f49ca5bd1dc2f6c4ff784e1274ce99b0fca2bc8d7b01f682050e5aa97209aea0"
+    },
+    "research_notes/ckd_closeout_2026_12_05/results/old_endpoints.npz": {
+      "bytes": 787796,
+      "sha256": "c06350d340c5275865a962ede178b733f8849e7b0779e978db0e20cea14ffa06"
+    },
+    "research_notes/ckd_closeout_2026_12_05/results/paired_differences.csv": {
+      "bytes": 2278,
+      "sha256": "d4657c2427c65ff6d2de1a0b71b7a8596710abbd142b06d48e26594e17e32873"
+    },
+    "research_notes/ckd_closeout_2026_12_05/results/per_seed.csv": {
+      "bytes": 12718,
+      "sha256": "7c8bbf26ea4539543f9b5d587fa74162a4c59da20fca97eae9fdb97f8a52be23"
+    },
+    "research_notes/ckd_closeout_2026_12_05/results/summary.csv": {
+      "bytes": 9583,
+      "sha256": "e4a3650b3d0c5557badc00c0d34a093e113b22e9e2e2e1807ce193c9024cef57"
+    },
+    "research_notes/ckd_closeout_2026_12_05/review/independent_final_review.json": {
+      "bytes": 6445,
+      "sha256": "5cd314371147fcf4f5aeeb37a5184990608cf4e8002c63d0273200a289d54480"
+    },
+    "research_notes/ckd_closeout_2026_12_05/run_closeout.py": {
+      "bytes": 7884,
+      "sha256": "95d66f9bc2edbf8757757f73cc43b6400cea201cdd0027b282c99078d5b88407"
+    },
+    "research_notes/ckd_closeout_2026_12_05/summarize.py": {
+      "bytes": 6310,
+      "sha256": "ed5619b14a6f9d59ef6c8130530e1ae34c518de4ba3a0e6d8e2c214005eb6240"
+    },
+    "research_notes/ckd_closeout_2026_12_05/test_probe.py": {
+      "bytes": 3456,
+      "sha256": "6363c044055ca44b458d97c5d62dc6ccdef3fb355153d61dfd7a25ef05cf3568"
+    },
+    "research_notes/ckd_closeout_2026_12_05/theory_note.md": {
+      "bytes": 8873,
+      "sha256": "4827b91bae84dfa720330d1c3648baabad34ba4ea83f5eeb40b9b0eb2aabf35a"
+    },
+    "research_notes/ckd_ordinary_results_review_2026_12_05/extracted/experiments/ckd_mechanism_fit_20261205/ckd_family.py": {
+      "bytes": 3764,
+      "sha256": "e5d649c32f634573a6772e4bffb4baa837ebe1d1447570f1d7efd1f419821fc5"
+    },
+    "research_notes/ckd_ordinary_results_review_2026_12_05/extracted/experiments/ckd_mechanism_fit_20261205/common.py": {
+      "bytes": 2924,
+      "sha256": "b050bdd93676ee0b4cc6a9f08a33993458f90e2c035087d3f51be39cc0eb6abe"
+    },
+    "research_notes/ckd_ordinary_results_review_2026_12_05/extracted/experiments/ckd_mechanism_fit_20261205/data_panel.py": {
+      "bytes": 2998,
+      "sha256": "0dcec290a2983c7e11a413c046b0527fd3189caa94de60a2d880166a1afc53c5"
+    },
+    "research_notes/ckd_ordinary_results_review_2026_12_05/extracted/experiments/ckd_ordinary_local_20261205/analyze.py": {
+      "bytes": 11760,
+      "sha256": "0e510bad85844ae41bf833853df75d453b7a82ed2439d7f1c3c9f787430f968d"
+    },
+    "research_notes/ckd_ordinary_results_review_2026_12_05/extracted/experiments/ckd_ordinary_local_20261205/presentation/render_effects.py": {
+      "bytes": 2690,
+      "sha256": "729c93e0cfe630a1d13050b791c1cb94f03acbd6d099625af789d4bd2fbe34f4"
+    },
+    "research_notes/ckd_ordinary_results_review_2026_12_05/extracted/experiments/ckd_ordinary_local_20261205/run.py": {
+      "bytes": 15199,
+      "sha256": "2ebc223889d202395ca4f0937bf986e97a5e8aa5d382fe754f4e9c1fc48e5e1d"
+    },
+    "research_notes/ckd_ordinary_results_review_2026_12_05/extracted/experiments/ckd_ordinary_local_20261205/test_contract.py": {
+      "bytes": 2197,
+      "sha256": "c96eefe10b204cb9cf8ccd65174eb72d029af64ef09ec148017c293070a29883"
+    },
+    "research_notes/ckd_ordinary_results_review_2026_12_05/extracted/research_materials/ckd_mechanism_fit_20261205/checks_B.json": {
+      "bytes": 10120,
+      "sha256": "4cd2be174c4ba2fcb793a46737f1270bf7f5822744560c358f9f2afbc92a7f41"
+    },
+    "research_notes/ckd_ordinary_results_review_2026_12_05/extracted/research_materials/ckd_mechanism_fit_20261205/fit_lock.json": {
+      "bytes": 10610,
+      "sha256": "14c69c92c8e747270cc6b8d11b77332ba01ef6bcb46818eb7a893910cf7baa14"
+    },
+    "research_notes/ckd_ordinary_results_review_2026_12_05/extracted/research_materials/ckd_mechanism_fit_20261205/fitted_params.csv": {
+      "bytes": 5662,
+      "sha256": "dfbc8d799ad855d51e7e39c799b92ca848732bdef50945bc1a63bbc03c8958e8"
+    },
+    "research_notes/ckd_ordinary_results_review_2026_12_05/extracted/research_materials/ckd_ordinary_local_20261205/EXECUTION_PLAN.md": {
+      "bytes": 10457,
+      "sha256": "d4e5fc0671987e56676d3aac74a38ed6657b6752aa0e9f30eb34973e63314b7b"
+    },
+    "research_notes/ckd_ordinary_results_review_2026_12_05/extracted/research_materials/ckd_ordinary_local_20261205/REPRODUCE.md": {
+      "bytes": 4106,
+      "sha256": "21b8bdc35850502b23e84e5746f2cbc5f1622980fe9c3efd359cb9005286c0a0"
+    },
+    "research_notes/ckd_ordinary_results_review_2026_12_05/extracted/research_materials/ckd_ordinary_local_20261205/RESULTS.md": {
+      "bytes": 7039,
+      "sha256": "59a933d286710b3d5b68e39621c701849fc0f6b267814761ca4c10b73f15aee2"
+    },
+    "research_notes/ckd_ordinary_results_review_2026_12_05/extracted/research_materials/ckd_ordinary_local_20261205/checks.json": {
+      "bytes": 11399,
+      "sha256": "06f611d836715e0038406b9bc7520ad7961c01deb58e09256836479252632f53"
+    },
+    "research_notes/ckd_ordinary_results_review_2026_12_05/extracted/research_materials/ckd_ordinary_local_20261205/confirmation_checks.json": {
+      "bytes": 659,
+      "sha256": "260a2ca2c29679ac04de0393db71c299b3fa39a6ad173849984b9d1d8c4c917f"
+    },
+    "research_notes/ckd_ordinary_results_review_2026_12_05/extracted/research_materials/ckd_ordinary_local_20261205/development_checks.json": {
+      "bytes": 4640,
+      "sha256": "a804f7fb85cfb6deb66455fe3abc4f58181f334625f2514cb670b601509a9fd2"
+    },
+    "research_notes/ckd_ordinary_results_review_2026_12_05/extracted/research_materials/ckd_ordinary_local_20261205/effect_comparison.png": {
+      "bytes": 112390,
+      "sha256": "8b7bd41a08249a4d3779842f0bf41c9df12785274676a696087b0e12893ff2db"
+    },
+    "research_notes/ckd_ordinary_results_review_2026_12_05/extracted/research_materials/ckd_ordinary_local_20261205/effects.csv": {
+      "bytes": 3669877,
+      "sha256": "8fefeababa084da20b00ea2b9f0479d08d771c7cfd3c83ab6af86393d0e84a67"
+    },
+    "research_notes/ckd_ordinary_results_review_2026_12_05/extracted/research_materials/ckd_ordinary_local_20261205/endpoints.npz": {
+      "bytes": 1198417,
+      "sha256": "760152e0e704640f2367b276b041a4390530578c8225b113318adec4aaca0080"
+    },
+    "research_notes/ckd_ordinary_results_review_2026_12_05/extracted/research_materials/ckd_ordinary_local_20261205/manifest.json": {
+      "bytes": 5467,
+      "sha256": "37f3ea87f47c18a0b6d0264a8e447a330996ed04cb9068a306b5c86905f18205"
+    },
+    "research_notes/ckd_ordinary_results_review_2026_12_05/extracted/research_materials/ckd_ordinary_local_20261205/per_seed.csv": {
+      "bytes": 79894,
+      "sha256": "4c52364021df8b20c10e7e24c2992b3b5d7aaebc880dfac678c4e07d28c77bcd"
+    },
+    "research_notes/ckd_ordinary_results_review_2026_12_05/extracted/research_materials/ckd_ordinary_local_20261205/protocol.json": {
+      "bytes": 2671,
+      "sha256": "48832df5b6904b2c8821a482ab5cbbe3fab75a8ff12ae2c0eec39b6a89d98e48"
+    },
+    "research_notes/ckd_ordinary_results_review_2026_12_05/extracted/research_materials/ckd_ordinary_local_20261205/summary.csv": {
+      "bytes": 16254,
+      "sha256": "bed414d0b36b4ecce04e85cd19b7f1ff0037a13085f333f5a4915ffac4d9cd93"
+    }
+  }
+}

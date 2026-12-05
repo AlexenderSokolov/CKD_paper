@@ -1,0 +1,565 @@
+{
+  "format": "ordered-byte-concatenation-v1",
+  "chunk_bytes": 3145728,
+  "purpose": "Transport only. Concatenation reconstructs the unchanged scientific original.",
+  "files": [
+    {
+      "path": "research_materials/ckd_mechanism_fit_20261205/e1_layer_vectors.npz",
+      "bytes": 66755832,
+      "sha256": "f42e8b15522e76de517e9e019bdc3fa8e0ba4fd60ec9761298cdfa47fac6bdeb",
+      "git_sha": "25a5df6d95b37fd5ec3cff09c7930e29fbe309c0",
+      "parts": [
+        {
+          "path": "research_materials/transport/2026-12-05/25a5df6d95b37fd5ec3cff09c7930e29fbe309c0.part001",
+          "bytes": 3145728,
+          "sha256": "7f63795ed5a7442a114f87a6b3a0fe6b08d25cc949b1e56fe9a71811e0c1366b",
+          "git_sha": "fbba9c25f021be03533c735e9c73730f9b5e7019"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/25a5df6d95b37fd5ec3cff09c7930e29fbe309c0.part002",
+          "bytes": 3145728,
+          "sha256": "ef457abb1919e1e1729be42dba7186d503fc12a8c0fdf67f5e41565b5490e4c0",
+          "git_sha": "aa06872fea1c0ecf9f4a7d8343078668210d1a5d"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/25a5df6d95b37fd5ec3cff09c7930e29fbe309c0.part003",
+          "bytes": 3145728,
+          "sha256": "cba619fdc4ff400cfcd0dd9ac2eab8e7d5487181cf81cc721fc4cbb5c313fe8f",
+          "git_sha": "fa8c2f01d503953163e66270f58c434a8bfb353b"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/25a5df6d95b37fd5ec3cff09c7930e29fbe309c0.part004",
+          "bytes": 3145728,
+          "sha256": "28bff734288bd7010749ce0ca293c3e770dcda248cd7bfbf9626a1e1d33c2540",
+          "git_sha": "82a75c46e690ab84dcd22c3dfba00bdcf32a7a20"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/25a5df6d95b37fd5ec3cff09c7930e29fbe309c0.part005",
+          "bytes": 3145728,
+          "sha256": "becd7633a883d085b484fedae2033401822fc638baf8ac82ee9b46add33f76f9",
+          "git_sha": "4df379d6e87c7f353036cd6908b55d6558e628fc"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/25a5df6d95b37fd5ec3cff09c7930e29fbe309c0.part006",
+          "bytes": 3145728,
+          "sha256": "c88bf0810d5c550e72bf58c06835a0502fc5692356843a1f642e4184f8fa3d17",
+          "git_sha": "86b109775ba69bdcc1adaf2c2b0ccb98d45b87e1"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/25a5df6d95b37fd5ec3cff09c7930e29fbe309c0.part007",
+          "bytes": 3145728,
+          "sha256": "ea42269edcbf29bdd200793069f644eae7a40691e870cc6783554a5e3eea1f15",
+          "git_sha": "46ad7b15783e407a8cec06aaeb019cd64e7ecc03"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/25a5df6d95b37fd5ec3cff09c7930e29fbe309c0.part008",
+          "bytes": 3145728,
+          "sha256": "9477e8f4f002dbbbc2e1515185370939486b917f5245f8a6c707561cb7f2c05b",
+          "git_sha": "e18c95c25c5f82307da2ef41a8d80fad55464a1d"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/25a5df6d95b37fd5ec3cff09c7930e29fbe309c0.part009",
+          "bytes": 3145728,
+          "sha256": "50576026e5bc98a8f555f7606350d212d27d60f9dffd557acdd02c1fdb1774af",
+          "git_sha": "aa3d37b721391edf3e29aed3526f3793e0466977"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/25a5df6d95b37fd5ec3cff09c7930e29fbe309c0.part010",
+          "bytes": 3145728,
+          "sha256": "ac73ae5f0e55e57d539553072c06bc6c9f9433f1ba3993139bce9719926899cf",
+          "git_sha": "160e3dfd4a265c0d11cfa5c57e3eeaf1ae447f24"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/25a5df6d95b37fd5ec3cff09c7930e29fbe309c0.part011",
+          "bytes": 3145728,
+          "sha256": "3b1e17dad2d6894b3a791f73dd4cc4ceba0e860332c997ec6d5da560f3869b81",
+          "git_sha": "f9bc96e2d9a944bc233cedac7f7e7ca667243e2d"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/25a5df6d95b37fd5ec3cff09c7930e29fbe309c0.part012",
+          "bytes": 3145728,
+          "sha256": "503f22ba687b6b70b3231b564b7e148ebe958eceafaa53e5712931b928641a49",
+          "git_sha": "9824378980e60074a60a9e2b997743769135b0ae"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/25a5df6d95b37fd5ec3cff09c7930e29fbe309c0.part013",
+          "bytes": 3145728,
+          "sha256": "e276b8073656f613c2363726e90b4b97aba87df6b9873400f20f54f4b939c7b4",
+          "git_sha": "5ab239552e0d147643923f43b2bef8eb375a997a"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/25a5df6d95b37fd5ec3cff09c7930e29fbe309c0.part014",
+          "bytes": 3145728,
+          "sha256": "5d39bf1e6a6ac03ae9622486dbb101428a0a7b44d55c9b61b794b7856bbecd2f",
+          "git_sha": "d6c50bce781395e575b398a9e5a4732a811db0e8"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/25a5df6d95b37fd5ec3cff09c7930e29fbe309c0.part015",
+          "bytes": 3145728,
+          "sha256": "3ea7f22dc29d32d76cc726f0a430d7af388e182c52a1a7bd27078830510f4d0d",
+          "git_sha": "09b66c3eab43f7be5ef37dc98ecbb67f402a344c"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/25a5df6d95b37fd5ec3cff09c7930e29fbe309c0.part016",
+          "bytes": 3145728,
+          "sha256": "5ab235584b6b75045b15d4a4118ada405ec80e8bbebeddde0c2a0010e4f743cd",
+          "git_sha": "db6607575ad7e25047b90bff39f642834350786e"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/25a5df6d95b37fd5ec3cff09c7930e29fbe309c0.part017",
+          "bytes": 3145728,
+          "sha256": "6bbf5f4aa961ab77872ef42ebd7dc502fb822bcb6b4d970b5b5c6261fb356c27",
+          "git_sha": "fed3def9668244ee2ebc5044160dde239ee65494"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/25a5df6d95b37fd5ec3cff09c7930e29fbe309c0.part018",
+          "bytes": 3145728,
+          "sha256": "d0b22f8d6d747f9d4a9dc1ae6060a38e13344ab2852f510ba586282ad1d6215d",
+          "git_sha": "29a18f8f3f05375072cedcdd420bcd046a3290b6"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/25a5df6d95b37fd5ec3cff09c7930e29fbe309c0.part019",
+          "bytes": 3145728,
+          "sha256": "562f3d05f0cedd581d5f4e0104957b0d7e510c21108a64a6bddc78d2b8b97775",
+          "git_sha": "7d71d17e7ac33e92a23e6df20e229b4dde3d22e0"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/25a5df6d95b37fd5ec3cff09c7930e29fbe309c0.part020",
+          "bytes": 3145728,
+          "sha256": "017691d77d0026c49e866b30e11365f74edbb19be01b9e2cdb9b1426c64e3a60",
+          "git_sha": "bd6f59f0edc4fd124ce325c6c7f0dff0acc64d15"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/25a5df6d95b37fd5ec3cff09c7930e29fbe309c0.part021",
+          "bytes": 3145728,
+          "sha256": "d72d2ae6269482c4c5dc78ac8defdf8619d830913b185afdbc5d667a2226b78d",
+          "git_sha": "d2e5f1bc80e44000f98da2f15bd6effebf3098b2"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/25a5df6d95b37fd5ec3cff09c7930e29fbe309c0.part022",
+          "bytes": 695544,
+          "sha256": "5e95cf47d1909e1921d4f2b6ca5cf29a9fb3b573f4873430218b1eefe289f802",
+          "git_sha": "1656c6b89f8803f223ba8679625d575289728ed8"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/ckd_mechanism_fit_20261205/interaction_terms.csv",
+      "bytes": 5758019,
+      "sha256": "d8574c80f42cf502b5cdd6fbf868bfbe0f55366f3a0540c4242919157f23293d",
+      "git_sha": "339bddbfa4de99c9d5ece07cc39d543ab1eead4f",
+      "parts": [
+        {
+          "path": "research_materials/transport/2026-12-05/339bddbfa4de99c9d5ece07cc39d543ab1eead4f.part001",
+          "bytes": 3145728,
+          "sha256": "e7d99824b5424fa86edfbdbac98a5918d7f1362552e5313decdc47d0e7332a93",
+          "git_sha": "5c1cf5c77e8c18cc20011565707377bd527247a2"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/339bddbfa4de99c9d5ece07cc39d543ab1eead4f.part002",
+          "bytes": 2612291,
+          "sha256": "245e5fdcdd6eabd8e52033c5f692b887c973bb1c170e6591bc2e8e89d81db9bd",
+          "git_sha": "3481489eb93985aa98f28c7b96b41642105bad56"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/ckd_mechanism_fit_20261205/recurrence_bounds.csv",
+      "bytes": 15852229,
+      "sha256": "8a769cd794aab613a4d2df7a4d46b1812faf4d163164dc6ebc928971d9d866eb",
+      "git_sha": "3e572ba68abd956988cd78a41cf3b1e138f6fb9e",
+      "parts": [
+        {
+          "path": "research_materials/transport/2026-12-05/3e572ba68abd956988cd78a41cf3b1e138f6fb9e.part001",
+          "bytes": 3145728,
+          "sha256": "e2563560ec07485bda2802bca170f2061ff6309517ab2aa9a71136367eb89f0f",
+          "git_sha": "453a3655292c35e19968cab3125af9379503da45"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/3e572ba68abd956988cd78a41cf3b1e138f6fb9e.part002",
+          "bytes": 3145728,
+          "sha256": "c5d37dd5a8b8cad28e55911defbe22725fc882bc3b9264f9caf09a211cf6a122",
+          "git_sha": "edf8c72510d4078968bc77ebedfdf5123c4a4ecc"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/3e572ba68abd956988cd78a41cf3b1e138f6fb9e.part003",
+          "bytes": 3145728,
+          "sha256": "1c9852ad3e8581008513c1d6a72c03db4fa4871fb6a73e76b1e19cbb997d5d45",
+          "git_sha": "ca7b7552cbda22a15c2678e40dae6fb3c662ec70"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/3e572ba68abd956988cd78a41cf3b1e138f6fb9e.part004",
+          "bytes": 3145728,
+          "sha256": "bd28ce8e2f327177f7e7563c62e1b591392ed9e0847334f2c9c750e19b6a178a",
+          "git_sha": "429e4758a89bf7bf8a72f586a1ad356b315d28ee"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/3e572ba68abd956988cd78a41cf3b1e138f6fb9e.part005",
+          "bytes": 3145728,
+          "sha256": "e1827de46e9e975dfc0c46bb58aea3fa972cab09200bd9febcac331a397b9c98",
+          "git_sha": "cbd435841cfec926bc4a353ae05a775aebbd483e"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/3e572ba68abd956988cd78a41cf3b1e138f6fb9e.part006",
+          "bytes": 123589,
+          "sha256": "707fa036bc78d65fba55997aca8dc2c64c3b8941620f9063a6d05e7a832f12ec",
+          "git_sha": "798fd8a1c9800fe65a11239696ffde436fe6b1f7"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/ckd_mechanism_fit_20261205/response_vectors.npz",
+      "bytes": 31152375,
+      "sha256": "d75dede4c4d98480d8ba928de07bd8f7028a14dc8876c99707807a5c82b32c03",
+      "git_sha": "b1360d629f3e688abbf75c0f8665233061caea11",
+      "parts": [
+        {
+          "path": "research_materials/transport/2026-12-05/b1360d629f3e688abbf75c0f8665233061caea11.part001",
+          "bytes": 3145728,
+          "sha256": "5827f8bd0d395819add65f24bd5589ec3944e264973b2e98e21109efe7b161ad",
+          "git_sha": "26ce4bcfac477e7a362fc849167828b8a39187b3"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/b1360d629f3e688abbf75c0f8665233061caea11.part002",
+          "bytes": 3145728,
+          "sha256": "7a1c360dabf71587460b6159f35f42b1898eb82c11022e9cc92eb21be5c460ba",
+          "git_sha": "5190a28a62648d93a9c6e8b8e939adf48d87c264"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/b1360d629f3e688abbf75c0f8665233061caea11.part003",
+          "bytes": 3145728,
+          "sha256": "1088e38e006c635f57e56d528e3730b255871d64d23546163b42da1123cdbba5",
+          "git_sha": "bcde0a8593da5270a2a4969dab5f69e29f013bdc"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/b1360d629f3e688abbf75c0f8665233061caea11.part004",
+          "bytes": 3145728,
+          "sha256": "66921ca48dbee897ac6b063fe28c48565e9e3ab223a713ee57f0f6f4d1b3fc32",
+          "git_sha": "5a060ace1b87654eed5812a3adee6e02517641ce"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/b1360d629f3e688abbf75c0f8665233061caea11.part005",
+          "bytes": 3145728,
+          "sha256": "a06660b3a593030640f55213d75a6b16cb51f0974731b99c720c67b1f4c79e3f",
+          "git_sha": "401e5d78756f4f6ae9f9f0cf8f5f8e4b09f21625"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/b1360d629f3e688abbf75c0f8665233061caea11.part006",
+          "bytes": 3145728,
+          "sha256": "ce37c8e3e47fde7d2891b28a996052e0a5b2451c322fbe6ada54153655af852c",
+          "git_sha": "1551dab339fc1d26f78bff098b091757a4d91c73"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/b1360d629f3e688abbf75c0f8665233061caea11.part007",
+          "bytes": 3145728,
+          "sha256": "722de2faa6d2a64d70b2d0b0a3c3a8fd05dc4808e15b0ada060b4f8ab1359636",
+          "git_sha": "4ea0b227f31cfea65f5df678fbb712a440478f5e"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/b1360d629f3e688abbf75c0f8665233061caea11.part008",
+          "bytes": 3145728,
+          "sha256": "b52a2f8fd61848c77b47623855b58c0a9368a07443dfb913355b7cc9bfcb0e06",
+          "git_sha": "4cd5a1dea975931d834da70719ef5c660878d0f7"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/b1360d629f3e688abbf75c0f8665233061caea11.part009",
+          "bytes": 3145728,
+          "sha256": "209fd9e5f24e09247106e648051d111b8d1a3fea9c7829bf0fbcd28d3787cc7f",
+          "git_sha": "78097903f2599a69d86809cff07d4850a1e50c87"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/b1360d629f3e688abbf75c0f8665233061caea11.part010",
+          "bytes": 2840823,
+          "sha256": "873e5da2d8b90ab5ba9b91bd78cfb8faa8a8a6ae7ffbef1913d1e97f6ec3a72d",
+          "git_sha": "6db056151ef0ff4460f55c7be245e557c551065a"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/ckd_ordinary_local_20261205/effects.csv",
+      "bytes": 3669877,
+      "sha256": "8fefeababa084da20b00ea2b9f0479d08d771c7cfd3c83ab6af86393d0e84a67",
+      "git_sha": "1282371a4f567605ef6d0150179f0829092b8f30",
+      "parts": [
+        {
+          "path": "research_materials/transport/2026-12-05/1282371a4f567605ef6d0150179f0829092b8f30.part001",
+          "bytes": 3145728,
+          "sha256": "bbb5eabbabc53b529cec281338d5ebeefb378d514c2ac790e5231195903c73a3",
+          "git_sha": "8998d177767b6fcaba7bc4d59ed5cd582e72d617"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/1282371a4f567605ef6d0150179f0829092b8f30.part002",
+          "bytes": 524149,
+          "sha256": "04fd5f1407a0be38f9a8c8dda805b0d5fb92592cc35a84a6ea2924ad1789a5c5",
+          "git_sha": "474e98cf876206e8ed2b45652aa207a5c28b20f2"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/next_work/2026-11-30/tables/n2_layers.csv",
+      "bytes": 21778296,
+      "sha256": "e0646e35358933c2a99a65a0a8ec6df717d585baac6a76430e4f7ca24bdc3b75",
+      "git_sha": "a17a3f0dffca4b1dc6468d128b71e7309cce0807",
+      "parts": [
+        {
+          "path": "research_materials/transport/2026-12-05/a17a3f0dffca4b1dc6468d128b71e7309cce0807.part001",
+          "bytes": 3145728,
+          "sha256": "401c88d4b2c02249c9a2b669fcba853c76e502e299461572612ce3c1c910de33",
+          "git_sha": "a916cb63323d4f1aadc864abd31f30d9f2db47ca"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/a17a3f0dffca4b1dc6468d128b71e7309cce0807.part002",
+          "bytes": 3145728,
+          "sha256": "d7776e42be563d7574c0db80d887f614c9b0056924ef94786905fe2a09f5f85a",
+          "git_sha": "c8337f70d20234404ac0182b7b8a371e1ab801f1"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/a17a3f0dffca4b1dc6468d128b71e7309cce0807.part003",
+          "bytes": 3145728,
+          "sha256": "2c31f9b9515ac5eef3e6e248fac870469e4e888a7544355f854961040cf1c8c9",
+          "git_sha": "d99b88a802353b5c4c6b53d88f249fd2eeccefce"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/a17a3f0dffca4b1dc6468d128b71e7309cce0807.part004",
+          "bytes": 3145728,
+          "sha256": "5a89771f867f7f998b4497c749804f73f55d31fdaf732206ae1cbbde69c86fa3",
+          "git_sha": "ef794b9506924c21eb14adfc93bb5ea39f263ff0"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/a17a3f0dffca4b1dc6468d128b71e7309cce0807.part005",
+          "bytes": 3145728,
+          "sha256": "132e76076137546baa5ade7f4e71b6f609aeb74f30f4d81a5ebe0adec21d1277",
+          "git_sha": "8b547a158bf5987d943aac13e6b866ae2efa8680"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/a17a3f0dffca4b1dc6468d128b71e7309cce0807.part006",
+          "bytes": 3145728,
+          "sha256": "0234ed9aacf99f3f96102a620df8b83406c285ff0ada1e0637374eb24d6c45ee",
+          "git_sha": "22e42cc4bdac8e9aab1b01d888fcf20883ec050c"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/a17a3f0dffca4b1dc6468d128b71e7309cce0807.part007",
+          "bytes": 2903928,
+          "sha256": "3e57a0dd5478b2a3dd5ad20c089834db2d763d1c3f809314a430d75446348871",
+          "git_sha": "88d2bfbea73b13fc2d1b09a0e649fe7cab236e44"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/next_work/2026-11-30/tables/n2_tied_heads.csv",
+      "bytes": 3714046,
+      "sha256": "cb6def3db2e2c7983da1cbd1dcae6aa62c1cfca164a3be0483c3c305881cff85",
+      "git_sha": "6a040ff342dbe86bb95d7e44ba8a450736be4ee7",
+      "parts": [
+        {
+          "path": "research_materials/transport/2026-12-05/6a040ff342dbe86bb95d7e44ba8a450736be4ee7.part001",
+          "bytes": 3145728,
+          "sha256": "12649e472d06e2a3082bba1b6746915a63789db28fc79cb7a1214657f94af80a",
+          "git_sha": "cf926a85d14cdd5aaa670e7403ce3b1c63ed2507"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/6a040ff342dbe86bb95d7e44ba8a450736be4ee7.part002",
+          "bytes": 568318,
+          "sha256": "fe9c2a48de8be388fb67366d70aee5705ec5dbaa6abb971edf9dcd1ec7689807",
+          "git_sha": "b9e8a5ad5ac12ad620f251d11ffb62e68e5e788f"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/next_work/2026-11-30/tables/n4_head_denominators.csv",
+      "bytes": 4112353,
+      "sha256": "927185f03acf22f170f55f97a8f4294210adc91a2988aee4c39d1ed44f4a169c",
+      "git_sha": "6277befdb8cc9acb71ecd8aaecde9a75a6224478",
+      "parts": [
+        {
+          "path": "research_materials/transport/2026-12-05/6277befdb8cc9acb71ecd8aaecde9a75a6224478.part001",
+          "bytes": 3145728,
+          "sha256": "94b2fdeba91e6e5242f303a58efe98a680dae1367af053f93d7e3801411782a8",
+          "git_sha": "df18b0faf533c6cda62f1256d66c5f7d39a294be"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/6277befdb8cc9acb71ecd8aaecde9a75a6224478.part002",
+          "bytes": 966625,
+          "sha256": "6312896a54e1c2e35d357a2d607990d09ecbd1256f463895e5fd5f8728ceee79",
+          "git_sha": "5a9096fd9e243b57987f692436b4e9a18333bec2"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/next_work/2026-11-30/tables/n4_length_pairs.csv",
+      "bytes": 12073047,
+      "sha256": "7ad510be4407481742c7a851c93e05a95c03cb144b4a094b8f70757bde4d6613",
+      "git_sha": "0fcc650b8a6e9b52c79a1efa121e10fbfdbb6501",
+      "parts": [
+        {
+          "path": "research_materials/transport/2026-12-05/0fcc650b8a6e9b52c79a1efa121e10fbfdbb6501.part001",
+          "bytes": 3145728,
+          "sha256": "82688ee1e63298b68dd7084b40c135c44655aae774a2343bbc1f7923962936c2",
+          "git_sha": "5b4e6ccce6dc688708858650e3759a10154de273"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/0fcc650b8a6e9b52c79a1efa121e10fbfdbb6501.part002",
+          "bytes": 3145728,
+          "sha256": "06e1c20603f7042e7545bbea403c3b4e18a8f3f60abe3c8df3b95a35ba5f7a1e",
+          "git_sha": "295e5152b3b5ed1058523eb5fe9692d0bca6e84a"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/0fcc650b8a6e9b52c79a1efa121e10fbfdbb6501.part003",
+          "bytes": 3145728,
+          "sha256": "fe10f40520ae3d993bcc2b11d026e0ba546dc327d90f20305f0737e05540d848",
+          "git_sha": "7b289285c7273a018a3da4eb32f9cb2e617e4dc2"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/0fcc650b8a6e9b52c79a1efa121e10fbfdbb6501.part004",
+          "bytes": 2635863,
+          "sha256": "6f16f20b03ba03fd402fb8fc7cf495fc8cfe67a8832edfa76628670d61044e4d",
+          "git_sha": "cd4c06267ecdd34966c1d68879cba6cdfe04b6d5"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/next_work/2026-11-30/tables/n5_hidden_readout.csv",
+      "bytes": 3330070,
+      "sha256": "b9eb00e4376d12d05020fa2383e8805a546ecd6f538a66d1f19ead99e5fed1df",
+      "git_sha": "89052d599f1a0ffcbc671ff798fd81d510bb271b",
+      "parts": [
+        {
+          "path": "research_materials/transport/2026-12-05/89052d599f1a0ffcbc671ff798fd81d510bb271b.part001",
+          "bytes": 3145728,
+          "sha256": "97d5e734052ab3a7817ba6f870d4e9adc10eae78957d84891ca12098f83aa334",
+          "git_sha": "1f9e08122dc99caa920927d0548b338d35029141"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/89052d599f1a0ffcbc671ff798fd81d510bb271b.part002",
+          "bytes": 184342,
+          "sha256": "86f4789dc5d647443f195a3cf003d30bc3cd42d24994c2fecc9e1f096a7ae289",
+          "git_sha": "83cf4f5f095c81d20f37e3d03a0e4eaed32c37cc"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/next_work/2026-11-30/tables/n5_lag_pairs.csv",
+      "bytes": 5795847,
+      "sha256": "d278f18b442925b01180aba29fceba1a266f296e06d4dab8a93b2c421d9d16e2",
+      "git_sha": "8ed3ea946ba4462e17b59b49ae1827ab25d1a2f9",
+      "parts": [
+        {
+          "path": "research_materials/transport/2026-12-05/8ed3ea946ba4462e17b59b49ae1827ab25d1a2f9.part001",
+          "bytes": 3145728,
+          "sha256": "d4afd11928b7aa4ebbfda7371c1ac2d82a2cb9784062c2b231f4ebea872de945",
+          "git_sha": "154517511ce6ef7ced5be81085ece1774d2de89f"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/8ed3ea946ba4462e17b59b49ae1827ab25d1a2f9.part002",
+          "bytes": 2650119,
+          "sha256": "9b9f0ce9d0720ee04f71e4e9ccb9d882f7551ab3e01d61690d692d80bae1411b",
+          "git_sha": "e735e4c6510fd90f28b1feba1e0a8d980d030068"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/next_work/2026-11-30/tables/n5_tied_layers.csv",
+      "bytes": 12857449,
+      "sha256": "fcd7ca8a544bcc8dc16f8f794996e3672ba554785817c52e9284c824fa4cb151",
+      "git_sha": "cd3bd62f18ec4bacb10cacf3eee60849e5affead",
+      "parts": [
+        {
+          "path": "research_materials/transport/2026-12-05/cd3bd62f18ec4bacb10cacf3eee60849e5affead.part001",
+          "bytes": 3145728,
+          "sha256": "590e41f5c0c87ed48f5386bb1015dcece3698aea3a2bee938b42360abaa951a1",
+          "git_sha": "789363c6a09f88ee99fd982a4fb9821ca22578fe"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/cd3bd62f18ec4bacb10cacf3eee60849e5affead.part002",
+          "bytes": 3145728,
+          "sha256": "8b8be0769b0db3c7821f262cfde21a363d5f6d36aff48f7386d4cd2f8f328345",
+          "git_sha": "95d2aa1620f0bb8b5c9a4010db5fa27bcd942c1c"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/cd3bd62f18ec4bacb10cacf3eee60849e5affead.part003",
+          "bytes": 3145728,
+          "sha256": "2850d5d6318949bf568ca917d987b897297602b11b06481f1c77c9f6ce356372",
+          "git_sha": "dabd84d5fa605f34dfb2405ce22f50fdf5529899"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/cd3bd62f18ec4bacb10cacf3eee60849e5affead.part004",
+          "bytes": 3145728,
+          "sha256": "104b9968ec134c2fcf87becaab497bc7fb5111efd077038e8a25dee7008d9613",
+          "git_sha": "11bab44002099ada7cfe0659488b125229b070e3"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/cd3bd62f18ec4bacb10cacf3eee60849e5affead.part005",
+          "bytes": 274537,
+          "sha256": "4a88cedec4c796d3e90c9e6fc2dad4414f8ed57e259592717bd555f9e32f86fa",
+          "git_sha": "ec0769c67b121db67bb93a2d4b12c303c679c0c7"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/next_work/2026-11-30/tables/n6_noise_replicates.csv",
+      "bytes": 5296708,
+      "sha256": "866275b2aeafb79175fd05a7e12c03451b604332bb84f73068a94d01ec6fd7a8",
+      "git_sha": "846d757b8f5b01185d49c1e0d4cdfe17b81040c6",
+      "parts": [
+        {
+          "path": "research_materials/transport/2026-12-05/846d757b8f5b01185d49c1e0d4cdfe17b81040c6.part001",
+          "bytes": 3145728,
+          "sha256": "47a8fbe99a7a4827da13f3109c34cd4fd73e00be27dc983fe9efe4abfdfac18c",
+          "git_sha": "381e6e44e94b5e4cf92a53871d32e7e67eba2b71"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/846d757b8f5b01185d49c1e0d4cdfe17b81040c6.part002",
+          "bytes": 2150980,
+          "sha256": "8024329295222c76ac51bfcd6bafda138799a393fd87070c94c921f6c87f0727",
+          "git_sha": "0b00e71402ea8a0179e55b467fabbae2d7366dea"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/next_work/2026-11-30/tables/n6_process_replicates.csv",
+      "bytes": 6580420,
+      "sha256": "fa77434d95ce5bccf2bea5401008e8faeba8bba5030bb0b83d168140de181a1d",
+      "git_sha": "5a65ccb1e6b785099ee6235d0be55074f0f357ad",
+      "parts": [
+        {
+          "path": "research_materials/transport/2026-12-05/5a65ccb1e6b785099ee6235d0be55074f0f357ad.part001",
+          "bytes": 3145728,
+          "sha256": "c51f0b1da6b136652f289211e2c1692101e3fd8e10629d04600824ffacc9c3aa",
+          "git_sha": "3396c3a577bd02a2892cd95ba68e0e234515caf5"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/5a65ccb1e6b785099ee6235d0be55074f0f357ad.part002",
+          "bytes": 3145728,
+          "sha256": "fcf58123f3a0f61cf02cbf0e061f7c4d8c9921872e2ef3b2077425a82ddd8930",
+          "git_sha": "fde35e3a4f50d85bebd4901ef83e0ff86175024c"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/5a65ccb1e6b785099ee6235d0be55074f0f357ad.part003",
+          "bytes": 288964,
+          "sha256": "9c166dbbc965840c774c42ea480b5d6946b669bf38a316d5689fbcb8dac47d87",
+          "git_sha": "3046640e5f17997e74a4d09737273b3fea2cfd00"
+        }
+      ]
+    },
+    {
+      "path": "research_notes/ckd_focused_pilot_2026_12_05/review/e2_probe_rows.csv.gz",
+      "bytes": 4735364,
+      "sha256": "98ebc9b154538f6aaae87c884b823d07fe366c3ac1d4c319b18436efb6ce1c50",
+      "git_sha": "78e1b00d6845c0b83f32fee1498b0653a4677f4c",
+      "parts": [
+        {
+          "path": "research_materials/transport/2026-12-05/78e1b00d6845c0b83f32fee1498b0653a4677f4c.part001",
+          "bytes": 3145728,
+          "sha256": "52826c57ed7ddc55fafd1ff24e1a1233b5e424b35761d1696b0113a3338fe775",
+          "git_sha": "e6882ad0752eba1d928cba56d38b0aaaa627ecfa"
+        },
+        {
+          "path": "research_materials/transport/2026-12-05/78e1b00d6845c0b83f32fee1498b0653a4677f4c.part002",
+          "bytes": 1589636,
+          "sha256": "e88e301a2de6fe29bce220c32355330b233f7368d525dbec77a7ca3f61a8d8c8",
+          "git_sha": "6e5a0e54876a8635cdc038e1c42616b9e846e2e9"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "checks": {
+    "T_CONST": {
+      "development_validation_disjoint": true,
+      "formerly_locked_methods_preserved": 17,
+      "gpu_validation_byte_identity": {
+        "Q": true,
+        "conditions": true,
+        "directions": true,
+        "states": true
+      },
+      "old_scores_identical": 62,
+      "procrustes_t1_max_change": 1.0304430124393464,
+      "source_depth_T_vs_triangular_max_abs": 4.618527782440651e-14
+    },
+    "T_VAR": {
+      "development_validation_disjoint": true,
+      "formerly_locked_methods_preserved": 16,
+      "gpu_validation_byte_identity": {
+        "Q": true,
+        "conditions": true,
+        "directions": true,
+        "states": true
+      },
+      "old_scores_identical": 61,
+      "procrustes_t1_max_change": 0.0,
+      "source_depth_T_vs_triangular_max_abs": 4.618527782440651e-14
+    }
+  },
+  "lock": "53244ad811bc55967a0ccf858691d861bcf62af8c83d07cdce4d6bec40f420db",
+  "old_lock": "0fef29c591473c9266229143bc9cb7103a8b5bee74e4f47b210475b384c40d9f"
+}

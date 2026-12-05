@@ -1,0 +1,514 @@
+{
+  "summary_max_abs": 8.881784197001252e-16,
+  "per_seed_max_abs": 8.881784197001252e-16,
+  "effects_max_abs": 4.440892098500626e-16,
+  "hashes": {
+    "experiments/ckd_ordinary_local_20261205/analyze.py": true,
+    "experiments/ckd_ordinary_local_20261205/presentation/render_effects.py": true,
+    "experiments/ckd_ordinary_local_20261205/run.py": true,
+    "experiments/ckd_ordinary_local_20261205/test_contract.py": true,
+    "experiments/ckd_mechanism_fit_20261205/common.py": true,
+    "experiments/ckd_mechanism_fit_20261205/data_panel.py": true,
+    "experiments/ckd_mechanism_fit_20261205/ckd_family.py": true,
+    "research_materials/ckd_mechanism_fit_20261205/fit_lock.json": true,
+    "research_materials/ckd_mechanism_fit_20261205/fitted_params.csv": true,
+    "research_materials/ckd_mechanism_fit_20261205/checks_B.json": true,
+    "research_materials/ckd_ordinary_local_20261205/EXECUTION_PLAN.md": true,
+    "research_materials/ckd_ordinary_local_20261205/REPRODUCE.md": true,
+    "research_materials/ckd_ordinary_local_20261205/RESULTS.md": true,
+    "research_materials/ckd_ordinary_local_20261205/checks.json": true,
+    "research_materials/ckd_ordinary_local_20261205/confirmation_checks.json": true,
+    "research_materials/ckd_ordinary_local_20261205/development_checks.json": true,
+    "research_materials/ckd_ordinary_local_20261205/effect_comparison.png": true,
+    "research_materials/ckd_ordinary_local_20261205/effects.csv": true,
+    "research_materials/ckd_ordinary_local_20261205/endpoints.npz": true,
+    "research_materials/ckd_ordinary_local_20261205/per_seed.csv": true,
+    "research_materials/ckd_ordinary_local_20261205/protocol.json": true,
+    "research_materials/ckd_ordinary_local_20261205/summary.csv": true
+  },
+  "models": {
+    "raw": {
+      "H_bar": {
+        "N": {
+          "effect_rms": 0.9959006932803861,
+          "effect_size": 0.6249564583882073,
+          "R": 0.0,
+          "gain": 1.0,
+          "cosine": 1.0,
+          "abs_rms": 0.0,
+          "linear_residual_R": 0.0,
+          "linear_residual_gain": 1.0,
+          "linear_residual_cosine": 1.0
+        },
+        "fit": {
+          "effect_rms": 0.8085735156494316,
+          "effect_size": 0.507403242207104,
+          "R": 0.427480967941433,
+          "gain": 0.8119017499486625,
+          "cosine": 0.9092507028780965,
+          "abs_rms": 0.4257285923370436,
+          "linear_residual_R": 2.282708737769056,
+          "linear_residual_gain": 2.5030349384676485,
+          "linear_residual_cosine": 0.41038674493298566
+        },
+        "gain": {
+          "effect_rms": 0.8387821541181927,
+          "effect_size": 0.526360035627923,
+          "R": 0.5407684920050256,
+          "gain": 0.8422347326171021,
+          "cosine": 0.8411721388396944,
+          "abs_rms": 0.5385517160919939,
+          "linear_residual_R": 2.887653613573714,
+          "linear_residual_gain": 3.186621534096744,
+          "linear_residual_cosine": 0.4418493660845048
+        },
+        "base": {
+          "effect_rms": 0.566352554244413,
+          "effect_size": 0.3554025907280431,
+          "R": 0.605529197181052,
+          "gain": 0.5686837634171242,
+          "cosine": 0.8411842184368623,
+          "abs_rms": 0.6030469472741253,
+          "linear_residual_R": 3.2334697753581483,
+          "linear_residual_gain": 3.613512567318471,
+          "linear_residual_cosine": 0.4984272531099769
+        },
+        "linear": {
+          "effect_rms": 1.0673034557953318,
+          "effect_size": 0.6697637548200328,
+          "R": 0.18726916880303354,
+          "gain": 1.0716966691525769,
+          "cosine": 0.9860364737158925,
+          "abs_rms": 0.18650149504098276,
+          "linear_residual_R": 1.0,
+          "linear_residual_gain": 0.0,
+          "linear_residual_cosine": null
+        },
+        "Q_counts": {
+          "fit_better_than_base": 32,
+          "fit_better_than_gain": 30,
+          "fit_better_than_linear": 0
+        },
+        "per_seed_fit_R": [
+          0.40461798338809807,
+          0.448780959990903,
+          0.3981762285619636,
+          0.4366394006863282,
+          0.44577700511990964
+        ]
+      },
+      "P_bar": {
+        "N": {
+          "effect_rms": 0.5899501188604828,
+          "effect_size": 0.3702107443005337,
+          "R": 0.0,
+          "gain": 1.0,
+          "cosine": 1.0,
+          "abs_rms": 0.0,
+          "linear_residual_R": 0.0,
+          "linear_residual_gain": 1.0,
+          "linear_residual_cosine": 1.0
+        },
+        "fit": {
+          "effect_rms": 0.38356575119678343,
+          "effect_size": 0.24069859077753003,
+          "R": 0.6478420053988079,
+          "gain": 0.6501664105732521,
+          "cosine": 0.7713541342394149,
+          "abs_rms": 0.3821944680878402,
+          "linear_residual_R": 2.295773537315614,
+          "linear_residual_gain": 2.364887127205341,
+          "linear_residual_cosine": 0.2795302521150912
+        },
+        "gain": {
+          "effect_rms": 0.3160198332242747,
+          "effect_size": 0.19831157572723052,
+          "R": 0.7200382173333407,
+          "gain": 0.5356721240003856,
+          "cosine": 0.7173134045798844,
+          "abs_rms": 0.4247866318998945,
+          "linear_residual_R": 2.55161701685612,
+          "linear_residual_gain": 2.6300744004453005,
+          "linear_residual_cosine": 0.26739584837026664
+        },
+        "base": {
+          "effect_rms": 0.2133791698592118,
+          "effect_size": 0.13390159399305146,
+          "R": 0.782304337004769,
+          "gain": 0.3616901887762376,
+          "cosine": 0.717215635176506,
+          "abs_rms": 0.4615205366010346,
+          "linear_residual_R": 2.7722709859129635,
+          "linear_residual_gain": 2.842569386815206,
+          "linear_residual_cosine": 0.2453263420751131
+        },
+        "linear": {
+          "effect_rms": 0.5986449934397025,
+          "effect_size": 0.37566702930949386,
+          "R": 0.2821889854851764,
+          "gain": 1.0147383215991452,
+          "cosine": 0.9608700077077783,
+          "abs_rms": 0.16647742552809885,
+          "linear_residual_R": 1.0,
+          "linear_residual_gain": 0.0,
+          "linear_residual_cosine": null
+        },
+        "Q_counts": {
+          "fit_better_than_base": 30,
+          "fit_better_than_gain": 28,
+          "fit_better_than_linear": 0
+        },
+        "per_seed_fit_R": [
+          0.6271130594096227,
+          0.6670446935279621,
+          0.6152376922093057,
+          0.6533893100306275,
+          0.6568471555467503
+        ]
+      },
+      "I": {
+        "N": {
+          "effect_rms": 0.2146473166416584,
+          "effect_size": 0.13469739273806858,
+          "R": 0.0,
+          "gain": 1.0,
+          "cosine": 1.0,
+          "abs_rms": 0.0,
+          "linear_residual_R": 0.0,
+          "linear_residual_gain": 1.0,
+          "linear_residual_cosine": 1.0
+        },
+        "fit": {
+          "effect_rms": 0.476847150075598,
+          "effect_size": 0.29923536364067405,
+          "R": 2.1858199495020623,
+          "gain": 2.2215379047652735,
+          "cosine": 0.26050012655309107,
+          "abs_rms": 0.46918038682242286,
+          "linear_residual_R": 2.1858199495020623,
+          "linear_residual_gain": 2.2215379047652735,
+          "linear_residual_cosine": 0.26050012655309107
+        },
+        "gain": {
+          "effect_rms": 0.4541230794662154,
+          "effect_size": 0.28497535279418595,
+          "R": 2.16150362151996,
+          "gain": 2.1156708901437065,
+          "cosine": 0.19000247470034198,
+          "abs_rms": 0.46396095227048617,
+          "linear_residual_R": 2.16150362151996,
+          "linear_residual_gain": 2.1156708901437065,
+          "linear_residual_cosine": 0.19000247470034198
+        },
+        "base": {
+          "effect_rms": 0.30662760853253507,
+          "effect_size": 0.19241768337497034,
+          "R": 1.5804730165296443,
+          "gain": 1.428518247187933,
+          "cosine": 0.18997637154408906,
+          "abs_rms": 0.33924429202263556,
+          "linear_residual_R": 1.5804730165296443,
+          "linear_residual_gain": 1.428518247187933,
+          "linear_residual_cosine": 0.18997637154408906
+        },
+        "linear": {
+          "effect_rms": 0.0,
+          "effect_size": 0.0,
+          "R": 1.0,
+          "gain": 0.0,
+          "cosine": null,
+          "abs_rms": 0.2146473166416584,
+          "linear_residual_R": 1.0,
+          "linear_residual_gain": 0.0,
+          "linear_residual_cosine": null
+        },
+        "Q_counts": {
+          "fit_better_than_base": 0,
+          "fit_better_than_gain": 16,
+          "fit_better_than_linear": 0
+        },
+        "per_seed_fit_R": [
+          1.9894482874960016,
+          2.2103939240325,
+          2.239473543911695,
+          2.2874426760636872,
+          2.249697855245699
+        ]
+      },
+      "endpoint_linear_error": {
+        "N_legal": 0.07009174306606515,
+        "N_cross": 0.23297650228782069,
+        "fit_legal": 0.3356903428399063,
+        "fit_cross": 0.550473326078732,
+        "base_legal": 0.5636986792180524,
+        "base_cross": 0.6987500600508161,
+        "gain_legal": 0.4827801324466422,
+        "gain_cross": 0.6275648345801176
+      },
+      "fit_error_geometry": {
+        "H_bar": {
+          "amplitude_squared": 0.03538095167237549,
+          "direction_squared": 0.14735902627976913,
+          "total_squared": 0.18273997795214444,
+          "amplitude_fraction": 0.19361363653902255
+        },
+        "P_bar": {
+          "amplitude_squared": 0.12238354029120244,
+          "direction_squared": 0.2973157236679465,
+          "total_squared": 0.419699263959149,
+          "amplitude_fraction": 0.2915981770773715
+        },
+        "I": {
+          "amplitude_squared": 1.4921548527783344,
+          "direction_squared": 3.2856539988628617,
+          "total_squared": 4.777808851641198,
+          "amplitude_fraction": 0.31230944960591567
+        }
+      }
+    },
+    "pair": {
+      "H_bar": {
+        "N": {
+          "effect_rms": 1.005282421840305,
+          "effect_size": 0.6274117955705436,
+          "R": 0.0,
+          "gain": 1.0,
+          "cosine": 1.0,
+          "abs_rms": 0.0,
+          "linear_residual_R": 0.0,
+          "linear_residual_gain": 1.0,
+          "linear_residual_cosine": 1.0
+        },
+        "fit": {
+          "effect_rms": 0.8084833772541895,
+          "effect_size": 0.5045865683032585,
+          "R": 0.4240219849530388,
+          "gain": 0.8042350683643227,
+          "cosine": 0.9120464023330138,
+          "abs_rms": 0.4262618479471242,
+          "linear_residual_R": 2.7159051079051792,
+          "linear_residual_gain": 2.974044794481964,
+          "linear_residual_cosine": 0.4150579522239262
+        },
+        "gain": {
+          "effect_rms": 0.8380550812661209,
+          "effect_size": 0.5230427110837536,
+          "R": 0.5407238935843569,
+          "gain": 0.8336513829933961,
+          "cosine": 0.8412343144189841,
+          "abs_rms": 0.5435802252894018,
+          "linear_residual_R": 3.463393023630076,
+          "linear_residual_gain": 3.786999362165673,
+          "linear_residual_cosine": 0.4418106015999032
+        },
+        "base": {
+          "effect_rms": 0.566352554244413,
+          "effect_size": 0.3534691000902611,
+          "R": 0.6078983748356599,
+          "gain": 0.563376561591148,
+          "cosine": 0.8412248402253385,
+          "abs_rms": 0.6111095504875776,
+          "linear_residual_R": 3.8936525932405996,
+          "linear_residual_gain": 4.293881111264664,
+          "linear_residual_cosine": 0.4980208312715204
+        },
+        "linear": {
+          "effect_rms": 1.0673034557953318,
+          "effect_size": 0.6661200505160841,
+          "R": 0.15612547865492019,
+          "gain": 1.061695134230527,
+          "cosine": 0.9903131912192417,
+          "abs_rms": 0.156950199293195,
+          "linear_residual_R": 1.0,
+          "linear_residual_gain": 0.0,
+          "linear_residual_cosine": null
+        },
+        "Q_counts": {
+          "fit_better_than_base": 32,
+          "fit_better_than_gain": 30,
+          "fit_better_than_linear": 0
+        },
+        "per_seed_fit_R": [
+          0.429099589223171,
+          0.4168930075776768,
+          0.4200875441670186,
+          0.425751471621476,
+          0.42824364636766576
+        ]
+      },
+      "P_bar": {
+        "N": {
+          "effect_rms": 0.5841447143151337,
+          "effect_size": 0.36457345330934354,
+          "R": 0.0,
+          "gain": 1.0,
+          "cosine": 1.0,
+          "abs_rms": 0.0,
+          "linear_residual_R": 0.0,
+          "linear_residual_gain": 1.0,
+          "linear_residual_cosine": 1.0
+        },
+        "fit": {
+          "effect_rms": 0.3833998550834797,
+          "effect_size": 0.23928558410387174,
+          "R": 0.6449006932331327,
+          "gain": 0.6563439601315019,
+          "cosine": 0.7731392010259293,
+          "abs_rms": 0.37671533121030004,
+          "linear_residual_R": 2.862390593836551,
+          "linear_residual_gain": 2.9911146571799914,
+          "linear_residual_cosine": 0.2931159754280685
+        },
+        "gain": {
+          "effect_rms": 0.31574590102349354,
+          "effect_size": 0.19706173946873107,
+          "R": 0.7179294468769475,
+          "gain": 0.5405268476899292,
+          "cosine": 0.7185087898040444,
+          "abs_rms": 0.41937469164435653,
+          "linear_residual_R": 3.18652858857444,
+          "linear_residual_gain": 3.3273973780513746,
+          "linear_residual_cosine": 0.28815447146621825
+        },
+        "base": {
+          "effect_rms": 0.2133791698592118,
+          "effect_size": 0.13317313144065615,
+          "R": 0.7800636068453665,
+          "gain": 0.36528477384132974,
+          "cosine": 0.7185267123996338,
+          "abs_rms": 0.45567003276831947,
+          "linear_residual_R": 3.462310948425687,
+          "linear_residual_gain": 3.5956882154998273,
+          "linear_residual_cosine": 0.26995897908046035
+        },
+        "linear": {
+          "effect_rms": 0.5986449934397025,
+          "effect_size": 0.37362329439297187,
+          "R": 0.22530142972862144,
+          "gain": 1.0248230939512466,
+          "cosine": 0.9755350223173085,
+          "abs_rms": 0.13160863930361677,
+          "linear_residual_R": 1.0,
+          "linear_residual_gain": 0.0,
+          "linear_residual_cosine": null
+        },
+        "Q_counts": {
+          "fit_better_than_base": 30,
+          "fit_better_than_gain": 25,
+          "fit_better_than_linear": 0
+        },
+        "per_seed_fit_R": [
+          0.6504522414833388,
+          0.6415359515910234,
+          0.6396299422054279,
+          0.6439612225783895,
+          0.6481432677576486
+        ]
+      },
+      "I": {
+        "N": {
+          "effect_rms": 0.18396167400000252,
+          "effect_size": 0.11481323227478026,
+          "R": 0.0,
+          "gain": 1.0,
+          "cosine": 1.0,
+          "abs_rms": 0.0,
+          "linear_residual_R": 0.0,
+          "linear_residual_gain": 1.0,
+          "linear_residual_cosine": 1.0
+        },
+        "fit": {
+          "effect_rms": 0.4765902453215619,
+          "effect_size": 0.2974471005085452,
+          "R": 2.5789357037309797,
+          "gain": 2.590704003495616,
+          "cosine": 0.20473930412706934,
+          "abs_rms": 0.4744253291967256,
+          "linear_residual_R": 2.5789357037309797,
+          "linear_residual_gain": 2.590704003495616,
+          "linear_residual_cosine": 0.20473930412706934
+        },
+        "gain": {
+          "effect_rms": 0.4537294366580584,
+          "effect_size": 0.2831793278904721,
+          "R": 2.5070824811145,
+          "gain": 2.4664345936428704,
+          "cosine": 0.16173894083050583,
+          "abs_rms": 0.46120709008190314,
+          "linear_residual_R": 2.5070824811145,
+          "linear_residual_gain": 2.4664345936428704,
+          "linear_residual_cosine": 0.16173894083050583
+        },
+        "base": {
+          "effect_rms": 0.30662760853253507,
+          "effect_size": 0.19137087674199926,
+          "R": 1.7997079724579583,
+          "gain": 1.6668015780968095,
+          "cosine": 0.1617705195698938,
+          "abs_rms": 0.33107729132451647,
+          "linear_residual_R": 1.7997079724579583,
+          "linear_residual_gain": 1.6668015780968095,
+          "linear_residual_cosine": 0.1617705195698938
+        },
+        "linear": {
+          "effect_rms": 0.0,
+          "effect_size": 0.0,
+          "R": 1.0,
+          "gain": 0.0,
+          "cosine": null,
+          "abs_rms": 0.18396167400000252,
+          "linear_residual_R": 1.0,
+          "linear_residual_gain": 0.0,
+          "linear_residual_cosine": null
+        },
+        "Q_counts": {
+          "fit_better_than_base": 0,
+          "fit_better_than_gain": 12,
+          "fit_better_than_linear": 0
+        },
+        "per_seed_fit_R": [
+          2.4306197917969468,
+          2.7311006278227428,
+          2.701035039626427,
+          2.6261006954092596,
+          2.4471928888165566
+        ]
+      },
+      "endpoint_linear_error": {
+        "N_legal": 0.07550538088855699,
+        "N_cross": 0.19272275307683054,
+        "fit_legal": 0.3356900028896245,
+        "fit_cross": 0.5503827151660363,
+        "base_legal": 0.5636986792180524,
+        "base_cross": 0.6987500600508161,
+        "gain_legal": 0.48279631958570757,
+        "gain_cross": 0.6276611402863549
+      },
+      "fit_error_geometry": {
+        "H_bar": {
+          "amplitude_squared": 0.03832390845832141,
+          "direction_squared": 0.14147073526519352,
+          "total_squared": 0.17979464372351503,
+          "amplitude_fraction": 0.21315378291944687
+        },
+        "P_bar": {
+          "amplitude_squared": 0.11809947373809877,
+          "direction_squared": 0.2977974303944763,
+          "total_squared": 0.41589690413257513,
+          "amplitude_fraction": 0.2839633393867541
+        },
+        "I": {
+          "amplitude_squared": 2.5303392267369804,
+          "direction_squared": 4.120570137241422,
+          "total_squared": 6.650909363978403,
+          "amplitude_fraction": 0.3804501141515175
+        }
+      }
+    }
+  },
+  "linear_endpoint_max_abs": 2.220446049250313e-16,
+  "linear_diagonal_truth_max_abs": 2.220446049250313e-16,
+  "finite_parts_sum_max_abs": 1.5543122344752192e-15,
+  "history_unchanged_by_current_max_abs": 0.0,
+  "current_unchanged_by_history_max_abs": 0.0
+}

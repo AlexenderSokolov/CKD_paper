@@ -1,0 +1,22 @@
+{
+  "status": "pass",
+  "device": "cpu",
+  "scope": "synthetic single-Q fixture; never read sealed research files",
+  "original_reference_sha": "8d43a5c59255b34efcd81b6f39087f49ecc87875c8cd311943e7d048d1293af6",
+  "amended_reference_sha": "53244ad811bc55967a0ccf858691d861bcf62af8c83d07cdce4d6bec40f420db",
+  "artifacts": {
+    "metrics.csv": "b448d72205804f57b25e4e2e0e4bd3be084e887efa7697da840a777af0300267",
+    "primary_table.csv": "35544164688066e60a02e33ab2145f80f292102adab5af5f1020e630729a7522",
+    "functional_distances.csv": "cf4b4c6536f9295d2bf5ad09f33316c8dc9cd460e5cc15a78aa105e78f2e5c80",
+    "paired_contrasts.json": "05b0e8e031288a1aab0bb668062747615b5571881bf26f2e1b00b85f255488fb"
+  },
+  "raw_archives": 233,
+  "failed_synthetic_runs": {
+    "T_CONST": 29,
+    "T_VAR": 29
+  },
+  "complete_marker": true,
+  "repeat_rebuild_bit_identical": true,
+  "lock_exclusion": true,
+  "independent_post_completion_audit": "verified"
+}

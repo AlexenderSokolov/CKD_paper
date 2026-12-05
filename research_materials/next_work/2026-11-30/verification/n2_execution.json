@@ -1,0 +1,23 @@
+{
+  "task_id": "N2",
+  "started_utc": "2026-11-30T10:27:26.171746+00:00",
+  "run_hash": "6ffa7eb5527f0c27858632bc78a928a04d6b433e4695d497e8a1a1bfba5e4978",
+  "mode": "primary",
+  "device": "cpu",
+  "planned": 101,
+  "completed": 101,
+  "failed": 0,
+  "not_run": 0,
+  "reason": "cuda_scalar hardware_pending: no CUDA",
+  "artifacts": [
+    "tables/n2_layer_peaks.csv",
+    "tables/n2_layers.csv",
+    "tables/n2_periodic.csv",
+    "tables/n2_small_intervals.csv",
+    "tables/n2_tied_heads.csv",
+    "verification/n2_certificates.json"
+  ],
+  "status": "completed",
+  "finished_utc": "2026-11-30T10:27:39.336727+00:00",
+  "command": "python experiments/ckd_next_work_20261130/run.py --task N2 --mode primary --device cpu --input-root <package>/materials --output-root research_materials/next_work/2026-11-30"
+}

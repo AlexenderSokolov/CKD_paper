@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "manifest_files_checked": 142,
+  "weight_configurations": 70,
+  "weight_bytes": 23805625,
+  "errors": [],
+  "scope": "file identities and archive integrity; model forward is N0"
+}

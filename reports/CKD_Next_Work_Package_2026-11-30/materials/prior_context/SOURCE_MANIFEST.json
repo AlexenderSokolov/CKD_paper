@@ -1,0 +1,198 @@
+{
+  "date": "2026-11-30",
+  "experimental_commit": "68dfcbe609d47c9437132970b9fb252772a807f4",
+  "sources": [
+    {
+      "source_id": "S00",
+      "title": "研究总纲",
+      "source_relative_path": "research_notes/notion_restructure_2026_11_30/final/main.md",
+      "source_url": "https://app.notion.com/p/425b41f6f15281afa383d702658bc28f",
+      "source_sha256": "4347670096149094d3c4bd69f513635fb8534303fe2998971736bfd1790f0805",
+      "source_bytes": 10078
+    },
+    {
+      "source_id": "S01",
+      "title": "01｜问题设定与 CKD 方法",
+      "source_relative_path": "research_notes/notion_restructure_2026_11_30/final/01.md",
+      "source_url": "https://app.notion.com/p/425b41f6f152819b959dd8b3402691b3",
+      "source_sha256": "b31f16232aa0070ec89546b7efde8c804aaf909fd1765f9b54f88cdad3795ff4",
+      "source_bytes": 25444
+    },
+    {
+      "source_id": "S02",
+      "title": "02｜固定点的目标机制",
+      "source_relative_path": "research_notes/notion_restructure_2026_11_30/final/02.md",
+      "source_url": "https://app.notion.com/p/425b41f6f15281c28dd2fc56ee49fa05",
+      "source_sha256": "78023c5c4657693a43f6a6154d33e7ec6d70c09377b7a43b84022989b77075cd",
+      "source_bytes": 20488
+    },
+    {
+      "source_id": "S03",
+      "title": "03｜预测预算与一致性",
+      "source_relative_path": "research_notes/notion_restructure_2026_11_30/final/03.md",
+      "source_url": "https://app.notion.com/p/425b41f6f15281578d76ca3bdcd6669d",
+      "source_sha256": "43128dc70ea7cb1a2a46ead19f748a1f4d6c1ee11c8f5c068cb6eea83e5ac5f5",
+      "source_bytes": 16932
+    },
+    {
+      "source_id": "S04",
+      "title": "04｜二阶共享几何与统一预算",
+      "source_relative_path": "research_notes/notion_restructure_2026_11_30/final/04.md",
+      "source_url": "https://app.notion.com/p/425b41f6f1528128b881f7c985a04b43",
+      "source_sha256": "76e6f7f4371ce539d4560a72137b9ed457f2fd060727596229536ba11418f7c2",
+      "source_bytes": 25435
+    },
+    {
+      "source_id": "S05",
+      "title": "05｜Attention 实现、深度与整体保证",
+      "source_relative_path": "research_notes/notion_restructure_2026_11_30/final/05.md",
+      "source_url": "https://app.notion.com/p/425b41f6f152814aa376da208d0317b6",
+      "source_sha256": "9ec0d7ed55903c35aafe9ff277d09f953356dc7e4a2e69b2177ef63f976c13b9",
+      "source_bytes": 32067
+    },
+    {
+      "source_id": "S06",
+      "title": "06｜预测与算子恢复",
+      "source_relative_path": "research_notes/notion_restructure_2026_11_30/final/06.md",
+      "source_url": "https://app.notion.com/p/425b41f6f152817880d4dd42c0be65dd",
+      "source_sha256": "c7559d857b00ff7e7508b258173285f86dcffc39f0ae8f176b43638e0016ca7b",
+      "source_bytes": 46281
+    },
+    {
+      "source_id": "S07",
+      "title": "07｜实验结果与证据",
+      "source_relative_path": "research_notes/notion_restructure_2026_11_30/final/07.md",
+      "source_url": "https://app.notion.com/p/425b41f6f15281639809e00c4b25268a",
+      "source_sha256": "ee392d344a8534f5fbf5f4c5eac8d5af0fc6ce20352afbbd4c266a8d656b4dc5",
+      "source_bytes": 21089
+    },
+    {
+      "source_id": "S08",
+      "title": "专题 A｜周期相容性与稳态残差",
+      "source_relative_path": "research_notes/notion_restructure_2026_11_30/final/08.md",
+      "source_url": "https://app.notion.com/p/425b41f6f15281578557dfebb5cbe8f2",
+      "source_sha256": "b92c7844e587964b3416f20305bb758d28d9559a13623827e19651c04ac120f6",
+      "source_bytes": 29079
+    },
+    {
+      "source_id": "S09",
+      "title": "专题 B｜实例与反例详算",
+      "source_relative_path": "research_notes/notion_restructure_2026_11_30/final/09.md",
+      "source_url": "https://app.notion.com/p/425b41f6f1528190b5a1e97c3db0f567",
+      "source_sha256": "ae9612be7fab21348d2757d87910d163f7106ecb3d13a4356deedad4900b3d5d",
+      "source_bytes": 44254
+    },
+    {
+      "source_id": "S10",
+      "title": "论文成果与论证关系",
+      "source_relative_path": "research_notes/notion_restructure_2026_11_30/final/10.md",
+      "source_url": "https://app.notion.com/p/425b41f6f15281fea01ee2fa6c61c0cb",
+      "source_sha256": "92700725e97700c0f9866e25b54c493d87602c30a9d35bcd506bbae73ab9b967",
+      "source_bytes": 7338
+    },
+    {
+      "source_id": "S11",
+      "title": "结论与证明索引",
+      "source_relative_path": "research_notes/notion_restructure_2026_11_30/final/11.md",
+      "source_url": "https://app.notion.com/p/425b41f6f15281148d0fdb12ddcad5fa",
+      "source_sha256": "8c69b73533f3ca39149c01ba2688b43ede19669388c33b7ea72109a6f7018eb8",
+      "source_bytes": 7705
+    },
+    {
+      "source_id": "S12",
+      "title": "参考资料与原始材料",
+      "source_relative_path": "research_notes/notion_restructure_2026_11_30/final/12.md",
+      "source_url": "https://app.notion.com/p/425b41f6f152814694ecf89e812658e7",
+      "source_sha256": "94e9e62201ef1de70d3d4c04f5ae6c6600299843e1e3299ce7ebc9d69e5ed394",
+      "source_bytes": 7694
+    },
+    {
+      "source_id": "S13",
+      "title": "08｜研究问题与计划（上轮讨论稿）",
+      "source_relative_path": "research_notes/notion_restructure_2026_11_30/final/14.md",
+      "source_url": "https://app.notion.com/p/426b41f6f15281e68403f10131caccf0",
+      "source_sha256": "c1efa8237d668518cf246a76889cb7b0bdefb1deded32b1928be6d72ae6b0b08",
+      "source_bytes": 16166
+    },
+    {
+      "source_id": "R00",
+      "title": "两轮外部建议的综合审查",
+      "source_relative_path": "research_notes/gemini_two_rounds_2026_11_30/main_review.md",
+      "source_url": "",
+      "source_sha256": "eceae3164915989a5caf5551593b039cec0c5e787f229b737011f77df68edaf8",
+      "source_bytes": 39252
+    },
+    {
+      "source_id": "R01",
+      "title": "恢复与几何审计：候选推导与逐项评价",
+      "source_relative_path": "research_notes/gemini_two_rounds_2026_11_30/recovery_geometry_audit.md",
+      "source_url": "",
+      "source_sha256": "5855a22d83327b7a3750fdf34e52bf91f72ce4a4177a9355e8815a104a5e2069",
+      "source_bytes": 20817
+    },
+    {
+      "source_id": "R02",
+      "title": "数值与长度审计：候选推导与逐项评价",
+      "source_relative_path": "research_notes/gemini_two_rounds_2026_11_30/numerics_length_audit.md",
+      "source_url": "",
+      "source_sha256": "94c04477af82e015aa80721925f700cb474b5a91ac2d438256f4d7f473aeefe1",
+      "source_bytes": 35102
+    },
+    {
+      "source_id": "R03",
+      "title": "噪声审计：候选推导与逐项评价",
+      "source_relative_path": "research_notes/gemini_two_rounds_2026_11_30/noise_audit.md",
+      "source_url": "",
+      "source_sha256": "6d187589e8e8f2514c2e5db46237915c7256f0b7ac5f22fe3318c3fa73d39d2d",
+      "source_bytes": 16401
+    },
+    {
+      "source_id": "R04",
+      "title": "第一轮数值审计：交替轨迹的候选推导",
+      "source_relative_path": "research_notes/gemini_review_2026_11_29/numerics_audit.md",
+      "source_url": "",
+      "source_sha256": "c1c585a3f551fd6ccc47a4253af3433851865fa0d396c62afe378f6bcd3804c6",
+      "source_bytes": 14539
+    },
+    {
+      "source_id": "F00",
+      "title": "T1 与 T3 的定向起点、索引和符号映射",
+      "source_relative_path": "research_notes/theory_handoff_2026_11_30/theory_entry_examples.md",
+      "source_url": "",
+      "source_sha256": "639e1e3259ec0014d5eb5eaea04c22934aa97d39a279019d694928d5e5f377eb",
+      "source_bytes": 4512
+    },
+    {
+      "source_id": "E00",
+      "title": "冻结实验总览",
+      "source_relative_path": "research_notes/gemini_item_audit_2026_11_29/current_experiments.md",
+      "source_url": "https://github.com/AlexenderSokolov/CKD_paper/blob/68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/README.md",
+      "source_sha256": "e22ffc75cdce994910e512f3dffec315a7d592f7f80a80e974fbbb467e916bb2",
+      "source_bytes": 15794
+    },
+    {
+      "source_id": "E01",
+      "title": "冻结正式训练评测摘要",
+      "source_relative_path": "research_notes/gemini_item_audit_2026_11_29/current_train_summary.md",
+      "source_url": "https://github.com/AlexenderSokolov/CKD_paper/blob/68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/results/summary.md",
+      "source_sha256": "3be0a1fc66ba0cc3ebefe27e88958581bd737f7574e39794edc985cbd5c7fa21",
+      "source_bytes": 6912
+    },
+    {
+      "source_id": "E02",
+      "title": "M1 原始周期生成器（冻结代码）",
+      "source_relative_path": "research_notes/theory_handoff_2026_11_30/periodic.py",
+      "source_url": "https://github.com/AlexenderSokolov/CKD_paper/blob/68dfcbe609d47c9437132970b9fb252772a807f4/experiments/route_a_local/periodic.py",
+      "source_sha256": "76ade65f9b399b8c9cdd4f7e271b4089947db1c01e0c321df8ab313210ec115b",
+      "source_bytes": 5484
+    },
+    {
+      "source_id": "E03",
+      "title": "M1 定向六周期原表（冻结 CSV）",
+      "source_relative_path": "research_notes/theory_handoff_2026_11_30/m1_directed_six.csv",
+      "source_url": "https://github.com/AlexenderSokolov/CKD_paper/blob/68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/m1r1_full/tables/m1_directed_six.csv",
+      "source_sha256": "11e6eed452a5d6dee0f3169ab6c9bdb847c4b47b4663957677d64070e11dd2a1",
+      "source_bytes": 1406
+    }
+  ]
+}

@@ -1,0 +1,1435 @@
+{
+  "training_lock": {
+    "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\prereg\\locked_spec.json",
+    "sha256": "4971187cd4726797878b2ffa007b177c78e9ac654cdb2ef262cad5b91e9b18f3"
+  },
+  "refs_lock": {
+    "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\train_refs_002\\lock.json",
+    "sha256": "53244ad811bc55967a0ccf858691d861bcf62af8c83d07cdce4d6bec40f420db"
+  },
+  "sealed_hashes": {
+    "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\train_eval\\sealed_hashes.json",
+    "sha256": "4140e71fea4af80f664501db2bea916b4d0f4c4cacd5720063a3c4abb567aae8"
+  },
+  "arms": {
+    "T_CONST": {
+      "train_Q": 256,
+      "train_clean_rms": 0.3856624838392768,
+      "include_small": true,
+      "runs": [
+        {
+          "arm": "T_CONST",
+          "method": "tied_exact",
+          "stage": "formal",
+          "seed": 2001,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 12800,
+          "tokens": 30585552,
+          "best_epoch": 60,
+          "best_val": 0.11485630620054907,
+          "final_val": 0.11505481560717874,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_CONST\\tied_exact\\formal\\2001_lr0.001\\best.pt",
+            "sha256": "f9921f912fa769ae146294dc4a821c60fb9ddc5587e1cdd38f3b233c009a545c"
+          },
+          "epoch0_parameter_norm": 5.916079998016357,
+          "elapsed_seconds": 71.96899999999732,
+          "config_sha256": "8dbfb5d92345d519171a5f823ae0f03eb4ad53b506a01efd38116903f1dfc646"
+        },
+        {
+          "arm": "T_CONST",
+          "method": "tied_exact",
+          "stage": "formal",
+          "seed": 2002,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 12800,
+          "tokens": 30577328,
+          "best_epoch": 44,
+          "best_val": 0.11480346888655321,
+          "final_val": 0.11510990861961198,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_CONST\\tied_exact\\formal\\2002_lr0.001\\best.pt",
+            "sha256": "fe7194c670c90bb3c0c2f8b452e7240ae84f906949daf499919a7437a953f6b0"
+          },
+          "epoch0_parameter_norm": 5.916079998016357,
+          "elapsed_seconds": 76.67199999999866,
+          "config_sha256": "21e248bb0344a0f31e4247768d5e719991291c1b86028fca34d2b35b5211ad74"
+        },
+        {
+          "arm": "T_CONST",
+          "method": "tied_exact",
+          "stage": "formal",
+          "seed": 2003,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 12800,
+          "tokens": 30575040,
+          "best_epoch": 76,
+          "best_val": 0.1149507676723357,
+          "final_val": 0.11506335946136201,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_CONST\\tied_exact\\formal\\2003_lr0.001\\best.pt",
+            "sha256": "cac4acd58bbd6e85f186b8bca89e4e524968d0ba82912022a93f309c246a5a07"
+          },
+          "epoch0_parameter_norm": 5.916079998016357,
+          "elapsed_seconds": 77.28099999999904,
+          "config_sha256": "bb4ecae6e0959303e6408a60e98e41b849bd2876ca20138b537f896dabc8d4c1"
+        },
+        {
+          "arm": "T_CONST",
+          "method": "tied_exact",
+          "stage": "formal",
+          "seed": 2004,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 12800,
+          "tokens": 30577984,
+          "best_epoch": 52,
+          "best_val": 0.11484933924901944,
+          "final_val": 0.11510364065210169,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_CONST\\tied_exact\\formal\\2004_lr0.001\\best.pt",
+            "sha256": "c8833c7eb3151694fd5333e1705586cf752446b91d997a70bdbec32566adae10"
+          },
+          "epoch0_parameter_norm": 5.916079998016357,
+          "elapsed_seconds": 79.07800000000134,
+          "config_sha256": "b6f81ad516da8a308c6e19419977b1c95c43bd0b710ea9682c559d1ebd661263"
+        },
+        {
+          "arm": "T_CONST",
+          "method": "tied_exact",
+          "stage": "formal",
+          "seed": 2005,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 12800,
+          "tokens": 30601600,
+          "best_epoch": 81,
+          "best_val": 0.11488169391813191,
+          "final_val": 0.11513318746747511,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_CONST\\tied_exact\\formal\\2005_lr0.001\\best.pt",
+            "sha256": "a32d3d97102bb923e063d03e98e3a879ec40c0bb2dc3c38804a1db73b0b5a383"
+          },
+          "epoch0_parameter_norm": 5.916079998016357,
+          "elapsed_seconds": 79.51599999999962,
+          "config_sha256": "58ca67b9685860cfb127e749d0e8ee5f89d062d529cd9782489c565a30f9b1f6"
+        },
+        {
+          "arm": "T_CONST",
+          "method": "tied_perturbed",
+          "stage": "formal",
+          "seed": 2001,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 12800,
+          "tokens": 30585552,
+          "best_epoch": 60,
+          "best_val": 0.11485063005120036,
+          "final_val": 0.11505662885693822,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_CONST\\tied_perturbed\\formal\\2001_lr0.001\\best.pt",
+            "sha256": "6adff9ac42fbbcfac52002c6a27bd6ef2556a2663dfab1448d8bf884e815d040"
+          },
+          "epoch0_parameter_norm": 5.897836208343506,
+          "elapsed_seconds": 78.43799999999828,
+          "config_sha256": "19d28fd67c16b854b31823aaf6681ace13835d64829833fced94bf2f9fe220a5"
+        },
+        {
+          "arm": "T_CONST",
+          "method": "tied_perturbed",
+          "stage": "formal",
+          "seed": 2002,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 12800,
+          "tokens": 30577328,
+          "best_epoch": 44,
+          "best_val": 0.11482896904639268,
+          "final_val": 0.11510646818907444,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_CONST\\tied_perturbed\\formal\\2002_lr0.001\\best.pt",
+            "sha256": "a22dff110de0b99fcf729e107fa5e89fbf11053d00656e0c84e990f6421e7e88"
+          },
+          "epoch0_parameter_norm": 5.915349006652832,
+          "elapsed_seconds": 73.2029999999977,
+          "config_sha256": "182f7bbed9c9fc1b30ce28431a1559e74623a45e879e280be0b1d871e6eec71a"
+        },
+        {
+          "arm": "T_CONST",
+          "method": "tied_perturbed",
+          "stage": "formal",
+          "seed": 2003,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 12800,
+          "tokens": 30575040,
+          "best_epoch": 76,
+          "best_val": 0.11495279531748867,
+          "final_val": 0.11506434821347473,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_CONST\\tied_perturbed\\formal\\2003_lr0.001\\best.pt",
+            "sha256": "04e33eaf9f1b98df4a077ed3d3f72712bee6835a5be1ae44b93a50f104a05e35"
+          },
+          "epoch0_parameter_norm": 5.92448091506958,
+          "elapsed_seconds": 69.17199999999866,
+          "config_sha256": "aca0f58aa91f2a891566d0c905e046ac03ae30d8a37783bfad0b6a0e5931f166"
+        },
+        {
+          "arm": "T_CONST",
+          "method": "tied_perturbed",
+          "stage": "formal",
+          "seed": 2004,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 12800,
+          "tokens": 30577984,
+          "best_epoch": 52,
+          "best_val": 0.11483589334743803,
+          "final_val": 0.11510565680898818,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_CONST\\tied_perturbed\\formal\\2004_lr0.001\\best.pt",
+            "sha256": "cdfb9b34c7b212026687b98b770ec9a109a5dfd1ca8ba0dd550ebf8f28205817"
+          },
+          "epoch0_parameter_norm": 5.948940753936768,
+          "elapsed_seconds": 69.0,
+          "config_sha256": "796bdf495a167d978e59c3a157f567eb7ac4ec5e13a6d8f4c5d4b11c64fea1d8"
+        },
+        {
+          "arm": "T_CONST",
+          "method": "tied_perturbed",
+          "stage": "formal",
+          "seed": 2005,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 12800,
+          "tokens": 30601600,
+          "best_epoch": 81,
+          "best_val": 0.11488430119656665,
+          "final_val": 0.11513482025852903,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_CONST\\tied_perturbed\\formal\\2005_lr0.001\\best.pt",
+            "sha256": "dd08fb2c0eed2057521e50e6b0a498aca3d10509445bb9a9c9a920459de3f58e"
+          },
+          "epoch0_parameter_norm": 5.942763805389404,
+          "elapsed_seconds": 69.10900000000038,
+          "config_sha256": "d0555c14fc06b982f5fba3b865355e60541dc711526c5830ddd17fbf33b24045"
+        },
+        {
+          "arm": "T_CONST",
+          "method": "tied_xavier",
+          "stage": "formal",
+          "seed": 2001,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 12800,
+          "tokens": 30585552,
+          "best_epoch": 100,
+          "best_val": 0.18562846255466758,
+          "final_val": 0.18562846255466758,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_CONST\\tied_xavier\\formal\\2001_lr0.001\\best.pt",
+            "sha256": "b80e0a32f7f26a6de7c96ef3df488d0b8250de0ac48a0d49faa9ce2a7b772711"
+          },
+          "epoch0_parameter_norm": 6.082980155944824,
+          "elapsed_seconds": 73.84400000000096,
+          "config_sha256": "eb5d9c171ba866de658118fdce2b8ccf0e4541ca7405194181b7fddfeacc0d5c"
+        },
+        {
+          "arm": "T_CONST",
+          "method": "tied_xavier",
+          "stage": "formal",
+          "seed": 2002,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 12800,
+          "tokens": 30577328,
+          "best_epoch": 100,
+          "best_val": 0.13443568952586604,
+          "final_val": 0.13443568952586604,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_CONST\\tied_xavier\\formal\\2002_lr0.001\\best.pt",
+            "sha256": "a6c6e9865a9e50624eaf3b4fffe45d0cfdc05ef80ce1cac6bf462fdaa6c2d366"
+          },
+          "epoch0_parameter_norm": 5.887712001800537,
+          "elapsed_seconds": 65.76600000000326,
+          "config_sha256": "c4bb3a3c02a382f55ace7b1ec72a1f9cf0faf1ffd36c26495c9bcc3cc10fdab2"
+        },
+        {
+          "arm": "T_CONST",
+          "method": "tied_xavier",
+          "stage": "formal",
+          "seed": 2003,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 12800,
+          "tokens": 30575040,
+          "best_epoch": 100,
+          "best_val": 0.2574127354174692,
+          "final_val": 0.2574127354174692,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_CONST\\tied_xavier\\formal\\2003_lr0.001\\best.pt",
+            "sha256": "3505e205ce8f1a76127a29a9b142b50cb2091ae75c2fde5966fe594dc41ac672"
+          },
+          "epoch0_parameter_norm": 6.0995306968688965,
+          "elapsed_seconds": 64.82800000000134,
+          "config_sha256": "d01a2adfa9f147abbe22b6231d09028b6e9196504210810a44f9a904ee8ee90b"
+        },
+        {
+          "arm": "T_CONST",
+          "method": "tied_xavier",
+          "stage": "formal",
+          "seed": 2004,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 12800,
+          "tokens": 30577984,
+          "best_epoch": 100,
+          "best_val": 0.13146817196548977,
+          "final_val": 0.13146817196548977,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_CONST\\tied_xavier\\formal\\2004_lr0.001\\best.pt",
+            "sha256": "43025ca76f7e1ee9cead52b7a0a22be21b59a59210416cc745578aae1fc64f1a"
+          },
+          "epoch0_parameter_norm": 5.856994152069092,
+          "elapsed_seconds": 65.92099999999846,
+          "config_sha256": "812ec3b9c3eec9dc8bc3fa86e19f2fddf1ddc10e546fbe0f00f72386ac2af995"
+        },
+        {
+          "arm": "T_CONST",
+          "method": "tied_xavier",
+          "stage": "formal",
+          "seed": 2005,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 12800,
+          "tokens": 30601600,
+          "best_epoch": 100,
+          "best_val": 0.26522311772338636,
+          "final_val": 0.26522311772338636,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_CONST\\tied_xavier\\formal\\2005_lr0.001\\best.pt",
+            "sha256": "81fb9cb02b1f476c823bf891266f47a083bab0aff234bdfb7a9b95fc63d5db17"
+          },
+          "epoch0_parameter_norm": 5.955958366394043,
+          "elapsed_seconds": 61.59400000000096,
+          "config_sha256": "d40195ae994f0563f086f078cb8db906bad248da89f64be213c8506114f42679"
+        },
+        {
+          "arm": "T_CONST",
+          "method": "transformer_raw",
+          "stage": "formal",
+          "seed": 2001,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 12800,
+          "tokens": 30585552,
+          "best_epoch": 96,
+          "best_val": 0.0060071017654382405,
+          "final_val": 0.0061915095408084445,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_CONST\\transformer_raw\\formal\\2001_lr0.001\\best.pt",
+            "sha256": "4c1a38210741de1e9fabd51ca86e74b0e721f408c3970776413ef757483c60b1"
+          },
+          "epoch0_parameter_norm": 45.29367446899414,
+          "elapsed_seconds": 165.10900000000038,
+          "config_sha256": "08f8b6845ea0dc7ad8c310d093ed97748babdc3cf4ebe12b8ccbfb8dc3268441"
+        },
+        {
+          "arm": "T_CONST",
+          "method": "transformer_raw",
+          "stage": "formal",
+          "seed": 2002,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 12800,
+          "tokens": 30577328,
+          "best_epoch": 98,
+          "best_val": 0.0070192371003937725,
+          "final_val": 0.007375271292098974,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_CONST\\transformer_raw\\formal\\2002_lr0.001\\best.pt",
+            "sha256": "adc0f138c231a4ef6cbacd09b1784062256f2c666ad861130d1d0631685a05cc"
+          },
+          "epoch0_parameter_norm": 45.2843132019043,
+          "elapsed_seconds": 192.38999999999942,
+          "config_sha256": "8bb8c03d2e3490c9621527a90fdca98a2ece440606ab2c1592b392ea065fe415"
+        },
+        {
+          "arm": "T_CONST",
+          "method": "transformer_raw",
+          "stage": "formal",
+          "seed": 2003,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 12800,
+          "tokens": 30575040,
+          "best_epoch": 100,
+          "best_val": 0.0051366849476868195,
+          "final_val": 0.0051366849476868195,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_CONST\\transformer_raw\\formal\\2003_lr0.001\\best.pt",
+            "sha256": "264675bb11a12bc02f38d3d58ac82742d130e7f8831a837bfa325e3154321af6"
+          },
+          "epoch0_parameter_norm": 45.32919692993164,
+          "elapsed_seconds": 220.31199999999808,
+          "config_sha256": "c12aa776443f7fed98108dcf477b2c4c56196d300e5267826f9c81662d5db140"
+        },
+        {
+          "arm": "T_CONST",
+          "method": "transformer_raw",
+          "stage": "formal",
+          "seed": 2004,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 12800,
+          "tokens": 30577984,
+          "best_epoch": 98,
+          "best_val": 0.00700561183613332,
+          "final_val": 0.007090980000799911,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_CONST\\transformer_raw\\formal\\2004_lr0.001\\best.pt",
+            "sha256": "5565e5ef8103dd9ced3d5727295f257e2ec896d971eb6deaf4c58b533d646794"
+          },
+          "epoch0_parameter_norm": 45.28108215332031,
+          "elapsed_seconds": 223.23399999999674,
+          "config_sha256": "838909b6529584d32be968ce6a63750b0a45611a183b19e12dc34dc5976121c5"
+        },
+        {
+          "arm": "T_CONST",
+          "method": "transformer_raw",
+          "stage": "formal",
+          "seed": 2005,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 12800,
+          "tokens": 30601600,
+          "best_epoch": 96,
+          "best_val": 0.004048877670192085,
+          "final_val": 0.004384894460756165,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_CONST\\transformer_raw\\formal\\2005_lr0.001\\best.pt",
+            "sha256": "8a00ca279521299fd016f484f9f09ce51f277ce3e4ece3a6d878b3e44778f20d"
+          },
+          "epoch0_parameter_norm": 45.28646469116211,
+          "elapsed_seconds": 203.67200000000594,
+          "config_sha256": "c1479aec36f2620ca103018c1a8fc762258e22a7720295229927f4af08a7b976"
+        },
+        {
+          "arm": "T_CONST",
+          "method": "transformer_pair",
+          "stage": "formal",
+          "seed": 2001,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 12800,
+          "tokens": 30585552,
+          "best_epoch": 100,
+          "best_val": 0.006662228101346311,
+          "final_val": 0.006662228101346311,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_CONST\\transformer_pair\\formal\\2001_lr0.001\\best.pt",
+            "sha256": "8864cbdf527c757275fae42d0272d7d242a64e489a66d10f5dbf691fca237fc9"
+          },
+          "epoch0_parameter_norm": 45.37693786621094,
+          "elapsed_seconds": 249.625,
+          "config_sha256": "707ea441ab67a019f2580d9fddd8a4eafa1a821d19eb95c455ca7501e362b85a"
+        },
+        {
+          "arm": "T_CONST",
+          "method": "transformer_pair",
+          "stage": "formal",
+          "seed": 2002,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 12800,
+          "tokens": 30577328,
+          "best_epoch": 98,
+          "best_val": 0.006457995296410417,
+          "final_val": 0.006641624071437219,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_CONST\\transformer_pair\\formal\\2002_lr0.001\\best.pt",
+            "sha256": "9bf162d9fb8874a0fe4a85d8712648b5b0204bae051bf71eb2729d859dd6b9ab"
+          },
+          "epoch0_parameter_norm": 45.34104537963867,
+          "elapsed_seconds": 289.31200000000536,
+          "config_sha256": "82aa4b1cf91521a05229261a774b49886f31ecb6abae8d329e69c54dec7cba5d"
+        },
+        {
+          "arm": "T_CONST",
+          "method": "transformer_pair",
+          "stage": "formal",
+          "seed": 2003,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 12800,
+          "tokens": 30575040,
+          "best_epoch": 100,
+          "best_val": 0.0063558978729595745,
+          "final_val": 0.0063558978729595745,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_CONST\\transformer_pair\\formal\\2003_lr0.001\\best.pt",
+            "sha256": "1080b2bf95018e77d552b4e4e7410493028d1cf3b3448ad5e7bccd7de53e8bd4"
+          },
+          "epoch0_parameter_norm": 45.38772201538086,
+          "elapsed_seconds": 190.48500000000786,
+          "config_sha256": "e33ec9f8d4eaf2284a1e959d90e7d8b6823457055b49cf351f334f8bf1976dbd"
+        },
+        {
+          "arm": "T_CONST",
+          "method": "transformer_pair",
+          "stage": "formal",
+          "seed": 2004,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 12800,
+          "tokens": 30577984,
+          "best_epoch": 100,
+          "best_val": 0.006653575188636565,
+          "final_val": 0.006653575188636565,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_CONST\\transformer_pair\\formal\\2004_lr0.001\\best.pt",
+            "sha256": "4df8a2127f05bf1df66bd227e7949b0939800d457c70061a76181ad2a9da7905"
+          },
+          "epoch0_parameter_norm": 45.3508186340332,
+          "elapsed_seconds": 176.625,
+          "config_sha256": "9fd181c310881ef52ee8ea4982d82398bf782bbc69a8a410418db42c5c917682"
+        },
+        {
+          "arm": "T_CONST",
+          "method": "transformer_pair",
+          "stage": "formal",
+          "seed": 2005,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 12800,
+          "tokens": 30601600,
+          "best_epoch": 96,
+          "best_val": 0.006768582346606163,
+          "final_val": 0.007102556926832637,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_CONST\\transformer_pair\\formal\\2005_lr0.001\\best.pt",
+            "sha256": "4eb5c976de821c3d03a8f0a97ce2ea95e98175da92b289be36d1208c384df6bc"
+          },
+          "epoch0_parameter_norm": 45.36463165283203,
+          "elapsed_seconds": 164.53100000000268,
+          "config_sha256": "715d93993a4031a9d7fa9ddfcd7103b5c70491f3c1da340502b7f4901c04a0e4"
+        },
+        {
+          "arm": "T_CONST",
+          "method": "transformer_prepared",
+          "stage": "formal",
+          "seed": 2001,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 12800,
+          "tokens": 30585552,
+          "best_epoch": 100,
+          "best_val": 0.006378180203509241,
+          "final_val": 0.006378180203509241,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_CONST\\transformer_prepared\\formal\\2001_lr0.001\\best.pt",
+            "sha256": "e7967db0784266be8f8c923cf90c91650446de3ec69c3aab1a78df5d46174e5a"
+          },
+          "epoch0_parameter_norm": 45.605255126953125,
+          "elapsed_seconds": 171.84300000000076,
+          "config_sha256": "e19692095d5f3299464f107e80a9346ba842f16e69041645a2d21ab48118e338"
+        },
+        {
+          "arm": "T_CONST",
+          "method": "transformer_prepared",
+          "stage": "formal",
+          "seed": 2002,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 12800,
+          "tokens": 30577328,
+          "best_epoch": 97,
+          "best_val": 0.006240815268290551,
+          "final_val": 0.006378474348026016,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_CONST\\transformer_prepared\\formal\\2002_lr0.001\\best.pt",
+            "sha256": "b00d0bfda1ff0fe354fe6886f6f157a4a332ba4bc7920e1567b8e935334d6e46"
+          },
+          "epoch0_parameter_norm": 45.55022048950195,
+          "elapsed_seconds": 169.95300000000134,
+          "config_sha256": "56bd345d0e22df9672a16f78dbfde4257f4596ded263085d66fdde59d7155989"
+        },
+        {
+          "arm": "T_CONST",
+          "method": "transformer_prepared",
+          "stage": "formal",
+          "seed": 2003,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 12800,
+          "tokens": 30575040,
+          "best_epoch": 100,
+          "best_val": 0.00692837059305219,
+          "final_val": 0.00692837059305219,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_CONST\\transformer_prepared\\formal\\2003_lr0.001\\best.pt",
+            "sha256": "38d2a1151b4cb5115f92611999da2660f4e8154730925b7bbe8cc5a1aacab4b9"
+          },
+          "epoch0_parameter_norm": 45.5986442565918,
+          "elapsed_seconds": 181.96899999999732,
+          "config_sha256": "f8d83ac5dea92bf651ff61d8edcac00ea67bb3d245bf9f6b57de642c27da4f3c"
+        },
+        {
+          "arm": "T_CONST",
+          "method": "transformer_prepared",
+          "stage": "formal",
+          "seed": 2004,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 12800,
+          "tokens": 30577984,
+          "best_epoch": 100,
+          "best_val": 0.004076186623786549,
+          "final_val": 0.004076186623786549,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_CONST\\transformer_prepared\\formal\\2004_lr0.001\\best.pt",
+            "sha256": "9748e422c400ac6a6de7d3f9ecf59dab3807515a30c4748ea46e8ca4c3304680"
+          },
+          "epoch0_parameter_norm": 45.55707550048828,
+          "elapsed_seconds": 167.81199999999808,
+          "config_sha256": "0b51b59328afb0427772fc43d03833655f864ec2a7b408dba6efa24be7d87a5a"
+        },
+        {
+          "arm": "T_CONST",
+          "method": "transformer_prepared",
+          "stage": "formal",
+          "seed": 2005,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 12800,
+          "tokens": 30601600,
+          "best_epoch": 97,
+          "best_val": 0.00628587826722447,
+          "final_val": 0.006524133863797568,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_CONST\\transformer_prepared\\formal\\2005_lr0.001\\best.pt",
+            "sha256": "aaf85cb8600397da16fda6091d96fdfa60ce469391e4d3f75a5c43f6de3f0b27"
+          },
+          "epoch0_parameter_norm": 45.60781478881836,
+          "elapsed_seconds": 169.125,
+          "config_sha256": "52099e4e77500e08434b7aabfbccbff22b04b2cebf827497af2db7072e793f2b"
+        },
+        {
+          "arm": "T_CONST",
+          "method": "transformer_prepared_small",
+          "stage": "formal",
+          "seed": 2001,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 12800,
+          "tokens": 30585552,
+          "best_epoch": 100,
+          "best_val": 0.5856545870893681,
+          "final_val": 0.5856545870893681,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_CONST\\transformer_prepared_small\\formal\\2001_lr0.001\\best.pt",
+            "sha256": "f95a1b17bfb55110cd3de3d4f733849075fa1ab67995dc255fa9ae7acbe98229"
+          },
+          "epoch0_parameter_norm": 9.286352157592773,
+          "elapsed_seconds": 74.46899999999732,
+          "config_sha256": "b5f4f69fadd6e86f3c0f22a0d1d666c87e52affdf7ce8ad38e6ac2c766a0cd85"
+        },
+        {
+          "arm": "T_CONST",
+          "method": "transformer_prepared_small",
+          "stage": "formal",
+          "seed": 2002,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 12800,
+          "tokens": 30577328,
+          "best_epoch": 100,
+          "best_val": 0.5145054745317855,
+          "final_val": 0.5145054745317855,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_CONST\\transformer_prepared_small\\formal\\2002_lr0.001\\best.pt",
+            "sha256": "7d7c6216911b19f076d43a467890e91effeca4d628e5deb052ccf88c27667f36"
+          },
+          "epoch0_parameter_norm": 9.483389854431152,
+          "elapsed_seconds": 76.34399999999732,
+          "config_sha256": "5a80e46d023d5494ed5e207d155bd7822bf0d109ad96b12abf2ebb32e6e4a0e5"
+        },
+        {
+          "arm": "T_CONST",
+          "method": "transformer_prepared_small",
+          "stage": "formal",
+          "seed": 2003,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 12800,
+          "tokens": 30575040,
+          "best_epoch": 99,
+          "best_val": 0.5663466141276672,
+          "final_val": 0.5668052626344169,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_CONST\\transformer_prepared_small\\formal\\2003_lr0.001\\best.pt",
+            "sha256": "8de2275ee5f07157c045075f4fbbdeaf30debab79c818df611ce6251327e100c"
+          },
+          "epoch0_parameter_norm": 9.369325637817383,
+          "elapsed_seconds": 76.5789999999979,
+          "config_sha256": "54d3fba168340625cefd1bc917747cdd008631771ab854d35c9e8436a511d215"
+        },
+        {
+          "arm": "T_CONST",
+          "method": "transformer_prepared_small",
+          "stage": "formal",
+          "seed": 2004,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 12800,
+          "tokens": 30577984,
+          "best_epoch": 100,
+          "best_val": 0.5956945373761462,
+          "final_val": 0.5956945373761462,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_CONST\\transformer_prepared_small\\formal\\2004_lr0.001\\best.pt",
+            "sha256": "ce9096045a87cf553f5827c460c91fa6af2cfd09d871e026171e7c63f4bd538c"
+          },
+          "epoch0_parameter_norm": 9.272218704223633,
+          "elapsed_seconds": 77.01499999999942,
+          "config_sha256": "30dabd8b488de77a6415b4885d5e9daf368e9537c8269a4227068868a9e65a15"
+        },
+        {
+          "arm": "T_CONST",
+          "method": "transformer_prepared_small",
+          "stage": "formal",
+          "seed": 2005,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 12800,
+          "tokens": 30601600,
+          "best_epoch": 100,
+          "best_val": 0.5730443256796569,
+          "final_val": 0.5730443256796569,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_CONST\\transformer_prepared_small\\formal\\2005_lr0.001\\best.pt",
+            "sha256": "c4a7ac1f544468135ec307609c7d74523f34fdbb6c670175172f63a6a6ec482d"
+          },
+          "epoch0_parameter_norm": 9.352130889892578,
+          "elapsed_seconds": 76.39099999999598,
+          "config_sha256": "fd838f6160ac7ed18f5adcd53640bac52bedbfd3220c08b1ac2eda6498a217fa"
+        }
+      ]
+    },
+    "T_VAR": {
+      "train_Q": 256,
+      "train_clean_rms": 0.3916345286889534,
+      "include_small": true,
+      "runs": [
+        {
+          "arm": "T_VAR",
+          "method": "tied_exact",
+          "stage": "formal",
+          "seed": 2001,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 14400,
+          "tokens": 34415024,
+          "best_epoch": 40,
+          "best_val": 0.2860155986722383,
+          "final_val": 0.28747624857879417,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_VAR\\tied_exact\\formal\\2001_lr0.001\\best.pt",
+            "sha256": "a299af6d26c896a9872deed141daac1404039f689b1fc7aabffe94a713272aff"
+          },
+          "epoch0_parameter_norm": 5.916079998016357,
+          "elapsed_seconds": 81.0789999999979,
+          "config_sha256": "2746765afca7fc3de98a9106e419bb1b0bae2689d38e29bccafc65abc3270004"
+        },
+        {
+          "arm": "T_VAR",
+          "method": "tied_exact",
+          "stage": "formal",
+          "seed": 2002,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 14400,
+          "tokens": 34402672,
+          "best_epoch": 40,
+          "best_val": 0.28548903770935685,
+          "final_val": 0.28747793363033414,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_VAR\\tied_exact\\formal\\2002_lr0.001\\best.pt",
+            "sha256": "28a5cdaca6ba7939796dc0e145323c3b6f034b9ec82667e0ac4fecd2fbf2fea5"
+          },
+          "epoch0_parameter_norm": 5.916079998016357,
+          "elapsed_seconds": 82.92199999999866,
+          "config_sha256": "ab134c90b0e17bb8993688835b8e5190a6402d4cbeabee36e09f4f30d2e1c793"
+        },
+        {
+          "arm": "T_VAR",
+          "method": "tied_exact",
+          "stage": "formal",
+          "seed": 2003,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 14400,
+          "tokens": 34386912,
+          "best_epoch": 37,
+          "best_val": 0.28564607868633923,
+          "final_val": 0.28728975478111884,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_VAR\\tied_exact\\formal\\2003_lr0.001\\best.pt",
+            "sha256": "6c34affd42cf74e6651a6d3ec1a581474e63f9c36e7300a0aa25b85f99498d8a"
+          },
+          "epoch0_parameter_norm": 5.916079998016357,
+          "elapsed_seconds": 86.79699999999866,
+          "config_sha256": "cb521542f8ed29ca6110fd011a0db7e09db04f8302cbe2017b80c58e09341ecd"
+        },
+        {
+          "arm": "T_VAR",
+          "method": "tied_exact",
+          "stage": "formal",
+          "seed": 2004,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 14400,
+          "tokens": 34393984,
+          "best_epoch": 39,
+          "best_val": 0.2852767652909805,
+          "final_val": 0.2872069414605588,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_VAR\\tied_exact\\formal\\2004_lr0.001\\best.pt",
+            "sha256": "b9ecaf82dcfb1ee92885f064ff8a3675746bdcccb51e9cfb21211e989f937647"
+          },
+          "epoch0_parameter_norm": 5.916079998016357,
+          "elapsed_seconds": 86.07800000000134,
+          "config_sha256": "ab693b28348f6ae1b86426ee626af17b6f455133284eb9c40e3b133d1290ee19"
+        },
+        {
+          "arm": "T_VAR",
+          "method": "tied_exact",
+          "stage": "formal",
+          "seed": 2005,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 14400,
+          "tokens": 34389312,
+          "best_epoch": 38,
+          "best_val": 0.28568746564703096,
+          "final_val": 0.28749678826564823,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_VAR\\tied_exact\\formal\\2005_lr0.001\\best.pt",
+            "sha256": "fc469cb2dc1ad4b2774f64e802892ca690c60aecf169561c1d78279a4eead041"
+          },
+          "epoch0_parameter_norm": 5.916079998016357,
+          "elapsed_seconds": 80.53100000000268,
+          "config_sha256": "d97da2bb4ae1afc05d95472898941672d1e710329771c0f87946164e800bf486"
+        },
+        {
+          "arm": "T_VAR",
+          "method": "tied_perturbed",
+          "stage": "formal",
+          "seed": 2001,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 14400,
+          "tokens": 34415024,
+          "best_epoch": 40,
+          "best_val": 0.2865856653505831,
+          "final_val": 0.28750283862890197,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_VAR\\tied_perturbed\\formal\\2001_lr0.001\\best.pt",
+            "sha256": "f6ce08364bf336af4c0f7f18449a14bbfe37ddc71f7f81f529968880210b586f"
+          },
+          "epoch0_parameter_norm": 5.897836208343506,
+          "elapsed_seconds": 84.45299999999406,
+          "config_sha256": "1cac248a7d55256a54cc2d351c51fd7fc1d0e46553e0a200c71d857290a5f139"
+        },
+        {
+          "arm": "T_VAR",
+          "method": "tied_perturbed",
+          "stage": "formal",
+          "seed": 2002,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 14400,
+          "tokens": 34402672,
+          "best_epoch": 54,
+          "best_val": 0.28616023972537413,
+          "final_val": 0.2875060909548657,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_VAR\\tied_perturbed\\formal\\2002_lr0.001\\best.pt",
+            "sha256": "66180ed669c8a8ff55b4e4cd4d661ccbd634e3519c2776fb2106be2d9367207d"
+          },
+          "epoch0_parameter_norm": 5.915349006652832,
+          "elapsed_seconds": 81.68799999999464,
+          "config_sha256": "53fd81bf04d9eff974ed1969f1f8593fc17a95e4af769cc0168477a056b20274"
+        },
+        {
+          "arm": "T_VAR",
+          "method": "tied_perturbed",
+          "stage": "formal",
+          "seed": 2003,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 14400,
+          "tokens": 34386912,
+          "best_epoch": 37,
+          "best_val": 0.2858395747307334,
+          "final_val": 0.2872919912840263,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_VAR\\tied_perturbed\\formal\\2003_lr0.001\\best.pt",
+            "sha256": "e352a9119aa244ca1ce21914bbdae3ba335231a1632d7810cf0b2b8762f45251"
+          },
+          "epoch0_parameter_norm": 5.92448091506958,
+          "elapsed_seconds": 82.1559999999954,
+          "config_sha256": "9f5614f30e078e01a2209dd55f89fe131db0fd373200b1cda23f27f5e535fde7"
+        },
+        {
+          "arm": "T_VAR",
+          "method": "tied_perturbed",
+          "stage": "formal",
+          "seed": 2004,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 14400,
+          "tokens": 34393984,
+          "best_epoch": 39,
+          "best_val": 0.2857258651542586,
+          "final_val": 0.28706929586948093,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_VAR\\tied_perturbed\\formal\\2004_lr0.001\\best.pt",
+            "sha256": "81df988844aa517b70bcfd6da1ae98c0365bdc1d1d44432799073f5cdcd84d66"
+          },
+          "epoch0_parameter_norm": 5.948940753936768,
+          "elapsed_seconds": 83.29699999999866,
+          "config_sha256": "61711226b161a840f79f32597be05c4c85ab8f9a286cacbe965f98c87398650a"
+        },
+        {
+          "arm": "T_VAR",
+          "method": "tied_perturbed",
+          "stage": "formal",
+          "seed": 2005,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 14400,
+          "tokens": 34389312,
+          "best_epoch": 38,
+          "best_val": 0.28592408028824623,
+          "final_val": 0.2871938566972538,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_VAR\\tied_perturbed\\formal\\2005_lr0.001\\best.pt",
+            "sha256": "73a50ec80d3126e8af0b4d2092db1507ca5c1112eab54449ce7e4d83063a2e11"
+          },
+          "epoch0_parameter_norm": 5.942763805389404,
+          "elapsed_seconds": 86.8440000000046,
+          "config_sha256": "975d4477cbf0beb69eb1d3a1f1ca9d584c8017350866d8c275e1735b5e0e521a"
+        },
+        {
+          "arm": "T_VAR",
+          "method": "tied_xavier",
+          "stage": "formal",
+          "seed": 2001,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 14400,
+          "tokens": 34415024,
+          "best_epoch": 100,
+          "best_val": 0.35975668667923466,
+          "final_val": 0.35975668667923466,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_VAR\\tied_xavier\\formal\\2001_lr0.001\\best.pt",
+            "sha256": "f9b5faad025f869b18240460cdc15023547897108c3c2a3e40310dc04250732f"
+          },
+          "epoch0_parameter_norm": 6.082980155944824,
+          "elapsed_seconds": 86.32800000000134,
+          "config_sha256": "a5567f356a70db75da1d5bf41ab1f5886ad2d45fd656a15b9b030c6268e5228c"
+        },
+        {
+          "arm": "T_VAR",
+          "method": "tied_xavier",
+          "stage": "formal",
+          "seed": 2002,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 14400,
+          "tokens": 34402672,
+          "best_epoch": 100,
+          "best_val": 0.2998382165746466,
+          "final_val": 0.2998382165746466,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_VAR\\tied_xavier\\formal\\2002_lr0.001\\best.pt",
+            "sha256": "185942bab6afcea38c95d80bedd58dfd2f69312f72a3338b81a11d47b6bf4842"
+          },
+          "epoch0_parameter_norm": 5.887712001800537,
+          "elapsed_seconds": 92.96899999999732,
+          "config_sha256": "8897f2da663f7e7e640298db7687acd22d6bc08fb61cf319f093c6442beb7134"
+        },
+        {
+          "arm": "T_VAR",
+          "method": "tied_xavier",
+          "stage": "formal",
+          "seed": 2003,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 14400,
+          "tokens": 34386912,
+          "best_epoch": 90,
+          "best_val": 0.5324113563348797,
+          "final_val": 0.532654992426469,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_VAR\\tied_xavier\\formal\\2003_lr0.001\\best.pt",
+            "sha256": "5ad01c14b6725911d5f83d66a03eb66f4ee33ef1a7458db31e801c2ebe934874"
+          },
+          "epoch0_parameter_norm": 6.0995306968688965,
+          "elapsed_seconds": 88.7039999999979,
+          "config_sha256": "9b9b34d82b35d97717fc38441717d761d3497da5ebd7bbb3bcf106cb3651f9db"
+        },
+        {
+          "arm": "T_VAR",
+          "method": "tied_xavier",
+          "stage": "formal",
+          "seed": 2004,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 14400,
+          "tokens": 34393984,
+          "best_epoch": 100,
+          "best_val": 0.30075828814859373,
+          "final_val": 0.30075828814859373,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_VAR\\tied_xavier\\formal\\2004_lr0.001\\best.pt",
+            "sha256": "5c0a03609372bddc7aeed003d4346f5b3ef3890b27516e7a52862b604f65416a"
+          },
+          "epoch0_parameter_norm": 5.856994152069092,
+          "elapsed_seconds": 85.81300000000192,
+          "config_sha256": "c1b6941ebb1d65820a7107ad7cdd5b8b09aefb9326c534cfd5f0e75ea644aa26"
+        },
+        {
+          "arm": "T_VAR",
+          "method": "tied_xavier",
+          "stage": "formal",
+          "seed": 2005,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 14400,
+          "tokens": 34389312,
+          "best_epoch": 98,
+          "best_val": 0.5247965896669656,
+          "final_val": 0.5248235216000317,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_VAR\\tied_xavier\\formal\\2005_lr0.001\\best.pt",
+            "sha256": "b0629439d78fc491c7e1c6ac6d6d3628cece87ad229e244d3337506a98d4fcf5"
+          },
+          "epoch0_parameter_norm": 5.955958366394043,
+          "elapsed_seconds": 84.03199999999924,
+          "config_sha256": "84504b45c328229227d78a82f691284a719e937776b31f9c0e8c4b2a396cf102"
+        },
+        {
+          "arm": "T_VAR",
+          "method": "transformer_raw",
+          "stage": "formal",
+          "seed": 2001,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 14400,
+          "tokens": 34415024,
+          "best_epoch": 97,
+          "best_val": 0.017438335098713315,
+          "final_val": 0.017656490476733913,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_VAR\\transformer_raw\\formal\\2001_lr0.001\\best.pt",
+            "sha256": "fe842c7a0b1b479542121a8e9c9d1e5eb8fa3be38252ef477f61b73e6a5ee83e"
+          },
+          "epoch0_parameter_norm": 45.29367446899414,
+          "elapsed_seconds": 227.95300000000134,
+          "config_sha256": "ce150e18ab0831d1ea3a265f3d26ae7e5d98121cfc2addb76d1e3d1c86e13473"
+        },
+        {
+          "arm": "T_VAR",
+          "method": "transformer_raw",
+          "stage": "formal",
+          "seed": 2002,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 14400,
+          "tokens": 34402672,
+          "best_epoch": 100,
+          "best_val": 0.017104074967100664,
+          "final_val": 0.017104074967100664,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_VAR\\transformer_raw\\formal\\2002_lr0.001\\best.pt",
+            "sha256": "96c419d9183f89c6ce6fa5d96975ecba4a95233c1a1b5aab2542f85e696b94b1"
+          },
+          "epoch0_parameter_norm": 45.2843132019043,
+          "elapsed_seconds": 249.18800000000192,
+          "config_sha256": "bc2319447aef7adb60e95ba6374145e846f12b094b21ea470c7a29ca6b309145"
+        },
+        {
+          "arm": "T_VAR",
+          "method": "transformer_raw",
+          "stage": "formal",
+          "seed": 2003,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 14400,
+          "tokens": 34386912,
+          "best_epoch": 99,
+          "best_val": 0.016710989670395235,
+          "final_val": 0.0171946438866193,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_VAR\\transformer_raw\\formal\\2003_lr0.001\\best.pt",
+            "sha256": "f1ea8492f318d510177d4c7ad2ab60a239a913a6d8af74927ebc00759dee94e8"
+          },
+          "epoch0_parameter_norm": 45.32919692993164,
+          "elapsed_seconds": 282.9059999999954,
+          "config_sha256": "d703244aa85a9781a7211a0840e8b64bec815ae29f765ef972f0a80f82b283df"
+        },
+        {
+          "arm": "T_VAR",
+          "method": "transformer_raw",
+          "stage": "formal",
+          "seed": 2004,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 14400,
+          "tokens": 34393984,
+          "best_epoch": 100,
+          "best_val": 0.016263034952489132,
+          "final_val": 0.016263034952489132,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_VAR\\transformer_raw\\formal\\2004_lr0.001\\best.pt",
+            "sha256": "8ce5ab7470c2310ec369e9ea331dee8f37fe8ab54c63c81f65bbd5890f2bc513"
+          },
+          "epoch0_parameter_norm": 45.28108215332031,
+          "elapsed_seconds": 271.8899999999994,
+          "config_sha256": "ac7e46f11952ef897331cf964a3743fe3af14a0312d1c3ce59b3f9ad6b704148"
+        },
+        {
+          "arm": "T_VAR",
+          "method": "transformer_raw",
+          "stage": "formal",
+          "seed": 2005,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 14400,
+          "tokens": 34389312,
+          "best_epoch": 96,
+          "best_val": 0.017031346161004206,
+          "final_val": 0.017516081834395982,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_VAR\\transformer_raw\\formal\\2005_lr0.001\\best.pt",
+            "sha256": "d68793efbcfd029a816ea37010dca5e5af66118d77dcb584795babd366e804be"
+          },
+          "epoch0_parameter_norm": 45.28646469116211,
+          "elapsed_seconds": 269.234000000004,
+          "config_sha256": "f071e45a1e3a39d68fd5f47d0f23f78882bc9250711fef170ce23d6a27656773"
+        },
+        {
+          "arm": "T_VAR",
+          "method": "transformer_pair",
+          "stage": "formal",
+          "seed": 2001,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 14400,
+          "tokens": 34415024,
+          "best_epoch": 99,
+          "best_val": 0.01680928174044099,
+          "final_val": 0.01748045091419208,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_VAR\\transformer_pair\\formal\\2001_lr0.001\\best.pt",
+            "sha256": "2fcfa9f6383f9cd2abe3ad71d31ac46433454b90c2f1c86a77ec64850e9b3ab1"
+          },
+          "epoch0_parameter_norm": 45.37693786621094,
+          "elapsed_seconds": 225.17199999999866,
+          "config_sha256": "723798d24838ff9489aad3c914b520d15fd7e0538a781abacfa7232b364f250d"
+        },
+        {
+          "arm": "T_VAR",
+          "method": "transformer_pair",
+          "stage": "formal",
+          "seed": 2002,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 14400,
+          "tokens": 34402672,
+          "best_epoch": 100,
+          "best_val": 0.016716868367525207,
+          "final_val": 0.016716868367525207,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_VAR\\transformer_pair\\formal\\2002_lr0.001\\best.pt",
+            "sha256": "3334bf44dfc44636da0edc5f77af49992737d9d10166a9f5f9844f589d47b990"
+          },
+          "epoch0_parameter_norm": 45.34104537963867,
+          "elapsed_seconds": 250.31199999999808,
+          "config_sha256": "e0b588332f18db7d710c3f7850d6c31594fd66374737481b66944091f85ad460"
+        },
+        {
+          "arm": "T_VAR",
+          "method": "transformer_pair",
+          "stage": "formal",
+          "seed": 2003,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 14400,
+          "tokens": 34386912,
+          "best_epoch": 96,
+          "best_val": 0.018822089937056218,
+          "final_val": 0.01891786008185374,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_VAR\\transformer_pair\\formal\\2003_lr0.001\\best.pt",
+            "sha256": "189c566211429925c4ced29f291033dd0ef3303217902f50a7f9e6a9257f9d8e"
+          },
+          "epoch0_parameter_norm": 45.38772201538086,
+          "elapsed_seconds": 273.375,
+          "config_sha256": "7169310fef683828df5deff608773c079a76c36c77a445a5098fdf38f28d00c2"
+        },
+        {
+          "arm": "T_VAR",
+          "method": "transformer_pair",
+          "stage": "formal",
+          "seed": 2004,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 14400,
+          "tokens": 34393984,
+          "best_epoch": 100,
+          "best_val": 0.018399921906827953,
+          "final_val": 0.018399921906827953,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_VAR\\transformer_pair\\formal\\2004_lr0.001\\best.pt",
+            "sha256": "e0c7cd1b407b9b7ef66d2587629e78d0520ea1e83d587100776e800978b9a53f"
+          },
+          "epoch0_parameter_norm": 45.3508186340332,
+          "elapsed_seconds": 219.25,
+          "config_sha256": "a5ed7dbfa5720fc86d2be721980e7300451c991e6a969396a217c0a5a1983b26"
+        },
+        {
+          "arm": "T_VAR",
+          "method": "transformer_pair",
+          "stage": "formal",
+          "seed": 2005,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 14400,
+          "tokens": 34389312,
+          "best_epoch": 98,
+          "best_val": 0.017898697312505527,
+          "final_val": 0.01813445682469422,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_VAR\\transformer_pair\\formal\\2005_lr0.001\\best.pt",
+            "sha256": "4006656de720457c0e17abf4404527ab903e3a6afe678fd5fad1abedc10cf52e"
+          },
+          "epoch0_parameter_norm": 45.36463165283203,
+          "elapsed_seconds": 213.76499999999942,
+          "config_sha256": "2f9804fae8b5484feadce76196ffef021b65347fe7b3bebb3ba54cd029190883"
+        },
+        {
+          "arm": "T_VAR",
+          "method": "transformer_prepared",
+          "stage": "formal",
+          "seed": 2001,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 14400,
+          "tokens": 34415024,
+          "best_epoch": 99,
+          "best_val": 0.017912318624116713,
+          "final_val": 0.01825539897736005,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_VAR\\transformer_prepared\\formal\\2001_lr0.001\\best.pt",
+            "sha256": "555db64ba834702741f70bbea0682573792dda8d976e5d9e518bc3c4f33f93ea"
+          },
+          "epoch0_parameter_norm": 45.605255126953125,
+          "elapsed_seconds": 214.92199999999866,
+          "config_sha256": "fbdcad4d0703218475f6490198733d45cdf9d566117457d4d25ca64700aa28af"
+        },
+        {
+          "arm": "T_VAR",
+          "method": "transformer_prepared",
+          "stage": "formal",
+          "seed": 2002,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 14400,
+          "tokens": 34402672,
+          "best_epoch": 96,
+          "best_val": 0.011846544447485782,
+          "final_val": 0.012021151641292027,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_VAR\\transformer_prepared\\formal\\2002_lr0.001\\best.pt",
+            "sha256": "3df49c14318316c57e50b700dde544147d3e5e4e07ad234a09697ed3df62327e"
+          },
+          "epoch0_parameter_norm": 45.55022048950195,
+          "elapsed_seconds": 208.75,
+          "config_sha256": "3680168739103abdc23b4784bf0b7b4d11c99f5aae68b63601ed5c7f426c0e4c"
+        },
+        {
+          "arm": "T_VAR",
+          "method": "transformer_prepared",
+          "stage": "formal",
+          "seed": 2003,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 14400,
+          "tokens": 34386912,
+          "best_epoch": 95,
+          "best_val": 0.013667103350300368,
+          "final_val": 0.013794488520330068,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_VAR\\transformer_prepared\\formal\\2003_lr0.001\\best.pt",
+            "sha256": "4b3e9d548492074e58e52189ec3bea496861addd7156cdcdcd299d6f47e5fdb5"
+          },
+          "epoch0_parameter_norm": 45.5986442565918,
+          "elapsed_seconds": 212.31199999999808,
+          "config_sha256": "43723fc48690fb6081244ce515ec08acc120c0a6555a704474b269c73c18d09a"
+        },
+        {
+          "arm": "T_VAR",
+          "method": "transformer_prepared",
+          "stage": "formal",
+          "seed": 2004,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 14400,
+          "tokens": 34393984,
+          "best_epoch": 97,
+          "best_val": 0.010644474162741578,
+          "final_val": 0.010747163468091344,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_VAR\\transformer_prepared\\formal\\2004_lr0.001\\best.pt",
+            "sha256": "db5be69234d906d15b250ff2b029b4cf31e70b51e065d8b953b8b7139dc7d80d"
+          },
+          "epoch0_parameter_norm": 45.55707550048828,
+          "elapsed_seconds": 207.40600000000268,
+          "config_sha256": "8a6cf89a89cb1294e3fcc6dae468753c9ba39adbadaec968e485481d1b3536a1"
+        },
+        {
+          "arm": "T_VAR",
+          "method": "transformer_prepared",
+          "stage": "formal",
+          "seed": 2005,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 14400,
+          "tokens": 34389312,
+          "best_epoch": 98,
+          "best_val": 0.016347517302417902,
+          "final_val": 0.016417543753481385,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_VAR\\transformer_prepared\\formal\\2005_lr0.001\\best.pt",
+            "sha256": "5848e5e13b71cf58f9d97eb2e63e2cde2e06bd9246d6e9ab110670cba862c7b3"
+          },
+          "epoch0_parameter_norm": 45.60781478881836,
+          "elapsed_seconds": 210.15699999999924,
+          "config_sha256": "4c9fb719d1d867150f5feb2e6e43ceb94864cb32c97cc5ad2b2dbccbdd05675e"
+        },
+        {
+          "arm": "T_VAR",
+          "method": "transformer_prepared_small",
+          "stage": "formal",
+          "seed": 2001,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 14400,
+          "tokens": 34415024,
+          "best_epoch": 100,
+          "best_val": 0.668843018166743,
+          "final_val": 0.668843018166743,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_VAR\\transformer_prepared_small\\formal\\2001_lr0.001\\best.pt",
+            "sha256": "d3936f8e6cc0dfad2852e3df86906aed872ddd8faa953a3cdaf75a88d7f2c872"
+          },
+          "epoch0_parameter_norm": 9.286352157592773,
+          "elapsed_seconds": 91.95300000000134,
+          "config_sha256": "eab8e9cf3e2c9830e90786fd39b26b0c526f0c525cb6c5d4200adea96c6c5535"
+        },
+        {
+          "arm": "T_VAR",
+          "method": "transformer_prepared_small",
+          "stage": "formal",
+          "seed": 2002,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 14400,
+          "tokens": 34402672,
+          "best_epoch": 97,
+          "best_val": 0.6400713568272525,
+          "final_val": 0.64092556622911,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_VAR\\transformer_prepared_small\\formal\\2002_lr0.001\\best.pt",
+            "sha256": "7826f37922725f7dfdd95f9eacfd02370f08d23f04ead7ed1e91958bb433dabd"
+          },
+          "epoch0_parameter_norm": 9.483389854431152,
+          "elapsed_seconds": 96.03199999999924,
+          "config_sha256": "f9b2d17647d7b33f84ea1b774b23b513f6c53c3e2c3a334f27bf464d43eea241"
+        },
+        {
+          "arm": "T_VAR",
+          "method": "transformer_prepared_small",
+          "stage": "formal",
+          "seed": 2003,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 14400,
+          "tokens": 34386912,
+          "best_epoch": 100,
+          "best_val": 0.6431777375918741,
+          "final_val": 0.6431777375918741,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_VAR\\transformer_prepared_small\\formal\\2003_lr0.001\\best.pt",
+            "sha256": "37b5c49729bcff93481227c100f78a9d0ab77d3cfca06b13e55920ae20448654"
+          },
+          "epoch0_parameter_norm": 9.369325637817383,
+          "elapsed_seconds": 92.14100000000326,
+          "config_sha256": "0ea9a83fc5a56eaa4556c52be4d6470fe920653dfd38244f53321d6dd38d8348"
+        },
+        {
+          "arm": "T_VAR",
+          "method": "transformer_prepared_small",
+          "stage": "formal",
+          "seed": 2004,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 14400,
+          "tokens": 34393984,
+          "best_epoch": 94,
+          "best_val": 0.6641112001986818,
+          "final_val": 0.6667482958428206,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_VAR\\transformer_prepared_small\\formal\\2004_lr0.001\\best.pt",
+            "sha256": "e3b132c140eca030ced0eb8cb02c438e2c8dbfefd5ed50fe9f26d8ca392953d3"
+          },
+          "epoch0_parameter_norm": 9.272218704223633,
+          "elapsed_seconds": 91.96899999999732,
+          "config_sha256": "a44dcf4e430bed9846ac7df6f8cf932c5174787f33be6ee3147d572efeabb1b0"
+        },
+        {
+          "arm": "T_VAR",
+          "method": "transformer_prepared_small",
+          "stage": "formal",
+          "seed": 2005,
+          "lr": 0.001,
+          "status": "complete",
+          "steps": 14400,
+          "tokens": 34389312,
+          "best_epoch": 94,
+          "best_val": 0.606235307470495,
+          "final_val": 0.6066587488038251,
+          "best": {
+            "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\runs\\T_VAR\\transformer_prepared_small\\formal\\2005_lr0.001\\best.pt",
+            "sha256": "1eb399fe297c59c52da9619f6d8f435037ef3d4fb26882093dd96411cca200ce"
+          },
+          "epoch0_parameter_norm": 9.352130889892578,
+          "elapsed_seconds": 90.76499999999942,
+          "config_sha256": "621f027cc5776a5b2893a5336a0d66794c135eaa0dc128aab399b1cc631e6ca4"
+        }
+      ]
+    }
+  },
+  "origin": {
+    "path": "C:\\Users\\20600\\Documents\\ChatGPT\\ICML-transformer\\runs\\route_a\\training\\release.json",
+    "sha256": "4191a2c80bf0540da498b84ba6580c2fe0af09a6def011cf86fe5d5dd7b3cbe5",
+    "amendment_sha256": "05101e6709d1dcbc3102dfc95991fcd55818d7a42cce8e6b8dbfb5b10c3fc98c"
+  }
+}

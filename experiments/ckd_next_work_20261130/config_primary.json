@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-30",
+  "timezone": "Asia/Shanghai",
+  "project": "CKD_paper",
+  "frozen_baseline": "68dfcbe609d47c9437132970b9fb252772a807f4",
+  "parent_local_head": "067ef5ec5393a01baf6afd35b5e3e79eedd98bb6",
+  "train_seed_ids": [2001, 2002, 2003, 2004, 2005],
+  "torch_threads": 1,
+  "n0": {"native_atol": 0.00001, "native_rtol": 0.0001, "adapter_atol": 0.000003, "systems": 128, "future_test_times": [1, 8, 24, 32]},
+  "n1": {"N": [4, 8, 16, 32, 64], "query_radii": [0.5, 1.0, 1.5]},
+  "n2": {"T": [1, 2, 16, 32, 64], "dtypes": ["float32", "float64"], "phase_delta": [0.0, -0.007, 0.007, -0.023, 0.023], "period_visits": [1, 16, 256], "precise_target": "source and matched-row separately"},
+  "n3": {"T_alternating": [63, 64, 127, 128, 255, 256], "T_consecutive": [63, 256], "L_alternating": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "T_fourphase_ends": [64, 128, 256], "L_fourphase": [1, 2, 4, 8], "relative_tolerance": 0.01},
+  "n4": {"nq": 8, "nd": 2, "T": 128, "tail_window": 32, "score_tail": 8, "bootstrap_repeats": 2000, "bootstrap_seed": 2600, "practical_macro_nmse_delta": 0.01, "models": {"T_VAR": ["transformer_raw", "transformer_prepared", "tied_exact"], "T_CONST": ["transformer_raw"]}, "a_grid": [0.98, 0.995, 1.0], "alpha_grid": [0.5, 1.0, 2.0]},
+  "n5": {"nq": 8, "nd": 2, "T": 32, "extension_T": 128, "q_coordinates": [0, 1], "radii": [0.25, 0.5], "ridge": 0.01, "models": ["transformer_raw", "transformer_pair", "tied_exact"]},
+  "n6": {"repeats": 128, "seed_start": 61000, "M": [1, 4, 16, 64, 256], "b": [0.25, 0.26], "measurement_sigma": 0.02, "score_test_times": [4, 32], "process_T": 64},
+  "sealed_confirmation": {"used_for_selection": false, "master": 20261130, "Q_domain": 9001, "initial_direction_domain": 9002, "systems": 16, "directions_each": 4}
+}

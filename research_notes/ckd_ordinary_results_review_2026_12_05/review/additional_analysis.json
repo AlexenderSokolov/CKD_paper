@@ -1,0 +1,93 @@
+{
+  "scope": "post-hoc descriptive decomposition of the same frozen endpoints; no new confirmation test",
+  "models": {
+    "raw": {
+      "network_centered_shares": [
+        0.7339311503772117,
+        0.25754542377029177,
+        0.008523425852496557
+      ],
+      "centered_error_shares": [
+        0.4740285919855326,
+        0.3820389948315969,
+        0.14393241318287045
+      ],
+      "total_error_shares_mean_H_P_I": [
+        0.29402086431233965,
+        0.3346542956611849,
+        0.26971155937019337,
+        0.1016132806562821
+      ],
+      "linear_deviation_H_P_cosine": -0.9083444244470319,
+      "linear_deviation_H_plus_P_energy_ratio": 0.09748321016553553,
+      "scale_only_floor": {
+        "H_bar": {
+          "cosine": 0.9092507028780965,
+          "gain": 0.8119017499486625,
+          "original_R": 0.427480967941433,
+          "optimal_scalar_for_descriptive_bound_only": 1.119902380966157,
+          "minimum_R": 0.41624891509250483
+        },
+        "P_bar": {
+          "cosine": 0.7713541342394149,
+          "gain": 0.6501664105732521,
+          "original_R": 0.6478420053988079,
+          "optimal_scalar_for_descriptive_bound_only": 1.1863949316595908,
+          "minimum_R": 0.6364061592974748
+        },
+        "I": {
+          "cosine": 0.260500126553091,
+          "gain": 2.2215379047652735,
+          "original_R": 2.1858199495020623,
+          "optimal_scalar_for_descriptive_bound_only": 0.11726116668741482,
+          "minimum_R": 0.9654738132470624
+        }
+      }
+    },
+    "pair": {
+      "network_centered_shares": [
+        0.7429308917668527,
+        0.2508494437967058,
+        0.006219664436441398
+      ],
+      "centered_error_shares": [
+        0.4783023899680939,
+        0.3735736316244289,
+        0.1481239784074772
+      ],
+      "total_error_shares_mean_H_P_I": [
+        0.30237364074063483,
+        0.3336763549384944,
+        0.2606148125454496,
+        0.10333519177542115
+      ],
+      "linear_deviation_H_P_cosine": -0.8530452772730809,
+      "linear_deviation_H_plus_P_energy_ratio": 0.16001232213772323,
+      "scale_only_floor": {
+        "H_bar": {
+          "cosine": 0.9120464023330138,
+          "gain": 0.8042350683643227,
+          "original_R": 0.4240219849530388,
+          "optimal_scalar_for_descriptive_bound_only": 1.1340545049694999,
+          "minimum_R": 0.4100870151460619
+        },
+        "P_bar": {
+          "cosine": 0.7731392010259293,
+          "gain": 0.6563439601315019,
+          "original_R": 0.6449006932331327,
+          "optimal_scalar_for_descriptive_bound_only": 1.1779482222568587,
+          "minimum_R": 0.6342363722122752
+        },
+        "I": {
+          "cosine": 0.20473930412706937,
+          "gain": 2.590704003495616,
+          "original_R": 2.5789357037309792,
+          "optimal_scalar_for_descriptive_bound_only": 0.07902844317637842,
+          "minimum_R": 0.978816539166336
+        }
+      }
+    }
+  },
+  "strict_history_energy_max_abs_from_one": 7.549516567451064e-15,
+  "legal_last_energy_max_abs_from_one": 7.771561172376096e-15
+}

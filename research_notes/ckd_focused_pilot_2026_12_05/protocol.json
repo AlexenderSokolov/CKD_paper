@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-05",
+  "purpose": "Exploratory CKD-focused frozen-model pilot; no retraining; no publication claim",
+  "baseline": "reports/CKD_Next_Work_Package_2026-11-30/materials/experiment_baseline",
+  "master_seed": 20261205,
+  "q_channel": 7101,
+  "initial_direction_channel": 7102,
+  "query_direction_channel": 7103,
+  "n_systems": 16,
+  "n_directions": 4,
+  "train_seeds": [
+    2001,
+    2002,
+    2003,
+    2004,
+    2005
+  ],
+  "primary_length": 32,
+  "primary_arm": "T_CONST",
+  "e1_arms": [
+    "T_CONST",
+    "T_VAR"
+  ],
+  "e1_methods": [
+    "tied_exact",
+    "tied_perturbed",
+    "tied_xavier"
+  ],
+  "e1_depths": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+  ],
+  "e2_methods": [
+    "transformer_pair",
+    "tied_exact",
+    "explicit_tied"
+  ],
+  "e2_radius_controls": [
+    "same_energy_antipodal",
+    "off_shell_0p25",
+    "same_energy_matched_chord_0p25"
+  ],
+  "e2_interfaces": [
+    "legal_native",
+    "frozen_history_query"
+  ],
+  "primary_metrics": [
+    "tail8_macro_nmse",
+    "absolute_MSE",
+    "paired_difference_relative_error",
+    "paired_difference_cosine",
+    "distance_to_CKD_response"
+  ],
+  "notes": [
+    "Fresh pilot systems not previously used test or sealed confirmation panel.",
+    "No adaptive new baseline fitting or hyperparameter search.",
+    "Frozen query is a counterfactual read-only intervention, not a contiguous legal trajectory.",
+    "Only legal-native histories have distributional validity; equal energy alone does not certify distribution match.",
+    "E1 projections are interventions testing deviations from CKD, not performance-certified or unique explanations."
+  ],
+  "protocol_version": 2,
+  "e2_query_directions": "Two independent normalized Gaussian 4D directions per system and initial direction, SeedSequence([master_seed,7103,q,direction_index]); extra orthogonal direction for matched chord.",
+  "amendment_before_scoring": "Independent design review found same-energy antipodal vs r=.25 also changes perturbation magnitude. Add same-energy fixed chord delta=.25 with perpendicular midpoint, report infeasible cases instead of dropping silently. No model outputs consulted for amendment.",
+  "amendment_timing": "Initial two-condition E2 process had started just before adding matched-chord control, but no model scoring outcomes had been inspected. Feasibility rho range [0.308026,0.987899] was checked on inputs only. This is exploratory protocol refinement, not retrospective confirmatory preregistration."
+}

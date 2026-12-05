@@ -1,0 +1,292 @@
+{
+  "torch": "2.8.0+cpu",
+  "numpy": "2.3.5",
+  "cpu": true,
+  "float": "float64 NumPy matrix action; independent archive forward in original torch float32",
+  "checkpoints": [
+    {
+      "arm": "T_CONST",
+      "method": "tied_exact",
+      "seed": 2001,
+      "sha256": "0d3c647dec31536dd39d6900059ca7f1c919f063469433f224c0a92f95cb9762"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_exact",
+      "seed": 2002,
+      "sha256": "aec21c6e7e990c6b1947f07a934a3961d27e6a81e52b530c577d6c4bb203f73c"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_exact",
+      "seed": 2003,
+      "sha256": "2587154ea50bd737d22a60d0abf4d5fe632b262d48483fe68a3792e8f98e354c"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_exact",
+      "seed": 2004,
+      "sha256": "93875fa436e6b1bf3be1e2b97630d81e89b79717bc668c9bb23714e3ea6689aa"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_exact",
+      "seed": 2005,
+      "sha256": "c15854f34a5cc9a92b803e0e2b1e3d50cb5dd1020c1fd9bee8c592beff0c9c0d"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_perturbed",
+      "seed": 2001,
+      "sha256": "21e1308ee1f8e817a9ea1e3815461cd7eade6683fae80811524b62d601906a17"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_perturbed",
+      "seed": 2002,
+      "sha256": "9b26269c453694da22e4430c5b5c72c33624cb7b1081d7f57d076355500e9fd6"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_perturbed",
+      "seed": 2003,
+      "sha256": "5349a877e28a25a32d3134f6da5cee73364fe89df244b1bb35a042ccbffb3196"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_perturbed",
+      "seed": 2004,
+      "sha256": "36d019e8f728fdded089c0a39a6ba15e9f686f9feaa4ce809245e75b0eb9750d"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_perturbed",
+      "seed": 2005,
+      "sha256": "8d9acfefd5d7314290102703e3af2f01d12d017c40e54f9cd010c5e6043304c1"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_xavier",
+      "seed": 2001,
+      "sha256": "581ed2bb949381203f565e7cad32b6856db5d285d4d49da926333df7d7e67c1d"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_xavier",
+      "seed": 2002,
+      "sha256": "451726ecc3b73dc7663509ac7b5db22004a92d33465d5f67e722058f9f246d65"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_xavier",
+      "seed": 2003,
+      "sha256": "230fc90bc0aadf09dbc5f5579c208a6d8469761c7c6b9ab0424b1b17ded179e4"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_xavier",
+      "seed": 2004,
+      "sha256": "7e47dcbc3660f0772550e87d9e53eefe254bb1cb672518d9bed6da8a9ba59a95"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_xavier",
+      "seed": 2005,
+      "sha256": "1fc186cf9fea22f147dc9380976791af4427e05dd1688a33b46cc31a3a2dd5f7"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_exact",
+      "seed": 2001,
+      "sha256": "53e893e3ad86651e3d959f886c6e11854761a70ff82b2d0f31793900ba46ff78"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_exact",
+      "seed": 2002,
+      "sha256": "192778390094ec7044d81c73b74b335a57ebf285b6cf00baf43378fa93087279"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_exact",
+      "seed": 2003,
+      "sha256": "a0d8070f8f853e379cba48a0959e24c837aa0c310dddf1a40639705abb43d063"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_exact",
+      "seed": 2004,
+      "sha256": "308e4fe1ffefce55647fd7908b4c8f2e047809b07c89745cc0fd885ffb0605b3"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_exact",
+      "seed": 2005,
+      "sha256": "1e8f360bfff2028def0ad6772ade2ed84fe6183d6ea32cec997f5dc2369b88fa"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_perturbed",
+      "seed": 2001,
+      "sha256": "aaee3247391c6fc1f76c09ee32ddc8e2982697b8c9b45f142f2c9919b95ecc74"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_perturbed",
+      "seed": 2002,
+      "sha256": "cc47a757d65f462c4e9a66f520800d992c9fae4c23952f273bcc03f9f02737a9"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_perturbed",
+      "seed": 2003,
+      "sha256": "90f6471fd7c1b7b9d3c76bbd3a6ff6033a19ce182ce6c05be0dd220d98b983b4"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_perturbed",
+      "seed": 2004,
+      "sha256": "11ba3da232b0a04f77069d5ae4f7394306722b27ebf903676fef5b45ec57765d"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_perturbed",
+      "seed": 2005,
+      "sha256": "d3b50ff8c2a8886c357df90ea54ec908741ff256c022cdac64343a87f339ea70"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_xavier",
+      "seed": 2001,
+      "sha256": "d8f55160ea6b8a625ce444d8f67345aff1d791a26ee86924e5d8c6ef0004dde3"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_xavier",
+      "seed": 2002,
+      "sha256": "07a7b56b508ef249e005cb5da4d63a5ff0e1a175a7ef051359de225a6b06ce34"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_xavier",
+      "seed": 2003,
+      "sha256": "56f213b5351e3c16a549d982d60285091073f1a79c1ac6ddea06cf15be3938dc"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_xavier",
+      "seed": 2004,
+      "sha256": "7e156eef989d9d102f3921470aa9e6efd90891594c0ca5b2a165c903584ec199"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_xavier",
+      "seed": 2005,
+      "sha256": "2d3b37613dd6a51a8717d86ff78596091255d5ce6140cd042eb89afb48fa2fcc"
+    }
+  ],
+  "checks": {
+    "native_np64_vs_archived_pt32_maxabs": 2.2251091373881593e-06,
+    "explicit_native_vs_projected_maxabs": 1.4576096685203765e-07,
+    "explicit_weight_TV_max": 5.8854621511896747e-08,
+    "matched_row_sum_maxabs": 9.992007221626409e-16,
+    "forced_np64_vs_archived_adapter_pt32_maxabs": 0.09535496704120305,
+    "forced_np64_vs_archived_adapter_pt32_max_mixed_error": 0.0008592166714727071,
+    "forced_np64_vs_archived_adapter_pt64_maxabs": 1.6007106751203537e-10,
+    "forced_np64_vs_archived_adapter_pt64_max_mixed_error": 4.248022978679904e-13,
+    "max_abs_forced_on_replay_subset": 30632.083789347882,
+    "gauge_native_maxabs": 3.219646771412954e-15,
+    "constructed_forced_scaled_by_exp_minus_one_maxabs": 2.0954757928848267e-09,
+    "small_kronecker_action_maxabs": 2.7755575615628914e-16,
+    "small_kronecker_spectral_radius_maxabs": 3.774758283725532e-15
+  },
+  "data": {
+    "T_CONST": {
+      "Q_sha256": "4e53275f0467301e9676398a2c86decdc1c62394edc0fc416b905bdcc9db0f17",
+      "initial_directions_sha256": "25e4e5243bc7ec8220d5d678dcfee18143c066b2d4db19aa1c36d9d4f0a76208",
+      "max_Q_orthogonality_error": 7.771561172376096e-16,
+      "max_initial_energy_error": 4.440892098500626e-16,
+      "visible_states": "x0 through x32",
+      "targets": "x2 through x33, last 8 are x26 through x33",
+      "n_histories": 64,
+      "grid": [
+        [
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    "T_VAR": {
+      "Q_sha256": "4e53275f0467301e9676398a2c86decdc1c62394edc0fc416b905bdcc9db0f17",
+      "initial_directions_sha256": "25e4e5243bc7ec8220d5d678dcfee18143c066b2d4db19aa1c36d9d4f0a76208",
+      "max_Q_orthogonality_error": 7.771561172376096e-16,
+      "max_initial_energy_error": 4.440892098500626e-16,
+      "visible_states": "x0 through x32",
+      "targets": "x2 through x33, last 8 are x26 through x33",
+      "n_histories": 576,
+      "grid": [
+        [
+          0.98,
+          0.5
+        ],
+        [
+          0.98,
+          1.0
+        ],
+        [
+          0.98,
+          2.0
+        ],
+        [
+          0.995,
+          0.5
+        ],
+        [
+          0.995,
+          1.0
+        ],
+        [
+          0.995,
+          2.0
+        ],
+        [
+          1.0,
+          0.5
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          2.0
+        ]
+      ]
+    }
+  },
+  "raw_rows": 51200,
+  "per_seed_rows": 640,
+  "n_verified_trained_hashes": 30,
+  "limits": {
+    "native_np64_vs_archived_pt32_maxabs": 0.0001,
+    "forced_np64_vs_archived_adapter_pt64_max_mixed_error": 1e-10,
+    "forced_np64_vs_archived_adapter_pt32_max_mixed_error": 0.001,
+    "explicit_native_vs_projected_maxabs": 1e-06,
+    "explicit_weight_TV_max": 1e-06,
+    "matched_row_sum_maxabs": 1e-12,
+    "gauge_native_maxabs": 1e-10,
+    "constructed_forced_scaled_by_exp_minus_one_maxabs": 1e-07,
+    "small_kronecker_action_maxabs": 1e-12,
+    "small_kronecker_spectral_radius_maxabs": 0.0001
+  },
+  "finite_per_row": true,
+  "n_bootstraps": 2000,
+  "bootstrap": "crossed checkpoint-seed and Q with replacement; directions and cells fixed and jointly averaged; paired differences",
+  "original_forced_pt32_absolute_check": {
+    "threshold": 0.01,
+    "observed": 0.09535496704120305,
+    "passed": false,
+    "followup": "Scale-sensitive forced outputs prompted a separate FP64 archived-adapter replay; float32 absolute-check failure remains recorded."
+  },
+  "pass_checks": true
+}

@@ -1,0 +1,2 @@
+T_VAR tied_exact seed=2001 systems=128 tail-8 NMSE=0.270885843
+Archived=0.2708858445   absolute difference=1.5e-09

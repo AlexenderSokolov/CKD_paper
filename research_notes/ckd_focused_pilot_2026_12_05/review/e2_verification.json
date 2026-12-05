@@ -1,0 +1,706 @@
+{
+  "base_checks": {
+    "all_base_energy_one": 8.881784197001252e-15,
+    "all_base_recurrence": 0.0,
+    "all_query_direction_norm": 2.220446049250313e-16,
+    "all_base_initials": 0.0,
+    "orthogonality": 7.771561172376096e-16,
+    "inverse_replay_of_original": 6.5503158452884236e-15
+  },
+  "probes": [
+    {
+      "radius": "same_energy_antipodal",
+      "probe": 0,
+      "energy_min": 0.9999999999999998,
+      "energy_max": 1.0,
+      "radius_min": 0.3080262567459187,
+      "radius_max": 0.9878994254970699,
+      "recurrence": 9.992007221626409e-16,
+      "all_time_energy_error": 1.021405182655144e-14,
+      "current_error": 0.0,
+      "truth_delta_error": 2.220446049250313e-16
+    },
+    {
+      "radius": "same_energy_antipodal",
+      "probe": 1,
+      "energy_min": 0.9999999999999998,
+      "energy_max": 1.0,
+      "radius_min": 0.3080262567459187,
+      "radius_max": 0.9878994254970699,
+      "recurrence": 1.1102230246251565e-15,
+      "all_time_energy_error": 9.880984919163893e-15,
+      "current_error": 0.0,
+      "truth_delta_error": 4.440892098500626e-16
+    },
+    {
+      "radius": "off_shell_0p25",
+      "probe": 0,
+      "energy_min": 0.0865547251025593,
+      "energy_max": 0.9676198251550974,
+      "radius_min": 0.25,
+      "radius_max": 0.25,
+      "recurrence": 7.771561172376096e-16,
+      "all_time_energy_error": 4.9960036108132044e-15,
+      "current_error": 0.0,
+      "truth_delta_error": 1.1102230246251565e-16
+    },
+    {
+      "radius": "off_shell_0p25",
+      "probe": 1,
+      "energy_min": 0.0865547251025593,
+      "energy_max": 0.9676198251550974,
+      "radius_min": 0.25,
+      "radius_max": 0.25,
+      "recurrence": 7.771561172376096e-16,
+      "all_time_energy_error": 5.551115123125783e-15,
+      "current_error": 0.0,
+      "truth_delta_error": 1.1102230246251565e-16
+    },
+    {
+      "radius": "same_energy_matched_chord_0p25",
+      "probe": 0,
+      "energy_min": 0.9999999999999997,
+      "energy_max": 1.0000000000000002,
+      "radius_min": 0.25,
+      "radius_max": 0.25,
+      "recurrence": 9.992007221626409e-16,
+      "all_time_energy_error": 7.882583474838611e-15,
+      "current_error": 0.0,
+      "truth_delta_error": 1.942890293094024e-16
+    },
+    {
+      "radius": "same_energy_matched_chord_0p25",
+      "probe": 1,
+      "energy_min": 0.9999999999999998,
+      "energy_max": 1.0000000000000004,
+      "radius_min": 0.25,
+      "radius_max": 0.25,
+      "recurrence": 9.992007221626409e-16,
+      "all_time_energy_error": 6.8833827526759706e-15,
+      "current_error": 0.0,
+      "truth_delta_error": 3.0531133177191805e-16
+    }
+  ],
+  "model_interface_tests": [
+    {
+      "method": "transformer_pair",
+      "train_seed": 2001,
+      "checkpoint": "runs/route_a/train_eval/final_review/weights/T_CONST/transformer_pair__2001.npz",
+      "sha256": "ca6e3ef0a1da5d8b56008c580bf9e116131d3b86cae45a8b989ff2e8269521a6",
+      "explicit_reference_max_abs": null,
+      "native_probe_cache_max_abs": 7.152557373046875e-07,
+      "snapshot_after_all_queries": "c1b4c579ed2d62f2b2fa9e73950e669d299117fa9c303cf74d14bf33aa1b2164",
+      "status": "passed",
+      "failed_tests": [],
+      "absolute_tolerance": 3e-05,
+      "max_abs_errors": {
+        "native_continuation": 7.748603820800781e-07,
+        "layer_history": 0.0,
+        "history_cache": 0.0,
+        "repeated_query": 0.0,
+        "isolated_counterfactual_replay": 6.556510925292969e-07,
+        "native_full_prefix": 0.0,
+        "reversed_order": 0.0,
+        "zero_radius": 0.0,
+        "q_reverse": 0.0,
+        "query_label_feature": 0.0,
+        "query_label_output": 0.0,
+        "future_feature": 0.0,
+        "future_output": 0.0
+      },
+      "layer_history_max_abs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "snapshot_sha256_before": "c1b4c579ed2d62f2b2fa9e73950e669d299117fa9c303cf74d14bf33aa1b2164",
+      "snapshot_sha256_after": "c1b4c579ed2d62f2b2fa9e73950e669d299117fa9c303cf74d14bf33aa1b2164",
+      "future_label_rebuilt_cache_equal": [
+        true,
+        true
+      ],
+      "boundary_no_pseudo_transition": true,
+      "physical_t": 32,
+      "last_revealed_row": 31,
+      "last_revealed_label": "y_(T-1)=x_T",
+      "historical_fields": [
+        "z_s=(x_s,x_(s-1)) for s<T",
+        "layer K/V and position ids 0..T-2"
+      ],
+      "query_fields": [
+        "z_T=(x_T, supplied lag)",
+        "position id T-1",
+        "own self K/V"
+      ]
+    },
+    {
+      "method": "transformer_pair",
+      "train_seed": 2002,
+      "checkpoint": "runs/route_a/train_eval/final_review/weights/T_CONST/transformer_pair__2002.npz",
+      "sha256": "12fbc4339be33cf10efc6799d36a6f7026cddf86f168f1b463e37227f08e85b3",
+      "explicit_reference_max_abs": null,
+      "native_probe_cache_max_abs": 8.344650268554688e-07,
+      "snapshot_after_all_queries": "e20fe067751eb0840e2fecfedc9224de0f81884e3fb57f069c5f1ed11fe1486d",
+      "status": "passed",
+      "failed_tests": [],
+      "absolute_tolerance": 3e-05,
+      "max_abs_errors": {
+        "native_continuation": 4.76837158203125e-07,
+        "layer_history": 0.0,
+        "history_cache": 0.0,
+        "repeated_query": 0.0,
+        "isolated_counterfactual_replay": 5.811452865600586e-07,
+        "native_full_prefix": 0.0,
+        "reversed_order": 0.0,
+        "zero_radius": 0.0,
+        "q_reverse": 0.0,
+        "query_label_feature": 0.0,
+        "query_label_output": 0.0,
+        "future_feature": 0.0,
+        "future_output": 0.0
+      },
+      "layer_history_max_abs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "snapshot_sha256_before": "e20fe067751eb0840e2fecfedc9224de0f81884e3fb57f069c5f1ed11fe1486d",
+      "snapshot_sha256_after": "e20fe067751eb0840e2fecfedc9224de0f81884e3fb57f069c5f1ed11fe1486d",
+      "future_label_rebuilt_cache_equal": [
+        true,
+        true
+      ],
+      "boundary_no_pseudo_transition": true,
+      "physical_t": 32,
+      "last_revealed_row": 31,
+      "last_revealed_label": "y_(T-1)=x_T",
+      "historical_fields": [
+        "z_s=(x_s,x_(s-1)) for s<T",
+        "layer K/V and position ids 0..T-2"
+      ],
+      "query_fields": [
+        "z_T=(x_T, supplied lag)",
+        "position id T-1",
+        "own self K/V"
+      ]
+    },
+    {
+      "method": "transformer_pair",
+      "train_seed": 2003,
+      "checkpoint": "runs/route_a/train_eval/final_review/weights/T_CONST/transformer_pair__2003.npz",
+      "sha256": "8dd20a6623771edd10b69cddaf6410b4c7497b1f23c76bf8877416b7cfcc19fd",
+      "explicit_reference_max_abs": null,
+      "native_probe_cache_max_abs": 7.748603820800781e-07,
+      "snapshot_after_all_queries": "62656edb08599b4c283b9fdb246bdfa40de7efda5806cb2186426807c589727f",
+      "status": "passed",
+      "failed_tests": [],
+      "absolute_tolerance": 3e-05,
+      "max_abs_errors": {
+        "native_continuation": 5.662441253662109e-07,
+        "layer_history": 0.0,
+        "history_cache": 0.0,
+        "repeated_query": 0.0,
+        "isolated_counterfactual_replay": 6.258487701416016e-07,
+        "native_full_prefix": 0.0,
+        "reversed_order": 0.0,
+        "zero_radius": 0.0,
+        "q_reverse": 0.0,
+        "query_label_feature": 0.0,
+        "query_label_output": 0.0,
+        "future_feature": 0.0,
+        "future_output": 0.0
+      },
+      "layer_history_max_abs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "snapshot_sha256_before": "62656edb08599b4c283b9fdb246bdfa40de7efda5806cb2186426807c589727f",
+      "snapshot_sha256_after": "62656edb08599b4c283b9fdb246bdfa40de7efda5806cb2186426807c589727f",
+      "future_label_rebuilt_cache_equal": [
+        true,
+        true
+      ],
+      "boundary_no_pseudo_transition": true,
+      "physical_t": 32,
+      "last_revealed_row": 31,
+      "last_revealed_label": "y_(T-1)=x_T",
+      "historical_fields": [
+        "z_s=(x_s,x_(s-1)) for s<T",
+        "layer K/V and position ids 0..T-2"
+      ],
+      "query_fields": [
+        "z_T=(x_T, supplied lag)",
+        "position id T-1",
+        "own self K/V"
+      ]
+    },
+    {
+      "method": "transformer_pair",
+      "train_seed": 2004,
+      "checkpoint": "runs/route_a/train_eval/final_review/weights/T_CONST/transformer_pair__2004.npz",
+      "sha256": "934267c6bddcdae75823e0a25cb32d013898034e7e0358e8a59d49c22fa15482",
+      "explicit_reference_max_abs": null,
+      "native_probe_cache_max_abs": 7.748603820800781e-07,
+      "snapshot_after_all_queries": "c8917e6f9dcba2eb4c7656ea84d1e6b6b17d5b82abef712b92e1383222f14033",
+      "status": "passed",
+      "failed_tests": [],
+      "absolute_tolerance": 3e-05,
+      "max_abs_errors": {
+        "native_continuation": 5.960464477539062e-07,
+        "layer_history": 0.0,
+        "history_cache": 0.0,
+        "repeated_query": 0.0,
+        "isolated_counterfactual_replay": 8.344650268554688e-07,
+        "native_full_prefix": 0.0,
+        "reversed_order": 0.0,
+        "zero_radius": 0.0,
+        "q_reverse": 0.0,
+        "query_label_feature": 0.0,
+        "query_label_output": 0.0,
+        "future_feature": 0.0,
+        "future_output": 0.0
+      },
+      "layer_history_max_abs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "snapshot_sha256_before": "c8917e6f9dcba2eb4c7656ea84d1e6b6b17d5b82abef712b92e1383222f14033",
+      "snapshot_sha256_after": "c8917e6f9dcba2eb4c7656ea84d1e6b6b17d5b82abef712b92e1383222f14033",
+      "future_label_rebuilt_cache_equal": [
+        true,
+        true
+      ],
+      "boundary_no_pseudo_transition": true,
+      "physical_t": 32,
+      "last_revealed_row": 31,
+      "last_revealed_label": "y_(T-1)=x_T",
+      "historical_fields": [
+        "z_s=(x_s,x_(s-1)) for s<T",
+        "layer K/V and position ids 0..T-2"
+      ],
+      "query_fields": [
+        "z_T=(x_T, supplied lag)",
+        "position id T-1",
+        "own self K/V"
+      ]
+    },
+    {
+      "method": "transformer_pair",
+      "train_seed": 2005,
+      "checkpoint": "runs/route_a/train_eval/final_review/weights/T_CONST/transformer_pair__2005.npz",
+      "sha256": "973ec249814ad4446226747385de86592ebe90f45afc3b7b03168fff92c0614c",
+      "explicit_reference_max_abs": null,
+      "native_probe_cache_max_abs": 7.152557373046875e-07,
+      "snapshot_after_all_queries": "139808642523654ede405390cfc036e01190fd74e796a06cc36149572e8fca3e",
+      "status": "passed",
+      "failed_tests": [],
+      "absolute_tolerance": 3e-05,
+      "max_abs_errors": {
+        "native_continuation": 5.960464477539062e-07,
+        "layer_history": 0.0,
+        "history_cache": 0.0,
+        "repeated_query": 0.0,
+        "isolated_counterfactual_replay": 5.960464477539062e-07,
+        "native_full_prefix": 0.0,
+        "reversed_order": 0.0,
+        "zero_radius": 0.0,
+        "q_reverse": 0.0,
+        "query_label_feature": 0.0,
+        "query_label_output": 0.0,
+        "future_feature": 0.0,
+        "future_output": 0.0
+      },
+      "layer_history_max_abs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "snapshot_sha256_before": "139808642523654ede405390cfc036e01190fd74e796a06cc36149572e8fca3e",
+      "snapshot_sha256_after": "139808642523654ede405390cfc036e01190fd74e796a06cc36149572e8fca3e",
+      "future_label_rebuilt_cache_equal": [
+        true,
+        true
+      ],
+      "boundary_no_pseudo_transition": true,
+      "physical_t": 32,
+      "last_revealed_row": 31,
+      "last_revealed_label": "y_(T-1)=x_T",
+      "historical_fields": [
+        "z_s=(x_s,x_(s-1)) for s<T",
+        "layer K/V and position ids 0..T-2"
+      ],
+      "query_fields": [
+        "z_T=(x_T, supplied lag)",
+        "position id T-1",
+        "own self K/V"
+      ]
+    },
+    {
+      "method": "tied_exact",
+      "train_seed": 2001,
+      "checkpoint": "runs/route_a/train_eval/final_review/weights/T_CONST/tied_exact__2001.npz",
+      "sha256": "0d3c647dec31536dd39d6900059ca7f1c919f063469433f224c0a92f95cb9762",
+      "explicit_reference_max_abs": null,
+      "native_probe_cache_max_abs": 9.5367431640625e-07,
+      "snapshot_after_all_queries": "a72111d5c6b200c3ef1a66b7cfc9911558426590b1272cadaccf3282991b9723",
+      "status": "passed",
+      "failed_tests": [],
+      "absolute_tolerance": 3e-05,
+      "max_abs_errors": {
+        "native_continuation": 5.364418029785156e-07,
+        "layer_history": 6.556510925292969e-07,
+        "history_cache": 1.7881393432617188e-07,
+        "repeated_query": 0.0,
+        "isolated_counterfactual_replay": 5.364418029785156e-07,
+        "native_full_prefix": 5.960464477539062e-07,
+        "reversed_order": 0.0,
+        "zero_radius": 0.0,
+        "q_reverse": 0.0,
+        "query_label_feature": 0.0,
+        "query_label_output": 0.0,
+        "future_feature": 0.0,
+        "future_output": 0.0
+      },
+      "layer_history_max_abs": [
+        0.0,
+        2.384185791015625e-07,
+        4.76837158203125e-07,
+        5.364418029785156e-07,
+        6.556510925292969e-07
+      ],
+      "snapshot_sha256_before": "a72111d5c6b200c3ef1a66b7cfc9911558426590b1272cadaccf3282991b9723",
+      "snapshot_sha256_after": "a72111d5c6b200c3ef1a66b7cfc9911558426590b1272cadaccf3282991b9723",
+      "future_label_rebuilt_cache_equal": [
+        true,
+        true
+      ],
+      "boundary_no_pseudo_transition": true,
+      "physical_t": 32,
+      "last_revealed_row": 31,
+      "last_revealed_label": "y_(T-1)=x_T",
+      "historical_fields": [
+        "z_s, kappa_s for s<T",
+        "y_s for s<T in shifted positive positions",
+        "zero BOS"
+      ],
+      "query_fields": [
+        "z_T=(x_T, supplied lag)",
+        "kappa_T on negative self only",
+        "constant 1"
+      ]
+    },
+    {
+      "method": "tied_exact",
+      "train_seed": 2002,
+      "checkpoint": "runs/route_a/train_eval/final_review/weights/T_CONST/tied_exact__2002.npz",
+      "sha256": "aec21c6e7e990c6b1947f07a934a3961d27e6a81e52b530c577d6c4bb203f73c",
+      "explicit_reference_max_abs": null,
+      "native_probe_cache_max_abs": 6.556510925292969e-07,
+      "snapshot_after_all_queries": "370ae3e0b68bacdebcf989bcf48cd5410703e6520a0f5ced822d89e04756b694",
+      "status": "passed",
+      "failed_tests": [],
+      "absolute_tolerance": 3e-05,
+      "max_abs_errors": {
+        "native_continuation": 5.960464477539062e-07,
+        "layer_history": 6.556510925292969e-07,
+        "history_cache": 1.7881393432617188e-07,
+        "repeated_query": 0.0,
+        "isolated_counterfactual_replay": 3.5762786865234375e-07,
+        "native_full_prefix": 7.748603820800781e-07,
+        "reversed_order": 0.0,
+        "zero_radius": 0.0,
+        "q_reverse": 0.0,
+        "query_label_feature": 0.0,
+        "query_label_output": 0.0,
+        "future_feature": 0.0,
+        "future_output": 0.0
+      },
+      "layer_history_max_abs": [
+        0.0,
+        1.7881393432617188e-07,
+        3.5762786865234375e-07,
+        5.364418029785156e-07,
+        6.556510925292969e-07
+      ],
+      "snapshot_sha256_before": "370ae3e0b68bacdebcf989bcf48cd5410703e6520a0f5ced822d89e04756b694",
+      "snapshot_sha256_after": "370ae3e0b68bacdebcf989bcf48cd5410703e6520a0f5ced822d89e04756b694",
+      "future_label_rebuilt_cache_equal": [
+        true,
+        true
+      ],
+      "boundary_no_pseudo_transition": true,
+      "physical_t": 32,
+      "last_revealed_row": 31,
+      "last_revealed_label": "y_(T-1)=x_T",
+      "historical_fields": [
+        "z_s, kappa_s for s<T",
+        "y_s for s<T in shifted positive positions",
+        "zero BOS"
+      ],
+      "query_fields": [
+        "z_T=(x_T, supplied lag)",
+        "kappa_T on negative self only",
+        "constant 1"
+      ]
+    },
+    {
+      "method": "tied_exact",
+      "train_seed": 2003,
+      "checkpoint": "runs/route_a/train_eval/final_review/weights/T_CONST/tied_exact__2003.npz",
+      "sha256": "2587154ea50bd737d22a60d0abf4d5fe632b262d48483fe68a3792e8f98e354c",
+      "explicit_reference_max_abs": null,
+      "native_probe_cache_max_abs": 5.960464477539062e-07,
+      "snapshot_after_all_queries": "953db67e91b95ef6d10afd1b79ccc5de5798fe9592c66e045d651281efbff0a9",
+      "status": "passed",
+      "failed_tests": [],
+      "absolute_tolerance": 3e-05,
+      "max_abs_errors": {
+        "native_continuation": 4.172325134277344e-07,
+        "layer_history": 5.066394805908203e-07,
+        "history_cache": 1.7881393432617188e-07,
+        "repeated_query": 0.0,
+        "isolated_counterfactual_replay": 5.960464477539062e-07,
+        "native_full_prefix": 4.76837158203125e-07,
+        "reversed_order": 0.0,
+        "zero_radius": 0.0,
+        "q_reverse": 0.0,
+        "query_label_feature": 0.0,
+        "query_label_output": 0.0,
+        "future_feature": 0.0,
+        "future_output": 0.0
+      },
+      "layer_history_max_abs": [
+        0.0,
+        1.7881393432617188e-07,
+        3.5762786865234375e-07,
+        4.172325134277344e-07,
+        5.066394805908203e-07
+      ],
+      "snapshot_sha256_before": "953db67e91b95ef6d10afd1b79ccc5de5798fe9592c66e045d651281efbff0a9",
+      "snapshot_sha256_after": "953db67e91b95ef6d10afd1b79ccc5de5798fe9592c66e045d651281efbff0a9",
+      "future_label_rebuilt_cache_equal": [
+        true,
+        true
+      ],
+      "boundary_no_pseudo_transition": true,
+      "physical_t": 32,
+      "last_revealed_row": 31,
+      "last_revealed_label": "y_(T-1)=x_T",
+      "historical_fields": [
+        "z_s, kappa_s for s<T",
+        "y_s for s<T in shifted positive positions",
+        "zero BOS"
+      ],
+      "query_fields": [
+        "z_T=(x_T, supplied lag)",
+        "kappa_T on negative self only",
+        "constant 1"
+      ]
+    },
+    {
+      "method": "tied_exact",
+      "train_seed": 2004,
+      "checkpoint": "runs/route_a/train_eval/final_review/weights/T_CONST/tied_exact__2004.npz",
+      "sha256": "93875fa436e6b1bf3be1e2b97630d81e89b79717bc668c9bb23714e3ea6689aa",
+      "explicit_reference_max_abs": null,
+      "native_probe_cache_max_abs": 5.364418029785156e-07,
+      "snapshot_after_all_queries": "09c3f5a989148200358bd3cead06098276410dcaa5829532088f61644c446b8d",
+      "status": "passed",
+      "failed_tests": [],
+      "absolute_tolerance": 3e-05,
+      "max_abs_errors": {
+        "native_continuation": 5.662441253662109e-07,
+        "layer_history": 8.344650268554688e-07,
+        "history_cache": 1.7881393432617188e-07,
+        "repeated_query": 0.0,
+        "isolated_counterfactual_replay": 5.960464477539062e-07,
+        "native_full_prefix": 6.556510925292969e-07,
+        "reversed_order": 0.0,
+        "zero_radius": 0.0,
+        "q_reverse": 0.0,
+        "query_label_feature": 0.0,
+        "query_label_output": 0.0,
+        "future_feature": 0.0,
+        "future_output": 0.0
+      },
+      "layer_history_max_abs": [
+        0.0,
+        2.384185791015625e-07,
+        4.76837158203125e-07,
+        6.556510925292969e-07,
+        8.344650268554688e-07
+      ],
+      "snapshot_sha256_before": "09c3f5a989148200358bd3cead06098276410dcaa5829532088f61644c446b8d",
+      "snapshot_sha256_after": "09c3f5a989148200358bd3cead06098276410dcaa5829532088f61644c446b8d",
+      "future_label_rebuilt_cache_equal": [
+        true,
+        true
+      ],
+      "boundary_no_pseudo_transition": true,
+      "physical_t": 32,
+      "last_revealed_row": 31,
+      "last_revealed_label": "y_(T-1)=x_T",
+      "historical_fields": [
+        "z_s, kappa_s for s<T",
+        "y_s for s<T in shifted positive positions",
+        "zero BOS"
+      ],
+      "query_fields": [
+        "z_T=(x_T, supplied lag)",
+        "kappa_T on negative self only",
+        "constant 1"
+      ]
+    },
+    {
+      "method": "tied_exact",
+      "train_seed": 2005,
+      "checkpoint": "runs/route_a/train_eval/final_review/weights/T_CONST/tied_exact__2005.npz",
+      "sha256": "c15854f34a5cc9a92b803e0e2b1e3d50cb5dd1020c1fd9bee8c592beff0c9c0d",
+      "explicit_reference_max_abs": null,
+      "native_probe_cache_max_abs": 7.152557373046875e-07,
+      "snapshot_after_all_queries": "f1dd7ae41a29ce703bcb2a3d8b6a1c98a1b81e58883ca90f0799f2fd6fcfd82a",
+      "status": "passed",
+      "failed_tests": [],
+      "absolute_tolerance": 3e-05,
+      "max_abs_errors": {
+        "native_continuation": 5.960464477539062e-07,
+        "layer_history": 5.960464477539062e-07,
+        "history_cache": 1.4901161193847656e-07,
+        "repeated_query": 0.0,
+        "isolated_counterfactual_replay": 3.8743019104003906e-07,
+        "native_full_prefix": 4.172325134277344e-07,
+        "reversed_order": 0.0,
+        "zero_radius": 0.0,
+        "q_reverse": 0.0,
+        "query_label_feature": 0.0,
+        "query_label_output": 0.0,
+        "future_feature": 0.0,
+        "future_output": 0.0
+      },
+      "layer_history_max_abs": [
+        0.0,
+        1.7881393432617188e-07,
+        3.5762786865234375e-07,
+        5.364418029785156e-07,
+        5.960464477539062e-07
+      ],
+      "snapshot_sha256_before": "f1dd7ae41a29ce703bcb2a3d8b6a1c98a1b81e58883ca90f0799f2fd6fcfd82a",
+      "snapshot_sha256_after": "f1dd7ae41a29ce703bcb2a3d8b6a1c98a1b81e58883ca90f0799f2fd6fcfd82a",
+      "future_label_rebuilt_cache_equal": [
+        true,
+        true
+      ],
+      "boundary_no_pseudo_transition": true,
+      "physical_t": 32,
+      "last_revealed_row": 31,
+      "last_revealed_label": "y_(T-1)=x_T",
+      "historical_fields": [
+        "z_s, kappa_s for s<T",
+        "y_s for s<T in shifted positive positions",
+        "zero BOS"
+      ],
+      "query_fields": [
+        "z_T=(x_T, supplied lag)",
+        "kappa_T on negative self only",
+        "constant 1"
+      ]
+    },
+    {
+      "method": "explicit_tied",
+      "train_seed": null,
+      "checkpoint": null,
+      "sha256": "c2989f6cb17286c3f3df51e478cbbe6793e1d4ad3430e4675a09ff80775e5392",
+      "explicit_reference_max_abs": 3.3845836844292876e-07,
+      "native_probe_cache_max_abs": 3.5762786865234375e-07,
+      "snapshot_after_all_queries": "6a78ec431239ad3390fea4183e5f9a48b7a5bedebdfb3939193761b495ad6048",
+      "status": "passed",
+      "failed_tests": [],
+      "absolute_tolerance": 3e-05,
+      "max_abs_errors": {
+        "native_continuation": 1.1920928955078125e-07,
+        "layer_history": 0.0,
+        "history_cache": 0.0,
+        "repeated_query": 0.0,
+        "isolated_counterfactual_replay": 1.7881393432617188e-07,
+        "native_full_prefix": 0.0,
+        "reversed_order": 0.0,
+        "zero_radius": 0.0,
+        "q_reverse": 0.0,
+        "query_label_feature": 0.0,
+        "query_label_output": 0.0,
+        "future_feature": 0.0,
+        "future_output": 0.0
+      },
+      "layer_history_max_abs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "snapshot_sha256_before": "6a78ec431239ad3390fea4183e5f9a48b7a5bedebdfb3939193761b495ad6048",
+      "snapshot_sha256_after": "6a78ec431239ad3390fea4183e5f9a48b7a5bedebdfb3939193761b495ad6048",
+      "future_label_rebuilt_cache_equal": [
+        true,
+        true
+      ],
+      "boundary_no_pseudo_transition": true,
+      "physical_t": 32,
+      "last_revealed_row": 31,
+      "last_revealed_label": "y_(T-1)=x_T",
+      "historical_fields": [
+        "z_s, kappa_s for s<T",
+        "y_s for s<T in shifted positive positions",
+        "zero BOS"
+      ],
+      "query_fields": [
+        "z_T=(x_T, supplied lag)",
+        "kappa_T on negative self only",
+        "constant 1"
+      ]
+    }
+  ],
+  "protocol": "e2_design.json",
+  "base_source_checksums": {
+    "experiments/route_a_local/train_data.py": "90ee8cc77475103c8cb06a9167fd26dc44b577be3397faa7a4762e5918955ce7",
+    "experiments/route_a_local/train_models.py": "55824437456ad756fdf92517bce051cd815b8647f9d52e32282f74f61096f4f7",
+    "runs/route_a/train_eval/final_review/weights_index.csv": "c448ab5f36fcd150cff83e1af99fd83630cb34a28db578bdbec01ed22f6e5773"
+  },
+  "reproducibility": {
+    "torch": "2.8.0+cpu",
+    "numpy": "2.3.5",
+    "original_Q_contiguous_sha256": "4e53275f0467301e9676398a2c86decdc1c62394edc0fc416b905bdcc9db0f17",
+    "original_initial_conditions_sha256": "25e4e5243bc7ec8220d5d678dcfee18143c066b2d4db19aa1c36d9d4f0a76208",
+    "panel_sha256": "f33152b88de6a11227cea30ac6ae17300e1d2513dbde4ce1195c765528470aa1",
+    "canonical_root": "/workspace/scratch/5d57c90a1df7",
+    "external_adapter_sha256": {
+      "frozen_adapter.py": "39d3da339adfb364f040cdf317f0b719a431f91c3690fe16370740e69bbd82de",
+      "second_lag.py": "3ed80f8d7cd482c9239fcf9dc5fb5f911d70ffd264b921211fddc6bd55cf148a"
+    }
+  },
+  "matched_chord_infeasible": 0,
+  "matched_chord_truth_difference": 0.0,
+  "count_raw": 8448,
+  "count_base": 704,
+  "q_count": 16,
+  "initial_directions_per_Q": 4,
+  "probes_per_initial_direction": 2,
+  "methods": [
+    "transformer_pair",
+    "tied_exact",
+    "explicit_tied"
+  ],
+  "design_note": "True query labels computed outside forward/cache functions. Native forward input x_0..x_T only. Synthetic canaries used only in accepted_interface audit."
+}

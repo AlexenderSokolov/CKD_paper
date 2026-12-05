@@ -1,0 +1,16 @@
+{
+  "constant_row_all_amplitudes": 2.220446049250313e-15,
+  "constant_step_rescale": 1.4210854715202004e-14,
+  "direct_prefix_krr": 2.463307335887066e-15,
+  "fixedpoint_conjugacy": 4.996003610813204e-16,
+  "head_denominators_raw": 1.4210854715202004e-14,
+  "head_denominators_source": 1.7763568394002505e-15,
+  "head_outputs_raw": 3.3306690738754696e-16,
+  "head_outputs_source": 2.7755575615628914e-16,
+  "ols_after_8_observations": 3.497202527569243e-15,
+  "row_fixedpoint_raw": 5.551115123125783e-16,
+  "row_fixedpoint_source": 5.204170427930421e-16,
+  "short_source_depth_T_triangular": 2.2898349882893854e-15,
+  "source_fixedpoint": 0.0,
+  "truncate_future_invariance": 1.4710455076283324e-15
+}

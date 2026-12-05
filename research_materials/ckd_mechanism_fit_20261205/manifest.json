@@ -1,0 +1,185 @@
+{
+  "experiment": "ckd_mechanism_fit_20261205",
+  "status": "A–C complete",
+  "environment": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "system": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "torch": "2.8.0+cpu",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8"
+  },
+  "chosen_conventions": {
+    "category_threshold": "Require point and interval upper bounds for F and R plus four seed passes.",
+    "bootstrap": "64 systems x five seeds, RNG domain 8401, 4000 draws, fixed directions and initial conditions.",
+    "query_axes": "Two normalized Gaussian rows from each fixed system/initial-state key.",
+    "e1_scope": "Archived 16 systems and four initial conditions; originals and shared a=u=1 cell."
+  },
+  "source": {
+    "experiments/ckd_mechanism_fit_20261205/ckd_family.py": {
+      "bytes": 3764,
+      "sha256": "e5d649c32f634573a6772e4bffb4baa837ebe1d1447570f1d7efd1f419821fc5"
+    },
+    "experiments/ckd_mechanism_fit_20261205/common.py": {
+      "bytes": 2924,
+      "sha256": "b050bdd93676ee0b4cc6a9f08a33993458f90e2c035087d3f51be39cc0eb6abe"
+    },
+    "experiments/ckd_mechanism_fit_20261205/data_panel.py": {
+      "bytes": 2998,
+      "sha256": "0dcec290a2983c7e11a413c046b0527fd3189caa94de60a2d880166a1afc53c5"
+    },
+    "experiments/ckd_mechanism_fit_20261205/decision_table.py": {
+      "bytes": 7751,
+      "sha256": "788fa267aa00dc5815097c3e7e232dc2a1535dc618fd8b057e8a2611f86d29d1"
+    },
+    "experiments/ckd_mechanism_fit_20261205/e1/finite_step_decomposition.py": {
+      "bytes": 16697,
+      "sha256": "1b01eec22ad678e98e961b1be437e7f0d30fdb27fb6f009b457170b20b888f5d"
+    },
+    "experiments/ckd_mechanism_fit_20261205/e1/test_finite_step.py": {
+      "bytes": 1067,
+      "sha256": "0d7192a83942144fb9b86a497cfbdc3f5b3cd68dbf2fb8909cd148d99ae818af"
+    },
+    "experiments/ckd_mechanism_fit_20261205/evaluate.py": {
+      "bytes": 7803,
+      "sha256": "689243ac14a61e0c7a101f9a73fc921d961b26206e6d31e1556ee0f4b467adc4"
+    },
+    "experiments/ckd_mechanism_fit_20261205/fit.py": {
+      "bytes": 8480,
+      "sha256": "8eacf8644d900d0739747f61845a6250e82faa427d17075a1283e07ee807c23d"
+    },
+    "experiments/ckd_mechanism_fit_20261205/tests/test_ckd_family.py": {
+      "bytes": 2520,
+      "sha256": "be8a7f4744c3592ee05754b33fc8712489e1d0a28a907b29e72ca13559cd016f"
+    },
+    "experiments/ckd_mechanism_fit_20261205/tests/test_fit_and_scores.py": {
+      "bytes": 1176,
+      "sha256": "ab4adf93fe9f17c7f17a04eca13b49dca2ff7548a2198eed02e40f1c2dac85cc"
+    }
+  },
+  "files": {
+    "E1_Interaction_Decomposition.png": {
+      "bytes": 60049,
+      "sha256": "661983214f33a71827bb1efeeaec3047f7bfafcd4b49ef102df65eb6e7d1f4da"
+    },
+    "EXECUTION_PLAN.md": {
+      "bytes": 15024,
+      "sha256": "542cceff8289cc707314821320989e08a2d43ea610c64f93f4e4bb233bc8069a"
+    },
+    "REPRODUCE.md": {
+      "bytes": 4782,
+      "sha256": "29b82f043f20c2d81f5f65205ca552be2979ebd8a1fc50f90e5159ce15dd8079"
+    },
+    "RESULTS.md": {
+      "bytes": 3712,
+      "sha256": "256217c4a77e8ad8018e4597db391b0011d70acb74323a91ee0a046c24a0eb5a"
+    },
+    "bound_summary.csv": {
+      "bytes": 14759,
+      "sha256": "7d99793dbb04121ff662aacf7aba9eba436445202316a9bd1afa50a817e98cb2"
+    },
+    "checks_A.json": {
+      "bytes": 345,
+      "sha256": "f46fbfb1978dbd251110d3c79d4eab00cdc45bb800884c2f65d9b2032e2b6f1e"
+    },
+    "checks_B.json": {
+      "bytes": 10120,
+      "sha256": "4cd2be174c4ba2fcb793a46737f1270bf7f5822744560c358f9f2afbc92a7f41"
+    },
+    "checks_C.json": {
+      "bytes": 2638,
+      "sha256": "1deba7fd00117cc587d356c0f8f10ca5f6d21ec4713f0a707d39d81f9ef1ef3f"
+    },
+    "decision_table.csv": {
+      "bytes": 70022,
+      "sha256": "8c05214315a51970220332528d5f8610e4f20cbd9abb8705bb3f66b882413db8"
+    },
+    "e1_layer_vectors.npz": {
+      "bytes": 66755832,
+      "sha256": "f42e8b15522e76de517e9e019bdc3fa8e0ba4fd60ec9761298cdfa47fac6bdeb"
+    },
+    "finite_step_proposition.md": {
+      "bytes": 5827,
+      "sha256": "59f26a82e7c8364719dccacb7b8b895fc422c4fe7a96e146e4e77def1337770c"
+    },
+    "fit_lock.json": {
+      "bytes": 10610,
+      "sha256": "14c69c92c8e747270cc6b8d11b77332ba01ef6bcb46818eb7a893910cf7baa14"
+    },
+    "fit_outputs.npz": {
+      "bytes": 718270,
+      "sha256": "1916e21d6de6800a79c14115a5d746c774c7eb8efea068bea850134d8f395e82"
+    },
+    "fit_provenance.json": {
+      "bytes": 9549,
+      "sha256": "063f63b71dbe178232bbc864f5aed5d58f2ea1db2a4e3f4cc700a0c12e148895"
+    },
+    "fit_search.json": {
+      "bytes": 243217,
+      "sha256": "b29857aba8ffc32f5c446bcfb6ed6f8f4a4c5567c4153999f77cafb648d75895"
+    },
+    "fitted_params.csv": {
+      "bytes": 5662,
+      "sha256": "dfbc8d799ad855d51e7e39c799b92ca848732bdef50945bc1a63bbc03c8958e8"
+    },
+    "interaction_summary.csv": {
+      "bytes": 6694,
+      "sha256": "6194a01b1b5523ad7cbb33012be812a37501c3a3d317ff07f93adb949102acbd"
+    },
+    "interaction_terms.csv": {
+      "bytes": 5758019,
+      "sha256": "d8574c80f42cf502b5cdd6fbf868bfbe0f55366f3a0540c4242919157f23293d"
+    },
+    "per_seed_scores.csv": {
+      "bytes": 58445,
+      "sha256": "017d4a4b12cb938bec4144e29b2dca9a331dea13346bf2e7b48ff5e9f98dde75"
+    },
+    "recurrence_bounds.csv": {
+      "bytes": 15852229,
+      "sha256": "8a769cd794aab613a4d2df7a4d46b1812faf4d163164dc6ebc928971d9d866eb"
+    },
+    "response_vectors.npz": {
+      "bytes": 31152375,
+      "sha256": "d75dede4c4d98480d8ba928de07bd8f7028a14dc8876c99707807a5c82b32c03"
+    }
+  },
+  "inputs": {
+    "CKD_Focused_Pilot_2026-12-05.zip": {
+      "bytes": 11843746,
+      "sha256": "7058feaff38e5a6582bae7cefe0d5bee6c79f7bf91c64265f0a417d753aee153"
+    },
+    "CKD_Next_Work_Package_2026-11-30.zip": {
+      "bytes": 24133626,
+      "sha256": "7f1162d62b393ea0a5ae908e944fc48d51bf040cf513fbf24ddcac8d02396d5a"
+    }
+  },
+  "reproducibility": {
+    "byte_identical": [
+      "checks_A.json",
+      "fit_outputs.npz",
+      "fit_search.json",
+      "decision_table.csv",
+      "per_seed_scores.csv",
+      "response_vectors.npz",
+      "checks_C.json",
+      "interaction_terms.csv",
+      "interaction_summary.csv",
+      "recurrence_bounds.csv",
+      "bound_summary.csv",
+      "e1_layer_vectors.npz",
+      "E1_Interaction_Decomposition.png"
+    ],
+    "parameters_match_excluding_timer_fields": true,
+    "elapsed_seconds": 52.869,
+    "tests": 7,
+    "independent_checks": {
+      "pair_readonly_max_abs": 9.54e-07,
+      "tied_readonly_max_abs": 1.49e-06,
+      "tied_legal_delta_truth_95pct": [
+        -0.08923087,
+        -0.06647153
+      ]
+    }
+  }
+}

@@ -1,0 +1,2 @@
+T_VAR transformer_prepared seed=2001 systems=128 tail-8 NMSE=0.01625134447
+Archived=0.01625134681   absolute difference=2.34e-09

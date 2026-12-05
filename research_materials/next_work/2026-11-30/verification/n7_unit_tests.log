@@ -1,0 +1,33 @@
+test_boundaries_and_tiny_signed_fixed_point_bias (test_depth_certificates.DepthCertificatesTest.test_boundaries_and_tiny_signed_fixed_point_bias) ... ok
+test_contiguous_length_classification (test_depth_certificates.DepthCertificatesTest.test_contiguous_length_classification) ... ok
+test_dense_reconstruction_and_zero_labels (test_depth_certificates.DepthCertificatesTest.test_dense_reconstruction_and_zero_labels) ... ok
+test_grid_thresholds_and_first_layer (test_depth_certificates.DepthCertificatesTest.test_grid_thresholds_and_first_layer) ... ok
+test_threshold_crossing_interval_is_undecided (test_depth_certificates.DepthCertificatesTest.test_threshold_crossing_interval_is_undecided) ... ok
+test_all_architectures_pass_seed_probe (test_length_masks.TestFrozenLengthAcceptance.test_all_architectures_pass_seed_probe) ... ok
+test_aligned_targets_and_matching_do_not_read_tail_labels (test_length_masks.TestLengthMasks.test_aligned_targets_and_matching_do_not_read_tail_labels) ... ok
+test_hard_visibility_at_every_layer_has_no_indirect_path (test_length_masks.TestLengthMasks.test_hard_visibility_at_every_layer_has_no_indirect_path) ... ok
+test_mse_and_two_nmse_aggregates_have_distinct_meanings (test_length_masks.TestLengthMasks.test_mse_and_two_nmse_aggregates_have_distinct_meanings) ... ok
+test_prepared_seam_and_halo_map_to_physical_states (test_length_masks.TestLengthMasks.test_prepared_seam_and_halo_map_to_physical_states) ... ok
+test_raw_boundary_position_and_short_features (test_length_masks.TestLengthMasks.test_raw_boundary_position_and_short_features) ... ok
+test_timing_and_adapter_at_ordinary_and_tied_paths (test_native_contract.NativeContract.test_timing_and_adapter_at_ordinary_and_tied_paths) ... ok
+test_bcls_uses_noise_corrected_gram_and_zero_fallback (test_noise_budget.NoiseBudgetTest.test_bcls_uses_noise_corrected_gram_and_zero_fallback) ... ok
+test_conditional_process_energy_by_two_atoms (test_noise_budget.NoiseBudgetTest.test_conditional_process_energy_by_two_atoms) ... ok
+test_exact_kl_against_termwise_fraction_sum (test_noise_budget.NoiseBudgetTest.test_exact_kl_against_termwise_fraction_sum) ... ok
+test_log_lr_against_direct_gaussian_density_ratio (test_noise_budget.NoiseBudgetTest.test_log_lr_against_direct_gaussian_density_ratio) ... ok
+test_one_block_is_identical_and_eval_time_uses_two_lags (test_noise_budget.NoiseBudgetTest.test_one_block_is_identical_and_eval_time_uses_two_lags) ... ok
+test_restarts_never_form_cross_boundary_rows (test_noise_budget.NoiseBudgetTest.test_restarts_never_form_cross_boundary_rows) ... ok
+test_bos_and_matched_row_two_position_recurrence (test_numerics_contract.NumericsContract.test_bos_and_matched_row_two_position_recurrence) ... ok
+test_mutating_current_label_cannot_change_its_row (test_numerics_contract.NumericsContract.test_mutating_current_label_cannot_change_its_row) ... ok
+test_outward_grid_and_p6_sign (test_numerics_contract.NumericsContract.test_outward_grid_and_p6_sign) ... ok
+test_explicit_tied_readonly_heads_match_matrix_with_an_independent_lag (test_query_interface.FrozenQueryContract.test_explicit_tied_readonly_heads_match_matrix_with_an_independent_lag) ... ok
+test_pair_and_tied_readonly_and_raw_refusal (test_query_interface.FrozenQueryContract.test_pair_and_tied_readonly_and_raw_refusal) ... ok
+test_inverse_dynamics_and_shared_energy (test_query_interface.LagConstruction.test_inverse_dynamics_and_shared_energy) ... ok
+test_source_history_readout_matches_explicit_residual_update (test_query_interface.LagConstruction.test_source_history_readout_matches_explicit_residual_update) ... ok
+test_all_n_interval_tail_boundary_and_controls (test_recovery_queries.RecoveryQueryTests.test_all_n_interval_tail_boundary_and_controls) ... ok
+test_physical_slots_and_frozen_exponential_order (test_recovery_queries.RecoveryQueryTests.test_physical_slots_and_frozen_exponential_order) ... ok
+test_rank_one_structure_and_r1_fixed_replay_budget (test_recovery_queries.RecoveryQueryTests.test_rank_one_structure_and_r1_fixed_replay_budget) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 3.747s
+
+OK

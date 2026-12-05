@@ -1,0 +1,636 @@
+{
+  "development": {
+    "lengths": [
+      16,
+      32,
+      64,
+      128
+    ],
+    "nd": 8,
+    "nq": 16,
+    "split": "candidate_dev",
+    "tail": 8
+  },
+  "grouping": "mean Q of mean direction of mean condition of individual tail SSE/target energy",
+  "options": {
+    "T_CONST": {
+      "krr__b0.5__a0.001": {
+        "alpha": 0.001,
+        "beta": 0.5,
+        "method": "krr"
+      },
+      "krr__b0.5__a0.1": {
+        "alpha": 0.1,
+        "beta": 0.5,
+        "method": "krr"
+      },
+      "krr__b0.5__a1": {
+        "alpha": 1.0,
+        "beta": 0.5,
+        "method": "krr"
+      },
+      "krr__b0.5__a1e-05": {
+        "alpha": 1e-05,
+        "beta": 0.5,
+        "method": "krr"
+      },
+      "krr__b0.5__a1e-08": {
+        "alpha": 1e-08,
+        "beta": 0.5,
+        "method": "krr"
+      },
+      "krr__b1__a0.001": {
+        "alpha": 0.001,
+        "beta": 1.0,
+        "method": "krr"
+      },
+      "krr__b1__a0.1": {
+        "alpha": 0.1,
+        "beta": 1.0,
+        "method": "krr"
+      },
+      "krr__b1__a1": {
+        "alpha": 1.0,
+        "beta": 1.0,
+        "method": "krr"
+      },
+      "krr__b1__a1e-05": {
+        "alpha": 1e-05,
+        "beta": 1.0,
+        "method": "krr"
+      },
+      "krr__b1__a1e-08": {
+        "alpha": 1e-08,
+        "beta": 1.0,
+        "method": "krr"
+      },
+      "krr__b2__a0.001": {
+        "alpha": 0.001,
+        "beta": 2.0,
+        "method": "krr"
+      },
+      "krr__b2__a0.1": {
+        "alpha": 0.1,
+        "beta": 2.0,
+        "method": "krr"
+      },
+      "krr__b2__a1": {
+        "alpha": 1.0,
+        "beta": 2.0,
+        "method": "krr"
+      },
+      "krr__b2__a1e-05": {
+        "alpha": 1e-05,
+        "beta": 2.0,
+        "method": "krr"
+      },
+      "krr__b2__a1e-08": {
+        "alpha": 1e-08,
+        "beta": 2.0,
+        "method": "krr"
+      },
+      "lag2": {
+        "method": "lag2"
+      },
+      "ols": {
+        "method": "ols"
+      },
+      "persistence": {
+        "method": "persistence"
+      },
+      "procrustes": {
+        "method": "procrustes"
+      },
+      "ridge__a0.001": {
+        "alpha": 0.001,
+        "method": "ridge"
+      },
+      "ridge__a0.1": {
+        "alpha": 0.1,
+        "method": "ridge"
+      },
+      "ridge__a1": {
+        "alpha": 1.0,
+        "method": "ridge"
+      },
+      "ridge__a1e-05": {
+        "alpha": 1e-05,
+        "method": "ridge"
+      },
+      "ridge__a1e-08": {
+        "alpha": 1e-08,
+        "method": "ridge"
+      },
+      "row_raw__b0.5__d16": {
+        "beta": 0.5,
+        "depth": 16,
+        "method": "row_raw"
+      },
+      "row_raw__b0.5__d2": {
+        "beta": 0.5,
+        "depth": 2,
+        "method": "row_raw"
+      },
+      "row_raw__b0.5__d4": {
+        "beta": 0.5,
+        "depth": 4,
+        "method": "row_raw"
+      },
+      "row_raw__b0.5__d8": {
+        "beta": 0.5,
+        "depth": 8,
+        "method": "row_raw"
+      },
+      "row_raw__b1__d16": {
+        "beta": 1.0,
+        "depth": 16,
+        "method": "row_raw"
+      },
+      "row_raw__b1__d2": {
+        "beta": 1.0,
+        "depth": 2,
+        "method": "row_raw"
+      },
+      "row_raw__b1__d4": {
+        "beta": 1.0,
+        "depth": 4,
+        "method": "row_raw"
+      },
+      "row_raw__b1__d8": {
+        "beta": 1.0,
+        "depth": 8,
+        "method": "row_raw"
+      },
+      "row_raw__b2__d16": {
+        "beta": 2.0,
+        "depth": 16,
+        "method": "row_raw"
+      },
+      "row_raw__b2__d2": {
+        "beta": 2.0,
+        "depth": 2,
+        "method": "row_raw"
+      },
+      "row_raw__b2__d4": {
+        "beta": 2.0,
+        "depth": 4,
+        "method": "row_raw"
+      },
+      "row_raw__b2__d8": {
+        "beta": 2.0,
+        "depth": 8,
+        "method": "row_raw"
+      },
+      "row_source__b0.5__d16": {
+        "beta": 0.5,
+        "depth": 16,
+        "method": "row_source"
+      },
+      "row_source__b0.5__d2": {
+        "beta": 0.5,
+        "depth": 2,
+        "method": "row_source"
+      },
+      "row_source__b0.5__d4": {
+        "beta": 0.5,
+        "depth": 4,
+        "method": "row_source"
+      },
+      "row_source__b0.5__d8": {
+        "beta": 0.5,
+        "depth": 8,
+        "method": "row_source"
+      },
+      "row_source__b1__d16": {
+        "beta": 1.0,
+        "depth": 16,
+        "method": "row_source"
+      },
+      "row_source__b1__d2": {
+        "beta": 1.0,
+        "depth": 2,
+        "method": "row_source"
+      },
+      "row_source__b1__d4": {
+        "beta": 1.0,
+        "depth": 4,
+        "method": "row_source"
+      },
+      "row_source__b1__d8": {
+        "beta": 1.0,
+        "depth": 8,
+        "method": "row_source"
+      },
+      "row_source__b2__d16": {
+        "beta": 2.0,
+        "depth": 16,
+        "method": "row_source"
+      },
+      "row_source__b2__d2": {
+        "beta": 2.0,
+        "depth": 2,
+        "method": "row_source"
+      },
+      "row_source__b2__d4": {
+        "beta": 2.0,
+        "depth": 4,
+        "method": "row_source"
+      },
+      "row_source__b2__d8": {
+        "beta": 2.0,
+        "depth": 8,
+        "method": "row_source"
+      },
+      "source_depth_T_b1": {
+        "beta": 1.0,
+        "method": "source_depth_T_b1"
+      },
+      "source_fixedpoint_b1": {
+        "beta": 1.0,
+        "method": "source_fixedpoint_b1"
+      },
+      "source_only__b0.5__d16": {
+        "beta": 0.5,
+        "depth": 16,
+        "method": "source_only"
+      },
+      "source_only__b0.5__d2": {
+        "beta": 0.5,
+        "depth": 2,
+        "method": "source_only"
+      },
+      "source_only__b0.5__d4": {
+        "beta": 0.5,
+        "depth": 4,
+        "method": "source_only"
+      },
+      "source_only__b0.5__d8": {
+        "beta": 0.5,
+        "depth": 8,
+        "method": "source_only"
+      },
+      "source_only__b1__d16": {
+        "beta": 1.0,
+        "depth": 16,
+        "method": "source_only"
+      },
+      "source_only__b1__d2": {
+        "beta": 1.0,
+        "depth": 2,
+        "method": "source_only"
+      },
+      "source_only__b1__d4": {
+        "beta": 1.0,
+        "depth": 4,
+        "method": "source_only"
+      },
+      "source_only__b1__d8": {
+        "beta": 1.0,
+        "depth": 8,
+        "method": "source_only"
+      },
+      "source_only__b2__d16": {
+        "beta": 2.0,
+        "depth": 16,
+        "method": "source_only"
+      },
+      "source_only__b2__d2": {
+        "beta": 2.0,
+        "depth": 2,
+        "method": "source_only"
+      },
+      "source_only__b2__d4": {
+        "beta": 2.0,
+        "depth": 4,
+        "method": "source_only"
+      },
+      "source_only__b2__d8": {
+        "beta": 2.0,
+        "depth": 8,
+        "method": "source_only"
+      },
+      "zero": {
+        "method": "zero"
+      }
+    },
+    "T_VAR": {
+      "krr__b0.5__a0.001": {
+        "alpha": 0.001,
+        "beta": 0.5,
+        "method": "krr"
+      },
+      "krr__b0.5__a0.1": {
+        "alpha": 0.1,
+        "beta": 0.5,
+        "method": "krr"
+      },
+      "krr__b0.5__a1": {
+        "alpha": 1.0,
+        "beta": 0.5,
+        "method": "krr"
+      },
+      "krr__b0.5__a1e-05": {
+        "alpha": 1e-05,
+        "beta": 0.5,
+        "method": "krr"
+      },
+      "krr__b0.5__a1e-08": {
+        "alpha": 1e-08,
+        "beta": 0.5,
+        "method": "krr"
+      },
+      "krr__b1__a0.001": {
+        "alpha": 0.001,
+        "beta": 1.0,
+        "method": "krr"
+      },
+      "krr__b1__a0.1": {
+        "alpha": 0.1,
+        "beta": 1.0,
+        "method": "krr"
+      },
+      "krr__b1__a1": {
+        "alpha": 1.0,
+        "beta": 1.0,
+        "method": "krr"
+      },
+      "krr__b1__a1e-05": {
+        "alpha": 1e-05,
+        "beta": 1.0,
+        "method": "krr"
+      },
+      "krr__b1__a1e-08": {
+        "alpha": 1e-08,
+        "beta": 1.0,
+        "method": "krr"
+      },
+      "krr__b2__a0.001": {
+        "alpha": 0.001,
+        "beta": 2.0,
+        "method": "krr"
+      },
+      "krr__b2__a0.1": {
+        "alpha": 0.1,
+        "beta": 2.0,
+        "method": "krr"
+      },
+      "krr__b2__a1": {
+        "alpha": 1.0,
+        "beta": 2.0,
+        "method": "krr"
+      },
+      "krr__b2__a1e-05": {
+        "alpha": 1e-05,
+        "beta": 2.0,
+        "method": "krr"
+      },
+      "krr__b2__a1e-08": {
+        "alpha": 1e-08,
+        "beta": 2.0,
+        "method": "krr"
+      },
+      "lag2": {
+        "method": "lag2"
+      },
+      "ols": {
+        "method": "ols"
+      },
+      "persistence": {
+        "method": "persistence"
+      },
+      "ridge__a0.001": {
+        "alpha": 0.001,
+        "method": "ridge"
+      },
+      "ridge__a0.1": {
+        "alpha": 0.1,
+        "method": "ridge"
+      },
+      "ridge__a1": {
+        "alpha": 1.0,
+        "method": "ridge"
+      },
+      "ridge__a1e-05": {
+        "alpha": 1e-05,
+        "method": "ridge"
+      },
+      "ridge__a1e-08": {
+        "alpha": 1e-08,
+        "method": "ridge"
+      },
+      "row_raw__b0.5__d16": {
+        "beta": 0.5,
+        "depth": 16,
+        "method": "row_raw"
+      },
+      "row_raw__b0.5__d2": {
+        "beta": 0.5,
+        "depth": 2,
+        "method": "row_raw"
+      },
+      "row_raw__b0.5__d4": {
+        "beta": 0.5,
+        "depth": 4,
+        "method": "row_raw"
+      },
+      "row_raw__b0.5__d8": {
+        "beta": 0.5,
+        "depth": 8,
+        "method": "row_raw"
+      },
+      "row_raw__b1__d16": {
+        "beta": 1.0,
+        "depth": 16,
+        "method": "row_raw"
+      },
+      "row_raw__b1__d2": {
+        "beta": 1.0,
+        "depth": 2,
+        "method": "row_raw"
+      },
+      "row_raw__b1__d4": {
+        "beta": 1.0,
+        "depth": 4,
+        "method": "row_raw"
+      },
+      "row_raw__b1__d8": {
+        "beta": 1.0,
+        "depth": 8,
+        "method": "row_raw"
+      },
+      "row_raw__b2__d16": {
+        "beta": 2.0,
+        "depth": 16,
+        "method": "row_raw"
+      },
+      "row_raw__b2__d2": {
+        "beta": 2.0,
+        "depth": 2,
+        "method": "row_raw"
+      },
+      "row_raw__b2__d4": {
+        "beta": 2.0,
+        "depth": 4,
+        "method": "row_raw"
+      },
+      "row_raw__b2__d8": {
+        "beta": 2.0,
+        "depth": 8,
+        "method": "row_raw"
+      },
+      "row_source__b0.5__d16": {
+        "beta": 0.5,
+        "depth": 16,
+        "method": "row_source"
+      },
+      "row_source__b0.5__d2": {
+        "beta": 0.5,
+        "depth": 2,
+        "method": "row_source"
+      },
+      "row_source__b0.5__d4": {
+        "beta": 0.5,
+        "depth": 4,
+        "method": "row_source"
+      },
+      "row_source__b0.5__d8": {
+        "beta": 0.5,
+        "depth": 8,
+        "method": "row_source"
+      },
+      "row_source__b1__d16": {
+        "beta": 1.0,
+        "depth": 16,
+        "method": "row_source"
+      },
+      "row_source__b1__d2": {
+        "beta": 1.0,
+        "depth": 2,
+        "method": "row_source"
+      },
+      "row_source__b1__d4": {
+        "beta": 1.0,
+        "depth": 4,
+        "method": "row_source"
+      },
+      "row_source__b1__d8": {
+        "beta": 1.0,
+        "depth": 8,
+        "method": "row_source"
+      },
+      "row_source__b2__d16": {
+        "beta": 2.0,
+        "depth": 16,
+        "method": "row_source"
+      },
+      "row_source__b2__d2": {
+        "beta": 2.0,
+        "depth": 2,
+        "method": "row_source"
+      },
+      "row_source__b2__d4": {
+        "beta": 2.0,
+        "depth": 4,
+        "method": "row_source"
+      },
+      "row_source__b2__d8": {
+        "beta": 2.0,
+        "depth": 8,
+        "method": "row_source"
+      },
+      "source_depth_T_b1": {
+        "beta": 1.0,
+        "method": "source_depth_T_b1"
+      },
+      "source_fixedpoint_b1": {
+        "beta": 1.0,
+        "method": "source_fixedpoint_b1"
+      },
+      "source_only__b0.5__d16": {
+        "beta": 0.5,
+        "depth": 16,
+        "method": "source_only"
+      },
+      "source_only__b0.5__d2": {
+        "beta": 0.5,
+        "depth": 2,
+        "method": "source_only"
+      },
+      "source_only__b0.5__d4": {
+        "beta": 0.5,
+        "depth": 4,
+        "method": "source_only"
+      },
+      "source_only__b0.5__d8": {
+        "beta": 0.5,
+        "depth": 8,
+        "method": "source_only"
+      },
+      "source_only__b1__d16": {
+        "beta": 1.0,
+        "depth": 16,
+        "method": "source_only"
+      },
+      "source_only__b1__d2": {
+        "beta": 1.0,
+        "depth": 2,
+        "method": "source_only"
+      },
+      "source_only__b1__d4": {
+        "beta": 1.0,
+        "depth": 4,
+        "method": "source_only"
+      },
+      "source_only__b1__d8": {
+        "beta": 1.0,
+        "depth": 8,
+        "method": "source_only"
+      },
+      "source_only__b2__d16": {
+        "beta": 2.0,
+        "depth": 16,
+        "method": "source_only"
+      },
+      "source_only__b2__d2": {
+        "beta": 2.0,
+        "depth": 2,
+        "method": "source_only"
+      },
+      "source_only__b2__d4": {
+        "beta": 2.0,
+        "depth": 4,
+        "method": "source_only"
+      },
+      "source_only__b2__d8": {
+        "beta": 2.0,
+        "depth": 8,
+        "method": "source_only"
+      },
+      "zero": {
+        "method": "zero"
+      }
+    }
+  },
+  "precision": "float64",
+  "schema": "Each npz shard holds one Q, rows in direction-major, then condition order. Position index 0 predicts x2. Axes [N,T,coordinate]. states.npy axes [Q,direction,condition,physical time,coordinate].",
+  "test_access": "none",
+  "thresholds": {
+    "candidate_separation": 0.01,
+    "equivalence_abs": 1e-10,
+    "practical_nmse_difference": 0.01
+  },
+  "tie_order": [
+    "depth ascending",
+    "alpha descending",
+    "beta ascending"
+  ],
+  "timing": "CPU; all BLAS libraries one thread. Shard times include all methods and diagnostics, exclude storage.",
+  "validation": {
+    "T": 32,
+    "nd": 8,
+    "nq": 64,
+    "split": "validation",
+    "tail": 8
+  },
+  "version": "training-references-v2"
+}

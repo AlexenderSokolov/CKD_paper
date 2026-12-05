@@ -1,0 +1,31 @@
+{
+  "batch": "route-a-cpu-start-1",
+  "device": "cpu",
+  "dtype": "float64",
+  "elapsed_seconds": 2.8040368000001763,
+  "platform": "Windows-10-10.0.26300-SP0",
+  "python": "3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:27:10) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.4.4",
+  "scipy": "1.15.3",
+  "threads": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "scripts": {
+    "first_batch.py": "0c27e57d9c12acf0721b8fe6301251fee663b228d8d54c9fb7d165d8dc9d67ea",
+    "periodic.py": "4ac40a89c85df8ce5d90461b7d46a96607b2d23a6d392f4450f4b1131b441183",
+    "recovery.py": "ad35b8ae54294d9687e38eddbd4adbcb144aaaa3a826f23dd11bd33cfc4d1ab5"
+  },
+  "files": {
+    "arrays.npz": "59b73f9aee00b5247d0db71f6c71a266684b29f1c4252dfea3a2fbb5d8fc2086",
+    "periodic.json": "e98095cada3a392beab26494841e306c8c88c18c6020ba93df4c1cace6da3fd5",
+    "recovery.json": "c7abb10ad7b28888844921f254630cfa0a728fe48058373181c124f9fcc85263",
+    "summary.json": "9b3c7dc50d1f601b62f159f20a662d5f5656e0c8add13898f554b54c4400d275"
+  },
+  "pending": [
+    "M1 other kernels, baselines and high-precision grid checks",
+    "R1 RLS, window diagnostics and remaining uncertainty checks",
+    "full E0, M2, M3, training reference separation and GPU pilot"
+  ]
+}

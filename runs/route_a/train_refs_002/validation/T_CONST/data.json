@@ -1,0 +1,35 @@
+{
+  "Q": {
+    "sha256": "94b213a2b6cec05d7f0fe6cebecdf63ff27bec5d85311beec604e87a75138542",
+    "shape": [
+      64,
+      4,
+      4
+    ]
+  },
+  "conditions": {
+    "sha256": "5f07eef034c5a21fedede8ef2f970fefbcc8ea44c02fd970117dacbee5483005",
+    "shape": [
+      1,
+      2
+    ]
+  },
+  "directions": {
+    "sha256": "fd16fcf1ad7a90904055a3128bc1e929776cc4c27dfa068f769cba0c564851ad",
+    "shape": [
+      64,
+      8,
+      8
+    ]
+  },
+  "states": {
+    "sha256": "9f6eb36e151502010b8bc07108f89a8ff440ecbedcde1c67f52a436f0d4edf49",
+    "shape": [
+      64,
+      8,
+      1,
+      130,
+      4
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "same_underlying_systems_and_initials": true,
+  "unique_frozen_weight_hashes_verified": 35,
+  "e1_aggregated_rows_verified": 51200,
+  "e2_raw_vector_rows_verified": 8448,
+  "e2_summary_rows_verified": 198,
+  "independent_original_forward_replayed_endpoints": 60,
+  "independent_original_forward_max_abs_error": 2.384185791015625e-07,
+  "main_checks_passed": true,
+  "retained_precision_exception": {
+    "threshold": 0.01,
+    "observed": 0.09535496704120305,
+    "passed": false,
+    "followup": "Scale-sensitive forced outputs prompted a separate FP64 archived-adapter replay; float32 absolute-check failure remains recorded."
+  },
+  "scope": "Frozen pilot evidence only; no training or universal mechanism conclusion."
+}

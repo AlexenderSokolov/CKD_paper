@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "date": "2026-11-30",
+  "frozen_source_files": 102,
+  "original_theory_and_context_files_unchanged": 31,
+  "npz_weights_loaded_without_pickle": 70,
+  "finite_named_arrays_checked": 1990,
+  "python_files_syntax_checked": 22,
+  "authored_relative_links_checked": 38,
+  "tasks": [
+    "N0",
+    "N1",
+    "N2",
+    "N3",
+    "N4",
+    "N5",
+    "N6",
+    "N7"
+  ],
+  "checkbox_steps": 43,
+  "model_forward": {
+    "status": "not_run",
+    "reason": "PyTorch unavailable in packaging environment; original 128-system replay is Work N0."
+  },
+  "new_research_experiments": "not_run; this deliverable is an execution handoff",
+  "errors": []
+}

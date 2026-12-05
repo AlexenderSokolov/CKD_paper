@@ -1,0 +1,11 @@
+test_bcls_uses_noise_corrected_gram_and_zero_fallback (test_noise_budget.NoiseBudgetTest.test_bcls_uses_noise_corrected_gram_and_zero_fallback) ... ok
+test_conditional_process_energy_by_two_atoms (test_noise_budget.NoiseBudgetTest.test_conditional_process_energy_by_two_atoms) ... ok
+test_exact_kl_against_termwise_fraction_sum (test_noise_budget.NoiseBudgetTest.test_exact_kl_against_termwise_fraction_sum) ... ok
+test_log_lr_against_direct_gaussian_density_ratio (test_noise_budget.NoiseBudgetTest.test_log_lr_against_direct_gaussian_density_ratio) ... ok
+test_one_block_is_identical_and_eval_time_uses_two_lags (test_noise_budget.NoiseBudgetTest.test_one_block_is_identical_and_eval_time_uses_two_lags) ... ok
+test_restarts_never_form_cross_boundary_rows (test_noise_budget.NoiseBudgetTest.test_restarts_never_form_cross_boundary_rows) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.061s
+
+OK

@@ -1,0 +1,19 @@
+{
+  "seal_sha256": "48832df5b6904b2c8821a482ab5cbbe3fab75a8ff12ae2c0eec39b6a89d98e48",
+  "q_sha256": "d47c7c427f2fdf992695344e7488f91c2a9e113a866441444b6dee8ec7a43e8e",
+  "initial_sha256": "01593f35712022b2c9faa07308db51a8fbe0c3758c83b9bf2eec8a737a63d909",
+  "Q_overlap": {
+    "fit": 0,
+    "confirm": 0,
+    "dev": 0,
+    "min_distance_to_earlier_Q": 1.1442002922070214
+  },
+  "network_endpoints": 5120,
+  "quartets": 128,
+  "model_checkpoints": 10,
+  "original_archive_hashes_verified": 70,
+  "linear_diagonal_truth_mixed": 0.0,
+  "linear_I_maxabs": 2.220446049250313e-16,
+  "finite_parts_mixed": 9.980682599713097e-16,
+  "factorial_identity_mixed": 0.0
+}

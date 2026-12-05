@@ -1,0 +1,22 @@
+{
+  "frozen_before_scoring": true,
+  "decision": "2 independent Haar-uniform 4D directions for each base trajectory (Gaussian normalized rowwise).",
+  "direction_rng": "default_rng(SeedSequence([20261205,7103,q_index,initial_direction_index])).standard_normal((2,4))",
+  "panel_generators": "SeedSequence([20261205,7101,q_index]) for sign-corrected QR, SeedSequence([20261205,7102,q_index]) for 4 frozen-law energy-one initializations per system",
+  "base_current": "x_32 from original forward trajectory used for both signs and both query interfaces",
+  "lag": "-0.4*x_32 +/- radius*u, with radius=sqrt(1-0.84*||x_32||^2) or fixed .25",
+  "native": "derive each sign's x_0..x_30 by inverse recurrence, run original model on x_0..x_32; same-shell is the primary result",
+  "frozen_history_query": "build one cache per original forward trajectory and vary only query slot. The old bank is separate from both reconstructed prefixes and shares x_32 by construction; it is not an independent unconditional draw.",
+  "targets": "computed separately at evaluation; frozen-input prefix ends at x_32",
+  "references": "four-step analytic matched-row CKD reference evaluated on each corresponding model history; untrained prescribed tied network independently verifies it; source_online on each same history is supplemental",
+  "metrics": "relative paired error, truth cosine, gain, absolute and truth-normalized paired distance to CKD4, coordinate MSE averaged over both query signs, native base trajectory terminal error supplementary",
+  "uncertainty": "shared crossed percentile bootstrap, 4096 draws, RNG 20261206; resample 16 systems and 5 training-seed indices independently then cross. Deterministic references use only the system sample. Average initial and query directions within clusters. Use identical bootstrap draws for all paired contrasts.",
+  "matched_chord_amendment": {
+    "timing": "Initial two-condition process launched. No outcomes inspected before choosing control.",
+    "condition": "same_energy_matched_chord_0p25",
+    "lag": "-0.4*x_32 + sqrt(rho^2-.25^2)*u +/- .25*q",
+    "u": "draw another (2,4) Gaussian array from same per-trajectory query RNG immediately after drawing 2 original directions, Gram-Schmidt project each row perpendicular to corresponding q and normalize.",
+    "feasibility": "All 64 independent base trajectories have rho>=.25; rho range [0.308026,0.987899].",
+    "specific_comparison": "Same direction, truth vector and displacement as off-shell .25 condition. Midpoint changes; this does not isolate a pure causal energy effect."
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "master": 20261205,
+  "channels": {
+    "dev": [
+      8501,
+      8502,
+      8
+    ],
+    "confirm": [
+      8601,
+      8602,
+      32
+    ]
+  },
+  "train_seeds": [
+    2001,
+    2002,
+    2003,
+    2004,
+    2005
+  ],
+  "models": [
+    "transformer_raw",
+    "transformer_pair"
+  ],
+  "input_indices": {
+    "history": [
+      0,
+      31
+    ],
+    "current": 32,
+    "answer": 33,
+    "pairing": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        7
+      ]
+    ]
+  },
+  "primary": [
+    "transformer_raw",
+    "H_bar"
+  ],
+  "fixed_ckd": {
+    "depth": 4,
+    "tau": 0.4,
+    "refit": false
+  },
+  "bootstrap": {
+    "key": [
+      20261205,
+      8701
+    ],
+    "draws": 4000,
+    "unit": "Q x seed; all four pairs stay grouped",
+    "interval": "2.5 and 97.5 percentiles; shared draws for pairwise contrasts"
+  },
+  "floor": 1e-12,
+  "effect_size": "sqrt(effect sum of squares / native four-endpoint sum of squares)",
+  "confirmation_metrics": [
+    "effect_rms",
+    "effect_size",
+    "R",
+    "cosine",
+    "gain",
+    "abs_rms",
+    "delta_R",
+    "linear_residual_R",
+    "linear_residual_cosine",
+    "linear_residual_gain",
+    "physical errors on diagonal only"
+  ],
+  "confirm_uses_frozen_raw_weights": true,
+  "hashes": {
+    "old_lock": "14c69c92c8e747270cc6b8d11b77332ba01ef6bcb46818eb7a893910cf7baa14",
+    "old_params": "dfbc8d799ad855d51e7e39c799b92ca848732bdef50945bc1a63bbc03c8958e8",
+    "old_confirm_checks": "4cd2be174c4ba2fcb793a46737f1270bf7f5822744560c358f9f2afbc92a7f41",
+    "plan": "d4e5fc0671987e56676d3aac74a38ed6657b6752aa0e9f30eb34973e63314b7b",
+    "inherited_code": {
+      "ckd_family.py": "e5d649c32f634573a6772e4bffb4baa837ebe1d1447570f1d7efd1f419821fc5",
+      "data_panel.py": "0dcec290a2983c7e11a413c046b0527fd3189caa94de60a2d880166a1afc53c5",
+      "common.py": "b050bdd93676ee0b4cc6a9f08a33993458f90e2c035087d3f51be39cc0eb6abe",
+      "archive:train_data.py": "90ee8cc77475103c8cb06a9167fd26dc44b577be3397faa7a4762e5918955ce7",
+      "archive:train_models.py": "55824437456ad756fdf92517bce051cd815b8647f9d52e32282f74f61096f4f7",
+      "archive:frozen_adapter.py": "39d3da339adfb364f040cdf317f0b719a431f91c3690fe16370740e69bbd82de"
+    },
+    "local_code": {
+      "analyze.py": "0e510bad85844ae41bf833853df75d453b7a82ed2439d7f1c3c9f787430f968d",
+      "run.py": "2ebc223889d202395ca4f0937bf986e97a5e8aa5d382fe754f4e9c1fc48e5e1d",
+      "test_contract.py": "c96eefe10b204cb9cf8ccd65174eb72d029af64ef09ec148017c293070a29883"
+    }
+  },
+  "development_audit": "a804f7fb85cfb6deb66455fe3abc4f58181f334625f2514cb670b601509a9fd2"
+}

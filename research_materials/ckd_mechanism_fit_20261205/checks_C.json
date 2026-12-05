@@ -1,0 +1,91 @@
+{
+  "mixed_tolerance": 1e-10,
+  "checks": {
+    "operator_replay": 0.0,
+    "interaction_from_operator_and_forcing": 1.9522622095948934e-15,
+    "interaction_energy": 8.290438426995014e-16,
+    "joint_vector": 7.066702113540573e-16,
+    "sum_terms": 3.62228831079211e-14,
+    "nonadditive_from_terms": 5.906429385643527e-15,
+    "archived_nmse": 3.4995660788387504e-16,
+    "archived_mse": 2.8701139947942443e-16,
+    "CKD_1_1_recursion_error": 1.0561990704084196e-15,
+    "CKD_1_1_unroll_error": 1.0561990704084196e-15,
+    "joint_recursion_error": 1.026253971837779e-15,
+    "joint_unroll_error": 1.026253971837779e-15
+  },
+  "old_rows_replayed": 10240,
+  "trajectory_cases": 10240,
+  "recurrence_rows": 81920,
+  "old_panel": {
+    "T_CONST": {
+      "Q_sha256": "4e53275f0467301e9676398a2c86decdc1c62394edc0fc416b905bdcc9db0f17",
+      "initial_directions_sha256": "25e4e5243bc7ec8220d5d678dcfee18143c066b2d4db19aa1c36d9d4f0a76208",
+      "max_Q_orthogonality_error": 7.771561172376096e-16,
+      "max_initial_energy_error": 4.440892098500626e-16,
+      "visible_states": "x0 through x32",
+      "targets": "x2 through x33, last 8 are x26 through x33",
+      "n_histories": 64,
+      "grid": [
+        [
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    "T_VAR": {
+      "Q_sha256": "4e53275f0467301e9676398a2c86decdc1c62394edc0fc416b905bdcc9db0f17",
+      "initial_directions_sha256": "25e4e5243bc7ec8220d5d678dcfee18143c066b2d4db19aa1c36d9d4f0a76208",
+      "max_Q_orthogonality_error": 7.771561172376096e-16,
+      "max_initial_energy_error": 4.440892098500626e-16,
+      "visible_states": "x0 through x32",
+      "targets": "x2 through x33, last 8 are x26 through x33",
+      "n_histories": 576,
+      "grid": [
+        [
+          0.98,
+          0.5
+        ],
+        [
+          0.98,
+          1.0
+        ],
+        [
+          0.98,
+          2.0
+        ],
+        [
+          0.995,
+          0.5
+        ],
+        [
+          0.995,
+          1.0
+        ],
+        [
+          0.995,
+          2.0
+        ],
+        [
+          1.0,
+          0.5
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          2.0
+        ]
+      ]
+    }
+  },
+  "original_weight_count": 70,
+  "old_sources": {
+    "run.py": "c947235d65f35489d3852154b9487c3adb556231a7acbaafd04c5782023d2826",
+    "effective_coefficients.json": "7c7617792d6f06fc3ea1ca425b794312598b55f76dae24697b037dfd2631c52c",
+    "system_cell_scores.csv.gz": "56ac611e754349684538750afd2701866a0c957bc897cb3367cbebe2a3a5116e",
+    "verification.json": "a76c6658c4a794d9113bc5af64ae748250501776cbd8c7ee015df3a64ee39ae4"
+  }
+}

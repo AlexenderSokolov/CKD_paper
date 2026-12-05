@@ -1,0 +1,29 @@
+{
+  "all_archived_sha256_match": true,
+  "archived_files": 549,
+  "archived_bytes": 263520014,
+  "compatibility_paths": 31,
+  "training_performed": false,
+  "new_experimental_samples": false,
+  "transport": {
+    "scientific_originals": 15,
+    "transport_parts": 73,
+    "restored_now": 0,
+    "all_part_and_original_hashes_match": true
+  },
+  "frozen_weights_verified": 70,
+  "prior_fitted_parameters_verified": 10,
+  "replayed_native_endpoints": 8,
+  "native_endpoint_max_abs_error": {
+    "transformer_raw": 0.0,
+    "transformer_pair": 0.0
+  },
+  "recomputed_relative_error_points": 32,
+  "relative_error_max_abs_difference": 4.440892098500626e-16,
+  "closeout_contract_tests": "5 passed",
+  "runtime": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "torch": "2.8.0+cpu"
+  }
+}

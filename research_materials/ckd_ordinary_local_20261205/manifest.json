@@ -1,0 +1,144 @@
+{
+  "experiment": "ckd_ordinary_local_20261205",
+  "environment": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "torch": "2.8.0+cpu",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8"
+  },
+  "input_archives": {
+    "CKD_Focused_Pilot_2026-12-05.zip": {
+      "sha256": "7058feaff38e5a6582bae7cefe0d5bee6c79f7bf91c64265f0a417d753aee153",
+      "bytes": 11843746
+    },
+    "CKD_Next_Work_Package_2026-11-30.zip": {
+      "sha256": "7f1162d62b393ea0a5ae908e944fc48d51bf040cf513fbf24ddcac8d02396d5a",
+      "bytes": 24133626
+    },
+    "CKD_Mechanism_Fit_2026-12-05.zip": {
+      "sha256": "d0d2148d6a41c382cf120a27127886c508e6b3afc6d8d8b8da9d1807646fabf4",
+      "bytes": 106624401
+    }
+  },
+  "reproducibility": {
+    "tests": 4,
+    "seconds_cpu": 10.051,
+    "byte_identical": [
+      "protocol.json",
+      "checks.json",
+      "development_checks.json",
+      "confirmation_checks.json",
+      "endpoints.npz",
+      "summary.csv",
+      "per_seed.csv",
+      "effects.csv",
+      "effect_comparison.png"
+    ],
+    "independent": {
+      "raw_history_R": 0.4274809679,
+      "known_Q_raw_history_R": 0.1872691688,
+      "raw_R_percentile_CI": [
+        0.3905909223,
+        0.4656111585
+      ],
+      "paired_fitted_vs_known_Q_percentile_CI": [
+        0.2014664862,
+        0.282721867
+      ],
+      "finite_parts_max_abs": 1.55e-15,
+      "native_checkpoints_spot_replayed": 10
+    }
+  },
+  "items": {
+    "experiments/ckd_ordinary_local_20261205/analyze.py": {
+      "sha256": "0e510bad85844ae41bf833853df75d453b7a82ed2439d7f1c3c9f787430f968d",
+      "bytes": 11760
+    },
+    "experiments/ckd_ordinary_local_20261205/presentation/render_effects.py": {
+      "sha256": "729c93e0cfe630a1d13050b791c1cb94f03acbd6d099625af789d4bd2fbe34f4",
+      "bytes": 2690
+    },
+    "experiments/ckd_ordinary_local_20261205/run.py": {
+      "sha256": "2ebc223889d202395ca4f0937bf986e97a5e8aa5d382fe754f4e9c1fc48e5e1d",
+      "bytes": 15199
+    },
+    "experiments/ckd_ordinary_local_20261205/test_contract.py": {
+      "sha256": "c96eefe10b204cb9cf8ccd65174eb72d029af64ef09ec148017c293070a29883",
+      "bytes": 2197
+    },
+    "experiments/ckd_mechanism_fit_20261205/common.py": {
+      "sha256": "b050bdd93676ee0b4cc6a9f08a33993458f90e2c035087d3f51be39cc0eb6abe",
+      "bytes": 2924
+    },
+    "experiments/ckd_mechanism_fit_20261205/data_panel.py": {
+      "sha256": "0dcec290a2983c7e11a413c046b0527fd3189caa94de60a2d880166a1afc53c5",
+      "bytes": 2998
+    },
+    "experiments/ckd_mechanism_fit_20261205/ckd_family.py": {
+      "sha256": "e5d649c32f634573a6772e4bffb4baa837ebe1d1447570f1d7efd1f419821fc5",
+      "bytes": 3764
+    },
+    "research_materials/ckd_mechanism_fit_20261205/fit_lock.json": {
+      "sha256": "14c69c92c8e747270cc6b8d11b77332ba01ef6bcb46818eb7a893910cf7baa14",
+      "bytes": 10610
+    },
+    "research_materials/ckd_mechanism_fit_20261205/fitted_params.csv": {
+      "sha256": "dfbc8d799ad855d51e7e39c799b92ca848732bdef50945bc1a63bbc03c8958e8",
+      "bytes": 5662
+    },
+    "research_materials/ckd_mechanism_fit_20261205/checks_B.json": {
+      "sha256": "4cd2be174c4ba2fcb793a46737f1270bf7f5822744560c358f9f2afbc92a7f41",
+      "bytes": 10120
+    },
+    "research_materials/ckd_ordinary_local_20261205/EXECUTION_PLAN.md": {
+      "sha256": "d4e5fc0671987e56676d3aac74a38ed6657b6752aa0e9f30eb34973e63314b7b",
+      "bytes": 10457
+    },
+    "research_materials/ckd_ordinary_local_20261205/REPRODUCE.md": {
+      "sha256": "21b8bdc35850502b23e84e5746f2cbc5f1622980fe9c3efd359cb9005286c0a0",
+      "bytes": 4106
+    },
+    "research_materials/ckd_ordinary_local_20261205/RESULTS.md": {
+      "sha256": "59a933d286710b3d5b68e39621c701849fc0f6b267814761ca4c10b73f15aee2",
+      "bytes": 7039
+    },
+    "research_materials/ckd_ordinary_local_20261205/checks.json": {
+      "sha256": "06f611d836715e0038406b9bc7520ad7961c01deb58e09256836479252632f53",
+      "bytes": 11399
+    },
+    "research_materials/ckd_ordinary_local_20261205/confirmation_checks.json": {
+      "sha256": "260a2ca2c29679ac04de0393db71c299b3fa39a6ad173849984b9d1d8c4c917f",
+      "bytes": 659
+    },
+    "research_materials/ckd_ordinary_local_20261205/development_checks.json": {
+      "sha256": "a804f7fb85cfb6deb66455fe3abc4f58181f334625f2514cb670b601509a9fd2",
+      "bytes": 4640
+    },
+    "research_materials/ckd_ordinary_local_20261205/effect_comparison.png": {
+      "sha256": "8b7bd41a08249a4d3779842f0bf41c9df12785274676a696087b0e12893ff2db",
+      "bytes": 112390
+    },
+    "research_materials/ckd_ordinary_local_20261205/effects.csv": {
+      "sha256": "8fefeababa084da20b00ea2b9f0479d08d771c7cfd3c83ab6af86393d0e84a67",
+      "bytes": 3669877
+    },
+    "research_materials/ckd_ordinary_local_20261205/endpoints.npz": {
+      "sha256": "760152e0e704640f2367b276b041a4390530578c8225b113318adec4aaca0080",
+      "bytes": 1198417
+    },
+    "research_materials/ckd_ordinary_local_20261205/per_seed.csv": {
+      "sha256": "4c52364021df8b20c10e7e24c2992b3b5d7aaebc880dfac678c4e07d28c77bcd",
+      "bytes": 79894
+    },
+    "research_materials/ckd_ordinary_local_20261205/protocol.json": {
+      "sha256": "48832df5b6904b2c8821a482ab5cbbe3fab75a8ff12ae2c0eec39b6a89d98e48",
+      "bytes": 2671
+    },
+    "research_materials/ckd_ordinary_local_20261205/summary.csv": {
+      "sha256": "bed414d0b36b4ecce04e85cd19b7f1ff0037a13085f333f5a4915ffac4d9cd93",
+      "bytes": 16254
+    }
+  }
+}

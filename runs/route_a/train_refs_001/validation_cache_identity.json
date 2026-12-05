@@ -1,0 +1,16 @@
+{
+  "T_CONST": {
+    "Q": true,
+    "conditions": true,
+    "development_validation_disjoint": true,
+    "directions": true,
+    "states": true
+  },
+  "T_VAR": {
+    "Q": true,
+    "conditions": true,
+    "development_validation_disjoint": true,
+    "directions": true,
+    "states": true
+  }
+}

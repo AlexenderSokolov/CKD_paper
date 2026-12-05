@@ -1,0 +1,216 @@
+{
+  "scientific_disposition": "retain source on fixed comparison; close the experimental line",
+  "hashes_verified": 92,
+  "locked_checkpoint_hashes_verified": 70,
+  "test_cases_passed": 5,
+  "panels": {
+    "old": {
+      "legal_energy_vs_one": 7.66053886991358e-15,
+      "historical_weights": 1.0547118733938987e-15,
+      "all_four_historical_states": 4.884981308350689e-15,
+      "stored_endpoints_vs_independent_ckd": 1.1102230246251565e-15,
+      "delta_H_plus_P": 4.218847493575595e-15,
+      "legal_endpoints": 2.886579864025407e-15
+    },
+    "new": {
+      "legal_energy_vs_one": 1.2212453270876722e-14,
+      "historical_weights": 1.2212453270876722e-15,
+      "all_four_historical_states": 4.551914400963142e-15,
+      "stored_endpoints_vs_independent_ckd": 1.1102230246251565e-15,
+      "delta_H_plus_P": 5.218048215738236e-15,
+      "legal_endpoints": 3.4416913763379853e-15
+    }
+  },
+  "paired_results": {
+    "old/raw/H_bar": {
+      "source": 0.42748096794143303,
+      "row_raw": 0.5114236549110329,
+      "delta": 0.08394268696959989,
+      "ci95": [
+        0.06440834958920974,
+        0.10410795433423778
+      ],
+      "relative_improvement": -0.1963659046011621
+    },
+    "old/raw/P_bar": {
+      "source": 0.6478420053988079,
+      "row_raw": 0.7664550781135837,
+      "delta": 0.11861307271477584,
+      "ci95": [
+        0.08864188384754695,
+        0.1553016437817064
+      ],
+      "relative_improvement": -0.18308950596952767
+    },
+    "old/raw/I": {
+      "source": 2.1858199495020623,
+      "row_raw": 2.568420503708613,
+      "delta": 0.3826005542065509,
+      "ci95": [
+        0.23758629114545823,
+        0.5337857601530752
+      ],
+      "relative_improvement": -0.1750375433684319
+    },
+    "old/raw/centered": {
+      "source": 0.5319149241327298,
+      "row_raw": 0.6320489470438717,
+      "delta": 0.10013402291114193,
+      "ci95": [
+        0.07890734804871494,
+        0.1225371730103503
+      ],
+      "relative_improvement": -0.18825195227302038
+    },
+    "old/pair/H_bar": {
+      "source": 0.4240219849530388,
+      "row_raw": 0.512035962534063,
+      "delta": 0.08801397758102425,
+      "ci95": [
+        0.06780800384801745,
+        0.10881315827616432
+      ],
+      "relative_improvement": -0.20756937306156886
+    },
+    "old/pair/P_bar": {
+      "source": 0.6449006932331327,
+      "row_raw": 0.7718167613974842,
+      "delta": 0.12691606816435153,
+      "ci95": [
+        0.0965258459582825,
+        0.15986476365888913
+      ],
+      "relative_improvement": -0.19679939794772583
+    },
+    "old/pair/I": {
+      "source": 2.5789357037309797,
+      "row_raw": 3.065522874640647,
+      "delta": 0.4865871709096674,
+      "ci95": [
+        0.3228017630575477,
+        0.6490171461256956
+      ],
+      "relative_improvement": -0.18867751150434486
+    },
+    "old/pair/centered": {
+      "source": 0.5284590111976278,
+      "row_raw": 0.6345568474975811,
+      "delta": 0.10609783629995329,
+      "ci95": [
+        0.0841447799143529,
+        0.12916616733926678
+      ],
+      "relative_improvement": -0.2007683359576129
+    },
+    "new/raw/H_bar": {
+      "source": 0.4116375792648008,
+      "row_raw": 0.515147929632076,
+      "delta": 0.10351035036727518,
+      "ci95": [
+        0.08104729551678708,
+        0.12490009008958937
+      ],
+      "relative_improvement": -0.2514599142093594
+    },
+    "new/raw/P_bar": {
+      "source": 0.6535531139847963,
+      "row_raw": 0.7968636458912444,
+      "delta": 0.14331053190644805,
+      "ci95": [
+        0.10269980655620113,
+        0.18671232099506435
+      ],
+      "relative_improvement": -0.21927908970193033
+    },
+    "new/raw/I": {
+      "source": 2.1657449406093376,
+      "row_raw": 2.3933602834739234,
+      "delta": 0.22761534286458573,
+      "ci95": [
+        0.06555726148290462,
+        0.3768226033687337
+      ],
+      "relative_improvement": -0.10509794509807135
+    },
+    "new/raw/centered": {
+      "source": 0.5296822478516733,
+      "row_raw": 0.6438282663002327,
+      "delta": 0.11414601844855943,
+      "ci95": [
+        0.08972114747447146,
+        0.1367642348667376
+      ],
+      "relative_improvement": -0.21549904477924597
+    },
+    "new/pair/H_bar": {
+      "source": 0.4106624370136324,
+      "row_raw": 0.5162104005074897,
+      "delta": 0.10554796349385726,
+      "ci95": [
+        0.08329950450621737,
+        0.1270470382992744
+      ],
+      "relative_improvement": -0.2570187920312601
+    },
+    "new/pair/P_bar": {
+      "source": 0.6535336111985248,
+      "row_raw": 0.8095380103479144,
+      "delta": 0.15600439914938957,
+      "ci95": [
+        0.11540184751730732,
+        0.1977215242714504
+      ],
+      "relative_improvement": -0.238709067867666
+    },
+    "new/pair/I": {
+      "source": 2.47574215415119,
+      "row_raw": 2.7944996450011446,
+      "delta": 0.31875749084995464,
+      "ci95": [
+        0.1433022813805695,
+        0.48568747306515436
+      ],
+      "relative_improvement": -0.12875229769605823
+    },
+    "new/pair/centered": {
+      "source": 0.5270456755685051,
+      "row_raw": 0.6479313599451099,
+      "delta": 0.12088568437660474,
+      "ci95": [
+        0.09651191617853248,
+        0.1440020858192034
+      ],
+      "relative_improvement": -0.22936472108647843
+    }
+  },
+  "new_q_min_frobenius_distance": {
+    "mechanism_fit": 1.0580184422033532,
+    "mechanism_confirmation": 1.0085878864273259,
+    "ordinary_development": 1.2375576911121509,
+    "ordinary_confirmation": 0.8762097461683998,
+    "train": 0.8700376771019229,
+    "validation": 0.8328291490169148,
+    "test": 0.9890625041869038,
+    "pilot_train": 1.513832370421847,
+    "pilot_validation": 1.501618378380468
+  },
+  "closeout_assessment": {
+    "critical": [],
+    "important": [],
+    "minor": [],
+    "declined_to_judge": [
+      "network-internal attention rule",
+      "legal prediction improvement from quartet errors",
+      "extension to other depths, kernels or populations",
+      "independent external timestamp of protocol lock"
+    ],
+    "audit_scope": "No neural-network forward, new samples for inference, or parameter fitting. Direct resampling uses array indices and fixed archived endpoints. Uniformly centered four-cell vectors used for combined errors."
+  },
+  "old_development_archived_source_maxabs": 0.0,
+  "new_input_regeneration": {
+    "Q": "bit-identical",
+    "initials": "bit-identical",
+    "observed": "bit-identical",
+    "legal_truth": "bit-identical"
+  }
+}

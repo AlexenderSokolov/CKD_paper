@@ -1,0 +1,6111 @@
+{
+  "weights": [
+    {
+      "arm": "T_CONST",
+      "method": "tied_exact",
+      "seed": "2001",
+      "best_epoch": "60",
+      "checkpoint_sha256": "f9921f912fa769ae146294dc4a821c60fb9ddc5587e1cdd38f3b233c009a545c",
+      "weights_sha256": "0d3c647dec31536dd39d6900059ca7f1c919f063469433f224c0a92f95cb9762",
+      "file": "weights/T_CONST/tied_exact__2001.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_exact",
+      "seed": "2002",
+      "best_epoch": "44",
+      "checkpoint_sha256": "fe7194c670c90bb3c0c2f8b452e7240ae84f906949daf499919a7437a953f6b0",
+      "weights_sha256": "aec21c6e7e990c6b1947f07a934a3961d27e6a81e52b530c577d6c4bb203f73c",
+      "file": "weights/T_CONST/tied_exact__2002.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_exact",
+      "seed": "2003",
+      "best_epoch": "76",
+      "checkpoint_sha256": "cac4acd58bbd6e85f186b8bca89e4e524968d0ba82912022a93f309c246a5a07",
+      "weights_sha256": "2587154ea50bd737d22a60d0abf4d5fe632b262d48483fe68a3792e8f98e354c",
+      "file": "weights/T_CONST/tied_exact__2003.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_exact",
+      "seed": "2004",
+      "best_epoch": "52",
+      "checkpoint_sha256": "c8833c7eb3151694fd5333e1705586cf752446b91d997a70bdbec32566adae10",
+      "weights_sha256": "93875fa436e6b1bf3be1e2b97630d81e89b79717bc668c9bb23714e3ea6689aa",
+      "file": "weights/T_CONST/tied_exact__2004.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_exact",
+      "seed": "2005",
+      "best_epoch": "81",
+      "checkpoint_sha256": "a32d3d97102bb923e063d03e98e3a879ec40c0bb2dc3c38804a1db73b0b5a383",
+      "weights_sha256": "c15854f34a5cc9a92b803e0e2b1e3d50cb5dd1020c1fd9bee8c592beff0c9c0d",
+      "file": "weights/T_CONST/tied_exact__2005.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_perturbed",
+      "seed": "2001",
+      "best_epoch": "60",
+      "checkpoint_sha256": "6adff9ac42fbbcfac52002c6a27bd6ef2556a2663dfab1448d8bf884e815d040",
+      "weights_sha256": "21e1308ee1f8e817a9ea1e3815461cd7eade6683fae80811524b62d601906a17",
+      "file": "weights/T_CONST/tied_perturbed__2001.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_perturbed",
+      "seed": "2002",
+      "best_epoch": "44",
+      "checkpoint_sha256": "a22dff110de0b99fcf729e107fa5e89fbf11053d00656e0c84e990f6421e7e88",
+      "weights_sha256": "9b26269c453694da22e4430c5b5c72c33624cb7b1081d7f57d076355500e9fd6",
+      "file": "weights/T_CONST/tied_perturbed__2002.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_perturbed",
+      "seed": "2003",
+      "best_epoch": "76",
+      "checkpoint_sha256": "04e33eaf9f1b98df4a077ed3d3f72712bee6835a5be1ae44b93a50f104a05e35",
+      "weights_sha256": "5349a877e28a25a32d3134f6da5cee73364fe89df244b1bb35a042ccbffb3196",
+      "file": "weights/T_CONST/tied_perturbed__2003.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_perturbed",
+      "seed": "2004",
+      "best_epoch": "52",
+      "checkpoint_sha256": "cdfb9b34c7b212026687b98b770ec9a109a5dfd1ca8ba0dd550ebf8f28205817",
+      "weights_sha256": "36d019e8f728fdded089c0a39a6ba15e9f686f9feaa4ce809245e75b0eb9750d",
+      "file": "weights/T_CONST/tied_perturbed__2004.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_perturbed",
+      "seed": "2005",
+      "best_epoch": "81",
+      "checkpoint_sha256": "dd08fb2c0eed2057521e50e6b0a498aca3d10509445bb9a9c9a920459de3f58e",
+      "weights_sha256": "8d9acfefd5d7314290102703e3af2f01d12d017c40e54f9cd010c5e6043304c1",
+      "file": "weights/T_CONST/tied_perturbed__2005.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_xavier",
+      "seed": "2001",
+      "best_epoch": "100",
+      "checkpoint_sha256": "b80e0a32f7f26a6de7c96ef3df488d0b8250de0ac48a0d49faa9ce2a7b772711",
+      "weights_sha256": "581ed2bb949381203f565e7cad32b6856db5d285d4d49da926333df7d7e67c1d",
+      "file": "weights/T_CONST/tied_xavier__2001.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_xavier",
+      "seed": "2002",
+      "best_epoch": "100",
+      "checkpoint_sha256": "a6c6e9865a9e50624eaf3b4fffe45d0cfdc05ef80ce1cac6bf462fdaa6c2d366",
+      "weights_sha256": "451726ecc3b73dc7663509ac7b5db22004a92d33465d5f67e722058f9f246d65",
+      "file": "weights/T_CONST/tied_xavier__2002.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_xavier",
+      "seed": "2003",
+      "best_epoch": "100",
+      "checkpoint_sha256": "3505e205ce8f1a76127a29a9b142b50cb2091ae75c2fde5966fe594dc41ac672",
+      "weights_sha256": "230fc90bc0aadf09dbc5f5579c208a6d8469761c7c6b9ab0424b1b17ded179e4",
+      "file": "weights/T_CONST/tied_xavier__2003.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_xavier",
+      "seed": "2004",
+      "best_epoch": "100",
+      "checkpoint_sha256": "43025ca76f7e1ee9cead52b7a0a22be21b59a59210416cc745578aae1fc64f1a",
+      "weights_sha256": "7e47dcbc3660f0772550e87d9e53eefe254bb1cb672518d9bed6da8a9ba59a95",
+      "file": "weights/T_CONST/tied_xavier__2004.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_xavier",
+      "seed": "2005",
+      "best_epoch": "100",
+      "checkpoint_sha256": "81fb9cb02b1f476c823bf891266f47a083bab0aff234bdfb7a9b95fc63d5db17",
+      "weights_sha256": "1fc186cf9fea22f147dc9380976791af4427e05dd1688a33b46cc31a3a2dd5f7",
+      "file": "weights/T_CONST/tied_xavier__2005.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_pair",
+      "seed": "2001",
+      "best_epoch": "100",
+      "checkpoint_sha256": "8864cbdf527c757275fae42d0272d7d242a64e489a66d10f5dbf691fca237fc9",
+      "weights_sha256": "ca6e3ef0a1da5d8b56008c580bf9e116131d3b86cae45a8b989ff2e8269521a6",
+      "file": "weights/T_CONST/transformer_pair__2001.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_pair",
+      "seed": "2002",
+      "best_epoch": "98",
+      "checkpoint_sha256": "9bf162d9fb8874a0fe4a85d8712648b5b0204bae051bf71eb2729d859dd6b9ab",
+      "weights_sha256": "12fbc4339be33cf10efc6799d36a6f7026cddf86f168f1b463e37227f08e85b3",
+      "file": "weights/T_CONST/transformer_pair__2002.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_pair",
+      "seed": "2003",
+      "best_epoch": "100",
+      "checkpoint_sha256": "1080b2bf95018e77d552b4e4e7410493028d1cf3b3448ad5e7bccd7de53e8bd4",
+      "weights_sha256": "8dd20a6623771edd10b69cddaf6410b4c7497b1f23c76bf8877416b7cfcc19fd",
+      "file": "weights/T_CONST/transformer_pair__2003.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_pair",
+      "seed": "2004",
+      "best_epoch": "100",
+      "checkpoint_sha256": "4df8a2127f05bf1df66bd227e7949b0939800d457c70061a76181ad2a9da7905",
+      "weights_sha256": "934267c6bddcdae75823e0a25cb32d013898034e7e0358e8a59d49c22fa15482",
+      "file": "weights/T_CONST/transformer_pair__2004.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_pair",
+      "seed": "2005",
+      "best_epoch": "96",
+      "checkpoint_sha256": "4eb5c976de821c3d03a8f0a97ce2ea95e98175da92b289be36d1208c384df6bc",
+      "weights_sha256": "973ec249814ad4446226747385de86592ebe90f45afc3b7b03168fff92c0614c",
+      "file": "weights/T_CONST/transformer_pair__2005.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_prepared",
+      "seed": "2001",
+      "best_epoch": "100",
+      "checkpoint_sha256": "e7967db0784266be8f8c923cf90c91650446de3ec69c3aab1a78df5d46174e5a",
+      "weights_sha256": "1ba7e8d2866c18c31a1dbc1ddcd58dd05a6fbdbcccfde5c0cc50a6b4bee41b65",
+      "file": "weights/T_CONST/transformer_prepared__2001.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_prepared",
+      "seed": "2002",
+      "best_epoch": "97",
+      "checkpoint_sha256": "b00d0bfda1ff0fe354fe6886f6f157a4a332ba4bc7920e1567b8e935334d6e46",
+      "weights_sha256": "2714b1ad51865e998f7605517660ee73294fd86d5e79d993c1c33330fe942013",
+      "file": "weights/T_CONST/transformer_prepared__2002.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_prepared",
+      "seed": "2003",
+      "best_epoch": "100",
+      "checkpoint_sha256": "38d2a1151b4cb5115f92611999da2660f4e8154730925b7bbe8cc5a1aacab4b9",
+      "weights_sha256": "23a27c01c028c44a25708c8ae26e08b92f70f6fe397271b27a5513d8ca2fe25a",
+      "file": "weights/T_CONST/transformer_prepared__2003.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_prepared",
+      "seed": "2004",
+      "best_epoch": "100",
+      "checkpoint_sha256": "9748e422c400ac6a6de7d3f9ecf59dab3807515a30c4748ea46e8ca4c3304680",
+      "weights_sha256": "580d77e1e9a050ad33332d8831408c3235839ac2ebf7d3b77da3d889a8ded835",
+      "file": "weights/T_CONST/transformer_prepared__2004.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_prepared",
+      "seed": "2005",
+      "best_epoch": "97",
+      "checkpoint_sha256": "aaf85cb8600397da16fda6091d96fdfa60ce469391e4d3f75a5c43f6de3f0b27",
+      "weights_sha256": "aeccbfc697a9b3582ca9cf2e09df0cfa3c6a529725ab562ca35ee29704bf2aff",
+      "file": "weights/T_CONST/transformer_prepared__2005.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_prepared_small",
+      "seed": "2001",
+      "best_epoch": "100",
+      "checkpoint_sha256": "f95a1b17bfb55110cd3de3d4f733849075fa1ab67995dc255fa9ae7acbe98229",
+      "weights_sha256": "f983f5d29a064da52a0abff5f671032ea5696de77a36ca1aaadb91357465a2e7",
+      "file": "weights/T_CONST/transformer_prepared_small__2001.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_prepared_small",
+      "seed": "2002",
+      "best_epoch": "100",
+      "checkpoint_sha256": "7d7c6216911b19f076d43a467890e91effeca4d628e5deb052ccf88c27667f36",
+      "weights_sha256": "0e3ed7c3c4614af1229a8c69a9f8d92024fa6e64c01f0ac6ff367be23e59bfd4",
+      "file": "weights/T_CONST/transformer_prepared_small__2002.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_prepared_small",
+      "seed": "2003",
+      "best_epoch": "99",
+      "checkpoint_sha256": "8de2275ee5f07157c045075f4fbbdeaf30debab79c818df611ce6251327e100c",
+      "weights_sha256": "87d0cfc5ef660a7b771c6640e159e6e6d1d3e1444f06c6a22265db2d2eb3f4e6",
+      "file": "weights/T_CONST/transformer_prepared_small__2003.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_prepared_small",
+      "seed": "2004",
+      "best_epoch": "100",
+      "checkpoint_sha256": "ce9096045a87cf553f5827c460c91fa6af2cfd09d871e026171e7c63f4bd538c",
+      "weights_sha256": "3e534eb65178d55caa35848bae38b7e3f7f830cee18d3d3487908ff2b5018ef2",
+      "file": "weights/T_CONST/transformer_prepared_small__2004.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_prepared_small",
+      "seed": "2005",
+      "best_epoch": "100",
+      "checkpoint_sha256": "c4a7ac1f544468135ec307609c7d74523f34fdbb6c670175172f63a6a6ec482d",
+      "weights_sha256": "a1ee68e40103b5c60b771a29cdc130c81c07df3f8c3a3ce26f9e56fdeeb05397",
+      "file": "weights/T_CONST/transformer_prepared_small__2005.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_raw",
+      "seed": "2001",
+      "best_epoch": "96",
+      "checkpoint_sha256": "4c1a38210741de1e9fabd51ca86e74b0e721f408c3970776413ef757483c60b1",
+      "weights_sha256": "1bd87ebd1f44471479a5e92540d7d48bc739250294079663d5bb8ec4fb363991",
+      "file": "weights/T_CONST/transformer_raw__2001.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_raw",
+      "seed": "2002",
+      "best_epoch": "98",
+      "checkpoint_sha256": "adc0f138c231a4ef6cbacd09b1784062256f2c666ad861130d1d0631685a05cc",
+      "weights_sha256": "c0e771394512da3c2fae7c4f3c80ed62e795866d845d45c0682d634da5e7fbd6",
+      "file": "weights/T_CONST/transformer_raw__2002.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_raw",
+      "seed": "2003",
+      "best_epoch": "100",
+      "checkpoint_sha256": "264675bb11a12bc02f38d3d58ac82742d130e7f8831a837bfa325e3154321af6",
+      "weights_sha256": "1021cce4e1c6f6e3764e671e9f140f1c4f48426e1a321c5e113f36f1d92923b2",
+      "file": "weights/T_CONST/transformer_raw__2003.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_raw",
+      "seed": "2004",
+      "best_epoch": "98",
+      "checkpoint_sha256": "5565e5ef8103dd9ced3d5727295f257e2ec896d971eb6deaf4c58b533d646794",
+      "weights_sha256": "08ecfbce065501ff8314385ea42ddaa2e9bd681a857b4a4683b894cfdaf1e98f",
+      "file": "weights/T_CONST/transformer_raw__2004.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_raw",
+      "seed": "2005",
+      "best_epoch": "96",
+      "checkpoint_sha256": "8a00ca279521299fd016f484f9f09ce51f277ce3e4ece3a6d878b3e44778f20d",
+      "weights_sha256": "1a9ecc7eb3d24b2a35ee2f4ce866d31c030f105781526487ee9b5bd3182a7c8b",
+      "file": "weights/T_CONST/transformer_raw__2005.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_exact",
+      "seed": "2001",
+      "best_epoch": "40",
+      "checkpoint_sha256": "a299af6d26c896a9872deed141daac1404039f689b1fc7aabffe94a713272aff",
+      "weights_sha256": "53e893e3ad86651e3d959f886c6e11854761a70ff82b2d0f31793900ba46ff78",
+      "file": "weights/T_VAR/tied_exact__2001.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_exact",
+      "seed": "2002",
+      "best_epoch": "40",
+      "checkpoint_sha256": "28a5cdaca6ba7939796dc0e145323c3b6f034b9ec82667e0ac4fecd2fbf2fea5",
+      "weights_sha256": "192778390094ec7044d81c73b74b335a57ebf285b6cf00baf43378fa93087279",
+      "file": "weights/T_VAR/tied_exact__2002.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_exact",
+      "seed": "2003",
+      "best_epoch": "37",
+      "checkpoint_sha256": "6c34affd42cf74e6651a6d3ec1a581474e63f9c36e7300a0aa25b85f99498d8a",
+      "weights_sha256": "a0d8070f8f853e379cba48a0959e24c837aa0c310dddf1a40639705abb43d063",
+      "file": "weights/T_VAR/tied_exact__2003.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_exact",
+      "seed": "2004",
+      "best_epoch": "39",
+      "checkpoint_sha256": "b9ecaf82dcfb1ee92885f064ff8a3675746bdcccb51e9cfb21211e989f937647",
+      "weights_sha256": "308e4fe1ffefce55647fd7908b4c8f2e047809b07c89745cc0fd885ffb0605b3",
+      "file": "weights/T_VAR/tied_exact__2004.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_exact",
+      "seed": "2005",
+      "best_epoch": "38",
+      "checkpoint_sha256": "fc469cb2dc1ad4b2774f64e802892ca690c60aecf169561c1d78279a4eead041",
+      "weights_sha256": "1e8f360bfff2028def0ad6772ade2ed84fe6183d6ea32cec997f5dc2369b88fa",
+      "file": "weights/T_VAR/tied_exact__2005.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_perturbed",
+      "seed": "2001",
+      "best_epoch": "40",
+      "checkpoint_sha256": "f6ce08364bf336af4c0f7f18449a14bbfe37ddc71f7f81f529968880210b586f",
+      "weights_sha256": "aaee3247391c6fc1f76c09ee32ddc8e2982697b8c9b45f142f2c9919b95ecc74",
+      "file": "weights/T_VAR/tied_perturbed__2001.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_perturbed",
+      "seed": "2002",
+      "best_epoch": "54",
+      "checkpoint_sha256": "66180ed669c8a8ff55b4e4cd4d661ccbd634e3519c2776fb2106be2d9367207d",
+      "weights_sha256": "cc47a757d65f462c4e9a66f520800d992c9fae4c23952f273bcc03f9f02737a9",
+      "file": "weights/T_VAR/tied_perturbed__2002.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_perturbed",
+      "seed": "2003",
+      "best_epoch": "37",
+      "checkpoint_sha256": "e352a9119aa244ca1ce21914bbdae3ba335231a1632d7810cf0b2b8762f45251",
+      "weights_sha256": "90f6471fd7c1b7b9d3c76bbd3a6ff6033a19ce182ce6c05be0dd220d98b983b4",
+      "file": "weights/T_VAR/tied_perturbed__2003.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_perturbed",
+      "seed": "2004",
+      "best_epoch": "39",
+      "checkpoint_sha256": "81df988844aa517b70bcfd6da1ae98c0365bdc1d1d44432799073f5cdcd84d66",
+      "weights_sha256": "11ba3da232b0a04f77069d5ae4f7394306722b27ebf903676fef5b45ec57765d",
+      "file": "weights/T_VAR/tied_perturbed__2004.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_perturbed",
+      "seed": "2005",
+      "best_epoch": "38",
+      "checkpoint_sha256": "73a50ec80d3126e8af0b4d2092db1507ca5c1112eab54449ce7e4d83063a2e11",
+      "weights_sha256": "d3b50ff8c2a8886c357df90ea54ec908741ff256c022cdac64343a87f339ea70",
+      "file": "weights/T_VAR/tied_perturbed__2005.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_xavier",
+      "seed": "2001",
+      "best_epoch": "100",
+      "checkpoint_sha256": "f9b5faad025f869b18240460cdc15023547897108c3c2a3e40310dc04250732f",
+      "weights_sha256": "d8f55160ea6b8a625ce444d8f67345aff1d791a26ee86924e5d8c6ef0004dde3",
+      "file": "weights/T_VAR/tied_xavier__2001.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_xavier",
+      "seed": "2002",
+      "best_epoch": "100",
+      "checkpoint_sha256": "185942bab6afcea38c95d80bedd58dfd2f69312f72a3338b81a11d47b6bf4842",
+      "weights_sha256": "07a7b56b508ef249e005cb5da4d63a5ff0e1a175a7ef051359de225a6b06ce34",
+      "file": "weights/T_VAR/tied_xavier__2002.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_xavier",
+      "seed": "2003",
+      "best_epoch": "90",
+      "checkpoint_sha256": "5ad01c14b6725911d5f83d66a03eb66f4ee33ef1a7458db31e801c2ebe934874",
+      "weights_sha256": "56f213b5351e3c16a549d982d60285091073f1a79c1ac6ddea06cf15be3938dc",
+      "file": "weights/T_VAR/tied_xavier__2003.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_xavier",
+      "seed": "2004",
+      "best_epoch": "100",
+      "checkpoint_sha256": "5c0a03609372bddc7aeed003d4346f5b3ef3890b27516e7a52862b604f65416a",
+      "weights_sha256": "7e156eef989d9d102f3921470aa9e6efd90891594c0ca5b2a165c903584ec199",
+      "file": "weights/T_VAR/tied_xavier__2004.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_xavier",
+      "seed": "2005",
+      "best_epoch": "98",
+      "checkpoint_sha256": "b0629439d78fc491c7e1c6ac6d6d3628cece87ad229e244d3337506a98d4fcf5",
+      "weights_sha256": "2d3b37613dd6a51a8717d86ff78596091255d5ce6140cd042eb89afb48fa2fcc",
+      "file": "weights/T_VAR/tied_xavier__2005.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_pair",
+      "seed": "2001",
+      "best_epoch": "99",
+      "checkpoint_sha256": "2fcfa9f6383f9cd2abe3ad71d31ac46433454b90c2f1c86a77ec64850e9b3ab1",
+      "weights_sha256": "e272d3106de0fcc569188e47729ba02cc9967dc08285a22b90f15cf51de557cb",
+      "file": "weights/T_VAR/transformer_pair__2001.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_pair",
+      "seed": "2002",
+      "best_epoch": "100",
+      "checkpoint_sha256": "3334bf44dfc44636da0edc5f77af49992737d9d10166a9f5f9844f589d47b990",
+      "weights_sha256": "9aaf5798df67001c78b402875f2bc7d1923952718637df5c58e703459ed37fec",
+      "file": "weights/T_VAR/transformer_pair__2002.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_pair",
+      "seed": "2003",
+      "best_epoch": "96",
+      "checkpoint_sha256": "189c566211429925c4ced29f291033dd0ef3303217902f50a7f9e6a9257f9d8e",
+      "weights_sha256": "8e3deae9bf730589ac7f55c6c413d6cb7dba53baf15822f71c3e7e1b59d362b1",
+      "file": "weights/T_VAR/transformer_pair__2003.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_pair",
+      "seed": "2004",
+      "best_epoch": "100",
+      "checkpoint_sha256": "e0c7cd1b407b9b7ef66d2587629e78d0520ea1e83d587100776e800978b9a53f",
+      "weights_sha256": "62813735b899dc274905acfecbde40a5c8456c9d39c21d56755787f5065cd986",
+      "file": "weights/T_VAR/transformer_pair__2004.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_pair",
+      "seed": "2005",
+      "best_epoch": "98",
+      "checkpoint_sha256": "4006656de720457c0e17abf4404527ab903e3a6afe678fd5fad1abedc10cf52e",
+      "weights_sha256": "de6d67295e8c98a66b48be4cbc4cbdc7f50e4bb3b402aa416c397c11ed0ac5a2",
+      "file": "weights/T_VAR/transformer_pair__2005.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_prepared",
+      "seed": "2001",
+      "best_epoch": "99",
+      "checkpoint_sha256": "555db64ba834702741f70bbea0682573792dda8d976e5d9e518bc3c4f33f93ea",
+      "weights_sha256": "9118334c98b71a4f55944eceeef52a335f3947ae718d5a4060d5610c5c30bc9f",
+      "file": "weights/T_VAR/transformer_prepared__2001.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_prepared",
+      "seed": "2002",
+      "best_epoch": "96",
+      "checkpoint_sha256": "3df49c14318316c57e50b700dde544147d3e5e4e07ad234a09697ed3df62327e",
+      "weights_sha256": "d3ec996330df2b080109f7bb508f34a02247fe836a76fce7a8ff976e636a3941",
+      "file": "weights/T_VAR/transformer_prepared__2002.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_prepared",
+      "seed": "2003",
+      "best_epoch": "95",
+      "checkpoint_sha256": "4b3e9d548492074e58e52189ec3bea496861addd7156cdcdcd299d6f47e5fdb5",
+      "weights_sha256": "2d6e631b0c4c83c2e7248e4a9b43e23bf8b9b3495df9c07063ac528cf859ee84",
+      "file": "weights/T_VAR/transformer_prepared__2003.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_prepared",
+      "seed": "2004",
+      "best_epoch": "97",
+      "checkpoint_sha256": "db5be69234d906d15b250ff2b029b4cf31e70b51e065d8b953b8b7139dc7d80d",
+      "weights_sha256": "3a127be11d773e777c919f94b27419f3357a0ff424d49f5aae0470c5a872ae7b",
+      "file": "weights/T_VAR/transformer_prepared__2004.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_prepared",
+      "seed": "2005",
+      "best_epoch": "98",
+      "checkpoint_sha256": "5848e5e13b71cf58f9d97eb2e63e2cde2e06bd9246d6e9ab110670cba862c7b3",
+      "weights_sha256": "0e1f76e43b1ce0b052fe96a5c1aa7b2d8d545f90db652598750a16bd8f50b163",
+      "file": "weights/T_VAR/transformer_prepared__2005.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_prepared_small",
+      "seed": "2001",
+      "best_epoch": "100",
+      "checkpoint_sha256": "d3936f8e6cc0dfad2852e3df86906aed872ddd8faa953a3cdaf75a88d7f2c872",
+      "weights_sha256": "3ca45d829d40779ae62edb9aa3bfbd01648a937b95f51de034828f30cac1de0b",
+      "file": "weights/T_VAR/transformer_prepared_small__2001.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_prepared_small",
+      "seed": "2002",
+      "best_epoch": "97",
+      "checkpoint_sha256": "7826f37922725f7dfdd95f9eacfd02370f08d23f04ead7ed1e91958bb433dabd",
+      "weights_sha256": "f87c64c34b16f28b39a8b57c013905282d14c3ee9c47673819d4118b341f4c40",
+      "file": "weights/T_VAR/transformer_prepared_small__2002.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_prepared_small",
+      "seed": "2003",
+      "best_epoch": "100",
+      "checkpoint_sha256": "37b5c49729bcff93481227c100f78a9d0ab77d3cfca06b13e55920ae20448654",
+      "weights_sha256": "51173223ae7ca1bf33ec039ac5e7e6805469ef44fe95ffc1cbdeeed218970fb4",
+      "file": "weights/T_VAR/transformer_prepared_small__2003.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_prepared_small",
+      "seed": "2004",
+      "best_epoch": "94",
+      "checkpoint_sha256": "e3b132c140eca030ced0eb8cb02c438e2c8dbfefd5ed50fe9f26d8ca392953d3",
+      "weights_sha256": "646922a93f88b2bf49bb73ded44b1786f2d694ad39168c64b344ec7cff6ceb1b",
+      "file": "weights/T_VAR/transformer_prepared_small__2004.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_prepared_small",
+      "seed": "2005",
+      "best_epoch": "94",
+      "checkpoint_sha256": "1eb399fe297c59c52da9619f6d8f435037ef3d4fb26882093dd96411cca200ce",
+      "weights_sha256": "486fc059d68d3cb79a7616730ab9364b43ec077c8893c6e650d8fab02d7bd734",
+      "file": "weights/T_VAR/transformer_prepared_small__2005.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_raw",
+      "seed": "2001",
+      "best_epoch": "97",
+      "checkpoint_sha256": "fe842c7a0b1b479542121a8e9c9d1e5eb8fa3be38252ef477f61b73e6a5ee83e",
+      "weights_sha256": "5ed00ef54575a1e55cf6d7c8e954f8bbdb65b20e0c845e62f627d7c263b7f236",
+      "file": "weights/T_VAR/transformer_raw__2001.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_raw",
+      "seed": "2002",
+      "best_epoch": "100",
+      "checkpoint_sha256": "96c419d9183f89c6ce6fa5d96975ecba4a95233c1a1b5aab2542f85e696b94b1",
+      "weights_sha256": "5acaf71d538f84dd789376fbd1733b2b2b78bcef4c029314145e9ad5bc6811c8",
+      "file": "weights/T_VAR/transformer_raw__2002.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_raw",
+      "seed": "2003",
+      "best_epoch": "99",
+      "checkpoint_sha256": "f1ea8492f318d510177d4c7ad2ab60a239a913a6d8af74927ebc00759dee94e8",
+      "weights_sha256": "d3164fdb7e6f3f2b14267ee86bd4add73ead93ea8024e34c82450dc9796ac8b6",
+      "file": "weights/T_VAR/transformer_raw__2003.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_raw",
+      "seed": "2004",
+      "best_epoch": "100",
+      "checkpoint_sha256": "8ce5ab7470c2310ec369e9ea331dee8f37fe8ab54c63c81f65bbd5890f2bc513",
+      "weights_sha256": "8a0b7fce52bd7dc9453ae7b264e7e92269e836b9465c145e5c93ef6ff6aef377",
+      "file": "weights/T_VAR/transformer_raw__2004.npz",
+      "present": true,
+      "verified": true
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_raw",
+      "seed": "2005",
+      "best_epoch": "96",
+      "checkpoint_sha256": "d68793efbcfd029a816ea37010dca5e5af66118d77dcb584795babd366e804be",
+      "weights_sha256": "e6395b8368f06e1a6e9cc409101cb60e1f98c4b9ca567236a9963613ece0a5b6",
+      "file": "weights/T_VAR/transformer_raw__2005.npz",
+      "present": true,
+      "verified": true
+    }
+  ],
+  "adapter_checks": [
+    {
+      "arm": "T_CONST",
+      "method": "tied_exact",
+      "seed": 2001,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "0d3c647dec31536dd39d6900059ca7f1c919f063469433f224c0a92f95cb9762",
+      "position_sha256": null,
+      "native_shape": [
+        2,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 2,
+      "adapter_max_abs": 1.1920928955078125e-07,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_exact",
+      "seed": 2002,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "aec21c6e7e990c6b1947f07a934a3961d27e6a81e52b530c577d6c4bb203f73c",
+      "position_sha256": null,
+      "native_shape": [
+        2,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 2,
+      "adapter_max_abs": 1.4901161193847656e-07,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_exact",
+      "seed": 2003,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "2587154ea50bd737d22a60d0abf4d5fe632b262d48483fe68a3792e8f98e354c",
+      "position_sha256": null,
+      "native_shape": [
+        2,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 2,
+      "adapter_max_abs": 2.980232238769531e-07,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_exact",
+      "seed": 2004,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "93875fa436e6b1bf3be1e2b97630d81e89b79717bc668c9bb23714e3ea6689aa",
+      "position_sha256": null,
+      "native_shape": [
+        2,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 2,
+      "adapter_max_abs": 2.384185791015625e-07,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_exact",
+      "seed": 2005,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "c15854f34a5cc9a92b803e0e2b1e3d50cb5dd1020c1fd9bee8c592beff0c9c0d",
+      "position_sha256": null,
+      "native_shape": [
+        2,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 2,
+      "adapter_max_abs": 1.1920928955078125e-07,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_perturbed",
+      "seed": 2001,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "21e1308ee1f8e817a9ea1e3815461cd7eade6683fae80811524b62d601906a17",
+      "position_sha256": null,
+      "native_shape": [
+        2,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 2,
+      "adapter_max_abs": 1.1920928955078125e-07,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_perturbed",
+      "seed": 2002,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "9b26269c453694da22e4430c5b5c72c33624cb7b1081d7f57d076355500e9fd6",
+      "position_sha256": null,
+      "native_shape": [
+        2,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 2,
+      "adapter_max_abs": 1.7881393432617188e-07,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_perturbed",
+      "seed": 2003,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "5349a877e28a25a32d3134f6da5cee73364fe89df244b1bb35a042ccbffb3196",
+      "position_sha256": null,
+      "native_shape": [
+        2,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 2,
+      "adapter_max_abs": 1.1920928955078125e-07,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_perturbed",
+      "seed": 2004,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "36d019e8f728fdded089c0a39a6ba15e9f686f9feaa4ce809245e75b0eb9750d",
+      "position_sha256": null,
+      "native_shape": [
+        2,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 2,
+      "adapter_max_abs": 1.7881393432617188e-07,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_perturbed",
+      "seed": 2005,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "8d9acfefd5d7314290102703e3af2f01d12d017c40e54f9cd010c5e6043304c1",
+      "position_sha256": null,
+      "native_shape": [
+        2,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 2,
+      "adapter_max_abs": 1.7881393432617188e-07,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_xavier",
+      "seed": 2001,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "581ed2bb949381203f565e7cad32b6856db5d285d4d49da926333df7d7e67c1d",
+      "position_sha256": null,
+      "native_shape": [
+        2,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 2,
+      "adapter_max_abs": 1.4901161193847656e-07,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_xavier",
+      "seed": 2002,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "451726ecc3b73dc7663509ac7b5db22004a92d33465d5f67e722058f9f246d65",
+      "position_sha256": null,
+      "native_shape": [
+        2,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 2,
+      "adapter_max_abs": 1.1920928955078125e-07,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_xavier",
+      "seed": 2003,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "230fc90bc0aadf09dbc5f5579c208a6d8469761c7c6b9ab0424b1b17ded179e4",
+      "position_sha256": null,
+      "native_shape": [
+        2,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 2,
+      "adapter_max_abs": 1.1920928955078125e-07,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_xavier",
+      "seed": 2004,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "7e47dcbc3660f0772550e87d9e53eefe254bb1cb672518d9bed6da8a9ba59a95",
+      "position_sha256": null,
+      "native_shape": [
+        2,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 2,
+      "adapter_max_abs": 8.940696716308594e-08,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "tied_xavier",
+      "seed": 2005,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "1fc186cf9fea22f147dc9380976791af4427e05dd1688a33b46cc31a3a2dd5f7",
+      "position_sha256": null,
+      "native_shape": [
+        2,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 2,
+      "adapter_max_abs": 1.1920928955078125e-07,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_pair",
+      "seed": 2001,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "ca6e3ef0a1da5d8b56008c580bf9e116131d3b86cae45a8b989ff2e8269521a6",
+      "position_sha256": "d7b7e29fbbcf4c726c2029655153b67b771b8d190d36a83057c722044b9b886e",
+      "native_shape": [
+        2,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 2,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_pair",
+      "seed": 2002,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "12fbc4339be33cf10efc6799d36a6f7026cddf86f168f1b463e37227f08e85b3",
+      "position_sha256": "d7b7e29fbbcf4c726c2029655153b67b771b8d190d36a83057c722044b9b886e",
+      "native_shape": [
+        2,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 2,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_pair",
+      "seed": 2003,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "8dd20a6623771edd10b69cddaf6410b4c7497b1f23c76bf8877416b7cfcc19fd",
+      "position_sha256": "d7b7e29fbbcf4c726c2029655153b67b771b8d190d36a83057c722044b9b886e",
+      "native_shape": [
+        2,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 2,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_pair",
+      "seed": 2004,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "934267c6bddcdae75823e0a25cb32d013898034e7e0358e8a59d49c22fa15482",
+      "position_sha256": "d7b7e29fbbcf4c726c2029655153b67b771b8d190d36a83057c722044b9b886e",
+      "native_shape": [
+        2,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 2,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_pair",
+      "seed": 2005,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "973ec249814ad4446226747385de86592ebe90f45afc3b7b03168fff92c0614c",
+      "position_sha256": "d7b7e29fbbcf4c726c2029655153b67b771b8d190d36a83057c722044b9b886e",
+      "native_shape": [
+        2,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 2,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_prepared",
+      "seed": 2001,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "1ba7e8d2866c18c31a1dbc1ddcd58dd05a6fbdbcccfde5c0cc50a6b4bee41b65",
+      "position_sha256": "d7b7e29fbbcf4c726c2029655153b67b771b8d190d36a83057c722044b9b886e",
+      "native_shape": [
+        2,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 2,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_prepared",
+      "seed": 2002,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "2714b1ad51865e998f7605517660ee73294fd86d5e79d993c1c33330fe942013",
+      "position_sha256": "d7b7e29fbbcf4c726c2029655153b67b771b8d190d36a83057c722044b9b886e",
+      "native_shape": [
+        2,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 2,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_prepared",
+      "seed": 2003,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "23a27c01c028c44a25708c8ae26e08b92f70f6fe397271b27a5513d8ca2fe25a",
+      "position_sha256": "d7b7e29fbbcf4c726c2029655153b67b771b8d190d36a83057c722044b9b886e",
+      "native_shape": [
+        2,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 2,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_prepared",
+      "seed": 2004,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "580d77e1e9a050ad33332d8831408c3235839ac2ebf7d3b77da3d889a8ded835",
+      "position_sha256": "d7b7e29fbbcf4c726c2029655153b67b771b8d190d36a83057c722044b9b886e",
+      "native_shape": [
+        2,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 2,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_prepared",
+      "seed": 2005,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "aeccbfc697a9b3582ca9cf2e09df0cfa3c6a529725ab562ca35ee29704bf2aff",
+      "position_sha256": "d7b7e29fbbcf4c726c2029655153b67b771b8d190d36a83057c722044b9b886e",
+      "native_shape": [
+        2,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 2,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_prepared_small",
+      "seed": 2001,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "f983f5d29a064da52a0abff5f671032ea5696de77a36ca1aaadb91357465a2e7",
+      "position_sha256": "a5fc820a5d5b843385ee9c4250bdc1e3cf652f3f9b2480d11a500dfb00d02143",
+      "native_shape": [
+        2,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 2,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_prepared_small",
+      "seed": 2002,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "0e3ed7c3c4614af1229a8c69a9f8d92024fa6e64c01f0ac6ff367be23e59bfd4",
+      "position_sha256": "a5fc820a5d5b843385ee9c4250bdc1e3cf652f3f9b2480d11a500dfb00d02143",
+      "native_shape": [
+        2,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 2,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_prepared_small",
+      "seed": 2003,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "87d0cfc5ef660a7b771c6640e159e6e6d1d3e1444f06c6a22265db2d2eb3f4e6",
+      "position_sha256": "a5fc820a5d5b843385ee9c4250bdc1e3cf652f3f9b2480d11a500dfb00d02143",
+      "native_shape": [
+        2,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 2,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_prepared_small",
+      "seed": 2004,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "3e534eb65178d55caa35848bae38b7e3f7f830cee18d3d3487908ff2b5018ef2",
+      "position_sha256": "a5fc820a5d5b843385ee9c4250bdc1e3cf652f3f9b2480d11a500dfb00d02143",
+      "native_shape": [
+        2,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 2,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_prepared_small",
+      "seed": 2005,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "a1ee68e40103b5c60b771a29cdc130c81c07df3f8c3a3ce26f9e56fdeeb05397",
+      "position_sha256": "a5fc820a5d5b843385ee9c4250bdc1e3cf652f3f9b2480d11a500dfb00d02143",
+      "native_shape": [
+        2,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 2,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_raw",
+      "seed": 2001,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "1bd87ebd1f44471479a5e92540d7d48bc739250294079663d5bb8ec4fb363991",
+      "position_sha256": "d7b7e29fbbcf4c726c2029655153b67b771b8d190d36a83057c722044b9b886e",
+      "native_shape": [
+        2,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 2,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_raw",
+      "seed": 2002,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "c0e771394512da3c2fae7c4f3c80ed62e795866d845d45c0682d634da5e7fbd6",
+      "position_sha256": "d7b7e29fbbcf4c726c2029655153b67b771b8d190d36a83057c722044b9b886e",
+      "native_shape": [
+        2,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 2,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_raw",
+      "seed": 2003,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "1021cce4e1c6f6e3764e671e9f140f1c4f48426e1a321c5e113f36f1d92923b2",
+      "position_sha256": "d7b7e29fbbcf4c726c2029655153b67b771b8d190d36a83057c722044b9b886e",
+      "native_shape": [
+        2,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 2,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_raw",
+      "seed": 2004,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "08ecfbce065501ff8314385ea42ddaa2e9bd681a857b4a4683b894cfdaf1e98f",
+      "position_sha256": "d7b7e29fbbcf4c726c2029655153b67b771b8d190d36a83057c722044b9b886e",
+      "native_shape": [
+        2,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 2,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_CONST",
+      "method": "transformer_raw",
+      "seed": 2005,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "1a9ecc7eb3d24b2a35ee2f4ce866d31c030f105781526487ee9b5bd3182a7c8b",
+      "position_sha256": "d7b7e29fbbcf4c726c2029655153b67b771b8d190d36a83057c722044b9b886e",
+      "native_shape": [
+        2,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 2,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_exact",
+      "seed": 2001,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "53e893e3ad86651e3d959f886c6e11854761a70ff82b2d0f31793900ba46ff78",
+      "position_sha256": null,
+      "native_shape": [
+        18,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 18,
+      "adapter_max_abs": 3.5762786865234375e-07,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_exact",
+      "seed": 2002,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "192778390094ec7044d81c73b74b335a57ebf285b6cf00baf43378fa93087279",
+      "position_sha256": null,
+      "native_shape": [
+        18,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 18,
+      "adapter_max_abs": 3.5762786865234375e-07,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_exact",
+      "seed": 2003,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "a0d8070f8f853e379cba48a0959e24c837aa0c310dddf1a40639705abb43d063",
+      "position_sha256": null,
+      "native_shape": [
+        18,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 18,
+      "adapter_max_abs": 2.384185791015625e-07,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_exact",
+      "seed": 2004,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "308e4fe1ffefce55647fd7908b4c8f2e047809b07c89745cc0fd885ffb0605b3",
+      "position_sha256": null,
+      "native_shape": [
+        18,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 18,
+      "adapter_max_abs": 2.384185791015625e-07,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_exact",
+      "seed": 2005,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "1e8f360bfff2028def0ad6772ade2ed84fe6183d6ea32cec997f5dc2369b88fa",
+      "position_sha256": null,
+      "native_shape": [
+        18,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 18,
+      "adapter_max_abs": 2.384185791015625e-07,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_perturbed",
+      "seed": 2001,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "aaee3247391c6fc1f76c09ee32ddc8e2982697b8c9b45f142f2c9919b95ecc74",
+      "position_sha256": null,
+      "native_shape": [
+        18,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 18,
+      "adapter_max_abs": 2.384185791015625e-07,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_perturbed",
+      "seed": 2002,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "cc47a757d65f462c4e9a66f520800d992c9fae4c23952f273bcc03f9f02737a9",
+      "position_sha256": null,
+      "native_shape": [
+        18,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 18,
+      "adapter_max_abs": 4.76837158203125e-07,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_perturbed",
+      "seed": 2003,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "90f6471fd7c1b7b9d3c76bbd3a6ff6033a19ce182ce6c05be0dd220d98b983b4",
+      "position_sha256": null,
+      "native_shape": [
+        18,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 18,
+      "adapter_max_abs": 1.7881393432617188e-07,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_perturbed",
+      "seed": 2004,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "11ba3da232b0a04f77069d5ae4f7394306722b27ebf903676fef5b45ec57765d",
+      "position_sha256": null,
+      "native_shape": [
+        18,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 18,
+      "adapter_max_abs": 3.5762786865234375e-07,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_perturbed",
+      "seed": 2005,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "d3b50ff8c2a8886c357df90ea54ec908741ff256c022cdac64343a87f339ea70",
+      "position_sha256": null,
+      "native_shape": [
+        18,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 18,
+      "adapter_max_abs": 2.384185791015625e-07,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_xavier",
+      "seed": 2001,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "d8f55160ea6b8a625ce444d8f67345aff1d791a26ee86924e5d8c6ef0004dde3",
+      "position_sha256": null,
+      "native_shape": [
+        18,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 18,
+      "adapter_max_abs": 4.76837158203125e-07,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_xavier",
+      "seed": 2002,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "07a7b56b508ef249e005cb5da4d63a5ff0e1a175a7ef051359de225a6b06ce34",
+      "position_sha256": null,
+      "native_shape": [
+        18,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 18,
+      "adapter_max_abs": 2.384185791015625e-07,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_xavier",
+      "seed": 2003,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "56f213b5351e3c16a549d982d60285091073f1a79c1ac6ddea06cf15be3938dc",
+      "position_sha256": null,
+      "native_shape": [
+        18,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 18,
+      "adapter_max_abs": 2.384185791015625e-07,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_xavier",
+      "seed": 2004,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "7e156eef989d9d102f3921470aa9e6efd90891594c0ca5b2a165c903584ec199",
+      "position_sha256": null,
+      "native_shape": [
+        18,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 18,
+      "adapter_max_abs": 2.384185791015625e-07,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "tied_xavier",
+      "seed": 2005,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "2d3b37613dd6a51a8717d86ff78596091255d5ce6140cd042eb89afb48fa2fcc",
+      "position_sha256": null,
+      "native_shape": [
+        18,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 18,
+      "adapter_max_abs": 2.384185791015625e-07,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_pair",
+      "seed": 2001,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "e272d3106de0fcc569188e47729ba02cc9967dc08285a22b90f15cf51de557cb",
+      "position_sha256": "d7b7e29fbbcf4c726c2029655153b67b771b8d190d36a83057c722044b9b886e",
+      "native_shape": [
+        18,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 18,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_pair",
+      "seed": 2002,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "9aaf5798df67001c78b402875f2bc7d1923952718637df5c58e703459ed37fec",
+      "position_sha256": "d7b7e29fbbcf4c726c2029655153b67b771b8d190d36a83057c722044b9b886e",
+      "native_shape": [
+        18,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 18,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_pair",
+      "seed": 2003,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "8e3deae9bf730589ac7f55c6c413d6cb7dba53baf15822f71c3e7e1b59d362b1",
+      "position_sha256": "d7b7e29fbbcf4c726c2029655153b67b771b8d190d36a83057c722044b9b886e",
+      "native_shape": [
+        18,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 18,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_pair",
+      "seed": 2004,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "62813735b899dc274905acfecbde40a5c8456c9d39c21d56755787f5065cd986",
+      "position_sha256": "d7b7e29fbbcf4c726c2029655153b67b771b8d190d36a83057c722044b9b886e",
+      "native_shape": [
+        18,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 18,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_pair",
+      "seed": 2005,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "de6d67295e8c98a66b48be4cbc4cbdc7f50e4bb3b402aa416c397c11ed0ac5a2",
+      "position_sha256": "d7b7e29fbbcf4c726c2029655153b67b771b8d190d36a83057c722044b9b886e",
+      "native_shape": [
+        18,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 18,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_prepared",
+      "seed": 2001,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "9118334c98b71a4f55944eceeef52a335f3947ae718d5a4060d5610c5c30bc9f",
+      "position_sha256": "d7b7e29fbbcf4c726c2029655153b67b771b8d190d36a83057c722044b9b886e",
+      "native_shape": [
+        18,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 18,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_prepared",
+      "seed": 2002,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "d3ec996330df2b080109f7bb508f34a02247fe836a76fce7a8ff976e636a3941",
+      "position_sha256": "d7b7e29fbbcf4c726c2029655153b67b771b8d190d36a83057c722044b9b886e",
+      "native_shape": [
+        18,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 18,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_prepared",
+      "seed": 2003,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "2d6e631b0c4c83c2e7248e4a9b43e23bf8b9b3495df9c07063ac528cf859ee84",
+      "position_sha256": "d7b7e29fbbcf4c726c2029655153b67b771b8d190d36a83057c722044b9b886e",
+      "native_shape": [
+        18,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 18,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_prepared",
+      "seed": 2004,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "3a127be11d773e777c919f94b27419f3357a0ff424d49f5aae0470c5a872ae7b",
+      "position_sha256": "d7b7e29fbbcf4c726c2029655153b67b771b8d190d36a83057c722044b9b886e",
+      "native_shape": [
+        18,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 18,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_prepared",
+      "seed": 2005,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "0e1f76e43b1ce0b052fe96a5c1aa7b2d8d545f90db652598750a16bd8f50b163",
+      "position_sha256": "d7b7e29fbbcf4c726c2029655153b67b771b8d190d36a83057c722044b9b886e",
+      "native_shape": [
+        18,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 18,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_prepared_small",
+      "seed": 2001,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "3ca45d829d40779ae62edb9aa3bfbd01648a937b95f51de034828f30cac1de0b",
+      "position_sha256": "a5fc820a5d5b843385ee9c4250bdc1e3cf652f3f9b2480d11a500dfb00d02143",
+      "native_shape": [
+        18,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 18,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_prepared_small",
+      "seed": 2002,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "f87c64c34b16f28b39a8b57c013905282d14c3ee9c47673819d4118b341f4c40",
+      "position_sha256": "a5fc820a5d5b843385ee9c4250bdc1e3cf652f3f9b2480d11a500dfb00d02143",
+      "native_shape": [
+        18,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 18,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_prepared_small",
+      "seed": 2003,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "51173223ae7ca1bf33ec039ac5e7e6805469ef44fe95ffc1cbdeeed218970fb4",
+      "position_sha256": "a5fc820a5d5b843385ee9c4250bdc1e3cf652f3f9b2480d11a500dfb00d02143",
+      "native_shape": [
+        18,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 18,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_prepared_small",
+      "seed": 2004,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "646922a93f88b2bf49bb73ded44b1786f2d694ad39168c64b344ec7cff6ceb1b",
+      "position_sha256": "a5fc820a5d5b843385ee9c4250bdc1e3cf652f3f9b2480d11a500dfb00d02143",
+      "native_shape": [
+        18,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 18,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_prepared_small",
+      "seed": 2005,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "486fc059d68d3cb79a7616730ab9364b43ec077c8893c6e650d8fab02d7bd734",
+      "position_sha256": "a5fc820a5d5b843385ee9c4250bdc1e3cf652f3f9b2480d11a500dfb00d02143",
+      "native_shape": [
+        18,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 18,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_raw",
+      "seed": 2001,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "5ed00ef54575a1e55cf6d7c8e954f8bbdb65b20e0c845e62f627d7c263b7f236",
+      "position_sha256": "d7b7e29fbbcf4c726c2029655153b67b771b8d190d36a83057c722044b9b886e",
+      "native_shape": [
+        18,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 18,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_raw",
+      "seed": 2002,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "5acaf71d538f84dd789376fbd1733b2b2b78bcef4c029314145e9ad5bc6811c8",
+      "position_sha256": "d7b7e29fbbcf4c726c2029655153b67b771b8d190d36a83057c722044b9b886e",
+      "native_shape": [
+        18,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 18,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_raw",
+      "seed": 2003,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "d3164fdb7e6f3f2b14267ee86bd4add73ead93ea8024e34c82450dc9796ac8b6",
+      "position_sha256": "d7b7e29fbbcf4c726c2029655153b67b771b8d190d36a83057c722044b9b886e",
+      "native_shape": [
+        18,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 18,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_raw",
+      "seed": 2004,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "8a0b7fce52bd7dc9453ae7b264e7e92269e836b9465c145e5c93ef6ff6aef377",
+      "position_sha256": "d7b7e29fbbcf4c726c2029655153b67b771b8d190d36a83057c722044b9b886e",
+      "native_shape": [
+        18,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 18,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    },
+    {
+      "arm": "T_VAR",
+      "method": "transformer_raw",
+      "seed": 2005,
+      "eval": true,
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "weight_sha256": "e6395b8368f06e1a6e9cc409101cb60e1f98c4b9ca567236a9963613ece0a5b6",
+      "position_sha256": "d7b7e29fbbcf4c726c2029655153b67b771b8d190d36a83057c722044b9b886e",
+      "native_shape": [
+        18,
+        32,
+        4
+      ],
+      "time_ok": true,
+      "physical_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "trajectory_count": 18,
+      "adapter_max_abs": 0.0,
+      "first_mismatch": null,
+      "future_max_abs": 0.0,
+      "future_by_t": {
+        "1": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "8": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "24": {
+          "native": 0.0,
+          "adapter": 0.0
+        },
+        "32": {
+          "native": 0.0,
+          "adapter": 0.0
+        }
+      },
+      "atol": 3e-06,
+      "status": "completed"
+    }
+  ],
+  "native_replays": [
+    {
+      "command": "python experiments/route_a_local/replay_frozen.py --arm T_VAR --method transformer_raw --seed 2001 --systems 128 --device cpu",
+      "data_arm": "T_VAR",
+      "method": "transformer_raw",
+      "train_seed": 2001,
+      "systems": 128,
+      "directions_per_system": 8,
+      "conditions": 9,
+      "scored_trajectories": 9216,
+      "tail8_nmse": 0.01596164111,
+      "archived_nmse_display": 0.01596164012,
+      "exit_code": 0,
+      "atol": 1e-05,
+      "rtol": 0.0001,
+      "log": "verification/n0_native_transformer_raw.log",
+      "archived_nmse_full_precision": 0.015961640122507982,
+      "abs_diff_from_display": 9.874920187114e-10
+    },
+    {
+      "command": "python experiments/route_a_local/replay_frozen.py --arm T_VAR --method transformer_prepared --seed 2001 --systems 128 --device cpu",
+      "data_arm": "T_VAR",
+      "method": "transformer_prepared",
+      "train_seed": 2001,
+      "systems": 128,
+      "directions_per_system": 8,
+      "conditions": 9,
+      "scored_trajectories": 9216,
+      "tail8_nmse": 0.01625134447,
+      "archived_nmse_display": 0.01625134681,
+      "exit_code": 0,
+      "atol": 1e-05,
+      "rtol": 0.0001,
+      "log": "verification/n0_native_transformer_prepared.log",
+      "archived_nmse_full_precision": 0.01625134680812891,
+      "abs_diff_from_display": 2.3381289092350155e-09
+    },
+    {
+      "command": "python experiments/route_a_local/replay_frozen.py --arm T_VAR --method tied_exact --seed 2001 --systems 128 --device cpu",
+      "data_arm": "T_VAR",
+      "method": "tied_exact",
+      "train_seed": 2001,
+      "systems": 128,
+      "directions_per_system": 8,
+      "conditions": 9,
+      "scored_trajectories": 9216,
+      "tail8_nmse": 0.270885843,
+      "archived_nmse_display": 0.2708858445,
+      "exit_code": 0,
+      "atol": 1e-05,
+      "rtol": 0.0001,
+      "log": "verification/n0_native_tied_exact.log",
+      "archived_nmse_full_precision": 0.2708858445242065,
+      "abs_diff_from_display": 1.5242064832499125e-09
+    }
+  ],
+  "frozen_baseline": "68dfcbe609d47c9437132970b9fb252772a807f4",
+  "assets_manifest_sha256": "9fff2b0dad2be87327a68da2b0fa2ad9b40d621d48132d07a313ea7d5b1f35d1",
+  "test_panels": {
+    "T_CONST": {
+      "Q": {
+        "sha256": "9087a0bad9c3fd72fe07ce9dea4553bcead7a1b8f7bf6a4a56f19ba0b63ae3f8",
+        "shape": [
+          8,
+          4,
+          4
+        ]
+      },
+      "directions": {
+        "sha256": "b48cffcee15ee408c05e3c46f626075957117bea65b18d0bb9eac8d2424490da",
+        "shape": [
+          8,
+          2,
+          8
+        ]
+      },
+      "states": {
+        "sha256": "d3dc5044d439077cf011431b008b646cb658f8ae455e441314f74fee051f2e2c",
+        "shape": [
+          8,
+          2,
+          1,
+          130,
+          4
+        ]
+      },
+      "conditions": {
+        "sha256": "5f07eef034c5a21fedede8ef2f970fefbcc8ea44c02fd970117dacbee5483005",
+        "shape": [
+          1,
+          2
+        ]
+      }
+    },
+    "T_VAR": {
+      "Q": {
+        "sha256": "9087a0bad9c3fd72fe07ce9dea4553bcead7a1b8f7bf6a4a56f19ba0b63ae3f8",
+        "shape": [
+          8,
+          4,
+          4
+        ]
+      },
+      "directions": {
+        "sha256": "b48cffcee15ee408c05e3c46f626075957117bea65b18d0bb9eac8d2424490da",
+        "shape": [
+          8,
+          2,
+          8
+        ]
+      },
+      "states": {
+        "sha256": "ad2480582b8cd669ae8f633d7b5a341c207390248ba1b5a4bdd1c99ee4779022",
+        "shape": [
+          8,
+          2,
+          9,
+          130,
+          4
+        ]
+      },
+      "conditions": {
+        "sha256": "49f3a4e6ca540d2fc73eaab282997228ae4ee161796598111f967f4118c51c85",
+        "shape": [
+          9,
+          2
+        ]
+      }
+    }
+  },
+  "confirmation_panel": {
+    "used_for_selection": false,
+    "master": 20261130,
+    "Q_domain": 9001,
+    "initial_direction_domain": 9002,
+    "systems": 16,
+    "directions_each": 4,
+    "Q_sha256": "0d30c4bdd1c40d2d99491679dd5127619eb8d83eeb48863c89216fae3b81e7a6",
+    "directions_sha256": "baaa5da0a2d9b54c21f195faa0657e13e865b02bbeb12c44c84dfe93f3e567c8",
+    "evaluated": false
+  },
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "mpmath": "1.3.0",
+    "torch": "2.8.0+cpu",
+    "device": "cpu",
+    "cuda_available": false,
+    "mps_available": false,
+    "torch_threads": 1,
+    "cpu_count": 9,
+    "autocast": false,
+    "allow_tf32": false
+  },
+  "asset_scope": "70 post-training NPZ; initialized explicit_tied uses zero optimizer steps"
+}

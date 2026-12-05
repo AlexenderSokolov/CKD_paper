@@ -1,0 +1,24 @@
+claim_id,task_id,origin,result_status,object,quantifier,assumptions,start_id,new_contribution,method,artifact,independent_review,review_status,scope
+N0-NATIVE,N0,new,numerical_observation,冻结训练网络,70份归档NPZ；其中3结构/种子2001全量回放,实际发布权重、原生时序、浮点容差,原归档冻结分数,三项完整128系统复放及全部适配器因果检查,资产哈希、完整面板、改动未来状态,assets.json,verification/review_n0_n5.md,checked,归档始终是训练结果
+N1-COMMON-RATE,N1,existing,conditional,共同尺度线性 source,逐系统和初态,无噪、精确、非零初态、首窗帧,T4-LIN-FRAME;T4-LIN-STRUCT,使用同坐标的有限诊断,首窗与静态/可见误差拆分,01_recovery_queries.md,verification/review_n1.md,checked,不延伸到一般阻尼指数轨迹
+N1-QUERY-LIMIT,N1,new,proved_candidate,四周期指数 source 离壳半差,每个查询半径 u>0 的 N 极限,指定四相，单位壳指数核，零初值，无噪,REC-06-Q;T4-EXP-LIMIT,D∞(u)=-sinh(u)/sinh(1),四相 Gram 实际标签特征方向,01_recovery_queries.md,verification/review_n1.md,checked,只读合法新初态
+N1-QUERY-FINITE,N1,new,finite_certificate,有限历史的指数与线性物理差,全部整数 N≥4；两个指定半径,同历史、同真 B、精确 source,N1-QUERY-LIMIT;REC-10,两个严格状态单位间隔 >.039 和 >.066,逐相外向区间到511；统一四周期余项覆盖尾部,verification/n1_certificate.json,verification/review_n1.md,checked,只适用于这条固定四周期
+N1-RECOVERY-GRID,N1,new,numerical_observation,四种阻尼初态与R1,固定登记参数和样本数,精确数学递推的高精度复算,REC-07;T4-LIN-FRAME;T4-R1-INTERVAL,对照理论与历史数值秩、OLS及冻结方向,115位矩阵和四类读出,tables/n1_recovery.csv,verification/review_n1.md,checked,近退化方向依赖初态
+N1-R1-REPLAY,N1,new,numerical_observation,R1已冻结后同预算重放,两种rho，N=32后32步更新,前两行/末两行交替，0新观察,T4-R1-INTERVAL,早窗降低矩阵与早期查询误差但提高自然尾部误差,有理独立重放,tables/n1_recovery.csv,verification/review_n1.md,checked,两个指定系统与有限更新
+N2-ARITH-01,N2,new,finite_certificate,source与matched row算术四项,指定标量前缀，CPU FP32/FP64,严格同步覆写只对应单位对角source;反映实际后端,T2-FP-01;T2-FP-02;T2-FP-03,实际PyTorch路径、四项同单位闭合和定点小锚,定点区间、同层高精度、三角独立前代,verification/n2_certificates.json,verification/review_n2.md,checked,CUDA待验
+N2-P6-01,N2,new,numerical_observation,六周期raw/source,五相位扰动和登记周期、深度,单位幅度仿射核，保留两种残差方向,T1-P6-01;T1-P6-02,稳态、暂态和有限层并列的复算,逐相有符号线上迭代，高精度,tables/n2_periodic.csv,verification/review_n2.md,checked,闭式属既有
+N2-TIED-01,N2,new,numerical_observation,规定权重与已训练两头,登记的T32 CPU面板,明确零训练步和训练后归档检查点；BOS作用按路径,IMP-01–04;T2-FP-02,实际头分母和输出差,逐头、逐层对照,tables/n2_tied_heads.csv,verification/review_n2.md,checked,无训练或GPU普适推论
+N3-D1-FINITE,N3,new,finite_certificate,交替真实标签末位的匹配rowCKD,T=63..256 的 L4，另六长度到L12,beta=eta=1、零初值、固定单位壳,DEP-03;DEP-04;DEP-05,严选四层1%奇偶范围及实际达标非单调,带符号相位递推、独立稠密包络,verification/n3_intervals.json,verification/review_n3.md,checked,量词限登记整数区间
+N3-D2-LIMIT,N3,new,proved_candidate,四周期每相的真实输出,任意固定有限L、按对应相位T趋无穷,指定四相、零初值、matched row、固定参数,DEP-04;N1-QUERY-LIMIT,-q4^L Y_i 与有限统一余项,相位强迫与带权最大范数,03_finite_depth.md,verification/review_n3.md,checked,沿相位序列；零标签用全轨幅度
+N4-POS,N4,new,numerical_observation,冻结普通网络和tied的位置,五种子、8系统×2方向、T_VAR九格及恒能量raw,同短输入、同位置掩码和BOS；仅改ID,N0-NATIVE,变能量raw、prepared位置差大；tied零差,B−C;配对层次bootstrap,tables/n4_length_effects.csv,verification/review_n4.md,checked,诊断集；独立域未评估
+N4-HISTORY,N4,new,numerical_observation,冻结网络对早期历史的响应,预定冻结面板,同接缝A′/B′并全层隔离,N4-POS,T_VAR raw、tied的早历史净益；异质效应,原位配对、halo和早晚窗控制,tables/n4_length_effects.csv,verification/review_n4.md,checked,个别组方向或区间不同
+N5-NATIVE,N5,new,numerical_observation,合法原生双前缀预测差,登记系统/方向、两半径、五种子、T32/T128,同真系统、同当前状态、同能量,T4-LIN-STRUCT;N0-NATIVE,三种归档与规定两头的合法历史响应,逐步逆动力学和真差,tables/n5_lag_pairs.csv,verification/review_n0_n5.md,checked,历史全段改变
+N5-FROZEN,N5,new,numerical_observation,同历史的第二滞后响应,通过验收的pair和tied；登记两长度,缓存不变，正头上一已揭晓标签保持,N5-NATIVE;N1-QUERY-FINITE,固定历史功能响应与不同参照距离,缓存摘要、原生复现、交换顺序、泄漏检查,verification/n5_interface.json,verification/review_n0_n5.md,checked,raw无独立上一状态查询槽；有限探针未识别算法
+N5-MECHANISM,N5,new,numerical_observation,两头显式槽上的逐层对应,规定权重和归档tied的对应探针,相同旧槽；另行四层重放,N2-TIED-01;N5-FROZEN,原构造与学习后模型的逐层差,两头权重、实际分母与每步差,tables/n5_layer_summary.csv,verification/review_n0_n5.md,checked,普通网络未指定预测槽
+N6.1,N6,new,proved_candidate,同预算指定高斯两点分类,所有整数M≥1,候选B及等先验、初态、已知同噪声；4M读数,T5.4;T5.5,最优风险M=1相同，M≥2重启严格更低,精确几何和KL及似然比中点,06_noise_information.md,verification/review_n6.md,checked,参数平方估计风险单列
+N6.2,N6,new,numerical_observation,已知R的OLS/BCLS风险,两系统、五预算、128配对实现,iid块、同读取成本；真正测试轨迹独立,T5.5;N6.1,参数、固定查询、新轨迹、各尾部的有限风险,配对蒙特卡洛和长尾、非正定及本地检查,tables/n6_risk_summary.csv,verification/review_n6.md,checked,有限风险无一般全序
+N6.3,N6,new,numerical_observation,过程创新条件账,128流、64步、两增益,准确观测，Rademacher创新，事前可测,T5.1,两个可能新值显式核对更新能量与预测噪声,逐行枚举和误差核对,tables/n6_process_replicates.csv,verification/review_n6.md,checked,指定过程与增益
+OPEN-GENERAL-DEPTH,N3,new,open_gap,一般合法旋转与有限层,待定,需要控制实际标签传播,N3-D1-FINITE;N3-D2-LIMIT,现有定点递推与逐相界不足以统一任意旋转或找最佳深度,合适的频率条件，或保留符号的有界传播,03_finite_depth.md,verification/review_n3.md,open,无一般结论
+OPEN-EXP,N1,existing,open_gap,一般非周期指数目标的定量率,待定,当前纯点谱只给逐函数极限,T4-EXP-LIMIT;N1-QUERY-LIMIT,四周期有量化可见率,需估计实际核目标的谱尾，并处理动态投影,01_recovery_queries.md,verification/review_n1.md,open,也不含共同阻尼指数轨迹
+OPEN-CUDA,N2,new,open_gap,真实CUDA数值路径,160 GPU专项待验,本机torch CPU版本、无CUDA,N2-ARITH-01,CPU按操作顺序的结果可复现,有GPU时按同存储权重和设备原生权重各复核,verification/n2_certificates.json,verification/review_n2.md,hardware_pending,台账明确软硬件精度
+OPEN-NETWORK,N4/N5,new,open_gap,独立系统的位置效应、普通模型机制,留出域、不同模型,确认性选择和主文取舍待作者,N4-POS;N5-MECHANISM,冻结诊断足以设计单因素实验,独立Q域封存；再确认和组间训练设计,07_author_options.md,verification/review_n4.md,open,已训普通网络仍无指定CKD预测槽

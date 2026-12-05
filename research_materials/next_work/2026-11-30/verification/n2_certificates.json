@@ -1,0 +1,1708 @@
+{
+  "scalar_anchors": [
+    {
+      "anchor": "A5",
+      "T": 1,
+      "source_terminal_max_abs_difference": "0.0",
+      "T2_matched_row_closed_form_max_abs_difference": ""
+    },
+    {
+      "anchor": "A5",
+      "T": 2,
+      "source_terminal_max_abs_difference": "0.0",
+      "T2_matched_row_closed_form_max_abs_difference": "0.0"
+    },
+    {
+      "anchor": "A5",
+      "T": 16,
+      "source_terminal_max_abs_difference": "0.0",
+      "T2_matched_row_closed_form_max_abs_difference": "0.0"
+    },
+    {
+      "anchor": "A5",
+      "T": 32,
+      "source_terminal_max_abs_difference": "0.0",
+      "T2_matched_row_closed_form_max_abs_difference": "0.0"
+    },
+    {
+      "anchor": "A5",
+      "T": 64,
+      "source_terminal_max_abs_difference": "0.0",
+      "T2_matched_row_closed_form_max_abs_difference": "0.0"
+    },
+    {
+      "anchor": "alternating",
+      "T": 1,
+      "source_terminal_max_abs_difference": "0.0",
+      "T2_matched_row_closed_form_max_abs_difference": ""
+    },
+    {
+      "anchor": "alternating",
+      "T": 2,
+      "source_terminal_max_abs_difference": "0.0",
+      "T2_matched_row_closed_form_max_abs_difference": "1.408840731473653530999593e-132"
+    },
+    {
+      "anchor": "alternating",
+      "T": 16,
+      "source_terminal_max_abs_difference": "2.254145170357845649599348e-131",
+      "T2_matched_row_closed_form_max_abs_difference": "2.817681462947307061999185e-132"
+    },
+    {
+      "anchor": "alternating",
+      "T": 32,
+      "source_terminal_max_abs_difference": "2.254145170357845649599348e-131",
+      "T2_matched_row_closed_form_max_abs_difference": "2.817681462947307061999185e-132"
+    },
+    {
+      "anchor": "alternating",
+      "T": 64,
+      "source_terminal_max_abs_difference": "2.254145170357845649599348e-131",
+      "T2_matched_row_closed_form_max_abs_difference": "2.817681462947307061999185e-132"
+    }
+  ],
+  "trace_checks": [
+    {
+      "anchor": "A5",
+      "T": 1,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "source_two_head",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "A5",
+      "T": 1,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "source_overwrite",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": true
+    },
+    {
+      "anchor": "A5",
+      "T": 1,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "matched_row_two_head",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "A5",
+      "T": 1,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "source_forward_substitution",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "A5",
+      "T": 1,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "source_two_head",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "A5",
+      "T": 1,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "source_overwrite",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": true
+    },
+    {
+      "anchor": "A5",
+      "T": 1,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "matched_row_two_head",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "A5",
+      "T": 1,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "source_forward_substitution",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "A5",
+      "T": 2,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "source_two_head",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "A5",
+      "T": 2,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "source_overwrite",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": true
+    },
+    {
+      "anchor": "A5",
+      "T": 2,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "matched_row_two_head",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "A5",
+      "T": 2,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "source_forward_substitution",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "A5",
+      "T": 2,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "source_two_head",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "A5",
+      "T": 2,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "source_overwrite",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": true
+    },
+    {
+      "anchor": "A5",
+      "T": 2,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "matched_row_two_head",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "A5",
+      "T": 2,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "source_forward_substitution",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "A5",
+      "T": 16,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "source_two_head",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "A5",
+      "T": 16,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "source_overwrite",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": true
+    },
+    {
+      "anchor": "A5",
+      "T": 16,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "matched_row_two_head",
+      "first_arithmetic_deviation": {
+        "L": 1,
+        "position": 6,
+        "signed_arithmetic": "1.490116119384765625e-8",
+        "prediction": 0.8333333730697632,
+        "step_tensors": [
+          -0.0,
+          0.8333333730697632,
+          0.0,
+          null
+        ]
+      },
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "A5",
+      "T": 16,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "source_forward_substitution",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "A5",
+      "T": 16,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "source_two_head",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "A5",
+      "T": 16,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "source_overwrite",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": true
+    },
+    {
+      "anchor": "A5",
+      "T": 16,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "matched_row_two_head",
+      "first_arithmetic_deviation": {
+        "L": 1,
+        "position": 6,
+        "signed_arithmetic": "-2.775557561562891351059079e-17",
+        "prediction": 0.8333333333333333,
+        "step_tensors": [
+          -0.0,
+          0.8333333333333333,
+          0.0,
+          null
+        ]
+      },
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "A5",
+      "T": 16,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "source_forward_substitution",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "A5",
+      "T": 32,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "source_two_head",
+      "first_arithmetic_deviation": {
+        "L": 10,
+        "position": 30,
+        "signed_arithmetic": "-1.0",
+        "prediction": -13123110.0,
+        "step_tensors": [
+          -20030040.0,
+          29.0,
+          -13123139.0,
+          null
+        ]
+      },
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "A5",
+      "T": 32,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "source_overwrite",
+      "first_arithmetic_deviation": {
+        "L": 10,
+        "position": 31,
+        "signed_arithmetic": "1.0",
+        "prediction": -20030008.0,
+        "step_tensors": [
+          null,
+          null,
+          null,
+          -10015005.0
+        ]
+      },
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": true
+    },
+    {
+      "anchor": "A5",
+      "T": 32,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "matched_row_two_head",
+      "first_arithmetic_deviation": {
+        "L": 1,
+        "position": 6,
+        "signed_arithmetic": "1.490116119384765625e-8",
+        "prediction": 0.8333333730697632,
+        "step_tensors": [
+          -0.0,
+          0.8333333730697632,
+          0.0,
+          null
+        ]
+      },
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "A5",
+      "T": 32,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "source_forward_substitution",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "A5",
+      "T": 32,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "source_two_head",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "A5",
+      "T": 32,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "source_overwrite",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": true
+    },
+    {
+      "anchor": "A5",
+      "T": 32,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "matched_row_two_head",
+      "first_arithmetic_deviation": {
+        "L": 1,
+        "position": 6,
+        "signed_arithmetic": "-2.775557561562891351059079e-17",
+        "prediction": 0.8333333333333333,
+        "step_tensors": [
+          -0.0,
+          0.8333333333333333,
+          0.0,
+          null
+        ]
+      },
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "A5",
+      "T": 32,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "source_forward_substitution",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "A5",
+      "T": 64,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "source_two_head",
+      "first_arithmetic_deviation": {
+        "L": 6,
+        "position": 52,
+        "signed_arithmetic": "-1.0",
+        "prediction": -15890700.0,
+        "step_tensors": [
+          -18009512.0,
+          51.0,
+          -15890751.0,
+          null
+        ]
+      },
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "A5",
+      "T": 64,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "source_overwrite",
+      "first_arithmetic_deviation": {
+        "L": 6,
+        "position": 53,
+        "signed_arithmetic": "-1.0",
+        "prediction": -18009460.0,
+        "step_tensors": [
+          null,
+          null,
+          null,
+          -2349060.0
+        ]
+      },
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": true
+    },
+    {
+      "anchor": "A5",
+      "T": 64,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "matched_row_two_head",
+      "first_arithmetic_deviation": {
+        "L": 1,
+        "position": 6,
+        "signed_arithmetic": "1.490116119384765625e-8",
+        "prediction": 0.8333333730697632,
+        "step_tensors": [
+          -0.0,
+          0.8333333730697632,
+          0.0,
+          null
+        ]
+      },
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "A5",
+      "T": 64,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "source_forward_substitution",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "A5",
+      "T": 64,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "source_two_head",
+      "first_arithmetic_deviation": {
+        "L": 20,
+        "position": 63,
+        "signed_arithmetic": "-1.0",
+        "prediction": -6236646703759395.0,
+        "step_tensors": [
+          -9206478467454408.0,
+          62.0,
+          -6236646703759457.0,
+          null
+        ]
+      },
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "A5",
+      "T": 64,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "source_overwrite",
+      "first_arithmetic_deviation": {
+        "L": 21,
+        "position": 64,
+        "signed_arithmetic": "1.0",
+        "prediction": 1.8412956934908692e+16,
+        "step_tensors": [
+          null,
+          null,
+          null,
+          9206478467454344.0
+        ]
+      },
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": true
+    },
+    {
+      "anchor": "A5",
+      "T": 64,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "matched_row_two_head",
+      "first_arithmetic_deviation": {
+        "L": 1,
+        "position": 6,
+        "signed_arithmetic": "-2.775557561562891351059079e-17",
+        "prediction": 0.8333333333333333,
+        "step_tensors": [
+          -0.0,
+          0.8333333333333333,
+          0.0,
+          null
+        ]
+      },
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "A5",
+      "T": 64,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "source_forward_substitution",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "alternating",
+      "T": 1,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "source_two_head",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "alternating",
+      "T": 1,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "source_overwrite",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": true
+    },
+    {
+      "anchor": "alternating",
+      "T": 1,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "matched_row_two_head",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "alternating",
+      "T": 1,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "source_forward_substitution",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "alternating",
+      "T": 1,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "source_two_head",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "alternating",
+      "T": 1,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "source_overwrite",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": true
+    },
+    {
+      "anchor": "alternating",
+      "T": 1,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "matched_row_two_head",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "alternating",
+      "T": 1,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "source_forward_substitution",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "alternating",
+      "T": 2,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "source_two_head",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "alternating",
+      "T": 2,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "source_overwrite",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": true
+    },
+    {
+      "anchor": "alternating",
+      "T": 2,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "matched_row_two_head",
+      "first_arithmetic_deviation": {
+        "L": 2,
+        "position": 2,
+        "signed_arithmetic": "3.683631177864299388602376e-9",
+        "prediction": 0.13341225683689117,
+        "step_tensors": [
+          -0.10499356687068939,
+          0.11920291185379028,
+          0.014209344983100891,
+          null
+        ]
+      },
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "alternating",
+      "T": 2,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "source_forward_substitution",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "alternating",
+      "T": 2,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "source_two_head",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "alternating",
+      "T": 2,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "source_overwrite",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": true
+    },
+    {
+      "anchor": "alternating",
+      "T": 2,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "matched_row_two_head",
+      "first_arithmetic_deviation": {
+        "L": 2,
+        "position": 2,
+        "signed_arithmetic": "-1.257926227324251170342822e-17",
+        "prediction": 0.1334122586407286,
+        "step_tensors": [
+          -0.10499358540350649,
+          0.11920292202211755,
+          0.014209336618611054,
+          null
+        ]
+      },
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "alternating",
+      "T": 2,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "source_forward_substitution",
+      "first_arithmetic_deviation": null,
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "alternating",
+      "T": 16,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "source_two_head",
+      "first_arithmetic_deviation": {
+        "L": 1,
+        "position": 3,
+        "signed_arithmetic": "1.490116119384765625e-8",
+        "prediction": 0.8646647334098816,
+        "step_tensors": [
+          -0.0,
+          0.8646647334098816,
+          0.0,
+          null
+        ]
+      },
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "alternating",
+      "T": 16,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "source_overwrite",
+      "first_arithmetic_deviation": {
+        "L": 1,
+        "position": 3,
+        "signed_arithmetic": "1.490116119384765625e-8",
+        "prediction": 0.8646647334098816,
+        "step_tensors": [
+          null,
+          null,
+          null,
+          1.0
+        ]
+      },
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": true
+    },
+    {
+      "anchor": "alternating",
+      "T": 16,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "matched_row_two_head",
+      "first_arithmetic_deviation": {
+        "L": 1,
+        "position": 3,
+        "signed_arithmetic": "7.450580596923828125e-9",
+        "prediction": 0.40493157505989075,
+        "step_tensors": [
+          -0.0,
+          0.40493157505989075,
+          0.0,
+          null
+        ]
+      },
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "alternating",
+      "T": 16,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "source_forward_substitution",
+      "first_arithmetic_deviation": {
+        "L": null,
+        "position": 3,
+        "signed_arithmetic": "-1.955696560251851678913226e-8",
+        "prediction": 0.8463490605354309,
+        "step_tensors": [
+          null,
+          null,
+          null,
+          0.1536509394645691
+        ]
+      },
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "alternating",
+      "T": 16,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "source_two_head",
+      "first_arithmetic_deviation": {
+        "L": 1,
+        "position": 6,
+        "signed_arithmetic": "1.110223024625156540423632e-16",
+        "prediction": -1.5939941502901618,
+        "step_tensors": [
+          -0.0,
+          -1.5939941502901618,
+          0.0,
+          null
+        ]
+      },
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "alternating",
+      "T": 16,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "source_overwrite",
+      "first_arithmetic_deviation": {
+        "L": 1,
+        "position": 5,
+        "signed_arithmetic": "-2.220446049250313080847263e-16",
+        "prediction": 1.7293294335267744,
+        "step_tensors": [
+          null,
+          null,
+          null,
+          1.0
+        ]
+      },
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": true
+    },
+    {
+      "anchor": "alternating",
+      "T": 16,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "matched_row_two_head",
+      "first_arithmetic_deviation": {
+        "L": 1,
+        "position": 3,
+        "signed_arithmetic": "-2.775557561562891351059079e-17",
+        "prediction": 0.4049315925004435,
+        "step_tensors": [
+          -0.0,
+          0.4049315925004435,
+          0.0,
+          null
+        ]
+      },
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "alternating",
+      "T": 16,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "source_forward_substitution",
+      "first_arithmetic_deviation": {
+        "L": null,
+        "position": 3,
+        "signed_arithmetic": "-3.71868748207891205913668e-17",
+        "prediction": 0.8463490778746531,
+        "step_tensors": [
+          null,
+          null,
+          null,
+          0.15365092212534692
+        ]
+      },
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "alternating",
+      "T": 32,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "source_two_head",
+      "first_arithmetic_deviation": {
+        "L": 1,
+        "position": 3,
+        "signed_arithmetic": "1.490116119384765625e-8",
+        "prediction": 0.8646647334098816,
+        "step_tensors": [
+          -0.0,
+          0.8646647334098816,
+          0.0,
+          null
+        ]
+      },
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "alternating",
+      "T": 32,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "source_overwrite",
+      "first_arithmetic_deviation": {
+        "L": 1,
+        "position": 3,
+        "signed_arithmetic": "1.490116119384765625e-8",
+        "prediction": 0.8646647334098816,
+        "step_tensors": [
+          null,
+          null,
+          null,
+          1.0
+        ]
+      },
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": true
+    },
+    {
+      "anchor": "alternating",
+      "T": 32,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "matched_row_two_head",
+      "first_arithmetic_deviation": {
+        "L": 1,
+        "position": 3,
+        "signed_arithmetic": "7.450580596923828125e-9",
+        "prediction": 0.40493157505989075,
+        "step_tensors": [
+          -0.0,
+          0.40493157505989075,
+          0.0,
+          null
+        ]
+      },
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "alternating",
+      "T": 32,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "source_forward_substitution",
+      "first_arithmetic_deviation": {
+        "L": null,
+        "position": 3,
+        "signed_arithmetic": "-1.955696560251851678913226e-8",
+        "prediction": 0.8463490605354309,
+        "step_tensors": [
+          null,
+          null,
+          null,
+          0.1536509394645691
+        ]
+      },
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "alternating",
+      "T": 32,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "source_two_head",
+      "first_arithmetic_deviation": {
+        "L": 1,
+        "position": 6,
+        "signed_arithmetic": "1.110223024625156540423632e-16",
+        "prediction": -1.5939941502901618,
+        "step_tensors": [
+          -0.0,
+          -1.5939941502901618,
+          0.0,
+          null
+        ]
+      },
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "alternating",
+      "T": 32,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "source_overwrite",
+      "first_arithmetic_deviation": {
+        "L": 1,
+        "position": 5,
+        "signed_arithmetic": "-2.220446049250313080847263e-16",
+        "prediction": 1.7293294335267744,
+        "step_tensors": [
+          null,
+          null,
+          null,
+          1.0
+        ]
+      },
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": true
+    },
+    {
+      "anchor": "alternating",
+      "T": 32,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "matched_row_two_head",
+      "first_arithmetic_deviation": {
+        "L": 1,
+        "position": 3,
+        "signed_arithmetic": "-2.775557561562891351059079e-17",
+        "prediction": 0.4049315925004435,
+        "step_tensors": [
+          -0.0,
+          0.4049315925004435,
+          0.0,
+          null
+        ]
+      },
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "alternating",
+      "T": 32,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "source_forward_substitution",
+      "first_arithmetic_deviation": {
+        "L": null,
+        "position": 3,
+        "signed_arithmetic": "-3.71868748207891205913668e-17",
+        "prediction": 0.8463490778746531,
+        "step_tensors": [
+          null,
+          null,
+          null,
+          0.15365092212534692
+        ]
+      },
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "alternating",
+      "T": 64,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "source_two_head",
+      "first_arithmetic_deviation": {
+        "L": 1,
+        "position": 3,
+        "signed_arithmetic": "1.490116119384765625e-8",
+        "prediction": 0.8646647334098816,
+        "step_tensors": [
+          -0.0,
+          0.8646647334098816,
+          0.0,
+          null
+        ]
+      },
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "alternating",
+      "T": 64,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "source_overwrite",
+      "first_arithmetic_deviation": {
+        "L": 1,
+        "position": 3,
+        "signed_arithmetic": "1.490116119384765625e-8",
+        "prediction": 0.8646647334098816,
+        "step_tensors": [
+          null,
+          null,
+          null,
+          1.0
+        ]
+      },
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": true
+    },
+    {
+      "anchor": "alternating",
+      "T": 64,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "matched_row_two_head",
+      "first_arithmetic_deviation": {
+        "L": 1,
+        "position": 3,
+        "signed_arithmetic": "7.450580596923828125e-9",
+        "prediction": 0.40493157505989075,
+        "step_tensors": [
+          -0.0,
+          0.40493157505989075,
+          0.0,
+          null
+        ]
+      },
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "alternating",
+      "T": 64,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float32",
+      "path": "source_forward_substitution",
+      "first_arithmetic_deviation": {
+        "L": null,
+        "position": 3,
+        "signed_arithmetic": "-1.955696560251851678913226e-8",
+        "prediction": 0.8463490605354309,
+        "step_tensors": [
+          null,
+          null,
+          null,
+          0.1536509394645691
+        ]
+      },
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "alternating",
+      "T": 64,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "source_two_head",
+      "first_arithmetic_deviation": {
+        "L": 1,
+        "position": 6,
+        "signed_arithmetic": "1.110223024625156540423632e-16",
+        "prediction": -1.5939941502901618,
+        "step_tensors": [
+          -0.0,
+          -1.5939941502901618,
+          0.0,
+          null
+        ]
+      },
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "alternating",
+      "T": 64,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "source_overwrite",
+      "first_arithmetic_deviation": {
+        "L": 1,
+        "position": 5,
+        "signed_arithmetic": "-2.220446049250313080847263e-16",
+        "prediction": 1.7293294335267744,
+        "step_tensors": [
+          null,
+          null,
+          null,
+          1.0
+        ]
+      },
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": true
+    },
+    {
+      "anchor": "alternating",
+      "T": 64,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "matched_row_two_head",
+      "first_arithmetic_deviation": {
+        "L": 1,
+        "position": 3,
+        "signed_arithmetic": "-2.775557561562891351059079e-17",
+        "prediction": 0.4049315925004435,
+        "step_tensors": [
+          -0.0,
+          0.4049315925004435,
+          0.0,
+          null
+        ]
+      },
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    },
+    {
+      "anchor": "alternating",
+      "T": 64,
+      "device": "cpu",
+      "weight_origin": "cpu_prepared",
+      "dtype": "float64",
+      "path": "source_forward_substitution",
+      "first_arithmetic_deviation": {
+        "L": null,
+        "position": 3,
+        "signed_arithmetic": "-3.71868748207891205913668e-17",
+        "prediction": 0.8463490778746531,
+        "step_tensors": [
+          null,
+          null,
+          null,
+          0.15365092212534692
+        ]
+      },
+      "nonfinite": [],
+      "overwrite_all_slots_at_T_minus_1_equal_T": null
+    }
+  ],
+  "p6": [
+    {
+      "delta": "0.0",
+      "method": "raw",
+      "steady_formula_max_abs_difference": "3.606632272572553039358957e-130",
+      "affine_map_sequential_max_abs_difference": "1.316526237718420470642433e-129",
+      "finite_triangulation_online_max_abs_difference": "1.383525624579986319114444e-131",
+      "cycle_256_max_abs_gap_to_steady": "0.004296550452483453593501526"
+    },
+    {
+      "delta": "0.0",
+      "method": "source",
+      "steady_formula_max_abs_difference": "3.381217755536768474399022e-130",
+      "affine_map_sequential_max_abs_difference": "2.633923693344559697457525e-129",
+      "finite_triangulation_online_max_abs_difference": "2.0109000128143476571377e-131",
+      "cycle_256_max_abs_gap_to_steady": "0.004296550452483453593501526"
+    },
+    {
+      "delta": "-0.007",
+      "method": "raw",
+      "steady_formula_max_abs_difference": "4.826600293483019893858917e-130",
+      "affine_map_sequential_max_abs_difference": "4.988211034265277253051671e-129",
+      "finite_triangulation_online_max_abs_difference": "3.989193067292830481575507e-131",
+      "cycle_256_max_abs_gap_to_steady": "0.004292996958461673169673047"
+    },
+    {
+      "delta": "-0.007",
+      "method": "source",
+      "steady_formula_max_abs_difference": "4.974968833016339031342312e-130",
+      "affine_map_sequential_max_abs_difference": "5.955779528557012171079382e-129",
+      "finite_triangulation_online_max_abs_difference": "5.691496423789267506874136e-131",
+      "cycle_256_max_abs_gap_to_steady": "0.004292595052021917770409793"
+    },
+    {
+      "delta": "0.007",
+      "method": "raw",
+      "steady_formula_max_abs_difference": "4.580053165475130525933988e-130",
+      "affine_map_sequential_max_abs_difference": "6.274241277327303622244449e-129",
+      "finite_triangulation_online_max_abs_difference": "2.032913149243623493559569e-131",
+      "cycle_256_max_abs_gap_to_steady": "0.004299889282363665366018248"
+    },
+    {
+      "delta": "0.007",
+      "method": "source",
+      "steady_formula_max_abs_difference": "4.733704857751475864158631e-130",
+      "affine_map_sequential_max_abs_difference": "4.063758047901793490163135e-129",
+      "finite_triangulation_online_max_abs_difference": "5.048712840054413083355572e-131",
+      "cycle_256_max_abs_gap_to_steady": "0.004300295140129790107102193"
+    },
+    {
+      "delta": "-0.023",
+      "method": "raw",
+      "steady_formula_max_abs_difference": "2.635302627630756757244004e-130",
+      "affine_map_sequential_max_abs_difference": "3.796864178741016257814107e-129",
+      "finite_triangulation_online_max_abs_difference": "3.042215454525920593502246e-131",
+      "cycle_256_max_abs_gap_to_steady": "0.004284069181714693067235333"
+    },
+    {
+      "delta": "-0.023",
+      "method": "source",
+      "steady_formula_max_abs_difference": "2.592266945911522497039251e-130",
+      "affine_map_sequential_max_abs_difference": "2.56148739126747215640141e-129",
+      "finite_triangulation_online_max_abs_difference": "5.133463415307125053579766e-131",
+      "cycle_256_max_abs_gap_to_steady": "0.004282764184815407692833618"
+    },
+    {
+      "delta": "0.023",
+      "method": "raw",
+      "steady_formula_max_abs_difference": "3.225474815299641931714302e-130",
+      "affine_map_sequential_max_abs_difference": "4.97237552256085635976293e-129",
+      "finite_triangulation_online_max_abs_difference": "5.638664896359005499461651e-131",
+      "cycle_256_max_abs_gap_to_steady": "0.004306714333084398074138284"
+    },
+    {
+      "delta": "0.023",
+      "method": "source",
+      "steady_formula_max_abs_difference": "2.817681462947307061999185e-130",
+      "affine_map_sequential_max_abs_difference": "2.210377335905216713974593e-129",
+      "finite_triangulation_online_max_abs_difference": "3.846795591015952414721544e-131",
+      "cycle_256_max_abs_gap_to_steady": "0.004308061970456995913351498"
+    }
+  ],
+  "native": [
+    {
+      "model": "prescribed_zero_step",
+      "arm": "T_CONST",
+      "seed": 2001,
+      "Q": 0,
+      "direction": 0,
+      "conditions": 1,
+      "state_sha256": "9fcc9bc2fee63674a30a885a984582e1172061d17e7e0a4382309932214677fa",
+      "weight_sha256": "",
+      "native_max_abs_difference": 0.0,
+      "future_perturbation_max_abs_difference": 0.0,
+      "max_abs_log_D_head_gap": 2.384185791015625e-07,
+      "zero_step_legal_logit_max_abs_difference": 3.291454149234596e-07,
+      "zero_step_bos_log_D_max_abs_difference": 2.384185791015625e-07,
+      "zero_step_all_layer_matrix_max_abs_difference": 1.6571157324118957e-07,
+      "optimizer_updates": 0
+    },
+    {
+      "model": "trained_frozen",
+      "arm": "T_CONST",
+      "seed": 2001,
+      "Q": 0,
+      "direction": 0,
+      "conditions": 1,
+      "state_sha256": "9fcc9bc2fee63674a30a885a984582e1172061d17e7e0a4382309932214677fa",
+      "weight_sha256": "0d3c647dec31536dd39d6900059ca7f1c919f063469433f224c0a92f95cb9762",
+      "native_max_abs_difference": 0.0,
+      "future_perturbation_max_abs_difference": 0.0,
+      "max_abs_log_D_head_gap": 1.154550313949585,
+      "zero_step_legal_logit_max_abs_difference": null,
+      "zero_step_bos_log_D_max_abs_difference": null,
+      "zero_step_all_layer_matrix_max_abs_difference": null,
+      "optimizer_updates": 0
+    },
+    {
+      "model": "trained_frozen",
+      "arm": "T_CONST",
+      "seed": 2002,
+      "Q": 0,
+      "direction": 0,
+      "conditions": 1,
+      "state_sha256": "9fcc9bc2fee63674a30a885a984582e1172061d17e7e0a4382309932214677fa",
+      "weight_sha256": "aec21c6e7e990c6b1947f07a934a3961d27e6a81e52b530c577d6c4bb203f73c",
+      "native_max_abs_difference": 0.0,
+      "future_perturbation_max_abs_difference": 0.0,
+      "max_abs_log_D_head_gap": 0.959042489528656,
+      "zero_step_legal_logit_max_abs_difference": null,
+      "zero_step_bos_log_D_max_abs_difference": null,
+      "zero_step_all_layer_matrix_max_abs_difference": null,
+      "optimizer_updates": 0
+    },
+    {
+      "model": "trained_frozen",
+      "arm": "T_CONST",
+      "seed": 2003,
+      "Q": 0,
+      "direction": 0,
+      "conditions": 1,
+      "state_sha256": "9fcc9bc2fee63674a30a885a984582e1172061d17e7e0a4382309932214677fa",
+      "weight_sha256": "2587154ea50bd737d22a60d0abf4d5fe632b262d48483fe68a3792e8f98e354c",
+      "native_max_abs_difference": 0.0,
+      "future_perturbation_max_abs_difference": 0.0,
+      "max_abs_log_D_head_gap": 1.0867706537246704,
+      "zero_step_legal_logit_max_abs_difference": null,
+      "zero_step_bos_log_D_max_abs_difference": null,
+      "zero_step_all_layer_matrix_max_abs_difference": null,
+      "optimizer_updates": 0
+    },
+    {
+      "model": "trained_frozen",
+      "arm": "T_CONST",
+      "seed": 2004,
+      "Q": 0,
+      "direction": 0,
+      "conditions": 1,
+      "state_sha256": "9fcc9bc2fee63674a30a885a984582e1172061d17e7e0a4382309932214677fa",
+      "weight_sha256": "93875fa436e6b1bf3be1e2b97630d81e89b79717bc668c9bb23714e3ea6689aa",
+      "native_max_abs_difference": 0.0,
+      "future_perturbation_max_abs_difference": 0.0,
+      "max_abs_log_D_head_gap": 0.9372694492340088,
+      "zero_step_legal_logit_max_abs_difference": null,
+      "zero_step_bos_log_D_max_abs_difference": null,
+      "zero_step_all_layer_matrix_max_abs_difference": null,
+      "optimizer_updates": 0
+    },
+    {
+      "model": "trained_frozen",
+      "arm": "T_CONST",
+      "seed": 2005,
+      "Q": 0,
+      "direction": 0,
+      "conditions": 1,
+      "state_sha256": "9fcc9bc2fee63674a30a885a984582e1172061d17e7e0a4382309932214677fa",
+      "weight_sha256": "c15854f34a5cc9a92b803e0e2b1e3d50cb5dd1020c1fd9bee8c592beff0c9c0d",
+      "native_max_abs_difference": 0.0,
+      "future_perturbation_max_abs_difference": 0.0,
+      "max_abs_log_D_head_gap": 0.8903654217720032,
+      "zero_step_legal_logit_max_abs_difference": null,
+      "zero_step_bos_log_D_max_abs_difference": null,
+      "zero_step_all_layer_matrix_max_abs_difference": null,
+      "optimizer_updates": 0
+    },
+    {
+      "model": "trained_frozen",
+      "arm": "T_VAR",
+      "seed": 2001,
+      "Q": 0,
+      "direction": 0,
+      "conditions": 9,
+      "state_sha256": "4edc062152b1caa8ba25f00b3a429c9cb741b5aa146ef7244ab9950bfc59732f",
+      "weight_sha256": "53e893e3ad86651e3d959f886c6e11854761a70ff82b2d0f31793900ba46ff78",
+      "native_max_abs_difference": 0.0,
+      "future_perturbation_max_abs_difference": 0.0,
+      "max_abs_log_D_head_gap": 6.652263641357422,
+      "zero_step_legal_logit_max_abs_difference": null,
+      "zero_step_bos_log_D_max_abs_difference": null,
+      "zero_step_all_layer_matrix_max_abs_difference": null,
+      "optimizer_updates": 0
+    },
+    {
+      "model": "trained_frozen",
+      "arm": "T_VAR",
+      "seed": 2002,
+      "Q": 0,
+      "direction": 0,
+      "conditions": 9,
+      "state_sha256": "4edc062152b1caa8ba25f00b3a429c9cb741b5aa146ef7244ab9950bfc59732f",
+      "weight_sha256": "192778390094ec7044d81c73b74b335a57ebf285b6cf00baf43378fa93087279",
+      "native_max_abs_difference": 0.0,
+      "future_perturbation_max_abs_difference": 0.0,
+      "max_abs_log_D_head_gap": 6.622462272644043,
+      "zero_step_legal_logit_max_abs_difference": null,
+      "zero_step_bos_log_D_max_abs_difference": null,
+      "zero_step_all_layer_matrix_max_abs_difference": null,
+      "optimizer_updates": 0
+    },
+    {
+      "model": "trained_frozen",
+      "arm": "T_VAR",
+      "seed": 2003,
+      "Q": 0,
+      "direction": 0,
+      "conditions": 9,
+      "state_sha256": "4edc062152b1caa8ba25f00b3a429c9cb741b5aa146ef7244ab9950bfc59732f",
+      "weight_sha256": "a0d8070f8f853e379cba48a0959e24c837aa0c310dddf1a40639705abb43d063",
+      "native_max_abs_difference": 0.0,
+      "future_perturbation_max_abs_difference": 0.0,
+      "max_abs_log_D_head_gap": 6.6376190185546875,
+      "zero_step_legal_logit_max_abs_difference": null,
+      "zero_step_bos_log_D_max_abs_difference": null,
+      "zero_step_all_layer_matrix_max_abs_difference": null,
+      "optimizer_updates": 0
+    },
+    {
+      "model": "trained_frozen",
+      "arm": "T_VAR",
+      "seed": 2004,
+      "Q": 0,
+      "direction": 0,
+      "conditions": 9,
+      "state_sha256": "4edc062152b1caa8ba25f00b3a429c9cb741b5aa146ef7244ab9950bfc59732f",
+      "weight_sha256": "308e4fe1ffefce55647fd7908b4c8f2e047809b07c89745cc0fd885ffb0605b3",
+      "native_max_abs_difference": 0.0,
+      "future_perturbation_max_abs_difference": 0.0,
+      "max_abs_log_D_head_gap": 6.623457908630371,
+      "zero_step_legal_logit_max_abs_difference": null,
+      "zero_step_bos_log_D_max_abs_difference": null,
+      "zero_step_all_layer_matrix_max_abs_difference": null,
+      "optimizer_updates": 0
+    },
+    {
+      "model": "trained_frozen",
+      "arm": "T_VAR",
+      "seed": 2005,
+      "Q": 0,
+      "direction": 0,
+      "conditions": 9,
+      "state_sha256": "4edc062152b1caa8ba25f00b3a429c9cb741b5aa146ef7244ab9950bfc59732f",
+      "weight_sha256": "1e8f360bfff2028def0ad6772ade2ed84fe6183d6ea32cec997f5dc2369b88fa",
+      "native_max_abs_difference": 0.0,
+      "future_perturbation_max_abs_difference": 0.0,
+      "max_abs_log_D_head_gap": 6.575037479400635,
+      "zero_step_legal_logit_max_abs_difference": null,
+      "zero_step_bos_log_D_max_abs_difference": null,
+      "zero_step_all_layer_matrix_max_abs_difference": null,
+      "optimizer_updates": 0
+    }
+  ],
+  "statuses": {
+    "scalar_tensor": {
+      "planned": 80,
+      "completed": 80,
+      "failed": 0,
+      "not_run": 0
+    },
+    "p6": {
+      "planned": 10,
+      "completed": 10,
+      "failed": 0,
+      "not_run": 0
+    },
+    "native_tied": {
+      "planned": 11,
+      "completed": 11,
+      "failed": 0,
+      "not_run": 0
+    },
+    "cuda_scalar": {
+      "planned": 160,
+      "completed": 0,
+      "failed": 0,
+      "not_run": 160,
+      "reason": "hardware_pending: no CUDA"
+    }
+  },
+  "environment": {
+    "torch": "2.8.0+cpu",
+    "numpy": "2.3.5",
+    "mpmath": "1.3.0",
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "device": "cpu",
+    "cuda_runtime": null,
+    "cuda_device_name": null,
+    "CUBLAS_WORKSPACE_CONFIG": null,
+    "cuda_available": false,
+    "threads": 1,
+    "kernel": "eager torch exp/softmax/logsumexp/matmul",
+    "arithmetic_order": "tensor matmul with backend reduction, then separate elementwise updates",
+    "tf32": false,
+    "autocast": false,
+    "deterministic_algorithms": true
+  },
+  "reference_dps": 130,
+  "interval_grid_bits": 240,
+  "design": {
+    "T": [
+      1,
+      2,
+      16,
+      32,
+      64
+    ],
+    "dtypes": [
+      "float32",
+      "float64"
+    ],
+    "phase_delta": [
+      0.0,
+      -0.007,
+      0.007,
+      -0.023,
+      0.023
+    ],
+    "period_visits": [
+      1,
+      16,
+      256
+    ],
+    "precise_target": "source and matched-row separately"
+  }
+}

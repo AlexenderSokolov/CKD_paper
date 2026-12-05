@@ -1,0 +1,94 @@
+[
+  {
+    "plot": "figures/01_recovery_queries.svg",
+    "sources": [
+      {
+        "file": "tables/n1_probe_intervals.csv",
+        "sha256": "5a323ffd249f97851ff554cf6ee4504eea353e94d33d92e968327cc58319fcb0"
+      }
+    ],
+    "run_hash": "6ffa7eb5527f0c27858632bc78a928a04d6b433e4695d497e8a1a1bfba5e4978",
+    "command": "run.py --task N7 --mode primary",
+    "status": "completed"
+  },
+  {
+    "plot": "figures/02_numerics.svg",
+    "sources": [
+      {
+        "file": "tables/n2_layers.csv",
+        "sha256": "e0646e35358933c2a99a65a0a8ec6df717d585baac6a76430e4f7ca24bdc3b75"
+      },
+      {
+        "file": "tables/n2_layer_peaks.csv",
+        "sha256": "6bc2ce12585266f2019e6b0c8d350f11d0ddcf614c8022034b9f7b18250e02c6"
+      }
+    ],
+    "run_hash": "6ffa7eb5527f0c27858632bc78a928a04d6b433e4695d497e8a1a1bfba5e4978",
+    "command": "run.py --task N7 --mode primary",
+    "status": "completed"
+  },
+  {
+    "plot": "figures/03_finite_depth.svg",
+    "sources": [
+      {
+        "file": "tables/n3_depth.csv",
+        "sha256": "87a0c5a674254dd705f2ef02c6c83a1d84f3427956cd67282e03beeabf96aba2"
+      },
+      {
+        "file": "tables/n3_d1_contiguous_l4.csv",
+        "sha256": "9829683e40ef4acc9b1bca9a2c466941d20333c4b18d717178dba89c32556b3f"
+      }
+    ],
+    "run_hash": "6ffa7eb5527f0c27858632bc78a928a04d6b433e4695d497e8a1a1bfba5e4978",
+    "command": "run.py --task N7 --mode primary",
+    "status": "completed"
+  },
+  {
+    "plot": "figures/04_length_effects.svg",
+    "sources": [
+      {
+        "file": "tables/n4_length_effects.csv",
+        "sha256": "2e56cae057fd5f646e355bce1cf49aeba37f8e9ea8daa1a14fe3c2177617a7bf"
+      },
+      {
+        "file": "tables/n4_length_pairs.csv",
+        "sha256": "7ad510be4407481742c7a851c93e05a95c03cb144b4a094b8f70757bde4d6613"
+      }
+    ],
+    "run_hash": "6ffa7eb5527f0c27858632bc78a928a04d6b433e4695d497e8a1a1bfba5e4978",
+    "command": "run.py --task N7 --mode primary",
+    "status": "completed"
+  },
+  {
+    "plot": "figures/05_second_lag.svg",
+    "sources": [
+      {
+        "file": "tables/n5_summary.csv",
+        "sha256": "00a18bbe94d0ae6a02ee379c0cd581f1d4dfe0ae2c8bfbd903916faef9e5cbd3"
+      },
+      {
+        "file": "tables/n5_lag_pairs.csv",
+        "sha256": "d278f18b442925b01180aba29fceba1a266f296e06d4dab8a93b2c421d9d16e2"
+      }
+    ],
+    "run_hash": "6ffa7eb5527f0c27858632bc78a928a04d6b433e4695d497e8a1a1bfba5e4978",
+    "command": "run.py --task N7 --mode primary",
+    "status": "completed"
+  },
+  {
+    "plot": "figures/06_noise_information.svg",
+    "sources": [
+      {
+        "file": "tables/n6_information.csv",
+        "sha256": "659870430a0f30b3599117d85f8b3a2e0714d525e16e0c47f3674a5c650d4544"
+      },
+      {
+        "file": "tables/n6_classification_replicates.csv",
+        "sha256": "7f02f980ec9d6c2082909cc0b9d61eeef73229248ef320b05eff439342e74018"
+      }
+    ],
+    "run_hash": "6ffa7eb5527f0c27858632bc78a928a04d6b433e4695d497e8a1a1bfba5e4978",
+    "command": "run.py --task N7 --mode primary",
+    "status": "completed"
+  }
+]

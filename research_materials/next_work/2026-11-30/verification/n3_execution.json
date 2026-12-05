@@ -1,0 +1,26 @@
+{
+  "task_id": "N3",
+  "started_utc": "2026-11-30T10:25:07.407715+00:00",
+  "run_hash": "6ffa7eb5527f0c27858632bc78a928a04d6b433e4695d497e8a1a1bfba5e4978",
+  "mode": "primary",
+  "device": "cpu",
+  "planned": 336,
+  "completed": 336,
+  "failed": 0,
+  "not_run": 0,
+  "paths": [
+    "/workspace/scratch/5ed15bd5d1fb/repo/research_materials/next_work/2026-11-30/tables/n3_depth.csv",
+    "/workspace/scratch/5ed15bd5d1fb/repo/research_materials/next_work/2026-11-30/verification/n3_intervals.json",
+    "/workspace/scratch/5ed15bd5d1fb/repo/research_materials/next_work/2026-11-30/tables/n3_d1_contiguous_l4.csv"
+  ],
+  "reproduction_command": "python experiments/ckd_next_work_20261130/finite_depth.py --mode primary --output-root /workspace/scratch/5ed15bd5d1fb/repo/research_materials/next_work/2026-11-30",
+  "reason": "",
+  "status": "completed",
+  "finished_utc": "2026-11-30T10:25:08.819438+00:00",
+  "command": "python experiments/ckd_next_work_20261130/run.py --task N3 --mode primary --device cpu --input-root <package>/materials --output-root research_materials/next_work/2026-11-30",
+  "artifacts": [
+    "tables/n3_depth.csv",
+    "verification/n3_intervals.json",
+    "tables/n3_d1_contiguous_l4.csv"
+  ]
+}
