@@ -13,6 +13,7 @@
 | [整合清单](research_materials/INTEGRATION_MANIFEST_20261205.json) | 逐文件来源、字节数、SHA-256 与兼容路径 |
 | [原始实验](runs/route_a/README.md) | M1/M2/M3/R1、正式训练与评测 |
 | [理论补强](research_materials/theory_work/2026-11-30/00_overview.md) | 目标、恢复、深度、浮点与噪声 |
+| [两份完整理论研究报告](research_materials/external_reviews/2026-12-06/README.md) | Gemini 原始 Word 与逐项数学审查全文；最新取舍与计划链接 |
 | [后续诊断](research_materials/reviews/2026-12-05/CKD_Next_Results_Review_2026-11-30.md) | N0–N7 的实质结果和复核修订 |
 | [普通模型结果](research_materials/reviews/2026-12-05/CKD_Ordinary_Results_Analysis_2026-12-05.md) | 历史、当前输入与交互响应 |
 | [归一化收尾](research_materials/reviews/2026-12-05/CKD_Closeout_Report_2026-12-05.md) | 独立确认面板、有限步命题与关闭决定 |
