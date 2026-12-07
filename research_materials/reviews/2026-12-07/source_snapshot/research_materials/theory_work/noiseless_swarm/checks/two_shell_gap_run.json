@@ -1,0 +1,10 @@
+{
+  "plan": [
+    {"phase": "static-gap", "of": 3, "unit": "checks"}
+  ],
+  "brief": {
+    "question": "Does the static gap of the two sampled directions exceed that of the two complete whitened shells?",
+    "healthy": "The polynomial lower bound and the two Gram gaps are separated by disjoint rational intervals.",
+    "worth_a_flag": "An assertion failure indicates a discrepancy in the radial normalization, Gram inversion, or target norm."
+  }
+}

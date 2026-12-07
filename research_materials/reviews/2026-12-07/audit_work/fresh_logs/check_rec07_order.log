@@ -1,0 +1,13 @@
+E_2 = [[Fraction(0, 1), Fraction(-6, 25)]]
+E_0 P_2 P_1 = [[Fraction(24, 25), Fraction(-18, 25)]]
+frob2(E_N) = 1386/25
+frob2(static) = 45
+frob2(resid) = 261/25
+sum_j with P_N^* = 261/25
+sum_j with P_N (wrong) = 9/125
+P_N^* e_2 = [Fraction(-12, 25), Fraction(9, 25)]
+P_N e_2 = [Fraction(0, 1), Fraction(9, 25)]
+sum over d basis = 1386/25
+sum with extra direction = 1411/25
+共 32 项，通过 32 项。
+ALL PASS

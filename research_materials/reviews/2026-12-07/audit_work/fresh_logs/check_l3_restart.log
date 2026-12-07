@@ -1,0 +1,143 @@
+{
+  "checks": [
+    {
+      "name": "(a) source update = projection form, t=1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "(b1) Pi^2 = Pi, t=1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "(b2) Pi^T = Pi, t=1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "(b3) Pi phi = 0 (so Pi nu = 0), t=1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "(c) ||E_t||^2 <= ||E_(t-1)||^2, t=1",
+      "pass": true,
+      "detail": "10 <= 15"
+    },
+    {
+      "name": "(a) source update = projection form, t=2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "(b1) Pi^2 = Pi, t=2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "(b2) Pi^T = Pi, t=2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "(b3) Pi phi = 0 (so Pi nu = 0), t=2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "(c) ||E_t||^2 <= ||E_(t-1)||^2, t=2",
+      "pass": true,
+      "detail": "15/4 <= 10"
+    },
+    {
+      "name": "(a) source update = projection form, t=3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "(b1) Pi^2 = Pi, t=3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "(b2) Pi^T = Pi, t=3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "(b3) Pi phi = 0 (so Pi nu = 0), t=3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "(c) ||E_t||^2 <= ||E_(t-1)||^2, t=3",
+      "pass": true,
+      "detail": "3 <= 15/4"
+    },
+    {
+      "name": "(a) source update = projection form, t=4",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "(b1) Pi^2 = Pi, t=4",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "(b2) Pi^T = Pi, t=4",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "(b3) Pi phi = 0 (so Pi nu = 0), t=4",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "(c) ||E_t||^2 <= ||E_(t-1)||^2, t=4",
+      "pass": true,
+      "detail": "1 <= 3"
+    },
+    {
+      "name": "(c) strict decrease over the four steps in total",
+      "pass": true,
+      "detail": "1 < 15"
+    },
+    {
+      "name": "(d1) failure instance: ||W_g||^2 = 1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "(d2) failure instance: ||W_g Pi_S||^2 = 0 < 1",
+      "pass": true,
+      "detail": "0 < 1"
+    },
+    {
+      "name": "(d3) failure instance: W_g Pi_{S^perp} = [0, 1] != 0",
+      "pass": true,
+      "detail": "[[Fraction(0, 1), Fraction(1, 1)]]"
+    },
+    {
+      "name": "(d4) W_g + F matches every datum in L but differs from W_g",
+      "pass": true,
+      "detail": "[[Fraction(0, 1)]] vs [[Fraction(0, 1)]]"
+    },
+    {
+      "name": "(e1) unnormalised direction: E_1 = E_0 (I - phi phi^T)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "(e2) amplification: ||E_1||_F^2 = 64 > 1 = ||E_0||_F^2",
+      "pass": true,
+      "detail": "64 vs 1"
+    }
+  ],
+  "all_pass": true,
+  "environment": "Python exact fractions, no numpy",
+  "n_checks": 27
+}
+ALL PASS

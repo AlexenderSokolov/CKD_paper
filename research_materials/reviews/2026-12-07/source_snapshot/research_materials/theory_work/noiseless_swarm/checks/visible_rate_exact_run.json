@@ -1,0 +1,10 @@
+{
+  "plan": [
+    {"phase": "exact-check", "of": 16, "unit": "prefixes"}
+  ],
+  "brief": {
+    "question": "Do the physical source and spectral/Clark calculations agree exactly over 16 updates?",
+    "healthy": "The run checks every prefix with fractions.Fraction and prints the exact final visible HS square.",
+    "worth_a_flag": "A failed assertion identifies a phase, normalization, projection energy, or window discrepancy."
+  }
+}

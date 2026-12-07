@@ -1,0 +1,67 @@
+==============================================================================
+1. Free row and free column: one witness attains both suprema
+==============================================================================
+
+Bounds valid for every phase sequence, from cos in [-1, 1] and x >= 0:
+    e^-x <= k(delta) <= e^x.
+Hence for every row:  Z_t >= e^x + (t-1) e^-x  once SOME column matches
+the row phase (k = e^x); and max_j A_tj <= e^x / Z_t.
+Both extremes are attained by the same phase sequence: one phase equal to
+the row phase, all others opposite to it.
+
+  Z_min(t)            = E + (t-1)/E
+  max_j A_tj          = E / Z_min(t)
+  ratio for A_tj      = (E/Z_min) / (E^2/t) = t / (E^2 + t - 1)
+  ratio for 1/Z_t     = (1/Z_min) / (E/t)   = t / (E^2 + t - 1)   <-- equal
+
+  x=0   E ~ exp(0), |E - e^x| < 1e-40 ;  7 (t)-values verified exactly
+  x=1   E ~ exp(1), |E - e^x| < 1e-40 ;  7 (t)-values verified exactly
+  x=2   E ~ exp(2), |E - e^x| < 1e-40 ;  7 (t)-values verified exactly
+  x=3   E ~ exp(3), |E - e^x| < 1e-40 ;  7 (t)-values verified exactly
+  x=4   E ~ exp(4), |E - e^x| < 1e-40 ;  7 (t)-values verified exactly
+
+==============================================================================
+2. Reducing either power fails, with an exact threshold
+==============================================================================
+
+(a) Leading e^(2x) -> e^x.  On the witness row
+      A_tj > E/t   <=>   t > E + 1,
+    an exact implication (clear the positive denominators E*t*Z_min).
+    The weaker coefficient is false from the first integer past E + 1.
+
+  x     E+1                 first bad t   A_tj there      E/t
+  1     3.71828182846        4              0.711234594228   0.6795704571   
+  2     8.38905609893        9              0.872200696095   0.8210062332   
+  3     21.0855369232        22             0.950521735749   0.9129789511   
+
+(b) J coefficient e^x -> e^(2x).  Not a fix but a weakening: it would
+    charge the denominator factor e^x twice.  What the denominator
+    delivers is exactly 1/Z_t <= e^x/t, and on the witness row
+    1/Z_t = E/(E^2 + t - 1) -> E/t, so no stronger factor is available.
+
+==============================================================================
+3. rho_t increases to 1: neither power nor the 1/t rate improves
+==============================================================================
+
+  rho_t = t/(E^2+t-1) = 1/(1 + (E^2-1)/t): strictly increasing in t,
+  tending to 1, equal to 1 only at x = 0.  So e^x/t and e^(2x)/t are
+  asymptotically exact for their quantities, with no smaller constant.
+
+  x=1   rho at t=1e1,1e2,1e3,1e4,1e5: 0.610163266  0.939946303  0.993651505  0.999361502  0.999936114
+  x=2   rho at t=1e1,1e2,1e3,1e4,1e5: 0.157237278  0.651049508  0.949128470  0.994668759  0.999464306
+
+==============================================================================
+Conclusion
+==============================================================================
+F = ||U|| ( e^(2x) + e^x J ) is correct and SHARP:
+  * the denominator 1/Z_t <= e^x/t gives the J coefficient e^x;
+  * the numerator k <= e^x (no column is special) gives A_tj <= e^(2x)/t,
+    i.e. the leading e^(2x);
+  * one witness row attains the supremum of BOTH ratios, and that common
+    ratio is rho_t = t/(e^(2x)+t-1) -> 1.
+So the leading coefficient cannot be lowered (e^x is false for every
+t > e^x + 1) and the J coefficient must not be raised (e^(2x) there is a
+gratuitous factor-e^x weakening).  The candidate's split is the sharp one
+these two elementary inequalities admit.
+
+ALL PASS

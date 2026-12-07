@@ -1,0 +1,6 @@
+﻿命题,运行ID,证据范围,源码,完整日志
+C-L2-RATE,83bd1ca9-6d72-4f25-9988-a890f07e4456,四点周期轨道有限前缀,research_materials/theory_work/noiseless_swarm/checks/check_visible_rate_exact.py,evidence/runs/C-L2-RATE_83bd1ca9-6d72-4f25-9988-a890f07e4456.log
+A-DIVERGENT,88fd745a-3efc-4792-8556-5b4ca87a1572,发散轨的前缀与尾项证书,research_materials/theory_work/noiseless_swarm/checks/check_divergent_exact.py,evidence/runs/A-DIVERGENT_88fd745a-3efc-4792-8556-5b4ca87a1572.log
+D-L4-RESTART,1fb4f5bf-217b-41fa-ade2-8975700a867c,单位圆盘一步与两步均方矩,research_materials/theory_work/noiseless_swarm/checks/check_restart_moments_exact.py,evidence/runs/D-L4-RESTART_1fb4f5bf-217b-41fa-ade2-8975700a867c.log
+B-JOINT,6dd07150-ddd4-48f0-b9f4-9e36ec5c64be,行归一化单频强迫的有限前缀,research_materials/theory_work/noiseless_swarm/checks/check_matched_row_forcing.py,evidence/runs/B-JOINT_6dd07150-ddd4-48f0-b9f4-9e36ec5c64be.log
+C3-FINITE,b173906b-c9b4-46f7-a427-97516ec6bee5,完整两壳与实际两点轨道的静态缺口,research_materials/theory_work/noiseless_swarm/checks/check_two_shell_gap.py,evidence/runs/C3-FINITE_b173906b-c9b4-46f7-a427-97516ec6bee5.log

@@ -1,0 +1,89 @@
+==============================================================================
+S0  the stated constants
+==============================================================================
+
+  c_m^aux = sum_{j=0}^{m-1} (1+sqrt j)^2,  the proof's bound m(m+1), 2m^2
+  m=2   c_aux=5.000000     m(m+1)=6         2m^2=8         c_aux/(2m^2)=0.6250
+  m=3   c_aux=10.828427    m(m+1)=12        2m^2=18        c_aux/(2m^2)=0.6016
+  m=5   c_aux=27.292529    m(m+1)=30        2m^2=50        c_aux/(2m^2)=0.5459
+  m=10  c_aux=93.612001    m(m+1)=110       2m^2=200       c_aux/(2m^2)=0.4681
+  m=20  c_aux=324.387684   m(m+1)=420       2m^2=800       c_aux/(2m^2)=0.4055
+
+==============================================================================
+S1-S6  structural identities, both directions, real and complex
+==============================================================================
+
+  103 windows checked; S1 identities, S2 forward, S4/S5 reverse all hold
+  worst forward ratio v*Gv/(c*delta): real 0.5076, complex 0.4570
+  sigma_min(T) over all windows: min 0.508711163 (claim >= 1/2)
+  ||T^-1||_2 over all windows: max 1.965752027 (claim <= 2)
+
+==============================================================================
+S3  forward sharpness: exact optimal constant against c_m^aux
+==============================================================================
+
+  The proof's step is v*Gv <= c_m^aux * delta.  The exact best constant
+  of that step is max_v v*Gv / v*(I-R*R)v (a generalized eigenvalue).
+  c_m^aux / exact  > 1 means the uniform constant is loose on this window.
+
+  r=4 m=8  real random #0           exact=3.1387    c_aux=62.9551    loose x20.058
+  r=4 m=8  complex random #0        exact=3.4180    c_aux=62.9551    loose x18.419
+  r=4 m=4  near-orthonormal         exact=1.0019    c_aux=18.2925    loose x18.259
+  r=4 m=8  complex random #2        exact=3.7299    c_aux=62.9551    loose x16.878
+  r=4 m=8  real random #2           exact=3.8868    c_aux=62.9551    loose x16.197
+  r=4 m=7  real random #1           exact=3.0687    c_aux=49.6636    loose x16.184
+  r=3 m=8  complex random #1        exact=3.9179    c_aux=62.9551    loose x16.069
+  r=4 m=8  complex random #1        exact=3.9280    c_aux=62.9551    loose x16.027
+
+  Smallest looseness seen: x1.913  (1.0 = the proof's step is tight here)
+
+==============================================================================
+S6  reverse sharpness: lambda_min(Gamma) / (1 - ||R||^2)
+==============================================================================
+
+  REC-10 proves Gamma >= (2g-g^2)/4 I, i.e. this quantity >= (2g-g^2)/4.
+  How close the worst case comes to 1/4 bounds how sharp 1/4 is.
+
+  r=3 m=4  real random #1           ||R||=0.98525  mu=0.01047   ratio=0.35764
+  r=4 m=7  real random #0           ||R||=0.93300  mu=0.04714   ratio=0.36403
+  r=3 m=3  real random #0           ||R||=0.95263  mu=0.03544   ratio=0.38319
+  r=3 m=3  complex random #2        ||R||=0.99922  mu=0.00063   ratio=0.40511
+  r=3 m=4  real random #0           ||R||=0.69407  mu=0.22452   ratio=0.43322
+  r=4 m=5  complex random #2        ||R||=0.92416  mu=0.07256   ratio=0.49718
+  r=2 m=2  complex random #1        ||R||=0.99841  mu=0.00159   ratio=0.50040
+  r=2 m=2  rotation omega=0.2       ||R||=0.98007  mu=0.01993   ratio=0.50503
+
+  Smallest ratio seen: 0.35764 (the proof's constant is 1/4 = 0.25)
+
+==============================================================================
+S7  average Gram: the same bound with an extra division by m
+==============================================================================
+
+  Snapshot section 6.8 and proof index 2 both say: for the window AVERAGE
+  Gram Gamma/m the lower bound divides by m.  Check the average version
+  on a window where the sum version is already close to tight.
+
+  r=2 m=4  lambda_min(Gamma/m)=0.391730  bound (2g-g^2)/(4m)=0.062242
+  r=2 m=8  lambda_min(Gamma/m)=0.191148  bound (2g-g^2)/(4m)=0.030494
+  r=3 m=5  lambda_min(Gamma/m)=0.138040  bound (2g-g^2)/(4m)=0.030218
+  r=3 m=8  lambda_min(Gamma/m)=0.171971  bound (2g-g^2)/(4m)=0.026964
+
+  average bound holds: True
+
+==============================================================================
+Answer to the open 'complex-space application' item
+==============================================================================
+
+  Every identity above was rerun with complex unit vectors built from
+  independent real and imaginary Gaussians: U=AT, Gamma=ATT*A*,
+  AA*=I-R*R, T+T*=I+U*U, sigma_min(T)>=1/2, ||T^-1||<=2, and both
+  matrix bounds on Gamma.  None needed a separate constant, because
+  P_t^2=P_t, P_t=P_t^*, and T+T^*=I+U^*U are identities over C as well.
+  So REC-08's forward bound and REC-10's reverse bound extend to complex
+  unit features with the SAME constants, and the 'real' hypothesis in
+  REC-10 (Snapshot line 3591) is stronger than the proof uses.
+  Caveat kept: this is numerical support on finitely many windows and
+  probes, not a proof; an infinite-dimensional complex RKHS still needs
+  the finite-window condition of section 6.6.
+
+ALL PASS

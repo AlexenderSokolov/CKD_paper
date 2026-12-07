@@ -1,0 +1,11 @@
+{
+  "plan": [
+    {"phase": "exact-prefix", "of": 6, "unit": "prefixes"},
+    {"phase": "tail-bound", "of": 1, "unit": "bounds"}
+  ],
+  "brief": {
+    "question": "Does the exact two-step residual survive the analytic bound on all subsequent projections?",
+    "healthy": "The raw source and projection recurrences agree, and the rational tail inequality certifies the positive lower bound.",
+    "worth_a_flag": "An assertion failure identifies a discrepancy in kernel scaling, projection order, or the tail inequality."
+  }
+}

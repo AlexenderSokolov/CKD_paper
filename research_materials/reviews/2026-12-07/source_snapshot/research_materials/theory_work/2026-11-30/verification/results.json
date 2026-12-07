@@ -1,0 +1,4231 @@
+{
+  "execution": "python verification/checks.py",
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "mpmath": "1.3.0"
+  },
+  "passed": 36,
+  "total": 36,
+  "cases": [
+    {
+      "case_id": "T1_P6_ZERO",
+      "claim_ids": [
+        "CMP-02",
+        "CMP-03",
+        "T1-P6-01",
+        "T1-P6-02"
+      ],
+      "input_definition": "x[t+1]=x[t]-x[t-1], z[t]=(x[t],x[t-1]), y[t]=x[t+1], visits t=1..6; x[t]=cos(t*pi/3+theta), phi=(1,z/8), theta=0 radians.",
+      "precision": "mpmath 60 and 90 decimal digits unless specified. Norms are in original label units.",
+      "reference": "Independent affine-cycle solve, compressed null-space solve, analytic phase law, source zero.",
+      "observed_residual": {
+        "raw_phase_residual": [
+          "-0.00769230769230769231",
+          "0.00769230769230769231",
+          "-0.00769230769230769231",
+          "0.00769230769230769231",
+          "-0.00769230769230769231",
+          "0.00769230769230769231"
+        ],
+        "solution_minus_analytic_inf": "2.82656397181595662e-90",
+        "solution_minus_nullspace_inf": "2.82656397181595662e-90",
+        "cycle_start_end_inf": "0.0",
+        "raw_60_vs_90_digits_inf": "2.31448298988143232e-60",
+        "source_minus_zero_inf": "2.7000014059137496e-90",
+        "raw_first_phase_minus_frozen_E03_inf": "1.73692307692307692e-16"
+      },
+      "acceptance_rule": "All residual and closure gaps below 1e-50 (10 decimal digits of margin at 60 dps). E03 first phase agrees within 4e-14 to allow frozen float64 rounding.",
+      "outcome": "pass",
+      "reproduction_command": "python verification/check_t1.py"
+    },
+    {
+      "case_id": "T1_P6_NULL",
+      "claim_ids": [
+        "CMP-02",
+        "CMP-03",
+        "T1-P6-01",
+        "T1-P6-02"
+      ],
+      "input_definition": "x[t+1]=x[t]-x[t-1], z[t]=(x[t],x[t-1]), y[t]=x[t+1], visits t=1..6; x[t]=cos(t*pi/3+theta), phi=(1,z/8), theta=pi/6 + (0) radians.",
+      "precision": "mpmath 60 and 90 decimal digits unless specified. Norms are in original label units.",
+      "reference": "Independent affine-cycle solve, compressed null-space solve, analytic phase law, source zero.",
+      "observed_residual": {
+        "raw_phase_residual": [
+          "-4.05000210887062441e-90",
+          "-3.43636542570840859e-90",
+          "7.82553757486326327e-91",
+          "4.17272944550306757e-90",
+          "3.43636542570840859e-90",
+          "-7.70456746719140078e-91"
+        ],
+        "solution_minus_analytic_inf": "4.17272047155153431e-90",
+        "solution_minus_nullspace_inf": "4.17272944550306757e-90",
+        "cycle_start_end_inf": "1.34824347399629413e-91",
+        "raw_60_vs_90_digits_inf": "3.34487071185036367e-60",
+        "source_minus_zero_inf": "4.29545678213551073e-90",
+        "raw_first_phase_minus_frozen_E03_inf": "2.081730760279394e-16"
+      },
+      "acceptance_rule": "All residual and closure gaps below 1e-50 (10 decimal digits of margin at 60 dps). E03 first phase agrees within 4e-14 to allow frozen float64 rounding.",
+      "outcome": "pass",
+      "reproduction_command": "python verification/check_t1.py"
+    },
+    {
+      "case_id": "T1_P6_BELOW",
+      "claim_ids": [
+        "CMP-02",
+        "CMP-03",
+        "T1-P6-01",
+        "T1-P6-02"
+      ],
+      "input_definition": "x[t+1]=x[t]-x[t-1], z[t]=(x[t],x[t-1]), y[t]=x[t+1], visits t=1..6; x[t]=cos(t*pi/3+theta), phi=(1,z/8), theta=pi/6 + (-0.01) radians.",
+      "precision": "mpmath 60 and 90 decimal digits unless specified. Norms are in original label units.",
+      "reference": "Independent affine-cycle solve, compressed null-space solve, analytic phase law, source zero.",
+      "observed_residual": {
+        "raw_phase_residual": [
+          "-0.000230734616942274314",
+          "0.000230734616942274314",
+          "-0.000230734616942274314",
+          "0.000230734616942274314",
+          "-0.000230734616942274314",
+          "0.000230734616942274314"
+        ],
+        "solution_minus_analytic_inf": "5.04083958325984877e-90",
+        "solution_minus_nullspace_inf": "5.04626283714912421e-90",
+        "cycle_start_end_inf": "1.96363738611909062e-90",
+        "raw_60_vs_90_digits_inf": "3.80161145831683384e-60",
+        "source_minus_zero_inf": "5.15454813856261288e-90",
+        "raw_first_phase_minus_frozen_E03_inf": "1.32316395951215952e-16",
+        "linear_remainder_inf": "3.46138269564556267e-8",
+        "linear_remainder_bound": "3.46153846153846154e-8",
+        "all_six_signs_match": true
+      },
+      "acceptance_rule": "All residual and closure gaps below 1e-50 (10 decimal digits of margin at 60 dps). E03 first phase agrees within 4e-14 to allow frozen float64 rounding. All six signs match and the linear remainder lies below (9/260)|delta|^3 + 1e-50.",
+      "outcome": "pass",
+      "reproduction_command": "python verification/check_t1.py"
+    },
+    {
+      "case_id": "T1_P6_ABOVE",
+      "claim_ids": [
+        "CMP-02",
+        "CMP-03",
+        "T1-P6-01",
+        "T1-P6-02"
+      ],
+      "input_definition": "x[t+1]=x[t]-x[t-1], z[t]=(x[t],x[t-1]), y[t]=x[t+1], visits t=1..6; x[t]=cos(t*pi/3+theta), phi=(1,z/8), theta=pi/6 + (0.01) radians.",
+      "precision": "mpmath 60 and 90 decimal digits unless specified. Norms are in original label units.",
+      "reference": "Independent affine-cycle solve, compressed null-space solve, analytic phase law, source zero.",
+      "observed_residual": {
+        "raw_phase_residual": [
+          "0.000230734616942274314",
+          "-0.000230734616942274314",
+          "0.000230734616942274314",
+          "-0.000230734616942274314",
+          "0.000230734616942274314",
+          "-0.000230734616942274314"
+        ],
+        "solution_minus_analytic_inf": "3.93629355356786029e-90",
+        "solution_minus_nullspace_inf": "3.94171680745713574e-90",
+        "cycle_start_end_inf": "1.96363738611909062e-90",
+        "raw_60_vs_90_digits_inf": "1.39019303814564142e-60",
+        "source_minus_zero_inf": "4.17272944550306757e-90",
+        "raw_first_phase_minus_frozen_E03_inf": "7.36133604048784048e-16",
+        "linear_remainder_inf": "3.46138269564556267e-8",
+        "linear_remainder_bound": "3.46153846153846154e-8",
+        "all_six_signs_match": true
+      },
+      "acceptance_rule": "All residual and closure gaps below 1e-50 (10 decimal digits of margin at 60 dps). E03 first phase agrees within 4e-14 to allow frozen float64 rounding. All six signs match and the linear remainder lies below (9/260)|delta|^3 + 1e-50.",
+      "outcome": "pass",
+      "reproduction_command": "python verification/check_t1.py"
+    },
+    {
+      "case_id": "T1_P6_HELDOUT_BELOW_003",
+      "claim_ids": [
+        "CMP-02",
+        "CMP-03",
+        "T1-P6-01",
+        "T1-P6-02"
+      ],
+      "input_definition": "x[t+1]=x[t]-x[t-1], z[t]=(x[t],x[t-1]), y[t]=x[t+1], visits t=1..6; x[t]=cos(t*pi/3+theta), phi=(1,z/8), theta=pi/6 + (-0.003) radians.",
+      "precision": "mpmath 60 and 90 decimal digits unless specified. Norms are in original label units.",
+      "reference": "Independent affine-cycle solve, compressed null-space solve, analytic phase law, source zero.",
+      "observed_residual": {
+        "raw_phase_residual": [
+          "-0.0000692298346191698004",
+          "0.0000692298346191698004",
+          "-0.0000692298346191698004",
+          "0.0000692298346191698004",
+          "-0.0000692298346191698004",
+          "0.0000692298346191698004"
+        ],
+        "solution_minus_analytic_inf": "1.94022151366346212e-90",
+        "solution_minus_nullspace_inf": "1.96802692586925003e-90",
+        "cycle_start_end_inf": "1.96363738611909062e-90",
+        "raw_60_vs_90_digits_inf": "4.02208930749502727e-60",
+        "source_minus_zero_inf": "1.96363738611909062e-90",
+        "linear_remainder_inf": "9.34611599430376929e-10",
+        "linear_remainder_bound": "9.34615384615384615e-10",
+        "all_six_signs_match": true
+      },
+      "acceptance_rule": "All residual and closure gaps below 1e-50 (10 decimal digits of margin at 60 dps). All six signs match and the linear remainder lies below (9/260)|delta|^3 + 1e-50.",
+      "outcome": "pass",
+      "reproduction_command": "python verification/check_t1.py"
+    },
+    {
+      "case_id": "T1_P6_HELDOUT_ABOVE_003",
+      "claim_ids": [
+        "CMP-02",
+        "CMP-03",
+        "T1-P6-01",
+        "T1-P6-02"
+      ],
+      "input_definition": "x[t+1]=x[t]-x[t-1], z[t]=(x[t],x[t-1]), y[t]=x[t+1], visits t=1..6; x[t]=cos(t*pi/3+theta), phi=(1,z/8), theta=pi/6 + (0.003) radians.",
+      "precision": "mpmath 60 and 90 decimal digits unless specified. Norms are in original label units.",
+      "reference": "Independent affine-cycle solve, compressed null-space solve, analytic phase law, source zero.",
+      "observed_residual": {
+        "raw_phase_residual": [
+          "0.0000692298346191698004",
+          "-0.0000692298346191698004",
+          "0.0000692298346191698004",
+          "-0.0000692298346191698004",
+          "0.0000692298346191698004",
+          "-0.0000692298346191698004"
+        ],
+        "solution_minus_analytic_inf": "2.06293386893157027e-90",
+        "solution_minus_nullspace_inf": "2.09075426250169319e-90",
+        "cycle_start_end_inf": "6.23224756336625441e-92",
+        "raw_60_vs_90_digits_inf": "2.27537122149287126e-60",
+        "source_minus_zero_inf": "2.33181939601642011e-90",
+        "linear_remainder_inf": "9.34611599430376929e-10",
+        "linear_remainder_bound": "9.34615384615384615e-10",
+        "all_six_signs_match": true
+      },
+      "acceptance_rule": "All residual and closure gaps below 1e-50 (10 decimal digits of margin at 60 dps). All six signs match and the linear remainder lies below (9/260)|delta|^3 + 1e-50.",
+      "outcome": "pass",
+      "reproduction_command": "python verification/check_t1.py"
+    },
+    {
+      "case_id": "T1_P6_HELDOUT_BELOW_04",
+      "claim_ids": [
+        "CMP-02",
+        "CMP-03",
+        "T1-P6-01",
+        "T1-P6-02"
+      ],
+      "input_definition": "x[t+1]=x[t]-x[t-1], z[t]=(x[t],x[t-1]), y[t]=x[t+1], visits t=1..6; x[t]=cos(t*pi/3+theta), phi=(1,z/8), theta=pi/6 + (-0.04) radians.",
+      "precision": "mpmath 60 and 90 decimal digits unless specified. Norms are in original label units.",
+      "reference": "Independent affine-cycle solve, compressed null-space solve, analytic phase law, source zero.",
+      "observed_residual": {
+        "raw_phase_residual": [
+          "-0.000920863132991687384",
+          "0.000920863132991687384",
+          "-0.000920863132991687384",
+          "0.000920863132991687384",
+          "-0.000920863132991687384",
+          "0.000920863132991687384"
+        ],
+        "solution_minus_analytic_inf": "4.94397008146964155e-90",
+        "solution_minus_nullspace_inf": "4.95703383116977466e-90",
+        "cycle_start_end_inf": "1.53409170790553955e-92",
+        "raw_60_vs_90_digits_inf": "1.32264998730254342e-60",
+        "source_minus_zero_inf": "5.03182080193016972e-90",
+        "linear_remainder_inf": "2.21379008523569256e-6",
+        "linear_remainder_bound": "2.21538461538461538e-6",
+        "all_six_signs_match": true
+      },
+      "acceptance_rule": "All residual and closure gaps below 1e-50 (10 decimal digits of margin at 60 dps). All six signs match and the linear remainder lies below (9/260)|delta|^3 + 1e-50.",
+      "outcome": "pass",
+      "reproduction_command": "python verification/check_t1.py"
+    },
+    {
+      "case_id": "T1_P6_HELDOUT_ABOVE_04",
+      "claim_ids": [
+        "CMP-02",
+        "CMP-03",
+        "T1-P6-01",
+        "T1-P6-02"
+      ],
+      "input_definition": "x[t+1]=x[t]-x[t-1], z[t]=(x[t],x[t-1]), y[t]=x[t+1], visits t=1..6; x[t]=cos(t*pi/3+theta), phi=(1,z/8), theta=pi/6 + (0.04) radians.",
+      "precision": "mpmath 60 and 90 decimal digits unless specified. Norms are in original label units.",
+      "reference": "Independent affine-cycle solve, compressed null-space solve, analytic phase law, source zero.",
+      "observed_residual": {
+        "raw_phase_residual": [
+          "0.000920863132991687384",
+          "-0.000920863132991687384",
+          "0.000920863132991687384",
+          "-0.000920863132991687384",
+          "0.000920863132991687384",
+          "-0.000920863132991687384"
+        ],
+        "solution_minus_analytic_inf": "1.19251660106719676e-90",
+        "solution_minus_nullspace_inf": "1.17945285136706365e-90",
+        "cycle_start_end_inf": "1.96363738611909062e-90",
+        "raw_60_vs_90_digits_inf": "2.87788532525372723e-60",
+        "source_minus_zero_inf": "1.59545537622176113e-90",
+        "linear_remainder_inf": "2.21379008523569256e-6",
+        "linear_remainder_bound": "2.21538461538461538e-6",
+        "all_six_signs_match": true
+      },
+      "acceptance_rule": "All residual and closure gaps below 1e-50 (10 decimal digits of margin at 60 dps). All six signs match and the linear remainder lies below (9/260)|delta|^3 + 1e-50.",
+      "outcome": "pass",
+      "reproduction_command": "python verification/check_t1.py"
+    },
+    {
+      "case_id": "T1_P6_TRANSIENT_AND_PREFIX",
+      "claim_ids": [
+        "TAR-01",
+        "TAR-02",
+        "TAR-04",
+        "CMP-03",
+        "T1-P6-01"
+      ],
+      "input_definition": "x[t+1]=x[t]-x[t-1], z[t]=(x[t],x[t-1]), y[t]=x[t+1], visits t=1..6; alpha=1, scale=8, theta=pi/6. Online W0=0 and triangular prefix T=12.",
+      "precision": "mpmath 90 decimal digits; E03 snapshot is float64. Errors in original label units.",
+      "reference": "E03 cycle256_signed at six_null, independent period limit, and unscaled/row-scaled causal solves.",
+      "observed_residual": {
+        "cycle256_signed": [
+          "-0.00168574192282714583",
+          "-0.00429655045248345359",
+          "-0.00258091377549993783",
+          "0.00160608017501266639",
+          "0.00420559719578302121",
+          "0.00256975155870046525"
+        ],
+        "cycle256_minus_frozen_inf": "2.08391718333526978e-14",
+        "cycle256_minus_limit_inf": "0.00429655045248345359",
+        "steady_residual_inf": "4.17272944550306757e-90",
+        "raw_prefix_unscaled_inf": "0.0",
+        "raw_prefix_matched_row_inf": "2.45454673264886328e-91",
+        "source_prefix_unscaled_inf": "2.45454673264886328e-91",
+        "source_prefix_matched_row_inf": "2.45454673264886328e-91"
+      },
+      "acceptance_rule": "Frozen cycle within 4e-14, transient >0.004, steady and all prefix gaps below 1e-50.",
+      "outcome": "pass",
+      "reproduction_command": "python verification/check_t1.py"
+    },
+    {
+      "case_id": "T1_P6_INTEGER_CONTROLS",
+      "claim_ids": [
+        "CMP-05",
+        "T1-P6-01"
+      ],
+      "input_definition": "x[t+1]=x[t]-x[t-1], z[t]=(x[t],x[t-1]), y[t]=x[t+1], visits t=1..6; (x0,x1)=(2,1), alpha=2, theta=0; phi=(1,z/s), s in {1,4}.",
+      "precision": "mpmath 90 decimal digits against exact rational references.",
+      "reference": "S09 exact alternating q*4/5 (s=1), E02 alternating q*1/5 (s=4), and source zero.",
+      "observed_residual": {
+        "scale_1_signed": [
+          "-0.8",
+          "0.8",
+          "-0.8",
+          "0.8",
+          "-0.8",
+          "0.8"
+        ],
+        "scale_4_signed": [
+          "-0.2",
+          "0.2",
+          "-0.2",
+          "0.2",
+          "-0.2",
+          "0.2"
+        ],
+        "scale_1_raw_inf": "3.68182009897329491e-91",
+        "scale_1_source_inf": "2.45454673264886328e-91",
+        "scale_4_raw_inf": "3.98863844055440282e-91",
+        "scale_4_source_inf": "4.90909346529772655e-91"
+      },
+      "acceptance_rule": "All six-phase infinity-norm differences below 1e-50.",
+      "outcome": "pass",
+      "reproduction_command": "python verification/check_t1.py"
+    },
+    {
+      "case_id": "T1_SOURCE_NONCOMPATIBLE_UNITS",
+      "claim_ids": [
+        "CMP-02",
+        "CMP-03"
+      ],
+      "input_definition": "x[t+1]=-x[t]-x[t-1], (x0,x1)=(1,2); z=(x[t],x[t-1]), phi(z)=x[t]; source.",
+      "precision": "mpmath 90 decimal digits against an exact rational reference.",
+      "reference": "Exact one-dimensional projection determines next readout from immediately preceding y/phi.",
+      "observed_residual": {
+        "physical_residual": [
+          "-7.0",
+          "-3.5",
+          "2.33333333333333333"
+        ],
+        "internal_residual": [
+          "-1.75",
+          "-0.388888888888888889",
+          "2.33333333333333333"
+        ],
+        "projected_physical_residual": [
+          "-7.0",
+          "-3.5",
+          "2.33333333333333333"
+        ],
+        "largest_reference_or_closure_gap": "4.90909346529772655e-91",
+        "internal_vs_physical_inf": "5.25"
+      },
+      "acceptance_rule": "Physical solution and converted null-space solution agree with exact residual below 1e-50. Internal units differ by >1.",
+      "outcome": "pass",
+      "reproduction_command": "python verification/check_t1.py"
+    },
+    {
+      "case_id": "T1_P6_MISMATCH_BOUNDS",
+      "claim_ids": [
+        "CMP-02",
+        "CMP-04",
+        "T1-P6-01"
+      ],
+      "input_definition": "x[t+1]=x[t]-x[t-1], z[t]=(x[t],x[t-1]), y[t]=x[t+1], visits t=1..6; x[t]=cos(t*pi/3+theta), phi=(1,z/8), theta=pi/6+0.04 radians.",
+      "precision": "mpmath 90 decimal digits. Mismatch in effective-label units; residual and bounds in physical label units.",
+      "reference": "Exact harmonic mismatch, small SVD of compressed causal Gram, and independent affine-cycle solve.",
+      "observed_residual": {
+        "constraint_mismatch_L2": "0.00114544462437555305",
+        "mismatch_minus_analytic_abs": "3.23597469636324748e-92",
+        "physical_steady_L2": "0.00225564479877031986",
+        "physical_bound_lower": "0.00194322534178867246",
+        "physical_bound_upper": "0.00225564479877031986"
+      },
+      "acceptance_rule": "Analytic mismatch gap below 1e-50 and physical norm within 1e-50 of the singular-value interval.",
+      "outcome": "pass",
+      "reproduction_command": "python verification/check_t1.py"
+    },
+    {
+      "case_id": "T2-A5-original-float32",
+      "claim_ids": [
+        "T2-FP-01",
+        "T2-FP-02",
+        "T2-FP-03"
+      ],
+      "input_definition": "T=64, x_(t+1)=x_(t-1), x0=1, x1=1, G=[[1,-0.5],[-0.5,1]], source sum; eta=1, V0=0, original; seed absent, last truth x_(T+1)=1 held out; consistent unit augmented energy",
+      "precision": "float32 weights, products, source-order accumulation and slots; exact Fraction audit, 448-bit dyadic weight enclosure, mpmath 80/120 decimal digits",
+      "reference": "Exact rational local arithmetic replay, outward exp(-2) enclosure if alternating, exact rational center for every layer, independent triangular forward solve, 80/120-digit dense per-layer and forward recomputation, A5 binomial closed form",
+      "observed_residual": {
+        "units": "absolute scalar state units; infinity norm over all positions when max_abs; signed v minus reference",
+        "c_stored": 1.0,
+        "c_ideal_enclosure": [
+          1.0,
+          1.0
+        ],
+        "c_certificate_diameter_upper": 0.0,
+        "truth": 1,
+        "fixed_point_last_interval": [
+          1.0,
+          1.0
+        ],
+        "exact_termination_and_forward_residual_zero_for_center": true,
+        "A5_integer_anchor_and_all_layer_formula_exact_if_applicable": true,
+        "stored_matrix_and_labels_match_audit": true,
+        "local_rounding_split_exact_all_layers": true,
+        "signed_propagation_and_componentwise_bounds_exact_all_layers": true,
+        "overwrite_all_slots_at_T_minus_1_and_T_equal_float_forward_if_applicable": true,
+        "high_precision_vs_exact_center": {
+          "80": {
+            "weight_abs_gap_to_exact_center": 0.0,
+            "max_all_layer_scaled_gap_to_exact_center": 0.0,
+            "forward_scaled_gap_to_exact_center": 0.0
+          },
+          "120": {
+            "weight_abs_gap_to_exact_center": 0.0,
+            "max_all_layer_scaled_gap_to_exact_center": 0.0,
+            "forward_scaled_gap_to_exact_center": 0.0
+          }
+        },
+        "peaks": {
+          "stored_any_layer_any_position_abs": 4.65428425998336e+17,
+          "arithmetic_any_layer_any_position_abs": 94092173950.0,
+          "observed_intermediate_abs": 9.163122373065441e+17,
+          "positive_head": 0.0,
+          "negative_head": 33544892586.0,
+          "residual_subtraction": 8589934592.0,
+          "final_addition": 63.0
+        },
+        "layer_metrics": [
+          {
+            "L": 0,
+            "stored_max_abs": 0.0,
+            "exact_center_max_abs": 0.0,
+            "arithmetic_only_max_abs": 0.0,
+            "arithmetic_only_last_signed": [
+              -0.0,
+              0.0
+            ],
+            "arithmetic_last_componentwise_bound": 0.0,
+            "input_and_weight_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_max_abs_upper": 0.0,
+            "full_system_residual_max_abs_interval": [
+              63.0,
+              63.0
+            ],
+            "last_fixed_point_distance_abs_upper": 1.0,
+            "full_fixed_point_distance_max_abs_upper": 1.0,
+            "last_exact_finite_depth_signed_interval": [
+              -1.0,
+              -1.0
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_signed": [
+              -1.0,
+              -1.0
+            ],
+            "last_true_prediction_error_abs": 1.0,
+            "certified_reference_radius_last": 0.0
+          },
+          {
+            "L": 1,
+            "stored_max_abs": 63.0,
+            "exact_center_max_abs": 63.0,
+            "arithmetic_only_max_abs": 0.0,
+            "arithmetic_only_last_signed": [
+              -0.0,
+              0.0
+            ],
+            "arithmetic_last_componentwise_bound": 0.0,
+            "input_and_weight_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_max_abs_upper": 0.0,
+            "full_system_residual_max_abs_interval": [
+              1953.0,
+              1953.0
+            ],
+            "last_fixed_point_distance_abs_upper": 62.0,
+            "full_fixed_point_distance_max_abs_upper": 62.0,
+            "last_exact_finite_depth_signed_interval": [
+              62.0,
+              62.0
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_signed": [
+              62.0,
+              62.0
+            ],
+            "last_true_prediction_error_abs": 62.0,
+            "certified_reference_radius_last": 0.0
+          },
+          {
+            "L": 16,
+            "stored_max_abs": 273342456135680.0,
+            "exact_center_max_abs": 273342452889764.0,
+            "arithmetic_only_max_abs": 18644276.0,
+            "arithmetic_only_last_signed": [
+              -3245916.0,
+              -3245916.0
+            ],
+            "arithmetic_last_componentwise_bound": 104251314.0,
+            "input_and_weight_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_last_signed_interval": [
+              -3245916.0,
+              -3245916.0
+            ],
+            "same_layer_max_abs_upper": 18644276.0,
+            "full_system_residual_max_abs_interval": [
+              1012975058368051.0,
+              1012975058368051.0
+            ],
+            "last_fixed_point_distance_abs_upper": 273342456135681.0,
+            "full_fixed_point_distance_max_abs_upper": 273342456135681.0,
+            "last_exact_finite_depth_signed_interval": [
+              -273342452889765.0,
+              -273342452889765.0
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_signed": [
+              -273342456135681.0,
+              -273342456135681.0
+            ],
+            "last_true_prediction_error_abs": 273342456135681.0,
+            "certified_reference_radius_last": 0.0
+          },
+          {
+            "L": 31,
+            "stored_max_abs": 4.65428425998336e+17,
+            "exact_center_max_abs": 4.654283532552611e+17,
+            "arithmetic_only_max_abs": 72743074911.0,
+            "arithmetic_only_last_signed": [
+              72743074911.0,
+              72743074911.0
+            ],
+            "arithmetic_last_componentwise_bound": 405620230629.0,
+            "input_and_weight_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_last_signed_interval": [
+              72743074911.0,
+              72743074911.0
+            ],
+            "same_layer_max_abs_upper": 72743074911.0,
+            "full_system_residual_max_abs_interval": [
+              9.163122037616515e+17,
+              9.163122037616516e+17
+            ],
+            "last_fixed_point_distance_abs_upper": 4.65428425998336e+17,
+            "full_fixed_point_distance_max_abs_upper": 4.65428425998336e+17,
+            "last_exact_finite_depth_signed_interval": [
+              4.6542835325526106e+17,
+              4.654283532552611e+17
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_signed": [
+              4.6542842599833594e+17,
+              4.65428425998336e+17
+            ],
+            "last_true_prediction_error_abs": 4.65428425998336e+17,
+            "certified_reference_radius_last": 0.0
+          },
+          {
+            "L": 47,
+            "stored_max_abs": 93052748169216.0,
+            "exact_center_max_abs": 93052749919921.0,
+            "arithmetic_only_max_abs": 3129561.0,
+            "arithmetic_only_last_signed": [
+              -1750705.0,
+              -1750705.0
+            ],
+            "arithmetic_last_componentwise_bound": 219038621.0,
+            "input_and_weight_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_last_signed_interval": [
+              -1750705.0,
+              -1750705.0
+            ],
+            "same_layer_max_abs_upper": 3129561.0,
+            "full_system_residual_max_abs_interval": [
+              122131728279233.0,
+              122131728279233.0
+            ],
+            "last_fixed_point_distance_abs_upper": 93052748169215.0,
+            "full_fixed_point_distance_max_abs_upper": 93052748169215.0,
+            "last_exact_finite_depth_signed_interval": [
+              93052749919920.0,
+              93052749919920.0
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_signed": [
+              93052748169215.0,
+              93052748169215.0
+            ],
+            "last_true_prediction_error_abs": 93052748169215.0,
+            "certified_reference_radius_last": 0.0
+          },
+          {
+            "L": 63,
+            "stored_max_abs": 1.0,
+            "exact_center_max_abs": 1.0,
+            "arithmetic_only_max_abs": 0.0,
+            "arithmetic_only_last_signed": [
+              -0.0,
+              0.0
+            ],
+            "arithmetic_last_componentwise_bound": 0.0,
+            "input_and_weight_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_max_abs_upper": 0.0,
+            "full_system_residual_max_abs_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_fixed_point_distance_abs_upper": 0.0,
+            "full_fixed_point_distance_max_abs_upper": 0.0,
+            "last_exact_finite_depth_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_signed": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_abs": 0.0,
+            "certified_reference_radius_last": 0.0
+          },
+          {
+            "L": 64,
+            "stored_max_abs": 1.0,
+            "exact_center_max_abs": 1.0,
+            "arithmetic_only_max_abs": 0.0,
+            "arithmetic_only_last_signed": [
+              -0.0,
+              0.0
+            ],
+            "arithmetic_last_componentwise_bound": 0.0,
+            "input_and_weight_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_max_abs_upper": 0.0,
+            "full_system_residual_max_abs_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_fixed_point_distance_abs_upper": 0.0,
+            "full_fixed_point_distance_max_abs_upper": 0.0,
+            "last_exact_finite_depth_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_signed": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_abs": 0.0,
+            "certified_reference_radius_last": 0.0
+          }
+        ]
+      },
+      "acceptance_rule": "Exact identities, stored-matrix structure, complete arithmetic split and propagation, and overwrite full-prefix stabilization to its float forward solve must hold; the high precision recomputations have maximum scaled errors <=1e-60 (80d) and <=1e-100 (120d) against the independent exact center; any measured float error magnitude is admissible",
+      "outcome": "pass",
+      "reproduction_command": "python verification/check_t2.py"
+    },
+    {
+      "case_id": "T2-A5-original-float64",
+      "claim_ids": [
+        "T2-FP-01",
+        "T2-FP-02",
+        "T2-FP-03"
+      ],
+      "input_definition": "T=64, x_(t+1)=x_(t-1), x0=1, x1=1, G=[[1,-0.5],[-0.5,1]], source sum; eta=1, V0=0, original; seed absent, last truth x_(T+1)=1 held out; consistent unit augmented energy",
+      "precision": "float64 weights, products, source-order accumulation and slots; exact Fraction audit, 448-bit dyadic weight enclosure, mpmath 80/120 decimal digits",
+      "reference": "Exact rational local arithmetic replay, outward exp(-2) enclosure if alternating, exact rational center for every layer, independent triangular forward solve, 80/120-digit dense per-layer and forward recomputation, A5 binomial closed form",
+      "observed_residual": {
+        "units": "absolute scalar state units; infinity norm over all positions when max_abs; signed v minus reference",
+        "c_stored": 1.0,
+        "c_ideal_enclosure": [
+          1.0,
+          1.0
+        ],
+        "c_certificate_diameter_upper": 0.0,
+        "truth": 1,
+        "fixed_point_last_interval": [
+          1.0,
+          1.0
+        ],
+        "exact_termination_and_forward_residual_zero_for_center": true,
+        "A5_integer_anchor_and_all_layer_formula_exact_if_applicable": true,
+        "stored_matrix_and_labels_match_audit": true,
+        "local_rounding_split_exact_all_layers": true,
+        "signed_propagation_and_componentwise_bounds_exact_all_layers": true,
+        "overwrite_all_slots_at_T_minus_1_and_T_equal_float_forward_if_applicable": true,
+        "high_precision_vs_exact_center": {
+          "80": {
+            "weight_abs_gap_to_exact_center": 0.0,
+            "max_all_layer_scaled_gap_to_exact_center": 0.0,
+            "forward_scaled_gap_to_exact_center": 0.0
+          },
+          "120": {
+            "weight_abs_gap_to_exact_center": 0.0,
+            "max_all_layer_scaled_gap_to_exact_center": 0.0,
+            "forward_scaled_gap_to_exact_center": 0.0
+          }
+        },
+        "peaks": {
+          "stored_any_layer_any_position_abs": 4.6542835325526106e+17,
+          "arithmetic_any_layer_any_position_abs": 155.0,
+          "observed_intermediate_abs": 9.163120704712952e+17,
+          "positive_head": 0.0,
+          "negative_head": 102.0,
+          "residual_subtraction": 32.0,
+          "final_addition": 4.0
+        },
+        "layer_metrics": [
+          {
+            "L": 0,
+            "stored_max_abs": 0.0,
+            "exact_center_max_abs": 0.0,
+            "arithmetic_only_max_abs": 0.0,
+            "arithmetic_only_last_signed": [
+              -0.0,
+              0.0
+            ],
+            "arithmetic_last_componentwise_bound": 0.0,
+            "input_and_weight_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_max_abs_upper": 0.0,
+            "full_system_residual_max_abs_interval": [
+              63.0,
+              63.0
+            ],
+            "last_fixed_point_distance_abs_upper": 1.0,
+            "full_fixed_point_distance_max_abs_upper": 1.0,
+            "last_exact_finite_depth_signed_interval": [
+              -1.0,
+              -1.0
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_signed": [
+              -1.0,
+              -1.0
+            ],
+            "last_true_prediction_error_abs": 1.0,
+            "certified_reference_radius_last": 0.0
+          },
+          {
+            "L": 1,
+            "stored_max_abs": 63.0,
+            "exact_center_max_abs": 63.0,
+            "arithmetic_only_max_abs": 0.0,
+            "arithmetic_only_last_signed": [
+              -0.0,
+              0.0
+            ],
+            "arithmetic_last_componentwise_bound": 0.0,
+            "input_and_weight_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_max_abs_upper": 0.0,
+            "full_system_residual_max_abs_interval": [
+              1953.0,
+              1953.0
+            ],
+            "last_fixed_point_distance_abs_upper": 62.0,
+            "full_fixed_point_distance_max_abs_upper": 62.0,
+            "last_exact_finite_depth_signed_interval": [
+              62.0,
+              62.0
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_signed": [
+              62.0,
+              62.0
+            ],
+            "last_true_prediction_error_abs": 62.0,
+            "certified_reference_radius_last": 0.0
+          },
+          {
+            "L": 16,
+            "stored_max_abs": 273342452889764.0,
+            "exact_center_max_abs": 273342452889764.0,
+            "arithmetic_only_max_abs": 0.0,
+            "arithmetic_only_last_signed": [
+              -0.0,
+              0.0
+            ],
+            "arithmetic_last_componentwise_bound": 0.0,
+            "input_and_weight_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_max_abs_upper": 0.0,
+            "full_system_residual_max_abs_interval": [
+              1012974972473835.0,
+              1012974972473835.0
+            ],
+            "last_fixed_point_distance_abs_upper": 273342452889765.0,
+            "full_fixed_point_distance_max_abs_upper": 273342452889765.0,
+            "last_exact_finite_depth_signed_interval": [
+              -273342452889765.0,
+              -273342452889765.0
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_signed": [
+              -273342452889765.0,
+              -273342452889765.0
+            ],
+            "last_true_prediction_error_abs": 273342452889765.0,
+            "certified_reference_radius_last": 0.0
+          },
+          {
+            "L": 31,
+            "stored_max_abs": 4.6542835325526106e+17,
+            "exact_center_max_abs": 4.654283532552611e+17,
+            "arithmetic_only_max_abs": 33.0,
+            "arithmetic_only_last_signed": [
+              -33.0,
+              -33.0
+            ],
+            "arithmetic_last_componentwise_bound": 153.0,
+            "input_and_weight_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_last_signed_interval": [
+              -33.0,
+              -33.0
+            ],
+            "same_layer_max_abs_upper": 33.0,
+            "full_system_residual_max_abs_interval": [
+              9.163120704712951e+17,
+              9.163120704712952e+17
+            ],
+            "last_fixed_point_distance_abs_upper": 4.6542835325526106e+17,
+            "full_fixed_point_distance_max_abs_upper": 4.6542835325526106e+17,
+            "last_exact_finite_depth_signed_interval": [
+              4.6542835325526106e+17,
+              4.654283532552611e+17
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_signed": [
+              4.65428353255261e+17,
+              4.6542835325526106e+17
+            ],
+            "last_true_prediction_error_abs": 4.6542835325526106e+17,
+            "certified_reference_radius_last": 0.0
+          },
+          {
+            "L": 47,
+            "stored_max_abs": 93052749919921.0,
+            "exact_center_max_abs": 93052749919921.0,
+            "arithmetic_only_max_abs": 0.0,
+            "arithmetic_only_last_signed": [
+              -0.0,
+              0.0
+            ],
+            "arithmetic_last_componentwise_bound": 0.0,
+            "input_and_weight_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_max_abs_upper": 0.0,
+            "full_system_residual_max_abs_interval": [
+              122131734269895.0,
+              122131734269895.0
+            ],
+            "last_fixed_point_distance_abs_upper": 93052749919920.0,
+            "full_fixed_point_distance_max_abs_upper": 93052749919920.0,
+            "last_exact_finite_depth_signed_interval": [
+              93052749919920.0,
+              93052749919920.0
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_signed": [
+              93052749919920.0,
+              93052749919920.0
+            ],
+            "last_true_prediction_error_abs": 93052749919920.0,
+            "certified_reference_radius_last": 0.0
+          },
+          {
+            "L": 63,
+            "stored_max_abs": 1.0,
+            "exact_center_max_abs": 1.0,
+            "arithmetic_only_max_abs": 0.0,
+            "arithmetic_only_last_signed": [
+              -0.0,
+              0.0
+            ],
+            "arithmetic_last_componentwise_bound": 0.0,
+            "input_and_weight_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_max_abs_upper": 0.0,
+            "full_system_residual_max_abs_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_fixed_point_distance_abs_upper": 0.0,
+            "full_fixed_point_distance_max_abs_upper": 0.0,
+            "last_exact_finite_depth_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_signed": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_abs": 0.0,
+            "certified_reference_radius_last": 0.0
+          },
+          {
+            "L": 64,
+            "stored_max_abs": 1.0,
+            "exact_center_max_abs": 1.0,
+            "arithmetic_only_max_abs": 0.0,
+            "arithmetic_only_last_signed": [
+              -0.0,
+              0.0
+            ],
+            "arithmetic_last_componentwise_bound": 0.0,
+            "input_and_weight_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_max_abs_upper": 0.0,
+            "full_system_residual_max_abs_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_fixed_point_distance_abs_upper": 0.0,
+            "full_fixed_point_distance_max_abs_upper": 0.0,
+            "last_exact_finite_depth_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_signed": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_abs": 0.0,
+            "certified_reference_radius_last": 0.0
+          }
+        ]
+      },
+      "acceptance_rule": "Exact identities, stored-matrix structure, complete arithmetic split and propagation, and overwrite full-prefix stabilization to its float forward solve must hold; the high precision recomputations have maximum scaled errors <=1e-60 (80d) and <=1e-100 (120d) against the independent exact center; any measured float error magnitude is admissible",
+      "outcome": "pass",
+      "reproduction_command": "python verification/check_t2.py"
+    },
+    {
+      "case_id": "T2-A5-overwrite-float32",
+      "claim_ids": [
+        "T2-FP-01",
+        "T2-FP-02",
+        "T2-FP-03"
+      ],
+      "input_definition": "T=64, x_(t+1)=x_(t-1), x0=1, x1=1, G=[[1,-0.5],[-0.5,1]], source sum; eta=1, V0=0, overwrite; seed absent, last truth x_(T+1)=1 held out; consistent unit augmented energy",
+      "precision": "float32 weights, products, source-order accumulation and slots; exact Fraction audit, 448-bit dyadic weight enclosure, mpmath 80/120 decimal digits",
+      "reference": "Exact rational local arithmetic replay, outward exp(-2) enclosure if alternating, exact rational center for every layer, independent triangular forward solve, 80/120-digit dense per-layer and forward recomputation, A5 binomial closed form",
+      "observed_residual": {
+        "units": "absolute scalar state units; infinity norm over all positions when max_abs; signed v minus reference",
+        "c_stored": 1.0,
+        "c_ideal_enclosure": [
+          1.0,
+          1.0
+        ],
+        "c_certificate_diameter_upper": 0.0,
+        "truth": 1,
+        "fixed_point_last_interval": [
+          1.0,
+          1.0
+        ],
+        "exact_termination_and_forward_residual_zero_for_center": true,
+        "A5_integer_anchor_and_all_layer_formula_exact_if_applicable": true,
+        "stored_matrix_and_labels_match_audit": true,
+        "local_rounding_split_exact_all_layers": true,
+        "signed_propagation_and_componentwise_bounds_exact_all_layers": true,
+        "overwrite_all_slots_at_T_minus_1_and_T_equal_float_forward_if_applicable": true,
+        "high_precision_vs_exact_center": {
+          "80": {
+            "weight_abs_gap_to_exact_center": 0.0,
+            "max_all_layer_scaled_gap_to_exact_center": 0.0,
+            "forward_scaled_gap_to_exact_center": 0.0
+          },
+          "120": {
+            "weight_abs_gap_to_exact_center": 0.0,
+            "max_all_layer_scaled_gap_to_exact_center": 0.0,
+            "forward_scaled_gap_to_exact_center": 0.0
+          }
+        },
+        "peaks": {
+          "stored_any_layer_any_position_abs": 4.65428425998336e+17,
+          "arithmetic_any_layer_any_position_abs": 72743074911.0,
+          "observed_intermediate_abs": 4.65428425998336e+17,
+          "weighted_value_subtraction": 35.0,
+          "strict_past_dot": 9896073643.0
+        },
+        "layer_metrics": [
+          {
+            "L": 0,
+            "stored_max_abs": 0.0,
+            "exact_center_max_abs": 0.0,
+            "arithmetic_only_max_abs": 0.0,
+            "arithmetic_only_last_signed": [
+              -0.0,
+              0.0
+            ],
+            "arithmetic_last_componentwise_bound": 0.0,
+            "input_and_weight_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_max_abs_upper": 0.0,
+            "full_system_residual_max_abs_interval": [
+              63.0,
+              63.0
+            ],
+            "last_fixed_point_distance_abs_upper": 1.0,
+            "full_fixed_point_distance_max_abs_upper": 1.0,
+            "last_exact_finite_depth_signed_interval": [
+              -1.0,
+              -1.0
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_signed": [
+              -1.0,
+              -1.0
+            ],
+            "last_true_prediction_error_abs": 1.0,
+            "certified_reference_radius_last": 0.0
+          },
+          {
+            "L": 1,
+            "stored_max_abs": 63.0,
+            "exact_center_max_abs": 63.0,
+            "arithmetic_only_max_abs": 0.0,
+            "arithmetic_only_last_signed": [
+              -0.0,
+              0.0
+            ],
+            "arithmetic_last_componentwise_bound": 0.0,
+            "input_and_weight_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_max_abs_upper": 0.0,
+            "full_system_residual_max_abs_interval": [
+              1953.0,
+              1953.0
+            ],
+            "last_fixed_point_distance_abs_upper": 62.0,
+            "full_fixed_point_distance_max_abs_upper": 62.0,
+            "last_exact_finite_depth_signed_interval": [
+              62.0,
+              62.0
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_signed": [
+              62.0,
+              62.0
+            ],
+            "last_true_prediction_error_abs": 62.0,
+            "certified_reference_radius_last": 0.0
+          },
+          {
+            "L": 16,
+            "stored_max_abs": 273342456135680.0,
+            "exact_center_max_abs": 273342452889764.0,
+            "arithmetic_only_max_abs": 3488832.0,
+            "arithmetic_only_last_signed": [
+              -3245916.0,
+              -3245916.0
+            ],
+            "arithmetic_last_componentwise_bound": 67963114.0,
+            "input_and_weight_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_last_signed_interval": [
+              -3245916.0,
+              -3245916.0
+            ],
+            "same_layer_max_abs_upper": 3488832.0,
+            "full_system_residual_max_abs_interval": [
+              1012974976653561.0,
+              1012974976653561.0
+            ],
+            "last_fixed_point_distance_abs_upper": 273342456135681.0,
+            "full_fixed_point_distance_max_abs_upper": 273342456135681.0,
+            "last_exact_finite_depth_signed_interval": [
+              -273342452889765.0,
+              -273342452889765.0
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_signed": [
+              -273342456135681.0,
+              -273342456135681.0
+            ],
+            "last_true_prediction_error_abs": 273342456135681.0,
+            "certified_reference_radius_last": 0.0
+          },
+          {
+            "L": 31,
+            "stored_max_abs": 4.65428425998336e+17,
+            "exact_center_max_abs": 4.654283532552611e+17,
+            "arithmetic_only_max_abs": 72743074911.0,
+            "arithmetic_only_last_signed": [
+              72743074911.0,
+              72743074911.0
+            ],
+            "arithmetic_last_componentwise_bound": 210287493417.0,
+            "input_and_weight_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_last_signed_interval": [
+              72743074911.0,
+              72743074911.0
+            ],
+            "same_layer_max_abs_upper": 72743074911.0,
+            "full_system_residual_max_abs_interval": [
+              9.16312204546459e+17,
+              9.163122045464591e+17
+            ],
+            "last_fixed_point_distance_abs_upper": 4.65428425998336e+17,
+            "full_fixed_point_distance_max_abs_upper": 4.65428425998336e+17,
+            "last_exact_finite_depth_signed_interval": [
+              4.6542835325526106e+17,
+              4.654283532552611e+17
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_signed": [
+              4.6542842599833594e+17,
+              4.65428425998336e+17
+            ],
+            "last_true_prediction_error_abs": 4.65428425998336e+17,
+            "certified_reference_radius_last": 0.0
+          },
+          {
+            "L": 47,
+            "stored_max_abs": 93052748169216.0,
+            "exact_center_max_abs": 93052749919921.0,
+            "arithmetic_only_max_abs": 1750705.0,
+            "arithmetic_only_last_signed": [
+              -1750705.0,
+              -1750705.0
+            ],
+            "arithmetic_last_componentwise_bound": 56520415.0,
+            "input_and_weight_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_last_signed_interval": [
+              -1750705.0,
+              -1750705.0
+            ],
+            "same_layer_max_abs_upper": 1750705.0,
+            "full_system_residual_max_abs_interval": [
+              122131733688019.0,
+              122131733688019.0
+            ],
+            "last_fixed_point_distance_abs_upper": 93052748169215.0,
+            "full_fixed_point_distance_max_abs_upper": 93052748169215.0,
+            "last_exact_finite_depth_signed_interval": [
+              93052749919920.0,
+              93052749919920.0
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_signed": [
+              93052748169215.0,
+              93052748169215.0
+            ],
+            "last_true_prediction_error_abs": 93052748169215.0,
+            "certified_reference_radius_last": 0.0
+          },
+          {
+            "L": 63,
+            "stored_max_abs": 1.0,
+            "exact_center_max_abs": 1.0,
+            "arithmetic_only_max_abs": 0.0,
+            "arithmetic_only_last_signed": [
+              -0.0,
+              0.0
+            ],
+            "arithmetic_last_componentwise_bound": 0.0,
+            "input_and_weight_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_max_abs_upper": 0.0,
+            "full_system_residual_max_abs_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_fixed_point_distance_abs_upper": 0.0,
+            "full_fixed_point_distance_max_abs_upper": 0.0,
+            "last_exact_finite_depth_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_signed": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_abs": 0.0,
+            "certified_reference_radius_last": 0.0
+          },
+          {
+            "L": 64,
+            "stored_max_abs": 1.0,
+            "exact_center_max_abs": 1.0,
+            "arithmetic_only_max_abs": 0.0,
+            "arithmetic_only_last_signed": [
+              -0.0,
+              0.0
+            ],
+            "arithmetic_last_componentwise_bound": 0.0,
+            "input_and_weight_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_max_abs_upper": 0.0,
+            "full_system_residual_max_abs_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_fixed_point_distance_abs_upper": 0.0,
+            "full_fixed_point_distance_max_abs_upper": 0.0,
+            "last_exact_finite_depth_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_signed": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_abs": 0.0,
+            "certified_reference_radius_last": 0.0
+          }
+        ]
+      },
+      "acceptance_rule": "Exact identities, stored-matrix structure, complete arithmetic split and propagation, and overwrite full-prefix stabilization to its float forward solve must hold; the high precision recomputations have maximum scaled errors <=1e-60 (80d) and <=1e-100 (120d) against the independent exact center; any measured float error magnitude is admissible",
+      "outcome": "pass",
+      "reproduction_command": "python verification/check_t2.py"
+    },
+    {
+      "case_id": "T2-A5-overwrite-float64",
+      "claim_ids": [
+        "T2-FP-01",
+        "T2-FP-02",
+        "T2-FP-03"
+      ],
+      "input_definition": "T=64, x_(t+1)=x_(t-1), x0=1, x1=1, G=[[1,-0.5],[-0.5,1]], source sum; eta=1, V0=0, overwrite; seed absent, last truth x_(T+1)=1 held out; consistent unit augmented energy",
+      "precision": "float64 weights, products, source-order accumulation and slots; exact Fraction audit, 448-bit dyadic weight enclosure, mpmath 80/120 decimal digits",
+      "reference": "Exact rational local arithmetic replay, outward exp(-2) enclosure if alternating, exact rational center for every layer, independent triangular forward solve, 80/120-digit dense per-layer and forward recomputation, A5 binomial closed form",
+      "observed_residual": {
+        "units": "absolute scalar state units; infinity norm over all positions when max_abs; signed v minus reference",
+        "c_stored": 1.0,
+        "c_ideal_enclosure": [
+          1.0,
+          1.0
+        ],
+        "c_certificate_diameter_upper": 0.0,
+        "truth": 1,
+        "fixed_point_last_interval": [
+          1.0,
+          1.0
+        ],
+        "exact_termination_and_forward_residual_zero_for_center": true,
+        "A5_integer_anchor_and_all_layer_formula_exact_if_applicable": true,
+        "stored_matrix_and_labels_match_audit": true,
+        "local_rounding_split_exact_all_layers": true,
+        "signed_propagation_and_componentwise_bounds_exact_all_layers": true,
+        "overwrite_all_slots_at_T_minus_1_and_T_equal_float_forward_if_applicable": true,
+        "high_precision_vs_exact_center": {
+          "80": {
+            "weight_abs_gap_to_exact_center": 0.0,
+            "max_all_layer_scaled_gap_to_exact_center": 0.0,
+            "forward_scaled_gap_to_exact_center": 0.0
+          },
+          "120": {
+            "weight_abs_gap_to_exact_center": 0.0,
+            "max_all_layer_scaled_gap_to_exact_center": 0.0,
+            "forward_scaled_gap_to_exact_center": 0.0
+          }
+        },
+        "peaks": {
+          "stored_any_layer_any_position_abs": 4.6542835325526106e+17,
+          "arithmetic_any_layer_any_position_abs": 43.0,
+          "observed_intermediate_abs": 4.6542835325526106e+17,
+          "weighted_value_subtraction": 5.0,
+          "strict_past_dot": 34.0
+        },
+        "layer_metrics": [
+          {
+            "L": 0,
+            "stored_max_abs": 0.0,
+            "exact_center_max_abs": 0.0,
+            "arithmetic_only_max_abs": 0.0,
+            "arithmetic_only_last_signed": [
+              -0.0,
+              0.0
+            ],
+            "arithmetic_last_componentwise_bound": 0.0,
+            "input_and_weight_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_max_abs_upper": 0.0,
+            "full_system_residual_max_abs_interval": [
+              63.0,
+              63.0
+            ],
+            "last_fixed_point_distance_abs_upper": 1.0,
+            "full_fixed_point_distance_max_abs_upper": 1.0,
+            "last_exact_finite_depth_signed_interval": [
+              -1.0,
+              -1.0
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_signed": [
+              -1.0,
+              -1.0
+            ],
+            "last_true_prediction_error_abs": 1.0,
+            "certified_reference_radius_last": 0.0
+          },
+          {
+            "L": 1,
+            "stored_max_abs": 63.0,
+            "exact_center_max_abs": 63.0,
+            "arithmetic_only_max_abs": 0.0,
+            "arithmetic_only_last_signed": [
+              -0.0,
+              0.0
+            ],
+            "arithmetic_last_componentwise_bound": 0.0,
+            "input_and_weight_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_max_abs_upper": 0.0,
+            "full_system_residual_max_abs_interval": [
+              1953.0,
+              1953.0
+            ],
+            "last_fixed_point_distance_abs_upper": 62.0,
+            "full_fixed_point_distance_max_abs_upper": 62.0,
+            "last_exact_finite_depth_signed_interval": [
+              62.0,
+              62.0
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_signed": [
+              62.0,
+              62.0
+            ],
+            "last_true_prediction_error_abs": 62.0,
+            "certified_reference_radius_last": 0.0
+          },
+          {
+            "L": 16,
+            "stored_max_abs": 273342452889764.0,
+            "exact_center_max_abs": 273342452889764.0,
+            "arithmetic_only_max_abs": 0.0,
+            "arithmetic_only_last_signed": [
+              -0.0,
+              0.0
+            ],
+            "arithmetic_last_componentwise_bound": 0.0,
+            "input_and_weight_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_max_abs_upper": 0.0,
+            "full_system_residual_max_abs_interval": [
+              1012974972473835.0,
+              1012974972473835.0
+            ],
+            "last_fixed_point_distance_abs_upper": 273342452889765.0,
+            "full_fixed_point_distance_max_abs_upper": 273342452889765.0,
+            "last_exact_finite_depth_signed_interval": [
+              -273342452889765.0,
+              -273342452889765.0
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_signed": [
+              -273342452889765.0,
+              -273342452889765.0
+            ],
+            "last_true_prediction_error_abs": 273342452889765.0,
+            "certified_reference_radius_last": 0.0
+          },
+          {
+            "L": 31,
+            "stored_max_abs": 4.6542835325526106e+17,
+            "exact_center_max_abs": 4.654283532552611e+17,
+            "arithmetic_only_max_abs": 33.0,
+            "arithmetic_only_last_signed": [
+              -33.0,
+              -33.0
+            ],
+            "arithmetic_last_componentwise_bound": 85.0,
+            "input_and_weight_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_last_signed_interval": [
+              -33.0,
+              -33.0
+            ],
+            "same_layer_max_abs_upper": 33.0,
+            "full_system_residual_max_abs_interval": [
+              9.163120704712951e+17,
+              9.163120704712952e+17
+            ],
+            "last_fixed_point_distance_abs_upper": 4.6542835325526106e+17,
+            "full_fixed_point_distance_max_abs_upper": 4.6542835325526106e+17,
+            "last_exact_finite_depth_signed_interval": [
+              4.6542835325526106e+17,
+              4.654283532552611e+17
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_signed": [
+              4.65428353255261e+17,
+              4.6542835325526106e+17
+            ],
+            "last_true_prediction_error_abs": 4.6542835325526106e+17,
+            "certified_reference_radius_last": 0.0
+          },
+          {
+            "L": 47,
+            "stored_max_abs": 93052749919921.0,
+            "exact_center_max_abs": 93052749919921.0,
+            "arithmetic_only_max_abs": 0.0,
+            "arithmetic_only_last_signed": [
+              -0.0,
+              0.0
+            ],
+            "arithmetic_last_componentwise_bound": 0.0,
+            "input_and_weight_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_max_abs_upper": 0.0,
+            "full_system_residual_max_abs_interval": [
+              122131734269895.0,
+              122131734269895.0
+            ],
+            "last_fixed_point_distance_abs_upper": 93052749919920.0,
+            "full_fixed_point_distance_max_abs_upper": 93052749919920.0,
+            "last_exact_finite_depth_signed_interval": [
+              93052749919920.0,
+              93052749919920.0
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_signed": [
+              93052749919920.0,
+              93052749919920.0
+            ],
+            "last_true_prediction_error_abs": 93052749919920.0,
+            "certified_reference_radius_last": 0.0
+          },
+          {
+            "L": 63,
+            "stored_max_abs": 1.0,
+            "exact_center_max_abs": 1.0,
+            "arithmetic_only_max_abs": 0.0,
+            "arithmetic_only_last_signed": [
+              -0.0,
+              0.0
+            ],
+            "arithmetic_last_componentwise_bound": 0.0,
+            "input_and_weight_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_max_abs_upper": 0.0,
+            "full_system_residual_max_abs_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_fixed_point_distance_abs_upper": 0.0,
+            "full_fixed_point_distance_max_abs_upper": 0.0,
+            "last_exact_finite_depth_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_signed": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_abs": 0.0,
+            "certified_reference_radius_last": 0.0
+          },
+          {
+            "L": 64,
+            "stored_max_abs": 1.0,
+            "exact_center_max_abs": 1.0,
+            "arithmetic_only_max_abs": 0.0,
+            "arithmetic_only_last_signed": [
+              -0.0,
+              0.0
+            ],
+            "arithmetic_last_componentwise_bound": 0.0,
+            "input_and_weight_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_max_abs_upper": 0.0,
+            "full_system_residual_max_abs_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_fixed_point_distance_abs_upper": 0.0,
+            "full_fixed_point_distance_max_abs_upper": 0.0,
+            "last_exact_finite_depth_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_signed": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_abs": 0.0,
+            "certified_reference_radius_last": 0.0
+          }
+        ]
+      },
+      "acceptance_rule": "Exact identities, stored-matrix structure, complete arithmetic split and propagation, and overwrite full-prefix stabilization to its float forward solve must hold; the high precision recomputations have maximum scaled errors <=1e-60 (80d) and <=1e-100 (120d) against the independent exact center; any measured float error magnitude is admissible",
+      "outcome": "pass",
+      "reproduction_command": "python verification/check_t2.py"
+    },
+    {
+      "case_id": "T2-alternating-original-float32",
+      "claim_ids": [
+        "T2-FP-01",
+        "T2-FP-02",
+        "T2-FP-03"
+      ],
+      "input_definition": "T=64, x_(t+1)=x_(t-1), x0=1, x1=-1, G=[[1,0.5],[0.5,1]], source sum; eta=1, V0=0, original; seed absent, last truth x_(T+1)=-1 held out; consistent unit augmented energy",
+      "precision": "float32 weights, products, source-order accumulation and slots; exact Fraction audit, 448-bit dyadic weight enclosure, mpmath 80/120 decimal digits",
+      "reference": "Exact rational local arithmetic replay, outward exp(-2) enclosure if alternating, exact rational center for every layer, independent triangular forward solve, 80/120-digit dense per-layer and forward recomputation, A5 binomial closed form",
+      "observed_residual": {
+        "units": "absolute scalar state units; infinity norm over all positions when max_abs; signed v minus reference",
+        "c_stored": 0.1353352814912796,
+        "c_ideal_enclosure": [
+          0.13533528323661267,
+          0.1353352832366127
+        ],
+        "c_certificate_diameter_upper": 1.3758210268297398e-135,
+        "truth": -1,
+        "fixed_point_last_interval": [
+          -1.0,
+          -0.9999999999999999
+        ],
+        "exact_termination_and_forward_residual_zero_for_center": true,
+        "A5_integer_anchor_and_all_layer_formula_exact_if_applicable": true,
+        "stored_matrix_and_labels_match_audit": true,
+        "local_rounding_split_exact_all_layers": true,
+        "signed_propagation_and_componentwise_bounds_exact_all_layers": true,
+        "overwrite_all_slots_at_T_minus_1_and_T_equal_float_forward_if_applicable": true,
+        "high_precision_vs_exact_center": {
+          "80": {
+            "weight_abs_gap_to_exact_center": 0.0,
+            "max_all_layer_scaled_gap_to_exact_center": 2.3906784269628816e-75,
+            "forward_scaled_gap_to_exact_center": 1.9503066194976468e-80
+          },
+          "120": {
+            "weight_abs_gap_to_exact_center": 0.0,
+            "max_all_layer_scaled_gap_to_exact_center": 9.918568722862291e-116,
+            "forward_scaled_gap_to_exact_center": 1.9847033563602756e-120
+          }
+        },
+        "peaks": {
+          "stored_any_layer_any_position_abs": 706069120.0,
+          "arithmetic_any_layer_any_position_abs": 184.34289555304633,
+          "observed_intermediate_abs": 1382951168.0,
+          "positive_head": 7.152557373046875e-06,
+          "negative_head": 101.8166256906507,
+          "residual_subtraction": 32.0,
+          "final_addition": 26.66926383972168
+        },
+        "layer_metrics": [
+          {
+            "L": 0,
+            "stored_max_abs": 0.0,
+            "exact_center_max_abs": 0.0,
+            "arithmetic_only_max_abs": 0.0,
+            "arithmetic_only_last_signed": [
+              -0.0,
+              0.0
+            ],
+            "arithmetic_last_componentwise_bound": 0.0,
+            "input_and_weight_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_max_abs_upper": 0.0,
+            "full_system_residual_max_abs_interval": [
+              26.804606219665004,
+              26.804606219665008
+            ],
+            "last_fixed_point_distance_abs_upper": 1.0,
+            "full_fixed_point_distance_max_abs_upper": 1.0,
+            "last_exact_finite_depth_signed_interval": [
+              0.9999999999999999,
+              1.0
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              1.594440725968404e-54,
+              1.5944407259684042e-54
+            ],
+            "last_true_prediction_error_signed": [
+              1.0,
+              1.0
+            ],
+            "last_true_prediction_error_abs": 1.0,
+            "certified_reference_radius_last": 0.0
+          },
+          {
+            "L": 1,
+            "stored_max_abs": 26.804601669311523,
+            "exact_center_max_abs": 26.804606219665008,
+            "arithmetic_only_max_abs": 7.152557373046875e-06,
+            "arithmetic_only_last_signed": [
+              7.152557373046875e-06,
+              7.152557373046875e-06
+            ],
+            "arithmetic_last_componentwise_bound": 7.152557373046875e-06,
+            "input_and_weight_last_signed_interval": [
+              -5.585065887498299e-08,
+              -5.585065887498298e-08
+            ],
+            "same_layer_last_signed_interval": [
+              7.0967067141718915e-06,
+              7.096706714171892e-06
+            ],
+            "same_layer_max_abs_upper": 7.096706714171892e-06,
+            "full_system_residual_max_abs_interval": [
+              348.22275161974386,
+              348.2227516197439
+            ],
+            "last_fixed_point_distance_abs_upper": 25.669263839721683,
+            "full_fixed_point_distance_max_abs_upper": 25.804601669311527,
+            "last_exact_finite_depth_signed_interval": [
+              -25.669270936428397,
+              -25.669270936428394
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              1.594440725968404e-54,
+              1.5944407259684042e-54
+            ],
+            "last_true_prediction_error_signed": [
+              -25.66926383972168,
+              -25.66926383972168
+            ],
+            "last_true_prediction_error_abs": 25.66926383972168,
+            "certified_reference_radius_last": 4.4026272858551673e-134
+          },
+          {
+            "L": 16,
+            "stored_max_abs": 546453632.0,
+            "exact_center_max_abs": 546453751.6137393,
+            "arithmetic_only_max_abs": 120.90103577085101,
+            "arithmetic_only_last_signed": [
+              101.02061427499102,
+              101.02061427499103
+            ],
+            "arithmetic_last_componentwise_bound": 1204.0637748238908,
+            "input_and_weight_last_signed_interval": [
+              18.59312491876183,
+              18.593124918761834
+            ],
+            "same_layer_last_signed_interval": [
+              119.61373919375285,
+              119.61373919375286
+            ],
+            "same_layer_max_abs_upper": 134.06191548767072,
+            "full_system_residual_max_abs_interval": [
+              1204329344.8941183,
+              1204329344.8941185
+            ],
+            "last_fixed_point_distance_abs_upper": 546453631.0000001,
+            "full_fixed_point_distance_max_abs_upper": 546453631.0000001,
+            "last_exact_finite_depth_signed_interval": [
+              -546453750.6137393,
+              -546453750.6137391
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              1.594440725968404e-54,
+              1.5944407259684042e-54
+            ],
+            "last_true_prediction_error_signed": [
+              -546453631.0,
+              -546453631.0
+            ],
+            "last_true_prediction_error_abs": 546453631.0,
+            "certified_reference_radius_last": 3.589798894817517e-125
+          },
+          {
+            "L": 31,
+            "stored_max_abs": 39575.53515625,
+            "exact_center_max_abs": 39442.070659997014,
+            "arithmetic_only_max_abs": 133.46891881873833,
+            "arithmetic_only_last_signed": [
+              133.4689188187383,
+              133.46891881873833
+            ],
+            "arithmetic_last_componentwise_bound": 1925.3252346551762,
+            "input_and_weight_last_signed_interval": [
+              -0.0044225657504058,
+              -0.004422565750405799
+            ],
+            "same_layer_last_signed_interval": [
+              133.4644962529879,
+              133.46449625298794
+            ],
+            "same_layer_max_abs_upper": 133.46449625298794,
+            "full_system_residual_max_abs_interval": [
+              46914.26224502948,
+              46914.26224502949
+            ],
+            "last_fixed_point_distance_abs_upper": 39576.53515625,
+            "full_fixed_point_distance_max_abs_upper": 39576.53515625,
+            "last_exact_finite_depth_signed_interval": [
+              39443.07065999701,
+              39443.070659997014
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              1.594440725968404e-54,
+              1.5944407259684042e-54
+            ],
+            "last_true_prediction_error_signed": [
+              39576.53515625,
+              39576.53515625
+            ],
+            "last_true_prediction_error_abs": 39576.53515625,
+            "certified_reference_radius_last": 5.534775543795969e-125
+          },
+          {
+            "L": 47,
+            "stored_max_abs": 129.2674102783203,
+            "exact_center_max_abs": 1.0000000000000002,
+            "arithmetic_only_max_abs": 130.2674102783203,
+            "arithmetic_only_last_signed": [
+              130.26741027832028,
+              130.2674102783203
+            ],
+            "arithmetic_last_componentwise_bound": 1921.9106495971566,
+            "input_and_weight_last_signed_interval": [
+              -1.1053872563853815e-23,
+              -1.1053872563853813e-23
+            ],
+            "same_layer_last_signed_interval": [
+              130.26741027832028,
+              130.2674102783203
+            ],
+            "same_layer_max_abs_upper": 130.2674102783203,
+            "full_system_residual_max_abs_interval": [
+              260.53483546110607,
+              260.5348354611061
+            ],
+            "last_fixed_point_distance_abs_upper": 130.2674102783203,
+            "full_fixed_point_distance_max_abs_upper": 130.2674102783203,
+            "last_exact_finite_depth_signed_interval": [
+              2.5800222042581273e-17,
+              2.5800222042581277e-17
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              1.594440725968404e-54,
+              1.5944407259684042e-54
+            ],
+            "last_true_prediction_error_signed": [
+              130.2674102783203,
+              130.2674102783203
+            ],
+            "last_true_prediction_error_abs": 130.2674102783203,
+            "certified_reference_radius_last": 5.53446399907151e-125
+          },
+          {
+            "L": 63,
+            "stored_max_abs": 129.2674102783203,
+            "exact_center_max_abs": 1.0,
+            "arithmetic_only_max_abs": 130.2674102783203,
+            "arithmetic_only_last_signed": [
+              130.26741027832028,
+              130.2674102783203
+            ],
+            "arithmetic_last_componentwise_bound": 1921.9106495971566,
+            "input_and_weight_last_signed_interval": [
+              -1.2773248710113298e-60,
+              -1.2773248710113295e-60
+            ],
+            "same_layer_last_signed_interval": [
+              130.26741027832028,
+              130.2674102783203
+            ],
+            "same_layer_max_abs_upper": 130.2674102783203,
+            "full_system_residual_max_abs_interval": [
+              260.53483546110607,
+              260.5348354611061
+            ],
+            "last_fixed_point_distance_abs_upper": 130.2674102783203,
+            "full_fixed_point_distance_max_abs_upper": 130.2674102783203,
+            "last_exact_finite_depth_signed_interval": [
+              -1.106892799814302e-124,
+              1.106892799814302e-124
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              1.594440725968404e-54,
+              1.5944407259684042e-54
+            ],
+            "last_true_prediction_error_signed": [
+              130.2674102783203,
+              130.2674102783203
+            ],
+            "last_true_prediction_error_abs": 130.2674102783203,
+            "certified_reference_radius_last": 5.53446399907151e-125
+          },
+          {
+            "L": 64,
+            "stored_max_abs": 131.26742553710938,
+            "exact_center_max_abs": 1.0,
+            "arithmetic_only_max_abs": 130.2674255371094,
+            "arithmetic_only_last_signed": [
+              -130.2674255371094,
+              -130.26742553710938
+            ],
+            "arithmetic_last_componentwise_bound": 1921.9106356702612,
+            "input_and_weight_last_signed_interval": [
+              -1.2773248710113298e-60,
+              -1.2773248710113295e-60
+            ],
+            "same_layer_last_signed_interval": [
+              -130.2674255371094,
+              -130.26742553710938
+            ],
+            "same_layer_max_abs_upper": 130.2674255371094,
+            "full_system_residual_max_abs_interval": [
+              260.5348349208794,
+              260.53483492087946
+            ],
+            "last_fixed_point_distance_abs_upper": 130.2674255371094,
+            "full_fixed_point_distance_max_abs_upper": 130.2674255371094,
+            "last_exact_finite_depth_signed_interval": [
+              -1.106892799814302e-124,
+              1.106892799814302e-124
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              1.594440725968404e-54,
+              1.5944407259684042e-54
+            ],
+            "last_true_prediction_error_signed": [
+              -130.26742553710938,
+              -130.26742553710938
+            ],
+            "last_true_prediction_error_abs": 130.26742553710938,
+            "certified_reference_radius_last": 5.53446399907151e-125
+          }
+        ]
+      },
+      "acceptance_rule": "Exact identities, stored-matrix structure, complete arithmetic split and propagation, and overwrite full-prefix stabilization to its float forward solve must hold; the high precision recomputations have maximum scaled errors <=1e-60 (80d) and <=1e-100 (120d) against the independent exact center; any measured float error magnitude is admissible",
+      "outcome": "pass",
+      "reproduction_command": "python verification/check_t2.py"
+    },
+    {
+      "case_id": "T2-alternating-original-float64",
+      "claim_ids": [
+        "T2-FP-01",
+        "T2-FP-02",
+        "T2-FP-03"
+      ],
+      "input_definition": "T=64, x_(t+1)=x_(t-1), x0=1, x1=-1, G=[[1,0.5],[0.5,1]], source sum; eta=1, V0=0, original; seed absent, last truth x_(T+1)=-1 held out; consistent unit augmented energy",
+      "precision": "float64 weights, products, source-order accumulation and slots; exact Fraction audit, 448-bit dyadic weight enclosure, mpmath 80/120 decimal digits",
+      "reference": "Exact rational local arithmetic replay, outward exp(-2) enclosure if alternating, exact rational center for every layer, independent triangular forward solve, 80/120-digit dense per-layer and forward recomputation, A5 binomial closed form",
+      "observed_residual": {
+        "units": "absolute scalar state units; infinity norm over all positions when max_abs; signed v minus reference",
+        "c_stored": 0.1353352832366127,
+        "c_ideal_enclosure": [
+          0.13533528323661267,
+          0.1353352832366127
+        ],
+        "c_certificate_diameter_upper": 1.3758210268297398e-135,
+        "truth": -1,
+        "fixed_point_last_interval": [
+          -1.0,
+          -0.9999999999999999
+        ],
+        "exact_termination_and_forward_residual_zero_for_center": true,
+        "A5_integer_anchor_and_all_layer_formula_exact_if_applicable": true,
+        "stored_matrix_and_labels_match_audit": true,
+        "local_rounding_split_exact_all_layers": true,
+        "signed_propagation_and_componentwise_bounds_exact_all_layers": true,
+        "overwrite_all_slots_at_T_minus_1_and_T_equal_float_forward_if_applicable": true,
+        "high_precision_vs_exact_center": {
+          "80": {
+            "weight_abs_gap_to_exact_center": 0.0,
+            "max_all_layer_scaled_gap_to_exact_center": 2.3906784269628816e-75,
+            "forward_scaled_gap_to_exact_center": 1.9503066194976468e-80
+          },
+          "120": {
+            "weight_abs_gap_to_exact_center": 0.0,
+            "max_all_layer_scaled_gap_to_exact_center": 9.918568722862291e-116,
+            "forward_scaled_gap_to_exact_center": 1.9847033563602756e-120
+          }
+        },
+        "peaks": {
+          "stored_any_layer_any_position_abs": 706069212.8612254,
+          "arithmetic_any_layer_any_position_abs": 1.8571073173476375e-07,
+          "observed_intermediate_abs": 1382951411.3004756,
+          "positive_head": 1.63202784619898e-14,
+          "negative_head": 1.177714591616405e-07,
+          "residual_subtraction": 5.960464477539063e-08,
+          "final_addition": 5.5850673419399754e-08
+        },
+        "layer_metrics": [
+          {
+            "L": 0,
+            "stored_max_abs": 0.0,
+            "exact_center_max_abs": 0.0,
+            "arithmetic_only_max_abs": 0.0,
+            "arithmetic_only_last_signed": [
+              -0.0,
+              0.0
+            ],
+            "arithmetic_last_componentwise_bound": 0.0,
+            "input_and_weight_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_max_abs_upper": 0.0,
+            "full_system_residual_max_abs_interval": [
+              26.804606219665004,
+              26.804606219665008
+            ],
+            "last_fixed_point_distance_abs_upper": 1.0,
+            "full_fixed_point_distance_max_abs_upper": 1.0,
+            "last_exact_finite_depth_signed_interval": [
+              0.9999999999999999,
+              1.0
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              1.594440725968404e-54,
+              1.5944407259684042e-54
+            ],
+            "last_true_prediction_error_signed": [
+              1.0,
+              1.0
+            ],
+            "last_true_prediction_error_abs": 1.0,
+            "certified_reference_radius_last": 0.0
+          },
+          {
+            "L": 1,
+            "stored_max_abs": 26.80460621966499,
+            "exact_center_max_abs": 26.804606219665008,
+            "arithmetic_only_max_abs": 1.63202784619898e-14,
+            "arithmetic_only_last_signed": [
+              1.4210854715202004e-14,
+              1.4210854715202004e-14
+            ],
+            "arithmetic_last_componentwise_bound": 1.4210854715202004e-14,
+            "input_and_weight_last_signed_interval": [
+              3.335620554523741e-16,
+              3.3356205545237413e-16
+            ],
+            "same_layer_last_signed_interval": [
+              1.4544416770654375e-14,
+              1.4544416770654378e-14
+            ],
+            "same_layer_max_abs_upper": 1.664341670320929e-14,
+            "full_system_residual_max_abs_interval": [
+              348.22274347876225,
+              348.2227434787623
+            ],
+            "last_fixed_point_distance_abs_upper": 25.669270936428383,
+            "full_fixed_point_distance_max_abs_upper": 25.804606219664993,
+            "last_exact_finite_depth_signed_interval": [
+              -25.669270936428397,
+              -25.669270936428394
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              1.594440725968404e-54,
+              1.5944407259684042e-54
+            ],
+            "last_true_prediction_error_signed": [
+              -25.66927093642838,
+              -25.66927093642838
+            ],
+            "last_true_prediction_error_abs": 25.66927093642838,
+            "certified_reference_radius_last": 4.4026272858551673e-134
+          },
+          {
+            "L": 16,
+            "stored_max_abs": 546453751.6137395,
+            "exact_center_max_abs": 546453751.6137393,
+            "arithmetic_only_max_abs": 1.8571073173476375e-07,
+            "arithmetic_only_last_signed": [
+              -1.8571073173476375e-07,
+              -1.8571073173476372e-07
+            ],
+            "arithmetic_last_componentwise_bound": 2.4776648509305845e-06,
+            "input_and_weight_last_signed_interval": [
+              -1.1104544123646992e-07,
+              -1.110454412364699e-07
+            ],
+            "same_layer_last_signed_interval": [
+              -2.9675617297123366e-07,
+              -2.967561729712336e-07
+            ],
+            "same_layer_max_abs_upper": 2.9675617297123366e-07,
+            "full_system_residual_max_abs_interval": [
+              1204329546.6613438,
+              1204329546.661344
+            ],
+            "last_fixed_point_distance_abs_upper": 546453750.6137396,
+            "full_fixed_point_distance_max_abs_upper": 546453750.6137396,
+            "last_exact_finite_depth_signed_interval": [
+              -546453750.6137393,
+              -546453750.6137391
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              1.594440725968404e-54,
+              1.5944407259684042e-54
+            ],
+            "last_true_prediction_error_signed": [
+              -546453750.6137395,
+              -546453750.6137395
+            ],
+            "last_true_prediction_error_abs": 546453750.6137395,
+            "certified_reference_radius_last": 3.589798894817517e-125
+          },
+          {
+            "L": 31,
+            "stored_max_abs": 39442.07065998556,
+            "exact_center_max_abs": 39442.070659997014,
+            "arithmetic_only_max_abs": 1.1476410788395847e-08,
+            "arithmetic_only_last_signed": [
+              -1.1476410788395847e-08,
+              -1.1476410788395845e-08
+            ],
+            "arithmetic_last_componentwise_bound": 3.5945217468904967e-06,
+            "input_and_weight_last_signed_interval": [
+              2.641329986489724e-11,
+              2.6413299864897244e-11
+            ],
+            "same_layer_last_signed_interval": [
+              -1.144999748853095e-08,
+              -1.1449997488530948e-08
+            ],
+            "same_layer_max_abs_upper": 1.144999748853095e-08,
+            "full_system_residual_max_abs_interval": [
+              46649.20170814267,
+              46649.201708142675
+            ],
+            "last_fixed_point_distance_abs_upper": 39443.07065998556,
+            "full_fixed_point_distance_max_abs_upper": 39443.07065998556,
+            "last_exact_finite_depth_signed_interval": [
+              39443.07065999701,
+              39443.070659997014
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              1.594440725968404e-54,
+              1.5944407259684042e-54
+            ],
+            "last_true_prediction_error_signed": [
+              39443.07065998556,
+              39443.07065998556
+            ],
+            "last_true_prediction_error_abs": 39443.07065998556,
+            "certified_reference_radius_last": 5.534775543795969e-125
+          },
+          {
+            "L": 47,
+            "stored_max_abs": 1.0000000075397963,
+            "exact_center_max_abs": 1.0000000000000002,
+            "arithmetic_only_max_abs": 7.53979636862609e-09,
+            "arithmetic_only_last_signed": [
+              -7.53979636862609e-09,
+              -7.539796368626088e-09
+            ],
+            "arithmetic_last_componentwise_bound": 3.594379940742032e-06,
+            "input_and_weight_last_signed_interval": [
+              6.601807917421981e-32,
+              6.601807917421982e-32
+            ],
+            "same_layer_last_signed_interval": [
+              -7.53979636862609e-09,
+              -7.539796368626088e-09
+            ],
+            "same_layer_max_abs_upper": 7.53979636862609e-09,
+            "full_system_residual_max_abs_interval": [
+              1.5079586061770692e-08,
+              1.5079586061770695e-08
+            ],
+            "last_fixed_point_distance_abs_upper": 7.539796342825868e-09,
+            "full_fixed_point_distance_max_abs_upper": 7.539796342825868e-09,
+            "last_exact_finite_depth_signed_interval": [
+              2.5800222042581273e-17,
+              2.5800222042581277e-17
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              1.594440725968404e-54,
+              1.5944407259684042e-54
+            ],
+            "last_true_prediction_error_signed": [
+              -7.539796342825866e-09,
+              -7.539796342825866e-09
+            ],
+            "last_true_prediction_error_abs": 7.539796342825866e-09,
+            "certified_reference_radius_last": 5.53446399907151e-125
+          },
+          {
+            "L": 63,
+            "stored_max_abs": 1.0000000075397963,
+            "exact_center_max_abs": 1.0,
+            "arithmetic_only_max_abs": 7.539796342825868e-09,
+            "arithmetic_only_last_signed": [
+              -7.539796342825868e-09,
+              -7.539796342825866e-09
+            ],
+            "arithmetic_last_componentwise_bound": 3.5943799407451687e-06,
+            "input_and_weight_last_signed_interval": [
+              7.628688469543568e-69,
+              7.628688469543569e-69
+            ],
+            "same_layer_last_signed_interval": [
+              -7.539796342825868e-09,
+              -7.539796342825866e-09
+            ],
+            "same_layer_max_abs_upper": 7.539796342825868e-09,
+            "full_system_residual_max_abs_interval": [
+              1.5079586061770692e-08,
+              1.5079586061770695e-08
+            ],
+            "last_fixed_point_distance_abs_upper": 7.539796342825868e-09,
+            "full_fixed_point_distance_max_abs_upper": 7.539796342825868e-09,
+            "last_exact_finite_depth_signed_interval": [
+              -1.106892799814302e-124,
+              1.106892799814302e-124
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              1.594440725968404e-54,
+              1.5944407259684042e-54
+            ],
+            "last_true_prediction_error_signed": [
+              -7.539796342825866e-09,
+              -7.539796342825866e-09
+            ],
+            "last_true_prediction_error_abs": 7.539796342825866e-09,
+            "certified_reference_radius_last": 5.53446399907151e-125
+          },
+          {
+            "L": 64,
+            "stored_max_abs": 1.000000005386152,
+            "exact_center_max_abs": 1.0,
+            "arithmetic_only_max_abs": 7.539799895539545e-09,
+            "arithmetic_only_last_signed": [
+              7.539799895539543e-09,
+              7.539799895539545e-09
+            ],
+            "arithmetic_last_componentwise_bound": 3.5943799410278032e-06,
+            "input_and_weight_last_signed_interval": [
+              7.628688469543568e-69,
+              7.628688469543569e-69
+            ],
+            "same_layer_last_signed_interval": [
+              7.539799895539543e-09,
+              7.539799895539545e-09
+            ],
+            "same_layer_max_abs_upper": 7.539799895539545e-09,
+            "full_system_residual_max_abs_interval": [
+              1.5079616915707053e-08,
+              1.5079616915707057e-08
+            ],
+            "last_fixed_point_distance_abs_upper": 7.539799895539545e-09,
+            "full_fixed_point_distance_max_abs_upper": 7.539799895539545e-09,
+            "last_exact_finite_depth_signed_interval": [
+              -1.106892799814302e-124,
+              1.106892799814302e-124
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              1.594440725968404e-54,
+              1.5944407259684042e-54
+            ],
+            "last_true_prediction_error_signed": [
+              7.539799895539545e-09,
+              7.539799895539545e-09
+            ],
+            "last_true_prediction_error_abs": 7.539799895539545e-09,
+            "certified_reference_radius_last": 5.53446399907151e-125
+          }
+        ]
+      },
+      "acceptance_rule": "Exact identities, stored-matrix structure, complete arithmetic split and propagation, and overwrite full-prefix stabilization to its float forward solve must hold; the high precision recomputations have maximum scaled errors <=1e-60 (80d) and <=1e-100 (120d) against the independent exact center; any measured float error magnitude is admissible",
+      "outcome": "pass",
+      "reproduction_command": "python verification/check_t2.py"
+    },
+    {
+      "case_id": "T2-alternating-overwrite-float32",
+      "claim_ids": [
+        "T2-FP-01",
+        "T2-FP-02",
+        "T2-FP-03"
+      ],
+      "input_definition": "T=64, x_(t+1)=x_(t-1), x0=1, x1=-1, G=[[1,0.5],[0.5,1]], source sum; eta=1, V0=0, overwrite; seed absent, last truth x_(T+1)=-1 held out; consistent unit augmented energy",
+      "precision": "float32 weights, products, source-order accumulation and slots; exact Fraction audit, 448-bit dyadic weight enclosure, mpmath 80/120 decimal digits",
+      "reference": "Exact rational local arithmetic replay, outward exp(-2) enclosure if alternating, exact rational center for every layer, independent triangular forward solve, 80/120-digit dense per-layer and forward recomputation, A5 binomial closed form",
+      "observed_residual": {
+        "units": "absolute scalar state units; infinity norm over all positions when max_abs; signed v minus reference",
+        "c_stored": 0.1353352814912796,
+        "c_ideal_enclosure": [
+          0.13533528323661267,
+          0.1353352832366127
+        ],
+        "c_certificate_diameter_upper": 1.3758210268297398e-135,
+        "truth": -1,
+        "fixed_point_last_interval": [
+          -1.0,
+          -0.9999999999999999
+        ],
+        "exact_termination_and_forward_residual_zero_for_center": true,
+        "A5_integer_anchor_and_all_layer_formula_exact_if_applicable": true,
+        "stored_matrix_and_labels_match_audit": true,
+        "local_rounding_split_exact_all_layers": true,
+        "signed_propagation_and_componentwise_bounds_exact_all_layers": true,
+        "overwrite_all_slots_at_T_minus_1_and_T_equal_float_forward_if_applicable": true,
+        "high_precision_vs_exact_center": {
+          "80": {
+            "weight_abs_gap_to_exact_center": 0.0,
+            "max_all_layer_scaled_gap_to_exact_center": 5.550244173048587e-77,
+            "forward_scaled_gap_to_exact_center": 1.9503066194976468e-80
+          },
+          "120": {
+            "weight_abs_gap_to_exact_center": 0.0,
+            "max_all_layer_scaled_gap_to_exact_center": 5.6668099782843496e-117,
+            "forward_scaled_gap_to_exact_center": 1.9847033563602756e-120
+          }
+        },
+        "peaks": {
+          "stored_any_layer_any_position_abs": 706069312.0,
+          "arithmetic_any_layer_any_position_abs": 161.19208616721573,
+          "observed_intermediate_abs": 706069312.0,
+          "weighted_value_subtraction": 3.5939941128393307,
+          "strict_past_dot": 46.72432819929047
+        },
+        "layer_metrics": [
+          {
+            "L": 0,
+            "stored_max_abs": 0.0,
+            "exact_center_max_abs": 0.0,
+            "arithmetic_only_max_abs": 0.0,
+            "arithmetic_only_last_signed": [
+              -0.0,
+              0.0
+            ],
+            "arithmetic_last_componentwise_bound": 0.0,
+            "input_and_weight_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_max_abs_upper": 0.0,
+            "full_system_residual_max_abs_interval": [
+              26.804606219665004,
+              26.804606219665008
+            ],
+            "last_fixed_point_distance_abs_upper": 1.0,
+            "full_fixed_point_distance_max_abs_upper": 1.0,
+            "last_exact_finite_depth_signed_interval": [
+              0.9999999999999999,
+              1.0
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              1.594440725968404e-54,
+              1.5944407259684042e-54
+            ],
+            "last_true_prediction_error_signed": [
+              1.0,
+              1.0
+            ],
+            "last_true_prediction_error_abs": 1.0,
+            "certified_reference_radius_last": 0.0
+          },
+          {
+            "L": 1,
+            "stored_max_abs": 26.804601669311523,
+            "exact_center_max_abs": 26.804606219665008,
+            "arithmetic_only_max_abs": 7.152557373046875e-06,
+            "arithmetic_only_last_signed": [
+              7.152557373046875e-06,
+              7.152557373046875e-06
+            ],
+            "arithmetic_last_componentwise_bound": 7.152557373046875e-06,
+            "input_and_weight_last_signed_interval": [
+              -5.585065887498299e-08,
+              -5.585065887498298e-08
+            ],
+            "same_layer_last_signed_interval": [
+              7.0967067141718915e-06,
+              7.096706714171892e-06
+            ],
+            "same_layer_max_abs_upper": 7.096706714171892e-06,
+            "full_system_residual_max_abs_interval": [
+              348.22275161974386,
+              348.2227516197439
+            ],
+            "last_fixed_point_distance_abs_upper": 25.669263839721683,
+            "full_fixed_point_distance_max_abs_upper": 25.804601669311527,
+            "last_exact_finite_depth_signed_interval": [
+              -25.669270936428397,
+              -25.669270936428394
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              1.594440725968404e-54,
+              1.5944407259684042e-54
+            ],
+            "last_true_prediction_error_signed": [
+              -25.66926383972168,
+              -25.66926383972168
+            ],
+            "last_true_prediction_error_abs": 25.66926383972168,
+            "certified_reference_radius_last": 4.4026272858551673e-134
+          },
+          {
+            "L": 16,
+            "stored_max_abs": 546453888.0,
+            "exact_center_max_abs": 546453751.6137393,
+            "arithmetic_only_max_abs": 154.979385725009,
+            "arithmetic_only_last_signed": [
+              -154.979385725009,
+              -154.97938572500897
+            ],
+            "arithmetic_last_componentwise_bound": 602.4408966778687,
+            "input_and_weight_last_signed_interval": [
+              18.59312491876183,
+              18.593124918761834
+            ],
+            "same_layer_last_signed_interval": [
+              -136.38626080624715,
+              -136.38626080624712
+            ],
+            "same_layer_max_abs_upper": 136.38626080624715,
+            "full_system_residual_max_abs_interval": [
+              1204329796.7011895,
+              1204329796.7011898
+            ],
+            "last_fixed_point_distance_abs_upper": 546453887.0000001,
+            "full_fixed_point_distance_max_abs_upper": 546453887.0000001,
+            "last_exact_finite_depth_signed_interval": [
+              -546453750.6137393,
+              -546453750.6137391
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              1.594440725968404e-54,
+              1.5944407259684042e-54
+            ],
+            "last_true_prediction_error_signed": [
+              -546453887.0,
+              -546453887.0
+            ],
+            "last_true_prediction_error_abs": 546453887.0,
+            "certified_reference_radius_last": 3.589798894817517e-125
+          },
+          {
+            "L": 31,
+            "stored_max_abs": 39441.9140625,
+            "exact_center_max_abs": 39442.070659997014,
+            "arithmetic_only_max_abs": 0.15217493126167966,
+            "arithmetic_only_last_signed": [
+              -0.15217493126167966,
+              -0.15217493126167964
+            ],
+            "arithmetic_last_componentwise_bound": 487.0312785628894,
+            "input_and_weight_last_signed_interval": [
+              -0.0044225657504058,
+              -0.004422565750405799
+            ],
+            "same_layer_last_signed_interval": [
+              -0.15659749701208547,
+              -0.15659749701208545
+            ],
+            "same_layer_max_abs_upper": 0.15659749701208547,
+            "full_system_residual_max_abs_interval": [
+              46648.952731362646,
+              46648.95273136265
+            ],
+            "last_fixed_point_distance_abs_upper": 39442.9140625,
+            "full_fixed_point_distance_max_abs_upper": 39442.9140625,
+            "last_exact_finite_depth_signed_interval": [
+              39443.07065999701,
+              39443.070659997014
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              1.594440725968404e-54,
+              1.5944407259684042e-54
+            ],
+            "last_true_prediction_error_signed": [
+              39442.9140625,
+              39442.9140625
+            ],
+            "last_true_prediction_error_abs": 39442.9140625,
+            "certified_reference_radius_last": 5.534775543795969e-125
+          },
+          {
+            "L": 47,
+            "stored_max_abs": 1.0,
+            "exact_center_max_abs": 1.0000000000000002,
+            "arithmetic_only_max_abs": 1.9556965602518517e-08,
+            "arithmetic_only_last_signed": [
+              -2.5800210988708712e-17,
+              -2.580021098870871e-17
+            ],
+            "arithmetic_last_componentwise_bound": 486.5646447575989,
+            "input_and_weight_last_signed_interval": [
+              -1.1053872563853815e-23,
+              -1.1053872563853813e-23
+            ],
+            "same_layer_last_signed_interval": [
+              -2.5800222042581277e-17,
+              -2.5800222042581273e-17
+            ],
+            "same_layer_max_abs_upper": 1.849850119809751e-08,
+            "full_system_residual_max_abs_interval": [
+              5.824836475001573e-08,
+              5.8248364750015736e-08
+            ],
+            "last_fixed_point_distance_abs_upper": 1.5944407259684042e-54,
+            "full_fixed_point_distance_max_abs_upper": 1.849850119809751e-08,
+            "last_exact_finite_depth_signed_interval": [
+              2.5800222042581273e-17,
+              2.5800222042581277e-17
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              1.594440725968404e-54,
+              1.5944407259684042e-54
+            ],
+            "last_true_prediction_error_signed": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_abs": 0.0,
+            "certified_reference_radius_last": 5.53446399907151e-125
+          },
+          {
+            "L": 63,
+            "stored_max_abs": 1.0,
+            "exact_center_max_abs": 1.0,
+            "arithmetic_only_max_abs": 1.9556965602518517e-08,
+            "arithmetic_only_last_signed": [
+              -1.5944394486435332e-54,
+              -1.594439448643533e-54
+            ],
+            "arithmetic_last_componentwise_bound": 486.5646447575989,
+            "input_and_weight_last_signed_interval": [
+              -1.2773248710113298e-60,
+              -1.2773248710113295e-60
+            ],
+            "same_layer_last_signed_interval": [
+              -1.5944407259684042e-54,
+              -1.594440725968404e-54
+            ],
+            "same_layer_max_abs_upper": 1.849850119809751e-08,
+            "full_system_residual_max_abs_interval": [
+              5.824836475001573e-08,
+              5.8248364750015736e-08
+            ],
+            "last_fixed_point_distance_abs_upper": 1.5944407259684042e-54,
+            "full_fixed_point_distance_max_abs_upper": 1.849850119809751e-08,
+            "last_exact_finite_depth_signed_interval": [
+              -1.106892799814302e-124,
+              1.106892799814302e-124
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              1.594440725968404e-54,
+              1.5944407259684042e-54
+            ],
+            "last_true_prediction_error_signed": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_abs": 0.0,
+            "certified_reference_radius_last": 5.53446399907151e-125
+          },
+          {
+            "L": 64,
+            "stored_max_abs": 1.0,
+            "exact_center_max_abs": 1.0,
+            "arithmetic_only_max_abs": 1.9556965602518517e-08,
+            "arithmetic_only_last_signed": [
+              -1.5944394486435332e-54,
+              -1.594439448643533e-54
+            ],
+            "arithmetic_last_componentwise_bound": 486.5646447575989,
+            "input_and_weight_last_signed_interval": [
+              -1.2773248710113298e-60,
+              -1.2773248710113295e-60
+            ],
+            "same_layer_last_signed_interval": [
+              -1.5944407259684042e-54,
+              -1.594440725968404e-54
+            ],
+            "same_layer_max_abs_upper": 1.849850119809751e-08,
+            "full_system_residual_max_abs_interval": [
+              5.824836475001573e-08,
+              5.8248364750015736e-08
+            ],
+            "last_fixed_point_distance_abs_upper": 1.5944407259684042e-54,
+            "full_fixed_point_distance_max_abs_upper": 1.849850119809751e-08,
+            "last_exact_finite_depth_signed_interval": [
+              -1.106892799814302e-124,
+              1.106892799814302e-124
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              1.594440725968404e-54,
+              1.5944407259684042e-54
+            ],
+            "last_true_prediction_error_signed": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_abs": 0.0,
+            "certified_reference_radius_last": 5.53446399907151e-125
+          }
+        ]
+      },
+      "acceptance_rule": "Exact identities, stored-matrix structure, complete arithmetic split and propagation, and overwrite full-prefix stabilization to its float forward solve must hold; the high precision recomputations have maximum scaled errors <=1e-60 (80d) and <=1e-100 (120d) against the independent exact center; any measured float error magnitude is admissible",
+      "outcome": "pass",
+      "reproduction_command": "python verification/check_t2.py"
+    },
+    {
+      "case_id": "T2-alternating-overwrite-float64",
+      "claim_ids": [
+        "T2-FP-01",
+        "T2-FP-02",
+        "T2-FP-03"
+      ],
+      "input_definition": "T=64, x_(t+1)=x_(t-1), x0=1, x1=-1, G=[[1,0.5],[0.5,1]], source sum; eta=1, V0=0, overwrite; seed absent, last truth x_(T+1)=-1 held out; consistent unit augmented energy",
+      "precision": "float64 weights, products, source-order accumulation and slots; exact Fraction audit, 448-bit dyadic weight enclosure, mpmath 80/120 decimal digits",
+      "reference": "Exact rational local arithmetic replay, outward exp(-2) enclosure if alternating, exact rational center for every layer, independent triangular forward solve, 80/120-digit dense per-layer and forward recomputation, A5 binomial closed form",
+      "observed_residual": {
+        "units": "absolute scalar state units; infinity norm over all positions when max_abs; signed v minus reference",
+        "c_stored": 0.1353352832366127,
+        "c_ideal_enclosure": [
+          0.13533528323661267,
+          0.1353352832366127
+        ],
+        "c_certificate_diameter_upper": 1.3758210268297398e-135,
+        "truth": -1,
+        "fixed_point_last_interval": [
+          -1.0,
+          -0.9999999999999999
+        ],
+        "exact_termination_and_forward_residual_zero_for_center": true,
+        "A5_integer_anchor_and_all_layer_formula_exact_if_applicable": true,
+        "stored_matrix_and_labels_match_audit": true,
+        "local_rounding_split_exact_all_layers": true,
+        "signed_propagation_and_componentwise_bounds_exact_all_layers": true,
+        "overwrite_all_slots_at_T_minus_1_and_T_equal_float_forward_if_applicable": true,
+        "high_precision_vs_exact_center": {
+          "80": {
+            "weight_abs_gap_to_exact_center": 0.0,
+            "max_all_layer_scaled_gap_to_exact_center": 5.550244173048587e-77,
+            "forward_scaled_gap_to_exact_center": 1.9503066194976468e-80
+          },
+          "120": {
+            "weight_abs_gap_to_exact_center": 0.0,
+            "max_all_layer_scaled_gap_to_exact_center": 5.6668099782843496e-117,
+            "forward_scaled_gap_to_exact_center": 1.9847033563602756e-120
+          }
+        },
+        "peaks": {
+          "stored_any_layer_any_position_abs": 706069212.8612254,
+          "arithmetic_any_layer_any_position_abs": 1.7191713691758003e-07,
+          "observed_intermediate_abs": 706069212.8612254,
+          "weighted_value_subtraction": 3.981777653901219e-15,
+          "strict_past_dot": 6.938411162447663e-08
+        },
+        "layer_metrics": [
+          {
+            "L": 0,
+            "stored_max_abs": 0.0,
+            "exact_center_max_abs": 0.0,
+            "arithmetic_only_max_abs": 0.0,
+            "arithmetic_only_last_signed": [
+              -0.0,
+              0.0
+            ],
+            "arithmetic_last_componentwise_bound": 0.0,
+            "input_and_weight_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_last_signed_interval": [
+              -0.0,
+              0.0
+            ],
+            "same_layer_max_abs_upper": 0.0,
+            "full_system_residual_max_abs_interval": [
+              26.804606219665004,
+              26.804606219665008
+            ],
+            "last_fixed_point_distance_abs_upper": 1.0,
+            "full_fixed_point_distance_max_abs_upper": 1.0,
+            "last_exact_finite_depth_signed_interval": [
+              0.9999999999999999,
+              1.0
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              1.594440725968404e-54,
+              1.5944407259684042e-54
+            ],
+            "last_true_prediction_error_signed": [
+              1.0,
+              1.0
+            ],
+            "last_true_prediction_error_abs": 1.0,
+            "certified_reference_radius_last": 0.0
+          },
+          {
+            "L": 1,
+            "stored_max_abs": 26.80460621966499,
+            "exact_center_max_abs": 26.804606219665008,
+            "arithmetic_only_max_abs": 1.63202784619898e-14,
+            "arithmetic_only_last_signed": [
+              1.4210854715202004e-14,
+              1.4210854715202004e-14
+            ],
+            "arithmetic_last_componentwise_bound": 1.4210854715202004e-14,
+            "input_and_weight_last_signed_interval": [
+              3.335620554523741e-16,
+              3.3356205545237413e-16
+            ],
+            "same_layer_last_signed_interval": [
+              1.4544416770654375e-14,
+              1.4544416770654378e-14
+            ],
+            "same_layer_max_abs_upper": 1.664341670320929e-14,
+            "full_system_residual_max_abs_interval": [
+              348.22274347876225,
+              348.2227434787623
+            ],
+            "last_fixed_point_distance_abs_upper": 25.669270936428383,
+            "full_fixed_point_distance_max_abs_upper": 25.804606219664993,
+            "last_exact_finite_depth_signed_interval": [
+              -25.669270936428397,
+              -25.669270936428394
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              1.594440725968404e-54,
+              1.5944407259684042e-54
+            ],
+            "last_true_prediction_error_signed": [
+              -25.66927093642838,
+              -25.66927093642838
+            ],
+            "last_true_prediction_error_abs": 25.66927093642838,
+            "certified_reference_radius_last": 4.4026272858551673e-134
+          },
+          {
+            "L": 16,
+            "stored_max_abs": 546453751.6137391,
+            "exact_center_max_abs": 546453751.6137393,
+            "arithmetic_only_max_abs": 1.7191713691758003e-07,
+            "arithmetic_only_last_signed": [
+              1.7191713691758e-07,
+              1.7191713691758003e-07
+            ],
+            "arithmetic_last_componentwise_bound": 1.0914412386088737e-06,
+            "input_and_weight_last_signed_interval": [
+              -1.1104544123646992e-07,
+              -1.110454412364699e-07
+            ],
+            "same_layer_last_signed_interval": [
+              6.087169568111011e-08,
+              6.087169568111012e-08
+            ],
+            "same_layer_max_abs_upper": 8.878726361118089e-08,
+            "full_system_residual_max_abs_interval": [
+              1204329546.6613433,
+              1204329546.6613436
+            ],
+            "last_fixed_point_distance_abs_upper": 546453750.6137393,
+            "full_fixed_point_distance_max_abs_upper": 546453750.6137393,
+            "last_exact_finite_depth_signed_interval": [
+              -546453750.6137393,
+              -546453750.6137391
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              1.594440725968404e-54,
+              1.5944407259684042e-54
+            ],
+            "last_true_prediction_error_signed": [
+              -546453750.6137391,
+              -546453750.6137391
+            ],
+            "last_true_prediction_error_abs": 546453750.6137391,
+            "certified_reference_radius_last": 3.589798894817517e-125
+          },
+          {
+            "L": 31,
+            "stored_max_abs": 39442.0706599981,
+            "exact_center_max_abs": 39442.070659997014,
+            "arithmetic_only_max_abs": 1.0600641808421964e-09,
+            "arithmetic_only_last_signed": [
+              1.0600641808421962e-09,
+              1.0600641808421964e-09
+            ],
+            "arithmetic_last_componentwise_bound": 1.274256497127223e-06,
+            "input_and_weight_last_signed_interval": [
+              2.641329986489724e-11,
+              2.6413299864897244e-11
+            ],
+            "same_layer_last_signed_interval": [
+              1.0864774807070935e-09,
+              1.0864774807070937e-09
+            ],
+            "same_layer_max_abs_upper": 1.0864774807070937e-09,
+            "full_system_residual_max_abs_interval": [
+              46649.20170816708,
+              46649.201708167086
+            ],
+            "last_fixed_point_distance_abs_upper": 39443.0706599981,
+            "full_fixed_point_distance_max_abs_upper": 39443.0706599981,
+            "last_exact_finite_depth_signed_interval": [
+              39443.07065999701,
+              39443.070659997014
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              1.594440725968404e-54,
+              1.5944407259684042e-54
+            ],
+            "last_true_prediction_error_signed": [
+              39443.0706599981,
+              39443.0706599981
+            ],
+            "last_true_prediction_error_abs": 39443.0706599981,
+            "certified_reference_radius_last": 5.534775543795969e-125
+          },
+          {
+            "L": 47,
+            "stored_max_abs": 1.0,
+            "exact_center_max_abs": 1.0000000000000002,
+            "arithmetic_only_max_abs": 5.782430075802098e-17,
+            "arithmetic_only_last_signed": [
+              -2.580022204258134e-17,
+              -2.5800222042581338e-17
+            ],
+            "arithmetic_last_componentwise_bound": 1.2724154185313587e-06,
+            "input_and_weight_last_signed_interval": [
+              6.601807917421981e-32,
+              6.601807917421982e-32
+            ],
+            "same_layer_last_signed_interval": [
+              -2.5800222042581277e-17,
+              -2.5800222042581273e-17
+            ],
+            "same_layer_max_abs_upper": 5.829057672251119e-17,
+            "full_system_residual_max_abs_interval": [
+              1.4357538721815827e-16,
+              1.435753872181583e-16
+            ],
+            "last_fixed_point_distance_abs_upper": 1.5944407259684042e-54,
+            "full_fixed_point_distance_max_abs_upper": 5.829057672251119e-17,
+            "last_exact_finite_depth_signed_interval": [
+              2.5800222042581273e-17,
+              2.5800222042581277e-17
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              1.594440725968404e-54,
+              1.5944407259684042e-54
+            ],
+            "last_true_prediction_error_signed": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_abs": 0.0,
+            "certified_reference_radius_last": 5.53446399907151e-125
+          },
+          {
+            "L": 63,
+            "stored_max_abs": 1.0,
+            "exact_center_max_abs": 1.0,
+            "arithmetic_only_max_abs": 5.782430075802098e-17,
+            "arithmetic_only_last_signed": [
+              -1.5944407259684117e-54,
+              -1.5944407259684114e-54
+            ],
+            "arithmetic_last_componentwise_bound": 1.2724154185334985e-06,
+            "input_and_weight_last_signed_interval": [
+              7.628688469543568e-69,
+              7.628688469543569e-69
+            ],
+            "same_layer_last_signed_interval": [
+              -1.5944407259684042e-54,
+              -1.594440725968404e-54
+            ],
+            "same_layer_max_abs_upper": 5.829057672251119e-17,
+            "full_system_residual_max_abs_interval": [
+              1.4357538721815827e-16,
+              1.435753872181583e-16
+            ],
+            "last_fixed_point_distance_abs_upper": 1.5944407259684042e-54,
+            "full_fixed_point_distance_max_abs_upper": 5.829057672251119e-17,
+            "last_exact_finite_depth_signed_interval": [
+              -1.106892799814302e-124,
+              1.106892799814302e-124
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              1.594440725968404e-54,
+              1.5944407259684042e-54
+            ],
+            "last_true_prediction_error_signed": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_abs": 0.0,
+            "certified_reference_radius_last": 5.53446399907151e-125
+          },
+          {
+            "L": 64,
+            "stored_max_abs": 1.0,
+            "exact_center_max_abs": 1.0,
+            "arithmetic_only_max_abs": 5.782430075802098e-17,
+            "arithmetic_only_last_signed": [
+              -1.5944407259684117e-54,
+              -1.5944407259684114e-54
+            ],
+            "arithmetic_last_componentwise_bound": 1.2724154185334985e-06,
+            "input_and_weight_last_signed_interval": [
+              7.628688469543568e-69,
+              7.628688469543569e-69
+            ],
+            "same_layer_last_signed_interval": [
+              -1.5944407259684042e-54,
+              -1.594440725968404e-54
+            ],
+            "same_layer_max_abs_upper": 5.829057672251119e-17,
+            "full_system_residual_max_abs_interval": [
+              1.4357538721815827e-16,
+              1.435753872181583e-16
+            ],
+            "last_fixed_point_distance_abs_upper": 1.5944407259684042e-54,
+            "full_fixed_point_distance_max_abs_upper": 5.829057672251119e-17,
+            "last_exact_finite_depth_signed_interval": [
+              -1.106892799814302e-124,
+              1.106892799814302e-124
+            ],
+            "last_exact_fixed_point_bias_signed_interval": [
+              1.594440725968404e-54,
+              1.5944407259684042e-54
+            ],
+            "last_true_prediction_error_signed": [
+              -0.0,
+              0.0
+            ],
+            "last_true_prediction_error_abs": 0.0,
+            "certified_reference_radius_last": 5.53446399907151e-125
+          }
+        ]
+      },
+      "acceptance_rule": "Exact identities, stored-matrix structure, complete arithmetic split and propagation, and overwrite full-prefix stabilization to its float forward solve must hold; the high precision recomputations have maximum scaled errors <=1e-60 (80d) and <=1e-100 (120d) against the independent exact center; any measured float error magnitude is admissible",
+      "outcome": "pass",
+      "reproduction_command": "python verification/check_t2.py"
+    },
+    {
+      "case_id": "T3-A5-source",
+      "claim_ids": [
+        "DEP-01"
+      ],
+      "input_definition": "Scalar unit-shell x_t=1, Q=1, a=1, tau=-1/2, beta=1, exactly x_{t+1}=x_{t-1}. Zero init and eta=1. Signed scalar errors in unit-amplitude state units. No random seed. Source.",
+      "precision": "Exact rational layer references and binary64 deterministic two sums.",
+      "reference": "All-coordinate signed binomial expression.",
+      "observed_residual": [
+        {
+          "T": 1,
+          "L": 0,
+          "signed_same_layer_arithmetic_error": "0",
+          "signed_kernel_coefficient_error": "0",
+          "signed_same_layer_implementation_error": "0",
+          "signed_solver_error": "0",
+          "signed_fixed_point_bias": "-1",
+          "signed_exact_true_error": "-1",
+          "signed_binary64_true_error": "-1",
+          "certified": true
+        },
+        {
+          "T": 1,
+          "L": 1,
+          "signed_same_layer_arithmetic_error": "0",
+          "signed_kernel_coefficient_error": "0",
+          "signed_same_layer_implementation_error": "0",
+          "signed_solver_error": "0",
+          "signed_fixed_point_bias": "-1",
+          "signed_exact_true_error": "-1",
+          "signed_binary64_true_error": "-1",
+          "certified": true
+        },
+        {
+          "T": 6,
+          "L": 0,
+          "signed_same_layer_arithmetic_error": "0",
+          "signed_kernel_coefficient_error": "0",
+          "signed_same_layer_implementation_error": "0",
+          "signed_solver_error": "-1",
+          "signed_fixed_point_bias": "0",
+          "signed_exact_true_error": "-1",
+          "signed_binary64_true_error": "-1",
+          "certified": true
+        },
+        {
+          "T": 6,
+          "L": 1,
+          "signed_same_layer_arithmetic_error": "0",
+          "signed_kernel_coefficient_error": "0",
+          "signed_same_layer_implementation_error": "0",
+          "signed_solver_error": "4",
+          "signed_fixed_point_bias": "0",
+          "signed_exact_true_error": "4",
+          "signed_binary64_true_error": "4",
+          "certified": true
+        },
+        {
+          "T": 6,
+          "L": 4,
+          "signed_same_layer_arithmetic_error": "0",
+          "signed_kernel_coefficient_error": "0",
+          "signed_same_layer_implementation_error": "0",
+          "signed_solver_error": "-1",
+          "signed_fixed_point_bias": "0",
+          "signed_exact_true_error": "-1",
+          "signed_binary64_true_error": "-1",
+          "certified": true
+        },
+        {
+          "T": 6,
+          "L": 5,
+          "signed_same_layer_arithmetic_error": "0",
+          "signed_kernel_coefficient_error": "0",
+          "signed_same_layer_implementation_error": "0",
+          "signed_solver_error": "0",
+          "signed_fixed_point_bias": "0",
+          "signed_exact_true_error": "0",
+          "signed_binary64_true_error": "0",
+          "certified": true
+        },
+        {
+          "T": 64,
+          "L": 31,
+          "signed_same_layer_arithmetic_error": "-33",
+          "signed_kernel_coefficient_error": "0",
+          "signed_same_layer_implementation_error": "-33",
+          "signed_solver_error": "465428353255261088",
+          "signed_fixed_point_bias": "0",
+          "signed_exact_true_error": "465428353255261088",
+          "signed_binary64_true_error": "465428353255261055",
+          "certified": true
+        },
+        {
+          "T": 64,
+          "L": 63,
+          "signed_same_layer_arithmetic_error": "0",
+          "signed_kernel_coefficient_error": "0",
+          "signed_same_layer_implementation_error": "0",
+          "signed_solver_error": "0",
+          "signed_fixed_point_bias": "0",
+          "signed_exact_true_error": "0",
+          "signed_binary64_true_error": "0",
+          "certified": true
+        }
+      ],
+      "acceptance_rule": "Exact equality for all checked coordinates and layers.",
+      "outcome": "pass",
+      "reproduction_command": "python verification/check_t3.py"
+    },
+    {
+      "case_id": "T3-A5-row",
+      "claim_ids": [
+        "DEP-02"
+      ],
+      "input_definition": "Scalar unit-shell x_t=1, Q=1, a=1, tau=-1/2, beta=1, exactly x_{t+1}=x_{t-1}. Zero init and eta=1. Signed scalar errors in unit-amplitude state units. No random seed. Matched row.",
+      "precision": "Exact rational layer references and binary64 deterministic two sums.",
+      "reference": "Exact one-layer error -1/T and terminal basis eigendirection.",
+      "observed_residual": [
+        {
+          "T": 1,
+          "L": 1,
+          "signed_same_layer_arithmetic_error": "0",
+          "signed_kernel_coefficient_error": "0",
+          "signed_same_layer_implementation_error": "0",
+          "signed_solver_error": "0",
+          "signed_fixed_point_bias": "-1",
+          "signed_exact_true_error": "-1",
+          "signed_binary64_true_error": "-1",
+          "certified": true
+        },
+        {
+          "T": 2,
+          "L": 1,
+          "signed_same_layer_arithmetic_error": "0",
+          "signed_kernel_coefficient_error": "0",
+          "signed_same_layer_implementation_error": "0",
+          "signed_solver_error": "-1/2",
+          "signed_fixed_point_bias": "0",
+          "signed_exact_true_error": "-1/2",
+          "signed_binary64_true_error": "-1/2",
+          "certified": true
+        },
+        {
+          "T": 6,
+          "L": 1,
+          "signed_same_layer_arithmetic_error": "1/27021597764222976",
+          "signed_kernel_coefficient_error": "0",
+          "signed_same_layer_implementation_error": "1/27021597764222976",
+          "signed_solver_error": "-1/6",
+          "signed_fixed_point_bias": "0",
+          "signed_exact_true_error": "-1/6",
+          "signed_binary64_true_error": "-1501199875790165/9007199254740992",
+          "certified": true
+        },
+        {
+          "T": 64,
+          "L": 1,
+          "signed_same_layer_arithmetic_error": "0",
+          "signed_kernel_coefficient_error": "0",
+          "signed_same_layer_implementation_error": "0",
+          "signed_solver_error": "-1/64",
+          "signed_fixed_point_bias": "0",
+          "signed_exact_true_error": "-1/64",
+          "signed_binary64_true_error": "-1/64",
+          "certified": true
+        }
+      ],
+      "acceptance_rule": "Exact equality of terminal error and eigenvector image.",
+      "outcome": "pass",
+      "reproduction_command": "python verification/check_t3.py"
+    },
+    {
+      "case_id": "T3-alt-fixed-T",
+      "claim_ids": [
+        "DEP-04"
+      ],
+      "input_definition": "Scalar unit-shell x_t=(-1)^t, Q=1, a=1, tau=1/2, beta=1, exactly x_{t+1}=x_{t-1}. Matched row with zero-valued unit-weight boundary, zero init and eta=1. Source diagonal/same phase=1, opposite phase=exp(-2). Signed scalar errors in unit-amplitude state units except R=v_T/y_T-1+q^L. No random seed. T=12, scan L.",
+      "precision": "Outward-rounded intervals at spacing 10^-60, exact rational Taylor bounds S_119 and S_120 for exp(-2), and binary64 deterministic two phase sums.",
+      "reference": "Causal two-head layer intervals, independent signed forcing recurrence for R, two-phase triangular forward solve compared with the closed fixed-point bias, and an exact-arithmetic enclosure using the implemented binary64 coefficient.",
+      "observed_residual": [
+        {
+          "T": 12,
+          "L": 0,
+          "signed_same_layer_arithmetic_error": [
+            "0",
+            "0"
+          ],
+          "signed_kernel_coefficient_error": [
+            "0",
+            "0"
+          ],
+          "signed_same_layer_implementation_error": [
+            "0",
+            "0"
+          ],
+          "signed_solver_error": [
+            "0.999999997659899568274549691262168316779749702854875431794045",
+            "0.999999997659899568274549691262168316779749702854875431794051"
+          ],
+          "signed_fixed_point_bias": [
+            "0.000000002340100431725450308737831683220250297145124568205949",
+            "0.000000002340100431725450308737831683220250297145124568205955"
+          ],
+          "signed_exact_true_error": [
+            "1",
+            "1"
+          ],
+          "signed_binary64_true_error": [
+            "1",
+            "1"
+          ],
+          "relative_remainder": [
+            "0",
+            "0"
+          ],
+          "certified": true
+        },
+        {
+          "T": 12,
+          "L": 1,
+          "signed_same_layer_arithmetic_error": [
+            "-0.000000000000000054841362760695894292525366041161179307891537",
+            "-0.000000000000000054841362760695894292525366041161179307891536"
+          ],
+          "signed_kernel_coefficient_error": [
+            "0.000000000000000014825857727669969861834541190047360730188612",
+            "0.000000000000000014825857727669969861834541190047360730188615"
+          ],
+          "signed_same_layer_implementation_error": [
+            "-0.000000000000000040015505033025924430690824851113818577702924",
+            "-0.000000000000000040015505033025924430690824851113818577702922"
+          ],
+          "signed_solver_error": [
+            "0.385205354700448420831712932207774192234711822035100259496967",
+            "0.385205354700448420831712932207774192234711822035100259496975"
+          ],
+          "signed_fixed_point_bias": [
+            "0.000000002340100431725450308737831683220250297145124568205949",
+            "0.000000002340100431725450308737831683220250297145124568205955"
+          ],
+          "signed_exact_true_error": [
+            "0.385205357040548852557163240945605875454962119180224827702922",
+            "0.385205357040548852557163240945605875454962119180224827702924"
+          ],
+          "signed_binary64_true_error": [
+            "0.38520535704054881254165820791968144476413726806640625",
+            "0.38520535704054881254165820791968144476413726806640625"
+          ],
+          "relative_remainder": [
+            "-0.146799512996313740676621523550399465867730716438161379299737",
+            "-0.146799512996313740676621523550399465867730716438161379299732"
+          ],
+          "certified": true
+        },
+        {
+          "T": 12,
+          "L": 2,
+          "signed_same_layer_arithmetic_error": [
+            "-0.000000000000000051292729401730492844650586165783327706779212",
+            "-0.000000000000000051292729401730492844650586165783327706779208"
+          ],
+          "signed_kernel_coefficient_error": [
+            "0.000000000000000012350394561466114361245574196757307790784357",
+            "0.000000000000000012350394561466114361245574196757307790784369"
+          ],
+          "signed_same_layer_implementation_error": [
+            "-0.000000000000000038942334840264378483405011969026019915994851",
+            "-0.000000000000000038942334840264378483405011969026019915994843"
+          ],
+          "signed_solver_error": [
+            "0.068923528480788585748852936676656702209030775884801597788888",
+            "0.068923528480788585748852936676656702209030775884801597788902"
+          ],
+          "signed_fixed_point_bias": [
+            "0.000000002340100431725450308737831683220250297145124568205949",
+            "0.000000002340100431725450308737831683220250297145124568205955"
+          ],
+          "signed_exact_true_error": [
+            "0.068923530820889017474303245414488385429281073029926165994843",
+            "0.068923530820889017474303245414488385429281073029926165994851"
+          ],
+          "signed_binary64_true_error": [
+            "0.06892353082088897853196840515010990202426910400390625",
+            "0.06892353082088897853196840515010990202426910400390625"
+          ],
+          "relative_remainder": [
+            "-0.012086184346444863107716549665777011172004995776570223901785",
+            "-0.012086184346444863107716549665777011172004995776570223901775"
+          ],
+          "certified": true
+        },
+        {
+          "T": 12,
+          "L": 4,
+          "signed_same_layer_arithmetic_error": [
+            "-0.000000000000000207726616498753263853501865935256675586119113",
+            "-0.00000000000000020772661649875326385350186593525667558611909"
+          ],
+          "signed_kernel_coefficient_error": [
+            "0.000000000000000002118826813162546877460124927902718993076381",
+            "0.000000000000000002118826813162546877460124927902718993076447"
+          ],
+          "signed_same_layer_implementation_error": [
+            "-0.000000000000000205607789685590716976041741007353956593042709",
+            "-0.000000000000000205607789685590716976041741007353956593042666"
+          ],
+          "signed_solver_error": [
+            "-0.075110610497915898687428762657530201620495373775542975163289",
+            "-0.07511061049791589868742876265753020162049537377554297516324"
+          ],
+          "signed_fixed_point_bias": [
+            "0.000000002340100431725450308737831683220250297145124568205949",
+            "0.000000002340100431725450308737831683220250297145124568205955"
+          ],
+          "signed_exact_true_error": [
+            "-0.075110608157815466961978453919698518400245076630418406957334",
+            "-0.075110608157815466961978453919698518400245076630418406957291"
+          ],
+          "signed_binary64_true_error": [
+            "-0.075110608157815672569768139510415494441986083984375",
+            "-0.075110608157815672569768139510415494441986083984375"
+          ],
+          "relative_remainder": [
+            "0.078341092112071476305897907262856538864528998070461585231238",
+            "0.078341092112071476305897907262856538864528998070461585231283"
+          ],
+          "certified": true
+        },
+        {
+          "T": 12,
+          "L": 12,
+          "signed_same_layer_arithmetic_error": [
+            "-0.00000000000000035811244191928323784975746116523782861772671",
+            "-0.000000000000000358112441919283237849757461165237828617722664"
+          ],
+          "signed_kernel_coefficient_error": [
+            "-0.000000000000000000459291828717003770656299795050887880584959",
+            "-0.000000000000000000459291828717003770656299795050887880573894"
+          ],
+          "signed_same_layer_implementation_error": [
+            "-0.000000000000000358571733748000241620413760960288716498307623",
+            "-0.000000000000000358571733748000241620413760960288716498300604"
+          ],
+          "signed_solver_error": [
+            "0.016234185043615108620163415652572420051214825741248180094649",
+            "0.016234185043615108620163415652572420051214825741248180101674"
+          ],
+          "signed_fixed_point_bias": [
+            "0.000000002340100431725450308737831683220250297145124568205949",
+            "0.000000002340100431725450308737831683220250297145124568205955"
+          ],
+          "signed_exact_true_error": [
+            "0.016234187383715540345613724390404103271465122886372748300604",
+            "0.016234187383715540345613724390404103271465122886372748307623"
+          ],
+          "signed_binary64_true_error": [
+            "0.01623418738371518177387997639016248285770416259765625",
+            "0.01623418738371518177387997639016248285770416259765625"
+          ],
+          "relative_remainder": [
+            "-0.016234153670299131648121008620105210910175949273525953976981",
+            "-0.01623415367029913164812100862010521091017594927352595396996"
+          ],
+          "certified": true
+        }
+      ],
+      "acceptance_rule": "Exact signed terminal R enclosure is inside both proved remainder bounds. Algebraically equivalent interval evaluations must overlap. Each reported interval width is at most 10^-45. Binary64 operation error and kernel coefficient representation error are enclosed separately.",
+      "outcome": "pass",
+      "reproduction_command": "python verification/check_t3.py"
+    },
+    {
+      "case_id": "T3-alt-fixed-L",
+      "claim_ids": [
+        "DEP-03",
+        "DEP-04"
+      ],
+      "input_definition": "Scalar unit-shell x_t=(-1)^t, Q=1, a=1, tau=1/2, beta=1, exactly x_{t+1}=x_{t-1}. Matched row with zero-valued unit-weight boundary, zero init and eta=1. Source diagonal/same phase=1, opposite phase=exp(-2). Signed scalar errors in unit-amplitude state units except R=v_T/y_T-1+q^L. No random seed. L=2, scan T.",
+      "precision": "Outward-rounded intervals at spacing 10^-60, exact rational Taylor bounds S_119 and S_120 for exp(-2), and binary64 deterministic two phase sums.",
+      "reference": "Causal two-head layer intervals, independent signed forcing recurrence for R, two-phase triangular forward solve compared with the closed fixed-point bias, and an exact-arithmetic enclosure using the implemented binary64 coefficient.",
+      "observed_residual": [
+        {
+          "T": 1,
+          "L": 2,
+          "signed_same_layer_arithmetic_error": [
+            "0",
+            "0"
+          ],
+          "signed_kernel_coefficient_error": [
+            "0",
+            "0"
+          ],
+          "signed_same_layer_implementation_error": [
+            "0",
+            "0"
+          ],
+          "signed_solver_error": [
+            "0",
+            "0"
+          ],
+          "signed_fixed_point_bias": [
+            "-1",
+            "-1"
+          ],
+          "signed_exact_true_error": [
+            "-1",
+            "-1"
+          ],
+          "signed_binary64_true_error": [
+            "-1",
+            "-1"
+          ],
+          "relative_remainder": [
+            "-0.943162653525555845633413304251288625742723922746644057906934",
+            "-0.943162653525555845633413304251288625742723922746644057906932"
+          ],
+          "certified": true
+        },
+        {
+          "T": 2,
+          "L": 2,
+          "signed_same_layer_arithmetic_error": [
+            "-0.000000000000000017457610930038646944221332312949743760859954",
+            "-0.00000000000000001745761093003864694422133231294974376085995"
+          ],
+          "signed_kernel_coefficient_error": [
+            "0.000000000000000010014779374317204422946794503886466801135086",
+            "0.000000000000000010014779374317204422946794503886466801135097"
+          ],
+          "signed_same_layer_implementation_error": [
+            "-0.000000000000000007442831555721442521274537809063276959724864",
+            "-0.000000000000000007442831555721442521274537809063276959724857"
+          ],
+          "signed_solver_error": [
+            "-0.001923024595884097362081962337703355049696825225205171743302",
+            "-0.001923024595884097362081962337703355049696825225205171743294"
+          ],
+          "signed_fixed_point_bias": [
+            "1.135335283236612691893999494972484403407631545909575881468158",
+            "1.135335283236612691893999494972484403407631545909575881468159"
+          ],
+          "signed_exact_true_error": [
+            "1.133412258640728594531917532634781048357934720684370709724857",
+            "1.133412258640728594531917532634781048357934720684370709724864"
+          ],
+          "signed_binary64_true_error": [
+            "1.13341225864072858708908597691333852708339691162109375",
+            "1.13341225864072858708908597691333852708339691162109375"
+          ],
+          "relative_remainder": [
+            "-1.076574912166284440165330836886069674100658643431014767631798",
+            "-1.076574912166284440165330836886069674100658643431014767631789"
+          ],
+          "certified": true
+        },
+        {
+          "T": 4,
+          "L": 2,
+          "signed_same_layer_arithmetic_error": [
+            "0.00000000000000009264253812557116582139738502101292618687944",
+            "0.000000000000000092642538125571165821397385021012926186879444"
+          ],
+          "signed_kernel_coefficient_error": [
+            "0.000000000000000013311639342496042531044127611673412072614588",
+            "0.000000000000000013311639342496042531044127611673412072614599"
+          ],
+          "signed_same_layer_implementation_error": [
+            "0.000000000000000105954177468067208352441512632686338259494032",
+            "0.000000000000000105954177468067208352441512632686338259494039"
+          ],
+          "signed_solver_error": [
+            "0.401637148218478464776698509548010874972997897323089700685481",
+            "0.401637148218478464776698509548010874972997897323089700685491"
+          ],
+          "signed_fixed_point_bias": [
+            "0.020794391065400538716763188704057910103418547139009539820477",
+            "0.02079439106540053871676318870405791010341854713900953982048"
+          ],
+          "signed_exact_true_error": [
+            "0.422431539283879003493461698252068785076416444462099240505961",
+            "0.422431539283879003493461698252068785076416444462099240505968"
+          ],
+          "signed_binary64_true_error": [
+            "0.4224315392838791094476391663192771375179290771484375",
+            "0.4224315392838791094476391663192771375179290771484375"
+          ],
+          "relative_remainder": [
+            "-0.365594192809434849126875002503357410819140367208743298412902",
+            "-0.365594192809434849126875002503357410819140367208743298412893"
+          ],
+          "certified": true
+        },
+        {
+          "T": 9,
+          "L": 2,
+          "signed_same_layer_arithmetic_error": [
+            "-0.000000000000000089676718551759480327484877743844704104472428",
+            "-0.000000000000000089676718551759480327484877743844704104472424"
+          ],
+          "signed_kernel_coefficient_error": [
+            "-0.000000000000000013402862706347056060426020998455863132734005",
+            "-0.000000000000000013402862706347056060426020998455863132733994"
+          ],
+          "signed_same_layer_implementation_error": [
+            "-0.000000000000000103079581258106536387910898742300567237206429",
+            "-0.000000000000000103079581258106536387910898742300567237206422"
+          ],
+          "signed_solver_error": [
+            "-0.109475574708141976409440092681627027364287863662767120566482",
+            "-0.109475574708141976409440092681627027364287863662767120566471"
+          ],
+          "signed_fixed_point_bias": [
+            "-0.0000009440638938228269985777603216253894862455991656422271",
+            "-0.000000944063893822826998577760321625389486245599165642227096"
+          ],
+          "signed_exact_true_error": [
+            "-0.109476518772035799236438670441948652753774109261932762793578",
+            "-0.109476518772035799236438670441948652753774109261932762793571"
+          ],
+          "signed_binary64_true_error": [
+            "-0.1094765187720359023160199285484850406646728515625",
+            "-0.1094765187720359023160199285484850406646728515625"
+          ],
+          "relative_remainder": [
+            "-0.052639172297591644869851974693237278496498032008576820700512",
+            "-0.052639172297591644869851974693237278496498032008576820700503"
+          ],
+          "certified": true
+        },
+        {
+          "T": 17,
+          "L": 2,
+          "signed_same_layer_arithmetic_error": [
+            "-0.000000000000000133409322771539789374384689282539318485370319",
+            "-0.000000000000000133409322771539789374384689282539318485370315"
+          ],
+          "signed_kernel_coefficient_error": [
+            "-0.000000000000000012650654998541599047722342545864395170492787",
+            "-0.000000000000000012650654998541599047722342545864395170492775"
+          ],
+          "signed_same_layer_implementation_error": [
+            "-0.000000000000000146059977770081388422107031828403713655863102",
+            "-0.000000000000000146059977770081388422107031828403713655863094"
+          ],
+          "signed_solver_error": [
+            "-0.056352978914493063289356036286680995286565907225423375076224",
+            "-0.056352978914493063289356036286680995286565907225423375076211"
+          ],
+          "signed_fixed_point_bias": [
+            "-0.000000000000106240395237495921772279226389752163831719060687",
+            "-0.000000000000106240395237495921772279226389752163831719060682"
+          ],
+          "signed_exact_true_error": [
+            "-0.056352978914599303684593532208453274512955659389255094136906",
+            "-0.056352978914599303684593532208453274512955659389255094136898"
+          ],
+          "signed_binary64_true_error": [
+            "-0.05635297891459944974457130228984169661998748779296875",
+            "-0.05635297891459944974457130228984169661998748779296875"
+          ],
+          "relative_remainder": [
+            "0.00048436755984485068199316354025809974432041786410084795616",
+            "0.00048436755984485068199316354025809974432041786410084795617"
+          ],
+          "certified": true
+        },
+        {
+          "T": 64,
+          "L": 2,
+          "signed_same_layer_arithmetic_error": [
+            "0.000000000000000191945120277096662219576263780693778981070183",
+            "0.000000000000000191945120277096662219576263780693778981070187"
+          ],
+          "signed_kernel_coefficient_error": [
+            "0.000000000000000009451933927389562500097354018339521096328546",
+            "0.000000000000000009451933927389562500097354018339521096328559"
+          ],
+          "signed_same_layer_implementation_error": [
+            "0.000000000000000201397054204486224719673617799033300077398733",
+            "0.000000000000000201397054204486224719673617799033300077398742"
+          ],
+          "signed_solver_error": [
+            "0.024163705924847199255256875707388004868999998818262421006815",
+            "0.024163705924847199255256875707388004868999998818262421006828"
+          ],
+          "signed_fixed_point_bias": [
+            "0.000000000000000000000000000000000000000000000000000001594439",
+            "0.000000000000000000000000000000000000000000000000000001594443"
+          ],
+          "signed_exact_true_error": [
+            "0.024163705924847199255256875707388004868999998818262422601258",
+            "0.024163705924847199255256875707388004868999998818262422601267"
+          ],
+          "signed_binary64_true_error": [
+            "0.0241637059248474006523110801936127245426177978515625",
+            "0.0241637059248474006523110801936127245426177978515625"
+          ],
+          "relative_remainder": [
+            "0.032673640549596955111329820041323369388276078435093519491799",
+            "0.03267364054959695511132982004132336938827607843509351949181"
+          ],
+          "certified": true
+        },
+        {
+          "T": 129,
+          "L": 2,
+          "signed_same_layer_arithmetic_error": [
+            "-0.000000000000000015129514357918440178731286890591979020395513",
+            "-0.000000000000000015129514357918440178731286890591979020395509"
+          ],
+          "signed_kernel_coefficient_error": [
+            "-0.000000000000000009271672523712657595090723649065612576437814",
+            "-0.000000000000000009271672523712657595090723649065612576437802"
+          ],
+          "signed_same_layer_implementation_error": [
+            "-0.000000000000000024401186881631097773822010539657591596833323",
+            "-0.000000000000000024401186881631097773822010539657591596833315"
+          ],
+          "signed_solver_error": [
+            "-0.042372734679489296751158955986660887686549641006470903166687",
+            "-0.042372734679489296751158955986660887686549641006470903166675"
+          ],
+          "signed_fixed_point_bias": [
+            "-0.000000000000000000000000000000000000000000000000000000000002",
+            "0.000000000000000000000000000000000000000000000000000000000002"
+          ],
+          "signed_exact_true_error": [
+            "-0.042372734679489296751158955986660887686549641006470903166685",
+            "-0.042372734679489296751158955986660887686549641006470903166677"
+          ],
+          "signed_binary64_true_error": [
+            "-0.0423727346794893211523458376177586615085601806640625",
+            "-0.0423727346794893211523458376177586615085601806640625"
+          ],
+          "relative_remainder": [
+            "0.014464611794954857615427739762050486570726436246885038926381",
+            "0.014464611794954857615427739762050486570726436246885038926391"
+          ],
+          "certified": true
+        },
+        {
+          "T": 512,
+          "L": 2,
+          "signed_same_layer_arithmetic_error": [
+            "-0.000000000000000163668017505388950818173336514634663760802078",
+            "-0.000000000000000163668017505388950818173336514634663760802074"
+          ],
+          "signed_kernel_coefficient_error": [
+            "0.000000000000000008068522181558778751864768752174014828302247",
+            "0.000000000000000008068522181558778751864768752174014828302261"
+          ],
+          "signed_same_layer_implementation_error": [
+            "-0.000000000000000155599495323830172066308567762460648932499827",
+            "-0.000000000000000155599495323830172066308567762460648932499817"
+          ],
+          "signed_solver_error": [
+            "0.047138897972256610548542434688545410253117323007523932499815",
+            "0.047138897972256610548542434688545410253117323007523932499829"
+          ],
+          "signed_fixed_point_bias": [
+            "-0.000000000000000000000000000000000000000000000000000000000002",
+            "0.000000000000000000000000000000000000000000000000000000000002"
+          ],
+          "signed_exact_true_error": [
+            "0.047138897972256610548542434688545410253117323007523932499817",
+            "0.047138897972256610548542434688545410253117323007523932499827"
+          ],
+          "signed_binary64_true_error": [
+            "0.047138897972256454949047110858373343944549560546875",
+            "0.047138897972256454949047110858373343944549560546875"
+          ],
+          "relative_remainder": [
+            "0.009698448502187543818044261060165964004158754245832009593239",
+            "0.009698448502187543818044261060165964004158754245832009593251"
+          ],
+          "certified": true
+        },
+        {
+          "T": 2049,
+          "L": 2,
+          "signed_same_layer_arithmetic_error": [
+            "0.000000000000000794387042717074273461956963376508431316737062",
+            "0.000000000000000794387042717074273461956963376508431316737066"
+          ],
+          "signed_kernel_coefficient_error": [
+            "-0.000000000000000007890027138786893391909668404588513397332643",
+            "-0.000000000000000007890027138786893391909668404588513397332629"
+          ],
+          "signed_same_layer_implementation_error": [
+            "0.000000000000000786497015578287380070047294971919917919404423",
+            "0.000000000000000786497015578287380070047294971919917919404433"
+          ],
+          "signed_solver_error": [
+            "-0.054618070096688296392632163996301845269119617916011669404435",
+            "-0.054618070096688296392632163996301845269119617916011669404421"
+          ],
+          "signed_fixed_point_bias": [
+            "-0.000000000000000000000000000000000000000000000000000000000002",
+            "0.000000000000000000000000000000000000000000000000000000000002"
+          ],
+          "signed_exact_true_error": [
+            "-0.054618070096688296392632163996301845269119617916011669404433",
+            "-0.054618070096688296392632163996301845269119617916011669404423"
+          ],
+          "signed_binary64_true_error": [
+            "-0.05461807009668750989561658570892177522182464599609375",
+            "-0.05461807009668750989561658570892177522182464599609375"
+          ],
+          "relative_remainder": [
+            "0.002219276377755857973954531752409528988156459337344272688633",
+            "0.002219276377755857973954531752409528988156459337344272688645"
+          ],
+          "certified": true
+        }
+      ],
+      "acceptance_rule": "Exact signed terminal R enclosure is inside both proved remainder bounds. Algebraically equivalent interval evaluations must overlap. Each reported interval width is at most 10^-45. Binary64 operation error and kernel coefficient representation error are enclosed separately.",
+      "outcome": "pass",
+      "reproduction_command": "python verification/check_t3.py"
+    },
+    {
+      "case_id": "T3-alt-joint",
+      "claim_ids": [
+        "DEP-05"
+      ],
+      "input_definition": "Scalar unit-shell x_t=(-1)^t, Q=1, a=1, tau=1/2, beta=1, exactly x_{t+1}=x_{t-1}. Matched row with zero-valued unit-weight boundary, zero init and eta=1. Source diagonal/same phase=1, opposite phase=exp(-2). Signed scalar errors in unit-amplitude state units except R=v_T/y_T-1+q^L. No random seed. Scan joint logarithmic path and epsilon=1/2, T=64, L=1.",
+      "precision": "Outward-rounded intervals at spacing 10^-60, exact rational Taylor bounds S_119 and S_120 for exp(-2), and binary64 deterministic two phase sums.",
+      "reference": "Causal two-head layer intervals, independent signed forcing recurrence for R, two-phase triangular forward solve compared with the closed fixed-point bias, and an exact-arithmetic enclosure using the implemented binary64 coefficient.",
+      "observed_residual": [
+        {
+          "T": 624,
+          "L": 0,
+          "signed_same_layer_arithmetic_error": [
+            "0",
+            "0"
+          ],
+          "signed_kernel_coefficient_error": [
+            "0",
+            "0"
+          ],
+          "signed_same_layer_implementation_error": [
+            "0",
+            "0"
+          ],
+          "signed_solver_error": [
+            "0.999999999999999999999999999999999999999999999999999999999998",
+            "1.000000000000000000000000000000000000000000000000000000000002"
+          ],
+          "signed_fixed_point_bias": [
+            "-0.000000000000000000000000000000000000000000000000000000000002",
+            "0.000000000000000000000000000000000000000000000000000000000002"
+          ],
+          "signed_exact_true_error": [
+            "1",
+            "1"
+          ],
+          "signed_binary64_true_error": [
+            "1",
+            "1"
+          ],
+          "relative_remainder": [
+            "0",
+            "0"
+          ],
+          "certified": true
+        },
+        {
+          "T": 625,
+          "L": 1,
+          "signed_same_layer_arithmetic_error": [
+            "0.000000000000000012187759632288169185448832613981996417882165",
+            "0.000000000000000012187759632288169185448832613981996417882166"
+          ],
+          "signed_kernel_coefficient_error": [
+            "-0.000000000000000016108503141982171554976279707510337577268048",
+            "-0.000000000000000016108503141982171554976279707510337577268044"
+          ],
+          "signed_same_layer_implementation_error": [
+            "-0.000000000000000003920743509694002369527447093528341159385882",
+            "-0.000000000000000003920743509694002369527447093528341159385879"
+          ],
+          "signed_solver_error": [
+            "-0.240549823199989072884395156110404258485210071999002590614123",
+            "-0.240549823199989072884395156110404258485210071999002590614116"
+          ],
+          "signed_fixed_point_bias": [
+            "-0.000000000000000000000000000000000000000000000000000000000002",
+            "0.000000000000000000000000000000000000000000000000000000000002"
+          ],
+          "signed_exact_true_error": [
+            "-0.240549823199989072884395156110404258485210071999002590614121",
+            "-0.240549823199989072884395156110404258485210071999002590614118"
+          ],
+          "signed_binary64_true_error": [
+            "-0.24054982319998907680513866580440662801265716552734375",
+            "-0.24054982319998907680513866580440662801265716552734375"
+          ],
+          "relative_remainder": [
+            "-0.002143979155753961003853438715197848897978669256939142210934",
+            "-0.002143979155753961003853438715197848897978669256939142210928"
+          ],
+          "certified": true
+        },
+        {
+          "T": 1024,
+          "L": 1,
+          "signed_same_layer_arithmetic_error": [
+            "0.000000000000000032605508649537811732065536737697279802141645",
+            "0.000000000000000032605508649537811732065536737697279802141646"
+          ],
+          "signed_kernel_coefficient_error": [
+            "0.000000000000000016157868382890318716608738250090678295791495",
+            "0.000000000000000016157868382890318716608738250090678295791499"
+          ],
+          "signed_same_layer_implementation_error": [
+            "0.000000000000000048763377032428130448674274987787958097933141",
+            "0.000000000000000048763377032428130448674274987787958097933144"
+          ],
+          "signed_solver_error": [
+            "0.240126150837160663529095875874312653327868872075323152066854",
+            "0.240126150837160663529095875874312653327868872075323152066861"
+          ],
+          "signed_fixed_point_bias": [
+            "-0.000000000000000000000000000000000000000000000000000000000002",
+            "0.000000000000000000000000000000000000000000000000000000000002"
+          ],
+          "signed_exact_true_error": [
+            "0.240126150837160663529095875874312653327868872075323152066856",
+            "0.240126150837160663529095875874312653327868872075323152066859"
+          ],
+          "signed_binary64_true_error": [
+            "0.24012615083716071229247290830244310200214385986328125",
+            "0.24012615083716071229247290830244310200214385986328125"
+          ],
+          "relative_remainder": [
+            "-0.001720306792925551648554158479106243740637469333259703663672",
+            "-0.001720306792925551648554158479106243740637469333259703663666"
+          ],
+          "certified": true
+        },
+        {
+          "T": 64,
+          "L": 1,
+          "signed_same_layer_arithmetic_error": [
+            "0.000000000000000096917563332215014358956863750362493349764202",
+            "0.000000000000000096917563332215014358956863750362493349764203"
+          ],
+          "signed_kernel_coefficient_error": [
+            "0.000000000000000015920949491645592635720047073403131693213907",
+            "0.00000000000000001592094949164559263572004707340313169321391"
+          ],
+          "signed_same_layer_implementation_error": [
+            "0.00000000000000011283851282386060699467691082376562504297811",
+            "0.000000000000000112838512823860606994676910823765625042978112"
+          ],
+          "signed_solver_error": [
+            "0.265930752731043938257408253060906309437430912074218705427445",
+            "0.265930752731043938257408253060906309437430912074218705427451"
+          ],
+          "signed_fixed_point_bias": [
+            "0.000000000000000000000000000000000000000000000000000001594439",
+            "0.000000000000000000000000000000000000000000000000000001594443"
+          ],
+          "signed_exact_true_error": [
+            "0.265930752731043938257408253060906309437430912074218707021888",
+            "0.26593075273104393825740825306090630943743091207421870702189"
+          ],
+          "signed_binary64_true_error": [
+            "0.26593075273104405109592107692151330411434173583984375",
+            "0.26593075273104405109592107692151330411434173583984375"
+          ],
+          "relative_remainder": [
+            "-0.027524908686808826376866535665699899850199509332155258618703",
+            "-0.027524908686808826376866535665699899850199509332155258618698"
+          ],
+          "certified": true
+        }
+      ],
+      "acceptance_rule": "Exact signed terminal R enclosure is inside both proved remainder bounds. Algebraically equivalent interval evaluations must overlap. Each reported interval width is at most 10^-45. Binary64 operation error and kernel coefficient representation error are enclosed separately. At the tolerance checkpoint the exact true error is at most 1/2.",
+      "outcome": "pass",
+      "reproduction_command": "python verification/check_t3.py"
+    },
+    {
+      "case_id": "T4-01-projection-identities",
+      "claim_ids": [
+        "REC-07",
+        "REC-10"
+      ],
+      "input_definition": "Two noncommuting projections in span(e1,e2), directions (1,0,0) and (3/5,4/5,0), output rows (1,-2,3), (2,1,-4).",
+      "precision": "IEEE binary64, unseeded deterministic matrices",
+      "reference": "HS Pythagorean identity and same-window triangular Gram and contraction inequalities.",
+      "observed_residual": {
+        "maximum_equality_or_bound_residual": 1.3322676295501878e-15,
+        "gram_sum_lambda_min_on_S": 0.4,
+        "column_product_norm_on_S": 0.5999999999999999,
+        "wrong_row_order_spectral_discrepancy": 1.0733126291998991
+      },
+      "acceptance_rule": "Residual <= 1.14e-13 (512 ulps at unit scale for small matrices and squared norms up to 35). Wrong order changes row error by > 0.1.",
+      "outcome": "pass",
+      "reproduction_command": "python verification/check_t4.py"
+    },
+    {
+      "case_id": "T4-02-linear-shared-family",
+      "claim_ids": [
+        "T4-LIN-FRAME",
+        "T4-LIN-STRUCT",
+        "REC-10"
+      ],
+      "input_definition": {
+        "windows": "All contiguous rank-length windows of 20 unscaled direction steps.",
+        "full": "d=1, Q=-1, tau=0, a=4/5, z1=(1,0).",
+        "proper": "d=1, Q=1, tau=0, a=4/5, z1=(4/5,1).",
+        "near": "d=1, Q=1, tau=0, a=1, z1=(1,1001/1000).",
+        "nontrivial": "d=2, Q=((3/5,-4/5),(4/5,3/5)), tau=3/10, a=4/5, z1=(7/10,-2/5,11/10,3/10)."
+      },
+      "precision": "IEEE binary64, deterministic spectral, Frobenius and Euclidean norms",
+      "reference": "Physical companion recurrence, white Krylov frame inequality at every checked window, block error bound, exact Gram and static gap for scalar examples.",
+      "observed_residual": {
+        "maximum_residual": 1.0035421311216228e-14,
+        "full": {
+          "rank": 2,
+          "normalized_krylov_sigma_min": 1.0,
+          "gram_min": 1.0,
+          "gram_bound": 0.6400000000000001,
+          "product_norm": 0.0,
+          "product_bound": 0.886942313043338,
+          "static_hs_squared": 0.0,
+          "end_visible_hs": 0.0,
+          "comparison_residual": 1.2755491433176288e-15
+        },
+        "proper": {
+          "rank": 1,
+          "normalized_krylov_sigma_min": 1.0,
+          "gram_min": 1.0000000000000004,
+          "gram_bound": 0.6400000000000001,
+          "product_norm": 4.440892098500626e-16,
+          "product_bound": 0.5999999999999999,
+          "static_hs_squared": 0.1598439024390245,
+          "end_visible_hs": 6.896511322969718e-18,
+          "comparison_residual": 6.846419747093206e-15
+        },
+        "near": {
+          "rank": 2,
+          "normalized_krylov_sigma_min": 0.0007067533162282922,
+          "gram_min": 4.995002499997577e-07,
+          "gram_bound": 4.995002499996884e-07,
+          "product_norm": 0.9999995004997501,
+          "product_bound": 0.9999999167499548,
+          "static_hs_squared": 2.0347630075361296e-31,
+          "end_visible_hs": 0.7067466088128731,
+          "comparison_residual": 0.0
+        },
+        "nontrivial": {
+          "rank": 4,
+          "normalized_krylov_sigma_min": 0.3401434921265045,
+          "gram_min": 0.15498476349340667,
+          "gram_bound": 0.05371674064529198,
+          "product_norm": 0.836421101818608,
+          "product_bound": 0.9973105463873682,
+          "static_hs_squared": 3.0623684235286182e-31,
+          "end_visible_hs": 0.0173081013715717,
+          "comparison_residual": 1.0035421311216228e-14
+        }
+      },
+      "acceptance_rule": "Residual <= 1.14e-13 (512 ulps at unit scale for matrices of size <=4, 20 companion and projection steps). Ranks must be 2,1,2,4.",
+      "outcome": "pass",
+      "reproduction_command": "python verification/check_t4.py"
+    },
+    {
+      "case_id": "T4-03-R1-full-prefix",
+      "claim_ids": [
+        "REC-01",
+        "REC-02",
+        "REC-03",
+        "REC-07",
+        "T4-R1-INTERVAL"
+      ],
+      "input_definition": "x0=3/10, x1=1, B=(1+rho,-rho), rho=1/5 with 60 updates; rho=1/100,1/2,99/100 with 12 updates. Zero online initial readout.",
+      "precision": "Exact rational updating, same-history OLS, comparison of squared positive rational bounds",
+      "reference": "Positive limit between E_N w and Euclidean norm of E_N by the remaining angle; batch identifiability follows from nonzero determinant and exact labels.",
+      "observed_residual": {
+        "anchor_determinant": "329/500",
+        "certified_decimal_bracket": [
+          "0.487148824464937867947365430250639933",
+          "0.487148824464937867947365430250639934"
+        ],
+        "anchor_exact_ols": true,
+        "anchor_exact_bracket": true,
+        "non_anchor_regression": {
+          "1/100": true,
+          "1/2": true,
+          "99/100": true
+        }
+      },
+      "acceptance_rule": "Exact squared prefix brackets must lie within the squared decimal endpoints, positive rank and exact OLS for all cases, and the analytic lower bound must respect all tested finite prefixes.",
+      "outcome": "pass",
+      "reproduction_command": "python verification/check_t4.py"
+    },
+    {
+      "case_id": "T4-04-Fock-shell-witness",
+      "claim_ids": [
+        "REC-06"
+      ],
+      "input_definition": "White coordinates, n=2,4, radius 5, w=(3,4,0,...), v=(1,2,...,n).",
+      "precision": "Exact rational tensor contraction and tensor norm",
+      "reference": "The product (||w||^2-s^2)<v,w> has vanishing evaluations and a nonzero linear block inner product, with cubic tensor squared norm (n+2)||v||^2/3.",
+      "observed_residual": {
+        "2": {
+          "shell_polynomial": "0",
+          "tensor_norm_residual": "0",
+          "fock_linear_block_inner_product": "-125"
+        },
+        "4": {
+          "shell_polynomial": "0",
+          "tensor_norm_residual": "0",
+          "fock_linear_block_inner_product": "-750"
+        }
+      },
+      "acceptance_rule": "Polynomial and squared tensor norm residuals must both be exactly zero.",
+      "outcome": "pass",
+      "reproduction_command": "python verification/check_t4.py"
+    },
+    {
+      "case_id": "T4-05-exponential-stationarity",
+      "claim_ids": [
+        "REC-06",
+        "T4-EXP-LIMIT"
+      ],
+      "input_definition": "d=1, Q=-1, a=1, z1=(1,0), G_tau exponential; tau=0 four-point periodic gap and tau=1/3 first 17 orbit positions and first 17 spectral moments.",
+      "precision": "IEEE binary64; finite Gram checks and deterministic spectral-moment truncation",
+      "reference": "Linear target (0,-1), squared static gap 1-1/sinh(1). In the nonperiodic comparison, spectral masses by finite binomial expansion on the unit circle.",
+      "observed_residual": {
+        "maximum_bound_residual": 3.3306690738754696e-16,
+        "periodic_static_gap_squared": 0.14908187176067844,
+        "shell_bound_squared": 0.1111111111111111,
+        "gram_shift_residual": 3.3306690738754696e-16,
+        "moment_residual": 1.1102230246251565e-15,
+        "exact_tail_upper_bound_evaluated": 1.0951171661710883e-15
+      },
+      "acceptance_rule": "Residual <= 1.14e-13 (512 ulps at unit scale for 17 steps and <=153 finite spectral terms). The periodic gap must exceed the shell lower bound.",
+      "outcome": "pass",
+      "reproduction_command": "python verification/check_t4.py"
+    },
+    {
+      "case_id": "T5-energy-conditional",
+      "claim_ids": [
+        "T5.1"
+      ],
+      "input_definition": "Two outputs, z=(2,-1), E=((2/3,1/5),(-1/3,1/4)); independent symmetric innovations of size 1/4 and 2; gains 0,1,3/2,2.",
+      "precision": "Exact rational enumeration",
+      "reference": "Direct four-atom Frobenius expectation equals formula (1).",
+      "observed_residual": "0",
+      "acceptance_rule": "Exact zero maximum discrepancy.",
+      "outcome": "pass",
+      "reproduction_command": "python verification/check_t5.py"
+    },
+    {
+      "case_id": "T5-block-adapted",
+      "claim_ids": [
+        "T5.1",
+        "T5.2"
+      ],
+      "input_definition": "B=(0,0), initial states -1,1, E=(2/5,-3/8), three independent sign innovations and gains (3/4,1/2,3/8).",
+      "precision": "Exact rational enumeration of all 8 histories",
+      "reference": "Third direction has conditional covariance I/2; telescoped (2) and block upper bound (4) hold.",
+      "observed_residual": {
+        "covariance_discrepancy": "0",
+        "energy_discrepancy": "0",
+        "bound_excess": "0",
+        "actual_energy": "450597/2097152",
+        "block_bound": "2981703/2483200"
+      },
+      "acceptance_rule": "Zero covariance and energy discrepancies and zero bound excess.",
+      "outcome": "pass",
+      "reproduction_command": "python verification/check_t5.py"
+    },
+    {
+      "case_id": "T5-scalar-gains",
+      "claim_ids": [
+        "T5.2"
+      ],
+      "input_definition": "Scalar q=1, a_1=0; gains c/t, c=1/4,1/2,3/4; product to t=30, normalized recurrence at t=50000,100000.",
+      "precision": "Exact rational product and 42-digit decimal recurrence",
+      "reference": "Product representation, positive small-gain scaled limit, critical constant 1/4, large-gain constant 9/8.",
+      "observed_residual": {
+        "product_discrepancy": "0",
+        "small_gain_relative_drift": 0.0015730643921271993,
+        "critical_limit_discrepancy": 0.005557840904453735,
+        "large_gain_limit_discrepancy": 0.003820551176404583,
+        "normalized_at_100000": {
+          "1/4": 0.10437200253421863,
+          "1/2": 0.24444215909554626,
+          "3/4": 1.1211794488235953
+        }
+      },
+      "acceptance_rule": "Zero product discrepancy; positive low-gain scaling with <0.005 relative drift; absolute limit deviations <0.05 and <0.02.",
+      "outcome": "pass",
+      "reproduction_command": "python verification/check_t5.py"
+    },
+    {
+      "case_id": "T5-measurement-endogeneity",
+      "claim_ids": [
+        "T5.3"
+      ],
+      "input_definition": "Three fixed lag inputs and noiseless responses from B=(0,7/16); enumerate three independent centered noise atoms with size 1/50.",
+      "precision": "Exact rational enumeration",
+      "reference": "Residual-design cross moment (0,-bR); observed Gram minus diag(R,R) equals clean Gram.",
+      "observed_residual": {
+        "cross_discrepancy": "0",
+        "gram_discrepancy": "0"
+      },
+      "acceptance_rule": "Exact zero discrepancies.",
+      "outcome": "pass",
+      "reproduction_command": "python verification/check_t5.py"
+    },
+    {
+      "case_id": "T5-gaussian-stable-pair",
+      "claim_ids": [
+        "T5.4"
+      ],
+      "input_definition": "x[-1]=0,x[0]=1; x[t+1]=b*x[t-1]; b=1/4 or 13/50; Gaussian sigma=1/50; n=2,3,4,6,12,40 readings.",
+      "precision": "Exact rational mean and KL calculations; binary64 for displayed risk constants",
+      "reference": "Direct means equal the finite geometric sums; uniform KL=71000/435897 as n grows.",
+      "observed_residual": {
+        "kl_discrepancy": "0",
+        "pinsker_error_lower_bound": 0.3573104261763967,
+        "gaussian_error_lower_bound": 0.38767684068339087
+      },
+      "acceptance_rule": "Exact zero finite and infinite KL discrepancy; finite KL under bound; lower bounds >0.357 and >0.387 respectively.",
+      "outcome": "pass",
+      "reproduction_command": "python verification/check_t5.py"
+    },
+    {
+      "case_id": "T5-reset-moments",
+      "claim_ids": [
+        "T5.5"
+      ],
+      "input_definition": "h=2; clean block (0,1,0,b), b=1/4 or 13/50; variance (1/50)^2. Verify Gaussian polynomial moments by independent symmetric 2-point quadrature.",
+      "precision": "Exact rational quadrature; each polynomial has degree at most 2 in each centered noise coordinate",
+      "reference": "After subtraction of diag(R,R), G=I/2; C=(0,b/2); Gram per state reading I/4.",
+      "observed_residual": {
+        "moment_discrepancy": "0",
+        "rows_per_block": 2,
+        "observations_per_block": 4
+      },
+      "acceptance_rule": "Exact zero Gram and response cross-moment discrepancies.",
+      "outcome": "pass",
+      "reproduction_command": "python verification/check_t5.py"
+    }
+  ]
+}

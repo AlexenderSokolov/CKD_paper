@@ -1,0 +1,80 @@
+{
+  "finite_visit_then_repeat": {
+    "visible_space": "R^2",
+    "error_after_two": "1/2",
+    "repeat_second_direction_forever": "same error"
+  },
+  "nonorthogonal_periodic_error_energies": [
+    "1/2",
+    "1/8",
+    "1/32",
+    "1/128"
+  ],
+  "stationary_single_orbit_without_metric_conservation": {
+    "state": [
+      "1",
+      "1"
+    ],
+    "C_transpose_C": [
+      [
+        "10",
+        "-6"
+      ],
+      [
+        "-6",
+        "4"
+      ]
+    ],
+    "normalized_feature_gram": "1 for all pairs"
+  },
+  "B_first_slot_exact_identities": [
+    {
+      "layer": 0,
+      "correct": "1",
+      "printed_wrong": "0"
+    },
+    {
+      "layer": 1,
+      "correct": "5/3",
+      "printed_wrong": "1"
+    },
+    {
+      "layer": 2,
+      "correct": "19/9",
+      "printed_wrong": "5/3"
+    },
+    {
+      "layer": 3,
+      "correct": "65/27",
+      "printed_wrong": "19/9"
+    },
+    {
+      "layer": 4,
+      "correct": "211/81",
+      "printed_wrong": "65/27"
+    }
+  ],
+  "B_numeric_checks": {
+    "x": "0.1",
+    "lambda": "0.049937603987938919425054927027907352800248194959326439690250832292591979701248159",
+    "a_minus_one": "-0.0012489606081338329256047771694975300384091252228114717410493553024119295768020727",
+    "coarse_K": "3.4428055163203396678421439892793483406151618830410072825468501971984124661672756",
+    "retained_K": "3.1051709180756476248117078264902466682245471947375187187928632894409679667476543"
+  },
+  "L4_unit_disk": {
+    "initial_squared_HS_error": "1",
+    "a": "0.5",
+    "A": "8",
+    "J": "34.890927124746190097603377448419396157139343750753896146353359475981464956924212",
+    "original_beta": "0.014705882352941176470588235294117647058823529411764705882352941176470588235294118",
+    "original_b_star": "2.6103504826805933891201558822347413610987389423424875144470781296606829980118868",
+    "original_RMS_half_sufficient_N_approx": "27738976016874951071404192762845048480398820837044638650606246708963.393786559583",
+    "new_gamma": "0.25",
+    "new_K_gamma": "9",
+    "new_b_gamma": "112.67278137423857029281013234525818847141803125226168843906007842794439487077264",
+    "new_RMS_half_sufficient_N_approx": "10314686546.810583330457494063397334898881476011700837515599290171215153101335984",
+    "new_RMS_half_sufficient_integer_N": "10314686547"
+  },
+  "scope": "Finite identities and Decimal examples; analytical proofs are separate.",
+  "checks_completed": true
+}

@@ -1,0 +1,11 @@
+{
+  "plan": [
+    {"phase": "radial-moments", "of": 18, "unit": "moments"},
+    {"phase": "identities", "of": 3, "unit": "checks"}
+  ],
+  "brief": {
+    "question": "Can the exact two-step restart error be recovered by squaring the one-step residual fraction, and is the degree-one target a covariance eigenvector?",
+    "healthy": "Exact rational intervals enclose the first two means and certify positive covariance mixing and a nonzero two-step discrepancy.",
+    "worth_a_flag": "An assertion failure indicates an inconsistency in radial integration, covariance mixing, or the two-step loss expansion."
+  }
+}

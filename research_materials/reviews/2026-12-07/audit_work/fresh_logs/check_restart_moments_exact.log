@@ -1,0 +1,25 @@
+::orx:: {"plan": [{"phase": "radial-moments", "of": 18, "unit": "moments"}, {"phase": "identities", "of": 3, "unit": "checks"}]}
+::orx:: {"phase": "radial-moments", "step": 0, "of": 18, "unit": "moments", "m": {"moments_enclosed": 0}}
+::orx:: {"phase": "radial-moments", "step": 1, "of": 18, "unit": "moments", "m": {"moments_enclosed": 1}}
+::orx:: {"phase": "radial-moments", "step": 2, "of": 18, "unit": "moments", "m": {"moments_enclosed": 2}}
+::orx:: {"phase": "radial-moments", "step": 3, "of": 18, "unit": "moments", "m": {"moments_enclosed": 3}}
+::orx:: {"phase": "radial-moments", "step": 4, "of": 18, "unit": "moments", "m": {"moments_enclosed": 4}}
+::orx:: {"phase": "radial-moments", "step": 5, "of": 18, "unit": "moments", "m": {"moments_enclosed": 5}}
+::orx:: {"phase": "radial-moments", "step": 6, "of": 18, "unit": "moments", "m": {"moments_enclosed": 6}}
+::orx:: {"phase": "radial-moments", "step": 7, "of": 18, "unit": "moments", "m": {"moments_enclosed": 7}}
+::orx:: {"phase": "radial-moments", "step": 8, "of": 18, "unit": "moments", "m": {"moments_enclosed": 8}}
+::orx:: {"phase": "radial-moments", "step": 9, "of": 18, "unit": "moments", "m": {"moments_enclosed": 9}}
+::orx:: {"phase": "radial-moments", "step": 10, "of": 18, "unit": "moments", "m": {"moments_enclosed": 10}}
+::orx:: {"phase": "radial-moments", "step": 11, "of": 18, "unit": "moments", "m": {"moments_enclosed": 11}}
+::orx:: {"phase": "radial-moments", "step": 12, "of": 18, "unit": "moments", "m": {"moments_enclosed": 12}}
+::orx:: {"phase": "radial-moments", "step": 13, "of": 18, "unit": "moments", "m": {"moments_enclosed": 13}}
+::orx:: {"phase": "radial-moments", "step": 14, "of": 18, "unit": "moments", "m": {"moments_enclosed": 14}}
+::orx:: {"phase": "radial-moments", "step": 15, "of": 18, "unit": "moments", "m": {"moments_enclosed": 15}}
+::orx:: {"phase": "radial-moments", "step": 16, "of": 18, "unit": "moments", "m": {"moments_enclosed": 16}}
+::orx:: {"phase": "radial-moments", "step": 17, "of": 18, "unit": "moments", "m": {"moments_enclosed": 17}}
+::orx:: {"phase": "radial-moments", "step": 18, "of": 18, "unit": "moments", "m": {"moments_enclosed": 18}}
+::orx:: {"phase": "identities", "step": 0, "of": 3, "unit": "checks", "m": {"identities_checked": 0}}
+::orx:: {"phase": "identities", "step": 1, "of": 3, "unit": "checks", "m": {"identities_checked": 1}}
+::orx:: {"phase": "identities", "step": 2, "of": 3, "unit": "checks", "m": {"identities_checked": 2}}
+::orx:: {"phase": "identities", "step": 3, "of": 3, "unit": "checks", "m": {"identities_checked": 3}}
+{"arithmetic": "exact Fraction intervals with outward decimal reporting", "coefficient_row": [0, -1], "kernel_metric": "I_2", "restart_distribution": "independent uniform unit disk", "radial_series_terms": 8, "moment_taylor_degrees": [20, 21], "mean_squared_hs_after_one": ["0.86787944", "0.86787945"], "mean_squared_hs_after_two": ["0.71356242", "0.71356243"], "covariance_off_target_squared_norm": ["0.00082315", "0.00082316"], "one_step_mean_squared_hs_squared_minus_two_step": ["0.03965229", "0.03965230"]}

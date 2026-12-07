@@ -1,0 +1,12 @@
+(a) 白化用 tau = 24/25
+(a) R 的块 (alpha, beta) = (Fraction(4, 5), Fraction(3, 5))
+(b) 能量 z_1^T G z_1 = 937/900
+(b) C1 的特征多项式系数（降幂） = [Fraction(1, 1), Fraction(48, 25), Fraction(1152, 625), Fraction(48, 25), Fraction(1, 1)]
+(b) Q1 白化算子阶（N<=16 检验） = 非有限阶
+(c) ||E_N||^2（乘序 (1,2) / (2,1)），static = 1 = (1, Fraction(769, 625))
+(c) residual（乘序 (1,2) / (2,1)） = (Fraction(0, 1), Fraction(144, 625))
+(d) 减半角的乘积下界（union bound） = 11/12
+(d) 慢转链 5 次投影后 ||h||^2 = 59049/9765625
+(d) CE-03 的 static 缺口 1 - 1/e 所在区间 = (1/2, 2/3)
+共 54 项，通过 54 项。
+ALL PASS

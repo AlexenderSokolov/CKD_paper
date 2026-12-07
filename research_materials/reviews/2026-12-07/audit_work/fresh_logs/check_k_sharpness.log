@@ -1,0 +1,256 @@
+==============================================================================
+1. The identity, in exact rational arithmetic
+==============================================================================
+
+  (1+E) G - Fmax = T^2 (E-1)(E+1)^2/E (sigma - 1/(E+1))^2
+                   + E^2 + 2E - 1 - 1/E,   with T^2 = t, E ~ e^x.
+
+  x=0   E ~ exp(0):   64 exact (t, sigma) points, identity and positivity hold; const >= 1.000000
+  x=1   E ~ exp(1):   64 exact (t, sigma) points, identity and positivity hold; const >= 11.457740
+  x=2   E ~ exp(2):   64 exact (t, sigma) points, identity and positivity hold; const >= 68.240927
+  x=3   E ~ exp(3):   64 exact (t, sigma) points, identity and positivity hold; const >= 442.550080
+
+==============================================================================
+1b. The t -> infinity limit at fixed sigma: same square, exactly
+==============================================================================
+
+With m = sigma^2 t and both sum bounds asymptotically tight (errors
+O(1) and O(1/sqrt(t)) against G ~ t), the slot value tends to
+    M_t  ->  1 + f(sigma),  f(sigma) = 2(1 + sigma D)/(1 + sigma^2 D),
+    D = E^2 - 1,
+and the algebra gives exactly
+    (E+1) - f(sigma) = (E-1)(sigma(E+1) - 1)^2 / (1 + sigma^2 D).
+So f has its unique maximum E+1 at sigma = 1/(E+1), and the continuous
+problem has value exactly 2 + E.  Same square as section 1.
+
+  x=0   8 sigma values: f <= E+1, equality exactly at 1/(E+1)
+  x=1   8 sigma values: f <= E+1, equality exactly at 1/(E+1)
+  x=2   8 sigma values: f <= E+1, equality exactly at 1/(E+1)
+  x=3   8 sigma values: f <= E+1, equality exactly at 1/(E+1)
+
+This pins the supremum over phase sequences at 2+e^x from the other
+side: sections 2-3 realize the sigma = 1/(E+1) row approximately.
+
+==============================================================================
+2. The box sup over m, against 2 + e^x
+==============================================================================
+
+The quotient is linear-fractional in each free k_j and the marginal
+ratio for flipping k_j from 1/E to E is sqrt(t/j), decreasing in j,
+so the sup over rows is max_m of the vertex value (prefix S={1..m}).
+Search: coarse grid, then a local refine.
+
+  x     t        argmax m   sup M_t        2+e^x        M_t-(2+e^x)   K
+  0.00  10       0          2.3877789489   3.000000     -6.122e-01    3.000000
+  0.00  100      0          2.8389603825   3.000000     -1.610e-01    3.000000
+  0.00  1000     0          2.9523194939   3.000000     -4.768e-02    3.000000
+  0.00  10000    360        2.9852464545   3.000000     -1.475e-02    3.000000
+  0.00  100000   0          2.9953669536   3.000000     -4.633e-03    3.000000
+  0.10  10       5          2.4052271860   3.105171     -6.999e-01    3.442806
+  0.10  100      27         2.9177400508   3.105171     -1.874e-01    3.442806
+  0.10  1000     238        3.0496656084   3.105171     -5.551e-02    3.442806
+  0.10  10000    2293       3.0880035578   3.105171     -1.717e-02    3.442806
+  0.10  100000   22680      3.0997808549   3.105171     -5.390e-03    3.442806
+  0.50  10       4          2.4678482864   3.648721     -1.181e+00    6.436564
+  0.50  100      18         3.2985866556   3.648721     -3.501e-01    6.436564
+  0.50  1000     154        3.5443872124   3.648721     -1.043e-01    6.436564
+  0.50  10000    1460       3.6164735204   3.648721     -3.225e-02    6.436564
+  0.50  100000   14363      3.6386013343   3.648721     -1.012e-02    6.436564
+  1.00  10       4          2.5197375628   4.718282     -2.199e+00    15.778112
+  1.00  100      11         3.9295804076   4.718282     -7.887e-01    15.778112
+  1.00  1000     82         4.4771932245   4.718282     -2.411e-01    15.778112
+  1.00  10000    753        4.6436281412   4.718282     -7.465e-02    15.778112
+  1.00  100000   7324       4.6948560079   4.718282     -2.343e-02    15.778112
+  2.00  10       4          2.5548124565   9.389056     -6.834e+00    110.196300
+  2.00  100      5          5.4176057972   9.389056     -3.971e+00    110.196300
+  2.00  1000     20         7.9497359056   9.389056     -1.439e+00    110.196300
+  2.00  10000    158        8.9325961584   9.389056     -4.565e-01    110.196300
+  2.00  100000   1470       9.2454404813   9.389056     -1.436e-01    110.196300
+  3.00  10       4          2.5601884206   22.085537    -1.953e+01    807.857587
+  3.00  100      3          6.2492838147   22.085537    -1.584e+01    807.857587
+  3.00  1000     6          13.5415701426  22.085537    -8.544e+00    807.857587
+  3.00  10000    30         19.0279420711  22.085537    -3.058e+00    807.857587
+  3.00  100000   247        21.1069085804  22.085537    -9.786e-01    807.857587
+
+==============================================================================
+3. What real phase sequences actually reach
+==============================================================================
+
+The 2+e^x limit needs a fraction ~1/(e^x+1)^2 of the previous columns
+to sit EXACTLY at the row phase.  An equidistributed orbit cannot do
+that; only the box relaxation can.  Two realizable families are
+measured here: golden alpha (A3 in force, irrational) and periodic
+alpha = 1/q with q = round((e^x+1)^2) (outside A3, but the best
+periodic candidate).  Both should converge to the value that
+equidistribution predicts: Z_t ~ t I0(x) and
+sum_{j<t} k_j/sqrt(j) ~ 2 I0(x) sqrt(t), so the I0(x) cancels and
+    M_t -> 1 + (2 I0 sqrt(t) sqrt(t) / (t I0)) - 0 = 3,
+independent of x.  That is a numerical observation, not a proof.
+
+  x     alpha            t=100          t=1000         t=10^4         2+e^x
+  0.10  golden           2.8372500194   2.9502085841   2.9852691811   3.105171
+  0.50  golden           2.8285089039   2.9417427109   2.9851070150   3.648721
+  1.00  golden           2.8139299742   2.9317263121   2.9844090419   4.718282
+  2.00  golden           2.7797785776   2.9154811999   2.9822466229   9.389056
+
+  x     q=round((E+1)^2)  t=100          t=1000         t=10^4         2+e^x
+  0.10  4                   2.8329969734   2.9507666395   2.9847886232   3.105171
+  0.50  7                   2.8710051416   2.9364724182   2.9833532961   3.648721
+  1.00  14                  2.9544378489   2.9530552537   2.9981162003   4.718282
+  2.00  70                  2.5574451059   3.0170055308   2.9435897894   9.389056
+
+Both families sit near 3 at t = 10^4 for every x, so the 2+e^x
+supremum is the sharp constant of the ROW relaxation, not something
+an actual orbit attains.  For the paper this is the right constant to
+state: it is uniform over all phase sequences, and no orbit family
+found here gets anywhere near it for x > 0.
+
+==============================================================================
+4. K against the exact constant
+==============================================================================
+
+  K - (2+e^x) = 2e^(2x) - e^x - 1 = (2e^x + 1)(e^x - 1),
+  zero exactly at x = 0 and growing like 2e^(2x) for large x.
+
+  x     e^x         2+e^x        K            K/(2+e^x)    (K^2-1)/(K-1) / same for exact
+  0.00  1.000000     3.000000     3.000000     1.0000      1.0000
+  0.05  1.051271     3.051271     3.210342     1.0521      1.0393
+  0.10  1.105171     3.105171     3.442806     1.1087      1.0822
+  0.25  1.284025     3.284025     4.297443     1.3086      1.2366
+  0.50  1.648721     3.648721     6.436564     1.7641      1.5997
+  1.00  2.718282     4.718282     15.778112    3.3440      2.9341
+  1.50  4.481689     6.481689     41.171074    6.3519      5.6366
+  2.00  7.389056     9.389056     110.196300   11.7367     10.7032
+  3.00  20.085537    22.085537    807.857587   36.5786     35.0374
+  5.00  148.413159   150.413159   44053.931590 292.8862    290.9584
+
+==============================================================================
+5. Vertex reduction versus real phase sequences (random search)
+==============================================================================
+
+For each (x, t) sample random real rows k_j = exp(x cos delta_j),
+delta_j uniform in [0, 2pi), and compare the realized slot value
+with the max over m of the vertex value.  The realized value must
+never exceed it (the vertex is the box sup, so this is a sanity
+check on the reduction, not an independent proof).
+
+  x=0.25 t=5      vertex sup 2.045247049014   best random 2.040246597568
+  x=0.25 t=20     vertex sup 2.706459841797   best random 2.660719529802
+  x=0.25 t=100    vertex sup 3.047868352731   best random 2.901196631508
+  x=1.00 t=5      vertex sup 2.045247049014   best random 2.034531787010
+  x=1.00 t=20     vertex sup 3.024004654853   best random 2.842036316879
+  x=1.00 t=100    vertex sup 3.929580407627   best random 3.095738897396
+  x=2.00 t=5      vertex sup 2.045247049014   best random 2.030577249388
+  x=2.00 t=20     vertex sup 3.243881152506   best random 2.991818852538
+  x=2.00 t=100    vertex sup 5.417605797235   best random 3.353041745534
+
+==============================================================================
+6. What the constant buys in the horizon T(eps)
+==============================================================================
+
+The only place K enters the final bound is the geometric sum
+    S_L(K) = sum_{j<L} K^j = (K^L-1)/(K-1),
+whose square sets T(eps).  Replacing K by kappa = 2+e^x changes
+T(eps) by exactly the factor (S_L(K)/S_L(kappa))^2, independent
+of eps, F and ||U||.  S_L(kappa) is computed in exact Fractions
+from the rational surrogate for e^x and K = 1+2E^2.
+
+  x=0.0  E = 1.000000   K = 3.000000   kappa = 3.000000   K/kappa = 1.0000
+        L      S_L(K)/S_L(kappa)   T ratio (== its square)
+        1      1.000000e+00        1.000000e+00
+        2      1.000000e+00        1.000000e+00
+        3      1.000000e+00        1.000000e+00
+        5      1.000000e+00        1.000000e+00
+        10     1.000000e+00        1.000000e+00
+        20     1.000000e+00        1.000000e+00
+
+  x=0.5  E = 1.648721   K = 6.436564   kappa = 3.648721   K/kappa = 1.7641
+        L      S_L(K)/S_L(kappa)   T ratio (== its square)
+        1      1.000000e+00        1.000000e+00
+        2      1.599701e+00        2.559043e+00
+        3      2.720533e+00        7.401302e+00
+        5      8.335112e+00        6.947409e+01
+        10     1.421827e+02        2.021591e+04
+        20     4.149343e+04        1.721705e+09
+
+  x=1.0  E = 2.718282   K = 15.778112   kappa = 4.718282   K/kappa = 3.3440
+        L      S_L(K)/S_L(kappa)   T ratio (== its square)
+        1      1.000000e+00        1.000000e+00
+        2      2.934118e+00        8.609047e+00
+        3      9.496873e+00        9.019060e+01
+        5      1.052603e+02        1.107972e+04
+        10     4.399821e+04        1.935843e+09
+        20     7.693901e+09        5.919611e+19
+
+  x=2.0  E = 7.389056   K = 110.196300   kappa = 9.389056   K/kappa = 11.7367
+        L      S_L(K)/S_L(kappa)   T ratio (== its square)
+        1      1.000000e+00        1.000000e+00
+        2      1.070321e+01        1.145588e+02
+        3      1.243555e+02        1.546430e+04
+        5      1.710947e+04        2.927339e+08
+        10     3.810272e+09        1.451817e+19
+        20     1.889760e+20        3.571195e+40
+
+  x=3.0  E = 20.085537   K = 807.857587   kappa = 22.085537   K/kappa = 36.5786
+        L      S_L(K)/S_L(kappa)   T ratio (== its square)
+        1      1.000000e+00        1.000000e+00
+        2      3.503742e+01        1.227621e+03
+        3      1.279112e+03        1.636128e+06
+        5      1.711284e+06        2.928493e+12
+        10     1.120615e+14        1.255777e+28
+        20     4.805346e+29        2.309135e+59
+
+At L = 1 both constants give the same horizon; the gain grows
+with L and with x, and is exact at every (x, L).  For the paper
+the useful summary is: the horizon improves by the factor
+(sum_{j<L} K^j / sum_{j<L} kappa^j)^2, which at x = 1 is about
+1.9e9 at L = 10 and about 5.9e19 at L = 20 (the unsquared sum
+ratios there are 4.4e4 and 7.7e9).
+
+==============================================================================
+7. The approach rate: 2 + e^x - M_t ~ C(e^x)/sqrt(t)
+==============================================================================
+
+Euler-Maclaurin gives sum_{j<=m} j^(-1/2) = 2 sqrt(m) + zeta(1/2) + O(1/sqrt(m)).
+At m = round(t/(E+1)^2) only the A sum keeps a zeta(1/2) term, since B is
+prefix(t-1) - prefix(m) and the two constants cancel.  With G = 2t/(E+1) + O(1)
+this leaves
+    2 + e^x - M_t = E (E+1) |zeta(1/2)| / (2 sqrt(t)) + O(1/t),
+so the supremum is approached from below at rate 1/sqrt(t).
+
+  x     t         m        2+E-M         C(E)/sqrt(t)  ratio*sqrt(t)xC
+  0.5   10000     1425      3.233e-02     3.189e-02      1.013751
+  0.5   100000    14254     1.013e-02     1.008e-02      1.004358
+  0.5   1000000   142537    3.193e-03     3.189e-03      1.001383
+
+  1.0   10000     723       7.513e-02     7.380e-02      1.018005
+  1.0   100000    7233      2.347e-02     2.334e-02      1.005747
+  1.0   1000000   72329     7.394e-03     7.380e-03      1.001830
+
+  2.0   10000     142       4.672e-01     4.526e-01      1.032268
+  2.0   100000    1421      1.447e-01     1.431e-01      1.010775
+  2.0   1000000   14209     4.542e-02     4.526e-02      1.003490
+
+The ratio stays just above 1 and falls towards 1, so the 1/sqrt(t) rate
+and the constant E(E+1)|zeta(1/2)|/2 check out.  This adds no bound --
+section 1 already gives one -- it only fixes how fast 2+e^x is approached.
+
+==============================================================================
+Conclusion
+==============================================================================
+The candidate's K = 1 + 2e^(2x) is a true bound, but it is not the
+operator norm.  The exact value is
+
+    ||I-A||_{*->*} = 2 + e^x,
+
+approached (not attained) at finite t, on rows that put a fraction
+~1/(e^x+1)^2 of the columns at the row phase.  K exceeds it by exactly
+(2e^x+1)(e^x-1): zero at x=0 (so K is sharp there and only there) and
+a relative overshoot of about 2e^x for large x.  Both constants feed
+the final bound only through (K^L-1)/(K-1), so the exact constant is
+worth writing down.  Two independent proofs agree: the sum bounds plus
+the square completion of section 1, and the direct optimization of
+sections 2-3.  Neither needs A3; the reduction uses only k in
+[e^-x, e^x] and the pinned diagonal.
+
+ALL PASS

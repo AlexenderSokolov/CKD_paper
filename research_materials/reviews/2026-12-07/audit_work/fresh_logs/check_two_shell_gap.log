@@ -1,0 +1,6 @@
+::orx:: {"plan": [{"phase": "static-gap", "of": 3, "unit": "checks"}]}
+::orx:: {"phase": "static-gap", "step": 0, "of": 3, "unit": "checks", "m": {"checks_completed": 0}}
+::orx:: {"phase": "static-gap", "step": 1, "of": 3, "unit": "checks", "m": {"checks_completed": 1}}
+::orx:: {"phase": "static-gap", "step": 2, "of": 3, "unit": "checks", "m": {"checks_completed": 2}}
+::orx:: {"phase": "static-gap", "step": 3, "of": 3, "unit": "checks", "m": {"checks_completed": 3}}
+{"arithmetic": "rational enclosures with outward decimal reporting", "coefficient_row": [0, 1], "kernel_metric": [[1, 0], [0, 2]], "initial_state": [1, 0], "squared_radii": [1, 2], "witness_lower_bound_hs_sq": "1/134", "complete_two_shell_gap_hs_sq": ["0.00868303", "0.00868304"], "actual_two_point_gap_hs_sq": ["0.35757373", "0.35757374"]}

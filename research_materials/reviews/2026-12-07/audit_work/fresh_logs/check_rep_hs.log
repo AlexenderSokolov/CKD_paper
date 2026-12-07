@@ -1,0 +1,197 @@
+{
+  "checks": [
+    {
+      "name": "(a1) Q^T Q = I, tau=0 Q=rot345",
+      "pass": true,
+      "detail": "[[Fraction(1, 1), Fraction(0, 1)], [Fraction(0, 1), Fraction(1, 1)]]"
+    },
+    {
+      "name": "(a2) C^T G C = G, tau=0 Q=rot345",
+      "pass": true,
+      "detail": "blocks ok"
+    },
+    {
+      "name": "(b) B_Q G^-1 B_Q^T = I/(1-tau^2), tau=0 Q=rot345",
+      "pass": true,
+      "detail": "[[Fraction(1, 1), Fraction(0, 1)], [Fraction(0, 1), Fraction(1, 1)]]"
+    },
+    {
+      "name": "(c) tr = d/(1-tau^2), tau=0 Q=rot345",
+      "pass": true,
+      "detail": "2 vs 2"
+    },
+    {
+      "name": "(a1) Q^T Q = I, tau=0 Q=refl",
+      "pass": true,
+      "detail": "[[Fraction(1, 1), Fraction(0, 1)], [Fraction(0, 1), Fraction(1, 1)]]"
+    },
+    {
+      "name": "(a2) C^T G C = G, tau=0 Q=refl",
+      "pass": true,
+      "detail": "blocks ok"
+    },
+    {
+      "name": "(b) B_Q G^-1 B_Q^T = I/(1-tau^2), tau=0 Q=refl",
+      "pass": true,
+      "detail": "[[Fraction(1, 1), Fraction(0, 1)], [Fraction(0, 1), Fraction(1, 1)]]"
+    },
+    {
+      "name": "(c) tr = d/(1-tau^2), tau=0 Q=refl",
+      "pass": true,
+      "detail": "2 vs 2"
+    },
+    {
+      "name": "(a1) Q^T Q = I, tau=1/2 Q=rot345",
+      "pass": true,
+      "detail": "[[Fraction(1, 1), Fraction(0, 1)], [Fraction(0, 1), Fraction(1, 1)]]"
+    },
+    {
+      "name": "(a2) C^T G C = G, tau=1/2 Q=rot345",
+      "pass": true,
+      "detail": "blocks ok"
+    },
+    {
+      "name": "(b) B_Q G^-1 B_Q^T = I/(1-tau^2), tau=1/2 Q=rot345",
+      "pass": true,
+      "detail": "[[Fraction(4, 3), Fraction(0, 1)], [Fraction(0, 1), Fraction(4, 3)]]"
+    },
+    {
+      "name": "(c) tr = d/(1-tau^2), tau=1/2 Q=rot345",
+      "pass": true,
+      "detail": "8/3 vs 8/3"
+    },
+    {
+      "name": "(a1) Q^T Q = I, tau=1/2 Q=refl",
+      "pass": true,
+      "detail": "[[Fraction(1, 1), Fraction(0, 1)], [Fraction(0, 1), Fraction(1, 1)]]"
+    },
+    {
+      "name": "(a2) C^T G C = G, tau=1/2 Q=refl",
+      "pass": true,
+      "detail": "blocks ok"
+    },
+    {
+      "name": "(b) B_Q G^-1 B_Q^T = I/(1-tau^2), tau=1/2 Q=refl",
+      "pass": true,
+      "detail": "[[Fraction(4, 3), Fraction(0, 1)], [Fraction(0, 1), Fraction(4, 3)]]"
+    },
+    {
+      "name": "(c) tr = d/(1-tau^2), tau=1/2 Q=refl",
+      "pass": true,
+      "detail": "8/3 vs 8/3"
+    },
+    {
+      "name": "(a1) Q^T Q = I, tau=-3/4 Q=rot345",
+      "pass": true,
+      "detail": "[[Fraction(1, 1), Fraction(0, 1)], [Fraction(0, 1), Fraction(1, 1)]]"
+    },
+    {
+      "name": "(a2) C^T G C = G, tau=-3/4 Q=rot345",
+      "pass": true,
+      "detail": "blocks ok"
+    },
+    {
+      "name": "(b) B_Q G^-1 B_Q^T = I/(1-tau^2), tau=-3/4 Q=rot345",
+      "pass": true,
+      "detail": "[[Fraction(16, 7), Fraction(0, 1)], [Fraction(0, 1), Fraction(16, 7)]]"
+    },
+    {
+      "name": "(c) tr = d/(1-tau^2), tau=-3/4 Q=rot345",
+      "pass": true,
+      "detail": "32/7 vs 32/7"
+    },
+    {
+      "name": "(a1) Q^T Q = I, tau=-3/4 Q=refl",
+      "pass": true,
+      "detail": "[[Fraction(1, 1), Fraction(0, 1)], [Fraction(0, 1), Fraction(1, 1)]]"
+    },
+    {
+      "name": "(a2) C^T G C = G, tau=-3/4 Q=refl",
+      "pass": true,
+      "detail": "blocks ok"
+    },
+    {
+      "name": "(b) B_Q G^-1 B_Q^T = I/(1-tau^2), tau=-3/4 Q=refl",
+      "pass": true,
+      "detail": "[[Fraction(16, 7), Fraction(0, 1)], [Fraction(0, 1), Fraction(16, 7)]]"
+    },
+    {
+      "name": "(c) tr = d/(1-tau^2), tau=-3/4 Q=refl",
+      "pass": true,
+      "detail": "32/7 vs 32/7"
+    },
+    {
+      "name": "(a1) Q^T Q = I, tau=2/5 Q=rot345",
+      "pass": true,
+      "detail": "[[Fraction(1, 1), Fraction(0, 1)], [Fraction(0, 1), Fraction(1, 1)]]"
+    },
+    {
+      "name": "(a2) C^T G C = G, tau=2/5 Q=rot345",
+      "pass": true,
+      "detail": "blocks ok"
+    },
+    {
+      "name": "(b) B_Q G^-1 B_Q^T = I/(1-tau^2), tau=2/5 Q=rot345",
+      "pass": true,
+      "detail": "[[Fraction(25, 21), Fraction(0, 1)], [Fraction(0, 1), Fraction(25, 21)]]"
+    },
+    {
+      "name": "(c) tr = d/(1-tau^2), tau=2/5 Q=rot345",
+      "pass": true,
+      "detail": "50/21 vs 50/21"
+    },
+    {
+      "name": "(a1) Q^T Q = I, tau=2/5 Q=refl",
+      "pass": true,
+      "detail": "[[Fraction(1, 1), Fraction(0, 1)], [Fraction(0, 1), Fraction(1, 1)]]"
+    },
+    {
+      "name": "(a2) C^T G C = G, tau=2/5 Q=refl",
+      "pass": true,
+      "detail": "blocks ok"
+    },
+    {
+      "name": "(b) B_Q G^-1 B_Q^T = I/(1-tau^2), tau=2/5 Q=refl",
+      "pass": true,
+      "detail": "[[Fraction(25, 21), Fraction(0, 1)], [Fraction(0, 1), Fraction(25, 21)]]"
+    },
+    {
+      "name": "(c) tr = d/(1-tau^2), tau=2/5 Q=refl",
+      "pass": true,
+      "detail": "50/21 vs 50/21"
+    },
+    {
+      "name": "(d1) R G^-1 R = I for diagonal G",
+      "pass": true,
+      "detail": "[[Fraction(1, 1), Fraction(0, 1)], [Fraction(0, 1), Fraction(1, 1)]]"
+    },
+    {
+      "name": "(d2) tr(B G^-1 B^T) = ||B R^-1||_F^2",
+      "pass": true,
+      "detail": "221/36 vs 221/36"
+    },
+    {
+      "name": "(e1) tr(B (beta G)^-1 B^T) = (1/beta) tr(B G^-1 B^T)",
+      "pass": true,
+      "detail": "221/54 vs 221/54"
+    },
+    {
+      "name": "(e2) tr(Q_0) = tr(R^-1 B^T B R^-1) = tr(B G^-1 B^T)",
+      "pass": true,
+      "detail": "221/36 vs 221/36"
+    },
+    {
+      "name": "(e3) partial constraint: ||W_g Pi_S||^2 < ||W_g||^2 iff W_g Pi_{S^perp} != 0",
+      "pass": true,
+      "detail": "1 < 2"
+    },
+    {
+      "name": "(e3b) partial constraint: norm unchanged when W_g Pi_{S^perp} = 0",
+      "pass": true,
+      "detail": "1 vs 1"
+    }
+  ],
+  "all_pass": true,
+  "environment": "Python exact fractions, d=2, no numpy"
+}
+ALL PASS

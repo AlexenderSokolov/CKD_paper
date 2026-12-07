@@ -4,6 +4,12 @@
 
 当前材料连接原始理论、Attention 构造、70 份正式训练权重及后续冻结模型实验。普通 Transformer 的补充实验已收尾：保留 row(source)，把稳定的部分功能对应和仍有失配的部分一起写清楚。
 
+## 最新理论成果与继续研究 · 2026-12-07
+
+本地无噪首轮成果、完整审查和补证已归档。[当前复核](research_materials/reviews/2026-12-07/README.md) 表明 L1–L4 的核心结论在各自声明域内成立；B 联合深度的错误式已有完整修复。下一轮继续精确理论：纠错规范化、多频 L2、真实轨道联合深度、L4 更紧保证及必要性边界。
+
+[下一轮计划与任务卡](research_materials/theory_work/exact_refinement_2026-12-07/README.md) · [本地启动提示词](research_materials/theory_work/exact_refinement_2026-12-07/05_START_SWARM_PROMPT.md)。本次只归档和安排，新 Swarm 尚未启动。普通模型实验收尾不表示 CKD 理论收尾。
+
 ## 从这里阅读
 
 | 入口 | 内容 |
@@ -25,7 +31,7 @@
 
 理论已经明确 CKD 的有效目标、预测预算、恢复条件与有限计算边界，并给出符合条件的 Attention 实现。普通 raw Transformer 在两批独立系统上的历史响应，与固定 CKD 参照的相对误差为 0.427、0.412，方向余弦为 0.909、0.914。当前输入与交互仍有明显偏差，完整内部算法对应保持开放。
 
-最新实验只改变 CKD 的源能量校正。row(raw) 在新面板上使历史响应误差增加 25.1%，其他主要响应也变差，因此保留 row(source)。当前工作进入研究材料整理、论文写作与作者审阅。
+最新实验只改变 CKD 的源能量校正。row(raw) 在新面板上使历史响应误差增加 25.1%，其他主要响应也变差，因此保留 row(source)。应用实验进入研究材料整理、论文写作与作者审阅；CKD 的无噪精确理论按上述新计划继续推进。
 
 ## 复核已保存结果
 
@@ -73,3 +79,4 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 experiments/ckd_archive_2026120
 Finite-order linear recurrences; state lifting vs. CKD fixed-point semantics; source and row normalization; shared two-lag geometry; and prediction vs. operator recovery. Avoid unrelated architecture excursions and unverified performance claims.
 
 The pre-integration README is retained at [docs/history/README_pre_integration_20261205.md](docs/history/README_pre_integration_20261205.md). Historical confidentiality language there records the previous workflow; current publication scope is specified above.
+
