@@ -1,0 +1,65 @@
+{
+  "scope": "Actual publication and synchronization receipt for checkpoint 03; research is INCOMPLETE. This receipt is committed afterward and does not claim a hash of its own containing commit.",
+  "research_commit": "fd0c9f7c291bbb2219b3cb18746763e4e7bcc853",
+  "research_tree": "2efaf66b9fcae1672c77f7d75ac28f81a88af9b2",
+  "research_parent": "f4234f02b59f2bafe9d416b9c95280cd0475d2b1",
+  "repository": "AlexenderSokolov/CKD_paper",
+  "research_commit_url": "https://github.com/AlexenderSokolov/CKD_paper/commit/fd0c9f7c291bbb2219b3cb18746763e4e7bcc853",
+  "branches_read_back": {
+    "main": "fd0c9f7c291bbb2219b3cb18746763e4e7bcc853",
+    "research/continuation-20261209": "fd0c9f7c291bbb2219b3cb18746763e4e7bcc853"
+  },
+  "branch_updates_force": false,
+  "github_commit_object_and_local_fetched_tree_match": true,
+  "verified_local_index_equals_remote_tree": true,
+  "research_commit_changed_files": 151,
+  "clean_export": {
+    "path": "outputs/continuation_20261209/runtime/CHECKPOINT_03_CLEAN_EXPORT.json",
+    "sha256": "033217030e1ee86924f987e0674f0a31f50dee64268d224819c93b8f448cf5dc"
+  },
+  "independent_checkpoint_review": {
+    "path": "outputs/continuation_20261209/integration/CHECKPOINT_03_REVIEW.json",
+    "sha256": "a0377fae1049d970326d1d14f4e68b2bf4f976ead218f94dbbc7da9ba850f787"
+  },
+  "notion": {
+    "page_id": "431b41f6-f152-8165-8890-d79fc5cca788",
+    "url": "https://app.notion.com/p/431b41f6f15281658890d79fc5cca788",
+    "title": "📐 2026-12-09｜CKD 实际续研（53/62，A3.4 与 BP.3 已解决）",
+    "title_update_acknowledged": true,
+    "targeted_content_update_acknowledged": true,
+    "warnings_returned": false,
+    "verification_kind": "successful service update acknowledgments; not an additional fetch claim",
+    "synchronized_section": {
+      "path": "outputs/continuation_20261209/runtime/CHECKPOINT_03_NOTION_SECTION.md",
+      "sha256": "8bdc654054790922a669c087ea4b4bcdbee325d0a59f1a88352ffda4aa760072"
+    },
+    "older_history_preserved": true
+  },
+  "gate": {
+    "accepted": 53,
+    "pending": 9,
+    "integrity_valid": true,
+    "schema_valid": true,
+    "errors": [],
+    "expected_exit_code": 2
+  },
+  "new_full_closures_since_original_51_baseline": [
+    "BP.3",
+    "A3.4"
+  ],
+  "remaining_math": [
+    "A-L2.3",
+    "BP.2",
+    "B3.3-paths",
+    "B3.3-universal",
+    "B3.4",
+    "B3.6"
+  ],
+  "remaining_final_integration": [
+    "I0.1",
+    "I0.2",
+    "I0.3"
+  ],
+  "research_complete": false,
+  "authorization": "User explicitly authorized publication to the existing public AlexenderSokolov/CKD_paper repository; existing session also authorizes Notion synchronization."
+}
