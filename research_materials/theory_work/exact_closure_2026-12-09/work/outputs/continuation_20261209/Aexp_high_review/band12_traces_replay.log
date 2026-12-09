@@ -1,0 +1,4 @@
+{"locator_prefix": "10579829939370389", "m": 89, "slope": -1, "signV": -1, "X": [-6.389840543117637e-07, -6.389840543117637e-07], "R_upper": 1.1043558692456315e-16, "exact_margin_gt_1e_minus10": true}
+{"locator_prefix": "10590238751888067", "m": 87, "slope": 1, "signV": 1, "X": [8.302944462143173e-07, 8.302944462143173e-07], "R_upper": 2.164421215624293e-16, "exact_margin_gt_1e_minus10": true}
+{"locator_prefix": "10601086584951119", "m": 85, "slope": -1, "signV": -1, "X": [-1.0804883998411158e-06, -1.0804883998411158e-06], "R_upper": 4.2402384987963026e-16, "exact_margin_gt_1e_minus10": true}
+{"locator_prefix": "10612403406581467", "m": 83, "slope": 1, "signV": 1, "X": [1.4082425952840772e-06, 1.4082425952840772e-06], "R_upper": 8.30322279252375e-16, "exact_margin_gt_1e_minus10": true}

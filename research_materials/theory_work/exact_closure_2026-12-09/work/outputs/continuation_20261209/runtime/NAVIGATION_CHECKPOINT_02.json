@@ -1,0 +1,5 @@
+{
+  "checked_navigation_links": 168,
+  "missing_index_targets": [],
+  "method": "Resolve local links against complete Git index, including files outside the sparse checkout. No absence inferred from omitted local working directories."
+}

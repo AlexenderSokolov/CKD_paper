@@ -1,0 +1,72 @@
+{
+  "question_id": "BP.3",
+  "reviewer_id": "/root",
+  "review_role": "equation_audit",
+  "independence_confirmed": true,
+  "reviewer_participated_in_author_proof": false,
+  "authors_excluded": [
+    "/root/research_bfixed",
+    "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d"
+  ],
+  "verdict": "PASS",
+  "parent_verdict": "PROVED",
+  "answers_original_contract": true,
+  "scope_changed": false,
+  "covered_questions": {
+    "BP.3": "3839df321075dc40f09eb0eb2aafd155de5cdb002ec41429ec122f012269fafe"
+  },
+  "scope": "Full frozen BP.3: effective actual-source all-late threshold at every finite frequency rank; actual-G matched-row all-deep solver tail; explicit nonnormal prefix dependence; valid short/deep total-error union. General intermediate paths remain separate B3.3.",
+  "proof_path": "outputs/continuation_20261209/Bfixed/source_all_ranks_v01.md",
+  "proof_sha256": "5d7ef88f3036de8e988f1adf2da642f8a9f834dab05a1c286432eb5236446db6",
+  "author_manifest": "outputs/continuation_20261209/Bfixed/author_manifest_v02.json",
+  "author_manifest_sha256": "51b1d9cce26ec209d5b5052d94e62625e6cbc3076a0884e32ba3a07b87ae8f23",
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/Bfixed/author_manifest_v02.json": "51b1d9cce26ec209d5b5052d94e62625e6cbc3076a0884e32ba3a07b87ae8f23",
+    "outputs/continuation_20261209/Bfixed/source_all_ranks_v01.md": "5d7ef88f3036de8e988f1adf2da642f8a9f834dab05a1c286432eb5236446db6",
+    "outputs/continuation_20261209/Bfixed/physical_input_v02.md": "cf509896ba56bd2263f1594c287881fc54fd246f40af2e04a342cc260c2d0b84",
+    "outputs/continuation_20261209/Bfixed/source_circle_v01.md": "3fca7c91a6ee639784c6bcff3ae3678a106dcecb1a7d25b0227b514b96e74987",
+    "outputs/continuation_20261209/Bfixed/certificate_scope_v01.md": "54afe9ce8011a3aaafbd24560da005ba0e90dcfa7eb24be4d264a4bf84f77b82",
+    "outputs/continuation_20261209/Bfixed/certify_source_v01.py": "70059f58ca040738053fa78e8b247f2814a7318099b73544e50bf070950cd595",
+    "outputs/continuation_20261209/Bfixed/source_certificate_v01.json": "45ca34067582c19e0d7a715e0c94c2d36aaaa0a9fd1342642b83c68169dabc7b",
+    "outputs/baseline/PROPAGATION_NORM_ERRATUM.md": "dcfa18b3e0bfb4804c1ae9e6d9f21e5891e0da592b2a162d5f90a3dd559bf957",
+    "outputs/baseline/SMALL_DIVISOR_ERRATUM.md": "4e0d49f07e8b7f422ea3598544a88f73b33c396df342dc05b0e75ad2b4084ddb",
+    "outputs/theory/B2.md": "9b650aec30ae6fb5eee3b127277ef17c7ca2b2af3a5cc4ca3a8dcc3bbe76819c",
+    "outputs/theory/B_PROPAGATION_LONG_DEPTH.md": "6c6a70ba8d1a63c56878e34fa697fc27e945de853d686723250fdffecb6b115a",
+    "outputs/theory/B_METRIC_ORBIT.md": "d13efa2d2b619f3c7cad862004bed4db825c506ffcbf1c35a7a953093a576880",
+    "outputs/theory/B_PROPAGATION_FORCING.md": "bc1e998678aa11e3ebcd018a2790329511fe32ecd9112a99467165abb1220adb",
+    "outputs/theory/B3_mixed_metric_exponential_divisors.md": "e4305846050b45e0fe509a9e7664c81bd2c4a081e18091d44a23548eebfa89f9",
+    "outputs/continuation_20261209/integration/BSTRIP_ACCEPTANCE.json": "c2da25e12360cf356b4999e24422f84c41a8773fcc80cb9c1673a06254b7f2a5",
+    "outputs/continuation_20261209/Bstrip/adversarial_review_v1.json": "7ea1f597611fa19dc076d7c616deb21eddaab000fc526fd929231b87926e717e",
+    "outputs/continuation_20261209/Bstrip/equation_review_v1.json": "bb4c5eb725555a8dc37585daefd5cc77667dc678ba88d7ec2e5d629bc540584f",
+    "outputs/theory/B3_mixed_metric_truncated_second_average.md": "a6b5bb5b1a75a185b8c4f2782d34244c6bdf461f0074a2249671c3c841cc50d1",
+    "outputs/theory/B_SOURCE_MATCHEDROW.md": "0ebb6d8f12090aa0ccb5030043d1bd55728cc732e1ea5f1530b8379ede44d44b"
+  },
+  "package_relative_contract_files": {
+    "01_CONTEXT_AND_MODEL.md": "4b7874e995145d2eee39b20e285357e80d8253f55dacc922fa9db45d989e85b1",
+    "tasks/B_REMAINING.md": "19f7b76a4f5a0a864ca3b9cbda96bc06cb93af80b9d093f050c67a3b0f7d9321",
+    "work/plan/00_SCOPE_AND_SUCCESS.md": "16511063cd07064fdb95424668a92c2daccd557048b5105a6110f6d9b93d3af8",
+    "work/plan/02_SWARM_RUNTIME.md": "f6cc18ce176fddbcaf6e3d56ded24c897678f9e73d67b65a1e87ce6771ac5b96",
+    "work/plan/03_REVIEW_AND_CLOSURE.md": "d172afbb700ff39225106165d7922f42ba3e2f483cc7f6888c9ea12ce267454a",
+    "work/plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "work/tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6"
+  },
+  "review_note_path": "outputs/continuation_20261209/Bfixed_review/root_equation_review.md",
+  "review_note_sha256": "50d2c2500ba3c4a778f5bebdf6857d9aa83bf21dfa313e3787b943d26bc0657c",
+  "unresolved_findings": [],
+  "independent_nonauthor_computational_evidence": {
+    "outputs/continuation_20261209/Bfixed_review/adversarial_checks.py": "7f72e8e546ae2e6402ade2efa39c2fb856c94267838906531c2e0388275e0b25",
+    "outputs/continuation_20261209/Bfixed_review/adversarial_checks.json": "104b660186663f6e56658be07722743236f6e39ff8a67585266727f9982596c7"
+  },
+  "reproduction": {
+    "author_script_stdout_byte_equal": true,
+    "independent_script_stdout_byte_equal": true,
+    "independent_script_output_sha256": "104b660186663f6e56658be07722743236f6e39ff8a67585266727f9982596c7"
+  },
+  "neighboring_open_scopes": [
+    "BP.2",
+    "B3.3-paths",
+    "B3.3-universal",
+    "B3.4",
+    "B3.6"
+  ]
+}

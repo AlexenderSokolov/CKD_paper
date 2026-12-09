@@ -1,0 +1,61 @@
+{
+  "previous_ledger_sha256": "a96fd39226f0f1199f183fdc0b70ec7c5ded44ca315c4a8f3c8299b35bde3a5d",
+  "entry": {
+    "id": "BP.3",
+    "state": "PARTIAL",
+    "question_sha256": "3839df321075dc40f09eb0eb2aafd155de5cdb002ec41429ec122f012269fafe",
+    "answers_original_question": false,
+    "scope_changed": false,
+    "answer_summary": "有界缩放失谐族的四阶失谐商覆盖任意增长深度并给出全深度峰值极限；实际标签在任意预先固定的正定 G 紧集和统一有界读出下给出 source 末槽 O(T^-1) 以及 matched row 求解尾 O((L+1)^(-1/4)+T^(-1/4))。两份子稿已过逐式及对抗审查；一般固定真实非周期系统仍开放。",
+    "author_ids": [
+      "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d"
+    ],
+    "primary_artifact": {
+      "path": "outputs/theory/B_SOURCE_MATCHEDROW.md",
+      "sha256": "0ebb6d8f12090aa0ccb5030043d1bd55728cc732e1ea5f1530b8379ede44d44b"
+    },
+    "required_artifacts": {
+      "outputs/theory/B_PROPAGATION_LONG_DEPTH.md": "6c6a70ba8d1a63c56878e34fa697fc27e945de853d686723250fdffecb6b115a",
+      "outputs/theory/B_SOURCE_MATCHEDROW.md": "0ebb6d8f12090aa0ccb5030043d1bd55728cc732e1ea5f1530b8379ede44d44b",
+      "outputs/checks/B_BP3_fixed_point_peak_all_depths.md": "e917d0f2804df700c0f6bb65155f9c04c0270acb98ae454786cd23b723f9ca01",
+      "outputs/checks/B_BP3_first_forcing_preimage.md": "af71cdcbee00e1dfc7d452329b642eb49d29ba294f0d30d9f77e8c537ecd938a",
+      "outputs/theory/B_PROPAGATION_CRITICAL_TAIL.md": "4ffcf2e7d0fde38fefc548b9f60acacf76f7693fa25b5035a95bdcbc99c835aa",
+      "outputs/theory/B_PROPAGATION_FORCING_VARIATION.md": "5877a1d557677052f45705999ee4791a1382c2d9b9f51d1298a08be0bd51032a",
+      "outputs/theory/B_PROPAGATION_PERIODIC_RAMP_LIMIT.md": "c9a129f648f80b87a7a11ea3805a030e016fe04185dfa23eef135d86d03cf2fe",
+      "outputs/theory/B_PROPAGATION_JOINT_DETUNING_FIRST_LAYER.md": "7d078823647343f7b04dcdccd361d7685cdc3c4d2b32157cb858bf364a26798a",
+      "outputs/theory/B_PROPAGATION_JOINT_DETUNING_FIXED_DEPTH.md": "c95481fdfee0e3234846ba49a565a61409fe30b3ce0bd975047ce87845d2e7ca",
+      "outputs/theory/B_PROPAGATION_JOINT_DETUNING_FIXED_POINT.md": "5134bc75a85e30d5ab199330e53a9c824f03346353fc6396eee2bd7634a34ced",
+      "outputs/theory/B_PROPAGATION_JOINT_DETUNING_HARMONIC_TAIL.md": "24e801b1a042f03f3e448198fdafc65d46d46bc008baa34105cdfa15b83d3079",
+      "outputs/theory/B_PROPAGATION_JOINT_DETUNING_PHYSICAL.md": "d277f6c8e1f47252122971e40dc1a73abc8997b33d55dbac45b2937c7ff8638d"
+    },
+    "review_records": [
+      {
+        "path": "outputs/reviews/thirteenth_adversarial_audit_BP3_four_periodic_ramp.json",
+        "sha256": "211ada2b1e00698547a71c058a452a64be734c4516bba0bdc237930d387eb6d9"
+      },
+      {
+        "path": "outputs/reviews/thirteenth_equation_audit_BP3_four_periodic_ramp.json",
+        "sha256": "349c3fa602148629ad3a79ee70f5411daf1daa4582965303eb3e0cad88ecb5e5"
+      },
+      {
+        "path": "outputs/reviews/fourteenth_adversarial_audit_BP3_fixed_detuning.json",
+        "sha256": "0544eee57d97435972328d1586cdf736eb4d39888310460bc4a4dfc4d34f803e"
+      },
+      {
+        "path": "outputs/reviews/fourteenth_equation_audit_BP3_fixed_detuning.json",
+        "sha256": "95961c7d72ac8eecd22c2369fd2a3429d22b9758f8cb56c63c241f462c12e990"
+      },
+      {
+        "path": "outputs/reviews/seventeenth_equation_audit_BP3_A1.json",
+        "sha256": "ed8e62cd02dc5a8c72e8c35a2b14f8fd0a7e6fa0e2bfa50d116426bc32043474"
+      },
+      {
+        "path": "outputs/reviews/seventeenth_adversarial_audit_BP3_A1.json",
+        "sha256": "488b3a5de25c2138fd5c91189899fc3ac47a6720a15820b40cb3c827cde0ecfe"
+      }
+    ],
+    "blocking_issues": [],
+    "next_action": "推进一般固定真实非周期系统的物理 source 有效 T0 及与 BP.2 的联合深度覆盖。"
+  },
+  "reason": "A complete new proof route supersedes the live partial-route dependency set. All earlier evidence remains preserved here and in Git history."
+}

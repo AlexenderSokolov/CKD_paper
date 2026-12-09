@@ -17,7 +17,7 @@
 
 先读：
 
-1. 根目录 START_HERE.md 与 AGENTS.md；
+1. 根目录 START_HERE.md 与 AGENTS.md，以及 work/outputs/continuation_20261209/README.md 的最新续研入口；
 2. docs/CKD_Project_Overview_2026-12-09.md，理解课题、数据、模型和研究问题；
 3. docs/CKD_Repository_Guide_2026-12-09.md，理解各轮工作与证据位置；
 4. research_materials/theory_work/exact_closure_2026-12-09/ 下的 00_START_HERE.md、01_CONTEXT_AND_MODEL.md、02_STATUS_AND_EVIDENCE.md、03_REMAINING_PLAN.md、04_ONLINE_EXECUTION.md；
@@ -27,12 +27,12 @@
 
 ## 2. 继承当前状态
 
-当前 62 个冻结原题中 51 项有合格证据结构。剩余 8 个数学题：
-A3.4、A-L2.3、BP.2、BP.3、B3.3-paths、B3.3-universal、B3.4、B3.6。
+当前 62 个冻结原题中 52 项有合格证据结构。BP.3 已完整双审关闭。剩余 7 个数学题：
+A3.4、A-L2.3、BP.2、B3.3-paths、B3.3-universal、B3.4、B3.6。
 另有 I0.1、I0.2、I0.3 三项最终整合。
 C 线 21 项已经闭合，在原条件下复用。
 
-不要重置账本，不要用旧首次启动模板把任务改回 NOT_STARTED。当前原题账本在工作根的 work/outputs/CLOSURE_LEDGER.json。此次仓库迁移没有改变原题完成数。
+不要重置账本，不要用旧首次启动模板把任务改回 NOT_STARTED。当前原题账本在工作根的 work/outputs/CLOSURE_LEDGER.json。原迁移基线为 51/62；后续实际研究已增加 BP.3 的完整验收。不要恢复旧基线。
 
 ## 3. 首次核验和平台准备
 
@@ -40,10 +40,10 @@ C 线 21 项已经闭合，在原条件下复用。
 
 ```bash
 cd research_materials/theory_work/exact_closure_2026-12-09
-python3 -B tools/verify_handoff.py --phase intake
+python3 -B tools/verify_handoff.py --phase resume
 ```
 
-需要 Python 3.10+，导入检查只用标准库。初始预期 integrity_valid=true、51 项结构通过、11 项待办、无错误，退出码 2 是研究尚有待办的正常结果。以后使用 --phase resume。
+需要 Python 3.10+，导入检查只用标准库。当前预期 integrity_valid=true、52 项结构通过、10 项待办、无错误，退出码 2 是研究尚有待办的正常结果。以后使用 --phase resume。
 
 平台传输或空间有限时，可以先使用 Git 的浅层部分克隆和稀疏检出，只取 docs 与上述完整接续目录；具体命令见根 START_HERE.md。查阅其它历史资料时再增补所需目录。
 
@@ -51,16 +51,9 @@ python3 -B tools/verify_handoff.py --phase intake
 
 ## 4. 先做什么
 
-先核对并补登记无直流四周期 source 已有的同版局部双审。
-然后对四份停机前稿件进行独立审查：
+先完整阅读 research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/README.md 和当前 CLOSURE_LEDGER.json。四周期补登记、γ<b、谱 q*>0.98009420、短对数半窗口、A 第十至十三档、近一显式尾、A-L2.3 新下界以及 BP.3 的同版审查已经完成，不重复按旧停机计划从头做。
 
-- A3 第十档下端认证；
-- matched row 放宽条带条件 γ<b 的稿件；
-- 真实物理谱阈值 q*>0.9795 的证书；
-- 短对数深度的二倍时间窗率稿件。
-
-按接手卡区分已有受审子结论、作者稿和看板候选。子结论通过不等于父题闭合。
-再按详细计划的 A 两条和 B 三条共享研究方向，处理实际未解证明。每条线都已有精确文件入口、首个未证步骤、依赖和验收要求，先继承这些材料。
+继续准确缺口：A3.4 的 exp(10^-48)<λ<1.0527；固定根式无限临界常数和 [3/2,2] 内的准确低谷指数；一般 actual G 的 matched-row 中间深度和超预算联合路径；非周期/多频 source 物理必要率；上下界同域配对。已有作者新稿须先看它是否有新双审，再决定作为定理还是候选。保留原题全部条件与量词。
 
 ## 5. 数学与研究纪律
 

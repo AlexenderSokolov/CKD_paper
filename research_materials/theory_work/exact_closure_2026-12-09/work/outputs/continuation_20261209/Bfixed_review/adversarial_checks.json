@@ -1,0 +1,20 @@
+{
+  "four_phase": {
+    "backwards_squared": "210489099806723052663/77371252455336267181195264",
+    "haar_checks": 26,
+    "monotonicity_checks": 104,
+    "source_physical_last": "-561361139/1099511627776",
+    "two_sided_lag_checks": 360
+  },
+  "irrational_pair": {
+    "L0_at_T0": 196526003551103155213214352,
+    "N_at_T0": 4722366482869645213696,
+    "T0": 4722366482869645213697,
+    "earlier_tested_dyadic_values": 11,
+    "passing_dyadic_test": 12
+  },
+  "restricted_orbit": {
+    "mode_and_endpoint_checks": 945,
+    "reduced_period": 6
+  }
+}

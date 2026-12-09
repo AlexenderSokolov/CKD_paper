@@ -1,0 +1,69 @@
+{
+  "question": "A3.4",
+  "author": "research_aexp",
+  "status": "partial parent; intermediate interval unresolved",
+  "unresolved_expanding_interval": "exp(10^-48) < lambda < 1.0527",
+  "physical_success_point_retained": "1.743 < lambda* < 1.744 in first band",
+  "scope": {
+    "theorem_band10.md": "both errors tend to infinity on [1.0682,1.0758]; four primary zeros; includes the full tenth band",
+    "theorem_bands11_13.md": "both errors tend to infinity on [1.0527,1.0682]; fourteen additional primary zeros; with the preceding result covers bands 11–13",
+    "explicit_high_band_threshold.md": "both errors unbounded on every fixed 0<log(lambda)<=10^-48, at strict bands and ties; uses section 3 of eventual_failure_high_bands.md, continuum_pole.py and fourier_line.py",
+    "eventual_failure_high_bands.md": "separate existential fixed-system theorem, uniformly for all sufficiently high bands",
+    "high_band_gaussian_window.md": "earlier true moving-window peak estimate",
+    "centered_gaussian_transport.md": "earlier two-slot fixed-mesh interface",
+    "strong_fourier_line.py": "optional stronger compact-frequency certificate for later threshold tightening; no larger parameter range claimed here"
+  },
+  "reproduction": {
+    "working_directory": "work/outputs/continuation_20261209/Aexp",
+    "prerequisites": [
+      "Python 3 standard library",
+      "C compiler + GMP headers + MPFI and MPFR shared libraries for the finite-band checks"
+    ],
+    "commands": [
+      "python3 -B audit_J_grid.py",
+      "python3 -B certify.py all",
+      "python3 -B certify_traces.py",
+      "python3 -B multi_band_cover.py 1.0621 1.0682 50",
+      "python3 -B multi_band_cover.py 1.057 1.0621 60",
+      "python3 -B multi_band_cover.py 1.0527 1.057 60",
+      "python3 -B multi_band_traces.py certify 11",
+      "python3 -B multi_band_traces.py certify 12",
+      "python3 -B multi_band_traces.py certify 13",
+      "python3 -B continuum_pole.py",
+      "python3 -B fourier_line.py"
+    ],
+    "notes": "Compare the three multi_band_cover stdout results to their respective listed logs. The narrow-box verifier reads those logs and independently verifies endpoint signs and signed second traces. All listed commands executed successfully as author."
+  },
+  "sha256": {
+    "audit_J_grid.py": "4184a1a3d7bdd3f71384fd8d4f6f143931891a2b07e37ab834e0586308fa28f4",
+    "band10_J.log": "f3b4edd1ff4e66e1f7c2820c9a570c1af2b6be0886921f47bcd6d0887e8b77d4",
+    "band10_cover.log": "4cdd4ff51b203f8d394eb07cafbdb4b36233591bd8ad67af6bb52cff21491b23",
+    "band10_locators.txt": "000036f77babfe0da3360d859926685d16d304a1dfdf2a0b8f65ab1d44b0852c",
+    "band10_traces.log": "033024081f2ec5db25b55e315f7ffddba552eabc627d68e9e046d8c639d330a2",
+    "band11_cover.log": "86da1f4a8d836cc2b6823286a4e83a25d01a7e7776d912dde46344181e0a0b57",
+    "band11_locators.txt": "551ea4c90b5dac942b0454126bd2539eefc2ce9aab7dcb5cd4672c14130affe4",
+    "band11_traces.log": "8f07e8d5a75f85a32bac97050daabd027fac6fecf29f3d48a97f3ad8d088cf97",
+    "band12_cover.log": "f1f5f6a44a85981d5f829c57c363055be10100af6b9cfebb79b7c51d6f550278",
+    "band12_locators.txt": "32a86463d3b070398874cacbb2b46518651e6e9f4b404b2d790786d7a992549e",
+    "band12_traces.log": "3b1996430b41579e93da96117e3a1fa42e6d95a187a661fefeda37befbc2895f",
+    "band13_cover.log": "9e4cc8bf943d83db0c2538f81a0c1906b317923fc6cb9158a05a429bb5a01322",
+    "band13_locators.txt": "82f4f9d2cc26d2ac085bf9264038f6c7df728ca7eccc479b40e039da7137b12d",
+    "band13_traces.log": "6630f022d92d8c0b3172d135974171628f0500d12f64d0006edc7532d441dfa7",
+    "centered_gaussian_transport.md": "2324484b70c573ff684b81fd0cb93181d0393f39bbb2c0d470c98447f01631fe",
+    "certified_prefix.c": "fdf2533fbd4f1fa6110914d52a46556a268057d9392ede3e40c7c54ced3befbb",
+    "certify.py": "b0aee23b0cbf0ce0af240b0679fcb1fea0cbc8ea854e9b97ca22e7d7034d7719",
+    "certify_traces.py": "c5a1ed36e783b13c5319288810e61d7d41792c38b8946dd7291cfe29103f9d6c",
+    "continuum_pole.py": "7a3c2c7a5edd9a3b093e6ca6902b47dd3cbaa0161d2a260accd7dd169836ad63",
+    "eventual_failure_high_bands.md": "faaf3aa6031fd623b882af5369b375237750654008a5f707361fcdab7e64fbdd",
+    "explicit_high_band_threshold.md": "52ca2fea1846408033d7a3c17239fadd328a7d5a500178d6adeec2e126655733",
+    "fourier_line.py": "6e8ca3df68e08c66d2ac099c774f75434e7f159b0ef081deff72c93c088fbf3c",
+    "high_band_gaussian_window.md": "ec8672100ac38949308984665432383a24446031244fb7d988a9bf397b502200",
+    "locate_roots.py": "218917b940fe6c722d9cb67458f77bea5b3732c03f42cd19c5640c3617c8c27f",
+    "multi_band_cover.py": "319a0004f9083a7d72778e2a2667a5ae268191919d76062904d0fef38f7becd4",
+    "multi_band_traces.py": "997bb2ac9e8cb9a9d93ddcb8133cf621ecf4dc7dc7074bc8672063f0653bcd29",
+    "report.md": "bed77ec0cf77e3fe51c906a07549b453bae8d33499daff048b4f57b21fb74223",
+    "strong_fourier_line.py": "4d96d0844bfff2cd0567677a1e08f7057b5d100d2ec8666f1e2ae0f4e8b6f7cb",
+    "theorem_band10.md": "6adaa61dc2542107bbef8c722c3d01bfdcf389f1b71823d563a34d32d975523e",
+    "theorem_bands11_13.md": "f33d7ff5bf5d375e1bfd352f9ea237c38c39c0519b0723e1437969c03f2f733b"
+  }
+}

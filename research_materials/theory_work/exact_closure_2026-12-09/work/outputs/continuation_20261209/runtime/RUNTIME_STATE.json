@@ -7,59 +7,34 @@
   "activities": [
     {
       "agent": "/root",
-      "role": "controller, research and independent review",
-      "task": "integration / Bwindow / remaining arithmetic",
+      "role": "controller and independent review",
+      "task": "evidence integration, remaining arithmetic, publication",
       "state": "RUNNING"
     },
     {
-      "agent": "/root/research_aexp",
-      "role": "mathematical research",
-      "task": "A3.4 all-high-band bridge",
-      "state": "RUNNING"
-    },
-    {
-      "agent": "/root/review_aexp_band10",
-      "role": "independent review",
-      "task": "Bspectral certificate",
+      "agent": "/root/review_aexp_high",
+      "role": "author of separate new continuation",
+      "task": "A3.4 intermediate bridge in Abridge",
       "state": "RUNNING"
     },
     {
       "agent": "/root/research_bfixed",
       "role": "mathematical research",
-      "task": "BP.3 effective source tail",
+      "task": "general matched-row central resolvent in Buniform",
       "state": "RUNNING"
     },
     {
-      "agent": "/root/research_bstrip",
-      "role": "equation reviewer",
-      "task": "gamma<b",
-      "state": "COMPLETED"
-    },
-    {
-      "agent": "/root/review_bstrip",
-      "role": "adversarial reviewer",
-      "task": "gamma<b",
-      "state": "COMPLETED"
-    },
-    {
-      "agent": "/root/review_bwindow_equations",
-      "role": "equation reviewer",
-      "task": "short-log half-window",
-      "state": "COMPLETED"
-    },
-    {
-      "agent": "/root/research_bspectral",
-      "role": "spectral author and separate Bwindow nonauthor reviewer",
-      "task": "spectral author result / Bwindow adversarial review",
-      "state": "COMPLETED"
+      "agent": "/root/review_bfixed_full",
+      "role": "author of separate new continuation",
+      "task": "nonperiodic/multifrequency source physical depth in Bnecessary",
+      "state": "RUNNING"
     }
   ],
   "next_actions": [
-    "Complete independent spectral certificate audit",
-    "Continue all-high-band fixed-parameter transport",
-    "Solve general BP.3 all-late threshold",
-    "Determine fixed radical arithmetic endpoint and low envelope",
-    "General matched-row strong-divisor and physical path necessary rates"
+    "Close actual A3.4 intermediate parameter gap",
+    "Bound general matched-row central resolvent without divisor assumption",
+    "Prove nonperiodic source physical necessary-depth paths",
+    "Determine infinite radical critical constant and exact lower exponent"
   ],
   "research_complete": false,
   "completed_recovery_actions": [
@@ -72,7 +47,17 @@
     "B3.4/source-quarter-turn-no-dc",
     "B3.6/matched-row-gamma-lt-b",
     "B3.6/physical-short-log-half-window",
-    "A3.4/complete-tenth-band"
+    "A3.4/complete-tenth-band",
+    "B3.6/physical-qstar-lower-0.98009420",
+    "A3.4/complete-bands11-13",
+    "A3.4/fixed-h-at-most-1e-48-unboundedness",
+    "A-L2.3/curved-mass-all-integer-lower",
+    "A-L2.3/exact-finite-height-2^1024"
   ],
-  "snapshot_notice": "Agent statuses are a point-in-time record, not a claim of persistent background execution after a turn."
+  "snapshot_notice": "Agent statuses are a point-in-time record, not a claim of persistent background execution after a turn.",
+  "current_accepted": 52,
+  "current_pending": 10,
+  "newly_closed_parent_questions": [
+    "BP.3"
+  ]
 }

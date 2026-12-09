@@ -33,3 +33,13 @@
 - P-spectral: root equation/source audit and independent analytic-budget checks PASS; full certificate replay byte-identical. Separate adversarial review running.
 
 - Publication check: git whitespace check reports only one extra blank line at the end of the already hash-bound Bstrip adversarial note. Preserved its accepted bytes; no mathematical or executable change is involved.
+
+- P-spectral complete as scoped: both distinct nonauthor reviews PASS, all bindings checked. The adversarial reviewer independently evaluated the full uncompressed 192^4 final interactions and carried through state and Haar errors. Accepted q*>0.98009420; full edge and parent remain open.
+- Checkpoint 01 published to research/continuation-20261209 as d87d2e05f856c35fdcea61930ad5f751796f411d; remote branch and exact tree verified. Existing Notion page received the actual research checkpoint entry.
+
+- M-Bfixed complete: all-ranks source threshold plus the actual-G solver tail passed independent full-contract equation and adversarial reviews. BP.3 is PROVED. The prior partial entry is archived intact; the frozen contract is unchanged. Gate now 52 accepted / 10 pending, no errors.
+- M-Aexp: independently accepted the whole [1.0527,1.0682] interval and 14 secondary traces, plus every fixed 0<log(lambda)<=1e-48 unboundedness theorem. The finite intermediate gap remains explicit.
+- M-Asharp: both nonauthor reviews accepted the all-integer curved-mass lower bound and the independent all-height-through-2^1024 arithmetic certificate. Radical lower exponent is [3/2,2]; infinite critical sign and exact lower envelope remain unresolved.
+- Active continuation: Abridge moderate-mesh proof; Buniform actual matched-row central resolvent; Bnecessary nonperiodic physical source depth. No author candidate from these active directories is counted as accepted.
+
+- Checkpoint 02 navigation: 168 links resolved against the complete Git index (including paths omitted by sparse checkout). No missing target. One trailing-whitespace line in the already hash-bound BP.3 author proof is preserved without modifying reviewed bytes; no unbound whitespace issue remains.

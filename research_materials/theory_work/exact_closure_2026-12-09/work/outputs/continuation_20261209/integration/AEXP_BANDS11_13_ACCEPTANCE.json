@@ -1,0 +1,46 @@
+{
+  "question_id": "A3.4",
+  "question_sha256": "a9ca7293f60cf9ba1bac5a67a7188e75d2ae9fb68311e4875fe1dea3f51818f0",
+  "parent_status": "PARTIAL",
+  "answers_original_contract": false,
+  "scope": "For all fixed lambda in [1.0527,1.0682], both actual residual magnitudes tend to infinity along all integer slots. Exactly 14 simple primary roots; the conditional secondary trace at each has the primary derivative sign. With the already accepted tenth-band upper overlap this covers full bands 11–13 and their ties.",
+  "proof": {
+    "path": "outputs/continuation_20261209/Aexp/theorem_bands11_13.md",
+    "sha256": "f33d7ff5bf5d375e1bfd352f9ea237c38c39c0519b0723e1437969c03f2f733b"
+  },
+  "authors": [
+    "/root/research_aexp"
+  ],
+  "reviewers": [
+    "/root",
+    "/root/review_aexp_high"
+  ],
+  "review_records": [
+    {
+      "path": "outputs/continuation_20261209/Aexp_high_review/root_bands_equation_review.json",
+      "sha256": "35d8df8d676d8365415c224d8432949a9ec9de58da11ab239bbbd68cb5cc2255"
+    },
+    {
+      "path": "outputs/continuation_20261209/Aexp_high_review/bands_adversarial_review.json",
+      "sha256": "8d004f40cf343dcff5dcbec3e0385656964b53a02ff6cb394a9a437a5da76a12"
+    }
+  ],
+  "all_bound_hashes_verified": true,
+  "unresolved_remainder": "exp(10^-48) < lambda < 1.0527 on the expanding branch",
+  "independent_evidence": {
+    "outputs/continuation_20261209/Aexp_high_review/centered_cover.py": "91b89cc48a67bacdf5135b09da3d6f7305ebc44d0efdcdf2facddf6e20084fa9",
+    "outputs/continuation_20261209/Aexp_high_review/secondary.py": "1eac2a5dbab4eeb264fa46d7c9f9abaa3d81e0e548ee0a1326be6d8f353c4298",
+    "outputs/continuation_20261209/Aexp_high_review/band11_cover_replay.log": "86da1f4a8d836cc2b6823286a4e83a25d01a7e7776d912dde46344181e0a0b57",
+    "outputs/continuation_20261209/Aexp_high_review/band11_traces_replay.log": "8f07e8d5a75f85a32bac97050daabd027fac6fecf29f3d48a97f3ad8d088cf97",
+    "outputs/continuation_20261209/Aexp_high_review/centered_cover_11.json": "0989787799b662fe0797727e872b931d58e6049f1a4a415feff9a48bd07a930f",
+    "outputs/continuation_20261209/Aexp_high_review/secondary_11.json": "9b728ea90e5ddda2f7e3b1ef08423266293bafd29d4ed8c0d479bd5a88b194b4",
+    "outputs/continuation_20261209/Aexp_high_review/band12_cover_replay.log": "f1f5f6a44a85981d5f829c57c363055be10100af6b9cfebb79b7c51d6f550278",
+    "outputs/continuation_20261209/Aexp_high_review/band12_traces_replay.log": "3b1996430b41579e93da96117e3a1fa42e6d95a187a661fefeda37befbc2895f",
+    "outputs/continuation_20261209/Aexp_high_review/centered_cover_12.json": "506c9a42e87f71fce21133d31bf4e17bcd46aa9126c9e84978192a67c23c47e0",
+    "outputs/continuation_20261209/Aexp_high_review/secondary_12.json": "b1372ffb3cb111f88eca095e7b62922cd8a57ae2def376e884989667dd8cced1",
+    "outputs/continuation_20261209/Aexp_high_review/band13_cover_replay.log": "9e4cc8bf943d83db0c2538f81a0c1906b317923fc6cb9158a05a429bb5a01322",
+    "outputs/continuation_20261209/Aexp_high_review/band13_traces_replay.log": "6630f022d92d8c0b3172d135974171628f0500d12f64d0006edc7532d441dfa7",
+    "outputs/continuation_20261209/Aexp_high_review/centered_cover_13.json": "5a8059de9aa4bee9cdce8e111c39fc9bcc30cf582cc8ca025d63c8a576ae1917",
+    "outputs/continuation_20261209/Aexp_high_review/secondary_13.json": "1163d24af156e19087a51ef0c104dad30a5510287ba4eb9b2292026cd2295c9e"
+  }
+}

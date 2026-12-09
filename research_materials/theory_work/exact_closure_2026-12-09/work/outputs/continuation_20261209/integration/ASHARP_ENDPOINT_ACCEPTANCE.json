@@ -1,0 +1,39 @@
+{
+  "question_id": "A-L2.3",
+  "question_sha256": "545349d87ac7d7d684c7562995c7007311256c317bdc3f04c5cce6ce44787fd5",
+  "parent_status": "PARTIAL",
+  "answers_original_contract": false,
+  "scope": "Fixed-radical finite minimum at all heights through 2^1024, signed minimizing vector, ordinary transference in both directions, one-way implication to multiplicative Littlewood, and power imbalance exclusion.",
+  "proof": {
+    "path": "outputs/continuation_20261209/Asharp/radical_endpoint.md",
+    "sha256": "7ef8c5d47fe9f47ebb86a97e586dfa39b3443fe5e7292856e65e34fc78b13ff1"
+  },
+  "authors": [
+    "/root/review_aexp_band10"
+  ],
+  "reviewers": [
+    "/root",
+    "/root/review_asharp"
+  ],
+  "review_records": [
+    {
+      "path": "outputs/continuation_20261209/Asharp_review/endpoint_root_equation_review.json",
+      "sha256": "70c3793c01a14df03020b17990b33a5cb921ec343df21b76f4d0e725cd2403f7"
+    },
+    {
+      "path": "outputs/continuation_20261209/Asharp_review/endpoint_adversarial_review.json",
+      "sha256": "236a4df2057e186800506842b8e8a88923fa4695100c41ce8e0f35fed288f151"
+    }
+  ],
+  "all_bound_hashes_verified": true,
+  "independent_evidence": {
+    "outputs/continuation_20261209/Asharp_review/adversarial_review.md": "a717d3303826f608a3a061ae90c65f19beff2eb880a0bbe0ccf957ffe3cc7715",
+    "outputs/continuation_20261209/Asharp_review/independent_endpoint.py": "e807332b623baa0ff700d85eba3bb64108541313ac07f328d81d25c99d6ee04f",
+    "outputs/continuation_20261209/Asharp_review/independent_endpoint_result.json": "ea971a6f61d4c1fc7a99691135140e235f8d3ea3fcc18770db2eb23205f8fcb1"
+  },
+  "unresolved_findings": [
+    "Critical peak sign for the infinite fixed radical pair",
+    "Exact matching low envelope for the fixed original physical system",
+    "Full original family-by-family sharpness contract"
+  ]
+}

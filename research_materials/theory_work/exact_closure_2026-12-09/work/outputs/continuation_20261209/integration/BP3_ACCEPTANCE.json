@@ -1,0 +1,38 @@
+{
+  "question_id": "BP.3",
+  "question_sha256": "3839df321075dc40f09eb0eb2aafd155de5cdb002ec41429ec122f012269fafe",
+  "parent_status": "PROVED",
+  "answers_original_contract": true,
+  "scope_changed": false,
+  "primary_artifact": {
+    "path": "outputs/continuation_20261209/Bfixed/source_all_ranks_v01.md",
+    "sha256": "5d7ef88f3036de8e988f1adf2da642f8a9f834dab05a1c286432eb5236446db6"
+  },
+  "author_ids": [
+    "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d",
+    "/root/research_bfixed"
+  ],
+  "reviewers": [
+    "/root",
+    "/root/review_bfixed_full"
+  ],
+  "review_records": [
+    {
+      "path": "outputs/continuation_20261209/Bfixed_review/root_equation_review.json",
+      "sha256": "3d089afe0ccf762f2c38722ff39b33aa62308bc42694eda7f679f6185e06c600"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bfixed_review/adversarial_review.json",
+      "sha256": "14b2fabe8d0c3c1270519ea0e23509479e6b1ebdd5c2a58d47f2d35e3879e28d"
+    }
+  ],
+  "previous_entry": {
+    "path": "outputs/continuation_20261209/integration/BP3_PRE_CLOSURE_ENTRY.json",
+    "sha256": "dc998dbf2594c27bd56a8675fbbc1e11e38a1faa6946f24df88abfee48ef97f8"
+  },
+  "all_required_artifact_hashes_verified": true,
+  "mathematical_scope": "Full frozen BP.3: effective actual-source all-late threshold at every finite frequency rank; actual-G matched-row all-deep solver tail; explicit nonnormal prefix dependence; valid short/deep total-error union. General intermediate paths remain separate B3.3.",
+  "new_registered_parent_count": 52,
+  "registered_total": 62,
+  "notice": "This accepts only BP.3, not the distinct universal intermediate-depth or necessity questions."
+}

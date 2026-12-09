@@ -1,6 +1,6 @@
 # CKD 仓库导航 · 2026-12-09
 
-**接续研究从 [仓库当前入口](../START_HERE.md) 和 [课题总览](CKD_Project_Overview_2026-12-09.md) 开始。** 当前问题是无噪二阶 CKD 在哪些条件下能够预测、恢复算子，以及达到给定精度需要多少历史和深度。冻结的 62 道原题中，51 项已通过结构验收，尚余 8 项数学题和 3 项整合题，项目状态为 **INCOMPLETE**。普通 Transformer 的冻结模型补充实验已于 12 月 5 日收尾。两条线各有自己的证据和完成标准。
+**接续研究从 [仓库当前入口](../START_HERE.md) 和 [课题总览](CKD_Project_Overview_2026-12-09.md) 开始。** 最新证明、独立审查与准确缺口见 [实际续研入口](../research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/README.md)。当前问题是无噪二阶 CKD 在哪些条件下能够预测、恢复算子，以及达到给定精度需要多少历史和深度。冻结的 62 道原题中，52 项已通过结构验收，尚余 7 项数学题和 3 项整合题，项目状态为 **INCOMPLETE**。普通 Transformer 的冻结模型补充实验已于 12 月 5 日收尾。两条线各有自己的证据和完成标准。
 
 ## 第一次接手
 
@@ -43,7 +43,7 @@
 | **12 月 6 日，两份理论报告** | [Gemini 原始 Word](../research_materials/external_reviews/2026-12-06/01_Gemini_CKD_Theory_Convergence.docx) 与 [逐项数学审查全文](../research_materials/external_reviews/2026-12-06/02_CKD_Mathematical_Review_Full.md) 记录原意见及分歧。[双报告说明](../research_materials/external_reviews/2026-12-06/README.md) 给出版本、哈希及 REC-08/REC-10 的编号勘误。 |
 | **12 月 7 日，首轮结果与独立复核** | [首轮结果](../research_materials/theory_work/noiseless_swarm/FINAL_REPORT.md) 留存送审时的表述。[独立复核](../research_materials/reviews/2026-12-07/CKD_L1-L4_Review_2026-12-07.md) 与 [勘误及补证](../research_materials/reviews/2026-12-07/CKD_Proof_Corrections_2026-12-07.md) 说明 L1–L4 的声明域、联合深度 B 的替换证明和 L4 指数改进。具体原件见 [131 文件导入清单](../research_materials/reviews/2026-12-07/IMPORT_MANIFEST.json) 与 [复算日志](../research_materials/reviews/2026-12-07/audit_work/fresh_logs/summary.json)。 |
 | **12 月 7 日，第二轮计划、返回成果及其审计** | [当时的精化计划](../research_materials/theory_work/exact_refinement_2026-12-07/README.md) 记录 A/B/C 原分工。执行后的 [A0/A1、B0/B1、C0/C1 六项返回成果](../research_materials/theory_work/exact_closure_2026-12-09/work/inputs/round2/results/README.md) 和 [第二轮独立审计](../research_materials/theory_work/exact_closure_2026-12-09/work/inputs/CKD_Exact_Refinement_Audit_2026-12-07.md) 已随 12 月 9 日包收存，涵盖两频可见率、真实单频传播改进、有限样本包络及辅助诊断勘误。旧计划所写“尚未启动”仅指其编制时间。 |
-| **12 月 9 日，停机时的原执行状态** | [原执行端完整工作树](../research_materials/theory_work/exact_closure_2026-12-09/work/) 保存返回的 969 个文件，含合同、冻结输入、已审证明与待审稿。[正式账本](../research_materials/theory_work/exact_closure_2026-12-09/work/outputs/CLOSURE_LEDGER.json) 给出 R0 5/5、A 15/17、B 10/16、C 21/21、I0 0/3。51 项包括 42 PROVED、3 CLASSIFIED、4 FIXED、2 INTEGRATED。旧 RESUME、运行日志及停止回执按原时间解释。 |
+| **12 月 9 日，停机时的原执行状态** | [原执行端完整工作树](../research_materials/theory_work/exact_closure_2026-12-09/work/) 保存返回的 969 个文件，含合同、冻结输入、已审证明与待审稿。停机时账本记录 R0 5/5、A 15/17、B 10/16、C 21/21、I0 0/3；当前账本已随实际续研增量更新。51 项包括 42 PROVED、3 CLASSIFIED、4 FIXED、2 INTEGRATED。旧 RESUME、运行日志及停止回执按原时间解释。 |
 | **12 月 9 日，跨平台接续** | [交接目录](../research_materials/theory_work/exact_closure_2026-12-09/) 共 1,015 个文件，含上述原件；[逐文件移交清单](../research_materials/theory_work/exact_closure_2026-12-09/TRANSFER_MANIFEST.json) 与 [导入核验](../research_materials/theory_work/exact_closure_2026-12-09/audit/INTAKE_VERIFICATION.json) 用于确认完整性。[导入时逐题状态](../research_materials/theory_work/exact_closure_2026-12-09/provenance/QUESTION_STATUS_AT_IMPORT.csv) 与 [开放原合同](../research_materials/theory_work/exact_closure_2026-12-09/provenance/OPEN_ORIGINAL_CONTRACTS.json) 可作基准。当前采用仓库版提示词接续现有账本；原包的外层 05 启动词保留 ZIP 交付来源，内层 work 的旧初始化模板只用于历史追溯。 |
 
 ## 按需要核验

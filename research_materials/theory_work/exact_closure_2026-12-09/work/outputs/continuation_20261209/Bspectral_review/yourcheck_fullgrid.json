@@ -1,0 +1,22 @@
+{
+  "evaluation": "all 192^4 query-source combinations, uncompressed",
+  "fraction_bits": 61,
+  "candidate_digest": "56fd1047a988803df1240ff90f11c71b15ac7bdee91541c2d15d62537b8bd984",
+  "candidate_direct_J_e28": [
+    -48123305014,
+    -47919165939
+  ],
+  "true_Haar_J_e28": [
+    -56700522380,
+    -39341948573
+  ],
+  "direct_den_error_up_e24": 2304303,
+  "direct_numerator_error_up_e24": 1301604,
+  "compressed_den_discrepancy_up_e22": 36054,
+  "compressed_final_action_discrepancy_up_e20": 854617,
+  "grid_state_contribution_up_e28": 662003194,
+  "haar_contribution_up_e28": 7915214173,
+  "residual_sup_up_e14": 219038545,
+  "direct_balance_mass_up_e12": 2313158705,
+  "true_mass_lower_e24": 197640630
+}

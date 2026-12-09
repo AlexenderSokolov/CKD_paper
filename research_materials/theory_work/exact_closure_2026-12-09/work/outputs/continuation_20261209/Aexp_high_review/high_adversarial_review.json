@@ -1,0 +1,53 @@
+{
+  "question_id": "A3.4",
+  "covered_questions": {
+    "A3.4": "a9ca7293f60cf9ba1bac5a67a7188e75d2ae9fb68311e4875fe1dea3f51818f0"
+  },
+  "proof_path": "outputs/continuation_20261209/Aexp/explicit_high_band_threshold.md",
+  "proof_sha256": "52ca2fea1846408033d7a3c17239fadd328a7d5a500178d6adeec2e126655733",
+  "reviewer": "/root/review_aexp_high",
+  "reviewer_id": "/root/review_aexp_high",
+  "review_role": "adversarial_audit",
+  "authors_excluded": [
+    "/root/research_aexp"
+  ],
+  "independence_confirmed": true,
+  "reviewer_participated_in_author_proof": false,
+  "verdict": "PASS",
+  "scoped_verdict": "PASS",
+  "subtheorem_verdict": "PASS",
+  "parent_status": "PARTIAL",
+  "answers_original_contract": false,
+  "scope": "Every fixed 0 < h=log(lambda) <= 10^-48, including all ties there: both actual |r_t|/lambda^(t+1) and |r_t| are unbounded. This certification is for unboundedness, with no all-slot divergent asymptotic.",
+  "unresolved_remainder": "exp(10^-48) < lambda < 1.0527 on the expanding branch",
+  "review_note_path": "outputs/continuation_20261209/Aexp_high_review/high_review.md",
+  "review_note_sha256": "0f9983fc949c396fac5dbf7b5f37a00b74bcf2bcc925f5ee026c49067bd3c132",
+  "checks": [
+    "Derived shifted causal Gaussian row from physical fixed-G source and square summability from the per-trajectory bounded-relative contradiction hypothesis.",
+    "Checked Gram Fourier window, separation, Schur deletion, inverse bound, energy/prefix constants and exponential tail in (1); used only section 3 of the earlier semigroup manuscript.",
+    "Replayed both rational Fourier scripts, independently enclosed the pole and the 225 compact multiplier samples by Simpson quadrature, certified contiguous frequency chords with a uniform second derivative bound, verified rotated high-frequency rays, nonzero true source moment (2).",
+    "Derived complete adjacent-row interpolation including the current partial cell; verified weighted Young and the global tail split in (3), conorm absorption, Laplace functional and the fixed-parameter contradiction."
+  ],
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/Aexp/FROZEN_REPRODUCTION.json": "e92c4bf037bfdfa2b27d493094252e7136f53956992ad9c1087103c3cd25f431",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/A_L1_L2_ALL_REMAINING.md": "a0349d35f28a6b4b387a4add98354ede3f41ebca27d7d36b8246a7cb92aeab72",
+    "outputs/theory/A3.md": "5db9edf9ca6e1858bf9a1e21d4e53964b145744da63d91e2b6f6c7cc91218588",
+    "outputs/theory/A3_growth.md": "fdc87ec0b9cbeb64ade7645900e5d9f085c9263bfa3b82fc3a460b17fcdca6d0",
+    "outputs/continuation_20261209/Aexp/explicit_high_band_threshold.md": "52ca2fea1846408033d7a3c17239fadd328a7d5a500178d6adeec2e126655733",
+    "outputs/continuation_20261209/Aexp/eventual_failure_high_bands.md": "faaf3aa6031fd623b882af5369b375237750654008a5f707361fcdab7e64fbdd",
+    "outputs/continuation_20261209/Aexp/high_band_gaussian_window.md": "ec8672100ac38949308984665432383a24446031244fb7d988a9bf397b502200",
+    "outputs/continuation_20261209/Aexp/continuum_pole.py": "7a3c2c7a5edd9a3b093e6ca6902b47dd3cbaa0161d2a260accd7dd169836ad63",
+    "outputs/continuation_20261209/Aexp/fourier_line.py": "6e8ca3df68e08c66d2ac099c774f75434e7f159b0ef081deff72c93c088fbf3c"
+  },
+  "independent_evidence": {
+    "outputs/continuation_20261209/Aexp_high_review/quadrature.py": "d0bee1dbc3f97cbf9fd62ab193806795b0953ffcbb2dc025d196d4f786d9ea12",
+    "outputs/continuation_20261209/Aexp_high_review/quadrature.json": "80ff03020a92d24c99047009c4d11dc7faf15982dafa51eeffcfa10c6d272ecc",
+    "outputs/continuation_20261209/Aexp_high_review/line_replay.log": "7485456d1a90e9b91bf4a90cf5c4253a1eb2dc7fa91726a2173aa3aa293a8220"
+  },
+  "immutable_snapshot": {
+    "path": "outputs/continuation_20261209/Aexp/FROZEN_REPRODUCTION.json",
+    "sha256": "e92c4bf037bfdfa2b27d493094252e7136f53956992ad9c1087103c3cd25f431",
+    "verified_all_30_author_asset_hashes": true
+  }
+}

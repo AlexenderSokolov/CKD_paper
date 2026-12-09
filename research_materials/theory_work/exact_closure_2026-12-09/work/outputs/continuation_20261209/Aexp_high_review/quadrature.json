@@ -1,0 +1,18 @@
+{
+  "compact_tau": [
+    "0",
+    "7"
+  ],
+  "quadrature_grid_N": 4096,
+  "quadrature_step": "1/256",
+  "certified_F_error": "1/10000",
+  "frequency_samples": 225,
+  "minimum_approximate_chord_distance_squared_floor_e8": 103148954,
+  "compact_multiplier_lower": "2071077/2560000",
+  "pole_center": [
+    "-1.916",
+    "2.816"
+  ],
+  "center_F_modulus_upper": "1/2000",
+  "rouche_radius": "1/50"
+}

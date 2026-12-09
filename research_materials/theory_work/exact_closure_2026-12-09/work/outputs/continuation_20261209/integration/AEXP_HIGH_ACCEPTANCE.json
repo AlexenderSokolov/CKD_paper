@@ -1,0 +1,35 @@
+{
+  "question_id": "A3.4",
+  "question_sha256": "a9ca7293f60cf9ba1bac5a67a7188e75d2ae9fb68311e4875fe1dea3f51818f0",
+  "parent_status": "PARTIAL",
+  "answers_original_contract": false,
+  "scope": "Every fixed 0 < h=log(lambda) <= 10^-48, including all ties there: both actual |r_t|/lambda^(t+1) and |r_t| are unbounded. This certification is for unboundedness, with no all-slot divergent asymptotic.",
+  "proof": {
+    "path": "outputs/continuation_20261209/Aexp/explicit_high_band_threshold.md",
+    "sha256": "52ca2fea1846408033d7a3c17239fadd328a7d5a500178d6adeec2e126655733"
+  },
+  "authors": [
+    "/root/research_aexp"
+  ],
+  "reviewers": [
+    "/root",
+    "/root/review_aexp_high"
+  ],
+  "review_records": [
+    {
+      "path": "outputs/continuation_20261209/Aexp_high_review/root_high_equation_review.json",
+      "sha256": "f6cdf6b039a7947d275b407487332930e8461f8c8d03a7bf66fb8f8682e0db58"
+    },
+    {
+      "path": "outputs/continuation_20261209/Aexp_high_review/high_adversarial_review.json",
+      "sha256": "33d8c9e57b0a02f1700952fe24e9d7497843dfc00907d329119907c5976e5135"
+    }
+  ],
+  "all_bound_hashes_verified": true,
+  "unresolved_remainder": "exp(10^-48) < lambda < 1.0527 on the expanding branch",
+  "independent_evidence": {
+    "outputs/continuation_20261209/Aexp_high_review/quadrature.py": "d0bee1dbc3f97cbf9fd62ab193806795b0953ffcbb2dc025d196d4f786d9ea12",
+    "outputs/continuation_20261209/Aexp_high_review/quadrature.json": "80ff03020a92d24c99047009c4d11dc7faf15982dafa51eeffcfa10c6d272ecc",
+    "outputs/continuation_20261209/Aexp_high_review/line_replay.log": "7485456d1a90e9b91bf4a90cf5c4253a1eb2dc7fa91726a2173aa3aa293a8220"
+  }
+}

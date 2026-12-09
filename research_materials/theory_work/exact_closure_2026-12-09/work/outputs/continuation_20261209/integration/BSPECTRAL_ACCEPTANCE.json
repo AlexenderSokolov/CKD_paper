@@ -1,0 +1,49 @@
+{
+  "id": "B3.6/physical-spectrum-098009420",
+  "state": "ACCEPTED_SUBTHEOREM",
+  "date": "2026-12-09",
+  "author_ids": [
+    "/root/research_bspectral"
+  ],
+  "primary_artifact": {
+    "path": "outputs/continuation_20261209/Bspectral/report.md",
+    "sha256": "cb8f79f5b3488ea2a7ff7838826bc3dfb7be3c459e54eef41f4e292a44ac9e31"
+  },
+  "accepted_scope": "Fixed cubic two-frequency system, its actual mixed G and first physical next-slot output. Depth-96 true Haar moment negative at x=.01990580, hence q*>.98009420. Also directly verifies .0205 and .025 thresholds. Two-stage order of limits only.",
+  "reviews": [
+    {
+      "path": "outputs/continuation_20261209/Bspectral_review/root_equation_review.json",
+      "sha256": "bacc98b821b205989fea9a8cfe0576088be4abef261a828948cb5ea355f66e11",
+      "reviewer_id": "/root",
+      "review_role": "equation_audit",
+      "review_note_path": "outputs/continuation_20261209/Bspectral_review/root_equation_review.md",
+      "review_note_sha256": "9755494d95bbed845b5962031fca6c70f409c77fae6f596d78d36832875f316b",
+      "subtheorem_verdict": "PASS",
+      "receipt_top_level_verdict": "PASS"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bspectral_review/adversarial_review.json",
+      "sha256": "d83ba0f9a1cc5fa524fe51f9d30d2bb095e13391581aefaba8b6d8f903a13923",
+      "reviewer_id": "/root/review_aexp_band10",
+      "review_role": "adversarial_audit",
+      "review_note_path": "outputs/continuation_20261209/Bspectral_review/adversarial_review.md",
+      "review_note_sha256": "271e11a6d1a38031cc4228a23ec87fd59e52b0405c2f7844f1330267ca1775e0",
+      "subtheorem_verdict": "PASS",
+      "receipt_top_level_verdict": "NEEDS_REVISION"
+    }
+  ],
+  "reviewer_independence_verified": true,
+  "independent_certificate": "Directed integer compressed full-grid filtering, checked against a separate uncompressed full192^4 interaction moment with independent half-angle tables and exact integer dots; both include true balance and Haar transfer.",
+  "parent_questions": [
+    "B3.6"
+  ],
+  "parent_state_after": "PARTIAL",
+  "answers_original_contract": false,
+  "not_covered": [
+    "Exact lower spectral support edge",
+    "Prescribed joint paths or necessary depth derived from the spectral witness alone",
+    "An unqualified full-vector rate statement from this first-output certificate alone"
+  ],
+  "historical_qualification": "Rebuilding the original binary64 budget is conditional on its stated arithmetic model. The new integer witness and its direct grid cross-check do not require that historical model.",
+  "registered_by": "/root"
+}

@@ -442,7 +442,7 @@
       "question_sha256": "a9ca7293f60cf9ba1bac5a67a7188e75d2ae9fb68311e4875fe1dea3f51818f0",
       "answers_original_question": false,
       "scope_changed": false,
-      "answer_summary": "k=9 五根证书通过静态对抗与完整独立复算；该档含左侧并列点的两类误差均发散。第 10 档的一个闭区间内主迹严格负、两类误差发散，已过双审及 48 节点独立复算。充分近一的共零必要界及带符号缩减已双审；第 10 档剩余参数及更高档仍开放。 本次新同版双审闭合完整第十档及扩大闭区间 [1.0682,1.0758]：四个主迹真根均有非零次主迹，两个真实误差沿全整数趋无穷。已接受结果留下的参数域为 (1,1.0682)；后续更高档稿与瞬态估计另审，父题保持 PARTIAL。",
+      "answer_summary": "k=9 五根证书通过静态对抗与完整独立复算；该档含左侧并列点的两类误差均发散。第 10 档的一个闭区间内主迹严格负、两类误差发散，已过双审及 48 节点独立复算。充分近一的共零必要界及带符号缩减已双审；第 10 档剩余参数及更高档仍开放。 本次新同版双审闭合完整第十档及扩大闭区间 [1.0682,1.0758]：四个主迹真根均有非零次主迹，两个真实误差沿全整数趋无穷。已接受结果留下的参数域为 (1,1.0682)；后续更高档稿与瞬态估计另审，父题保持 PARTIAL。 本次双审另接受全区间 [1.0527,1.0682] 的第十一至十三档及全部 14 个主迹零点的次主迹严格分离；并接受每个固定 0<log λ≤10^-48 的绝对/相对残差无界定理（不声称逐槽趋无穷）。当前明确剩余 exp(10^-48)<λ<1.0527，父题仍 PARTIAL。",
       "author_ids": [
         "chat_e20b6240-3d02-0b8e-5657-3859be1f9ad5",
         "chat_2cb37310-a5a6-49fd-b3a9-de6b086abaab",
@@ -469,7 +469,9 @@
         "outputs/theory/A3_near_one_common_zero_analytic.md": "e3fa0f099a0de95a9238d68a94303ab34dcffba6a1561d8858aa257f9e70102e",
         "outputs/theory/A3_near_one_signed_separation.md": "5b64c225554d004fb2ce66c66c906424018d5fda540c272a8e7f25b20f4ee994",
         "outputs/theory/A3_beyond_k9_signed_gap.md": "c39d48d9dd074c2a68cda914ab9522176f1030b0c99b080a9abe953b3c2a4747",
-        "outputs/continuation_20261209/Aexp/theorem_band10.md": "6adaa61dc2542107bbef8c722c3d01bfdcf389f1b71823d563a34d32d975523e"
+        "outputs/continuation_20261209/Aexp/theorem_band10.md": "6adaa61dc2542107bbef8c722c3d01bfdcf389f1b71823d563a34d32d975523e",
+        "outputs/continuation_20261209/Aexp/explicit_high_band_threshold.md": "52ca2fea1846408033d7a3c17239fadd328a7d5a500178d6adeec2e126655733",
+        "outputs/continuation_20261209/Aexp/theorem_bands11_13.md": "f33d7ff5bf5d375e1bfd352f9ea237c38c39c0519b0723e1437969c03f2f733b"
       },
       "review_records": [
         {
@@ -543,10 +545,26 @@
         {
           "path": "outputs/continuation_20261209/Aexp_review/review.json",
           "sha256": "42a0e2cfa585045c219ba48bb4d2e9ef4d5e73df8cefb2ec51172f323ec8d39f"
+        },
+        {
+          "path": "outputs/continuation_20261209/Aexp_high_review/root_high_equation_review.json",
+          "sha256": "f6cdf6b039a7947d275b407487332930e8461f8c8d03a7bf66fb8f8682e0db58"
+        },
+        {
+          "path": "outputs/continuation_20261209/Aexp_high_review/high_adversarial_review.json",
+          "sha256": "33d8c9e57b0a02f1700952fe24e9d7497843dfc00907d329119907c5976e5135"
+        },
+        {
+          "path": "outputs/continuation_20261209/Aexp_high_review/root_bands_equation_review.json",
+          "sha256": "35d8df8d676d8365415c224d8432949a9ec9de58da11ab239bbbd68cb5cc2255"
+        },
+        {
+          "path": "outputs/continuation_20261209/Aexp_high_review/bands_adversarial_review.json",
+          "sha256": "8d004f40cf343dcff5dcbec3e0385656964b53a02ff6cb394a9a437a5da76a12"
         }
       ],
       "blocking_issues": [],
-      "next_action": "完成近一实际前向信号到尾系数的统一非消去；有限增加档数不代替无限高档结论，已存在第一档成功参数保持。"
+      "next_action": "用统一离散 Gaussian 或有限可行参数证书填补 exp(10^-48)<λ<1.0527；不得把理论上有限的天文级档数直接标为完成。"
     },
     {
       "id": "A3.5",
@@ -746,13 +764,14 @@
       "question_sha256": "545349d87ac7d7d684c7562995c7007311256c317bdc3f04c5cce6ce44787fd5",
       "answers_original_question": false,
       "scope_changed": false,
-      "answer_summary": "原 sigma=3 冻结族全整数最坏率为 M_N^6/N。原固定 A1 根式轨道上对数指数为 4，下对数指数在 [1,2]；归一化真误差 Y_N=ND_N^2/V^2 满足 Y_N/(M_N/log M_N) 趋于无穷，并有可计算的低谷整数子序列。相关子定理均有双审回执；精确低侧、临界端点及其他适用冻结组仍开放。",
+      "answer_summary": "原 sigma=3 冻结族全整数最坏率为 M_N^6/N。原固定 A1 根式轨道上对数指数为 4，下对数指数在 [1,2]；归一化真误差 Y_N=ND_N^2/V^2 满足 Y_N/(M_N/log M_N) 趋于无穷，并有可计算的低谷整数子序列。相关子定理均有双审回执；精确低侧、临界端点及其他适用冻结组仍开放。 本次双审接受曲线质量带计数所得的全整数下界 Y_N≥c M_N^(1+d)/(log M_N)^3，d=min(1/2,2/(σ−1))；原根式轨道下对数指数收紧到 [3/2,2]。另有两套独立精确算法完全枚举至高度 2^1024，有限最小分数在 [49131561000,49131561001]×10^-15，最小向量位于第 943 个二进壳。此有限最小值不判定无限临界常数；普通转置逼近的消失结论仅单向推出该根式对的 Littlewood 乘积结论。",
       "author_ids": [
         "chat_0d5643c9-f354-4eee-b085-c30986c72233",
         "chat_2cb37310-a5a6-49fd-b3a9-de6b086abaab",
         "chat_c3b3d7f3-0f3a-4ed4-9039-55477d1586c6",
         "chat_d1ff6751-d257-4137-912a-547c93f14977",
-        "chat_1e484d53-bf92-b0f7-08db-e108854cce39"
+        "chat_1e484d53-bf92-b0f7-08db-e108854cce39",
+        "/root/review_aexp_band10"
       ],
       "primary_artifact": {
         "path": "outputs/theory/A_L2_SHARPNESS.md",
@@ -772,7 +791,9 @@
         "outputs/theory/A_L2_frozen_sigma3_all_integer_envelope.md": "0c4a5bfad0de04d1f44d5cd702f53d7e979f7e7d545cee31903939fdcc6d7098",
         "outputs/theory/A_L2_A1_algebraic_endpoint.md": "fe8a2560febeaabc06be238cfc7955f852eb21db692205cb6e3cc7e51aa60487",
         "outputs/theory/A_L2_fixed_orbit_log_time_valleys.md": "67fb3506c9dc58f07ba62d59450d8f26e7eb31ff6a28d152836b9dc1120b07f4",
-        "outputs/theory/A_L2_A1_fixed_orbit_lower_envelope_failover.md": "164e245411911bdfab09f0d8710ec340f9d8209d158f680f9d08e02caaf7b86a"
+        "outputs/theory/A_L2_A1_fixed_orbit_lower_envelope_failover.md": "164e245411911bdfab09f0d8710ec340f9d8209d158f680f9d08e02caaf7b86a",
+        "outputs/continuation_20261209/Asharp/curved_mass_band.md": "f3a60e9f214c8ba5b9a5e40ec95e6562579f65adfb4cbea90224260f5ec26ca6",
+        "outputs/continuation_20261209/Asharp/radical_endpoint.md": "7ef8c5d47fe9f47ebb86a97e586dfa39b3443fe5e7292856e65e34fc78b13ff1"
       },
       "review_records": [
         {
@@ -838,10 +859,26 @@
         {
           "path": "outputs/reviews/eighteenth_adversarial_audit_A1_lower_envelope.json",
           "sha256": "d76910639f997799bd1bb70d4514c7ca753b084f3d103b8ed7bb3a2dc2fb5360"
+        },
+        {
+          "path": "outputs/continuation_20261209/Asharp_review/curved_mass_root_equation_review.json",
+          "sha256": "5896fa794282c0743f796f753eef1c71d28010d424131827d0a94021d6723d14"
+        },
+        {
+          "path": "outputs/continuation_20261209/Asharp_review/curved_mass_adversarial_review.json",
+          "sha256": "ec49223ea773ddf3c2e3caf4f6f8dc00d9007c39ed7e31deb887ca795c707e5c"
+        },
+        {
+          "path": "outputs/continuation_20261209/Asharp_review/endpoint_root_equation_review.json",
+          "sha256": "70c3793c01a14df03020b17990b33a5cb921ec343df21b76f4d0e725cd2403f7"
+        },
+        {
+          "path": "outputs/continuation_20261209/Asharp_review/endpoint_adversarial_review.json",
+          "sha256": "236a4df2057e186800506842b8e8a88923fa4695100c41ce8e0f35fed288f151"
         }
       ],
       "blocking_issues": [],
-      "next_action": "继续固定轨道质量、角秩和径向中心联合估计及临界二次盒距判定。整合时采用 BZ_t=x_{t+1}；低包络稿第 138 行依赖 SHA 用审稿回执的实算值，保留两稿受审字节。"
+      "next_action": "继续判定固定根式 inf_Q Q²d(Q) 的正负，以及 [3/2,2] 内的精确低谷指数和原冻结族逐组匹配；有限高度证书不替代无限证明。"
     },
     {
       "id": "A-L2.4",
@@ -1138,60 +1175,56 @@
     },
     {
       "id": "BP.3",
-      "state": "PARTIAL",
+      "state": "PROVED",
       "question_sha256": "3839df321075dc40f09eb0eb2aafd155de5cdb002ec41429ec122f012269fafe",
-      "answers_original_question": false,
+      "answers_original_question": true,
       "scope_changed": false,
-      "answer_summary": "有界缩放失谐族的四阶失谐商覆盖任意增长深度并给出全深度峰值极限；实际标签在任意预先固定的正定 G 紧集和统一有界读出下给出 source 末槽 O(T^-1) 以及 matched row 求解尾 O((L+1)^(-1/4)+T^(-1/4))。两份子稿已过逐式及对抗审查；一般固定真实非周期系统仍开放。",
+      "answer_summary": "已完成原 BP.3 全合同：任意固定有限频守恒实 AR(2)、任意实际 G 正定（含非周期、共振、零模式及任意小除数），通过有限窗 Haar 迹界、时移导数滤波与近共振降秩归纳给出可计算 source 全尾 T0(ε,δ) 及非最优多项式速率；同一物理前缀的 matched-row 在全部 L≥L0(T,δ) 达到总误差 ε，并显式控制 T 依赖的非正规瞬态，与短深度总误差取合法包络。未覆盖的一般中间深度及必要率继续属于 B3.3/B3.4/B3.6。",
       "author_ids": [
-        "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d"
+        "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d",
+        "/root/research_bfixed"
       ],
       "primary_artifact": {
-        "path": "outputs/theory/B_SOURCE_MATCHEDROW.md",
-        "sha256": "0ebb6d8f12090aa0ccb5030043d1bd55728cc732e1ea5f1530b8379ede44d44b"
+        "path": "outputs/continuation_20261209/Bfixed/source_all_ranks_v01.md",
+        "sha256": "5d7ef88f3036de8e988f1adf2da642f8a9f834dab05a1c286432eb5236446db6"
       },
       "required_artifacts": {
+        "outputs/continuation_20261209/Bfixed/author_manifest_v02.json": "51b1d9cce26ec209d5b5052d94e62625e6cbc3076a0884e32ba3a07b87ae8f23",
+        "outputs/continuation_20261209/Bfixed/source_all_ranks_v01.md": "5d7ef88f3036de8e988f1adf2da642f8a9f834dab05a1c286432eb5236446db6",
+        "outputs/continuation_20261209/Bfixed/physical_input_v02.md": "cf509896ba56bd2263f1594c287881fc54fd246f40af2e04a342cc260c2d0b84",
+        "outputs/continuation_20261209/Bfixed/source_circle_v01.md": "3fca7c91a6ee639784c6bcff3ae3678a106dcecb1a7d25b0227b514b96e74987",
+        "outputs/continuation_20261209/Bfixed/certificate_scope_v01.md": "54afe9ce8011a3aaafbd24560da005ba0e90dcfa7eb24be4d264a4bf84f77b82",
+        "outputs/continuation_20261209/Bfixed/certify_source_v01.py": "70059f58ca040738053fa78e8b247f2814a7318099b73544e50bf070950cd595",
+        "outputs/continuation_20261209/Bfixed/source_certificate_v01.json": "45ca34067582c19e0d7a715e0c94c2d36aaaa0a9fd1342642b83c68169dabc7b",
+        "outputs/baseline/PROPAGATION_NORM_ERRATUM.md": "dcfa18b3e0bfb4804c1ae9e6d9f21e5891e0da592b2a162d5f90a3dd559bf957",
+        "outputs/baseline/SMALL_DIVISOR_ERRATUM.md": "4e0d49f07e8b7f422ea3598544a88f73b33c396df342dc05b0e75ad2b4084ddb",
+        "outputs/theory/B2.md": "9b650aec30ae6fb5eee3b127277ef17c7ca2b2af3a5cc4ca3a8dcc3bbe76819c",
         "outputs/theory/B_PROPAGATION_LONG_DEPTH.md": "6c6a70ba8d1a63c56878e34fa697fc27e945de853d686723250fdffecb6b115a",
-        "outputs/theory/B_SOURCE_MATCHEDROW.md": "0ebb6d8f12090aa0ccb5030043d1bd55728cc732e1ea5f1530b8379ede44d44b",
-        "outputs/checks/B_BP3_fixed_point_peak_all_depths.md": "e917d0f2804df700c0f6bb65155f9c04c0270acb98ae454786cd23b723f9ca01",
-        "outputs/checks/B_BP3_first_forcing_preimage.md": "af71cdcbee00e1dfc7d452329b642eb49d29ba294f0d30d9f77e8c537ecd938a",
-        "outputs/theory/B_PROPAGATION_CRITICAL_TAIL.md": "4ffcf2e7d0fde38fefc548b9f60acacf76f7693fa25b5035a95bdcbc99c835aa",
-        "outputs/theory/B_PROPAGATION_FORCING_VARIATION.md": "5877a1d557677052f45705999ee4791a1382c2d9b9f51d1298a08be0bd51032a",
-        "outputs/theory/B_PROPAGATION_PERIODIC_RAMP_LIMIT.md": "c9a129f648f80b87a7a11ea3805a030e016fe04185dfa23eef135d86d03cf2fe",
-        "outputs/theory/B_PROPAGATION_JOINT_DETUNING_FIRST_LAYER.md": "7d078823647343f7b04dcdccd361d7685cdc3c4d2b32157cb858bf364a26798a",
-        "outputs/theory/B_PROPAGATION_JOINT_DETUNING_FIXED_DEPTH.md": "c95481fdfee0e3234846ba49a565a61409fe30b3ce0bd975047ce87845d2e7ca",
-        "outputs/theory/B_PROPAGATION_JOINT_DETUNING_FIXED_POINT.md": "5134bc75a85e30d5ab199330e53a9c824f03346353fc6396eee2bd7634a34ced",
-        "outputs/theory/B_PROPAGATION_JOINT_DETUNING_HARMONIC_TAIL.md": "24e801b1a042f03f3e448198fdafc65d46d46bc008baa34105cdfa15b83d3079",
-        "outputs/theory/B_PROPAGATION_JOINT_DETUNING_PHYSICAL.md": "d277f6c8e1f47252122971e40dc1a73abc8997b33d55dbac45b2937c7ff8638d"
+        "outputs/theory/B_METRIC_ORBIT.md": "d13efa2d2b619f3c7cad862004bed4db825c506ffcbf1c35a7a953093a576880",
+        "outputs/theory/B_PROPAGATION_FORCING.md": "bc1e998678aa11e3ebcd018a2790329511fe32ecd9112a99467165abb1220adb",
+        "outputs/theory/B3_mixed_metric_exponential_divisors.md": "e4305846050b45e0fe509a9e7664c81bd2c4a081e18091d44a23548eebfa89f9",
+        "outputs/continuation_20261209/integration/BSTRIP_ACCEPTANCE.json": "c2da25e12360cf356b4999e24422f84c41a8773fcc80cb9c1673a06254b7f2a5",
+        "outputs/continuation_20261209/Bstrip/adversarial_review_v1.json": "7ea1f597611fa19dc076d7c616deb21eddaab000fc526fd929231b87926e717e",
+        "outputs/continuation_20261209/Bstrip/equation_review_v1.json": "bb4c5eb725555a8dc37585daefd5cc77667dc678ba88d7ec2e5d629bc540584f",
+        "outputs/theory/B3_mixed_metric_truncated_second_average.md": "a6b5bb5b1a75a185b8c4f2782d34244c6bdf461f0074a2249671c3c841cc50d1",
+        "outputs/theory/B_SOURCE_MATCHEDROW.md": "0ebb6d8f12090aa0ccb5030043d1bd55728cc732e1ea5f1530b8379ede44d44b"
       },
       "review_records": [
         {
-          "path": "outputs/reviews/thirteenth_adversarial_audit_BP3_four_periodic_ramp.json",
-          "sha256": "211ada2b1e00698547a71c058a452a64be734c4516bba0bdc237930d387eb6d9"
+          "path": "outputs/continuation_20261209/Bfixed_review/root_equation_review.json",
+          "sha256": "3d089afe0ccf762f2c38722ff39b33aa62308bc42694eda7f679f6185e06c600"
         },
         {
-          "path": "outputs/reviews/thirteenth_equation_audit_BP3_four_periodic_ramp.json",
-          "sha256": "349c3fa602148629ad3a79ee70f5411daf1daa4582965303eb3e0cad88ecb5e5"
-        },
-        {
-          "path": "outputs/reviews/fourteenth_adversarial_audit_BP3_fixed_detuning.json",
-          "sha256": "0544eee57d97435972328d1586cdf736eb4d39888310460bc4a4dfc4d34f803e"
-        },
-        {
-          "path": "outputs/reviews/fourteenth_equation_audit_BP3_fixed_detuning.json",
-          "sha256": "95961c7d72ac8eecd22c2369fd2a3429d22b9758f8cb56c63c241f462c12e990"
-        },
-        {
-          "path": "outputs/reviews/seventeenth_equation_audit_BP3_A1.json",
-          "sha256": "ed8e62cd02dc5a8c72e8c35a2b14f8fd0a7e6fa0e2bfa50d116426bc32043474"
-        },
-        {
-          "path": "outputs/reviews/seventeenth_adversarial_audit_BP3_A1.json",
-          "sha256": "488b3a5de25c2138fd5c91189899fc3ac47a6720a15820b40cb3c827cde0ecfe"
+          "path": "outputs/continuation_20261209/Bfixed_review/adversarial_review.json",
+          "sha256": "14b2fabe8d0c3c1270519ea0e23509479e6b1ebdd5c2a58d47f2d35e3879e28d"
         }
       ],
       "blocking_issues": [],
-      "next_action": "推进一般固定真实非周期系统的物理 source 有效 T0 及与 BP.2 的联合深度覆盖。"
+      "next_action": "BP.3 已按冻结合同关闭；复用新的全秩 source 估计继续推进独立的 B3.3 联合路径和必要率。",
+      "archived_partial_evidence": {
+        "path": "outputs/continuation_20261209/integration/BP3_PRE_CLOSURE_ENTRY.json",
+        "sha256": "dc998dbf2594c27bd56a8675fbbc1e11e38a1faa6946f24df88abfee48ef97f8"
+      }
     },
     {
       "id": "B3.1",
@@ -1455,13 +1488,14 @@
       "question_sha256": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8",
       "answers_original_question": false,
       "scope_changed": false,
-      "answer_summary": "固定真实紧致有限频 AR(2) 在共同 Fourier 条带严格预算 γ<b 内，任意实际 G 及任意整数 T,L→∞ 的 matched-row 真实末槽收敛已获同版双审；这是原 2γ<b 的严格放宽。已接受的原立方数物理谱证书仍保留。更强新谱证书、短对数路径改进正在分别审查；强小除数剩余域、完整必要率及 source 有效整尾门槛仍开放。 新增同版双审：固定立方数混合系统真实有限槽误差 O(L/t+L²/√t)，短对数二倍窗口指数在 c log(1/q*)<1/2 下成立，含两物理输出；q*=1 时旧、新可用斜率域均为全部 c>0。临界、实际谱边缘及一般父域仍未关闭。",
+      "answer_summary": "固定真实紧致有限频 AR(2) 在共同 Fourier 条带严格预算 γ<b 内，任意实际 G 及任意整数 T,L→∞ 的 matched-row 真实末槽收敛已获同版双审；这是原 2γ<b 的严格放宽。已接受的原立方数物理谱证书仍保留。更强新谱证书、短对数路径改进正在分别审查；强小除数剩余域、完整必要率及 source 有效整尾门槛仍开放。 新增同版双审：固定立方数混合系统真实有限槽误差 O(L/t+L²/√t)，短对数二倍窗口指数在 c log(1/q*)<1/2 下成立，含两物理输出；q*=1 时旧、新可用斜率域均为全部 c>0。临界、实际谱边缘及一般父域仍未关闭。 新谱阈值现已取得同版双审和独立未压缩细网格复算：原固定系统第一物理输出 q*>0.98009420；旧0.9795阈值也直接认证。真实谱边缘仍未决定。",
       "author_ids": [
         "chat_11f4cc12-f664-19c6-df31-417ed645eee3",
         "chat_2abe98a6-a974-6962-cf42-87b01eab2296",
         "chat_28e92091-e107-9d6e-bc72-9b6b8963122e",
         "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d",
-        "/root"
+        "/root",
+        "/root/research_bspectral"
       ],
       "primary_artifact": {
         "path": "outputs/theory/B3.md",
@@ -1484,7 +1518,9 @@
         "outputs/theory/B3_mixed_metric_exponential_divisors.md": "e4305846050b45e0fe509a9e7664c81bd2c4a081e18091d44a23548eebfa89f9",
         "outputs/checks/B3_physical_spectral_sign_bound.md": "460134f8e28d5de0ed6eb948336426e17f97fe5e67a2872625e1cab53278dba8",
         "outputs/theory/B3_mixed_metric_truncated_second_average.md": "a6b5bb5b1a75a185b8c4f2782d34244c6bdf461f0074a2249671c3c841cc50d1",
-        "outputs/continuation_20261209/Bwindow/short_log_half_window_v01.md": "bb215dc399e424091df58115199c3e7611615ef501554afe9d0eb318d0db8b35"
+        "outputs/continuation_20261209/Bwindow/short_log_half_window_v01.md": "bb215dc399e424091df58115199c3e7611615ef501554afe9d0eb318d0db8b35",
+        "outputs/continuation_20261209/Bspectral/report.md": "cb8f79f5b3488ea2a7ff7838826bc3dfb7be3c459e54eef41f4e292a44ac9e31",
+        "outputs/continuation_20261209/Bspectral/certificate.json": "20da71bef06f2147edc99837c29ffb0dad1a5f23fa59530d0641083d54ef08c3"
       },
       "review_records": [
         {
@@ -1598,6 +1634,14 @@
         {
           "path": "outputs/continuation_20261209/Bwindow/adversarial_review_v01.json",
           "sha256": "703be635829a2262e8e040150fa99b4feb5f07576213b64dbe294bcf2f34f8a9"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bspectral_review/root_equation_review.json",
+          "sha256": "bacc98b821b205989fea9a8cfe0576088be4abef261a828948cb5ea355f66e11"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bspectral_review/adversarial_review.json",
+          "sha256": "d83ba0f9a1cc5fa524fe51f9d30d2bb095e13391581aefaba8b6d8f903a13923"
         }
       ],
       "blocking_issues": [],

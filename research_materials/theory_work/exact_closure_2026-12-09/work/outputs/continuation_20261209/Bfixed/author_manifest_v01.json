@@ -1,0 +1,91 @@
+{
+  "question_id": "BP.3",
+  "question_hash": "3839df321075dc40f09eb0eb2aafd155de5cdb002ec41429ec122f012269fafe",
+  "path_base": "research_materials/theory_work/exact_closure_2026-12-09",
+  "author": "research_bfixed",
+  "status": "AUTHOR_PROOF_PENDING_NONAUTHOR_REVIEWS",
+  "new_artifacts": [
+    {
+      "path": "work/outputs/continuation_20261209/Bfixed/source_all_ranks_v01.md",
+      "sha256": "5d7ef88f3036de8e988f1adf2da642f8a9f834dab05a1c286432eb5236446db6"
+    },
+    {
+      "path": "work/outputs/continuation_20261209/Bfixed/physical_input_v01.md",
+      "sha256": "05f7c8256d5a523717e19d67ffe7fc65db6aa431d465484682a9f5ccdc4384b9"
+    },
+    {
+      "path": "work/outputs/continuation_20261209/Bfixed/source_circle_v01.md",
+      "sha256": "3fca7c91a6ee639784c6bcff3ae3678a106dcecb1a7d25b0227b514b96e74987"
+    },
+    {
+      "path": "work/outputs/continuation_20261209/Bfixed/certificate_scope_v01.md",
+      "sha256": "54afe9ce8011a3aaafbd24560da005ba0e90dcfa7eb24be4d264a4bf84f77b82"
+    },
+    {
+      "path": "work/outputs/continuation_20261209/Bfixed/certify_source_v01.py",
+      "sha256": "70059f58ca040738053fa78e8b247f2814a7318099b73544e50bf070950cd595"
+    },
+    {
+      "path": "work/outputs/continuation_20261209/Bfixed/source_certificate_v01.json",
+      "sha256": "45ca34067582c19e0d7a715e0c94c2d36aaaa0a9fd1342642b83c68169dabc7b"
+    }
+  ],
+  "frozen_dependencies": [
+    {
+      "path": "01_CONTEXT_AND_MODEL.md",
+      "sha256": "4b7874e995145d2eee39b20e285357e80d8253f55dacc922fa9db45d989e85b1"
+    },
+    {
+      "path": "tasks/B_REMAINING.md",
+      "sha256": "19f7b76a4f5a0a864ca3b9cbda96bc06cb93af80b9d093f050c67a3b0f7d9321"
+    },
+    {
+      "path": "work/plan/00_SCOPE_AND_SUCCESS.md",
+      "sha256": "16511063cd07064fdb95424668a92c2daccd557048b5105a6110f6d9b93d3af8"
+    },
+    {
+      "path": "work/plan/02_SWARM_RUNTIME.md",
+      "sha256": "f6cc18ce176fddbcaf6e3d56ded24c897678f9e73d67b65a1e87ce6771ac5b96"
+    },
+    {
+      "path": "work/plan/03_REVIEW_AND_CLOSURE.md",
+      "sha256": "d172afbb700ff39225106165d7922f42ba3e2f483cc7f6888c9ea12ce267454a"
+    },
+    {
+      "path": "work/plan/04_QUESTION_REGISTER.json",
+      "sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740"
+    },
+    {
+      "path": "work/tasks/B_DEPTH_ALL_REMAINING.md",
+      "sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6"
+    },
+    {
+      "path": "work/outputs/baseline/PROPAGATION_NORM_ERRATUM.md",
+      "sha256": "dcfa18b3e0bfb4804c1ae9e6d9f21e5891e0da592b2a162d5f90a3dd559bf957"
+    },
+    {
+      "path": "work/outputs/baseline/SMALL_DIVISOR_ERRATUM.md",
+      "sha256": "4e0d49f07e8b7f422ea3598544a88f73b33c396df342dc05b0e75ad2b4084ddb"
+    },
+    {
+      "path": "work/outputs/theory/B2.md",
+      "sha256": "9b650aec30ae6fb5eee3b127277ef17c7ca2b2af3a5cc4ca3a8dcc3bbe76819c"
+    },
+    {
+      "path": "work/outputs/theory/B_PROPAGATION_LONG_DEPTH.md",
+      "sha256": "6c6a70ba8d1a63c56878e34fa697fc27e945de853d686723250fdffecb6b115a"
+    },
+    {
+      "path": "work/outputs/theory/B_METRIC_ORBIT.md",
+      "sha256": "d13efa2d2b619f3c7cad862004bed4db825c506ffcbf1c35a7a953093a576880"
+    },
+    {
+      "path": "work/outputs/theory/B_PROPAGATION_FORCING.md",
+      "sha256": "bc1e998678aa11e3ebcd018a2790329511fe32ecd9112a99467165abb1220adb"
+    },
+    {
+      "path": "work/outputs/theory/B3_mixed_metric_exponential_divisors.md",
+      "sha256": "e4305846050b45e0fe509a9e7664c81bd2c4a081e18091d44a23548eebfa89f9"
+    }
+  ]
+}

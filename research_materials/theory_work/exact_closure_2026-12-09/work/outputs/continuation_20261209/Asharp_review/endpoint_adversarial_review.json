@@ -1,0 +1,75 @@
+{
+  "question_id": "A-L2.3",
+  "proof_path": "outputs/continuation_20261209/Asharp/radical_endpoint.md",
+  "proof_sha256": "7ef8c5d47fe9f47ebb86a97e586dfa39b3443fe5e7292856e65e34fc78b13ff1",
+  "reviewer_id": "/root/review_asharp",
+  "review_role": "adversarial_audit",
+  "independence_confirmed": true,
+  "authors_excluded": [
+    "/root/review_aexp_band10"
+  ],
+  "reviewer_participated_in_author_proof": false,
+  "verdict": "NEEDS_REVISION",
+  "parent_verdict": "PARTIAL",
+  "parent_status": "PARTIAL",
+  "subtheorem_verdict": "PASS",
+  "scoped_verdict": "PASS",
+  "answers_original_contract": false,
+  "covered_questions": {
+    "A-L2.3": "545349d87ac7d7d684c7562995c7007311256c317bdc3f04c5cce6ce44787fd5"
+  },
+  "scope": "Fixed-radical finite minimum at all heights through 2^1024, signed minimizing vector, ordinary transference in both directions, one-way implication to multiplicative Littlewood, and power imbalance exclusion.",
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/Asharp/bindings.json": "0c87256564e7a424661429077a3b0eacf670a113eb8c79e26fc1230684381385",
+    "outputs/continuation_20261209/Asharp/radical_endpoint.md": "7ef8c5d47fe9f47ebb86a97e586dfa39b3443fe5e7292856e65e34fc78b13ff1",
+    "outputs/continuation_20261209/Asharp/report.md": "6368a0ff47d63b520f818307e3fb192668e1771fde397ccb94f7ff745c3e3c04",
+    "outputs/continuation_20261209/Asharp/exact_endpoint.py": "27d9f425ce6bf6a7860800fc31e075dd5d5febe1daf8a4b7fda2955bc0ba5596",
+    "outputs/continuation_20261209/Asharp/endpoint_1024.json": "73e77303fae19719757fa0fe17ed8a7128761d5673f7334b8ec5deb7f369e2de",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/A_L1_L2_ALL_REMAINING.md": "a0349d35f28a6b4b387a4add98354ede3f41ebca27d7d36b8246a7cb92aeab72",
+    "inputs/round2/results/A_L1_L2/A1_two_frequency_rate.md": "f5da3977bd6b8bf19ed3c46c5dc60a613b39b4aa26e8fb7624b0ed4b21b89b8a",
+    "outputs/theory/A_L2_SHARPNESS.md": "b52b5e9b41c6aa575d182622773f0230475def8ead7050829c7b458f9ca301d5",
+    "outputs/theory/A_L2_two_frequency_target_tail_remainders.md": "ffa9cc65a1b60aead0f7c668b1510354ae3b6a0dddf7bbc11bd14f6952051301",
+    "outputs/theory/A_L2_A1_fixed_orbit_lower_envelope_failover.md": "164e245411911bdfab09f0d8710ec340f9d8209d158f680f9d08e02caaf7b86a",
+    "outputs/theory/A_L2_fixed_orbit_log_time_valleys.md": "67fb3506c9dc58f07ba62d59450d8f26e7eb31ff6a28d152836b9dc1120b07f4",
+    "outputs/theory/A_L2_A1_algebraic_endpoint.md": "fe8a2560febeaabc06be238cfc7955f852eb21db692205cb6e3cc7e51aa60487",
+    "outputs/theory/A_L2_frozen_sigma3_all_integer_envelope.md": "0c4a5bfad0de04d1f44d5cd702f53d7e979f7e7d545cee31903939fdcc6d7098",
+    "outputs/theory/A_L2_sigma_gt_two_arithmetic_failover.md": "176ccfb22e4c24362ab18a51451b52afab13ff87d707eda8a3ffa341f1cf40ff",
+    "outputs/reviews/eighteenth_adversarial_audit_A1_lower_envelope.md": "09d0495615fe26fbc062582ee2e2b07f2ec538e20fa262cfd99153957685a3f7"
+  },
+  "independent_evidence": {
+    "outputs/continuation_20261209/Asharp_review/adversarial_review.md": "a717d3303826f608a3a061ae90c65f19beff2eb880a0bbe0ccf957ffe3cc7715",
+    "outputs/continuation_20261209/Asharp_review/independent_endpoint.py": "e807332b623baa0ff700d85eba3bb64108541313ac07f328d81d25c99d6ee04f",
+    "outputs/continuation_20261209/Asharp_review/independent_endpoint_result.json": "ea971a6f61d4c1fc7a99691135140e235f8d3ea3fcc18770db2eb23205f8fcb1"
+  },
+  "review_note_path": "outputs/continuation_20261209/Asharp_review/adversarial_review.md",
+  "review_note_sha256": "a717d3303826f608a3a061ae90c65f19beff2eb880a0bbe0ccf957ffe3cc7715",
+  "independent_checks": [
+    "independent exact complete ball enumeration for all 513 powers-of-four shells and all records below 1/100",
+    "both outward endpoints and complete signed band-943 minimizer",
+    "height 56075 through 131072, band 151 record",
+    "primitive-plane covolume and planar pigeonhole proof",
+    "Mahler transfer in German (9)-(11) giving q U^2 <= 8 sqrt(h^2 e)",
+    "ordinary-to-product implication and bounded-height vs asymptotic quantifiers",
+    "subspace reduction on exceptional rational planes and lines, conjugates and module multipliers",
+    "dated sources and scope of almost-everywhere assertions"
+  ],
+  "scoped_findings_requiring_revision": [],
+  "unresolved_findings": [
+    "Critical peak sign for the infinite fixed radical pair",
+    "Exact matching low envelope for the fixed original physical system",
+    "Full original family-by-family sharpness contract"
+  ],
+  "author_certificate_replay": "exact byte match",
+  "independent_finite_result": {
+    "height_cutoff": "2^1024",
+    "score_bracket_scaled_e15": [
+      49131561000,
+      49131561001
+    ],
+    "dyadic_winner_band": 943,
+    "ball_points": 13757,
+    "exact_scores": 1093,
+    "fixed_cutoff_hits": 59
+  }
+}

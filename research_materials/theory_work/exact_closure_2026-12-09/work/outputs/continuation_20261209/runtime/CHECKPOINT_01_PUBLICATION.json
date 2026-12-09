@@ -1,0 +1,15 @@
+{
+  "stage": "research checkpoint, not final I0.2",
+  "repository": "AlexenderSokolov/CKD_paper",
+  "branch": "research/continuation-20261209",
+  "commit": "d87d2e05f856c35fdcea61930ad5f751796f411d",
+  "tree": "15557314c8145555d787282e356aa61136e96e22",
+  "parent": "4b24095ac092101b1e51c946f4cc5713c344ac77",
+  "changed_files": 64,
+  "remote_branch_readback": true,
+  "git_fetch_tree_equals_reviewed_index": true,
+  "research_complete": false,
+  "original_questions_accepted": 51,
+  "original_questions_pending": 11,
+  "public_repository_authorized_by_user": true
+}

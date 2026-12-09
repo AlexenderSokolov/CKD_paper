@@ -2,7 +2,7 @@
 
 **2026 年 12 月 9 日。** 给一段由未知规律生成的历史，预测器可能把下一步猜得很准。如果换个初态，它还会预测吗？它究竟识别了系统的规律，还是只学会了这条轨迹上反复出现的状态？本项目用二阶动力系统和因果核下降（causal kernel descent，CKD）把这两个问题分开检验。进一步的问题是，注意力能否实现这套计算，以及实际训练出来的 Transformer 在多大程度上表现出相同的行为。
 
-普通 Transformer 的补充实验已收尾。当前推进的是**精确、无噪、单位增益的 CKD 理论**。冻结的 62 个原题中，51 项已通过结构验收，余下 8 个数学问题和 3 个整编问题。[阶段状态与证据](../research_materials/theory_work/exact_closure_2026-12-09/02_STATUS_AND_EVIDENCE.md)
+普通 Transformer 的补充实验已收尾。当前推进的是**精确、无噪、单位增益的 CKD 理论**。冻结的 62 个原题中，52 项已通过结构验收，余下 7 个数学问题和 3 个整编问题。[阶段状态与证据](../research_materials/theory_work/exact_closure_2026-12-09/02_STATUS_AND_EVIDENCE.md)
 
 ## 1. 从一条真实轨迹出发
 
@@ -102,20 +102,20 @@ $$
 
 ## 6. 当前交接与第一步
 
-**51/62 计的是冻结原题的结构验收。** 通过项为 42 个 PROVED、3 个 CLASSIFIED、4 个 FIXED、2 个 INTEGRATED。分组为 R0 修正 5/5、A 15/17、B 10/16、C 21/21、I0 整编 0/3。每项数学结论的范围要查同版正文与两种独立审查。数值证书只覆盖它实际认证的量。论文采用另由作者审定。[冻结原题注册表](../research_materials/theory_work/exact_closure_2026-12-09/work/plan/04_QUESTION_REGISTER.json) · [逐题账本](../research_materials/theory_work/exact_closure_2026-12-09/work/outputs/CLOSURE_LEDGER.json)
+**52/62 计的是冻结原题的结构验收。** 通过项为 43 个 PROVED、3 个 CLASSIFIED、4 个 FIXED、2 个 INTEGRATED。分组为 R0 修正 5/5、A 15/17、B 11/16、C 21/21、I0 整编 0/3。每项数学结论的范围要查同版正文与两种独立审查。数值证书只覆盖它实际认证的量。论文采用另由作者审定。[冻结原题注册表](../research_materials/theory_work/exact_closure_2026-12-09/work/plan/04_QUESTION_REGISTER.json) · [逐题账本](../research_materials/theory_work/exact_closure_2026-12-09/work/outputs/CLOSURE_LEDGER.json)
 
 | 开放原题 | 尚待回答或交付 |
 | --- | --- |
-| A3.4、A-L2.3 | 扩张族第十档剩余区间及无限高档。两频固定根式轨道的真实低包络、临界端点及其余冻结族的匹配。 |
-| BP.2、BP.3 | 真实轨道上全长度、全层数的可计算物理界。一般非周期实际度量下，给定容差后所有足够晚前缀与足够深层的有效起点。 |
+| A3.4、A-L2.3 | 第十至十三档和 log λ≤10^-48 的近一尾已通过，仍缺 exp(10^-48)<λ<1.0527。根式低谷指数已收紧至 [3/2,2]，准确低包络与无限临界端点仍待判定。 |
+| BP.2 | 剩余增长深度上的同轨道 Duhamel 匹配界及路径接口。BP.3 的一般非周期、任意实际 G 的有效全尾起点已由新全秩证明完整解决。 |
 | B3.3-paths、B3.3-universal | 五类指定深度路径的成立与失败边界。matched row 剩余强小除数域上的联合全称结论或固定系统反例。 |
 | B3.4、B3.6 | 真实末槽上必要的深度。同一系统、同一读数、同一路径下的上下界与物理谱边缘。 |
 | I0.1、I0.2、I0.3 | 完成七卷规范稿逐题映射与终审，取得最终结果同步回执，完成干净解包复核、运行收尾与归档。 |
 
-**新 agent 从[接续入口](../research_materials/theory_work/exact_closure_2026-12-09/00_START_HERE.md)开始。** 在其所在目录运行以下核验。
+**先读[实际续研结果](../research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/README.md)，再查原交接入口。** 在其所在目录运行以下核验。
 
 ```bash
-python3 -B tools/verify_handoff.py --phase intake
+python3 -B tools/verify_handoff.py --phase resume
 ```
 
-当前预期为 HANDOFF_VALID_RESEARCH_INCOMPLETE，退出码 2，11 项待办、零完整性错误。沿用现有账本。先补登记无直流四周期 source 子结果已有的同版逐式回执，两份审查都只接受所列子域。再复核 A 的第十档下端稿，以及 B 的放宽条带、较低谱阈值和短对数时间窗稿。C 的 21 项按原条件复用。整编时绑定 C2.6 的完整补充证明与 C1 的哈希勘误。[A 接手卡](../research_materials/theory_work/exact_closure_2026-12-09/tasks/A_REMAINING.md) · [B 接手卡](../research_materials/theory_work/exact_closure_2026-12-09/tasks/B_REMAINING.md) · [C 复用索引](../research_materials/theory_work/exact_closure_2026-12-09/tasks/C_REUSABLE.md) · [执行顺序与验收](../research_materials/theory_work/exact_closure_2026-12-09/03_REMAINING_PLAN.md)
+当前预期为 HANDOFF_VALID_RESEARCH_INCOMPLETE，退出码 2，10 项待办、零完整性错误。沿用当前账本；已有双审结果不重复从零开始。原交接接手卡用于文件定位，数学状态以新接受登记和当前账本为准。C 的 21 项按原条件复用，最终整编仍要绑定 C2.6 完整补充证明与 C1 哈希勘误。

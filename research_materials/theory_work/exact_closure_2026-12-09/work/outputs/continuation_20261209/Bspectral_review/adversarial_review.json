@@ -1,0 +1,59 @@
+{
+  "question_id": "B3.6",
+  "proof_path": "outputs/continuation_20261209/Bspectral/report.md",
+  "proof_sha256": "cb8f79f5b3488ea2a7ff7838826bc3dfb7be3c459e54eef41f4e292a44ac9e31",
+  "reviewer_id": "/root/review_aexp_band10",
+  "review_role": "adversarial_audit",
+  "independence_confirmed": true,
+  "authors_excluded": [
+    "/root/research_bspectral"
+  ],
+  "reviewer_participated_in_author_proof": false,
+  "verdict": "NEEDS_REVISION",
+  "parent_verdict": "PARTIAL",
+  "subtheorem_verdict": "PASS",
+  "scoped_verdict": "PASS",
+  "answers_original_contract": false,
+  "covered_questions": {
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "scope": "Fixed cubic two-frequency mixed metric, matched row, first physical next-slot coordinate. Depth-96 true Haar moment negative at .01990580, .0205 and .025, including quoted mass lower bounds and two-stage q*>.98009420. Archived error reconstruction is conditional on ordinary binary64/full-precision dot products.",
+  "scope_exclusions": [
+    "exact lower support edge",
+    "prescribed joint depth paths",
+    "matching full-vector rates",
+    "full B3.6"
+  ],
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/Bspectral/report.md": "cb8f79f5b3488ea2a7ff7838826bc3dfb7be3c459e54eef41f4e292a44ac9e31",
+    "outputs/continuation_20261209/Bspectral/certificate.json": "20da71bef06f2147edc99837c29ffb0dad1a5f23fa59530d0641083d54ef08c3",
+    "outputs/continuation_20261209/Bspectral/certify.py": "9b21aae48fe2d1d0c101f402adf5cf50ae4e5d28790489ca54aa63666ed45e72",
+    "outputs/continuation_20261209/Bspectral/proof_inputs.py": "3b145712b34a293f1bb72aba8de7e22aa1a8379db8d7c6d7d3d257133871a2a6",
+    "outputs/continuation_20261209/Bspectral/grid_kernel.cpp": "16b99a025e0b11771b67807234e2d1dcfa255198802dd3c8d54562b643e50097",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "outputs/theory/B3_matchedrow_aperiodic.md": "8d089930a7aee836d114ac5f713009b11334c52c573ec8eece980e220c1c1861",
+    "outputs/theory/B3_fixed_nonconformal_high_frequency_compact.md": "ad3cadb0f8bb95a7d3fd4a515d660e9808a53c7b83ca8d918d81923902f3d62a",
+    "outputs/checks/B3_physical_spectral_sign_bound.md": "460134f8e28d5de0ed6eb948336426e17f97fe5e67a2872625e1cab53278dba8",
+    "outputs/checks/B3_physical_spectral_sign_low_threshold.md": "df9149f0836b145999a9e6484db6587716e0cc9a89cb90c6def3872467ee40aa",
+    "outputs/closeout/logs/8ddca77a-0afe-4351-ab90-476cea293225.log": "ead882b90808a174e4f940f490a55d6c2e0f39f78fabd280308ad523146441a0",
+    "outputs/closeout/run_sources/36c7bd9a9235683a84b417c7c878e598552e8b10/experiments/ckd_exact_closure_20261207/b3_physical_spectral_sign.py": "bb8f7db01805094b61449c9c76936540a688744d56fe6c48e35b8f98e2f15d55"
+  },
+  "independent_evidence": {
+    "outputs/continuation_20261209/Bspectral_review/yourcheck_fullgrid.py": "bb294efa96fbc434dd2f8e2f5ce39988533fb372b05e8387960d77516a4c7837",
+    "outputs/continuation_20261209/Bspectral_review/yourcheck_rows.cpp": "3d0600c4e9cc9f6e0c64a7bcd2c14a2903203be8fd9e05ab5b8853eb3ff2f49f",
+    "outputs/continuation_20261209/Bspectral_review/yourcheck_fullgrid.json": "c41069308bdb252d1d01dd319da53c3855518326295ce69bff414cddf52d15bb"
+  },
+  "review_note_path": "outputs/continuation_20261209/Bspectral_review/adversarial_review.md",
+  "review_note_sha256": "271e11a6d1a38031cc4228a23ec87fd59e52b0405c2f7844f1330267ca1775e0",
+  "independent_numeric_scope": "Full 192^4 uncompressed final fine-grid moment, with independently constructed binary-mesh half-angle tables, integer dots, physical balance and actual residual perturbation. The approximate 96-layer state and its cumulative bound originate in the inspected author solver.",
+  "author_certificate_replay": "exact byte match",
+  "direct_true_haar_interval_in_1e_minus_28": [
+    -56700522380,
+    -39341948573
+  ],
+  "scoped_findings_requiring_revision": [],
+  "unresolved_findings": [
+    "Full parent domain, rates on prescribed depths, and exact physical spectral edge are unresolved by this result."
+  ]
+}
