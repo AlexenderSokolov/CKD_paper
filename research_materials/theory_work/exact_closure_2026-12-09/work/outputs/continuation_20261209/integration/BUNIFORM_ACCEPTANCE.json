@@ -1,0 +1,65 @@
+{
+  "covered_questions": {
+    "B3.3-universal": "3d003ec22cbfb9d3a729f3c676b6c9029aac6f397fbe7f35bca73ed201190ae1",
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4"
+  },
+  "parent_status": "PARTIAL",
+  "answers_original_contract": false,
+  "accepted_scopes": [
+    "All actual G on each fixed frozen physical system. All T>=2 and L>=0 solver bound; total residual vanishes on the stated jointly diverging log-log long-depth tail. Explicit K; computable prefactor with the stated relation and fixed-precision average certification.",
+    "Complex relaxed backward window lemma and the effective physical high-|v| homogeneous arc estimate with absolute values inside, uniform in integer L.",
+    "Signed central homogeneous arc O((1+V^2)/L) and equivalence of the remaining physical joint convergence question to vanishing of the mesoscopic signed integral on the uncovered jointly diverging paths."
+  ],
+  "authors": [
+    "/root/research_bfixed"
+  ],
+  "reviewers": [
+    "/root",
+    "/root/review_buniform"
+  ],
+  "review_records": [
+    {
+      "path": "outputs/continuation_20261209/Buniform_review/root_equation_v01.json",
+      "sha256": "c90ce0e7f195317763e50ef41657cc88a346968fa05da5823950c4580cee0a4b"
+    },
+    {
+      "path": "outputs/continuation_20261209/Buniform_review/adversarial_review_v01.json",
+      "sha256": "d5488a1a6af692fc3f8344260645451b96a0c672b85e09f8f5dfd3aaabd8feba"
+    }
+  ],
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/Buniform/author_manifest_v01.json": "0177a826fe64114c55ce7e09d369804ffa269869e8accedf5c8ec42480e46b86",
+    "outputs/continuation_20261209/Buniform/outer_shell_v01.md": "63149ff28c31834c1267dfa8938e5580833756d7c3b3e3764223cc3a922e324b",
+    "outputs/continuation_20261209/Buniform/deep_loglog_v01.md": "7fa726068ab65ff8005902d41f78ddab693dd8ee113437a6180f85bf08f21716",
+    "outputs/continuation_20261209/Buniform/central_arc_v01.md": "60d21d63dd23ca54ef5d0fe359f53387378d25170b9c692fba0a65c9a1637db0",
+    "outputs/continuation_20261209/Buniform/check_resolvents_v01.py": "86246ecd6d2c8b79012d6077155cf49a8feef1105b153419cd9c5fb6f4345da9",
+    "outputs/continuation_20261209/Buniform/finite_check_v01.json": "d00697952c053cf725c2a7f3678b2061700dc021bbea0f19e2c0e1c62b02ae09",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "outputs/baseline/PROPAGATION_NORM_ERRATUM.md": "dcfa18b3e0bfb4804c1ae9e6d9f21e5891e0da592b2a162d5f90a3dd559bf957",
+    "outputs/baseline/SMALL_DIVISOR_ERRATUM.md": "4e0d49f07e8b7f422ea3598544a88f73b33c396df342dc05b0e75ad2b4084ddb",
+    "outputs/theory/B2.md": "9b650aec30ae6fb5eee3b127277ef17c7ca2b2af3a5cc4ca3a8dcc3bbe76819c",
+    "outputs/theory/B_METRIC_ORBIT.md": "d13efa2d2b619f3c7cad862004bed4db825c506ffcbf1c35a7a953093a576880",
+    "outputs/theory/B3_metric_prefix_to_terminal.md": "6e0b0105dfed16a085addc8bc1ac4b26f6c6b5c211af03dcb74d30a550bf99b0",
+    "outputs/theory/B3_matchedrow_residual_stability.md": "004f45ef46a3caa992dd04673ce3b791a1877f1d82e09f8223b2a34a0b5e9b96",
+    "outputs/theory/B3_matchedrow_joint.md": "b3d8df9b168cb1acf08efd886c064847071b14e975c35bbdbe18125881c54443",
+    "outputs/theory/B_PROPAGATION_LONG_DEPTH.md": "6c6a70ba8d1a63c56878e34fa697fc27e945de853d686723250fdffecb6b115a",
+    "outputs/continuation_20261209/Bfixed/source_all_ranks_v01.md": "5d7ef88f3036de8e988f1adf2da642f8a9f834dab05a1c286432eb5236446db6",
+    "outputs/continuation_20261209/Bfixed/physical_input_v02.md": "cf509896ba56bd2263f1594c287881fc54fd246f40af2e04a342cc260c2d0b84",
+    "outputs/continuation_20261209/Bfixed/author_manifest_v02.json": "51b1d9cce26ec209d5b5052d94e62625e6cbc3076a0884e32ba3a07b87ae8f23",
+    "outputs/continuation_20261209/integration/BP3_ACCEPTANCE.json": "91a1dad73264350e968b3bbce7934bc27ca4ae953a954205efffeabd2d6a541e"
+  },
+  "package_relative_contract_files": {
+    "01_CONTEXT_AND_MODEL.md": "4b7874e995145d2eee39b20e285357e80d8253f55dacc922fa9db45d989e85b1",
+    "tasks/B_REMAINING.md": "19f7b76a4f5a0a864ca3b9cbda96bc06cb93af80b9d093f050c67a3b0f7d9321"
+  },
+  "independent_evidence": {
+    "outputs/continuation_20261209/Buniform_review/independent_resolvents_v01.py": "7c28e6ecf5ae5e670766c9c7e262d6e924d763818c6d80be00e1353b39932f6d",
+    "outputs/continuation_20261209/Buniform_review/independent_resolvents_v01.json": "15535a00e18f884d9979605a3a247b7934e4bfd00b16783308cc0d7e3920472a"
+  },
+  "all_bound_hashes_verified": true,
+  "independent_implementation_replayed": true,
+  "open_or_out_of_scope": [
+    "B3.3-paths and B3.3-universal retain the general intermediate-depth gap; BP.2 is a separate partial parent. No lower bound, necessary depth, uniformity over physical systems, or original parent closure is certified."
+  ]
+}

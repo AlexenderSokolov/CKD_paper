@@ -9,7 +9,7 @@
 请接手 ICML-transformer / CKD_paper 的精确理论研究，并完成已经登记的剩余问题。
 
 仓库：https://github.com/AlexenderSokolov/CKD_paper
-分支：main
+分支：research/continuation-20261209
 
 此前研究在我的电脑上进行，因电脑问题中断。当前仓库已整理原论文、历史理论与实验、完整回传成果和在线接续材料。请自行克隆并建立上下文，直接继续工作。
 
@@ -27,12 +27,12 @@
 
 ## 2. 继承当前状态
 
-当前 62 个冻结原题中 52 项有合格证据结构。BP.3 已完整双审关闭。剩余 7 个数学题：
-A3.4、A-L2.3、BP.2、B3.3-paths、B3.3-universal、B3.4、B3.6。
+当前 62 个冻结原题中 53 项有合格证据结构。A3.4 和 BP.3 已完整双审关闭。剩余 6 个数学题：
+A-L2.3、BP.2、B3.3-paths、B3.3-universal、B3.4、B3.6。
 另有 I0.1、I0.2、I0.3 三项最终整合。
 C 线 21 项已经闭合，在原条件下复用。
 
-不要重置账本，不要用旧首次启动模板把任务改回 NOT_STARTED。当前原题账本在工作根的 work/outputs/CLOSURE_LEDGER.json。原迁移基线为 51/62；后续实际研究已增加 BP.3 的完整验收。不要恢复旧基线。
+不要重置账本，不要用旧首次启动模板把任务改回 NOT_STARTED。当前原题账本在工作根的 work/outputs/CLOSURE_LEDGER.json。原迁移基线为 51/62；后续实际研究已增加 A3.4 和 BP.3 的完整验收。不要恢复旧基线。
 
 ## 3. 首次核验和平台准备
 
@@ -43,7 +43,7 @@ cd research_materials/theory_work/exact_closure_2026-12-09
 python3 -B tools/verify_handoff.py --phase resume
 ```
 
-需要 Python 3.10+，导入检查只用标准库。当前预期 integrity_valid=true、52 项结构通过、10 项待办、无错误，退出码 2 是研究尚有待办的正常结果。以后使用 --phase resume。
+需要 Python 3.10+，导入检查只用标准库。当前预期 integrity_valid=true、53 项结构通过、9 项待办、无错误，退出码 2 是研究尚有待办的正常结果。以后使用 --phase resume。
 
 平台传输或空间有限时，可以先使用 Git 的浅层部分克隆和稀疏检出，只取 docs 与上述完整接续目录；具体命令见根 START_HERE.md。查阅其它历史资料时再增补所需目录。
 
@@ -51,9 +51,9 @@ python3 -B tools/verify_handoff.py --phase resume
 
 ## 4. 先做什么
 
-先完整阅读 research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/README.md 和当前 CLOSURE_LEDGER.json。四周期补登记、γ<b、谱 q*>0.98009420、短对数半窗口、A 第十至十三档、近一显式尾、A-L2.3 新下界以及 BP.3 的同版审查已经完成，不重复按旧停机计划从头做。
+先完整阅读 research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/README.md 和当前 CLOSURE_LEDGER.json。四周期补登记、γ<b、谱 q*>0.98009420、短对数半窗口、A-L2.3 新下界、A3.4 全扩张域分类和 BP.3 完整原题已经同版双审。一般实际 G 的 source 六稿带符号路径、matched-row 深层充分尾、带符号频率尾与密度一结果也已按子定理接受，不重复按旧停机计划从头做。
 
-继续准确缺口：A3.4 的 exp(10^-48)<λ<1.0527；固定根式无限临界常数和 [3/2,2] 内的准确低谷指数；一般 actual G 的 matched-row 中间深度和超预算联合路径；非周期/多频 source 物理必要率；上下界同域配对。已有作者新稿须先看它是否有新双审，再决定作为定理还是候选。保留原题全部条件与量词。
+继续准确缺口：固定根式无限临界常数和 [3/2,2] 内的准确低谷指数及其余冻结族；一般 actual G 的 matched-row 中间带符号积分和可能的稀疏末槽异常；非周期 source 剩余低密度、幂次及临界路径；同轨道定量 Duhamel 接口和物理上下界配对。先查 integration/REMAINING_CONTRACT_AUDIT_v01.md 的逐量词审计。A3.4 已关闭，不再把它的旧桥梁列为任务；密度一收敛不等于每槽联合收敛。已有作者新稿须先看它是否有新双审，再决定作为定理还是候选。保留原题全部条件与量词。
 
 ## 5. 数学与研究纪律
 

@@ -1,0 +1,55 @@
+k=2 cover -1 [33/25, 34/25], 4 closed cells
+k=2 cover +2 [34/25, 69/50], 2 closed cells
+k=2 cover +1 [69/50, 37/25], 6 closed cells
+k=2 cover -2 [37/25, 3/2], 1 closed cells
+k=2 cover -1 [3/2, 8/5], 3 closed cells
+k=2 root in (1.36874613547, 1.36874613548), m=8, seam sign -1
+k=2 root in (1.4823067, 1.4823068), m=5, seam sign -1
+k=2 tie in (1.3247, 1.3248), u_infinity sign -1
+k=3 cover +1 [61/50, 307/250], 4 closed cells
+k=3 cover -2 [307/250, 1233/1000], 4 closed cells
+k=3 cover -1 [1233/1000, 629/500], 9 closed cells
+k=3 cover +2 [629/500, 158/125], 3 closed cells
+k=3 cover +1 [158/125, 1301/1000], 9 closed cells
+k=3 cover -2 [1301/1000, 1307/1000], 2 closed cells
+k=3 cover -1 [1307/1000, 53/40], 3 closed cells
+k=3 root in (1.2304789, 1.2304790), m=11, seam sign -1
+k=3 root in (1.2610420, 1.2610421), m=9, seam sign +1
+k=3 root in (1.3037702, 1.3037703), m=8, seam sign +1
+k=3 tie in (1.2207, 1.2208), u_infinity sign +1
+k=4 cover -1 [1167/1000, 293/250], 16 closed cells
+k=4 cover +2 [293/250, 1177/1000], 32 closed cells
+k=4 cover +1 [1177/1000, 593/500], 16 closed cells
+k=4 cover -2 [593/500, 149/125], 20 closed cells
+k=4 cover -1 [149/125, 241/200], 16 closed cells
+k=4 cover +2 [241/200, 121/100], 8 closed cells
+k=4 cover +1 [121/100, 1221/1000], 8 closed cells
+k=4 root in (1.17433968, 1.17433970), m=15, seam sign +1
+k=4 root in (1.18913199, 1.18913201), m=13, seam sign -1
+k=4 root in (1.20735151, 1.20735153), m=12, seam sign -1
+k=4 tie in (1.1673, 1.1674), u_infinity sign -1
+k=5 cover -1 [11347/10000, 2837/2500], 4 closed cells
+k=5 cover +2 [2837/2500, 11351/10000], 32 closed cells
+k=5 cover +1 [11351/10000, 5711/5000], 85 closed cells
+k=5 cover -2 [5711/5000, 11431/10000], 32 closed cells
+k=5 cover -1 [11431/10000, 1439/1250], 68 closed cells
+k=5 cover +2 [1439/1250, 11521/10000], 16 closed cells
+k=5 cover +1 [11521/10000, 2323/2000], 42 closed cells
+k=5 cover -2 [2323/2000, 5813/5000], 16 closed cells
+k=5 cover -1 [5813/5000, 146/125], 19 closed cells
+k=5 root in (1.1349025302, 1.1349025304), m=22, seam sign -1
+k=5 root in (1.1426905685, 1.1426905688), m=18, seam sign +1
+k=5 root in (1.1516376108, 1.1516376112), m=17, seam sign +1
+k=5 root in (1.1620461630, 1.1620461633), m=17, seam sign -1
+k=5 tie in (1.13472, 1.13473), u_infinity sign -1
+k=6 cover +1 [11127/10000, 5581/5000], 36 closed cells
+k=6 cover -2 [5581/5000, 11169/10000], 16 closed cells
+k=6 cover -1 [11169/10000, 2243/2000], 38 closed cells
+k=6 cover +2 [2243/2000, 1403/1250], 16 closed cells
+k=6 cover +1 [1403/1250, 451/400], 33 closed cells
+k=6 cover -2 [451/400, 5643/5000], 16 closed cells
+k=6 cover -1 [5643/5000, 2837/2500], 32 closed cells
+k=6 root in (1.1165259560, 1.1165259567), m=24, seam sign +1
+k=6 root in (1.1219684970, 1.1219684978), m=22, seam sign -1
+k=6 root in (1.1280510440, 1.1280510448), m=21, seam sign -1
+k=6 tie in (1.11277, 1.11278), u_infinity sign +1

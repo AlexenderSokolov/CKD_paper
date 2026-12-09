@@ -1,0 +1,11 @@
+{
+  "cells": 83,
+  "physical_nodes": 7330,
+  "angular_leaves": 3351,
+  "minimum_lower_e45": 495585354,
+  "witness_counts": [
+    2248,
+    1103
+  ],
+  "max_dyadic_denominator": 512
+}

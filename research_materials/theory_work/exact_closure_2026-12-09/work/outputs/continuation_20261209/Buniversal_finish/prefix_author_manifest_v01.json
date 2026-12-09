@@ -1,0 +1,17 @@
+{
+  "author": "research_buniversal_finish",
+  "scope": "Uniform physical prefix rates for M^L A^k y and comparable-depth maximal RMS/density-one on the original positive-power and log paths; does not classify remaining sparse bad slots.",
+  "status": "AUTHOR_FROZEN_PENDING_NONAUTHOR_REVIEW",
+  "artifacts": {
+    "prefix_maximal_v01.md": "63bc6195ad62956258a739d078549c58d1ebeb3a15938d0cbc5f01bb213e24f8",
+    "verify_prefix_energy_v01.py": "a8fa7b0ac179959fd4d295b8b9477b28bf250407707762987f163ae3aaa2cd7a",
+    "prefix_energy_checks_v01.json": "fec2b097b598caa1f658fff23b3da1fc0b054afe010f5740265caea6e144c38e"
+  },
+  "dependencies": {
+    "../../theory/B3_metric_prefix_to_terminal.md": "6e0b0105dfed16a085addc8bc1ac4b26f6c6b5c211af03dcb74d30a550bf99b0",
+    "../../theory/B3_matchedrow_aperiodic.md": "8d089930a7aee836d114ac5f713009b11334c52c573ec8eece980e220c1c1861",
+    "../../theory/B3_matchedrow_residual_stability.md": "004f45ef46a3caa992dd04673ce3b791a1877f1d82e09f8223b2a34a0b5e9b96",
+    "signed_linear_tail_v01.md": "2a6eb6238601ff4f05ce4e1b2ae0dee2cf25aa8d067b8b5150e5282a4b0a2718",
+    "../../../plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740"
+  }
+}

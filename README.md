@@ -10,11 +10,11 @@
 
 本地精确理论研究因电脑问题中断，当前全部已收存成果与接续说明已解压归档到 [12 月 9 日工作目录](research_materials/theory_work/exact_closure_2026-12-09/)。新 agent 可以直接克隆仓库，继承现有成果，无需上传 ZIP 或恢复旧会话。
 
-62 个冻结原题中，**52 项结构验收通过，剩余 7 项数学问题与 3 项整合工作**。A 为 15/17，B 为 11/16，C 为 21/21，R0 为 5/5，I0 为 0/3。研究状态仍为 **INCOMPLETE**；数学结论按具体正文与审查的条件引用。
+62 个冻结原题中，**53 项结构验收通过，剩余 6 项数学问题与 3 项整合工作**。A 为 16/17，B 为 11/16，C 为 21/21，R0 为 5/5，I0 为 0/3。研究状态仍为 **INCOMPLETE**；数学结论按具体正文与审查的条件引用。
 
-**[直接续研的最新结果与审查](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/README.md)**：BP.3 已完整双审关闭；A3.4、第十至十三档、近一高档、A-L2.3 下界及 B 线条带/谱/窗口均有新接受结论。
+**[直接续研的最新结果与审查](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/README.md)**：A3.4 已在全部 λ>1 上完成成功集合分类，BP.3 已完整关闭；一般实际度量下的 source 带符号路径、matched-row 深层充分界与密度一收敛也已双审接受。全项目尚未完成。
 
-[当前成果与证据等级](research_materials/theory_work/exact_closure_2026-12-09/02_STATUS_AND_EVIDENCE.md) · [详细剩余计划](research_materials/theory_work/exact_closure_2026-12-09/03_REMAINING_PLAN.md) · [冻结原题与当前账本](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/CLOSURE_LEDGER.json)。
+[原交接基线与证据等级](research_materials/theory_work/exact_closure_2026-12-09/02_STATUS_AND_EVIDENCE.md) · [详细剩余计划](research_materials/theory_work/exact_closure_2026-12-09/03_REMAINING_PLAN.md) · [冻结原题与当前账本](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/CLOSURE_LEDGER.json)。
 
 12 月 7 日的首轮审查、第二轮计划和后续返回成果均按时间保留，路径与对应关系见完整导航。新执行端按当前入口接续，保留原账本，不使用旧首次启动模板重置任务。
 
@@ -22,7 +22,7 @@
 
 | 入口 | 内容 |
 | --- | --- |
-| **[当前课题总览](docs/CKD_Project_Overview_2026-12-09.md)** | 研究对象、CKD 协议、L1–L4、深度、实验关系与当前 7+3 余项 |
+| **[当前课题总览](docs/CKD_Project_Overview_2026-12-09.md)** | 研究对象、CKD 协议、L1–L4、深度、实验关系与当前 6+3 余项 |
 | [完整历史导航](docs/CKD_Repository_Guide_2026-12-09.md) | 原论文、全部历史轮次、实验权重、外部审查与最新接续证据 |
 | [此前理论与实验综述](docs/CKD_Research_Overview.md) | 截至 12 月 5 日的数据、模型、实验结果与结论范围 |
 | [完整复现说明](research_materials/REPRODUCE_20261205.md) | 代码、权重、数据、环境、核验命令与早期原始文件缺口 |
@@ -67,7 +67,7 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 experiments/ckd_archive_2026120
 ## Collaboration workflow
 
 1. The online agent clones this repository and reads `START_HERE.md`, the current overview, repository guide and GitHub start prompt.
-2. It verifies the imported evidence and continues the 7 open mathematical questions plus 3 final-integration questions, using the current 52/62 ledger.
+2. It verifies the imported evidence and continues the 6 open mathematical questions plus 3 final-integration questions, using the current 53/62 ledger.
 3. New results, exact certificates, independent reviews and runtime records are versioned under the continuation workspace. Original reviewed evidence remains traceable.
 4. Research acceptance, coauthor approval and manuscript integration remain separate states. Substantive changes to `paper/` are reviewed separately.
 5. Results are returned through a dedicated research branch and a self-contained report. The original I0 contract also requires a reproducible complete ZIP and a delivery receipt outside that ZIP, with final synchronization and runtime closure recorded separately.

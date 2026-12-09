@@ -1,0 +1,37 @@
+{
+  "question_id": "A3.4",
+  "question_sha256": "a9ca7293f60cf9ba1bac5a67a7188e75d2ae9fb68311e4875fe1dea3f51818f0",
+  "scope": "Every fixed 0 < log(lambda) <= 0.012 for the specified physical source. Both absolute and relative residual magnitudes are unbounded, including every lag tie.",
+  "parent_status": "PARTIAL_PENDING_FULL_DOMAIN_REVIEW",
+  "answers_original_contract": false,
+  "authors": [
+    "/root/review_aexp_high"
+  ],
+  "reviewers": [
+    "/root",
+    "/root/review_abridge_adversarial"
+  ],
+  "proof": {
+    "path": "outputs/continuation_20261209/Abridge/theorem_v1.md",
+    "sha256": "7cbbd2d6feab9c6e930a630af08f299ead1dcd49b399a4aa4e2932d559a56bb5"
+  },
+  "review_records": [
+    {
+      "path": "outputs/continuation_20261209/Abridge_review/high_root_equation_v01.json",
+      "sha256": "99cec8a567fc8a0f54a2e11d82b667158e6eef5c69709b1fb556dc9d6c05abda"
+    },
+    {
+      "path": "outputs/continuation_20261209/Abridge_review/high_review.json",
+      "sha256": "550c17adff577abb7f437bc7b091545f784ce13610ba72de807aecb2de3540b0"
+    }
+  ],
+  "all_bound_hashes_verified": true,
+  "independent_implementation_evidence": {
+    "outputs/continuation_20261209/Abridge_review/high_author_replay.json": "e11d0dc226edf6abcc7c54848f5b6e53503ce0e317bc3ba558c2b70f3d628614",
+    "outputs/continuation_20261209/Abridge_review/high_line_independent.py": "455e0a520ec9570d131ad14dd43affe5a2f90eb661aad758a8012619175d9c65",
+    "outputs/continuation_20261209/Abridge_review/high_line_independent.json": "ec61e6ae6cc6efd634227b08349462894a37133d2439497eb26b2bce15e85d46",
+    "outputs/continuation_20261209/Abridge_review/scalar_audit.py": "96bd9c516906aca701f8bb03335965ec0894024482b6ea18e4919bd265db62b5",
+    "outputs/continuation_20261209/Abridge_review/scalar_audit.json": "5b686de786e9459c498859bd53deb42d1c61807895b4b0eaf2a60608012c14e7"
+  },
+  "limitation": "Unboundedness of each metric for a single fixed trajectory. No assertion of all-slot divergence or blanket ordering of competing asymptotic traces."
+}

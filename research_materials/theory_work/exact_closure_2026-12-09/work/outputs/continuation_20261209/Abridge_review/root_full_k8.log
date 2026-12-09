@@ -1,0 +1,18 @@
+k=8 cover +1 [54253/50000, 1087/1000], 64 closed cells
+k=8 cover -2 [1087/1000, 87/80], 8 closed cells
+k=8 cover -1 [87/80, 10897/10000], 64 closed cells
+k=8 cover +2 [10897/10000, 5451/5000], 8 closed cells
+k=8 cover +1 [5451/5000, 5463/5000], 64 closed cells
+k=8 cover -2 [5463/5000, 10931/10000], 8 closed cells
+k=8 cover -1 [10931/10000, 5479/5000], 44 closed cells
+k=8 cover +2 [5479/5000, 10963/10000], 4 closed cells
+k=8 cover +1 [10963/10000, 1097/1000], 9 closed cells
+k=8 root in (1.0872224889, 1.0872224893), m=34, seam sign +1
+k=8 root in (1.0899364825, 1.0899364830), m=32, seam sign -1
+k=8 root in (1.0928557063, 1.0928557069), m=31, seam sign -1
+k=8 root in (1.0960059430, 1.0960059436), m=33, seam sign +1
+k=8 tie in (1.085070245491, 1.085070245492), u_infinity sign +1
+second slot 1.0872224889..1.0872224893, sign -1
+second slot 1.0899364825..1.0899364830, sign +1
+second slot 1.0928557063..1.0928557069, sign +1
+second slot 1.0960059430..1.0960059436, sign -1

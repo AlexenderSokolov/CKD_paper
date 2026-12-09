@@ -1,0 +1,17 @@
+{
+  "author": "/root/review_aexp_high",
+  "purpose": "optional signed point-engine cross-check; proof freezes remain unchanged",
+  "equations": "b_n=(-1)^(n-1) exp[-C(1+(lambda-1)q_n^2/2)] u_n; MPFI u from archived implementation",
+  "count": 30,
+  "worst_absolute_difference_up_e65": 1,
+  "sha256": {
+    "spot_rows.py": "248dc6b47d2a54155bf1357a777ff71c50789e529274bc7d97a66a0e590a87c2",
+    "spot_rows.json": "51172bcebafb1b0150bf206fc51b0eab41d74e3fd79b00b6a9de5aae64f2fd49",
+    "compact.py": "a868bc38ba647b43ff2bcbd9fa388c19bcf3128ac0eca0aa866adfa4857b6f51",
+    "mesh_prefix.c": "5f9ac1397bd7fa83f7686ac3b653361cfef3de3e86a24df4436e49ee19559d62",
+    "../Aexp/certify.py": "b0aee23b0cbf0ce0af240b0679fcb1fea0cbc8ea854e9b97ca22e7d7034d7719",
+    "../Aexp/certified_prefix.c": "fdf2533fbd4f1fa6110914d52a46556a268057d9392ede3e40c7c54ced3befbb",
+    "../Aexp_review/endpoints.py": "d4dbc04eda88bf432623fd66638d570a92557593088bb52426771930f6c2a534",
+    "COMPACT_FREEZE.json": "3477532f113cde21ba2048e3d5a65a9a5311ea2621a55ce0403790e4c634d75a"
+  }
+}

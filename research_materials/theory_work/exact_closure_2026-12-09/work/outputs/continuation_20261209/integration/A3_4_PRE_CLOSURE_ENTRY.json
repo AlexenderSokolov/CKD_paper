@@ -1,0 +1,130 @@
+{
+  "id": "A3.4",
+  "state": "PARTIAL",
+  "question_sha256": "a9ca7293f60cf9ba1bac5a67a7188e75d2ae9fb68311e4875fe1dea3f51818f0",
+  "answers_original_question": false,
+  "scope_changed": false,
+  "answer_summary": "k=9 五根证书通过静态对抗与完整独立复算；该档含左侧并列点的两类误差均发散。第 10 档的一个闭区间内主迹严格负、两类误差发散，已过双审及 48 节点独立复算。充分近一的共零必要界及带符号缩减已双审；第 10 档剩余参数及更高档仍开放。 本次新同版双审闭合完整第十档及扩大闭区间 [1.0682,1.0758]：四个主迹真根均有非零次主迹，两个真实误差沿全整数趋无穷。已接受结果留下的参数域为 (1,1.0682)；后续更高档稿与瞬态估计另审，父题保持 PARTIAL。 本次双审另接受全区间 [1.0527,1.0682] 的第十一至十三档及全部 14 个主迹零点的次主迹严格分离；并接受每个固定 0<log λ≤10^-48 的绝对/相对残差无界定理（不声称逐槽趋无穷）。当前明确剩余 exp(10^-48)<λ<1.0527，父题仍 PARTIAL。",
+  "author_ids": [
+    "chat_e20b6240-3d02-0b8e-5657-3859be1f9ad5",
+    "chat_2cb37310-a5a6-49fd-b3a9-de6b086abaab",
+    "chat_d376dbea-a0c8-33e2-c263-201516393a76",
+    "/root/research_aexp"
+  ],
+  "primary_artifact": {
+    "path": "outputs/theory/A3.md",
+    "sha256": "5db9edf9ca6e1858bf9a1e21d4e53964b145744da63d91e2b6f6c7cc91218588"
+  },
+  "required_artifacts": {
+    "outputs/theory/A3.md": "5db9edf9ca6e1858bf9a1e21d4e53964b145744da63d91e2b6f6c7cc91218588",
+    "outputs/theory/A3_growth.md": "fdc87ec0b9cbeb64ade7645900e5d9f085c9263bfa3b82fc3a460b17fcdca6d0",
+    "outputs/checks/A3_expanding_raw.md": "e709a051a4aaca11c224a20466a667e932d28a827ba3de406a9cf3ecf0972fbc",
+    "outputs/theory/A3_expanding_root_isolation.md": "ba701080ca2493b2438aee45ef57e42b5c4e3a5548d57fc036c7862590b7e6d6",
+    "outputs/theory/A3_expanding_higher_lag_roots.md": "a0e7f18562df99e03c5c29db75e49edbe05d6313e98e059c36c8ba960bd3458f",
+    "outputs/checks/A3_higher_lag_certificate.py": "aa606d106e39ee65391aae522b7327478825f1dca011aef23f2a4ec514582f51",
+    "outputs/theory/A3_expanding_near_one.md": "cf52f1e17c09bc1ecc1e99ee8ef13ff8e3363e6f5b6f1a776912c4a135110622",
+    "outputs/checks/A3_near_one_certificate.py": "d2a0db800b48a80c6a212bcdac36bb213976dfbbd6b87e0ecf572b8db8ede573",
+    "outputs/theory/A3_expanding_k_ge_8.md": "1208a16203382f93eef867a9283eef9be094f2c34855f4c86a466f34401e3b26",
+    "outputs/checks/A3_k_ge_8_certificate.py": "044bdcebbe31194686def87b8684dc22a735395facf12b8724707ce5ac1ed75c",
+    "outputs/theory/A3_expanding_two_scale_separation.md": "291887a358cfad692c33e89d965322c272a8e03539d2d0b795b89a134adbc167",
+    "outputs/checks/A3_k9_transition_certificate.py": "b9a596f84b0501e93a9476cf17b044ba0cea7b3287a29cf84c2519a2dd1ce895",
+    "outputs/theory/A3_near_one_common_zero_analytic.md": "e3fa0f099a0de95a9238d68a94303ab34dcffba6a1561d8858aa257f9e70102e",
+    "outputs/theory/A3_near_one_signed_separation.md": "5b64c225554d004fb2ce66c66c906424018d5fda540c272a8e7f25b20f4ee994",
+    "outputs/theory/A3_beyond_k9_signed_gap.md": "c39d48d9dd074c2a68cda914ab9522176f1030b0c99b080a9abe953b3c2a4747",
+    "outputs/continuation_20261209/Aexp/theorem_band10.md": "6adaa61dc2542107bbef8c722c3d01bfdcf389f1b71823d563a34d32d975523e",
+    "outputs/continuation_20261209/Aexp/explicit_high_band_threshold.md": "52ca2fea1846408033d7a3c17239fadd328a7d5a500178d6adeec2e126655733",
+    "outputs/continuation_20261209/Aexp/theorem_bands11_13.md": "f33d7ff5bf5d375e1bfd352f9ea237c38c39c0519b0723e1437969c03f2f733b"
+  },
+  "review_records": [
+    {
+      "path": "outputs/reviews/fifth_equation_audit_A3_4.json",
+      "sha256": "2b340ffa75dad0bb9b993981e5d1d12986905e49a7db95f0549c93fb13d6cb1c"
+    },
+    {
+      "path": "outputs/reviews/fifth_adversarial_audit_A3.4.json",
+      "sha256": "1686f1c0d9f6273ce82157ba23102472984244f5708f9af552d57a5335b1cd61"
+    },
+    {
+      "path": "outputs/reviews/sixth_equation_audit_A3_root_isolation.json",
+      "sha256": "1d62195ffb658bd8964a3f12c0dec1610dc62680173e95348b5a1dcb18227c56"
+    },
+    {
+      "path": "outputs/reviews/sixth_adversarial_audit_A3_4_k1.json",
+      "sha256": "733a4c24e33a38efbbb68da3b365910ce18c4ecc8d408a29563fba544b248883"
+    },
+    {
+      "path": "outputs/reviews/eighth_equation_audit_A3_higher.json",
+      "sha256": "f8b0c373435bda5d23c6dfa08160d36c5fa36dcff4e904347bcf9ff62260f325"
+    },
+    {
+      "path": "outputs/reviews/tenth_equation_audit_A3_k7.json",
+      "sha256": "6d67f377eb965856b6048f1fbc5effc19c3c800df9881bf030e76b86ac743a26"
+    },
+    {
+      "path": "outputs/reviews/eleventh_equation_audit_A3_k8.json",
+      "sha256": "44ca33366fb355c4b6f80afd639581e165c853abff318506f4ddf4577941f565"
+    },
+    {
+      "path": "outputs/reviews/nineteenth_equation_audit_A3_common_zero.json",
+      "sha256": "9956866147012d7aebb7d9bfd9d643db90e8b32f1890d42f0211acdf8a1c71d2"
+    },
+    {
+      "path": "outputs/reviews/nineteenth_adversarial_audit_A3_common_zero.json",
+      "sha256": "91715fbe4284f26496ed1df4e4b5a33ec397f4ca7d6c9c8c708e67f16ccd4841"
+    },
+    {
+      "path": "outputs/reviews/twentieth_equation_audit_A3_signed.json",
+      "sha256": "a68028e4f5a2db0011034bc1c34c45a5faeb054004dfe4615f893c6fa85ad48e"
+    },
+    {
+      "path": "outputs/reviews/twentieth_adversarial_audit_A3_k9.json",
+      "sha256": "8117ee57dafee3913d822f92edcac12b0a533e4c0bdf95dfeedef9710d503e71"
+    },
+    {
+      "path": "outputs/reviews/twentieth_equation_audit_A3_k9.json",
+      "sha256": "1c1558ff3feec5ead76bae1c2f4e27bda078ca3c6f3185f655ac936986f03197"
+    },
+    {
+      "path": "outputs/reviews/A3_k9_segmented_recompute.json",
+      "sha256": "92197e91c937930a36c62fd20ae3aba5d35119f220629c4f25a9eb1bb7ecf92a"
+    },
+    {
+      "path": "outputs/reviews/twentieth_adversarial_audit_A3_signed.json",
+      "sha256": "24c1a668dd4e094af3f864227ae906e458341cfac38927a9593b4a629ba50766"
+    },
+    {
+      "path": "outputs/reviews/twentyfifth_equation_audit_A3_k10_interval.json",
+      "sha256": "c8863e371477d1995125121d164abca68eac9728df8533bb06f95b18d730e606"
+    },
+    {
+      "path": "outputs/reviews/twentyfifth_adversarial_audit_A3_k10_interval.json",
+      "sha256": "8c70415e0ef79184b240c69551333fbab517e729d63a3f0a945e0f229a5d8d14"
+    },
+    {
+      "path": "outputs/continuation_20261209/Aexp_review/root_equation_review.json",
+      "sha256": "ac24a214b4eaa41f65c16a6658b18df1f283472ccb2bf9f8858b244a5f6bf10b"
+    },
+    {
+      "path": "outputs/continuation_20261209/Aexp_review/review.json",
+      "sha256": "42a0e2cfa585045c219ba48bb4d2e9ef4d5e73df8cefb2ec51172f323ec8d39f"
+    },
+    {
+      "path": "outputs/continuation_20261209/Aexp_high_review/root_high_equation_review.json",
+      "sha256": "f6cdf6b039a7947d275b407487332930e8461f8c8d03a7bf66fb8f8682e0db58"
+    },
+    {
+      "path": "outputs/continuation_20261209/Aexp_high_review/high_adversarial_review.json",
+      "sha256": "33d8c9e57b0a02f1700952fe24e9d7497843dfc00907d329119907c5976e5135"
+    },
+    {
+      "path": "outputs/continuation_20261209/Aexp_high_review/root_bands_equation_review.json",
+      "sha256": "35d8df8d676d8365415c224d8432949a9ec9de58da11ab239bbbd68cb5cc2255"
+    },
+    {
+      "path": "outputs/continuation_20261209/Aexp_high_review/bands_adversarial_review.json",
+      "sha256": "8d004f40cf343dcff5dcbec3e0385656964b53a02ff6cb394a9a437a5da76a12"
+    }
+  ],
+  "blocking_issues": [],
+  "next_action": "用统一离散 Gaussian 或有限可行参数证书填补 exp(10^-48)<λ<1.0527；不得把理论上有限的天文级档数直接标为完成。"
+}

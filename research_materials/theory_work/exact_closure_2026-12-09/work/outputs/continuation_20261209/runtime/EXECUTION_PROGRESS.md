@@ -43,3 +43,15 @@
 - Active continuation: Abridge moderate-mesh proof; Buniform actual matched-row central resolvent; Bnecessary nonperiodic physical source depth. No author candidate from these active directories is counted as accepted.
 
 - Checkpoint 02 navigation: 168 links resolved against the complete Git index (including paths omitted by sparse checkout). No missing target. One trailing-whitespace line in the already hash-bound BP.3 author proof is preserved without modifying reviewed bytes; no unbound whitespace issue remains.
+
+
+## Checkpoint 03: actual original-contract progress
+
+- A3.4 completed: every fixed expanding parameter is classified, both success sets equal the unique first-band root. Two full nonauthor reviews bind the same 134-file freeze; metadata-only v2 receipts place non-output contracts in supplemental bindings. Historical receipts and the old parent entry remain intact. The original checker is unchanged.
+- General source: six version-bound manuscripts passed equation and adversarial audits. General signed entrance, finite-period criteria, connected/mixed-component linear distinctions, all positive log slopes under polynomial divisors and the stated power interval are accepted only in their explicit domains.
+- Physical depth: permanent source exact termination, fixed-prefix physical floor analysis, nonperiodic rotation results and scoped general-metric necessary paths passed both reviews.
+- General matched row: the log-log long-depth envelope, signed outer/central reductions, all-joint signed frequency tail and comparable-layer maximal prefix estimates passed both reviews. Density-one convergence does not discharge the all-terminal-slot question.
+- Optional sandwich implication has separate dual review; the required uniform J bound remains UNPROVED. No method gap is recorded as a negative physical result.
+- A fresh six-contract audit found no additional legitimate parent closure. The root and independent navigation reviewer corrected current-vs-historical counts, zero branches, interval seams and precise path quantifiers.
+- Gate: 53 accepted / 9 pending (6 mathematical + 3 integration), integrity valid, schema valid, no errors, expected exit 2. Research remains INCOMPLETE.
+- GitHub main and research branches are the authorized publication destinations. Earlier statements that main was unchanged described initial branch preparation; subsequent user-authorized checkpoints have been synchronized to both branches.

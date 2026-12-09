@@ -1,0 +1,168 @@
+{
+  "audit_kind": "Frozen original-contract coverage comparison; no mathematical proof or parent acceptance",
+  "auditor": "/root/review_bnecessary",
+  "snapshot": "CHECKPOINT_03_GATE",
+  "structurally_accepted": 53,
+  "registered": 62,
+  "newly_closed_math_parents": [],
+  "completion_status": "INCOMPLETE",
+  "closed_dependencies": {
+    "A3.4": "CLASSIFIED",
+    "BP.3": "PROVED"
+  },
+  "still_open_integration": [
+    "I0.1",
+    "I0.2",
+    "I0.3"
+  ],
+  "packet_evidence_levels": {
+    "Bsource_general": "Six frozen manuscript scopes, including the independent adversarial receipt. No parent verdict is inferred from prospective full scoped acceptance.",
+    "Buniversal_finish": "Two frozen candidate statements assessed at full claimed strength for coverage; independent review still in progress as of this checkpoint."
+  },
+  "items": [
+    {
+      "id": "A-L2.3",
+      "question_sha256": "545349d87ac7d7d684c7562995c7007311256c317bdc3f04c5cce6ce44787fd5",
+      "recorded_state": "PARTIAL",
+      "contract_text": "审查并改善两频截断/窗口上界，判定端点及对数损失，给同物理目标的点态/固定算术类匹配下界；未匹配指数或仅方法障碍不能称最优或闭合。",
+      "registered_dependencies": [
+        "R0.2",
+        "R0.3"
+      ],
+      "source_heading": "10. A-L2.3",
+      "audited_quantifier": "Same normalized squared visible HS error in each fixed physical orbit and each frozen arithmetic family.",
+      "remaining": [
+        "Decide the truth of the fixed radical critical O(M_N^4/N) equivalent arithmetic endpoint.",
+        "Match both sides of the lower all-integer envelope on that same radical orbit; presently its liminf logarithmic exponent is in [3/2,2].",
+        "Evaluate outstanding fixed-parameter family rates with the same physical target and arithmetic constants beyond the proved peak or all-integer cases."
+      ],
+      "complete_from_examined_evidence": false
+    },
+    {
+      "id": "BP.2",
+      "question_sha256": "222df52f488cfc78d13573773f54067fa42a01a7887342b1318b242fbf27f734",
+      "recorded_state": "PARTIAL",
+      "contract_text": "控制同轨道实际Duhamel和，给可计算全T,L误差及增长L域上的更紧界/必要下界，完成冻结B3路径接口。菜单可替代，不要求所有形式成功。",
+      "registered_dependencies": [
+        "R0.1",
+        "R0.2"
+      ],
+      "source_heading": "6.2 BP.2",
+      "audited_quantifier": "Original ordered matched-row Duhamel difference on the same actual trajectory; retain arithmetic/effective-input interfaces.",
+      "remaining": [
+        "Arithmetic-free finite computation and an improved short-growing subdomain already exist. Give the quantitative growth/forcing interface still missing for the registered prescribed paths in the general nonconvolving weak-arithmetic domain.",
+        "Establish the required same-system, same-epsilon comparisons in remaining domains. A lower bound is needed wherever tightness or impossibility of improvement is claimed. The original alternative menus do not impose a universal optimal exponent."
+      ],
+      "complete_from_examined_evidence": false
+    },
+    {
+      "id": "B3.3-paths",
+      "question_sha256": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+      "recorded_state": "PARTIAL",
+      "contract_text": "冻结固定L、max(1,floor(c logT))、max(1,floor(cT^β))（先固定c>0,0<β≤1）、满足固定点门槛的大L全尾，以及source T−1分界。给同域充分/必要区与临界；不扩展为所有自适应路径分类。",
+      "registered_dependencies": [
+        "R0.1",
+        "R0.2"
+      ],
+      "source_heading": "7.3 B3.3",
+      "audited_quantifier": "Fix the system and c>0, beta before taking T to infinity; five schedules/limits and each physical algorithm separately.",
+      "remaining": [
+        "Source: unrestricted nonperiodic signed low-density cases, powers beyond beta<1/(sigma+2) when only the corresponding polynomial-divisor theorem applies; mixed-closure m/p entrance zeros with integer component increments; classification of missing critical arithmetic/entrance cases.",
+        "Matched row: original last-slot decision for uncovered prescribed logarithmic, sublinear-power and linear paths in nonperiodic nonconvolving systems beyond the common-strip domain. Density one, a dyadic RMS or a longer sufficient tail does not decide every terminal slot."
+      ],
+      "complete_from_examined_evidence": false
+    },
+    {
+      "id": "B3.3-universal",
+      "question_sha256": "3d003ec22cbfb9d3a729f3c676b6c9029aac6f397fbe7f35bca73ed201190ae1",
+      "recorded_state": "PARTIAL",
+      "contract_text": "判定冻结紧致有限频域内任意T,L→∞都使所声明算法物理末槽误差趋零的原命题；source与matched row分别判定。真给统一尾，假给一个固定真实系统及明确路径的无界违例。该判定不替代指定路径分类。",
+      "registered_dependencies": [
+        "R0.1",
+        "R0.2"
+      ],
+      "source_heading": "7.3 B3.3",
+      "audited_quantifier": "Each fixed physical system; both original algorithms have separate universal yes/no questions over all joint integer tails.",
+      "remaining": [
+        "Source negative half is complete. Matched row still requires either a per-fixed-system jointly uniform tail on remaining systems or a single fixed legal system with a prescribed joint path and an unbounded sequence of actual terminal violations.",
+        "Conditional on both Buniversal_finish candidates, sparse terminal slots in the intermediate signed resolvent range remain possible."
+      ],
+      "complete_from_examined_evidence": false
+    },
+    {
+      "id": "B3.4",
+      "question_sha256": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+      "recorded_state": "PARTIAL",
+      "contract_text": "精确证明source T−1终止边界的物理必要见证，独立分析matched row；在冻结紧致系统及路径域比较旋转/多频/一般G，禁止用任意向量幂零指数代替物理下界。",
+      "registered_dependencies": [
+        "R0.1",
+        "R0.2"
+      ],
+      "source_heading": "7.4 B3.4",
+      "audited_quantifier": "Same fixed system, physical terminal error/tolerance and individual algorithm. Distinguish exact single equality, permanent equality, fixed floor and growing T.",
+      "remaining": [
+        "Source all-later exact termination, generic single-hit results and a true constant-trajectory positive-tolerance witness are already available. The open signed source domains in B3.3-paths still prevent full nondegenerate rotating/multifrequency/general-metric necessity comparisons.",
+        "Match growing-prefix physical tolerances for matched row after combining the actual slow projections and the physical innovation. The fixed-T grouped floor law supplies no joint lower rate without control of its T-dependent coefficients."
+      ],
+      "complete_from_examined_evidence": false
+    },
+    {
+      "id": "B3.6",
+      "question_sha256": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8",
+      "recorded_state": "PARTIAL",
+      "contract_text": "对已冻结系统域、算法、路径和精度量词配对充分与必要结果，关闭已登记间隙，准确使用最优/必要/阈值并完成B2/B3/BP父覆盖。",
+      "registered_dependencies": [
+        "R0.1",
+        "R0.2"
+      ],
+      "source_heading": "7.6 B3.6",
+      "audited_quantifier": "Pair upper/lower rates and sufficient/necessary integer accuracy claims on identical domain, algorithm, target and path.",
+      "remaining": [
+        "Resolve unmatched entries of BP.2, B3.3 and B3.4. Add the actually accepted BP.3 effective all-late threshold, without carrying it as an open item.",
+        "The explicit mixed metric first-output certificate q_*>0.98009420 does not locate the true support edge. The strict short-log window exponent does not decide its equality where present, sparse individual slots, or general necessary precision."
+      ],
+      "complete_from_examined_evidence": false
+    }
+  ],
+  "note_path": "outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v01.md",
+  "note_sha256": "50eca1fb9d2d3b024e4d1899c778c28405e4b97d976bfe999226994e076d2400",
+  "selected_evidence_sha256_relative_to_work": {
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/A_L1_L2_ALL_REMAINING.md": "a0349d35f28a6b4b387a4add98354ede3f41ebca27d7d36b8246a7cb92aeab72",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "outputs/CLOSURE_LEDGER.json": "ba03b4dfd836a347e9f349ff65d10d4fea5f2197b9c4c1e020cfc537f94c2d4b",
+    "outputs/theory/A_L2_A1_algebraic_endpoint.md": "fe8a2560febeaabc06be238cfc7955f852eb21db692205cb6e3cc7e51aa60487",
+    "outputs/theory/A_L2_frozen_sigma3_all_integer_envelope.md": "0c4a5bfad0de04d1f44d5cd702f53d7e979f7e7d545cee31903939fdcc6d7098",
+    "outputs/theory/A_L2_A1_fixed_orbit_lower_envelope_failover.md": "164e245411911bdfab09f0d8710ec340f9d8209d158f680f9d08e02caaf7b86a",
+    "outputs/theory/A_L2_sigma_gt_two_arithmetic_failover.md": "176ccfb22e4c24362ab18a51451b52afab13ff87d707eda8a3ffa341f1cf40ff",
+    "outputs/theory/B_PROPAGATION_FORCING.md": "bc1e998678aa11e3ebcd018a2790329511fe32ecd9112a99467165abb1220adb",
+    "outputs/theory/B3.md": "a41a264bea87cf6954be8ecaa331d607b9d7aeb365e8cd23eb1091a2635702ac",
+    "outputs/theory/B3_depth_matching_map.md": "8a202d550320106e67987206612b097372aadc57f88bf9cfeeb9c6e90b70ee89",
+    "outputs/checks/B3_source_necessity.md": "76a8e9328c9a3c7ea6c909bee40ac1bcd0f7537347a1a63d0376217f27abce0e",
+    "outputs/theory/B_METRIC_ORBIT.md": "d13efa2d2b619f3c7cad862004bed4db825c506ffcbf1c35a7a953093a576880",
+    "outputs/theory/B3_matchedrow_joint.md": "b3d8df9b168cb1acf08efd886c064847071b14e975c35bbdbe18125881c54443",
+    "outputs/continuation_20261209/runtime/CHECKPOINT_03_GATE.json": "ce13fce7dcb4e9e66934553e84e589ecc06428f7490b047053a967d8fc068506",
+    "outputs/continuation_20261209/integration/A3_4_ACCEPTANCE.json": "c125e32d60fc0195db5b76886ce489f3b2c891518cdc99e41b1218cde3e60510",
+    "outputs/continuation_20261209/integration/BP3_ACCEPTANCE.json": "91a1dad73264350e968b3bbce7934bc27ca4ae953a954205efffeabd2d6a541e",
+    "outputs/continuation_20261209/integration/ASHARP_ENDPOINT_ACCEPTANCE.json": "e1ec5c3cb3f1618cab1b48cec02cdcc0e2808080801701e2c42ec23f759b7177",
+    "outputs/continuation_20261209/integration/ASHARP_CURVED_MASS_ACCEPTANCE.json": "2f41e07777263ff7dc8ac3cdf9bf0e1e446bcd1b20f04982e8ce896005d31dd1",
+    "outputs/continuation_20261209/integration/B3_4_QUARTER_TURN_ACCEPTANCE.json": "03ff9b8d33204a77f7cc1aedeb1b0a48f22705f66e0c8e1db76cd4c1d90556f8",
+    "outputs/continuation_20261209/integration/BNECESSARY_MAIN_ACCEPTANCE.json": "05286827c633bbbf4f4774c9a153b91fb3caa0c5686395bcead99b5f2aee74d8",
+    "outputs/continuation_20261209/integration/BNECESSARY_SHALLOW_ACCEPTANCE.json": "714cdcdad00fc99c8987abb06c1f6fafc928b40c70b784711a03f45a2eab8490",
+    "outputs/continuation_20261209/integration/BSTRIP_ACCEPTANCE.json": "c2da25e12360cf356b4999e24422f84c41a8773fcc80cb9c1673a06254b7f2a5",
+    "outputs/continuation_20261209/integration/BUNIFORM_ACCEPTANCE.json": "8f6afaee1bb72bfd445456857b81d2ae589ee276520183c71f74a77c2e5d2271",
+    "outputs/continuation_20261209/integration/BWINDOW_ACCEPTANCE.json": "f0ce3306ddb59cdcbe9402aa786b388c0985148391efdf59a340df99ecf28249",
+    "outputs/continuation_20261209/integration/BSPECTRAL_ACCEPTANCE.json": "275f81b53bf631e97ffad37c9c7d92f75871dc021e3a6ed62977c3959928f69f",
+    "outputs/continuation_20261209/Bsource_general/FULL_PACKET_v01.json": "b552e39984aeef4ca4da3697af4d7cb426c95b76e4e6912bb06dc6d0427cedb7",
+    "outputs/continuation_20261209/Bsource_general_review/adversarial_review_v01.json": "14b7dbd144520c44675afac3e64eca6bf723e391f0ed91870e2406cf2bf28434",
+    "outputs/continuation_20261209/Buniversal_finish/author_manifest_v01.json": "181e8311b034b5fe880839a95f5c7e7da0cd910ef41733f1da1adf7ed1b4a0cb",
+    "outputs/continuation_20261209/Buniversal_finish/prefix_author_manifest_v01.json": "c18d512dff14d6073f788f7a3c9b31be3f29de8bbea133ae15bb7c2517da463c",
+    "outputs/continuation_20261209/Buniversal_finish/signed_linear_tail_v01.md": "2a6eb6238601ff4f05ce4e1b2ae0dee2cf25aa8d067b8b5150e5282a4b0a2718",
+    "outputs/continuation_20261209/Buniversal_finish/prefix_maximal_v01.md": "63bc6195ad62956258a739d078549c58d1ebeb3a15938d0cbc5f01bb213e24f8"
+  },
+  "historical_handoff_and_original_contracts_relative_to_package": {
+    "provenance/OPEN_ORIGINAL_CONTRACTS.json": "18cb2d5d8e80139de936ff1e9d6714baafdd38cb4968d24ec2560e29361d063b",
+    "tasks/A_REMAINING.md": "ad83d5d512fb47c5acb9da4c41283f00e30eb4ea8c0b4a898bf4b4b329f2a9c3",
+    "tasks/B_REMAINING.md": "19f7b76a4f5a0a864ca3b9cbda96bc06cb93af80b9d093f050c67a3b0f7d9321"
+  }
+}

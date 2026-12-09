@@ -1,0 +1,10 @@
+{
+  "model": "same independent zero-DC nonconvolving period-three physical system",
+  "forward_shifts": 6,
+  "direct_drive_vs_reindexed_Ad_plus_e": 34,
+  "eventual_phase_boundary_equalities": 27,
+  "actual_Z_boundary_preimage_equalities": 34,
+  "fixed_feature_projection_energy_identities": 34,
+  "exact_checks": 129,
+  "sandwich_J_status": "UNPROVED; not estimated by these finite checks"
+}

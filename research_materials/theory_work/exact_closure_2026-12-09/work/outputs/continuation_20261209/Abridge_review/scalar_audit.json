@@ -1,0 +1,7 @@
+{
+  "small_h_rational_checks": "pass",
+  "compact_rational_checks": "pass",
+  "large_frequency_and_pole_checks": "pass",
+  "pole_center_modulus_ceiling_e9": 399720,
+  "mu9_below_last_rational_endpoint": true
+}

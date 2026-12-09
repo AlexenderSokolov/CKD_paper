@@ -1,0 +1,19 @@
+{
+  "author": "/root/review_aexp_high",
+  "question": "A3.4",
+  "scope": "all fixed 1.012 <= lambda <= 1.0527 have both actual residuals unbounded including every tie",
+  "status": "new author theorem for two nonauthor reviews",
+  "commands": [
+    "python3 -B compact.py --workers 5; compare stdout to compact.log"
+  ],
+  "sha256": {
+    "compact_v1.md": "f9dfd137c1f40439349fa7c1f0a6cc595a274f2db6ebba4ada92b1e5706d27a6",
+    "compact.py": "a868bc38ba647b43ff2bcbd9fa388c19bcf3128ac0eca0aa866adfa4857b6f51",
+    "mesh_prefix.c": "5f9ac1397bd7fa83f7686ac3b653361cfef3de3e86a24df4436e49ee19559d62",
+    "compact.log": "0df537646a9f42acdac43b67f69737f34c86a2cad83e7448ab7cd5133d4f806f",
+    "compact_summary.json": "131b8d0cc50739827c7a588c8dc2fe8b188bbbfbe314d67427340d3a67c1adff",
+    "theorem_v1.md": "7cbbd2d6feab9c6e930a630af08f299ead1dcd49b399a4aa4e2932d559a56bb5",
+    "HIGH_FREEZE.json": "bf4ab96d8840a9adc884a7dfe59e8cc09200def23671319f1dd772c2d64de137",
+    "../../theory/A3_growth.md": "fdc87ec0b9cbeb64ade7645900e5d9f085c9263bfa3b82fc3a460b17fcdca6d0"
+  }
+}

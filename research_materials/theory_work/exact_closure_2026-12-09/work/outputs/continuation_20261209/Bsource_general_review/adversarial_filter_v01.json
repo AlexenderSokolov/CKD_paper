@@ -1,0 +1,40 @@
+{
+  "system": "zero-DC period-three anisotropic AR(2)",
+  "depth_checks": [
+    {
+      "L": 1,
+      "latest_slot": 23,
+      "stride": 6,
+      "boxes": 2,
+      "functional_equals_stride_power_times_Haar_moment": "1/3"
+    },
+    {
+      "L": 2,
+      "latest_slot": 41,
+      "stride": 6,
+      "boxes": 4,
+      "functional_equals_stride_power_times_Haar_moment": "713/1536"
+    },
+    {
+      "L": 3,
+      "latest_slot": 59,
+      "stride": 6,
+      "boxes": 6,
+      "functional_equals_stride_power_times_Haar_moment": "67/96"
+    },
+    {
+      "L": 4,
+      "latest_slot": 77,
+      "stride": 6,
+      "boxes": 8,
+      "functional_equals_stride_power_times_Haar_moment": "231761/196608"
+    },
+    {
+      "L": 6,
+      "latest_slot": 113,
+      "stride": 6,
+      "boxes": 12,
+      "functional_equals_stride_power_times_Haar_moment": "128399897/25165824"
+    }
+  ]
+}

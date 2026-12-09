@@ -1,0 +1,61 @@
+{
+  "question_id": "A3.4",
+  "covered_questions": {
+    "A3.4": "a9ca7293f60cf9ba1bac5a67a7188e75d2ae9fb68311e4875fe1dea3f51818f0"
+  },
+  "reviewer_id": "/root",
+  "review_role": "equation_audit",
+  "independence_confirmed": true,
+  "reviewer_participated_in_author_proof": false,
+  "authors_excluded": [
+    "/root/review_aexp_high"
+  ],
+  "verdict": "NEEDS_REVISION",
+  "subtheorem_verdict": "PASS",
+  "answers_original_contract": false,
+  "parent_status": "PARTIAL_PENDING_FULL_DOMAIN_REVIEW",
+  "proof_path": "outputs/continuation_20261209/Abridge/compact_v1.md",
+  "proof_sha256": "f9dfd137c1f40439349fa7c1f0a6cc595a274f2db6ebba4ada92b1e5706d27a6",
+  "scope": "Every fixed 1.012 <= lambda <= 1.0527 for the specified physical source. Both absolute and relative residual magnitudes are unbounded, including every lag tie and both exact endpoints.",
+  "reviewed_artifacts": {
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/A_L1_L2_ALL_REMAINING.md": "a0349d35f28a6b4b387a4add98354ede3f41ebca27d7d36b8246a7cb92aeab72",
+    "outputs/continuation_20261209/Abridge/HIGH_FREEZE.json": "bf4ab96d8840a9adc884a7dfe59e8cc09200def23671319f1dd772c2d64de137",
+    "outputs/continuation_20261209/Abridge/theorem_v1.md": "7cbbd2d6feab9c6e930a630af08f299ead1dcd49b399a4aa4e2932d559a56bb5",
+    "outputs/continuation_20261209/Abridge/resolvent.py": "349ad80c5018ae1234a732d433c42d38a0e288787caa2a437ab94fa4256bc2e3",
+    "outputs/continuation_20261209/Abridge/resolvent.json": "e11d0dc226edf6abcc7c54848f5b6e53503ce0e317bc3ba558c2b70f3d628614",
+    "outputs/continuation_20261209/Aexp/continuum_pole.py": "7a3c2c7a5edd9a3b093e6ca6902b47dd3cbaa0161d2a260accd7dd169836ad63",
+    "outputs/continuation_20261209/Aexp/high_band_gaussian_window.md": "ec8672100ac38949308984665432383a24446031244fb7d988a9bf397b502200",
+    "outputs/continuation_20261209/Aexp/eventual_failure_high_bands.md": "faaf3aa6031fd623b882af5369b375237750654008a5f707361fcdab7e64fbdd",
+    "outputs/continuation_20261209/Aexp/explicit_high_band_threshold.md": "52ca2fea1846408033d7a3c17239fadd328a7d5a500178d6adeec2e126655733",
+    "outputs/theory/A3_growth.md": "fdc87ec0b9cbeb64ade7645900e5d9f085c9263bfa3b82fc3a460b17fcdca6d0",
+    "outputs/continuation_20261209/Abridge/COMPACT_FREEZE.json": "3477532f113cde21ba2048e3d5a65a9a5311ea2621a55ce0403790e4c634d75a",
+    "outputs/continuation_20261209/Abridge/compact_v1.md": "f9dfd137c1f40439349fa7c1f0a6cc595a274f2db6ebba4ada92b1e5706d27a6",
+    "outputs/continuation_20261209/Abridge/compact.py": "a868bc38ba647b43ff2bcbd9fa388c19bcf3128ac0eca0aa866adfa4857b6f51",
+    "outputs/continuation_20261209/Abridge/mesh_prefix.c": "5f9ac1397bd7fa83f7686ac3b653361cfef3de3e86a24df4436e49ee19559d62",
+    "outputs/continuation_20261209/Abridge/compact.log": "0df537646a9f42acdac43b67f69737f34c86a2cad83e7448ab7cd5133d4f806f",
+    "outputs/continuation_20261209/Abridge/compact_summary.json": "131b8d0cc50739827c7a588c8dc2fe8b188bbbfbe314d67427340d3a67c1adff"
+  },
+  "review_note_path": "outputs/continuation_20261209/Abridge_review/root_equation_v01.md",
+  "review_note_sha256": "efaf35aec94446ba097855da1182cbddb66a49e8d47649b51402c8db7efb4822",
+  "independent_nonauthor_computational_evidence": {
+    "outputs/continuation_20261209/Abridge_review/independent_prefix.c": "17123c4506b6be744140a23051ea3ef489d99e489718a1207852db3e4fd051c8",
+    "outputs/continuation_20261209/Abridge_review/compact_author_replay.jsonl": "0df537646a9f42acdac43b67f69737f34c86a2cad83e7448ab7cd5133d4f806f",
+    "outputs/continuation_20261209/Abridge_review/compact_independent.py": "4b01cd3bbef2a971c2f0d9fed1a345a2f295753ab9e8acec9aa8214084d886df",
+    "outputs/continuation_20261209/Abridge_review/compact_independent.jsonl": "fa926518ded6e7c98373689caf6a9b5728477d31d34cfc0c1be10d26a4af94d9",
+    "outputs/continuation_20261209/Abridge_review/compact_independent_summary.json": "911bc0aba50ee069e5fb3df898ab4e2be4f91af6be6da00289532ae6a8984b53",
+    "outputs/continuation_20261209/Abridge_review/scalar_audit.py": "96bd9c516906aca701f8bb03335965ec0894024482b6ea18e4919bd265db62b5",
+    "outputs/continuation_20261209/Abridge_review/scalar_audit.json": "5b686de786e9459c498859bd53deb42d1c61807895b4b0eaf2a60608012c14e7",
+    "outputs/continuation_20261209/Abridge_review/high_line_independent.py": "455e0a520ec9570d131ad14dd43affe5a2f90eb661aad758a8012619175d9c65",
+    "outputs/continuation_20261209/Abridge_review/high_review.json": "550c17adff577abb7f437bc7b091545f784ce13610ba72de807aecb2de3540b0"
+  },
+  "verification": {
+    "author_certificate_replayed_byte_identically_by_root": true,
+    "independent_reviewer_used_distinct_implementation_and_continuum_certification": true,
+    "all_bound_hashes_match": true
+  },
+  "unresolved_findings_in_scoped_claim": [],
+  "unresolved_findings": [
+    "Full original parent acceptance awaits assembled same-version full-domain proof and two full-scope receipts."
+  ]
+}

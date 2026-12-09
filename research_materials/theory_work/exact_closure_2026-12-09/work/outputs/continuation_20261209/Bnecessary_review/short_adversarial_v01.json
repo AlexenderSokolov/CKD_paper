@@ -1,0 +1,49 @@
+{
+  "reviewer_id": "/root/review_bnecessary",
+  "review_role": "adversarial_audit",
+  "reviewer_participated_in_author_proof": false,
+  "independence_confirmed": true,
+  "authors_excluded": [
+    "/root/review_bfixed_full"
+  ],
+  "verdict": "PASS_SCOPED",
+  "parent_verdict": {
+    "B3.3-paths": "PARTIAL",
+    "B3.4": "PARTIAL"
+  },
+  "answers_full_original_contract": false,
+  "covered_questions": {
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+    "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d"
+  },
+  "accepted_subclaims": [
+    "Every nonzero fixed compact conservative real AR(2), arbitrary actual SPD G: each fixed positive L has positive physical limsup after scaling by T^L and diverging subsequence.",
+    "Fixed systems additionally satisfying the stated quantitative polynomial divisor promise: each fixed 0<c<c0 has a physical residual with diverging lower bound at some slot of every sufficiently late dyadic window, including nonconvolution."
+  ],
+  "open_or_out_of_scope": [
+    "The endpoint c=c0 and larger c, the general nonconvolving positive sublinear powers, and growing-prefix matched-row necessity remain open under the frozen parent scopes.",
+    "Rank zero in the discrepancy sentence refers to zero ambient phase variables. Any nontrivial finite-order characters must be retained on incomplete periods."
+  ],
+  "author_manifest": "outputs/continuation_20261209/Bnecessary/short_source_manifest_v01.json",
+  "author_manifest_sha256": "21460509b45a06a272c73265fd0c57b5c92a269a5cb01868acf88fd38b3c5242",
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/Bnecessary/nonconserving_short_source_v01.md": "b7512acd8236bded3f44c0eb1026e3cc8ef0e52b281ca7a802ad533cb3d8ddf8",
+    "outputs/continuation_20261209/Bnecessary/author_manifest_v01.json": "ea5462cbcadd57561b3d9d2ca29ee02795fb44443af06fea294ffe5a2d01def1",
+    "outputs/theory/B2.md": "9b650aec30ae6fb5eee3b127277ef17c7ca2b2af3a5cc4ca3a8dcc3bbe76819c",
+    "outputs/theory/B_METRIC_ORBIT.md": "d13efa2d2b619f3c7cad862004bed4db825c506ffcbf1c35a7a953093a576880",
+    "outputs/continuation_20261209/Bfixed/source_all_ranks_v01.md": "5d7ef88f3036de8e988f1adf2da642f8a9f834dab05a1c286432eb5236446db6",
+    "outputs/continuation_20261209/Bfixed/physical_input_v02.md": "cf509896ba56bd2263f1594c287881fc54fd246f40af2e04a342cc260c2d0b84",
+    "outputs/continuation_20261209/Bfixed_review/adversarial_review.json": "14b2fabe8d0c3c1270519ea0e23509479e6b1ebdd5c2a58d47f2d35e3879e28d",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740"
+  },
+  "review_note_path": "outputs/continuation_20261209/Bnecessary_review/short_adversarial_v01.md",
+  "review_note_sha256": "6bdbe8f0293f8d28bbcc4003a419df0f96730a9c81a3603a7cb183a3092ff5bf",
+  "independent_evidence": {
+    "outputs/continuation_20261209/Bnecessary_review/independent_checks_v01.py": "35ee7438e228cf08319d6274e62c8438ae9e8babd0819e00ae957ee57f8bc70d",
+    "outputs/continuation_20261209/Bnecessary_review/independent_checks_v01.json": "5398745009435beb87aeb80235aac8f683aad00116f0cd6075f4ebb23d0dc42f"
+  },
+  "independent_certificate_replay": "python3 -B outputs/continuation_20261209/Bnecessary_review/independent_checks_v01.py",
+  "first_unproved_step_in_accepted_subclaims": null,
+  "blocking_findings": []
+}

@@ -1,0 +1,22 @@
+{
+  "checkpoint": 2,
+  "commit": "f4234f02b59f2bafe9d416b9c95280cd0475d2b1",
+  "tree": "d34af492005e36acf90c898d59eb75c39c7c8522",
+  "branches_read_back": [
+    "main",
+    "research/continuation-20261209"
+  ],
+  "remote_tree_equals_staged_tree": true,
+  "git_fetch_object_verified": true,
+  "clean_export_source_commit": "f4234f02b59f2bafe9d416b9c95280cd0475d2b1",
+  "clean_export_gate_exit": 2,
+  "accepted": 52,
+  "pending": 10,
+  "integrity_valid": true,
+  "errors": [],
+  "notion_updated": true,
+  "notion_page": "https://app.notion.com/p/431b41f6f15281658890d79fc5cca788",
+  "publication_scope": "Accepted results and reviews through checkpoint 02. Active Abridge/Buniform/Bnecessary candidates were not included.",
+  "research_complete": false,
+  "I0_final_sync_complete": false
+}

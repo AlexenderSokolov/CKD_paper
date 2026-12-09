@@ -1,0 +1,110 @@
+{
+  "methods": {
+    "kernel_terms": 240,
+    "outward_dyadic_grid": "73786976294838206464",
+    "s_bisections": 18,
+    "signed_log_evaluation": "integer powers only"
+  },
+  "two_frequency_threshold": {
+    "33/200": {
+      "s_interval": [
+        "4367399/5242880",
+        "109185/131072"
+      ],
+      "exp_denominator_times_Lambda": [
+        "230563/200000",
+        "576461/500000"
+      ],
+      "Lambda_sign": 1
+    },
+    "83/500": {
+      "s_interval": [
+        "4363147/5242880",
+        "1090787/1310720"
+      ],
+      "exp_denominator_times_Lambda": [
+        "102603/125000",
+        "410507/500000"
+      ],
+      "Lambda_sign": -1
+    }
+  },
+  "delayed_label": {
+    "slots": 16,
+    "first_nonzero_label_slot": 2,
+    "all_later_layers": [
+      0,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ]
+  },
+  "matched_floor": [
+    {
+      "q": "1/2",
+      "floor_squared": "13/20",
+      "linear_cross": "1/10",
+      "quadratic_coefficient": "1/4",
+      "g_at_2": "23/1620",
+      "g_at_16": "86093447/37060403777036820"
+    },
+    {
+      "q": "3/5",
+      "floor_squared": "16/25",
+      "linear_cross": "0",
+      "quadratic_coefficient": "9/25",
+      "g_at_2": "729/102400",
+      "g_at_16": "16677181699666569/1980704062856608439838598758400"
+    },
+    {
+      "q": "3/4",
+      "floor_squared": "53/80",
+      "linear_cross": "-9/40",
+      "quadratic_coefficient": "9/16",
+      "g_at_2": "-4293/192080",
+      "g_at_16": "-25750153038447237576933/88354213939513651704423936080"
+    }
+  ],
+  "nonconvolving_two_cycle": {
+    "two_cycle_Fock_Haar_means_Kk_y": [
+      [
+        "1/8",
+        "1/2"
+      ],
+      [
+        "1/8",
+        "9/32"
+      ],
+      [
+        "25/256",
+        "11/64"
+      ],
+      [
+        "9/128",
+        "113/1024"
+      ],
+      [
+        "401/8192",
+        "149/2048"
+      ],
+      [
+        "275/8192",
+        "1593/32768"
+      ]
+    ],
+    "max_k": 6,
+    "exact_forward_difference_each_parity": true
+  }
+}

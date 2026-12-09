@@ -1,0 +1,47 @@
+# Independent equation audit of the two new expanding-parameter proofs
+
+Reviewer `/root`; author `/root/review_aexp_high`. I did not participate in these author proofs. This note records a scoped PASS on the high theorem and compact bridge. Full A3.4 closure also requires the separately assembled coverage of the older parameter intervals and the unique successful parameter.
+
+## Physical reduction and conditional Gaussian tail
+
+Both texts use exactly the frozen AR(2), actual G, zero starting predictor and unit source gain. In their notation b_i denotes the normalized **residual mass**, not the normalized label used under the same letter in older files. The actual equation is sum_{s<=i} exp[-a(q_i-q_s)^2/2] b_s=lambda^2 q_i exp[-a q_i^2/2]. All conclusions are for each fixed real parameter and all of its actual integer slots.
+
+I rederived the shifted row: set eta=lambda^j, A=a eta/2 and beta=a(eta-1)/2, and multiply the original row i=n+j by exp[(a eta^2/2-A)q_n^2]. Substitution z_s=b_s exp(beta q_s^2) gives the stated Gaussian Gram row with centre q_n and the original cutoff s<=n+j. Bounded relative residual implies z in l2 since eta<2. No value for the hypothesized bound is used afterward.
+
+The tail nodes have separation at least d=h q_m. The triangular Fourier window of radius 4/d has relative off-diagonal sum at most pi^2/12<1. Its Gaussian prefactor is greater than 1/(4d) on both stated parameter ranges. Deleting the upper far-future part is bounded by Schur's test using one tenth of the Gaussian exponent for the row/column sums and the rest for the minimum deleted gap. The deletion is less than half the full Gram lower bound. The infinite inverse on l2 and the actual projection-energy bound then give a tail bound independent of the unknown relative supremum.
+
+For h<=.012 I checked the constants eta>1.966, .544<A<.56, beta<.278, the 7.4/d^2 exponent, the removal exponent 2.39/h, and the inverse/prefix estimate 810 h^(-2) exp(2.91/h)<=exp(3.10/h). The last inequality has slack because h log(810/h^2)<.19 throughout this range.
+
+For the wider h<=.052 used only by the compact proof, eta>1.888, .52<A<.59 and .245<beta<.29. The Gram exponent is at most 1.46/h; .9*.52*.888^2*2.3^2>1.94 bounds the deletion exponent. The ratio 8(d+9)exp(-.48/h) is below one even at the worst endpoint. Also beta q_m^2<1.71/h and h log(810/h^2)<.66. Thus ||z||<=exp(3.83/h), and every actual slot with h q_i^2>=36 must have |b_i|<=exp(-4.99/h)<3e-42 under the boundedness hypothesis.
+
+## Exact mesh integral identity and the high theorem
+
+I checked the passage from the discrete equations to the exact integral equation, including node jumps. With P=Y-Y(0)g, mu=sum_{i>=2} b_i delta_{x_i}, and phi=P'-g'_+*mu, the within-cell primitive Jphi equals Y minus the contributions already inserted in that cell. Therefore (Jphi)'=phi-mu in distributions. Since g'(0)=0, convolution gives
+
+    (I+g'_+*) phi = P' + g''_+*Jphi.
+
+There is no missing delta at zero because P(0)=Jphi(0)=0. On the line s=-2.4+i tau the multipliers are sF and s^2F-s. Preconditioning and setting u=phi+2.4 Jphi gives u=(sF)^(-1)P'+(s-1/F+2.4)Jphi. The inverse need not be causal; the identity is used in the full weighted L2 space.
+
+Gaussian completion with the conditional tail bound gives the stated exponentially small weighted tail past the first node beyond 4.2/sqrt(h). Before that node, the weighted within-cell primitive is an ordinary Volterra integral whose L2 norm is at most 2D/pi, with D<.473. With the certified multiplier bound 2.8 and source norm below 1.037 this implies ||u||_sigma<6.7.
+
+I derived the source multiplier independently: for Y=lambda^2(1+x/alpha)g(x+alpha), its preconditioned derivative is Y(0)[(1-sF(s+alpha))/(alpha F(s))-1]. The author's rational disk certificate uses precisely this expression. I checked the differential equation F'=sF-1, Taylor remainder, seed error, disk variation, inversion error and source numerator perturbations in `resolvent.py`. The grid contains 1,793 disks of radius 1/512, covering the entire compact frequency interval. The positive real seed lies in the Machin-certified interval. The two Taylor parities have next-term ratio below 55/222<1/4; their remaining tails are bounded by one third of their last absolute terms. Changing the seed is controlled by exp(Re(s^2)/2)<21. Fixed-grid rounding is explicitly included.
+
+For |tau|>=7 I checked the rotated-contour expansion, its 15|s|/k^7 remainder, the resulting |sF|>.948 and |K|<.4, and the source estimate 3.4/|tau|. Combining it with the compact integral and pi>3 yields the weighted source norm below 1.037. I replayed the author certificate byte for byte. The second review uses an independent real-quadrature certificate and obtains strict margin on the same inequalities.
+
+At the previously isolated simple Gaussian-transform zero z_0, transforming the exact equation gives P'_hat(z_0)=z_0 Jphi_hat(z_0). The weighted cell primitive has the explicit integrating-factor representation; the remaining cell length is at most (e^h-1)(v+alpha). Cauchy–Schwarz therefore bounds this moment by 7.7(e^.012-1)*6.7<.63. The direct source formula is |z_0|lambda^2 exp(Re(z_0)alpha)/alpha times |1-integral_0^alpha v exp(-v^2/2-z_0 v)dv|. Splitting its real part at .4 and .565 bounds that integral by .281; the remainder has nonpositive cosine. The prefactor is greater than 1.04, so the same moment is greater than .74. All estimates have strict slack. This contradiction proves relative unboundedness, and since the actual positive labels exceed one, absolute unboundedness follows on the same subsequence. It does not prove divergence on every slot.
+
+## Compact continuum certificate
+
+For real increasing q_i, subtracting successive perturbed Gaussian rows gives a strictly lower matrix with nonnegative entries G_{i-1,s}-G_{i,s}. Each column sum is at most one by telescoping. Its inverse on a T-prefix is a sum of T powers with l1 norm at most T. Since the vector of adjacent forcing differences has l1 norm at most 2T times its maximum, the mass error is at most 2T^2 max|E_i|. This proves the a posteriori stability used by the C engine without presuming small condition numbers for the original triangular matrix.
+
+I read the complete GMP C source. Multiplications use signed floor division on the fixed binary grid, the three 16-bit fractional chunks and residual low bits correspond to the stated exponential decomposition, and aliasing of GMP operands is valid. The code enforces the limb size, prefix length, endpoint size and computed mass caps. Exact rational Taylor/atanh tests in the Python driver verify every embedded exponential and log(2) base. The lookup accumulation errors, cubic residual error, source-prefactor rounding and perturbation of the Gaussian argument fit the declared per-kernel 2^(-194) and exact-row 2^(-180) bounds. With T<=410 the resulting mass error is below 3e-49.
+
+For complex interpolation I checked the factorization of q_i-q_s and its argument bound. On each disk the Gaussian exponents have nonnegative real parts because 2T d_0<=.9 and the difference factor adds less than .506 radians. The source has the same property. The parameter modulus check gives the finite mass bound M=500*2^(T-1). The angular strip maps within that disk, so the Fourier coefficients decay as M rho^(-|k|). Aliasing onto the DCT-I grid gives uniform truncation error at most 4M rho^(-p)/(rho-1), exactly the driver test.
+
+The Machin and sine/cosine constructions use rational sums and explicit fixed-grid floors. Their phase error is below 1e-64. The real parameter perturbation is below 1e-67. Differentiating the real physical rows gives |G'|<8e6 and |Y'|<1e9; with the projection-energy bound |b_i|<10, the differentiated forcing is below 1e11. The same stability bound controls the sample perturbation. DCT endpoint weights and frequency weights match the unique cosine interpolant. The coefficient error, degree and analytic tail together are below 1e-44 uniformly.
+
+I checked the interval covering routine's alternating derivative convention, midpoint phase indices, outward integer divisions and Taylor remainder. The global sign of each derivative is irrelevant only because its modulus is taken. The radius 11/(7g) strictly exceeds pi/(2g). Every leaf is a complete closed angular interval, and the two-endpoint parameter cells are contiguous. Each cell's chosen physical indices satisfy h q_i^2>=36 over the entire cell, so a witness cannot switch to an ineligible slot.
+
+I replayed the complete author calculation: 83 cells, 7,339 prefix evaluations and 14,512 closed angular subintervals reproduced the exact `compact.log` bytes. The smallest reported lower floor is 200233958 in units of 1e-45. After the uniform interpolation discrepancy it still exceeds 2e-37, whereas bounded relative error requires each eligible mass below 3e-42. The independent reviewer uses fresh Chebyshev-zero nodes, a separate physical C engine and different interval subdivision; its full continuum calculation also passes. Thus this is a continuous-parameter exclusion, not a sample-sign inference.
+
+Finally 1.012<exp(.012), so the two new ranges overlap, and the compact right endpoint 1.0527 lies in the already accepted bands 11–13. These two new theorems exhaust the former expanding gap. The full success-set classification still binds the older upper-parameter proofs and their reviewed certificates separately.

@@ -438,133 +438,179 @@
     },
     {
       "id": "A3.4",
-      "state": "PARTIAL",
+      "state": "CLASSIFIED",
       "question_sha256": "a9ca7293f60cf9ba1bac5a67a7188e75d2ae9fb68311e4875fe1dea3f51818f0",
-      "answers_original_question": false,
+      "answers_original_question": true,
       "scope_changed": false,
-      "answer_summary": "k=9 五根证书通过静态对抗与完整独立复算；该档含左侧并列点的两类误差均发散。第 10 档的一个闭区间内主迹严格负、两类误差发散，已过双审及 48 节点独立复算。充分近一的共零必要界及带符号缩减已双审；第 10 档剩余参数及更高档仍开放。 本次新同版双审闭合完整第十档及扩大闭区间 [1.0682,1.0758]：四个主迹真根均有非零次主迹，两个真实误差沿全整数趋无穷。已接受结果留下的参数域为 (1,1.0682)；后续更高档稿与瞬态估计另审，父题保持 PARTIAL。 本次双审另接受全区间 [1.0527,1.0682] 的第十一至十三档及全部 14 个主迹零点的次主迹严格分离；并接受每个固定 0<log λ≤10^-48 的绝对/相对残差无界定理（不声称逐槽趋无穷）。当前明确剩余 exp(10^-48)<λ<1.0527，父题仍 PARTIAL。",
+      "answer_summary": "已同版完整逐式与对抗审查：对冻结真实纯特征线族每个固定 λ>1，原单位和相对成功集合均恰为 {λ_star}，其中 λ_star 是显式最大链可认证级数在第一滞后档内唯一简单零点，1.743<λ_star<1.744。其余每个固定扩张参数的两种误差都无界；不把无界子列加强为逐槽趋无穷。近一 Gaussian 网格矛盾和83个连续参数胞覆盖与第1–13档、全部并列端点严格接合。第2–8档历史单审已由本次完整独立计算与两份全合同回执补齐。原题已分类完成，历史PARTIAL条目完整归档。",
       "author_ids": [
         "chat_e20b6240-3d02-0b8e-5657-3859be1f9ad5",
         "chat_2cb37310-a5a6-49fd-b3a9-de6b086abaab",
         "chat_d376dbea-a0c8-33e2-c263-201516393a76",
-        "/root/research_aexp"
+        "/root/research_aexp",
+        "/root/review_aexp_high"
       ],
       "primary_artifact": {
-        "path": "outputs/theory/A3.md",
-        "sha256": "5db9edf9ca6e1858bf9a1e21d4e53964b145744da63d91e2b6f6c7cc91218588"
+        "path": "outputs/continuation_20261209/Abridge/A3_4_COMPLETE_v1.md",
+        "sha256": "020deac090a410b1839113e92dc654fb0678e9b75c314d8040cf927fc8c5d318"
       },
       "required_artifacts": {
-        "outputs/theory/A3.md": "5db9edf9ca6e1858bf9a1e21d4e53964b145744da63d91e2b6f6c7cc91218588",
-        "outputs/theory/A3_growth.md": "fdc87ec0b9cbeb64ade7645900e5d9f085c9263bfa3b82fc3a460b17fcdca6d0",
+        "outputs/baseline/L1_CANONICAL_ERRATUM.md": "eae462c9d3ef2fccfeefd0a35bda00ed7d4797e9c90b3665819db389d4dd2645",
         "outputs/checks/A3_expanding_raw.md": "e709a051a4aaca11c224a20466a667e932d28a827ba3de406a9cf3ecf0972fbc",
-        "outputs/theory/A3_expanding_root_isolation.md": "ba701080ca2493b2438aee45ef57e42b5c4e3a5548d57fc036c7862590b7e6d6",
-        "outputs/theory/A3_expanding_higher_lag_roots.md": "a0e7f18562df99e03c5c29db75e49edbe05d6313e98e059c36c8ba960bd3458f",
         "outputs/checks/A3_higher_lag_certificate.py": "aa606d106e39ee65391aae522b7327478825f1dca011aef23f2a4ec514582f51",
-        "outputs/theory/A3_expanding_near_one.md": "cf52f1e17c09bc1ecc1e99ee8ef13ff8e3363e6f5b6f1a776912c4a135110622",
-        "outputs/checks/A3_near_one_certificate.py": "d2a0db800b48a80c6a212bcdac36bb213976dfbbd6b87e0ecf572b8db8ede573",
-        "outputs/theory/A3_expanding_k_ge_8.md": "1208a16203382f93eef867a9283eef9be094f2c34855f4c86a466f34401e3b26",
-        "outputs/checks/A3_k_ge_8_certificate.py": "044bdcebbe31194686def87b8684dc22a735395facf12b8724707ce5ac1ed75c",
-        "outputs/theory/A3_expanding_two_scale_separation.md": "291887a358cfad692c33e89d965322c272a8e03539d2d0b795b89a134adbc167",
         "outputs/checks/A3_k9_transition_certificate.py": "b9a596f84b0501e93a9476cf17b044ba0cea7b3287a29cf84c2519a2dd1ce895",
+        "outputs/checks/A3_k_ge_8_certificate.py": "044bdcebbe31194686def87b8684dc22a735395facf12b8724707ce5ac1ed75c",
+        "outputs/checks/A3_near_one_certificate.py": "d2a0db800b48a80c6a212bcdac36bb213976dfbbd6b87e0ecf572b8db8ede573",
+        "outputs/checks/A3_physical_reduction.md": "a3e6c169092fa1119c632fa31ce6ec8cff0dcd662b9db1aae9b266214471f965",
+        "outputs/continuation_20261209/Abridge/A3_4_COMPLETE_v1.md": "020deac090a410b1839113e92dc654fb0678e9b75c314d8040cf927fc8c5d318",
+        "outputs/continuation_20261209/Abridge/COMPACT_FREEZE.json": "3477532f113cde21ba2048e3d5a65a9a5311ea2621a55ce0403790e4c634d75a",
+        "outputs/continuation_20261209/Abridge/FULL_K1_REPLAY.log": "16f329d94f4245c4edfb30aad1118690881e957537c4671270bfae57d7bde089",
+        "outputs/continuation_20261209/Abridge/HIGH_FREEZE.json": "bf4ab96d8840a9adc884a7dfe59e8cc09200def23671319f1dd772c2d64de137",
+        "outputs/continuation_20261209/Abridge/SPOT_FREEZE.json": "560b12dd562a0c190cf82602d6a7b526800587fd2a6ec3e0fc4969820ab67521",
+        "outputs/continuation_20261209/Abridge/compact.log": "0df537646a9f42acdac43b67f69737f34c86a2cad83e7448ab7cd5133d4f806f",
+        "outputs/continuation_20261209/Abridge/compact.py": "a868bc38ba647b43ff2bcbd9fa388c19bcf3128ac0eca0aa866adfa4857b6f51",
+        "outputs/continuation_20261209/Abridge/compact_summary.json": "131b8d0cc50739827c7a588c8dc2fe8b188bbbfbe314d67427340d3a67c1adff",
+        "outputs/continuation_20261209/Abridge/compact_v1.md": "f9dfd137c1f40439349fa7c1f0a6cc595a274f2db6ebba4ada92b1e5706d27a6",
+        "outputs/continuation_20261209/Abridge/mesh_prefix.c": "5f9ac1397bd7fa83f7686ac3b653361cfef3de3e86a24df4436e49ee19559d62",
+        "outputs/continuation_20261209/Abridge/resolvent.json": "e11d0dc226edf6abcc7c54848f5b6e53503ce0e317bc3ba558c2b70f3d628614",
+        "outputs/continuation_20261209/Abridge/resolvent.py": "349ad80c5018ae1234a732d433c42d38a0e288787caa2a437ab94fa4256bc2e3",
+        "outputs/continuation_20261209/Abridge/spot_rows.json": "51172bcebafb1b0150bf206fc51b0eab41d74e3fd79b00b6a9de5aae64f2fd49",
+        "outputs/continuation_20261209/Abridge/spot_rows.py": "248dc6b47d2a54155bf1357a777ff71c50789e529274bc7d97a66a0e590a87c2",
+        "outputs/continuation_20261209/Abridge/theorem_v1.md": "7cbbd2d6feab9c6e930a630af08f299ead1dcd49b399a4aa4e2932d559a56bb5",
+        "outputs/continuation_20261209/Abridge_review/compact_author_replay.jsonl": "0df537646a9f42acdac43b67f69737f34c86a2cad83e7448ab7cd5133d4f806f",
+        "outputs/continuation_20261209/Abridge_review/compact_independent.jsonl": "fa926518ded6e7c98373689caf6a9b5728477d31d34cfc0c1be10d26a4af94d9",
+        "outputs/continuation_20261209/Abridge_review/compact_independent.py": "4b01cd3bbef2a971c2f0d9fed1a345a2f295753ab9e8acec9aa8214084d886df",
+        "outputs/continuation_20261209/Abridge_review/compact_independent_summary.json": "911bc0aba50ee069e5fb3df898ab4e2be4f91af6be6da00289532ae6a8984b53",
+        "outputs/continuation_20261209/Abridge_review/compact_review.json": "260da2a18c9190d6b196f82a530c93a5aad9a53adda0679344b3f9c44b5535ba",
+        "outputs/continuation_20261209/Abridge_review/compact_review.md": "cb93a40b99fa392e9460fd51d96b114c848a8eef568dfd8b2cd40343fcbbddca",
+        "outputs/continuation_20261209/Abridge_review/compact_root_equation_v01.json": "2568c9cecfabcf900e01adb4f04f145622f512989d2b5f9995d6a893408641f4",
+        "outputs/continuation_20261209/Abridge_review/high_author_replay.json": "e11d0dc226edf6abcc7c54848f5b6e53503ce0e317bc3ba558c2b70f3d628614",
+        "outputs/continuation_20261209/Abridge_review/high_line_independent.json": "ec61e6ae6cc6efd634227b08349462894a37133d2439497eb26b2bce15e85d46",
+        "outputs/continuation_20261209/Abridge_review/high_line_independent.py": "455e0a520ec9570d131ad14dd43affe5a2f90eb661aad758a8012619175d9c65",
+        "outputs/continuation_20261209/Abridge_review/high_review.json": "550c17adff577abb7f437bc7b091545f784ce13610ba72de807aecb2de3540b0",
+        "outputs/continuation_20261209/Abridge_review/high_review.md": "8200ddd3ba74174598a9b9762edb395d159baa042ec4fcf3855d8e150e4b289f",
+        "outputs/continuation_20261209/Abridge_review/high_root_equation_v01.json": "99cec8a567fc8a0f54a2e11d82b667158e6eef5c69709b1fb556dc9d6c05abda",
+        "outputs/continuation_20261209/Abridge_review/independent_prefix.c": "17123c4506b6be744140a23051ea3ef489d99e489718a1207852db3e4fd051c8",
+        "outputs/continuation_20261209/Abridge_review/root_equation_v01.md": "efaf35aec94446ba097855da1182cbddb66a49e8d47649b51402c8db7efb4822",
+        "outputs/continuation_20261209/Abridge_review/scalar_audit.json": "5b686de786e9459c498859bd53deb42d1c61807895b4b0eaf2a60608012c14e7",
+        "outputs/continuation_20261209/Abridge_review/scalar_audit.py": "96bd9c516906aca701f8bb03335965ec0894024482b6ea18e4919bd265db62b5",
+        "outputs/continuation_20261209/Aexp/FROZEN_REPRODUCTION.json": "e92c4bf037bfdfa2b27d493094252e7136f53956992ad9c1087103c3cd25f431",
+        "outputs/continuation_20261209/Aexp/audit_J_grid.py": "4184a1a3d7bdd3f71384fd8d4f6f143931891a2b07e37ab834e0586308fa28f4",
+        "outputs/continuation_20261209/Aexp/band10_J.log": "f3b4edd1ff4e66e1f7c2820c9a570c1af2b6be0886921f47bcd6d0887e8b77d4",
+        "outputs/continuation_20261209/Aexp/band10_cover.log": "4cdd4ff51b203f8d394eb07cafbdb4b36233591bd8ad67af6bb52cff21491b23",
+        "outputs/continuation_20261209/Aexp/band10_locators.txt": "000036f77babfe0da3360d859926685d16d304a1dfdf2a0b8f65ab1d44b0852c",
+        "outputs/continuation_20261209/Aexp/band10_traces.log": "033024081f2ec5db25b55e315f7ffddba552eabc627d68e9e046d8c639d330a2",
+        "outputs/continuation_20261209/Aexp/band11_cover.log": "86da1f4a8d836cc2b6823286a4e83a25d01a7e7776d912dde46344181e0a0b57",
+        "outputs/continuation_20261209/Aexp/band11_locators.txt": "551ea4c90b5dac942b0454126bd2539eefc2ce9aab7dcb5cd4672c14130affe4",
+        "outputs/continuation_20261209/Aexp/band11_traces.log": "8f07e8d5a75f85a32bac97050daabd027fac6fecf29f3d48a97f3ad8d088cf97",
+        "outputs/continuation_20261209/Aexp/band12_cover.log": "f1f5f6a44a85981d5f829c57c363055be10100af6b9cfebb79b7c51d6f550278",
+        "outputs/continuation_20261209/Aexp/band12_locators.txt": "32a86463d3b070398874cacbb2b46518651e6e9f4b404b2d790786d7a992549e",
+        "outputs/continuation_20261209/Aexp/band12_traces.log": "3b1996430b41579e93da96117e3a1fa42e6d95a187a661fefeda37befbc2895f",
+        "outputs/continuation_20261209/Aexp/band13_cover.log": "9e4cc8bf943d83db0c2538f81a0c1906b317923fc6cb9158a05a429bb5a01322",
+        "outputs/continuation_20261209/Aexp/band13_locators.txt": "82f4f9d2cc26d2ac085bf9264038f6c7df728ca7eccc479b40e039da7137b12d",
+        "outputs/continuation_20261209/Aexp/band13_traces.log": "6630f022d92d8c0b3172d135974171628f0500d12f64d0006edc7532d441dfa7",
+        "outputs/continuation_20261209/Aexp/certified_prefix.c": "fdf2533fbd4f1fa6110914d52a46556a268057d9392ede3e40c7c54ced3befbb",
+        "outputs/continuation_20261209/Aexp/certify.py": "b0aee23b0cbf0ce0af240b0679fcb1fea0cbc8ea854e9b97ca22e7d7034d7719",
+        "outputs/continuation_20261209/Aexp/certify_traces.py": "c5a1ed36e783b13c5319288810e61d7d41792c38b8946dd7291cfe29103f9d6c",
+        "outputs/continuation_20261209/Aexp/continuum_pole.py": "7a3c2c7a5edd9a3b093e6ca6902b47dd3cbaa0161d2a260accd7dd169836ad63",
+        "outputs/continuation_20261209/Aexp/eventual_failure_high_bands.md": "faaf3aa6031fd623b882af5369b375237750654008a5f707361fcdab7e64fbdd",
+        "outputs/continuation_20261209/Aexp/explicit_high_band_threshold.md": "52ca2fea1846408033d7a3c17239fadd328a7d5a500178d6adeec2e126655733",
+        "outputs/continuation_20261209/Aexp/high_band_gaussian_window.md": "ec8672100ac38949308984665432383a24446031244fb7d988a9bf397b502200",
+        "outputs/continuation_20261209/Aexp/locate_roots.py": "218917b940fe6c722d9cb67458f77bea5b3732c03f42cd19c5640c3617c8c27f",
+        "outputs/continuation_20261209/Aexp/multi_band_cover.py": "319a0004f9083a7d72778e2a2667a5ae268191919d76062904d0fef38f7becd4",
+        "outputs/continuation_20261209/Aexp/multi_band_traces.py": "997bb2ac9e8cb9a9d93ddcb8133cf621ecf4dc7dc7074bc8672063f0653bcd29",
+        "outputs/continuation_20261209/Aexp/report.md": "bed77ec0cf77e3fe51c906a07549b453bae8d33499daff048b4f57b21fb74223",
+        "outputs/continuation_20261209/Aexp/theorem_band10.md": "6adaa61dc2542107bbef8c722c3d01bfdcf389f1b71823d563a34d32d975523e",
+        "outputs/continuation_20261209/Aexp/theorem_bands11_13.md": "f33d7ff5bf5d375e1bfd352f9ea237c38c39c0519b0723e1437969c03f2f733b",
+        "outputs/continuation_20261209/Aexp_high_review/band11_cover_replay.log": "86da1f4a8d836cc2b6823286a4e83a25d01a7e7776d912dde46344181e0a0b57",
+        "outputs/continuation_20261209/Aexp_high_review/band11_traces_replay.log": "8f07e8d5a75f85a32bac97050daabd027fac6fecf29f3d48a97f3ad8d088cf97",
+        "outputs/continuation_20261209/Aexp_high_review/band12_cover_replay.log": "f1f5f6a44a85981d5f829c57c363055be10100af6b9cfebb79b7c51d6f550278",
+        "outputs/continuation_20261209/Aexp_high_review/band12_traces_replay.log": "3b1996430b41579e93da96117e3a1fa42e6d95a187a661fefeda37befbc2895f",
+        "outputs/continuation_20261209/Aexp_high_review/band13_cover_replay.log": "9e4cc8bf943d83db0c2538f81a0c1906b317923fc6cb9158a05a429bb5a01322",
+        "outputs/continuation_20261209/Aexp_high_review/band13_traces_replay.log": "6630f022d92d8c0b3172d135974171628f0500d12f64d0006edc7532d441dfa7",
+        "outputs/continuation_20261209/Aexp_high_review/bands_adversarial_review.json": "8d004f40cf343dcff5dcbec3e0385656964b53a02ff6cb394a9a437a5da76a12",
+        "outputs/continuation_20261209/Aexp_high_review/bands_review.md": "2e51ecb80c4380cb2179839145b4a0af5b35118e79c863405cc1564836e0aeca",
+        "outputs/continuation_20261209/Aexp_high_review/centered_cover.py": "91b89cc48a67bacdf5135b09da3d6f7305ebc44d0efdcdf2facddf6e20084fa9",
+        "outputs/continuation_20261209/Aexp_high_review/centered_cover_11.json": "0989787799b662fe0797727e872b931d58e6049f1a4a415feff9a48bd07a930f",
+        "outputs/continuation_20261209/Aexp_high_review/centered_cover_12.json": "506c9a42e87f71fce21133d31bf4e17bcd46aa9126c9e84978192a67c23c47e0",
+        "outputs/continuation_20261209/Aexp_high_review/centered_cover_13.json": "5a8059de9aa4bee9cdce8e111c39fc9bcc30cf582cc8ca025d63c8a576ae1917",
+        "outputs/continuation_20261209/Aexp_high_review/root_bands_equation_review.json": "35d8df8d676d8365415c224d8432949a9ec9de58da11ab239bbbd68cb5cc2255",
+        "outputs/continuation_20261209/Aexp_high_review/root_bands_equation_review.md": "a39172fb6fa55036de667abf6e1cf0bea2e2a4c6cc80cd281a3e77ed62b7f3bb",
+        "outputs/continuation_20261209/Aexp_high_review/secondary.py": "1eac2a5dbab4eeb264fa46d7c9f9abaa3d81e0e548ee0a1326be6d8f353c4298",
+        "outputs/continuation_20261209/Aexp_high_review/secondary_11.json": "9b728ea90e5ddda2f7e3b1ef08423266293bafd29d4ed8c0d479bd5a88b194b4",
+        "outputs/continuation_20261209/Aexp_high_review/secondary_12.json": "b1372ffb3cb111f88eca095e7b62922cd8a57ae2def376e884989667dd8cced1",
+        "outputs/continuation_20261209/Aexp_high_review/secondary_13.json": "1163d24af156e19087a51ef0c104dad30a5510287ba4eb9b2292026cd2295c9e",
+        "outputs/continuation_20261209/Aexp_review/analytic_bounds.json": "b7f11048f1282691daac18e0274fa01b484e0fd6f129e34b6c0a08389a121236",
+        "outputs/continuation_20261209/Aexp_review/analytic_bounds.py": "187c3bdb47d408dfd0331eb53364104ef645277ba233694a7ec83870e5819bb2",
+        "outputs/continuation_20261209/Aexp_review/cover.json": "20f2f72133426941c6c3501d1bffdc1147ac1e4f7427c3c47ba1d61c88f714e0",
+        "outputs/continuation_20261209/Aexp_review/cover.py": "b68960e459fd313727821d8bb27c09b3f804dd96638d4d43f4f68b2e770b0f73",
+        "outputs/continuation_20261209/Aexp_review/endpoints.json": "6204d0a377978bcb34a6fc10f644875d3188dec6b66c88d5a8ea670b085d4748",
+        "outputs/continuation_20261209/Aexp_review/endpoints.py": "d4dbc04eda88bf432623fd66638d570a92557593088bb52426771930f6c2a534",
+        "outputs/continuation_20261209/Aexp_review/review.json": "42a0e2cfa585045c219ba48bb4d2e9ef4d5e73df8cefb2ec51172f323ec8d39f",
+        "outputs/continuation_20261209/Aexp_review/review.md": "930d27f6653e9f27f16f8b45a85763890e74f5e2e36676b2ccdc82d2d23b8551",
+        "outputs/continuation_20261209/Aexp_review/root_equation_review.json": "ac24a214b4eaa41f65c16a6658b18df1f283472ccb2bf9f8858b244a5f6bf10b",
+        "outputs/continuation_20261209/Aexp_review/root_equation_review.md": "483f5ad10ea69bcd42af7e7a9f1e771177476a1d46ce5f217ee7ce6178f6523a",
+        "outputs/reviews/A3_k9_segmented_recompute.json": "92197e91c937930a36c62fd20ae3aba5d35119f220629c4f25a9eb1bb7ecf92a",
+        "outputs/reviews/A3_k9_segmented_recompute.md": "bb0468d22133d30b1612dd776e618e212b44f9ff12c8c5fe0390d1d562b2ce6f",
+        "outputs/reviews/eighth_equation_audit_A3_higher.json": "f8b0c373435bda5d23c6dfa08160d36c5fa36dcff4e904347bcf9ff62260f325",
+        "outputs/reviews/eighth_equation_audit_A3_higher.md": "bafcabf681e3aef44a8e6d49a5e5a4658fab736d53e0a5619e1ae0e9d2e7bfac",
+        "outputs/reviews/eleventh_equation_audit_A3_k8.json": "44ca33366fb355c4b6f80afd639581e165c853abff318506f4ddf4577941f565",
+        "outputs/reviews/eleventh_equation_audit_A3_k8.md": "a41a993fe49f1deaaa97de2aaba0241bfb6d820a333b88b6008632887e9859bb",
+        "outputs/reviews/fifth_adversarial_audit_A3.4.json": "1686f1c0d9f6273ce82157ba23102472984244f5708f9af552d57a5335b1cd61",
+        "outputs/reviews/fifth_adversarial_audit_A3.4.md": "8cdaaca6b6b846ad0b96f26c192122f40e06b77229fc6ddea99b5681a3421afc",
+        "outputs/reviews/fifth_equation_audit_A3_4.json": "2b340ffa75dad0bb9b993981e5d1d12986905e49a7db95f0549c93fb13d6cb1c",
+        "outputs/reviews/fifth_equation_audit_A3_4.md": "58717a7579b33c87c6a99751a8e078698ff2d0d9ecd4688314fa463e1468c1bc",
+        "outputs/reviews/first_adversarial_audit.json": "7f58969912e9fefe4ac3d42acf9b1b76a0e48f318890fdaea3fdaa0a628e11c2",
+        "outputs/reviews/first_adversarial_audit.md": "aa61c18fa8c092c3414ae7f8c2350a5a4ae1d99e65a0343a323cbe16ac7bc62b",
+        "outputs/reviews/first_equation_audit.json": "1b4cc9b28960ad326adb1f76dd0c5246d6de34a584599ca2ee1300144d6c5ddd",
+        "outputs/reviews/first_equation_audit.md": "d4afd5c470e3af9921fd132245af1ffc9d1b49abbfb062faeb6be38b505094ff",
+        "outputs/reviews/sixth_adversarial_audit_A3_4_k1.json": "733a4c24e33a38efbbb68da3b365910ce18c4ecc8d408a29563fba544b248883",
+        "outputs/reviews/sixth_adversarial_audit_A3_4_k1.md": "417dd85c73972ccbdfbf35d3054e6605f4ce10f00f0f7b3db7160236349acfeb",
+        "outputs/reviews/sixth_equation_audit_A3_root_isolation.json": "1d62195ffb658bd8964a3f12c0dec1610dc62680173e95348b5a1dcb18227c56",
+        "outputs/reviews/sixth_equation_audit_A3_root_isolation.md": "678cad71c4526fac576cd24ac111f452cca03bb6ed2c5b1aba4d20d09407cea5",
+        "outputs/reviews/tenth_equation_audit_A3_k7.json": "6d67f377eb965856b6048f1fbc5effc19c3c800df9881bf030e76b86ac743a26",
+        "outputs/reviews/tenth_equation_audit_A3_k7.md": "4d69fdc6fb36b38bfc02459e7fe73e660b7dd1b15538460117fd0b258c4508fc",
+        "outputs/reviews/twentieth_adversarial_audit_A3_k9.json": "8117ee57dafee3913d822f92edcac12b0a533e4c0bdf95dfeedef9710d503e71",
+        "outputs/reviews/twentieth_adversarial_audit_A3_k9.md": "b4c1b2d2abce45116f8b45d560b2c3be18024b961a33ea988d3376bd499f2652",
+        "outputs/reviews/twentieth_adversarial_audit_A3_signed.json": "24c1a668dd4e094af3f864227ae906e458341cfac38927a9593b4a629ba50766",
+        "outputs/reviews/twentieth_adversarial_audit_A3_signed.md": "ec883235cbf581e98a33250b0cc04f0d3fbbab6c2b0bfafe2b075ec8758d95b5",
+        "outputs/reviews/twentieth_equation_audit_A3_k9.json": "1c1558ff3feec5ead76bae1c2f4e27bda078ca3c6f3185f655ac936986f03197",
+        "outputs/reviews/twentieth_equation_audit_A3_k9.md": "1197547f68cd12abf0bbd3bde3c057fb164a6438751da85c465b293551fdc7d3",
+        "outputs/reviews/twentieth_equation_audit_A3_signed.json": "a68028e4f5a2db0011034bc1c34c45a5faeb054004dfe4615f893c6fa85ad48e",
+        "outputs/reviews/twentieth_equation_audit_A3_signed.md": "2316f9fe6f08df057b627477787314995f2298bf0cc4dc7d14a4d23c3cf0f0e2",
+        "outputs/theory/A3.md": "5db9edf9ca6e1858bf9a1e21d4e53964b145744da63d91e2b6f6c7cc91218588",
+        "outputs/theory/A3_expanding_higher_lag_roots.md": "a0e7f18562df99e03c5c29db75e49edbe05d6313e98e059c36c8ba960bd3458f",
+        "outputs/theory/A3_expanding_k_ge_8.md": "1208a16203382f93eef867a9283eef9be094f2c34855f4c86a466f34401e3b26",
+        "outputs/theory/A3_expanding_near_one.md": "cf52f1e17c09bc1ecc1e99ee8ef13ff8e3363e6f5b6f1a776912c4a135110622",
+        "outputs/theory/A3_expanding_root_isolation.md": "ba701080ca2493b2438aee45ef57e42b5c4e3a5548d57fc036c7862590b7e6d6",
+        "outputs/theory/A3_expanding_two_scale_separation.md": "291887a358cfad692c33e89d965322c272a8e03539d2d0b795b89a134adbc167",
+        "outputs/theory/A3_growth.md": "fdc87ec0b9cbeb64ade7645900e5d9f085c9263bfa3b82fc3a460b17fcdca6d0",
         "outputs/theory/A3_near_one_common_zero_analytic.md": "e3fa0f099a0de95a9238d68a94303ab34dcffba6a1561d8858aa257f9e70102e",
         "outputs/theory/A3_near_one_signed_separation.md": "5b64c225554d004fb2ce66c66c906424018d5fda540c272a8e7f25b20f4ee994",
-        "outputs/theory/A3_beyond_k9_signed_gap.md": "c39d48d9dd074c2a68cda914ab9522176f1030b0c99b080a9abe953b3c2a4747",
-        "outputs/continuation_20261209/Aexp/theorem_band10.md": "6adaa61dc2542107bbef8c722c3d01bfdcf389f1b71823d563a34d32d975523e",
-        "outputs/continuation_20261209/Aexp/explicit_high_band_threshold.md": "52ca2fea1846408033d7a3c17239fadd328a7d5a500178d6adeec2e126655733",
-        "outputs/continuation_20261209/Aexp/theorem_bands11_13.md": "f33d7ff5bf5d375e1bfd352f9ea237c38c39c0519b0723e1437969c03f2f733b"
+        "outputs/continuation_20261209/Abridge/FULL_FREEZE.json": "679e0aa2363b535e0a05c8d2a7374ac0af323c45496e0b1fb6072199bd681102"
       },
       "review_records": [
         {
-          "path": "outputs/reviews/fifth_equation_audit_A3_4.json",
-          "sha256": "2b340ffa75dad0bb9b993981e5d1d12986905e49a7db95f0549c93fb13d6cb1c"
+          "path": "outputs/continuation_20261209/Abridge_review/full_root_equation_v02.json",
+          "sha256": "9b508293b8825528a49b1229f775248df5e26853c02468b5f10b76440f92ee9d"
         },
         {
-          "path": "outputs/reviews/fifth_adversarial_audit_A3.4.json",
-          "sha256": "1686f1c0d9f6273ce82157ba23102472984244f5708f9af552d57a5335b1cd61"
-        },
-        {
-          "path": "outputs/reviews/sixth_equation_audit_A3_root_isolation.json",
-          "sha256": "1d62195ffb658bd8964a3f12c0dec1610dc62680173e95348b5a1dcb18227c56"
-        },
-        {
-          "path": "outputs/reviews/sixth_adversarial_audit_A3_4_k1.json",
-          "sha256": "733a4c24e33a38efbbb68da3b365910ce18c4ecc8d408a29563fba544b248883"
-        },
-        {
-          "path": "outputs/reviews/eighth_equation_audit_A3_higher.json",
-          "sha256": "f8b0c373435bda5d23c6dfa08160d36c5fa36dcff4e904347bcf9ff62260f325"
-        },
-        {
-          "path": "outputs/reviews/tenth_equation_audit_A3_k7.json",
-          "sha256": "6d67f377eb965856b6048f1fbc5effc19c3c800df9881bf030e76b86ac743a26"
-        },
-        {
-          "path": "outputs/reviews/eleventh_equation_audit_A3_k8.json",
-          "sha256": "44ca33366fb355c4b6f80afd639581e165c853abff318506f4ddf4577941f565"
-        },
-        {
-          "path": "outputs/reviews/nineteenth_equation_audit_A3_common_zero.json",
-          "sha256": "9956866147012d7aebb7d9bfd9d643db90e8b32f1890d42f0211acdf8a1c71d2"
-        },
-        {
-          "path": "outputs/reviews/nineteenth_adversarial_audit_A3_common_zero.json",
-          "sha256": "91715fbe4284f26496ed1df4e4b5a33ec397f4ca7d6c9c8c708e67f16ccd4841"
-        },
-        {
-          "path": "outputs/reviews/twentieth_equation_audit_A3_signed.json",
-          "sha256": "a68028e4f5a2db0011034bc1c34c45a5faeb054004dfe4615f893c6fa85ad48e"
-        },
-        {
-          "path": "outputs/reviews/twentieth_adversarial_audit_A3_k9.json",
-          "sha256": "8117ee57dafee3913d822f92edcac12b0a533e4c0bdf95dfeedef9710d503e71"
-        },
-        {
-          "path": "outputs/reviews/twentieth_equation_audit_A3_k9.json",
-          "sha256": "1c1558ff3feec5ead76bae1c2f4e27bda078ca3c6f3185f655ac936986f03197"
-        },
-        {
-          "path": "outputs/reviews/A3_k9_segmented_recompute.json",
-          "sha256": "92197e91c937930a36c62fd20ae3aba5d35119f220629c4f25a9eb1bb7ecf92a"
-        },
-        {
-          "path": "outputs/reviews/twentieth_adversarial_audit_A3_signed.json",
-          "sha256": "24c1a668dd4e094af3f864227ae906e458341cfac38927a9593b4a629ba50766"
-        },
-        {
-          "path": "outputs/reviews/twentyfifth_equation_audit_A3_k10_interval.json",
-          "sha256": "c8863e371477d1995125121d164abca68eac9728df8533bb06f95b18d730e606"
-        },
-        {
-          "path": "outputs/reviews/twentyfifth_adversarial_audit_A3_k10_interval.json",
-          "sha256": "8c70415e0ef79184b240c69551333fbab517e729d63a3f0a945e0f229a5d8d14"
-        },
-        {
-          "path": "outputs/continuation_20261209/Aexp_review/root_equation_review.json",
-          "sha256": "ac24a214b4eaa41f65c16a6658b18df1f283472ccb2bf9f8858b244a5f6bf10b"
-        },
-        {
-          "path": "outputs/continuation_20261209/Aexp_review/review.json",
-          "sha256": "42a0e2cfa585045c219ba48bb4d2e9ef4d5e73df8cefb2ec51172f323ec8d39f"
-        },
-        {
-          "path": "outputs/continuation_20261209/Aexp_high_review/root_high_equation_review.json",
-          "sha256": "f6cdf6b039a7947d275b407487332930e8461f8c8d03a7bf66fb8f8682e0db58"
-        },
-        {
-          "path": "outputs/continuation_20261209/Aexp_high_review/high_adversarial_review.json",
-          "sha256": "33d8c9e57b0a02f1700952fe24e9d7497843dfc00907d329119907c5976e5135"
-        },
-        {
-          "path": "outputs/continuation_20261209/Aexp_high_review/root_bands_equation_review.json",
-          "sha256": "35d8df8d676d8365415c224d8432949a9ec9de58da11ab239bbbd68cb5cc2255"
-        },
-        {
-          "path": "outputs/continuation_20261209/Aexp_high_review/bands_adversarial_review.json",
-          "sha256": "8d004f40cf343dcff5dcbec3e0385656964b53a02ff6cb394a9a437a5da76a12"
+          "path": "outputs/continuation_20261209/Abridge_review/FULL_A3_4_adversarial_v2.json",
+          "sha256": "512f28728b699ffe0178ffe897aef378d196794779feaa6a55e569cbefd695d4"
         }
       ],
       "blocking_issues": [],
-      "next_action": "用统一离散 Gaussian 或有限可行参数证书填补 exp(10^-48)<λ<1.0527；不得把理论上有限的天文级档数直接标为完成。"
+      "next_action": "本题原始扩张域合同已完成；后续使用保持真实系统、固定参数和无界/逐槽发散量词。",
+      "accepted_subresults": [
+        {
+          "path": "outputs/continuation_20261209/integration/A3_4_ACCEPTANCE.json",
+          "sha256": "c125e32d60fc0195db5b76886ce489f3b2c891518cdc99e41b1218cde3e60510"
+        }
+      ],
+      "additional_contract_bindings": {
+        "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+        "tasks/A_L1_L2_ALL_REMAINING.md": "a0349d35f28a6b4b387a4add98354ede3f41ebca27d7d36b8246a7cb92aeab72"
+      }
     },
     {
       "id": "A3.5",
@@ -1296,11 +1342,13 @@
       "question_sha256": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
       "answers_original_question": false,
       "scope_changed": false,
-      "answer_summary": "一般实际 G 的 matched row 剩余域仍开放。原 source 已有守恒直流混合指定路径，以及已同版双审的固定无直流四周期子定理（原回执在 B3.4 下）；后者只覆盖其声明的固定系统与取整路径，不关闭本父题。 本次补充：共同 Fourier 条带 γ<b 下所有联合整数路径的 matched-row 真实末槽收敛已同版双审；强小除数余域及必要率不随此关闭。 新增同版双审：固定立方数混合系统真实有限槽误差 O(L/t+L²/√t)，短对数二倍窗口指数在 c log(1/q*)<1/2 下成立，含两物理输出；q*=1 时旧、新可用斜率域均为全部 c>0。临界、实际谱边缘及一般父域仍未关闭。",
+      "answer_summary": "一般实际 G 的 matched row 剩余域仍开放。原 source 已有守恒直流混合指定路径，以及已同版双审的固定无直流四周期子定理（原回执在 B3.4 下）；后者只覆盖其声明的固定系统与取整路径，不关闭本父题。 本次补充：共同 Fourier 条带 γ<b 下所有联合整数路径的 matched-row 真实末槽收敛已同版双审；强小除数余域及必要率不随此关闭。 新增同版双审：固定立方数混合系统真实有限槽误差 O(L/t+L²/√t)，短对数二倍窗口指数在 c log(1/q*)<1/2 下成立，含两物理输出；q*=1 时旧、新可用斜率域均为全部 c>0。临界、实际谱边缘及一般父域仍未关闭。 新增同版双审：任意非零实际系统的 source 永久精确终止深度为 T-s（s∈{1,2}），固定 T 的 matched-row 物理误差地板与全后续容差判据已保留交叉项；指定非周期多频卷积族的固定线性与正次线性幂次路径、临界对数偏移及附加间距条件下全部正对数斜率已分类，固定双频例的 c*∈(0.165,0.166) 有独立有理证书。一般非卷积父域与增长 T 的 matched-row 必要率仍开放。 新增同版双审：任意非零紧致实际系统和任意 SPD G 的每个固定正层数均有真实发散子列；多项式小除数条件下，每个充分小固定 c log T 在每个充分晚的二倍窗口都有发散下界槽。非平凡有限轨道必须保留有限阶角色，不能把不完整周期的差异当零。 新增同版双审：任意固定系统及实际 G 的 matched-row 求解误差 ≤C(1+log(2+T))(1+1/(KT))^{-L}，故 T→∞ 且 L≥(K+η)T log log(T+3) 时真实残差收敛；一般算术的高频绝对积分与低频带符号积分界已证明，中间频带仍未闭合。改进前因子的有效计算采用文中关系/固定精度平均证书接口，不声称最优或全部固定线性斜率。 2026-12-09 新增六稿同版逐式/对抗子定理双审：任意实际G的有符号压力/入口理论；有限周期完整路径准则；连接闭包或pc非整数的正压线性失败；非零物理轨道、多项式小除数下任意固定正对数深度以及0<β<1/(σ+2)、σ≥0的每个晚期二进窗口坏槽。一般无限闭包例外零入口、强小除数与剩余幂区间仍未判定，父题不关闭。 2026-12-09 新增任意实际G、无需算术条件的带符号尾|Im p|≥aL消失及L^{-k/2-1/4}前缀率/可比层数最大均方收敛双审；原指定对数与0<β≤1幂路径有密度一物理收敛。可能的稀疏末槽异常与中间带符号积分仍未排除，不声称逐槽全路径收敛。",
       "author_ids": [
         "chat_ae00aa1a-5a06-3fc1-59c8-b0582c3272f5",
         "chat_2cb37310-a5a6-49fd-b3a9-de6b086abaab",
-        "/root"
+        "/root",
+        "/root/review_bfixed_full",
+        "/root/research_bfixed"
       ],
       "primary_artifact": {
         "path": "outputs/theory/B3.md",
@@ -1318,7 +1366,40 @@
         "outputs/theory/B3_source_nonconstant_depth_threshold.md": "e67385a786359d778e08286f166dfa078181e836a803ea039bc2718c2f61a5a5",
         "outputs/theory/B3_source_quarter_turn_no_dc.md": "d50ac5061492870ce8c3b7768196fa3d8fa675323590b4708e3ae5956516d16c",
         "outputs/theory/B3_mixed_metric_truncated_second_average.md": "a6b5bb5b1a75a185b8c4f2782d34244c6bdf461f0074a2249671c3c841cc50d1",
-        "outputs/continuation_20261209/Bwindow/short_log_half_window_v01.md": "bb215dc399e424091df58115199c3e7611615ef501554afe9d0eb318d0db8b35"
+        "outputs/continuation_20261209/Bwindow/short_log_half_window_v01.md": "bb215dc399e424091df58115199c3e7611615ef501554afe9d0eb318d0db8b35",
+        "outputs/continuation_20261209/Bnecessary/physical_termination_v01.md": "e7fd6ace5581c63c9f2aeae4a5d88aa941e3ccf97e045b2fb8182c4d27356352",
+        "outputs/continuation_20261209/Bnecessary/aperiodic_source_paths_v01.md": "37edf5062a77006bb2fbc156a8a408290d590e1de0acb07c23794daf45122fcc",
+        "outputs/continuation_20261209/Bnecessary/check_paths_v01.py": "41698cebfda9af085cd606174a97b5a0d62147f7577229b23a873eb5a2e85275",
+        "outputs/continuation_20261209/Bnecessary/certificate_v01.json": "a46f5d46a9b55e0692429ee2c04eeaea6378e1840e56160ec43e587e67ad73b9",
+        "outputs/continuation_20261209/Bnecessary/nonconserving_short_source_v01.md": "b7512acd8236bded3f44c0eb1026e3cc8ef0e52b281ca7a802ad533cb3d8ddf8",
+        "outputs/continuation_20261209/Bnecessary/author_manifest_v01.json": "ea5462cbcadd57561b3d9d2ca29ee02795fb44443af06fea294ffe5a2d01def1",
+        "outputs/continuation_20261209/Buniform/author_manifest_v01.json": "0177a826fe64114c55ce7e09d369804ffa269869e8accedf5c8ec42480e46b86",
+        "outputs/continuation_20261209/Buniform/outer_shell_v01.md": "63149ff28c31834c1267dfa8938e5580833756d7c3b3e3764223cc3a922e324b",
+        "outputs/continuation_20261209/Buniform/deep_loglog_v01.md": "7fa726068ab65ff8005902d41f78ddab693dd8ee113437a6180f85bf08f21716",
+        "outputs/continuation_20261209/Buniform/central_arc_v01.md": "60d21d63dd23ca54ef5d0fe359f53387378d25170b9c692fba0a65c9a1637db0",
+        "outputs/continuation_20261209/Buniform/check_resolvents_v01.py": "86246ecd6d2c8b79012d6077155cf49a8feef1105b153419cd9c5fb6f4345da9",
+        "outputs/continuation_20261209/Buniform/finite_check_v01.json": "d00697952c053cf725c2a7f3678b2061700dc021bbea0f19e2c0e1c62b02ae09",
+        "outputs/continuation_20261209/Bsource_general/nonconvolution_pressure_v01.md": "ac7862820568c00bc1e382bee41d8cca0870640f22badc37651736e7a29e9d6e",
+        "outputs/continuation_20261209/Bsource_general/periodic_signed_paths_v01.md": "85fb77770d1f298191c51f50e209f5f1d20186910a7efde3b259089f34367299",
+        "outputs/continuation_20261209/Bsource_general/period_four_example_v01.md": "f85cd7348180b352ea71209c93f802ee2be1a3ff6e22e98581d9f335321d1c5f",
+        "outputs/continuation_20261209/Bsource_general/period_four_certificate.py": "af3a462695d42ec8dc9b9650ccbf06d40512e48244728eb72455cf6551009411",
+        "outputs/continuation_20261209/Bsource_general/period_four_certificate.json": "59d8a30ee42c02b8782cbb31f255bce9e0a4a1ec0f41ccbe22de345015f8e8b5",
+        "outputs/continuation_20261209/Bsource_general/MANIFEST_v01.sha256": "be3b3d36479320118b5e3683c53b3c3e9a8d6e9f2b36c2e4ffc3b989f6b9bbf5",
+        "outputs/continuation_20261209/Bsource_general/signed_entrance_v01.md": "3ad519b090237db269bc2f40bbc15caec6abac4f0689c632b8a83eae47fba95c",
+        "outputs/continuation_20261209/Bsource_general/signed_zero_slopes_v01.md": "d990864be24f0e5e53f97eab6ff45af5704e67cb8586c029a9a93ca320a1726b",
+        "outputs/continuation_20261209/Bsource_general/all_log_signed_v01.md": "765f2a0e77550d800ac3c8d4210dd9bb01359c1478fcf0940d38f9105e9d95e8",
+        "outputs/continuation_20261209/Bsource_general/signed_sublinear_powers_v01.md": "8f95c96298bdd6c6af5bbebf75a33ab66916a7954b782021899faabf80c79e16",
+        "outputs/continuation_20261209/Bsource_general/signed_filter_certificate.py": "918d9347800694b30200a66196714658d01e46ba880abbde31ce2e7d29a17efa",
+        "outputs/continuation_20261209/Bsource_general/signed_filter_certificate.json": "a3dacb0c16bf3cf3313c65115367683bfcce6d5c15575db702f9d746cc4a633b",
+        "outputs/continuation_20261209/Bsource_general/FULL_PACKET_v01.json": "b552e39984aeef4ca4da3697af4d7cb426c95b76e4e6912bb06dc6d0427cedb7",
+        "outputs/continuation_20261209/Buniversal_finish/author_manifest_v01.json": "181e8311b034b5fe880839a95f5c7e7da0cd910ef41733f1da1adf7ed1b4a0cb",
+        "outputs/continuation_20261209/Buniversal_finish/signed_linear_tail_v01.md": "2a6eb6238601ff4f05ce4e1b2ae0dee2cf25aa8d067b8b5150e5282a4b0a2718",
+        "outputs/continuation_20261209/Buniversal_finish/verify_signed_contour_v01.py": "fb361a977f73b515f60e119d308fd8025c561dbc1ff5bdaa3b654702d37886dd",
+        "outputs/continuation_20261209/Buniversal_finish/signed_contour_checks_v01.json": "6b8de1b40eb9669f06570f6c6726d6b6ce41cc2ac94d167e17623c17b3011057",
+        "outputs/continuation_20261209/Buniversal_finish/prefix_author_manifest_v01.json": "c18d512dff14d6073f788f7a3c9b31be3f29de8bbea133ae15bb7c2517da463c",
+        "outputs/continuation_20261209/Buniversal_finish/prefix_maximal_v01.md": "63bc6195ad62956258a739d078549c58d1ebeb3a15938d0cbc5f01bb213e24f8",
+        "outputs/continuation_20261209/Buniversal_finish/verify_prefix_energy_v01.py": "a8fa7b0ac179959fd4d295b8b9477b28bf250407707762987f163ae3aaa2cd7a",
+        "outputs/continuation_20261209/Buniversal_finish/prefix_energy_checks_v01.json": "fec2b097b598caa1f658fff23b3da1fc0b054afe010f5740265caea6e144c38e"
       },
       "review_records": [
         {
@@ -1340,10 +1421,72 @@
         {
           "path": "outputs/continuation_20261209/Bwindow/adversarial_review_v01.json",
           "sha256": "703be635829a2262e8e040150fa99b4feb5f07576213b64dbe294bcf2f34f8a9"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bnecessary_review/main_root_equation_v01.json",
+          "sha256": "0f7db4243eeb7e27a937d3adbb5413dd1176294c7511b132c9761b29bd0167fa"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bnecessary_review/main_adversarial_v01.json",
+          "sha256": "808e2406ee562d740f0280c760546d7b97ef5ef5cf4ec80c0ec8cca1cda450b0"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bnecessary_review/short_root_equation_v01.json",
+          "sha256": "4e7548c2789fe7f193766487b1089d29f40705c6d85121920482f504ce37b3d0"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bnecessary_review/short_adversarial_v01.json",
+          "sha256": "d05068560faf3975903de99865c6446d001b1120cd31b50b97f8e6a227b9094c"
+        },
+        {
+          "path": "outputs/continuation_20261209/Buniform_review/root_equation_v01.json",
+          "sha256": "c90ce0e7f195317763e50ef41657cc88a346968fa05da5823950c4580cee0a4b"
+        },
+        {
+          "path": "outputs/continuation_20261209/Buniform_review/adversarial_review_v01.json",
+          "sha256": "d5488a1a6af692fc3f8344260645451b96a0c672b85e09f8f5dfd3aaabd8feba"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_general_review/root_equation_v01.json",
+          "sha256": "b30dfeb2d79be06214a01193cf70f6f82e9d5d7454ddbad0e98438e8b3ddaa8f"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_general_review/adversarial_review_v01.json",
+          "sha256": "14b7dbd144520c44675afac3e64eca6bf723e391f0ed91870e2406cf2bf28434"
+        },
+        {
+          "path": "outputs/continuation_20261209/Buniversal_finish_review/root_equation_v01.json",
+          "sha256": "86434f61b3ff47b6c3dbfdb4cf6fad043b6dd91abf4042f106ac7ac0cdd37285"
+        },
+        {
+          "path": "outputs/continuation_20261209/Buniversal_finish_review/adversarial_review_v01.json",
+          "sha256": "2686f2dc958ed6f244bd34ec4358920db1dee365f4b4ebba1c8269ab10e0532c"
         }
       ],
       "blocking_issues": [],
-      "next_action": "继续 matched-row 的固定非保角末槽加强定理，保留一般系统中间区与 source 不同算法的判据。"
+      "next_action": "保留全部已接受子域与真实量词，完成一般非卷积 source 路径、matched-row 中间频带及增长前缀的同域必要界；不以这些子定理关闭父题。",
+      "accepted_subresults": [
+        {
+          "path": "outputs/continuation_20261209/integration/BNECESSARY_MAIN_ACCEPTANCE.json",
+          "sha256": "05286827c633bbbf4f4774c9a153b91fb3caa0c5686395bcead99b5f2aee74d8"
+        },
+        {
+          "path": "outputs/continuation_20261209/integration/BNECESSARY_SHALLOW_ACCEPTANCE.json",
+          "sha256": "714cdcdad00fc99c8987abb06c1f6fafc928b40c70b784711a03f45a2eab8490"
+        },
+        {
+          "path": "outputs/continuation_20261209/integration/BUNIFORM_ACCEPTANCE.json",
+          "sha256": "8f6afaee1bb72bfd445456857b81d2ae589ee276520183c71f74a77c2e5d2271"
+        },
+        {
+          "path": "outputs/continuation_20261209/integration/BSOURCE_GENERAL_ACCEPTANCE.json",
+          "sha256": "4565323a774f0c1f21fbdba776e9c7e8bac4b50716c8894b102b381ac68d2156"
+        },
+        {
+          "path": "outputs/continuation_20261209/integration/BUNIVERSAL_TAIL_PREFIX_ACCEPTANCE.json",
+          "sha256": "55675f6c9de81d88fd2cf208fcb72be1a4665b09c6da49b4d8337ffc802739ef"
+        }
+      ]
     },
     {
       "id": "B3.3-universal",
@@ -1351,10 +1494,11 @@
       "question_sha256": "3d003ec22cbfb9d3a729f3c676b6c9029aac6f397fbe7f35bca73ed201190ae1",
       "answers_original_question": false,
       "scope_changed": false,
-      "answer_summary": "新非保角交叉稿证明全联合路径的物理前缀均方恢复，实际同奇次数角色的归一化主块可趋秩一。末槽全称仍开放；新增守恒直流混合的 source 指定路径边界。 本次补充：共同 Fourier 条带 γ<b 下所有联合整数路径的 matched-row 真实末槽收敛已同版双审；强小除数余域及必要率不随此关闭。",
+      "answer_summary": "新非保角交叉稿证明全联合路径的物理前缀均方恢复，实际同奇次数角色的归一化主块可趋秩一。末槽全称仍开放；新增守恒直流混合的 source 指定路径边界。 本次补充：共同 Fourier 条带 γ<b 下所有联合整数路径的 matched-row 真实末槽收敛已同版双审；强小除数余域及必要率不随此关闭。 新增同版双审：任意固定系统及实际 G 的 matched-row 求解误差 ≤C(1+log(2+T))(1+1/(KT))^{-L}，故 T→∞ 且 L≥(K+η)T log log(T+3) 时真实残差收敛；一般算术的高频绝对积分与低频带符号积分界已证明，中间频带仍未闭合。改进前因子的有效计算采用文中关系/固定精度平均证书接口，不声称最优或全部固定线性斜率。 2026-12-09 新增任意实际G、无需算术条件的带符号尾|Im p|≥aL消失及L^{-k/2-1/4}前缀率/可比层数最大均方收敛双审；原指定对数与0<β≤1幂路径有密度一物理收敛。可能的稀疏末槽异常与中间带符号积分仍未排除，不声称逐槽全路径收敛。 补充双审只接受条件性J算子归约和无条件稠密输入类；J=sup||D A^{-1}M^L D||有限仍未证明，不改变父题状态。",
       "author_ids": [
         "chat_ae00aa1a-5a06-3fc1-59c8-b0582c3272f5",
-        "chat_2cb37310-a5a6-49fd-b3a9-de6b086abaab"
+        "chat_2cb37310-a5a6-49fd-b3a9-de6b086abaab",
+        "/root/research_bfixed"
       ],
       "primary_artifact": {
         "path": "outputs/theory/B3.md",
@@ -1372,7 +1516,23 @@
         "outputs/theory/B3_general_metric_cross_block.md": "60df4a5eedbe4f8eb36b5b0c058c573679d41484832292f23ba8017ca80d3740",
         "outputs/theory/B3_general_metric_nonconformal.md": "14e9f62dccdb35e33cbb28622073a833c18ce784b2b10a8bcc1bd4bcf680d44d",
         "outputs/theory/B3_source_nonconstant_depth_threshold.md": "e67385a786359d778e08286f166dfa078181e836a803ea039bc2718c2f61a5a5",
-        "outputs/theory/B3_mixed_metric_truncated_second_average.md": "a6b5bb5b1a75a185b8c4f2782d34244c6bdf461f0074a2249671c3c841cc50d1"
+        "outputs/theory/B3_mixed_metric_truncated_second_average.md": "a6b5bb5b1a75a185b8c4f2782d34244c6bdf461f0074a2249671c3c841cc50d1",
+        "outputs/continuation_20261209/Buniform/author_manifest_v01.json": "0177a826fe64114c55ce7e09d369804ffa269869e8accedf5c8ec42480e46b86",
+        "outputs/continuation_20261209/Buniform/outer_shell_v01.md": "63149ff28c31834c1267dfa8938e5580833756d7c3b3e3764223cc3a922e324b",
+        "outputs/continuation_20261209/Buniform/deep_loglog_v01.md": "7fa726068ab65ff8005902d41f78ddab693dd8ee113437a6180f85bf08f21716",
+        "outputs/continuation_20261209/Buniform/central_arc_v01.md": "60d21d63dd23ca54ef5d0fe359f53387378d25170b9c692fba0a65c9a1637db0",
+        "outputs/continuation_20261209/Buniform/check_resolvents_v01.py": "86246ecd6d2c8b79012d6077155cf49a8feef1105b153419cd9c5fb6f4345da9",
+        "outputs/continuation_20261209/Buniform/finite_check_v01.json": "d00697952c053cf725c2a7f3678b2061700dc021bbea0f19e2c0e1c62b02ae09",
+        "outputs/continuation_20261209/Buniversal_finish/author_manifest_v01.json": "181e8311b034b5fe880839a95f5c7e7da0cd910ef41733f1da1adf7ed1b4a0cb",
+        "outputs/continuation_20261209/Buniversal_finish/signed_linear_tail_v01.md": "2a6eb6238601ff4f05ce4e1b2ae0dee2cf25aa8d067b8b5150e5282a4b0a2718",
+        "outputs/continuation_20261209/Buniversal_finish/verify_signed_contour_v01.py": "fb361a977f73b515f60e119d308fd8025c561dbc1ff5bdaa3b654702d37886dd",
+        "outputs/continuation_20261209/Buniversal_finish/signed_contour_checks_v01.json": "6b8de1b40eb9669f06570f6c6726d6b6ce41cc2ac94d167e17623c17b3011057",
+        "outputs/continuation_20261209/Buniversal_finish/prefix_author_manifest_v01.json": "c18d512dff14d6073f788f7a3c9b31be3f29de8bbea133ae15bb7c2517da463c",
+        "outputs/continuation_20261209/Buniversal_finish/prefix_maximal_v01.md": "63bc6195ad62956258a739d078549c58d1ebeb3a15938d0cbc5f01bb213e24f8",
+        "outputs/continuation_20261209/Buniversal_finish/verify_prefix_energy_v01.py": "a8fa7b0ac179959fd4d295b8b9477b28bf250407707762987f163ae3aaa2cd7a",
+        "outputs/continuation_20261209/Buniversal_finish/prefix_energy_checks_v01.json": "fec2b097b598caa1f658fff23b3da1fc0b054afe010f5740265caea6e144c38e",
+        "outputs/continuation_20261209/Buniversal_finish/sandwich_author_manifest_v01.json": "fa295cc96aafba1504d68273364eaf36802bc61e9f9ae4d0520b483ab13861f1",
+        "outputs/continuation_20261209/Buniversal_finish/sandwich_reduction_v01.md": "f031e6d2609bc7f81d6e4c3ce5f97ccddc7f62d413cafd8de458caae224e2ef7"
       },
       "review_records": [
         {
@@ -1394,10 +1554,48 @@
         {
           "path": "outputs/continuation_20261209/Bstrip/adversarial_review_v1.json",
           "sha256": "7ea1f597611fa19dc076d7c616deb21eddaab000fc526fd929231b87926e717e"
+        },
+        {
+          "path": "outputs/continuation_20261209/Buniform_review/root_equation_v01.json",
+          "sha256": "c90ce0e7f195317763e50ef41657cc88a346968fa05da5823950c4580cee0a4b"
+        },
+        {
+          "path": "outputs/continuation_20261209/Buniform_review/adversarial_review_v01.json",
+          "sha256": "d5488a1a6af692fc3f8344260645451b96a0c672b85e09f8f5dfd3aaabd8feba"
+        },
+        {
+          "path": "outputs/continuation_20261209/Buniversal_finish_review/root_equation_v01.json",
+          "sha256": "86434f61b3ff47b6c3dbfdb4cf6fad043b6dd91abf4042f106ac7ac0cdd37285"
+        },
+        {
+          "path": "outputs/continuation_20261209/Buniversal_finish_review/adversarial_review_v01.json",
+          "sha256": "2686f2dc958ed6f244bd34ec4358920db1dee365f4b4ebba1c8269ab10e0532c"
+        },
+        {
+          "path": "outputs/continuation_20261209/Buniversal_finish_review/root_sandwich_v01.json",
+          "sha256": "76dd2278f221346eff4642a192053a78a51f044d2d07fb1d3b76fa80f4c22f28"
+        },
+        {
+          "path": "outputs/continuation_20261209/Buniversal_finish_review/adversarial_sandwich_review_v01.json",
+          "sha256": "65211347d40cbfa560809f7cae92f93d2341c92480b45954890cb55926a97fff"
         }
       ],
       "blocking_issues": [],
-      "next_action": "控制完整真实 Duhamel 的末槽高频尾，或构造固定真实非保角系统的物理末槽反例。前缀均方不替代末槽。"
+      "next_action": "保留全部已接受子域与真实量词，完成一般非卷积 source 路径、matched-row 中间频带及增长前缀的同域必要界；不以这些子定理关闭父题。",
+      "accepted_subresults": [
+        {
+          "path": "outputs/continuation_20261209/integration/BUNIFORM_ACCEPTANCE.json",
+          "sha256": "8f6afaee1bb72bfd445456857b81d2ae589ee276520183c71f74a77c2e5d2271"
+        },
+        {
+          "path": "outputs/continuation_20261209/integration/BUNIVERSAL_TAIL_PREFIX_ACCEPTANCE.json",
+          "sha256": "55675f6c9de81d88fd2cf208fcb72be1a4665b09c6da49b4d8337ffc802739ef"
+        },
+        {
+          "path": "outputs/continuation_20261209/integration/BUNIVERSAL_CONDITIONAL_ACCEPTANCE.json",
+          "sha256": "7d6ce2943c9f5abe33b6aa34f81e5c777095992dff946f8f64ddff171284741b"
+        }
+      ]
     },
     {
       "id": "B3.4",
@@ -1405,10 +1603,11 @@
       "question_sha256": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
       "answers_original_question": false,
       "scope_changed": false,
-      "answer_summary": "含直流非恒定 source 的三项定理及无直流固定四周期双实输出子定理均有同版逐式与对抗局部 PASS。已补登记原逐式回执；后者覆盖正次线性发散、固定取整线性斜率临界、等号真实物理误差 T^-1/2。一般非周期/多频/实际 G 及 matched-row 物理必要性仍开放；父题保持 PARTIAL。",
+      "answer_summary": "含直流非恒定 source 的三项定理及无直流固定四周期双实输出子定理均有同版逐式与对抗局部 PASS。已补登记原逐式回执；后者覆盖正次线性发散、固定取整线性斜率临界、等号真实物理误差 T^-1/2。一般非周期/多频/实际 G 及 matched-row 物理必要性仍开放；父题保持 PARTIAL。 新增同版双审：任意非零实际系统的 source 永久精确终止深度为 T-s（s∈{1,2}），固定 T 的 matched-row 物理误差地板与全后续容差判据已保留交叉项；指定非周期多频卷积族的固定线性与正次线性幂次路径、临界对数偏移及附加间距条件下全部正对数斜率已分类，固定双频例的 c*∈(0.165,0.166) 有独立有理证书。一般非卷积父域与增长 T 的 matched-row 必要率仍开放。 新增同版双审：任意非零紧致实际系统和任意 SPD G 的每个固定正层数均有真实发散子列；多项式小除数条件下，每个充分小固定 c log T 在每个充分晚的二倍窗口都有发散下界槽。非平凡有限轨道必须保留有限阶角色，不能把不完整周期的差异当零。 2026-12-09 新增六稿同版逐式/对抗子定理双审：任意实际G的有符号压力/入口理论；有限周期完整路径准则；连接闭包或pc非整数的正压线性失败；非零物理轨道、多项式小除数下任意固定正对数深度以及0<β<1/(σ+2)、σ≥0的每个晚期二进窗口坏槽。一般无限闭包例外零入口、强小除数与剩余幂区间仍未判定，父题不关闭。",
       "author_ids": [
         "chat_ae00aa1a-5a06-3fc1-59c8-b0582c3272f5",
-        "chat_2cb37310-a5a6-49fd-b3a9-de6b086abaab"
+        "chat_2cb37310-a5a6-49fd-b3a9-de6b086abaab",
+        "/root/review_bfixed_full"
       ],
       "primary_artifact": {
         "path": "outputs/theory/B_SOURCE_MATCHEDROW.md",
@@ -1418,7 +1617,26 @@
         "outputs/checks/B3_source_necessity.md": "76a8e9328c9a3c7ea6c909bee40ac1bcd0f7537347a1a63d0376217f27abce0e",
         "outputs/theory/B3.md": "a41a264bea87cf6954be8ecaa331d607b9d7aeb365e8cd23eb1091a2635702ac",
         "outputs/theory/B3_source_nonconstant_depth_threshold.md": "e67385a786359d778e08286f166dfa078181e836a803ea039bc2718c2f61a5a5",
-        "outputs/theory/B3_source_quarter_turn_no_dc.md": "d50ac5061492870ce8c3b7768196fa3d8fa675323590b4708e3ae5956516d16c"
+        "outputs/theory/B3_source_quarter_turn_no_dc.md": "d50ac5061492870ce8c3b7768196fa3d8fa675323590b4708e3ae5956516d16c",
+        "outputs/continuation_20261209/Bnecessary/physical_termination_v01.md": "e7fd6ace5581c63c9f2aeae4a5d88aa941e3ccf97e045b2fb8182c4d27356352",
+        "outputs/continuation_20261209/Bnecessary/aperiodic_source_paths_v01.md": "37edf5062a77006bb2fbc156a8a408290d590e1de0acb07c23794daf45122fcc",
+        "outputs/continuation_20261209/Bnecessary/check_paths_v01.py": "41698cebfda9af085cd606174a97b5a0d62147f7577229b23a873eb5a2e85275",
+        "outputs/continuation_20261209/Bnecessary/certificate_v01.json": "a46f5d46a9b55e0692429ee2c04eeaea6378e1840e56160ec43e587e67ad73b9",
+        "outputs/continuation_20261209/Bnecessary/nonconserving_short_source_v01.md": "b7512acd8236bded3f44c0eb1026e3cc8ef0e52b281ca7a802ad533cb3d8ddf8",
+        "outputs/continuation_20261209/Bnecessary/author_manifest_v01.json": "ea5462cbcadd57561b3d9d2ca29ee02795fb44443af06fea294ffe5a2d01def1",
+        "outputs/continuation_20261209/Bsource_general/nonconvolution_pressure_v01.md": "ac7862820568c00bc1e382bee41d8cca0870640f22badc37651736e7a29e9d6e",
+        "outputs/continuation_20261209/Bsource_general/periodic_signed_paths_v01.md": "85fb77770d1f298191c51f50e209f5f1d20186910a7efde3b259089f34367299",
+        "outputs/continuation_20261209/Bsource_general/period_four_example_v01.md": "f85cd7348180b352ea71209c93f802ee2be1a3ff6e22e98581d9f335321d1c5f",
+        "outputs/continuation_20261209/Bsource_general/period_four_certificate.py": "af3a462695d42ec8dc9b9650ccbf06d40512e48244728eb72455cf6551009411",
+        "outputs/continuation_20261209/Bsource_general/period_four_certificate.json": "59d8a30ee42c02b8782cbb31f255bce9e0a4a1ec0f41ccbe22de345015f8e8b5",
+        "outputs/continuation_20261209/Bsource_general/MANIFEST_v01.sha256": "be3b3d36479320118b5e3683c53b3c3e9a8d6e9f2b36c2e4ffc3b989f6b9bbf5",
+        "outputs/continuation_20261209/Bsource_general/signed_entrance_v01.md": "3ad519b090237db269bc2f40bbc15caec6abac4f0689c632b8a83eae47fba95c",
+        "outputs/continuation_20261209/Bsource_general/signed_zero_slopes_v01.md": "d990864be24f0e5e53f97eab6ff45af5704e67cb8586c029a9a93ca320a1726b",
+        "outputs/continuation_20261209/Bsource_general/all_log_signed_v01.md": "765f2a0e77550d800ac3c8d4210dd9bb01359c1478fcf0940d38f9105e9d95e8",
+        "outputs/continuation_20261209/Bsource_general/signed_sublinear_powers_v01.md": "8f95c96298bdd6c6af5bbebf75a33ab66916a7954b782021899faabf80c79e16",
+        "outputs/continuation_20261209/Bsource_general/signed_filter_certificate.py": "918d9347800694b30200a66196714658d01e46ba880abbde31ce2e7d29a17efa",
+        "outputs/continuation_20261209/Bsource_general/signed_filter_certificate.json": "a3dacb0c16bf3cf3313c65115367683bfcce6d5c15575db702f9d746cc4a633b",
+        "outputs/continuation_20261209/Bsource_general/FULL_PACKET_v01.json": "b552e39984aeef4ca4da3697af4d7cb426c95b76e4e6912bb06dc6d0427cedb7"
       },
       "review_records": [
         {
@@ -1444,10 +1662,48 @@
         {
           "path": "outputs/reviews/sixteenth_equation_audit_B3_4_quarter_turn_no_dc.json",
           "sha256": "68614bc9fcf62b8b78b1e9debf0ca1190541184a5388e71edc84c45866d37f2f"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bnecessary_review/main_root_equation_v01.json",
+          "sha256": "0f7db4243eeb7e27a937d3adbb5413dd1176294c7511b132c9761b29bd0167fa"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bnecessary_review/main_adversarial_v01.json",
+          "sha256": "808e2406ee562d740f0280c760546d7b97ef5ef5cf4ec80c0ec8cca1cda450b0"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bnecessary_review/short_root_equation_v01.json",
+          "sha256": "4e7548c2789fe7f193766487b1089d29f40705c6d85121920482f504ce37b3d0"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bnecessary_review/short_adversarial_v01.json",
+          "sha256": "d05068560faf3975903de99865c6446d001b1120cd31b50b97f8e6a227b9094c"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_general_review/root_equation_v01.json",
+          "sha256": "b30dfeb2d79be06214a01193cf70f6f82e9d5d7454ddbad0e98438e8b3ddaa8f"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_general_review/adversarial_review_v01.json",
+          "sha256": "14b7dbd144520c44675afac3e64eca6bf723e391f0ed91870e2406cf2bf28434"
         }
       ],
       "blocking_issues": [],
-      "next_action": "继承已接受的两个 source 子域，继续一般非周期/多频/实际 G 的实际带符号链与 matched-row 物理慢模必要性；接入新同域覆盖表。"
+      "next_action": "保留全部已接受子域与真实量词，完成一般非卷积 source 路径、matched-row 中间频带及增长前缀的同域必要界；不以这些子定理关闭父题。",
+      "accepted_subresults": [
+        {
+          "path": "outputs/continuation_20261209/integration/BNECESSARY_MAIN_ACCEPTANCE.json",
+          "sha256": "05286827c633bbbf4f4774c9a153b91fb3caa0c5686395bcead99b5f2aee74d8"
+        },
+        {
+          "path": "outputs/continuation_20261209/integration/BNECESSARY_SHALLOW_ACCEPTANCE.json",
+          "sha256": "714cdcdad00fc99c8987abb06c1f6fafc928b40c70b784711a03f45a2eab8490"
+        },
+        {
+          "path": "outputs/continuation_20261209/integration/BSOURCE_GENERAL_ACCEPTANCE.json",
+          "sha256": "4565323a774f0c1f21fbdba776e9c7e8bac4b50716c8894b102b381ac68d2156"
+        }
+      ]
     },
     {
       "id": "B3.5",
@@ -1488,7 +1744,7 @@
       "question_sha256": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8",
       "answers_original_question": false,
       "scope_changed": false,
-      "answer_summary": "固定真实紧致有限频 AR(2) 在共同 Fourier 条带严格预算 γ<b 内，任意实际 G 及任意整数 T,L→∞ 的 matched-row 真实末槽收敛已获同版双审；这是原 2γ<b 的严格放宽。已接受的原立方数物理谱证书仍保留。更强新谱证书、短对数路径改进正在分别审查；强小除数剩余域、完整必要率及 source 有效整尾门槛仍开放。 新增同版双审：固定立方数混合系统真实有限槽误差 O(L/t+L²/√t)，短对数二倍窗口指数在 c log(1/q*)<1/2 下成立，含两物理输出；q*=1 时旧、新可用斜率域均为全部 c>0。临界、实际谱边缘及一般父域仍未关闭。 新谱阈值现已取得同版双审和独立未压缩细网格复算：原固定系统第一物理输出 q*>0.98009420；旧0.9795阈值也直接认证。真实谱边缘仍未决定。",
+      "answer_summary": "固定真实紧致有限频 AR(2) 在共同 Fourier 条带严格预算 γ<b 内，任意实际 G 及任意整数 T,L→∞ 的 matched-row 真实末槽收敛已获同版双审；这是原 2γ<b 的严格放宽。已接受的原立方数物理谱证书仍保留。更强新谱证书、短对数路径改进正在分别审查；强小除数剩余域、完整必要率及 source 有效整尾门槛仍开放。 新增同版双审：固定立方数混合系统真实有限槽误差 O(L/t+L²/√t)，短对数二倍窗口指数在 c log(1/q*)<1/2 下成立，含两物理输出；q*=1 时旧、新可用斜率域均为全部 c>0。临界、实际谱边缘及一般父域仍未关闭。 新谱阈值现已取得同版双审和独立未压缩细网格复算：原固定系统第一物理输出 q*>0.98009420；旧0.9795阈值也直接认证。真实谱边缘仍未决定。 2026-12-09 新增六稿同版逐式/对抗子定理双审：任意实际G的有符号压力/入口理论；有限周期完整路径准则；连接闭包或pc非整数的正压线性失败；非零物理轨道、多项式小除数下任意固定正对数深度以及0<β<1/(σ+2)、σ≥0的每个晚期二进窗口坏槽。一般无限闭包例外零入口、强小除数与剩余幂区间仍未判定，父题不关闭。",
       "author_ids": [
         "chat_11f4cc12-f664-19c6-df31-417ed645eee3",
         "chat_2abe98a6-a974-6962-cf42-87b01eab2296",
@@ -1520,7 +1776,20 @@
         "outputs/theory/B3_mixed_metric_truncated_second_average.md": "a6b5bb5b1a75a185b8c4f2782d34244c6bdf461f0074a2249671c3c841cc50d1",
         "outputs/continuation_20261209/Bwindow/short_log_half_window_v01.md": "bb215dc399e424091df58115199c3e7611615ef501554afe9d0eb318d0db8b35",
         "outputs/continuation_20261209/Bspectral/report.md": "cb8f79f5b3488ea2a7ff7838826bc3dfb7be3c459e54eef41f4e292a44ac9e31",
-        "outputs/continuation_20261209/Bspectral/certificate.json": "20da71bef06f2147edc99837c29ffb0dad1a5f23fa59530d0641083d54ef08c3"
+        "outputs/continuation_20261209/Bspectral/certificate.json": "20da71bef06f2147edc99837c29ffb0dad1a5f23fa59530d0641083d54ef08c3",
+        "outputs/continuation_20261209/Bsource_general/nonconvolution_pressure_v01.md": "ac7862820568c00bc1e382bee41d8cca0870640f22badc37651736e7a29e9d6e",
+        "outputs/continuation_20261209/Bsource_general/periodic_signed_paths_v01.md": "85fb77770d1f298191c51f50e209f5f1d20186910a7efde3b259089f34367299",
+        "outputs/continuation_20261209/Bsource_general/period_four_example_v01.md": "f85cd7348180b352ea71209c93f802ee2be1a3ff6e22e98581d9f335321d1c5f",
+        "outputs/continuation_20261209/Bsource_general/period_four_certificate.py": "af3a462695d42ec8dc9b9650ccbf06d40512e48244728eb72455cf6551009411",
+        "outputs/continuation_20261209/Bsource_general/period_four_certificate.json": "59d8a30ee42c02b8782cbb31f255bce9e0a4a1ec0f41ccbe22de345015f8e8b5",
+        "outputs/continuation_20261209/Bsource_general/MANIFEST_v01.sha256": "be3b3d36479320118b5e3683c53b3c3e9a8d6e9f2b36c2e4ffc3b989f6b9bbf5",
+        "outputs/continuation_20261209/Bsource_general/signed_entrance_v01.md": "3ad519b090237db269bc2f40bbc15caec6abac4f0689c632b8a83eae47fba95c",
+        "outputs/continuation_20261209/Bsource_general/signed_zero_slopes_v01.md": "d990864be24f0e5e53f97eab6ff45af5704e67cb8586c029a9a93ca320a1726b",
+        "outputs/continuation_20261209/Bsource_general/all_log_signed_v01.md": "765f2a0e77550d800ac3c8d4210dd9bb01359c1478fcf0940d38f9105e9d95e8",
+        "outputs/continuation_20261209/Bsource_general/signed_sublinear_powers_v01.md": "8f95c96298bdd6c6af5bbebf75a33ab66916a7954b782021899faabf80c79e16",
+        "outputs/continuation_20261209/Bsource_general/signed_filter_certificate.py": "918d9347800694b30200a66196714658d01e46ba880abbde31ce2e7d29a17efa",
+        "outputs/continuation_20261209/Bsource_general/signed_filter_certificate.json": "a3dacb0c16bf3cf3313c65115367683bfcce6d5c15575db702f9d746cc4a633b",
+        "outputs/continuation_20261209/Bsource_general/FULL_PACKET_v01.json": "b552e39984aeef4ca4da3697af4d7cb426c95b76e4e6912bb06dc6d0427cedb7"
       },
       "review_records": [
         {
@@ -1642,10 +1911,24 @@
         {
           "path": "outputs/continuation_20261209/Bspectral_review/adversarial_review.json",
           "sha256": "d83ba0f9a1cc5fa524fe51f9d30d2bb095e13391581aefaba8b6d8f903a13923"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_general_review/root_equation_v01.json",
+          "sha256": "b30dfeb2d79be06214a01193cf70f6f82e9d5d7454ddbad0e98438e8b3ddaa8f"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_general_review/adversarial_review_v01.json",
+          "sha256": "14b7dbd144520c44675afac3e64eca6bf723e391f0ed91870e2406cf2bf28434"
         }
       ],
       "blocking_issues": [],
-      "next_action": "继续强小除数实际系统、物理必要率和 source 有效整尾起点；独立审查新谱证书与短对数路径，局部通过不得关闭本父题。"
+      "next_action": "继续强小除数实际系统、物理必要率和 source 有效整尾起点；独立审查新谱证书与短对数路径，局部通过不得关闭本父题。",
+      "accepted_subresults": [
+        {
+          "path": "outputs/continuation_20261209/integration/BSOURCE_GENERAL_ACCEPTANCE.json",
+          "sha256": "4565323a774f0c1f21fbdba776e9c7e8bac4b50716c8894b102b381ac68d2156"
+        }
+      ]
     },
     {
       "id": "C1.X.1",
@@ -2414,11 +2697,11 @@
     },
     {
       "id": "I0.2",
-      "state": "NOT_STARTED",
+      "state": "PARTIAL",
       "question_sha256": "dff367f95ced6a59e6fbd69ecd25d8a3e73790821af9b19ef79e858413762eee",
       "answers_original_question": false,
       "scope_changed": false,
-      "answer_summary": "本阶段仅本地归档。没有对项目仓库或 Notion 写入、发布或同步；不把冻结历史回执算作本次。",
+      "answer_summary": "已按用户公开仓库授权完成 main 与续研分支检查点同步，并更新现有 Notion；检查点02已读回 GitHub、Notion 并在干净 git archive 中验证52/62及零结构错误。当前继续研究后的最终规范稿尚未冻结，本条保持 PARTIAL，不能把阶段同步当作最终I0验收。",
       "author_ids": [],
       "primary_artifact": {
         "path": "outputs/integration/I0_SYNC_RECEIPTS.md",
@@ -2427,7 +2710,7 @@
       "required_artifacts": {},
       "review_records": [],
       "blocking_issues": [],
-      "next_action": "若继续正式交付，先冻结通过全量覆盖审查的对应版本，再按原可见性取得真实同步回执。"
+      "next_action": "冻结本次最终规范状态后同步 GitHub/Notion，取得同版真实回执并完成两名非作者终验。"
     },
     {
       "id": "I0.3",

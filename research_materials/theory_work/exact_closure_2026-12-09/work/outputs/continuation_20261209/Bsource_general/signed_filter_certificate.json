@@ -1,0 +1,27 @@
+[
+  {
+    "layers": 1,
+    "prefix": 18,
+    "exact_signed_filter": "15/128"
+  },
+  {
+    "layers": 2,
+    "prefix": 28,
+    "exact_signed_filter": "225/2048"
+  },
+  {
+    "layers": 3,
+    "prefix": 38,
+    "exact_signed_filter": "3375/32768"
+  },
+  {
+    "layers": 4,
+    "prefix": 48,
+    "exact_signed_filter": "50625/524288"
+  },
+  {
+    "layers": 5,
+    "prefix": 58,
+    "exact_signed_filter": "759375/8388608"
+  }
+]

@@ -12,7 +12,7 @@
 |---|---|---|
 | 1 | **[课题总览](docs/CKD_Project_Overview_2026-12-09.md)** | 研究动机、真实数据、模型、CKD 的几种含义、L1–L4、训练实验与当前精确理论的关系 |
 | 2 | **[完整仓库导航](docs/CKD_Repository_Guide_2026-12-09.md)** | 原论文、历史轮次、训练模型、外部审查及最新成果分别在哪里，引用哪一版 |
-| 3 | [当前接续包入口](research_materials/theory_work/exact_closure_2026-12-09/00_START_HERE.md) | 51/62 的原交接基线；当前续研见上方入口、证据等级、剩余 8 项数学与 3 项整合 |
+| 3 | [当前接续包入口](research_materials/theory_work/exact_closure_2026-12-09/00_START_HERE.md) | 51/62、8 项数学与 3 项整合是原交接基线；当前 53/62、6 项数学与 3 项整合见上方实际续研入口 |
 | 4 | [详细接续计划](research_materials/theory_work/exact_closure_2026-12-09/03_REMAINING_PLAN.md) | 优先审稿、五条研究方向、依赖、验收与持续推进要求 |
 | 5 | **[仓库版启动提示词](docs/CKD_GitHub_Start_Prompt_2026-12-09.md)** | 按本平台实际能力直接执行的完整指令 |
 
@@ -21,26 +21,26 @@
 | 分组 | 已闭合 / 原题 | 剩余 |
 |---|---:|---|
 | R0：修正和基线 | 5/5 | 新平台另作运行预检 |
-| A：L1/L2 | 15/17 | A3.4、A-L2.3 |
+| A：L1/L2 | 16/17 | A-L2.3；A3.4 已完整分类 |
 | B：长度与深度 | 11/16 | BP.2、B3.3-paths、B3.3-universal、B3.4、B3.6；BP.3 已完整关闭 |
 | C：L3/L4 等 | 21/21 | 复用已审结果并做最终整编 |
 | I0：统一交付 | 0/3 | I0.1、I0.2、I0.3 |
 
-当前 **52/62** 是冻结原题的证据结构验收数。研究状态仍为 **INCOMPLETE**。本次完整关闭 BP.3，其余新结果按子定理登记；余下 7 项数学和 3 项整合。依据为 [当前账本](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/CLOSURE_LEDGER.json) 与 [新检查记录](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/runtime/CHECKPOINT_02_GATE.json)。原交接的 51/62 基线保留作历史。
+当前 **53/62** 是冻结原题的证据结构验收数。研究状态仍为 **INCOMPLETE**。本次完整关闭 A3.4 和 BP.3，其余新结果按子定理登记；余下 6 项数学和 3 项整合。依据为 [当前账本](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/CLOSURE_LEDGER.json) 与 [新检查记录](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/runtime/CHECKPOINT_03_GATE.json)。原交接的 51/62 基线保留作历史。
 
 ## 克隆与首次检查
 
 完整克隆：
 
 ```bash
-git clone https://github.com/AlexenderSokolov/CKD_paper.git
+git clone --branch research/continuation-20261209 https://github.com/AlexenderSokolov/CKD_paper.git
 cd CKD_paper
 ```
 
 如果平台空间或传输有限，只取当前理论研究需要的目录：
 
 ```bash
-git clone --depth 1 --filter=blob:none --sparse https://github.com/AlexenderSokolov/CKD_paper.git
+git clone --branch research/continuation-20261209 --depth 1 --filter=blob:none --sparse https://github.com/AlexenderSokolov/CKD_paper.git
 cd CKD_paper
 git sparse-checkout set docs research_materials/theory_work/exact_closure_2026-12-09
 ```
@@ -54,7 +54,7 @@ cd research_materials/theory_work/exact_closure_2026-12-09
 python3 -B tools/verify_handoff.py --phase resume
 ```
 
-Python 3.10+，仅需标准库。当前预期 `integrity_valid=true`、52 项结构通过、10 项待办、无错误，退出码 **2**。退出 1 表示文件或证据结构有误。当前分支使用 `--phase resume`；`intake` 只用于原始交接提交。检查脚本验证合同、文件和签署结构，数学判断由正文及独立审查承担。
+Python 3.10+，仅需标准库。当前预期 `integrity_valid=true`、53 项结构通过、9 项待办、无错误，退出码 **2**。退出 1 表示文件或证据结构有误。当前分支使用 `--phase resume`；`intake` 只用于原始交接提交。检查脚本验证合同、文件和签署结构，数学判断由正文及独立审查承担。
 
 ## 正确接续的位置
 
@@ -62,7 +62,7 @@ Python 3.10+，仅需标准库。当前预期 `integrity_valid=true`、52 项结
 - 原题范围来自 `work/plan/04_QUESTION_REGISTER.json` 和 `work/tasks/`。正式原题状态仍在 `work/outputs/CLOSURE_LEDGER.json`。
 - 新证明、计算、审稿和运行记录放入 `work/outputs/continuation_20261209/` 的版本化目录。总账里的证据路径仍相对 `work/`，以 `outputs/` 开头。
 - 对已审主稿和回执保留字节。新工作通过增量稿和可变规范卷连接，避免破坏既有完成项的哈希绑定。
-- 包内旧首次启动词、Windows 盘符、Swarm 会话与历史“正在运行”信息用于追溯。当前按本页和仓库版提示词启动，继承当前 52/62 的现状。
+- 包内旧首次启动词、Windows 盘符、Swarm 会话与历史“正在运行”信息用于追溯。当前按本页和仓库版提示词启动，继承当前 53/62 的现状。
 
 四周期补登记及停机前稿件复核已经完成，不重复启动这些任务。先读最新续研入口的已接受结果和准确缺口，再进入原任务卡。原 [A 接手卡](research_materials/theory_work/exact_closure_2026-12-09/tasks/A_REMAINING.md)、[B 接手卡](research_materials/theory_work/exact_closure_2026-12-09/tasks/B_REMAINING.md) 保留交接时的文件定位；状态以当前账本和新同版审查为准。
 

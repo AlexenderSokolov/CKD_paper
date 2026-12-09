@@ -1,0 +1,41 @@
+{
+  "question_id": "A3.4",
+  "question_sha256": "a9ca7293f60cf9ba1bac5a67a7188e75d2ae9fb68311e4875fe1dea3f51818f0",
+  "scope": "Every fixed 1.012 <= lambda <= 1.0527 for the specified physical source. Both absolute and relative residual magnitudes are unbounded, including every lag tie and both exact endpoints.",
+  "parent_status": "PARTIAL_PENDING_FULL_DOMAIN_REVIEW",
+  "answers_original_contract": false,
+  "authors": [
+    "/root/review_aexp_high"
+  ],
+  "reviewers": [
+    "/root",
+    "/root/review_abridge_adversarial"
+  ],
+  "proof": {
+    "path": "outputs/continuation_20261209/Abridge/compact_v1.md",
+    "sha256": "f9dfd137c1f40439349fa7c1f0a6cc595a274f2db6ebba4ada92b1e5706d27a6"
+  },
+  "review_records": [
+    {
+      "path": "outputs/continuation_20261209/Abridge_review/compact_root_equation_v01.json",
+      "sha256": "2568c9cecfabcf900e01adb4f04f145622f512989d2b5f9995d6a893408641f4"
+    },
+    {
+      "path": "outputs/continuation_20261209/Abridge_review/compact_review.json",
+      "sha256": "260da2a18c9190d6b196f82a530c93a5aad9a53adda0679344b3f9c44b5535ba"
+    }
+  ],
+  "all_bound_hashes_verified": true,
+  "independent_implementation_evidence": {
+    "outputs/continuation_20261209/Abridge_review/independent_prefix.c": "17123c4506b6be744140a23051ea3ef489d99e489718a1207852db3e4fd051c8",
+    "outputs/continuation_20261209/Abridge_review/compact_author_replay.jsonl": "0df537646a9f42acdac43b67f69737f34c86a2cad83e7448ab7cd5133d4f806f",
+    "outputs/continuation_20261209/Abridge_review/compact_independent.py": "4b01cd3bbef2a971c2f0d9fed1a345a2f295753ab9e8acec9aa8214084d886df",
+    "outputs/continuation_20261209/Abridge_review/compact_independent.jsonl": "fa926518ded6e7c98373689caf6a9b5728477d31d34cfc0c1be10d26a4af94d9",
+    "outputs/continuation_20261209/Abridge_review/compact_independent_summary.json": "911bc0aba50ee069e5fb3df898ab4e2be4f91af6be6da00289532ae6a8984b53",
+    "outputs/continuation_20261209/Abridge_review/scalar_audit.py": "96bd9c516906aca701f8bb03335965ec0894024482b6ea18e4919bd265db62b5",
+    "outputs/continuation_20261209/Abridge_review/scalar_audit.json": "5b686de786e9459c498859bd53deb42d1c61807895b4b0eaf2a60608012c14e7",
+    "outputs/continuation_20261209/Abridge_review/high_line_independent.py": "455e0a520ec9570d131ad14dd43affe5a2f90eb661aad758a8012619175d9c65",
+    "outputs/continuation_20261209/Abridge_review/high_review.json": "550c17adff577abb7f437bc7b091545f784ce13610ba72de807aecb2de3540b0"
+  },
+  "limitation": "Unboundedness of each metric for a single fixed trajectory. No assertion of all-slot divergence or blanket ordering of competing asymptotic traces."
+}

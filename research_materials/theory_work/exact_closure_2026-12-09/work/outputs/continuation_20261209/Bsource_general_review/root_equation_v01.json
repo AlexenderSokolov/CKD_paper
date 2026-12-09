@@ -1,0 +1,114 @@
+{
+  "reviewer_id": "/root",
+  "review_role": "equation_audit",
+  "independence_confirmed": true,
+  "reviewer_participated_in_author_proof": false,
+  "authors_excluded": [
+    "/root/research_bsource_general"
+  ],
+  "verdict": "NEEDS_REVISION",
+  "subtheorem_verdict": "PASS",
+  "parent_status": "PARTIAL",
+  "answers_original_contract": false,
+  "covered_questions": {
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+    "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "proof_path": "outputs/continuation_20261209/Bsource_general/nonconvolution_pressure_v01.md",
+  "proof_sha256": "ac7862820568c00bc1e382bee41d8cca0870640f22badc37651736e7a29e9d6e",
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/Bsource_general/nonconvolution_pressure_v01.md": "ac7862820568c00bc1e382bee41d8cca0870640f22badc37651736e7a29e9d6e",
+    "outputs/continuation_20261209/Bsource_general/periodic_signed_paths_v01.md": "85fb77770d1f298191c51f50e209f5f1d20186910a7efde3b259089f34367299",
+    "outputs/continuation_20261209/Bsource_general/period_four_example_v01.md": "f85cd7348180b352ea71209c93f802ee2be1a3ff6e22e98581d9f335321d1c5f",
+    "outputs/continuation_20261209/Bsource_general/period_four_certificate.py": "af3a462695d42ec8dc9b9650ccbf06d40512e48244728eb72455cf6551009411",
+    "outputs/continuation_20261209/Bsource_general/period_four_certificate.json": "59d8a30ee42c02b8782cbb31f255bce9e0a4a1ec0f41ccbe22de345015f8e8b5",
+    "outputs/continuation_20261209/Bsource_general/MANIFEST_v01.sha256": "be3b3d36479320118b5e3683c53b3c3e9a8d6e9f2b36c2e4ffc3b989f6b9bbf5",
+    "outputs/continuation_20261209/Bsource_general/signed_entrance_v01.md": "3ad519b090237db269bc2f40bbc15caec6abac4f0689c632b8a83eae47fba95c",
+    "outputs/continuation_20261209/Bsource_general/signed_zero_slopes_v01.md": "d990864be24f0e5e53f97eab6ff45af5704e67cb8586c029a9a93ca320a1726b",
+    "outputs/continuation_20261209/Bsource_general/all_log_signed_v01.md": "765f2a0e77550d800ac3c8d4210dd9bb01359c1478fcf0940d38f9105e9d95e8",
+    "outputs/continuation_20261209/Bsource_general/signed_sublinear_powers_v01.md": "8f95c96298bdd6c6af5bbebf75a33ab66916a7954b782021899faabf80c79e16",
+    "outputs/continuation_20261209/Bsource_general/signed_filter_certificate.py": "918d9347800694b30200a66196714658d01e46ba880abbde31ce2e7d29a17efa",
+    "outputs/continuation_20261209/Bsource_general/signed_filter_certificate.json": "a3dacb0c16bf3cf3313c65115367683bfcce6d5c15575db702f9d746cc4a633b",
+    "outputs/continuation_20261209/Bsource_general/FULL_PACKET_v01.json": "b552e39984aeef4ca4da3697af4d7cb426c95b76e4e6912bb06dc6d0427cedb7",
+    "outputs/theory/B2.md": "9b650aec30ae6fb5eee3b127277ef17c7ca2b2af3a5cc4ca3a8dcc3bbe76819c",
+    "outputs/theory/B3.md": "a41a264bea87cf6954be8ecaa331d607b9d7aeb365e8cd23eb1091a2635702ac",
+    "outputs/continuation_20261209/Bfixed/source_all_ranks_v01.md": "5d7ef88f3036de8e988f1adf2da642f8a9f834dab05a1c286432eb5236446db6",
+    "outputs/continuation_20261209/Bnecessary/physical_termination_v01.md": "e7fd6ace5581c63c9f2aeae4a5d88aa941e3ccf97e045b2fb8182c4d27356352",
+    "outputs/continuation_20261209/Bnecessary/aperiodic_source_paths_v01.md": "37edf5062a77006bb2fbc156a8a408290d590e1de0acb07c23794daf45122fcc",
+    "outputs/continuation_20261209/Bnecessary/nonconserving_short_source_v01.md": "b7512acd8236bded3f44c0eb1026e3cc8ef0e52b281ca7a802ad533cb3d8ddf8"
+  },
+  "package_relative_contract_bindings": {
+    "provenance/OPEN_ORIGINAL_CONTRACTS.json": "18cb2d5d8e80139de936ff1e9d6714baafdd38cb4968d24ec2560e29361d063b",
+    "work/plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "work/tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6"
+  },
+  "review_note_path": "outputs/continuation_20261209/Bsource_general_review/root_equation_v01.md",
+  "review_note_sha256": "dac92056f6c3dba53560922a4d8fab5d3c3ede4dcfd0bde08ed1a34ca8c4b060",
+  "per_manuscript_scopes": [
+    {
+      "proof_path": "outputs/continuation_20261209/Bsource_general/nonconvolution_pressure_v01.md",
+      "sha256": "ac7862820568c00bc1e382bee41d8cca0870640f22badc37651736e7a29e9d6e",
+      "verdict": "PASS_SCOPED",
+      "scope": "Uniform actual unsigned microcanonical pressure for every fixed interior density, unique crossing for nonconstant compact orbit, physical success above it, and lower bounds only under the stated physical projection condition."
+    },
+    {
+      "proof_path": "outputs/continuation_20261209/Bsource_general/periodic_signed_paths_v01.md",
+      "sha256": "85fb77770d1f298191c51f50e209f5f1d20186910a7efde3b259089f34367299",
+      "verdict": "PASS_SCOPED",
+      "scope": "All finite-period physical systems: subsequential failure at positive logarithmic and sublinear-power paths; linear classification including critical convergence, nonzero-amplitude all-slot failure on positive side, irrational-zero subsequences and exact root/Puiseux criterion for exceptional rational cases. Algorithm requires given period and an effective ordered real field with exact equality/order on algebraic extensions."
+    },
+    {
+      "proof_path": "outputs/continuation_20261209/Bsource_general/signed_entrance_v01.md",
+      "sha256": "3ad519b090237db269bc2f40bbc15caec6abac4f0689c632b8a83eae47fba95c",
+      "verdict": "PASS_SCOPED",
+      "scope": "Analytic signed physical entrance, local central limit for general actual metrics and all L/T tending to an interior density. Nonzero amplitude gives the all-slot rate and positive-saddle critical equivalence; polynomial divisors imply critical convergence with no amplitude assumption."
+    },
+    {
+      "proof_path": "outputs/continuation_20261209/Bsource_general/signed_zero_slopes_v01.md",
+      "sha256": "d990864be24f0e5e53f97eab6ff45af5704e67cb8586c029a9a93ca320a1726b",
+      "verdict": "PASS_SCOPED",
+      "scope": "For L=floor(cT), positive pressure and pc nonintegral imply physical exponential limsup S(c) despite signed entrance zeros. Componentwise integer-valued pressure derivative increment is necessary for exponential suppression at an exceptional density m/p."
+    },
+    {
+      "proof_path": "outputs/continuation_20261209/Bsource_general/all_log_signed_v01.md",
+      "sha256": "765f2a0e77550d800ac3c8d4210dd9bb01359c1478fcf0940d38f9105e9d95e8",
+      "verdict": "PASS_SCOPED",
+      "scope": "Every fixed c>0 on L=max(1,floor(c log T)) for a nonzero physical system and arbitrary actual G under polynomial divisors: a diverging physical slot in each sufficiently late dyadic window."
+    },
+    {
+      "proof_path": "outputs/continuation_20261209/Bsource_general/signed_sublinear_powers_v01.md",
+      "sha256": "8f95c96298bdd6c6af5bbebf75a33ab66916a7954b782021899faabf80c79e16",
+      "verdict": "PASS_SCOPED",
+      "scope": "Under polynomial divisors with an admissible nonnegative exponent sigma, every c>0 and 0<beta<1/(sigma+2) have a diverging physical source slot in each sufficiently late dyadic window. The power endpoint remains open under this argument. Finite periods have a separate all-power theorem."
+    }
+  ],
+  "accepted_scopes": [
+    "Uniform actual unsigned microcanonical pressure for every fixed interior density, unique crossing for nonconstant compact orbit, physical success above it, and lower bounds only under the stated physical projection condition.",
+    "All finite-period physical systems: subsequential failure at positive logarithmic and sublinear-power paths; linear classification including critical convergence, nonzero-amplitude all-slot failure on positive side, irrational-zero subsequences and exact root/Puiseux criterion for exceptional rational cases. Algorithm requires given period and an effective ordered real field with exact equality/order on algebraic extensions.",
+    "Analytic signed physical entrance, local central limit for general actual metrics and all L/T tending to an interior density. Nonzero amplitude gives the all-slot rate and positive-saddle critical equivalence; polynomial divisors imply critical convergence with no amplitude assumption.",
+    "For L=floor(cT), positive pressure and pc nonintegral imply physical exponential limsup S(c) despite signed entrance zeros. Componentwise integer-valued pressure derivative increment is necessary for exponential suppression at an exceptional density m/p.",
+    "Every fixed c>0 on L=max(1,floor(c log T)) for a nonzero physical system and arbitrary actual G under polynomial divisors: a diverging physical slot in each sufficiently late dyadic window.",
+    "Under polynomial divisors with an admissible nonnegative exponent sigma, every c>0 and 0<beta<1/(sigma+2) have a diverging physical source slot in each sufficiently late dyadic window. The power endpoint remains open under this argument. Finite periods have a separate all-power theorem."
+  ],
+  "independent_evidence": {
+    "outputs/continuation_20261209/Bsource_general_review/adversarial_filter_v01.json": "b1bd77e39682d8ec0c20c1ac0e122e852396a96b132b0779354c20a7b9c9a9a5",
+    "outputs/continuation_20261209/Bsource_general_review/adversarial_filter_v01.py": "d8fff051e7404bbd30fee080864c04444ed1577c56294908d03ba3954f539c20",
+    "outputs/continuation_20261209/Bsource_general_review/adversarial_period_four_v01.json": "210eb16048c704d32bce0d7a0f34b5c6c25570d318e0f16c990cf0878031f71f",
+    "outputs/continuation_20261209/Bsource_general_review/adversarial_period_four_v01.py": "0185e74e16170023aac59fc555886368a9704ea2016421abb1eb12481aa7d21b"
+  },
+  "verification": {
+    "all_current_hashes_match": true,
+    "four_certificate_programs_replayed_byte_identically": true,
+    "independent_programs_and_full_bodies_read": true
+  },
+  "scoped_findings_requiring_revision": [],
+  "unresolved_findings": [
+    "Nonperiodic fully general no-DC physical logarithmic/sublinear necessity under unrestricted small divisors.",
+    "For general nonconvolution systems with polynomial divisors, positive powers beta >= 1/(sigma+2) and beta < 1 where no stronger subclass theorem applies.",
+    "Positive entropy and singular entrance at rational slopes m/p on mixed closures when the derivative increment is componentwise 0 or 1.",
+    "General small-divisor critical evaluation, including remaining singular entrance cases.",
+    "Full parent questions remain open. Other algorithms and tasks are not updated.",
+    "Physical initialization, real target, and original source updates throughout. All-slot, subsequence, and dyadic-window conclusions have the distinct scopes specified above. Other algorithms, arbitrary black-box equality tests and family uniformity do not follow."
+  ]
+}

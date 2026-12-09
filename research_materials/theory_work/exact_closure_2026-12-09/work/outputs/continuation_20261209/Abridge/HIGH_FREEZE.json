@@ -1,0 +1,19 @@
+{
+  "author": "/root/review_aexp_high",
+  "question": "A3.4",
+  "scope": "every fixed 0 < log(lambda) <= 0.012 has both physical errors unbounded, including ties",
+  "status": "new author theorem for two nonauthor reviews",
+  "commands": [
+    "python3 -B resolvent.py"
+  ],
+  "sha256": {
+    "theorem_v1.md": "7cbbd2d6feab9c6e930a630af08f299ead1dcd49b399a4aa4e2932d559a56bb5",
+    "resolvent.py": "349ad80c5018ae1234a732d433c42d38a0e288787caa2a437ab94fa4256bc2e3",
+    "resolvent.json": "e11d0dc226edf6abcc7c54848f5b6e53503ce0e317bc3ba558c2b70f3d628614",
+    "../Aexp/continuum_pole.py": "7a3c2c7a5edd9a3b093e6ca6902b47dd3cbaa0161d2a260accd7dd169836ad63",
+    "../Aexp/high_band_gaussian_window.md": "ec8672100ac38949308984665432383a24446031244fb7d988a9bf397b502200",
+    "../Aexp/eventual_failure_high_bands.md": "faaf3aa6031fd623b882af5369b375237750654008a5f707361fcdab7e64fbdd",
+    "../Aexp/explicit_high_band_threshold.md": "52ca2fea1846408033d7a3c17239fadd328a7d5a500178d6adeec2e126655733",
+    "../../theory/A3_growth.md": "fdc87ec0b9cbeb64ade7645900e5d9f085c9263bfa3b82fc3a460b17fcdca6d0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "frozen_files": 134,
+  "local_receipts": 22,
+  "scope_groups": 12,
+  "polynomial_tie_brackets": 13,
+  "first_band": [
+    {
+      "l": "1.60",
+      "r": "1.70",
+      "quantity": "value",
+      "goal": -1,
+      "threshold": "0",
+      "full_leaves": 1,
+      "nodes": 128,
+      "excess_floor_e12": 106238723822
+    },
+    {
+      "l": "1.70",
+      "r": "1.80",
+      "quantity": "derivative",
+      "goal": 2,
+      "threshold": "1.99",
+      "full_leaves": 1,
+      "nodes": 129,
+      "excess_floor_e12": 23553955010
+    },
+    {
+      "l": "1.80",
+      "r": "1.99",
+      "quantity": "value",
+      "goal": 1,
+      "threshold": "0",
+      "full_leaves": 3,
+      "nodes": 219,
+      "excess_floor_e12": 63220503294
+    },
+    {
+      "l": "1.418",
+      "r": "1.42",
+      "quantity": "value",
+      "goal": 1,
+      "threshold": ".069",
+      "full_leaves": 1,
+      "nodes": 24,
+      "excess_floor_e12": 8692199511
+    }
+  ],
+  "root_1743_1744": "opposite primary signs",
+  "finite_slot_1418_1420": "opposite r2 signs",
+  "large_parameter_lower": "161/1025"
+}

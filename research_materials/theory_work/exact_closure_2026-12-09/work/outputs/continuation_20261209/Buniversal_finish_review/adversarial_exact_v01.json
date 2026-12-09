@@ -1,0 +1,20 @@
+{
+  "model": "period three, x_next=-x_current-x_previous; actual G=diag(2 log 2,4 log 2)",
+  "physical_labels": [
+    -1,
+    -1,
+    2
+  ],
+  "unequal_self_kernels": [
+    "4096",
+    "262144",
+    "64"
+  ],
+  "arithmetic": "exact Gaussian rationals; arbitrary complex prefix inputs",
+  "complex_weighted_energy_identities": 25,
+  "physical_drive_Abel_pairings": 25,
+  "physical_resolvent_rows": 135,
+  "complex_projection_energy_identities": 135,
+  "total_exact_assertions_counted": 320,
+  "limit_claim": "none; analytic review supplies uniform and infinite-limit reasoning"
+}

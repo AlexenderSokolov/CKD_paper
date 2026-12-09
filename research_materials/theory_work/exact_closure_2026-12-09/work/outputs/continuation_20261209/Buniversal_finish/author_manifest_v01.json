@@ -1,0 +1,19 @@
+{
+  "author": "research_buniversal_finish",
+  "scope": "Every fixed system and every a>0: signed frequency tail |Im p|>=aL tends to zero for any joint T,L to infinity. No central-band verdict.",
+  "status": "AUTHOR_FROZEN_PENDING_NONAUTHOR_REVIEW",
+  "artifacts": {
+    "signed_linear_tail_v01.md": "2a6eb6238601ff4f05ce4e1b2ae0dee2cf25aa8d067b8b5150e5282a4b0a2718",
+    "verify_signed_contour_v01.py": "fb361a977f73b515f60e119d308fd8025c561dbc1ff5bdaa3b654702d37886dd",
+    "signed_contour_checks_v01.json": "6b8de1b40eb9669f06570f6c6726d6b6ce41cc2ac94d167e17623c17b3011057"
+  },
+  "dependencies": {
+    "../../theory/B3_metric_prefix_to_terminal.md": "6e0b0105dfed16a085addc8bc1ac4b26f6c6b5c211af03dcb74d30a550bf99b0",
+    "../../theory/B3_matchedrow_residual_stability.md": "004f45ef46a3caa992dd04673ce3b791a1877f1d82e09f8223b2a34a0b5e9b96",
+    "../Buniform/outer_shell_v01.md": "63149ff28c31834c1267dfa8938e5580833756d7c3b3e3764223cc3a922e324b",
+    "../Buniform/deep_loglog_v01.md": "7fa726068ab65ff8005902d41f78ddab693dd8ee113437a6180f85bf08f21716",
+    "../Buniform/central_arc_v01.md": "60d21d63dd23ca54ef5d0fe359f53387378d25170b9c692fba0a65c9a1637db0",
+    "../Bfixed/source_all_ranks_v01.md": "5d7ef88f3036de8e988f1adf2da642f8a9f834dab05a1c286432eb5236446db6",
+    "../../../plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740"
+  }
+}

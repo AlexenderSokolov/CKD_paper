@@ -1,0 +1,7 @@
+{
+  "compact_nodes": 1793,
+  "compact_K_up_e6": 2724744,
+  "compact_A_low_e6": 1010370,
+  "compact_forcing_integral_up_e6": 1569215,
+  "total_preconditioned_forcing_norm_squared_up_e6": 1073548
+}

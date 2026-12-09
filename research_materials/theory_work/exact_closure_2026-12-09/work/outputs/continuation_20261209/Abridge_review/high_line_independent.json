@@ -1,0 +1,9 @@
+{
+  "rule": "real Gaussian integrals, positive composite Boole",
+  "physical_quadrature_nodes": 2049,
+  "frequency_centers": 3585,
+  "minimum_multiplier_floor_e6": 1010650,
+  "shifted_resolvent_ceiling_e6": 2722021,
+  "source_compact_integral_ceiling_e6": 1524802,
+  "full_source_norm_squared_ceiling_e6": 1011539
+}

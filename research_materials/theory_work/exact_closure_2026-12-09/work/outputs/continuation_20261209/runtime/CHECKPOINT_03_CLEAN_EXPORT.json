@@ -1,0 +1,119 @@
+{
+  "scope": "Clean Git-archive export of the staged research snapshot. This metadata receipt is added afterward; it is not included in its own exported tree. Not a final I0 completion certificate.",
+  "source_tree": "fed87aa3a3348f26a6510597bae330d6ac866810",
+  "archive_format": "tar",
+  "entry_path": "research_materials/theory_work/exact_closure_2026-12-09",
+  "verification_exit_code": 2,
+  "verification": {
+    "status": "HANDOFF_VALID_RESEARCH_INCOMPLETE",
+    "phase": "resume",
+    "integrity_valid": true,
+    "checked_file_count": 994,
+    "original_uploaded_file_count": 969,
+    "gate_exit_code": 2,
+    "gate": {
+      "evidence_structure_complete": false,
+      "schema_valid": true,
+      "registered_questions": 62,
+      "structurally_accepted": [
+        "R0.1",
+        "R0.2",
+        "R0.3",
+        "R0.4",
+        "R0.5",
+        "A2.1",
+        "A2.2",
+        "A2.3-pointwise",
+        "A2.3-uniform",
+        "A2.4",
+        "A3.1",
+        "A3.2",
+        "A3.3",
+        "A3.4",
+        "A3.5",
+        "A4.1",
+        "A4.2",
+        "A4.3",
+        "A-L2.1",
+        "A-L2.2",
+        "A-L2.4",
+        "B2.1",
+        "B2.2",
+        "B2.3",
+        "B2.4",
+        "B2.5",
+        "B2.6",
+        "BP.1",
+        "BP.3",
+        "B3.1",
+        "B3.2",
+        "B3.5",
+        "C1.X.1",
+        "C1.X.2",
+        "C1.X.3",
+        "C1.X.4",
+        "C2.1",
+        "C2.2",
+        "C2.3-old",
+        "C2.3-finite",
+        "C2.3-limit",
+        "C2.4",
+        "C2.6",
+        "C3.1",
+        "C3.2",
+        "C3.3",
+        "C3.4",
+        "C4.0",
+        "C4.1",
+        "C4.2",
+        "C4.3",
+        "C4.4",
+        "C4.5"
+      ],
+      "pending": [
+        {
+          "id": "A-L2.3",
+          "state": "PARTIAL"
+        },
+        {
+          "id": "BP.2",
+          "state": "PARTIAL"
+        },
+        {
+          "id": "B3.3-paths",
+          "state": "PARTIAL"
+        },
+        {
+          "id": "B3.3-universal",
+          "state": "PARTIAL"
+        },
+        {
+          "id": "B3.4",
+          "state": "PARTIAL"
+        },
+        {
+          "id": "B3.6",
+          "state": "PARTIAL"
+        },
+        {
+          "id": "I0.1",
+          "state": "PARTIAL"
+        },
+        {
+          "id": "I0.2",
+          "state": "PARTIAL"
+        },
+        {
+          "id": "I0.3",
+          "state": "PARTIAL"
+        }
+      ],
+      "errors": [],
+      "notice": "This checks contracts, files, hashes and review attestations. It does not establish mathematical truth."
+    },
+    "reopened_imported_questions": [],
+    "errors": [],
+    "notices": [],
+    "notice": "Transport and evidence-structure checks only. This does not prove mathematics, authorize publication, or certify final runtime/sync completion."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "question_id": "A3.4",
+  "question_sha256": "a9ca7293f60cf9ba1bac5a67a7188e75d2ae9fb68311e4875fe1dea3f51818f0",
+  "state": "CLASSIFIED",
+  "answers_original_contract": true,
+  "scope_changed": false,
+  "scope": "Every fixed lambda>1 in the original physical eigentrajectory family. Both success sets equal the unique simple first-band primary root lambda_star in (1.743,1.744); both errors are unbounded at each other fixed expanding parameter. All lag ties included. No assertion of all-slot divergence in ranges proved only unbounded.",
+  "proof": {
+    "path": "outputs/continuation_20261209/Abridge/A3_4_COMPLETE_v1.md",
+    "sha256": "020deac090a410b1839113e92dc654fb0678e9b75c314d8040cf927fc8c5d318"
+  },
+  "manifest": {
+    "path": "outputs/continuation_20261209/Abridge/FULL_FREEZE.json",
+    "sha256": "679e0aa2363b535e0a05c8d2a7374ac0af323c45496e0b1fb6072199bd681102"
+  },
+  "authors": [
+    "chat_e20b6240-3d02-0b8e-5657-3859be1f9ad5",
+    "chat_2cb37310-a5a6-49fd-b3a9-de6b086abaab",
+    "chat_d376dbea-a0c8-33e2-c263-201516393a76",
+    "/root/research_aexp",
+    "/root/review_aexp_high"
+  ],
+  "reviewers": [
+    "/root",
+    "/root/review_abridge_adversarial"
+  ],
+  "review_records": [
+    {
+      "path": "outputs/continuation_20261209/Abridge_review/full_root_equation_v02.json",
+      "sha256": "9b508293b8825528a49b1229f775248df5e26853c02468b5f10b76440f92ee9d"
+    },
+    {
+      "path": "outputs/continuation_20261209/Abridge_review/FULL_A3_4_adversarial_v2.json",
+      "sha256": "512f28728b699ffe0178ffe897aef378d196794779feaa6a55e569cbefd695d4"
+    }
+  ],
+  "all_bound_hashes_verified": true,
+  "full_domain_and_all_ties_verified": true,
+  "independent_implementations_cover_old_missing_audits": true,
+  "historical_parent_entry": {
+    "path": "outputs/continuation_20261209/integration/A3_4_PRE_CLOSURE_ENTRY.json",
+    "sha256": "f21059cbf72e71db9a0b6aa1d9f07db9aa21e7f69ed64750885e9cd9ee14b519"
+  },
+  "unresolved_findings": [],
+  "receipt_schema_note": "Metadata-only v2 receipts preserve original proof and review-note bytes, bind non-output contracts separately to comply with the unchanged original completion checker, and retain v1 receipts."
+}

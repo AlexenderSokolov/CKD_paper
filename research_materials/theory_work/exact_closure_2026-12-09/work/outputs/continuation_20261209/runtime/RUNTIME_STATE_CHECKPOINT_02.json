@@ -1,0 +1,63 @@
+{
+  "run_id": "chatgpt-ckd-research-20261209",
+  "state": "RUNNING",
+  "controller": "/root",
+  "baseline_accepted": 51,
+  "baseline_pending": 11,
+  "activities": [
+    {
+      "agent": "/root",
+      "role": "controller and independent review",
+      "task": "evidence integration, remaining arithmetic, publication",
+      "state": "RUNNING"
+    },
+    {
+      "agent": "/root/review_aexp_high",
+      "role": "author of separate new continuation",
+      "task": "A3.4 intermediate bridge in Abridge",
+      "state": "RUNNING"
+    },
+    {
+      "agent": "/root/research_bfixed",
+      "role": "mathematical research",
+      "task": "general matched-row central resolvent in Buniform",
+      "state": "RUNNING"
+    },
+    {
+      "agent": "/root/review_bfixed_full",
+      "role": "author of separate new continuation",
+      "task": "nonperiodic/multifrequency source physical depth in Bnecessary",
+      "state": "RUNNING"
+    }
+  ],
+  "next_actions": [
+    "Close actual A3.4 intermediate parameter gap",
+    "Bound general matched-row central resolvent without divisor assumption",
+    "Prove nonperiodic source physical necessary-depth paths",
+    "Determine infinite radical critical constant and exact lower exponent"
+  ],
+  "research_complete": false,
+  "completed_recovery_actions": [
+    "R1 baseline validation",
+    "R2 actual platform readback",
+    "R4 quarter-turn existing review registration",
+    "R5 actual mathematical subresults and independent receipts"
+  ],
+  "accepted_subresults": [
+    "B3.4/source-quarter-turn-no-dc",
+    "B3.6/matched-row-gamma-lt-b",
+    "B3.6/physical-short-log-half-window",
+    "A3.4/complete-tenth-band",
+    "B3.6/physical-qstar-lower-0.98009420",
+    "A3.4/complete-bands11-13",
+    "A3.4/fixed-h-at-most-1e-48-unboundedness",
+    "A-L2.3/curved-mass-all-integer-lower",
+    "A-L2.3/exact-finite-height-2^1024"
+  ],
+  "snapshot_notice": "Agent statuses are a point-in-time record, not a claim of persistent background execution after a turn.",
+  "current_accepted": 52,
+  "current_pending": 10,
+  "newly_closed_parent_questions": [
+    "BP.3"
+  ]
+}

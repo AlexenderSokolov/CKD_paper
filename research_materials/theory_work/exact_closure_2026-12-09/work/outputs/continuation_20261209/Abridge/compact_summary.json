@@ -1,0 +1,19 @@
+{
+  "closed": [
+    "1.012",
+    "1.0527"
+  ],
+  "cells": 83,
+  "nodes": 7339,
+  "angular_subcells": 14512,
+  "minimum_lower_e45": 200233958,
+  "witness_counts": [
+    14358,
+    154,
+    0,
+    0,
+    0,
+    0
+  ],
+  "sha256_log": "0df537646a9f42acdac43b67f69737f34c86a2cad83e7448ab7cd5133d4f806f"
+}

@@ -1,0 +1,18 @@
+{
+  "author": "/root/review_bfixed_full",
+  "status": "SUPPLEMENT_AWAITING_TWO_NONAUTHOR_AUDITS",
+  "proof": {
+    "outputs/continuation_20261209/Bnecessary/nonconserving_short_source_v01.md": "b7512acd8236bded3f44c0eb1026e3cc8ef0e52b281ca7a802ad533cb3d8ddf8"
+  },
+  "inputs": {
+    "outputs/continuation_20261209/Bnecessary/author_manifest_v01.json": "ea5462cbcadd57561b3d9d2ca29ee02795fb44443af06fea294ffe5a2d01def1",
+    "outputs/theory/B2.md": "9b650aec30ae6fb5eee3b127277ef17c7ca2b2af3a5cc4ca3a8dcc3bbe76819c",
+    "outputs/theory/B_METRIC_ORBIT.md": "d13efa2d2b619f3c7cad862004bed4db825c506ffcbf1c35a7a953093a576880",
+    "outputs/continuation_20261209/Bfixed/source_all_ranks_v01.md": "5d7ef88f3036de8e988f1adf2da642f8a9f834dab05a1c286432eb5236446db6",
+    "outputs/continuation_20261209/Bfixed/physical_input_v02.md": "cf509896ba56bd2263f1594c287881fc54fd246f40af2e04a342cc260c2d0b84",
+    "outputs/continuation_20261209/Bfixed_review/adversarial_review.json": "14b2fabe8d0c3c1270519ea0e23509479e6b1ebdd5c2a58d47f2d35e3879e28d",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740"
+  },
+  "parent_scope": "B3.4 and B3.3-paths remain partial. Every fixed positive L has physical divergence on a subsequence for every nonzero actual compact system and metric. Fixed sufficiently small c log T has divergent physical subsequences on the quantitative divisor subclass, including nonconserving G."
+}

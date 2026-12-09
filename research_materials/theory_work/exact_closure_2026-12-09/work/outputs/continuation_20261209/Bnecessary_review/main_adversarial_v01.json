@@ -1,0 +1,54 @@
+{
+  "reviewer_id": "/root/review_bnecessary",
+  "review_role": "adversarial_audit",
+  "reviewer_participated_in_author_proof": false,
+  "independence_confirmed": true,
+  "authors_excluded": [
+    "/root/review_bfixed_full"
+  ],
+  "verdict": "PASS_SCOPED",
+  "parent_verdict": {
+    "B3.3-paths": "PARTIAL",
+    "B3.4": "PARTIAL"
+  },
+  "answers_full_original_contract": false,
+  "covered_questions": {
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+    "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d"
+  },
+  "accepted_subclaims": [
+    "Every nonzero physical system: exact source all-later boundary T-s. Generic no-DC rotating parameters at each fixed actual G: first single exact equality T-1 for every prefix.",
+    "Fixed-T matched-row physical floor: actual cross terms, coinciding bases, sign of approach and inverse all-later depth at positive excess above floor.",
+    "Specified rotating physical outputs and convolutional actual kernel: for every fixed slope all linear and positive sublinear powers; critical logarithmic displacement and dyadic RMS. Under the stated divisor gap, every fixed positive L and positive logarithmic slope diverge on all integer endpoints."
+  ],
+  "open_or_out_of_scope": [
+    "Exceptional first coincidences and tolerance are tested using the finite physical prefix; generic first equality is not a universal positive-tolerance lower bound.",
+    "General nonconvolution and all-arithmetic logarithmic cases are outside the contour classification. Growing-prefix matched-row necessity remains partial."
+  ],
+  "author_manifest": "outputs/continuation_20261209/Bnecessary/author_manifest_v01.json",
+  "author_manifest_sha256": "ea5462cbcadd57561b3d9d2ca29ee02795fb44443af06fea294ffe5a2d01def1",
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/Bnecessary/physical_termination_v01.md": "e7fd6ace5581c63c9f2aeae4a5d88aa941e3ccf97e045b2fb8182c4d27356352",
+    "outputs/continuation_20261209/Bnecessary/aperiodic_source_paths_v01.md": "37edf5062a77006bb2fbc156a8a408290d590e1de0acb07c23794daf45122fcc",
+    "outputs/continuation_20261209/Bnecessary/check_paths_v01.py": "41698cebfda9af085cd606174a97b5a0d62147f7577229b23a873eb5a2e85275",
+    "outputs/continuation_20261209/Bnecessary/certificate_v01.json": "a46f5d46a9b55e0692429ee2c04eeaea6378e1840e56160ec43e587e67ad73b9",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "outputs/theory/B2.md": "9b650aec30ae6fb5eee3b127277ef17c7ca2b2af3a5cc4ca3a8dcc3bbe76819c",
+    "outputs/theory/B3_source_nonconstant_depth_threshold.md": "e67385a786359d778e08286f166dfa078181e836a803ea039bc2718c2f61a5a5",
+    "outputs/theory/B3_source_quarter_turn_no_dc.md": "d50ac5061492870ce8c3b7768196fa3d8fa675323590b4708e3ae5956516d16c",
+    "outputs/theory/B_SOURCE_MATCHEDROW.md": "0ebb6d8f12090aa0ccb5030043d1bd55728cc732e1ea5f1530b8379ede44d44b",
+    "outputs/theory/B_PROPAGATION_LONG_DEPTH.md": "6c6a70ba8d1a63c56878e34fa697fc27e945de853d686723250fdffecb6b115a",
+    "outputs/continuation_20261209/Bfixed/source_all_ranks_v01.md": "5d7ef88f3036de8e988f1adf2da642f8a9f834dab05a1c286432eb5236446db6",
+    "outputs/continuation_20261209/Bfixed/physical_input_v02.md": "cf509896ba56bd2263f1594c287881fc54fd246f40af2e04a342cc260c2d0b84"
+  },
+  "review_note_path": "outputs/continuation_20261209/Bnecessary_review/main_adversarial_v01.md",
+  "review_note_sha256": "8377056533fd5298064c4e4a370f53719fdefbb3cb1f16c27f4996356ca1bc2a",
+  "independent_evidence": {
+    "outputs/continuation_20261209/Bnecessary_review/independent_checks_v01.py": "35ee7438e228cf08319d6274e62c8438ae9e8babd0819e00ae957ee57f8bc70d",
+    "outputs/continuation_20261209/Bnecessary_review/independent_checks_v01.json": "5398745009435beb87aeb80235aac8f683aad00116f0cd6075f4ebb23d0dc42f"
+  },
+  "independent_certificate_replay": "python3 -B outputs/continuation_20261209/Bnecessary_review/independent_checks_v01.py",
+  "first_unproved_step_in_accepted_subclaims": null,
+  "blocking_findings": []
+}

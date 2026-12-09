@@ -1,0 +1,160 @@
+{
+  "kind": "checkpoint_consistency_review",
+  "reviewer_id": "/root/review_bnecessary",
+  "verdict": "PASS_CHECKPOINT_ONLY",
+  "research_status": "INCOMPLETE",
+  "local_parent_commit": "f4234f02b59f2bafe9d416b9c95280cd0475d2b1",
+  "new_parent_verdicts_issued": [],
+  "counts": {
+    "registered": 62,
+    "structurally_accepted": 53,
+    "partial_mathematical": 6,
+    "partial_integration": 3
+  },
+  "pending": [
+    "A-L2.3",
+    "BP.2",
+    "B3.3-paths",
+    "B3.3-universal",
+    "B3.4",
+    "B3.6",
+    "I0.1",
+    "I0.2",
+    "I0.3"
+  ],
+  "navigation": {
+    "README.md": {
+      "sha256": "4fd9a962fc94a4df602e98ee247622edece586785b62f18962e83865e05dfea1",
+      "relative_link_instances": 24,
+      "new_target_occurrences_vs_parent_commit": 0,
+      "working_tree": 18,
+      "tracked_in_HEAD_sparse": 6,
+      "missing": []
+    },
+    "START_HERE.md": {
+      "sha256": "fea3d540214df5d1df5ae760f4e2b70a2b49e8cdf708843a064be24b3301e336",
+      "relative_link_instances": 11,
+      "new_target_occurrences_vs_parent_commit": 1,
+      "working_tree": 11,
+      "tracked_in_HEAD_sparse": 0,
+      "missing": []
+    },
+    "docs/CKD_Project_Overview_2026-12-09.md": {
+      "sha256": "4ae180d201afbb23dd300c78c4d9c907d3310ba7f7ac5bdafa40740adedd21c6",
+      "relative_link_instances": 20,
+      "new_target_occurrences_vs_parent_commit": 2,
+      "working_tree": 12,
+      "tracked_in_HEAD_sparse": 8,
+      "missing": []
+    },
+    "docs/CKD_Repository_Guide_2026-12-09.md": {
+      "sha256": "5f376c300b2c86c206582814d9d4bb6808a61d926860d513b857e704039a0bcc",
+      "relative_link_instances": 82,
+      "new_target_occurrences_vs_parent_commit": 1,
+      "working_tree": 33,
+      "tracked_in_HEAD_sparse": 49,
+      "missing": []
+    },
+    "docs/CKD_GitHub_Start_Prompt_2026-12-09.md": {
+      "sha256": "54d36205d5e157302cd1c5d8721ba3055cdf637649017cc1d2726e86d0ff181a",
+      "relative_link_instances": 0,
+      "new_target_occurrences_vs_parent_commit": 0,
+      "working_tree": 0,
+      "tracked_in_HEAD_sparse": 0,
+      "missing": []
+    },
+    "docs/RESEARCH_LEDGER.md": {
+      "sha256": "1c24e9dccf98c8e65c1e57e8ea20291ac31132670df329146a7ab56482cab671",
+      "relative_link_instances": 9,
+      "new_target_occurrences_vs_parent_commit": 1,
+      "working_tree": 7,
+      "tracked_in_HEAD_sparse": 2,
+      "missing": []
+    },
+    "docs/WORKFLOW.md": {
+      "sha256": "cb2a6e55f4a3d6c0874b104ae337335a007a3cadea3823ce3d7260d8df39f79a",
+      "relative_link_instances": 2,
+      "new_target_occurrences_vs_parent_commit": 0,
+      "working_tree": 2,
+      "tracked_in_HEAD_sparse": 0,
+      "missing": []
+    },
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/README.md": {
+      "sha256": "f27492c4a7d732fbd63acd0dd74d0e450a44e428ecb9f1e7a47f9c1ba35a095d",
+      "relative_link_instances": 66,
+      "new_target_occurrences_vs_parent_commit": 36,
+      "working_tree": 66,
+      "tracked_in_HEAD_sparse": 0,
+      "missing": []
+    }
+  },
+  "navigation_total": {
+    "relative_link_instances": 214,
+    "in_working_tree": 149,
+    "in_tracked_tree_outside_sparse_checkout": 65,
+    "added_link_target_instances_vs_parent": 41,
+    "unresolved": 0
+  },
+  "A3_4": {
+    "question_sha256": "a9ca7293f60cf9ba1bac5a67a7188e75d2ae9fb68311e4875fe1dea3f51818f0",
+    "proof_sha256": "020deac090a410b1839113e92dc654fb0678e9b75c314d8040cf927fc8c5d318",
+    "freeze_sha256": "679e0aa2363b535e0a05c8d2a7374ac0af323c45496e0b1fb6072199bd681102",
+    "freeze_members_verified": 134,
+    "ledger_required_verified": 133,
+    "reviewers_outside_five_authors": true,
+    "original_state": "CLASSIFIED",
+    "reviewers": [
+      {
+        "id": "/root",
+        "sha256": "9b508293b8825528a49b1229f775248df5e26853c02468b5f10b76440f92ee9d",
+        "v1_sha256": "4106c9e184d55a07f839fab9bb023f46612f09172e6c9cc9e823a6faf970f118",
+        "output_members": 133,
+        "additional_contracts": 2,
+        "verdict": "PASS"
+      },
+      {
+        "id": "/root/review_abridge_adversarial",
+        "sha256": "512f28728b699ffe0178ffe897aef378d196794779feaa6a55e569cbefd695d4",
+        "v1_sha256": "844fd3f72eb98e03df71b6510d1abc7941612d04f4ebdf8de4993e1f26625dee",
+        "output_members": 139,
+        "additional_contracts": 2,
+        "verdict": "PASS"
+      }
+    ],
+    "version_check": "For each reviewer v1 reviewed_artifacts is exactly the union of the two v2 binding maps, with the same original question, proof and review-note hashes and same original verdict.",
+    "unresolved_findings": []
+  },
+  "resume": {
+    "cwd": "research_materials/theory_work/exact_closure_2026-12-09",
+    "command": "python3 -B tools/verify_handoff.py --phase resume",
+    "process_exit_code": 2,
+    "complete_json_matches_saved_gate": true,
+    "integrity_valid": true,
+    "reopened": [],
+    "checked_file_count": 994,
+    "original_uploaded_file_count": 969,
+    "schema_valid": true,
+    "outer_errors": [],
+    "gate_errors": [],
+    "checkpoint_gate_sha256": "ce13fce7dcb4e9e66934553e84e589ecc06428f7490b047053a967d8fc068506",
+    "checker_sha256": "e57ade3af8ab2460a6a9c28cad6cbba3c28f3e75210f670ea148c2a7d18a993f",
+    "original_register_sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "ledger_sha256": "57aaf21fca7e1f82cb3fe7a6c29b5bae33d5da4f81ea33d1820ccc4f8a9c8e13"
+  },
+  "acceptance_record_sha256": {
+    "integration/BP3_ACCEPTANCE.json": "91a1dad73264350e968b3bbce7934bc27ca4ae953a954205efffeabd2d6a541e",
+    "integration/A3_4_ACCEPTANCE.json": "c125e32d60fc0195db5b76886ce489f3b2c891518cdc99e41b1218cde3e60510",
+    "integration/BUNIVERSAL_CONDITIONAL_ACCEPTANCE.json": "7d6ce2943c9f5abe33b6aa34f81e5c777095992dff946f8f64ddff171284741b",
+    "integration/BUNIVERSAL_TAIL_PREFIX_ACCEPTANCE.json": "55675f6c9de81d88fd2cf208fcb72be1a4665b09c6da49b4d8337ffc802739ef",
+    "integration/BSOURCE_GENERAL_ACCEPTANCE.json": "4565323a774f0c1f21fbdba776e9c7e8bac4b50716c8894b102b381ac68d2156",
+    "integration/REMAINING_CONTRACT_AUDIT_v01.json": "19674b5c69a2dd55fdcc07da2933e99b764f898bccbe4970530f23644ca10441",
+    "runtime/CHECKPOINT_03_GATE.json": "ce13fce7dcb4e9e66934553e84e589ecc06428f7490b047053a967d8fc068506"
+  },
+  "conditional_implication": {
+    "J": "UNPROVED",
+    "acceptance": "PASS_CONDITIONAL_IMPLICATION_ONLY",
+    "B3_3_universal": "PARTIAL"
+  },
+  "outstanding_checkpoint_findings": [],
+  "scope_limit": "Local navigation, formal bindings and structural gate only. Final I0 review, durable remote publication and subsequent runtime bookkeeping require separate verification."
+}

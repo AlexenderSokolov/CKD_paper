@@ -1,0 +1,28 @@
+{
+  "example": "x[t+1]=-x[t]-x[t-1], G=2 log(2) [[3,1],[1,4]], x0=0, x1=1",
+  "method": "Physical characteristic-polynomial resolvents vs projected coherent-state dynamics in Q(i)",
+  "prefixes": [
+    1,
+    3,
+    7,
+    10
+  ],
+  "counts": {
+    "Cayley-Hamilton remainder": 42,
+    "accretive inverse diagonal": 72,
+    "actual source projection": 231,
+    "chronological adjoint orientation": 72,
+    "coercive window energy": 12,
+    "complex causal sampling inverse": 72,
+    "complex energy": 72,
+    "contour denominator nonzero": 44,
+    "physical derivative vs differentiated quotient": 231,
+    "physical homogeneous vs Cayley-Hamilton": 231,
+    "physical similarity": 90,
+    "physical source inverse": 4,
+    "propagated source vs Cayley-Hamilton": 231,
+    "removable point at w=1 for full resolvent": 4,
+    "shared determinant": 4
+  },
+  "total": 1412
+}

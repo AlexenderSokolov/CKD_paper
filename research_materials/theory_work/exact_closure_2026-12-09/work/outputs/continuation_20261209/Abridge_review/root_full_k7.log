@@ -1,0 +1,20 @@
+k=7 cover +1 [10969/10000, 10991/10000], 32 closed cells
+k=7 cover -2 [10991/10000, 10997/10000], 4 closed cells
+k=7 cover -1 [10997/10000, 2757/2500], 32 closed cells
+k=7 cover +2 [2757/2500, 5517/5000], 4 closed cells
+k=7 cover +1 [5517/5000, 2767/2500], 32 closed cells
+k=7 cover -2 [2767/2500, 443/400], 4 closed cells
+k=7 cover -1 [443/400, 11113/10000], 23 closed cells
+k=7 cover +2 [11113/10000, 139/125], 2 closed cells
+k=7 cover +1 [139/125, 1391/1250], 4 closed cells
+k=7 root in (1.0994176443, 1.0994176446), m=29, seam sign -1
+k=7 root in (1.1031270628, 1.1031270632), m=27, seam sign +1
+k=7 root in (1.1071777372, 1.1071777378), m=26, seam sign +1
+k=7 root in (1.1116224637, 1.1116224641), m=28, seam sign -1
+k=7 tie in (1.09698, 1.09699), u_infinity sign +1
+second slot 1.0994176443..1.0994176446, sign +1
+second slot 1.1031270628..1.1031270632, sign -1
+second slot 1.1071777372..1.1071777378, sign -1
+second slot 1.1116224637..1.1116224641, sign +1
+k=8 isolated tie in (1.085070245491, 1.085070245492), u_infinity sign +1, 1 closed cells
+k=9 isolated tie in (1.075766066086, 1.075766066088), u_infinity sign -1, 1 closed cells
