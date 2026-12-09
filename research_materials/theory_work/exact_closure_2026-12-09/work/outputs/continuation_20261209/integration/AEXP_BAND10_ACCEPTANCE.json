@@ -1,0 +1,47 @@
+{
+  "id": "A3.4/complete-tenth-band",
+  "state": "ACCEPTED_SUBTHEOREM",
+  "date": "2026-12-09",
+  "author_ids": [
+    "/root/research_aexp"
+  ],
+  "primary_artifact": {
+    "path": "outputs/continuation_20261209/Aexp/theorem_band10.md",
+    "sha256": "6adaa61dc2542107bbef8c722c3d01bfdcf389f1b71823d563a34d32d975523e"
+  },
+  "accepted_scope": "Every fixed lambda in [1.0682,1.0758]: both original-unit and relative source residuals tend to infinity along all integer slots. Exactly four simple primary zeros, with nonzero secondary traces of signs +,-,+,-. Both mu10 and mu9 ties have negative U.",
+  "reviews": [
+    {
+      "path": "outputs/continuation_20261209/Aexp_review/root_equation_review.json",
+      "sha256": "ac24a214b4eaa41f65c16a6658b18df1f283472ccb2bf9f8858b244a5f6bf10b",
+      "reviewer_id": "/root",
+      "review_role": "equation_audit",
+      "review_note_path": "outputs/continuation_20261209/Aexp_review/root_equation_review.md",
+      "review_note_sha256": "483f5ad10ea69bcd42af7e7a9f1e771177476a1d46ce5f217ee7ce6178f6523a",
+      "subtheorem_verdict": "PASS",
+      "receipt_top_level_verdict": "PASS"
+    },
+    {
+      "path": "outputs/continuation_20261209/Aexp_review/review.json",
+      "sha256": "42a0e2cfa585045c219ba48bb4d2e9ef4d5e73df8cefb2ec51172f323ec8d39f",
+      "reviewer_id": "/root/review_aexp_band10",
+      "review_role": "adversarial_audit",
+      "review_note_path": "outputs/continuation_20261209/Aexp_review/review.md",
+      "review_note_sha256": "930d27f6653e9f27f16f8b45a85763890e74f5e2e36676b2ccdc82d2d23b8551",
+      "subtheorem_verdict": "PASS",
+      "receipt_top_level_verdict": "NEEDS_REVISION"
+    }
+  ],
+  "reviewer_independence_verified": true,
+  "parent_questions": [
+    "A3.4"
+  ],
+  "parent_state_after": "PARTIAL",
+  "answers_original_contract": false,
+  "not_covered": [
+    "Every fixed parameter in (1,1.0682)",
+    "Any later bands11-13 author extension",
+    "Gaussian transient as a substitute for fixed-parameter eventual classification"
+  ],
+  "registered_by": "/root"
+}

@@ -2,6 +2,10 @@
 
 **当前任务：在精确无噪条件下，接续完成 L1–L4 与长度/深度收敛的剩余研究。** 用户已于 2026-12-09 授权把当前材料整理到现有 GitHub 仓库，并由在线 agent 从仓库接手。直接克隆本仓库即可，不需要上传 ZIP 或恢复旧电脑。
 
+## 当前实际续研入口
+
+用户已委托当前 agent 直接执行。最新证明、区间证书、独立审查和研究检查点见 **[2026-12-09 续研结果](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/README.md)**。新结果在 `research/continuation-20261209` 分支保存，原题仍按冻结合同验收。本分支已有合法增量，核验使用 `python3 -B tools/verify_handoff.py --phase resume`；以下 `intake` 命令仅针对原始交接基线。
+
 ## 先建立整体理解
 
 | 顺序 | 文件 | 读完应知道什么 |

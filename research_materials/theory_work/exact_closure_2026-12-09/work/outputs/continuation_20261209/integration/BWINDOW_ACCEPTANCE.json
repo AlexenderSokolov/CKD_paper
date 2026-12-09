@@ -1,0 +1,49 @@
+{
+  "id": "B3.6/physical-short-log-half-window",
+  "state": "ACCEPTED_SUBTHEOREM_WITH_EXPLICIT_REPORTING_QUALIFICATION",
+  "date": "2026-12-09",
+  "author_ids": [
+    "/root"
+  ],
+  "primary_artifact": {
+    "path": "outputs/continuation_20261209/Bwindow/short_log_half_window_v01.md",
+    "sha256": "bb215dc399e424091df58115199c3e7611615ef501554afe9d0eb318d0db8b35"
+  },
+  "accepted_scope": "Equations (1)-(12) only. Fixed cubic-frequency real mixed-metric AR(2); actual matched-row physical next-slot residual. Every finite t,L satisfies error O(L/t+L^2/sqrt(t)); doubled-window exponent for both first output and Euclidean two-output residual equals c log q* when c log(1/q*)<1/2. Qualified near-matching slot count and positive-edge conditional profile as stated.",
+  "reporting_qualification": "Manuscript informal line 163 must be read with q*<1 for strict enlargement of the actual slope domain. If q*=1 the old quarter and new half conditions both permit every fixed c>0. The equation statements and proofs are accepted unchanged.",
+  "reviews": [
+    {
+      "path": "outputs/continuation_20261209/Bwindow/equation_review_v01.json",
+      "sha256": "f037058f69f299db4d85dd4f2e3c04a2c407ceca77fb7e86351f38866efd8ddb",
+      "reviewer_id": "/root/review_bwindow_equations",
+      "review_role": "equation_audit",
+      "review_note_path": "outputs/continuation_20261209/Bwindow/equation_review_v01.md",
+      "review_note_sha256": "f4518795884b0af52dafd70f984762295e02cb093528c475ab9b4096fb532c67",
+      "artifact_count": 13
+    },
+    {
+      "path": "outputs/continuation_20261209/Bwindow/adversarial_review_v01.json",
+      "sha256": "703be635829a2262e8e040150fa99b4feb5f07576213b64dbe294bcf2f34f8a9",
+      "reviewer_id": "/root/research_bspectral",
+      "review_role": "adversarial_audit",
+      "review_note_path": "outputs/continuation_20261209/Bwindow/adversarial_review_v01.md",
+      "review_note_sha256": "084069ffb7e96a20540ad660504df63062d78d09dac7a1cfde3952697f42fe09",
+      "artifact_count": 10
+    }
+  ],
+  "reviewer_independence_verified": true,
+  "parent_questions": [
+    "BP.2",
+    "B3.3-paths",
+    "B3.6"
+  ],
+  "parent_state_after": "PARTIAL",
+  "answers_original_contract": false,
+  "not_covered": [
+    "critical equality",
+    "actual physical spectral edge",
+    "unconditional all-slot lower bound or positive density",
+    "general frozen system domain and other remaining parent obligations"
+  ],
+  "registered_by": "/root"
+}

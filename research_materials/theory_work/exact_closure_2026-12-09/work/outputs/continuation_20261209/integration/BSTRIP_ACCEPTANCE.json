@@ -1,0 +1,48 @@
+{
+  "id": "B3.6/matched-row-gamma-lt-b",
+  "state": "ACCEPTED_SUBTHEOREM",
+  "date": "2026-12-09",
+  "primary_artifact": {
+    "path": "outputs/theory/B3_mixed_metric_truncated_second_average.md",
+    "sha256": "a6b5bb5b1a75a185b8c4f2782d34244c6bdf461f0074a2249671c3c841cc50d1"
+  },
+  "author_ids": [
+    "@prism"
+  ],
+  "accepted_scope": "One fixed real conservative finite-frequency AR(2) system with its actual positive definite G and physical label. A common analytic Fourier width b larger than the quotient small-divisor exponent gamma suffices for actual matched-row terminal error to tend to zero along every integer joint path T,L tending to infinity. Strict inequality only.",
+  "reviewer_independence_verified": true,
+  "reviews": [
+    {
+      "path": "outputs/continuation_20261209/Bstrip/equation_review_v1.json",
+      "sha256": "bb4c5eb725555a8dc37585daefd5cc77667dc678ba88d7ec2e5d629bc540584f",
+      "reviewer_id": "/root/research_bstrip",
+      "review_role": "equation_audit",
+      "review_note_path": "outputs/continuation_20261209/Bstrip/report.md",
+      "review_note_sha256": "01451d54d2a4a08ed3af58fe6d6345c44b6d52e523dffa28fd39297b3b66b3a3",
+      "artifact_count": 20
+    },
+    {
+      "path": "outputs/continuation_20261209/Bstrip/adversarial_review_v1.json",
+      "sha256": "7ea1f597611fa19dc076d7c616deb21eddaab000fc526fd929231b87926e717e",
+      "reviewer_id": "/root/review_bstrip",
+      "review_role": "adversarial_audit",
+      "review_note_path": "outputs/continuation_20261209/Bstrip/adversarial_review_v1.md",
+      "review_note_sha256": "47f6f80214cb638dda3f06b8aa51476734727ce7b1a2b39b894013f15ade0c9a",
+      "artifact_count": 27
+    }
+  ],
+  "parent_questions": [
+    "BP.2",
+    "B3.3-paths",
+    "B3.3-universal",
+    "B3.6"
+  ],
+  "parent_state_after": "PARTIAL",
+  "answers_original_contract": false,
+  "not_covered": [
+    "gamma=b without a larger usable common width, or super-budget divisors",
+    "Matching necessary rates on the whole frozen system domain",
+    "Full effective BP.2 bound and source effective all-late T0"
+  ],
+  "registered_by": "/root"
+}

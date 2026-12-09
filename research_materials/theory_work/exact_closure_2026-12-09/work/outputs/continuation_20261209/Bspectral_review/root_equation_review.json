@@ -1,0 +1,38 @@
+{
+  "question_id": "B3.6",
+  "question_sha256": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8",
+  "reviewer_id": "/root",
+  "review_role": "equation_audit",
+  "author_ids": [
+    "/root/research_bspectral"
+  ],
+  "independence_confirmed": true,
+  "author_participation": false,
+  "proof_path": "outputs/continuation_20261209/Bspectral/report.md",
+  "proof_sha256": "cb8f79f5b3488ea2a7ff7838826bc3dfb7be3c459e54eef41f4e292a44ac9e31",
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/Bspectral/report.md": "cb8f79f5b3488ea2a7ff7838826bc3dfb7be3c459e54eef41f4e292a44ac9e31",
+    "outputs/continuation_20261209/Bspectral/certificate.json": "20da71bef06f2147edc99837c29ffb0dad1a5f23fa59530d0641083d54ef08c3",
+    "outputs/continuation_20261209/Bspectral/certify.py": "9b21aae48fe2d1d0c101f402adf5cf50ae4e5d28790489ca54aa63666ed45e72",
+    "outputs/continuation_20261209/Bspectral/proof_inputs.py": "3b145712b34a293f1bb72aba8de7e22aa1a8379db8d7c6d7d3d257133871a2a6",
+    "outputs/continuation_20261209/Bspectral/grid_kernel.cpp": "16b99a025e0b11771b67807234e2d1dcfa255198802dd3c8d54562b643e50097",
+    "outputs/continuation_20261209/Bspectral_review/root_bound_check.py": "e1dc411ad6583dc7efe205d31a8f097eabd5d63baf01400811b17fa33cf7e678",
+    "outputs/continuation_20261209/Bspectral_review/root_bound_check.json": "be06ad2dfa21096e4a1e2185ec03d3e2ece008780c19184f4c4ca421b4e47c1b",
+    "outputs/continuation_20261209/Bspectral_review/root_recomputed.json": "20da71bef06f2147edc99837c29ffb0dad1a5f23fa59530d0641083d54ef08c3",
+    "outputs/theory/B_METRIC_ORBIT.md": "d13efa2d2b619f3c7cad862004bed4db825c506ffcbf1c35a7a953093a576880",
+    "outputs/theory/B3_fixed_nonconformal_high_frequency_compact.md": "ad3cadb0f8bb95a7d3fd4a515d660e9808a53c7b83ca8d918d81923902f3d62a",
+    "outputs/theory/B3_matchedrow_aperiodic.md": "8d089930a7aee836d114ac5f713009b11334c52c573ec8eece980e220c1c1861",
+    "outputs/checks/B3_physical_spectral_sign_bound.md": "460134f8e28d5de0ed6eb948336426e17f97fe5e67a2872625e1cab53278dba8",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6"
+  },
+  "review_note_path": "outputs/continuation_20261209/Bspectral_review/root_equation_review.md",
+  "review_note_sha256": "9755494d95bbed845b5962031fca6c70f409c77fae6f596d78d36832875f316b",
+  "verdict": "PASS",
+  "subtheorem_verdict": "PASS",
+  "answers_original_contract": false,
+  "parent_status": "PARTIAL",
+  "scope": "First physical next-slot output for the frozen cubic mixed-metric system: true Haar J96(.01990580)<0, hence q*>.98009420; direct and historical checks at .0205 and .025. Finite witness only.",
+  "independent_computation_scope": "Separate rational implementation of complex strip constants, interpolation budget, exact alias bound and support-mass conversion. Full integer-grid filtering source inspected and replay byte-identical, not independently implemented by root.",
+  "unresolved_findings": []
+}

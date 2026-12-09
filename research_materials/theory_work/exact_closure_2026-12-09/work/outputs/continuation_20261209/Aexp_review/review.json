@@ -1,0 +1,77 @@
+{
+  "question_id": "A3.4",
+  "proof_path": "outputs/continuation_20261209/Aexp/theorem_band10.md",
+  "proof_sha256": "6adaa61dc2542107bbef8c722c3d01bfdcf389f1b71823d563a34d32d975523e",
+  "reviewer_id": "/root/review_aexp_band10",
+  "review_role": "adversarial_audit",
+  "additional_checks": [
+    "equation rederivation",
+    "independent continuous cover",
+    "independent fixed-grid roots and conditional second-trace intervals"
+  ],
+  "authors_excluded": [
+    "/root/research_aexp"
+  ],
+  "independence_confirmed": true,
+  "reviewer_participated_in_author_proof": false,
+  "verdict": "NEEDS_REVISION",
+  "parent_verdict": "INCOMPLETE",
+  "subtheorem_verdict": "PASS",
+  "scoped_verdict": "PASS",
+  "answers_original_contract": false,
+  "covered_questions": {
+    "A3.4": "a9ca7293f60cf9ba1bac5a67a7188e75d2ae9fb68311e4875fe1dea3f51818f0"
+  },
+  "scope": "For all fixed lambda in [1.0682,1.0758], both physical absolute and actual-label-relative residual magnitudes diverge at all large integer slots. Four simple primary zeros in (mu10,mu9), with secondary signs +,-,+,-. U(mu10) and U(mu9) strictly negative. Independent certification of both archived local intervals I and J.",
+  "scope_exclusions": [
+    "outside the enlarged rational interval",
+    "separate high_band_gaussian_window theorem",
+    "full A3.4"
+  ],
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/Aexp/theorem_band10.md": "6adaa61dc2542107bbef8c722c3d01bfdcf389f1b71823d563a34d32d975523e",
+    "outputs/continuation_20261209/Aexp/report.md": "bed77ec0cf77e3fe51c906a07549b453bae8d33499daff048b4f57b21fb74223",
+    "outputs/continuation_20261209/Aexp/certified_prefix.c": "fdf2533fbd4f1fa6110914d52a46556a268057d9392ede3e40c7c54ced3befbb",
+    "outputs/continuation_20261209/Aexp/certify.py": "b0aee23b0cbf0ce0af240b0679fcb1fea0cbc8ea854e9b97ca22e7d7034d7719",
+    "outputs/continuation_20261209/Aexp/certify_traces.py": "c5a1ed36e783b13c5319288810e61d7d41792c38b8946dd7291cfe29103f9d6c",
+    "outputs/continuation_20261209/Aexp/audit_J_grid.py": "4184a1a3d7bdd3f71384fd8d4f6f143931891a2b07e37ab834e0586308fa28f4",
+    "outputs/continuation_20261209/Aexp/band10_locators.txt": "000036f77babfe0da3360d859926685d16d304a1dfdf2a0b8f65ab1d44b0852c",
+    "outputs/continuation_20261209/Aexp/band10_cover.log": "4cdd4ff51b203f8d394eb07cafbdb4b36233591bd8ad67af6bb52cff21491b23",
+    "outputs/continuation_20261209/Aexp/band10_traces.log": "033024081f2ec5db25b55e315f7ffddba552eabc627d68e9e046d8c639d330a2",
+    "outputs/continuation_20261209/Aexp/band10_J.log": "f3b4edd1ff4e66e1f7c2820c9a570c1af2b6be0886921f47bcd6d0887e8b77d4",
+    "outputs/continuation_20261209/Aexp/locate_roots.py": "218917b940fe6c722d9cb67458f77bea5b3732c03f42cd19c5640c3617c8c27f",
+    "outputs/theory/A3.md": "5db9edf9ca6e1858bf9a1e21d4e53964b145744da63d91e2b6f6c7cc91218588",
+    "outputs/theory/A3_growth.md": "fdc87ec0b9cbeb64ade7645900e5d9f085c9263bfa3b82fc3a460b17fcdca6d0",
+    "outputs/theory/A3_expanding_two_scale_separation.md": "291887a358cfad692c33e89d965322c272a8e03539d2d0b795b89a134adbc167",
+    "outputs/theory/A3_near_one_signed_separation.md": "5b64c225554d004fb2ce66c66c906424018d5fda540c272a8e7f25b20f4ee994",
+    "outputs/theory/A3_beyond_k9_signed_gap.md": "c39d48d9dd074c2a68cda914ab9522176f1030b0c99b080a9abe953b3c2a4747",
+    "outputs/theory/A3_k10_band_partition.md": "32829f91dc64c0e04bbc7a68446cd103537008204aeba36ad6e20c3d757cb82c",
+    "outputs/theory/A3_expanding_root_isolation.md": "ba701080ca2493b2438aee45ef57e42b5c4e3a5548d57fc036c7862590b7e6d6",
+    "outputs/theory/A3_expanding_k_ge_8.md": "1208a16203382f93eef867a9283eef9be094f2c34855f4c86a466f34401e3b26",
+    "outputs/theory/A3_expanding_higher_lag_roots.md": "a0e7f18562df99e03c5c29db75e49edbe05d6313e98e059c36c8ba960bd3458f",
+    "outputs/theory/A3_expanding_near_one.md": "cf52f1e17c09bc1ecc1e99ee8ef13ff8e3363e6f5b6f1a776912c4a135110622",
+    "outputs/checks/A3_expanding_raw.md": "e709a051a4aaca11c224a20466a667e932d28a827ba3de406a9cf3ecf0972fbc",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/A_L1_L2_ALL_REMAINING.md": "a0349d35f28a6b4b387a4add98354ede3f41ebca27d7d36b8246a7cb92aeab72"
+  },
+  "independent_evidence": {
+    "outputs/continuation_20261209/Aexp_review/analytic_bounds.py": "187c3bdb47d408dfd0331eb53364104ef645277ba233694a7ec83870e5819bb2",
+    "outputs/continuation_20261209/Aexp_review/analytic_bounds.json": "b7f11048f1282691daac18e0274fa01b484e0fd6f129e34b6c0a08389a121236",
+    "outputs/continuation_20261209/Aexp_review/cover.py": "b68960e459fd313727821d8bb27c09b3f804dd96638d4d43f4f68b2e770b0f73",
+    "outputs/continuation_20261209/Aexp_review/cover.json": "20f2f72133426941c6c3501d1bffdc1147ac1e4f7427c3c47ba1d61c88f714e0",
+    "outputs/continuation_20261209/Aexp_review/endpoints.py": "d4dbc04eda88bf432623fd66638d570a92557593088bb52426771930f6c2a534",
+    "outputs/continuation_20261209/Aexp_review/endpoints.json": "6204d0a377978bcb34a6fc10f644875d3188dec6b66c88d5a8ea670b085d4748"
+  },
+  "review_note_path": "outputs/continuation_20261209/Aexp_review/review.md",
+  "review_note_sha256": "930d27f6653e9f27f16f8b45a85763890e74f5e2e36676b2ccdc82d2d23b8551",
+  "author_certificate_replays": {
+    "audit_J_grid.py": "exit 0 and byte-identical to band10_J.log",
+    "certify.py all": "exit 0 and byte-identical to band10_cover.log",
+    "certify_traces.py": "exit 0 and byte-identical to band10_traces.log"
+  },
+  "scoped_findings_requiring_revision": [],
+  "unresolved_findings": [
+    "Tenth-band evidence alone leaves (1,1.0682) beyond its reach, including the common-zero and matched-tie conditions. No full answer to A3.4."
+  ],
+  "reviewed_report_scope": "Only tenth-band and inherited-scope statements in report.md are covered. Future extensions or a separately authored transient theorem require distinct review."
+}

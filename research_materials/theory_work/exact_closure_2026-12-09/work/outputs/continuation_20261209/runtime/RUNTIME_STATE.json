@@ -1,0 +1,78 @@
+{
+  "run_id": "chatgpt-ckd-research-20261209",
+  "state": "RUNNING",
+  "controller": "/root",
+  "baseline_accepted": 51,
+  "baseline_pending": 11,
+  "activities": [
+    {
+      "agent": "/root",
+      "role": "controller, research and independent review",
+      "task": "integration / Bwindow / remaining arithmetic",
+      "state": "RUNNING"
+    },
+    {
+      "agent": "/root/research_aexp",
+      "role": "mathematical research",
+      "task": "A3.4 all-high-band bridge",
+      "state": "RUNNING"
+    },
+    {
+      "agent": "/root/review_aexp_band10",
+      "role": "independent review",
+      "task": "Bspectral certificate",
+      "state": "RUNNING"
+    },
+    {
+      "agent": "/root/research_bfixed",
+      "role": "mathematical research",
+      "task": "BP.3 effective source tail",
+      "state": "RUNNING"
+    },
+    {
+      "agent": "/root/research_bstrip",
+      "role": "equation reviewer",
+      "task": "gamma<b",
+      "state": "COMPLETED"
+    },
+    {
+      "agent": "/root/review_bstrip",
+      "role": "adversarial reviewer",
+      "task": "gamma<b",
+      "state": "COMPLETED"
+    },
+    {
+      "agent": "/root/review_bwindow_equations",
+      "role": "equation reviewer",
+      "task": "short-log half-window",
+      "state": "COMPLETED"
+    },
+    {
+      "agent": "/root/research_bspectral",
+      "role": "spectral author and separate Bwindow nonauthor reviewer",
+      "task": "spectral author result / Bwindow adversarial review",
+      "state": "COMPLETED"
+    }
+  ],
+  "next_actions": [
+    "Complete independent spectral certificate audit",
+    "Continue all-high-band fixed-parameter transport",
+    "Solve general BP.3 all-late threshold",
+    "Determine fixed radical arithmetic endpoint and low envelope",
+    "General matched-row strong-divisor and physical path necessary rates"
+  ],
+  "research_complete": false,
+  "completed_recovery_actions": [
+    "R1 baseline validation",
+    "R2 actual platform readback",
+    "R4 quarter-turn existing review registration",
+    "R5 actual mathematical subresults and independent receipts"
+  ],
+  "accepted_subresults": [
+    "B3.4/source-quarter-turn-no-dc",
+    "B3.6/matched-row-gamma-lt-b",
+    "B3.6/physical-short-log-half-window",
+    "A3.4/complete-tenth-band"
+  ],
+  "snapshot_notice": "Agent statuses are a point-in-time record, not a claim of persistent background execution after a turn."
+}

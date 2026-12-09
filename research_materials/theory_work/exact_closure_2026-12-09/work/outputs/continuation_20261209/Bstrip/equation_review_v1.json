@@ -1,0 +1,99 @@
+{
+  "question_id": "B3.6",
+  "proof_path": "outputs/theory/B3_mixed_metric_truncated_second_average.md",
+  "proof_sha256": "a6b5bb5b1a75a185b8c4f2782d34244c6bdf461f0074a2249671c3c841cc50d1",
+  "version": "Bstrip equation review v1",
+  "reviewer_id": "/root/research_bstrip",
+  "review_role": "equation_audit",
+  "author": "@prism",
+  "independence_confirmed": true,
+  "author_participation": false,
+  "verdict": "PASS",
+  "subtheorem_verdict": "PASS",
+  "answers_original_contract": false,
+  "parent_status": "PARTIAL",
+  "scope": "The existing fixed-system matched-row theorem for the original physical last-slot residual on every integer path T,L tending to infinity, under gamma<b for the actual common Fourier exponent.",
+  "covered_questions": {
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+    "B3.3-universal": "3d003ec22cbfb9d3a729f3c676b6c9029aac6f397fbe7f35bca73ed201190ae1",
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "reviewed_artifacts": {
+    "outputs/theory/B3_mixed_metric_truncated_second_average.md": "a6b5bb5b1a75a185b8c4f2782d34244c6bdf461f0074a2249671c3c841cc50d1",
+    "outputs/theory/B3_mixed_metric_exponential_divisors.md": "e4305846050b45e0fe509a9e7664c81bd2c4a081e18091d44a23548eebfa89f9",
+    "outputs/theory/B3_mixed_metric_polynomial_divisors.md": "882a3af4de2f98132d0d49b3b3aa43bff373fdcc0d93228db86343bdbc47d94a",
+    "outputs/theory/B3_nonconformal_weak_source_rate.md": "b36000277e702308df7d9a3a7cbc9de275ac11b30db4685393e1bca72ea94e5e",
+    "outputs/theory/B3_nonconformal_variable_contour.md": "6b4945e1cb44ebeafec126ffa0e7d8642e7b53f10a9591199cd3c32db1bd9efc",
+    "outputs/theory/B3_nonconformal_transition_dyadic.md": "7c8ece8ec826bab065b4e56072aa846fbd708abf5665c1261e5755ba1c384e54",
+    "outputs/theory/B3_nonconformal_ordered_readout.md": "5a66c5c58e416bad7c4edf152406bf11d44a8f81e98a451d093abec09107c790",
+    "outputs/theory/B3_nonconformal_normal_rate.md": "c07eebc95e87df960aaabe7d7c354a274d3227d6b41693ac3fe664e91232c1f0",
+    "outputs/theory/B3_fixed_nonconformal_high_frequency_compact.md": "ad3cadb0f8bb95a7d3fd4a515d660e9808a53c7b83ca8d918d81923902f3d62a",
+    "outputs/theory/B3_matchedrow_general_metric_forcing.md": "9c500ed74c3003530221df244bd90d98528c7541b91af312d45d18e686750f3f",
+    "outputs/theory/B3_matchedrow_residual_stability.md": "004f45ef46a3caa992dd04673ce3b791a1877f1d82e09f8223b2a34a0b5e9b96",
+    "outputs/theory/B_METRIC_ORBIT.md": "d13efa2d2b619f3c7cad862004bed4db825c506ffcbf1c35a7a953093a576880",
+    "outputs/theory/B_PROPAGATION_CRITICAL_TAIL.md": "4ffcf2e7d0fde38fefc548b9f60acacf76f7693fa25b5035a95bdcbc99c835aa",
+    "outputs/theory/B_PROPAGATION_LONG_DEPTH.md": "6c6a70ba8d1a63c56878e34fa697fc27e945de853d686723250fdffecb6b115a",
+    "outputs/reviews/twentyninth_equation_audit_B3_exponential.md": "eaf2151f6fa60b3d60a347672fbc3b4414222f8c6c1757cc5240c402a74fa09b",
+    "outputs/reviews/twentyninth_adversarial_audit_B3_exponential.md": "8e62146e6b425ac664527e7948061e723d5004657e3bc4178fc5b43dfa87592c",
+    "outputs/reviews/twentyninth_equation_audit_B3_exponential.json": "8fab832e1fc77409716f22c1827d4526e29a1b6ba2e8f880e5a89f8119619e0a",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "plan/03_REVIEW_AND_CLOSURE.md": "d172afbb700ff39225106165d7922f42ba3e2f483cc7f6888c9ea12ce267454a"
+  },
+  "reviewed_sections": {
+    "outputs/theory/B3_mixed_metric_truncated_second_average.md": "Statement line 7, section 1 lines 11–20 and section 2 lines 24–30, including physical conclusion.",
+    "outputs/theory/B3_mixed_metric_exponential_divisors.md": "Definition of common exponent and quotient divisor growth; sections 1 and 2 after replacing the second full solve and retuning endpoint interpolation.",
+    "outputs/theory/B3_mixed_metric_polynomial_divisors.md": "Real half-order source, quotient Fock support, sampling interfaces and the finite-dimensional gap reduction (sections 1–3).",
+    "outputs/theory/B3_nonconformal_weak_source_rate.md": "Sections 1–4, ordered conjugacy coefficients, Haar dissipation, low terminal spectral mass, Riesz bound, telescoping and shell sum; h exponents updated in the reviewed candidate.",
+    "outputs/theory/B3_nonconformal_variable_contour.md": "Sections 1–3, uniform D=max(T,L) contour, shell lengths and long-depth join.",
+    "outputs/theory/B3_nonconformal_transition_dyadic.md": "Section 1 equations (1)–(3) and section 3, ordered same-slot cancellation and shell remainders.",
+    "outputs/theory/B3_nonconformal_ordered_readout.md": "Sections 1–3, equations (1)–(5) and fixed-readout outer terms. Its optional local sampling bound (6) is not needed.",
+    "outputs/theory/B3_nonconformal_normal_rate.md": "Sections 1–3, spectral resolvent bound, coefficient deformation, connector and long-arc energy estimates.",
+    "outputs/theory/B3_fixed_nonconformal_high_frequency_compact.md": "Physical creation-vector identity and proof step 1, shifted Fourier boxes and forcing numerator before geometric summation.",
+    "outputs/theory/B3_matchedrow_general_metric_forcing.md": "Sections 1 and 3, actual forcing numerator, scalar resolvent identities (8)–(10), low straight-arc estimate.",
+    "outputs/theory/B3_matchedrow_residual_stability.md": "Sections 1 and 2, physical fixed-point recursion, initial prefix, low-frequency sliding-window product estimate (4).",
+    "outputs/theory/B_METRIC_ORBIT.md": "Sections 1, 3 and 4, bounded physical metric factors, detailed balance, positive contraction and physical Fock source.",
+    "outputs/theory/B_PROPAGATION_CRITICAL_TAIL.md": "Sections 1–4 through equation (B) and its proof; two bounded discrepancies suffice.",
+    "outputs/theory/B_PROPAGATION_LONG_DEPTH.md": "Sections 1–3, physical decomposition and polynomial prefactor times exponential deep-tail estimate (5).",
+    "outputs/reviews/twentyninth_equation_audit_B3_exponential.md": "Previous equation review of the narrower hypothesis, sections 1–5, especially the balanced exponent in its old endpoint estimate.",
+    "outputs/reviews/twentyninth_adversarial_audit_B3_exponential.md": "Previous adversarial review of the narrower theorem; in particular its explicit unequal endpoint interpolation and scope restrictions.",
+    "outputs/reviews/twentyninth_equation_audit_B3_exponential.json": "Prior receipt scope and hash bindings for the narrower manuscript.",
+    "plan/04_QUESTION_REGISTER.json": "Frozen B3.6, B3.3-paths and B3.3-universal contracts.",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "Physical protocol and BP.2/B3.3/B3.6 scope and acceptance.",
+    "plan/03_REVIEW_AND_CLOSURE.md": "Independent review and partial-parent status rules."
+  },
+  "review_note_path": "outputs/continuation_20261209/Bstrip/report.md",
+  "review_note_sha256": "01451d54d2a4a08ed3af58fe6d6345c44b6d52e523dffa28fd39297b3b66b3a3",
+  "checks": [
+    {
+      "lines": "7, 11",
+      "item": "Quotient dual, physical model, same AR(2) system, actual G, real label, exact diagonal drive, per-system quantifiers."
+    },
+    {
+      "lines": "11–20",
+      "item": "First full primitive in W_(bprime-g), zero trivial character, cutoff second primitive, ordered cubic remainder, floor rounding and exponent zeta."
+    },
+    {
+      "lines": "24–28",
+      "item": "First lower bound omega by c h^2; average X_+^*P X_+; squared defect, low terminal projection, gap and high-sector decay, uniform K powers."
+    },
+    {
+      "lines": "28–30",
+      "item": "Window length; R>=T^(9/10); both normalized freezing errors tend to zero uniformly; telescope true contractions and K powers; dyadic high contribution."
+    },
+    {
+      "lines": "30",
+      "item": "Single-divisor widths for fixed readout, row sum, prefixed F_p endpoint with unequal interpolation, shifted finite box, factorial numerator tail and actual Fourier Gram."
+    },
+    {
+      "lines": "30",
+      "item": "Small arc, connectors, transition and outer contour joined with the physical fixed-point and deep-tail inequalities."
+    }
+  ],
+  "open_parent_items": [
+    "Strong-divisor domain without a sufficient common strip, including the boundary when no larger usable b exists.",
+    "Matching physical necessary rates, effective full-domain integer schedules, and the other obligations of BP.2/B3.3/B3.6."
+  ],
+  "unresolved_findings": [],
+  "independent_adversarial_review_of_this_version": "Separate receipt required from a distinct nonauthor."
+}

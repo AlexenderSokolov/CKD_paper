@@ -1,0 +1,19 @@
+{
+  "tails": [
+    {
+      "T": 96,
+      "D_lower_integer": 605,
+      "S_lower_integer": 52861,
+      "value_error_lt": "1e-140",
+      "derivative_error_lt": "1e-130"
+    },
+    {
+      "T": 110,
+      "D_lower_integer": 3838,
+      "S_lower_integer": 335285,
+      "value_error_lt": "1e-1000"
+    }
+  ],
+  "interpolation_error_up_e24": 93705,
+  "derivative_error_up_e20": 93705
+}

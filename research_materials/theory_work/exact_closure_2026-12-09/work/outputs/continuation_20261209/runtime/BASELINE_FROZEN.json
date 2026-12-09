@@ -1,0 +1,17 @@
+{
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "work/scripts/verify_package.py"
+  ],
+  "exit_code": 0,
+  "result": {
+    "package": "CKD_EXACT_CLOSURE_2026-12-07",
+    "files_checked": 268,
+    "required_core_files": 20,
+    "failures": [],
+    "passed": true,
+    "manifest_sha256": "e5210bcbf49cb1ec7215028072902eba50575c0acc93a85b339c6b5ae922d02d"
+  },
+  "stderr": ""
+}

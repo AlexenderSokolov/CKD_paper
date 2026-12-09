@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "independent_implementation": true,
+  "scope": [
+    "complex strip constants",
+    "four interpolation error budget",
+    "infinite Haar quadrature radius",
+    "spectral sign-to-mass interface"
+  ],
+  "full_filter_independently_implemented_here": false,
+  "certificate_sha256": "20da71bef06f2147edc99837c29ffb0dad1a5f23fa59530d0641083d54ef08c3",
+  "reviewer": "/root"
+}
