@@ -1,0 +1,78 @@
+{
+  "scope": "Actual publication and synchronization receipt for checkpoint 04. Committed after the referenced research snapshot; no self-referential containing-commit hash. Research remains INCOMPLETE.",
+  "date": "2026-12-10",
+  "timezone": "Asia/Shanghai",
+  "repository": "AlexenderSokolov/CKD_paper",
+  "research_commit": "4859d8702fcfeaeb0f11d833a68488ca4b2a61a4",
+  "research_tree": "c2af1e90166b1920000809ea8a5234accafa7b4f",
+  "research_parent": "1ff13e825439f7e4a79a5dc6f920ba87da55a28a",
+  "research_commit_url": "https://github.com/AlexenderSokolov/CKD_paper/commit/4859d8702fcfeaeb0f11d833a68488ca4b2a61a4",
+  "research_commit_changed_files": 178,
+  "branches_read_back_at_research_publication": {
+    "main": "4859d8702fcfeaeb0f11d833a68488ca4b2a61a4",
+    "research/continuation-20261209": "4859d8702fcfeaeb0f11d833a68488ca4b2a61a4"
+  },
+  "branch_updates_force": false,
+  "github_commit_object_and_local_fetched_tree_match": true,
+  "clean_export": {
+    "path": "outputs/continuation_20261209/runtime/CHECKPOINT_04_CLEAN_EXPORT.json",
+    "sha256": "0b32b191c6a0c0d0fc195ea18de25277f5e5f68d7fff48d7deaf3e4188defd7e"
+  },
+  "independent_navigation_review": {
+    "path": "outputs/continuation_20261209/integration_review/navigation_checkpoint04_qedge_v01.json",
+    "sha256": "023d66d48b9cc40493eed061acce0ad6be069950f690f9459ef2ea0dbf14f2c7"
+  },
+  "notion": {
+    "page_id": "431b41f6-f152-8165-8890-d79fc5cca788",
+    "url": "https://app.notion.com/p/431b41f6f15281658890d79fc5cca788",
+    "title": "📐 2026-12-10｜CKD 续研检查点4（12项新子结果，原题53/62）",
+    "targeted_content_update_acknowledged": true,
+    "title_update_acknowledged": true,
+    "warnings_returned": false,
+    "older_history_preserved": true,
+    "panel_requested": true,
+    "verification_kind": "successful service update acknowledgments; no additional fetch claimed",
+    "synchronized_section": {
+      "path": "outputs/continuation_20261209/runtime/CHECKPOINT_04_NOTION_SECTION.md",
+      "sha256": "d952aafb4528c019f904505de1311175982cd83749ed16e77ebae31a89c62062"
+    }
+  },
+  "gate": {
+    "accepted": 53,
+    "pending": 9,
+    "integrity_valid": true,
+    "schema_valid": true,
+    "errors": [],
+    "expected_exit_code": 2
+  },
+  "current_checkpoint": {
+    "new_scoped_packets": 12,
+    "new_original_parent_closures": 0,
+    "same_version_nonauthor_review_receipts": 24,
+    "distinct_evidence_bindings_verified": 137,
+    "new_source_fresh_replays": 13,
+    "remaining_atomic_items": 17
+  },
+  "children_read_back_completed": [
+    "/root/research_joint_04",
+    "/root/research_qedge_04",
+    "/root/research_source_04"
+  ],
+  "known_active_computation_sessions_at_receipt": [],
+  "background_continuation_scheduled": false,
+  "remaining_math": [
+    "A-L2.3",
+    "BP.2",
+    "B3.3-paths",
+    "B3.3-universal",
+    "B3.4",
+    "B3.6"
+  ],
+  "remaining_final_integration": [
+    "I0.1",
+    "I0.2",
+    "I0.3"
+  ],
+  "research_complete": false,
+  "authorization": "User explicitly authorized the existing public AlexenderSokolov/CKD_paper destination and ongoing project Notion synchronization."
+}

@@ -1,6 +1,6 @@
 {
   "run_id": "chatgpt-ckd-research-20261209",
-  "state": "CHECKPOINT_04_PUBLISHING",
+  "state": "CHECKPOINT_04_SAVED_RESEARCH_INCOMPLETE",
   "controller": "/root",
   "baseline_accepted": 51,
   "baseline_pending": 11,
@@ -8,8 +8,8 @@
     {
       "agent": "/root",
       "role": "controller",
-      "task": "integration, verification, GitHub and Notion publication",
-      "state": "ACTIVE"
+      "task": "verify receipt commit after actual snapshot synchronization",
+      "state": "FINALIZING_CHECKPOINT_METADATA"
     },
     {
       "agent": "/root/research_qedge_04",
@@ -66,15 +66,12 @@
     "B3.3-paths/arithmetic-free-density-one-log-and-power-convergence",
     "B3.3-universal/conditional-sandwich-implication-J-unproved"
   ],
-  "snapshot_notice": "Checkpoint04 integration after twelve new double-reviewed mathematical subresults. The remaining original mathematics is incomplete.",
+  "snapshot_notice": "All three research/review children completed and actual GitHub/Notion synchronization acknowledged. Controller finishes the receipt metadata commit in this turn. No autonomous background continuation is scheduled; remaining original mathematics is INCOMPLETE.",
   "current_accepted": 53,
   "current_pending": 9,
-  "newly_closed_parent_questions": [
-    "BP.3",
-    "A3.4"
-  ],
-  "as_of": "2026-12-10T00:59:33.986403+08:00",
-  "controller_phase": "clean export verified; publish reviewed snapshot and record real synchronization",
+  "newly_closed_parent_questions": [],
+  "as_of": "2026-12-10T01:03:55.220440+08:00",
+  "controller_phase": "research and independent reviews complete for checkpoint04; synchronized research snapshot recorded; controller finalizing metadata commit verification",
   "background_continuation_scheduled": false,
   "remaining_mathematical_questions": [
     "A-L2.3",
@@ -109,9 +106,18 @@
     "path": "outputs/continuation_20261209/runtime/CHECKPOINT_03_PUBLICATION.json",
     "sha256": "083444f8536ccb9bc7ef70653736f91ec4b00beb1ed4913d284e47cba1da8d47"
   },
-  "publication_status": "PENDING_ACTUAL_CHECKPOINT_04_SYNC",
+  "publication_status": "RESEARCH_SNAPSHOT_SYNCED",
   "clean_export_receipt": {
     "path": "outputs/continuation_20261209/runtime/CHECKPOINT_04_CLEAN_EXPORT.json",
     "sha256": "0b32b191c6a0c0d0fc195ea18de25277f5e5f68d7fff48d7deaf3e4188defd7e"
-  }
+  },
+  "publication_receipt": {
+    "path": "outputs/continuation_20261209/runtime/CHECKPOINT_04_PUBLICATION.json",
+    "sha256": "e5bc55dd114751e4014cd60f6ae4752f74593981aed277568ab3bb147f4c80cd"
+  },
+  "baseline_accepted_this_checkpoint": 53,
+  "closed_parent_questions_since_original_import": [
+    "A3.4",
+    "BP.3"
+  ]
 }

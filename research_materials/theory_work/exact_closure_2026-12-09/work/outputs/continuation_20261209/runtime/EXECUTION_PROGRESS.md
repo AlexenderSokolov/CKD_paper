@@ -68,3 +68,5 @@ Baseline 1ff13e8; fresh resume 53 accepted / 9 pending, errors=[]; dedicated res
 十二个新子包已同版双审并验收：A冻结族一般σ、固定立方q*=1、八个source子包及两个matched-row子包。source工作覆盖混合线性例外、完整临界测试、DC/零DC固定Liouville临界见证、稀疏算术、全次线性弱度量、一般实际G解析零集外全槽及无算术每path几乎处处子列。全部原题状态保持53/62；六个数学父题仍有准确余域，见integration/REMAINING_CONTRACT_AUDIT_v02.md及REMAINING_ATOMS_v02.json。最新resume核验退出2，完整性和schema有效，零错误；12包、24份独立回执及全部绑定另逐件复核。新增source作者及独立实现已鲜活复算13项，逐字节一致。当前在完成导航交叉审查与实际阶段发布；发布结果另记CHECKPOINT_04_PUBLICATION.json，不预填成功。
 
 第四检查点的独立导航复核已PASS；17原子的父题并集恰为9个PARTIAL。干净git archive导出中重跑resume门禁、全部12包及24审稿绑定，并重放物理谱精确管证书、A族独立算术构造和source独立实际矩阵恒等式，全部通过。注册脚本在干净目录重建账本和索引逐字节不变。发布动作及真实同步回执随后另记，不预填远端成功。
+
+第四检查点实际发布完成：研究提交4859d8702fcfeaeb0f11d833a68488ca4b2a61a4，main与research/continuation-20261209均已通过GitHub读回；取回的Git树与本地索引一致。现有Notion页面431b41f6-f152-8165-8890-d79fc5cca788已定点更新当前章节和标题，服务无警告确认，旧章节保留。三名子agent均已实际读回COMPLETED，没有活跃计算会话；主控补存实际发布回执及同步原文。当前53/62、12个新子包、9个原父题待办。此条及CHECKPOINT_04_PUBLICATION.json在研究提交之后以元数据提交保存，避免自引用哈希。
