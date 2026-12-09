@@ -1,0 +1,8 @@
+{
+  "scope": "Exact first-order coefficient checks on a periodic physical example only; the generic connected-torus theorem is analytic.",
+  "replay_field": "Q(sqrt((edge02-edge13)^2+16 edge01^2))",
+  "true_quarter_turn_physical_coordinates": 8,
+  "centered_auxiliary_tests": 16,
+  "direct_cycle_derivatives": 4,
+  "actual_metric": "g diag(2,1,1,1), g=4 log(5/4)"
+}

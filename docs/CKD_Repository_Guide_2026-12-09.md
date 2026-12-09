@@ -8,9 +8,13 @@
 |---|---|---|
 | 1 | CKD 如何用已揭晓的历史预测下一步？在线更新、固定前缀求解、独立重启各在测什么？ | [当前模型与 L1–L4 定义](../research_materials/theory_work/exact_closure_2026-12-09/01_CONTEXT_AND_MODEL.md)；想了解训练模型、数据和历史实验，读 [研究总览](CKD_Research_Overview.md)。 |
 | 2 | 哪些结论能引用，哪些仍待审？ | [原交接状态与证据等级](../research_materials/theory_work/exact_closure_2026-12-09/02_STATUS_AND_EVIDENCE.md)、[原执行端阶段报告](../research_materials/theory_work/exact_closure_2026-12-09/work/outputs/FINAL_REPORT.md)、[七卷规范工作稿及定理地图](../research_materials/theory_work/exact_closure_2026-12-09/work/outputs/canonical/06_THEOREM_MAP.md)。工作稿的全量整编仍待 I0.1 终验。 |
-| 3 | 六个现存数学缺口分别在哪里？ | 先读[逐原合同缺口审计](../research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v01.md)。下列原交接卡用于历史定位：[剩余计划](../research_materials/theory_work/exact_closure_2026-12-09/03_REMAINING_PLAN.md)、[A 线两题](../research_materials/theory_work/exact_closure_2026-12-09/tasks/A_REMAINING.md)、[B 线六题](../research_materials/theory_work/exact_closure_2026-12-09/tasks/B_REMAINING.md)、[C 线已审结果](../research_materials/theory_work/exact_closure_2026-12-09/tasks/C_REUSABLE.md)。C 线 21/21 均已过关，整编时复用。 |
+| 3 | 六个现存数学缺口分别在哪里？ | 先读[逐原合同缺口审计](../research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v02.md)。下列原交接卡用于历史定位：[剩余计划](../research_materials/theory_work/exact_closure_2026-12-09/03_REMAINING_PLAN.md)、[A 线两题](../research_materials/theory_work/exact_closure_2026-12-09/tasks/A_REMAINING.md)、[B 线六题](../research_materials/theory_work/exact_closure_2026-12-09/tasks/B_REMAINING.md)、[C 线已审结果](../research_materials/theory_work/exact_closure_2026-12-09/tasks/C_REUSABLE.md)。C 线 21/21 均已过关，整编时复用。 |
 | 4 | 某个结论是否覆盖了原题的全部量词？ | 对照 [62 题冻结注册表](../research_materials/theory_work/exact_closure_2026-12-09/work/plan/04_QUESTION_REGISTER.json)、[原始任务卡](../research_materials/theory_work/exact_closure_2026-12-09/work/tasks/)、[正式账本](../research_materials/theory_work/exact_closure_2026-12-09/work/outputs/CLOSURE_LEDGER.json)。从账本追到对应版本的正文及独立审查；局部子域的双审按该子域引用。 |
 | 5 | 如何换平台继续？ | [执行与交付规则](../research_materials/theory_work/exact_closure_2026-12-09/04_ONLINE_EXECUTION.md)、[仓库版完整启动提示词](CKD_GitHub_Start_Prompt_2026-12-09.md)。当前在接续目录运行 `python3 -B tools/verify_handoff.py --phase resume`，然后建立新运行记录，沿现有账本推进；`intake` 只检查历史首次导入提交。 |
+
+## 第四检查点的新材料 · 2026-12-10
+
+[本轮十二包索引](../research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/CHECKPOINT_04_ACCEPTED_RESULTS.json)连接A族率、物理谱边缘、八个source子结果及两个matched-row子结果。[精确余项](../research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v02.md)逐条删除过时待办，保留指定例外初相、原末槽联合量词和同物理容差匹配。[原子清单](../research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_ATOMS_v02.json)可供新执行端直接分工；父题计数仍53/62。
 
 ## 论文与早期四轮工作 · 11 月 24–26 日
 

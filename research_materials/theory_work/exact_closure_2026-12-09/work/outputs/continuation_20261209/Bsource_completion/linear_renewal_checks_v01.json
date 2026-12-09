@@ -1,0 +1,17 @@
+{
+  "scope": "Exact finite identities and floor indexing only. Asymptotic statements require the manuscript proof.",
+  "real_ar2": "x[t+1]=-x[t-1], (x[1],x[0])=(1,0), G=diag(2 log 2,4 log 2)",
+  "nonconvolution_same_lag_two_edges": [
+    "1/16",
+    "1/256"
+  ],
+  "slots": 14,
+  "tilt": "3/2",
+  "minimum_edge": "1/256",
+  "enumerated_subsets": 16383,
+  "signed_physical_coefficient_checks": 91,
+  "two_sided_lag_checks": 91,
+  "floor_blocks": 1632,
+  "last_exact_mean": "28780206282430620897/11422535813353496251",
+  "all_assertions": "passed"
+}

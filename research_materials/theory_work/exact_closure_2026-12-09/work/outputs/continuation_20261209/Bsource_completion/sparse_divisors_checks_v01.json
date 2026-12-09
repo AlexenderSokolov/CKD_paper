@@ -1,0 +1,12 @@
+{
+  "scope": "Finite exact identities on a periodic physical example. Infinite-orbit asymptotics are proved analytically.",
+  "exact_slot_layer_reconstructions": 189,
+  "nonzero_retained_error_summands": 98,
+  "finite_difference_cases": 42,
+  "selected_low_source_modes": [
+    "i",
+    "-i"
+  ],
+  "discarded_high_source_mode": "-1",
+  "exact_assertions": "passed"
+}

@@ -1,0 +1,244 @@
+{
+  "notice": "Finite exact checks do not establish the asymptotic theorem.",
+  "cases": [
+    {
+      "sigma": "9/4",
+      "q0": 1000000,
+      "m": 1189,
+      "q": 999120,
+      "next_denominator": 31560197565589,
+      "kappa_max": "7/4800",
+      "resonance_normalized_bounds": [
+        "1/2",
+        "2"
+      ],
+      "all_exact_checks": true
+    },
+    {
+      "sigma": "9/4",
+      "q0": 10000000000,
+      "m": 42837,
+      "q": 9999967924,
+      "next_denominator": 31622548377398468813241,
+      "kappa_max": "7/4800",
+      "resonance_normalized_bounds": [
+        "1/2",
+        "2"
+      ],
+      "all_exact_checks": true
+    },
+    {
+      "sigma": "9/4",
+      "q0": 1000000000000000000,
+      "m": 183642229,
+      "q": 999999999912652205,
+      "next_denominator": 31622776595468888752474915260780924880369,
+      "kappa_max": "7/4800",
+      "resonance_normalized_bounds": [
+        "1/2",
+        "2"
+      ],
+      "all_exact_checks": true
+    },
+    {
+      "sigma": "5/2",
+      "q0": 1000000,
+      "m": 360,
+      "q": 999829,
+      "next_denominator": 999572553860150,
+      "kappa_max": "7/2880",
+      "resonance_normalized_bounds": [
+        "1/2",
+        "2"
+      ],
+      "all_exact_checks": true
+    },
+    {
+      "sigma": "5/2",
+      "q0": 10000000000,
+      "m": 12970,
+      "q": 9999990657,
+      "next_denominator": 9999976642516363744307809,
+      "kappa_max": "7/2880",
+      "resonance_normalized_bounds": [
+        "1/2",
+        "2"
+      ],
+      "all_exact_checks": true
+    },
+    {
+      "sigma": "5/2",
+      "q0": 1000000000000000000,
+      "m": 16835050,
+      "q": 999999999984381293,
+      "next_denominator": 999999999960953232500457395012526344733137397,
+      "kappa_max": "7/2880",
+      "resonance_normalized_bounds": [
+        "1/2",
+        "2"
+      ],
+      "all_exact_checks": true
+    },
+    {
+      "sigma": "3",
+      "q0": 1000000,
+      "m": 109,
+      "q": 999999,
+      "next_denominator": 999997000003000108,
+      "kappa_max": "7/1920",
+      "resonance_normalized_bounds": [
+        "1/2",
+        "2"
+      ],
+      "all_exact_checks": true
+    },
+    {
+      "sigma": "3",
+      "q0": 10000000000,
+      "m": 3927,
+      "q": 9999996733,
+      "next_denominator": 999999019900320198635130368764,
+      "kappa_max": "7/1920",
+      "resonance_normalized_bounds": [
+        "1/2",
+        "2"
+      ],
+      "all_exact_checks": true
+    },
+    {
+      "sigma": "3",
+      "q0": 1000000000000000000,
+      "m": 1543321,
+      "q": 999999999999330455,
+      "next_denominator": 999999999997991365000001344871521074699849332475489696,
+      "kappa_max": "7/1920",
+      "resonance_normalized_bounds": [
+        "1/2",
+        "2"
+      ],
+      "all_exact_checks": true
+    },
+    {
+      "sigma": "7/2",
+      "q0": 1000000,
+      "m": 109,
+      "q": 999999,
+      "next_denominator": 999996500004373998235,
+      "kappa_max": "7/1600",
+      "resonance_normalized_bounds": [
+        "1/2",
+        "2"
+      ],
+      "all_exact_checks": true
+    },
+    {
+      "sigma": "7/2",
+      "q0": 10000000000,
+      "m": 1189,
+      "q": 9999999252,
+      "next_denominator": 99999973820002447829908449564979573,
+      "kappa_max": "7/1600",
+      "resonance_normalized_bounds": [
+        "1/2",
+        "2"
+      ],
+      "all_exact_checks": true
+    },
+    {
+      "sigma": "7/2",
+      "q0": 1000000000000000000,
+      "m": 141481,
+      "q": 999999999999909800,
+      "next_denominator": 999999999999684300000000035595174999998394657235000020686158481,
+      "kappa_max": "7/1600",
+      "resonance_normalized_bounds": [
+        "1/2",
+        "2"
+      ],
+      "all_exact_checks": true
+    },
+    {
+      "sigma": "4",
+      "q0": 1000000,
+      "m": 33,
+      "q": 999976,
+      "next_denominator": 999904003455944704331809,
+      "kappa_max": "7/1440",
+      "resonance_normalized_bounds": [
+        "1/2",
+        "2"
+      ],
+      "all_exact_checks": true
+    },
+    {
+      "sigma": "4",
+      "q0": 10000000000,
+      "m": 360,
+      "q": 9999999829,
+      "next_denominator": 9999999316000017544599799991560855036441,
+      "kappa_max": "7/1440",
+      "resonance_normalized_bounds": [
+        "1/2",
+        "2"
+      ],
+      "all_exact_checks": true
+    },
+    {
+      "sigma": "4",
+      "q0": 1000000000000000000,
+      "m": 42837,
+      "q": 999999999999969742,
+      "next_denominator": 999999999999878968000000005493279383999889189568265952838225510852248933,
+      "kappa_max": "7/1440",
+      "resonance_normalized_bounds": [
+        "1/2",
+        "2"
+      ],
+      "all_exact_checks": true
+    },
+    {
+      "sigma": "8",
+      "q0": 1000000,
+      "m": 10,
+      "q": 999993,
+      "next_denominator": 999944001371980792168069058811294165411661764811,
+      "kappa_max": "1/160",
+      "resonance_normalized_bounds": [
+        "1/2",
+        "2"
+      ],
+      "all_exact_checks": true
+    },
+    {
+      "sigma": "8",
+      "q0": 10000000000,
+      "m": 33,
+      "q": 9999999976,
+      "next_denominator": 99999998080000016127999922585600232243199554093056535088332433082286190075314209,
+      "kappa_max": "1/160",
+      "resonance_normalized_bounds": [
+        "1/2",
+        "2"
+      ],
+      "all_exact_checks": true
+    },
+    {
+      "sigma": "8",
+      "q0": 1000000000000000000,
+      "m": 360,
+      "q": 999999999999999829,
+      "next_denominator": 999999999999998632000000000000818747999999999719988184000000059852525669999991812174488344000700059081246587965797113459095272731086699811838921,
+      "kappa_max": "1/160",
+      "resonance_normalized_bounds": [
+        "1/2",
+        "2"
+      ],
+      "all_exact_checks": true
+    }
+  ],
+  "metric": {
+    "exact_conservation_checks": 5,
+    "passed": true
+  },
+  "uses_floating_point": false
+}

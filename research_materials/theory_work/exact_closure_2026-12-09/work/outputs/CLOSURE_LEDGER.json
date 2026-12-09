@@ -810,14 +810,15 @@
       "question_sha256": "545349d87ac7d7d684c7562995c7007311256c317bdc3f04c5cce6ce44787fd5",
       "answers_original_question": false,
       "scope_changed": false,
-      "answer_summary": "原 sigma=3 冻结族全整数最坏率为 M_N^6/N。原固定 A1 根式轨道上对数指数为 4，下对数指数在 [1,2]；归一化真误差 Y_N=ND_N^2/V^2 满足 Y_N/(M_N/log M_N) 趋于无穷，并有可计算的低谷整数子序列。相关子定理均有双审回执；精确低侧、临界端点及其他适用冻结组仍开放。 本次双审接受曲线质量带计数所得的全整数下界 Y_N≥c M_N^(1+d)/(log M_N)^3，d=min(1/2,2/(σ−1))；原根式轨道下对数指数收紧到 [3/2,2]。另有两套独立精确算法完全枚举至高度 2^1024，有限最小分数在 [49131561000,49131561001]×10^-15，最小向量位于第 943 个二进壳。此有限最小值不判定无限临界常数；普通转置逼近的消失结论仅单向推出该根式对的 Littlewood 乘积结论。",
+      "answer_summary": "原固定根式轨道上对数指数4；曲线质量带全整数下界已把下对数指数收紧至[3/2,2]。高度≤2^1024的全部候选有两种精确枚举，有限最小值在[49131561000,49131561001]×10^-15，不能决定无限端点。新增Afamily v02：每个固定σ>2、0<κ≤7(σ−2)/(960(σ−1))及正文几何条件的原冻结参数族非空，原归一化可见平方误差的全整数上确界为Θ(M_N^(2σ)/N)。上确界见证可随N变化，未给每个固定成员相同下界。σ=2、其余参数域、固定根式无限端点和准确低谷仍开放。",
       "author_ids": [
         "chat_0d5643c9-f354-4eee-b085-c30986c72233",
         "chat_2cb37310-a5a6-49fd-b3a9-de6b086abaab",
         "chat_c3b3d7f3-0f3a-4ed4-9039-55477d1586c6",
         "chat_d1ff6751-d257-4137-912a-547c93f14977",
         "chat_1e484d53-bf92-b0f7-08db-e108854cce39",
-        "/root/review_aexp_band10"
+        "/root/review_aexp_band10",
+        "/root"
       ],
       "primary_artifact": {
         "path": "outputs/theory/A_L2_SHARPNESS.md",
@@ -839,7 +840,20 @@
         "outputs/theory/A_L2_fixed_orbit_log_time_valleys.md": "67fb3506c9dc58f07ba62d59450d8f26e7eb31ff6a28d152836b9dc1120b07f4",
         "outputs/theory/A_L2_A1_fixed_orbit_lower_envelope_failover.md": "164e245411911bdfab09f0d8710ec340f9d8209d158f680f9d08e02caaf7b86a",
         "outputs/continuation_20261209/Asharp/curved_mass_band.md": "f3a60e9f214c8ba5b9a5e40ec95e6562579f65adfb4cbea90224260f5ec26ca6",
-        "outputs/continuation_20261209/Asharp/radical_endpoint.md": "7ef8c5d47fe9f47ebb86a97e586dfa39b3443fe5e7292856e65e34fc78b13ff1"
+        "outputs/continuation_20261209/Asharp/radical_endpoint.md": "7ef8c5d47fe9f47ebb86a97e586dfa39b3443fe5e7292856e65e34fc78b13ff1",
+        "outputs/continuation_20261209/Afamily/MANIFEST_v02.json": "331d92c51e9c7c3298879b7ab9225c0b57ad80b4fbef9e06edbec3c14ab63a8f",
+        "outputs/continuation_20261209/Afamily/check_construction_v01.json": "2cf6a769d30e52ac3255e9e65cae005f0ea49e3293686a82949036c37de1966d",
+        "outputs/continuation_20261209/Afamily/check_construction_v01.py": "1c80ce5c5ab50c5070f851b04ea61355cca43a5ac85a787dee3e5b6fe4850c17",
+        "outputs/continuation_20261209/Afamily/general_sigma_v02.md": "89cbbc01bbe6c0b6ca96f597ebe9deda22903cc10fc43df089e8d9cafb08aa76",
+        "outputs/continuation_20261209/Afamily_review/source_equation_v02.md": "1c9ed7db9fc0585f07027626fc25127f1a56e6dfbab2b9306ceaf894f18b5399",
+        "outputs/continuation_20261209/Afamily_review/source_equation_check_v01.py": "0aa3b6465fc76a03391902d290ce51fd6c163c77ae0a1f58dbedd3c635b1da25",
+        "outputs/continuation_20261209/Afamily_review/source_equation_checks_v01.json": "499a26bfc49b433a852b8818707309842c549398f8d5d6721327b1f419c938af",
+        "outputs/continuation_20261209/Afamily_review/source_equation_v01.json": "243cdede9c48de53201ec07b59906b6bddf50102ab6519f11be8b7134e8b7baf",
+        "outputs/continuation_20261209/Afamily/general_sigma_v01.md": "82b4c4815c2995423c602828d6aee05eb65e7c9e0e8f6eb10685cc009569d3fb",
+        "outputs/continuation_20261209/Afamily_review/qedge_adversarial_v01.md": "7554bd6591ce9cc904b054dd3d2f2db926029991f15573acb3aed1b416a1f649",
+        "outputs/continuation_20261209/Afamily_review/qedge_arithmetic_checks_v01.py": "95ae7ef50a2a0dbb92e90e07dced82e8801b015f745a329a5703ab7941404099",
+        "outputs/continuation_20261209/Afamily_review/qedge_arithmetic_checks_v01.json": "01a70c0b9c01305ada61830b871d42d284e471eafe4bef23ef79df2dc5aeb72a",
+        "outputs/continuation_20261209/integration/AFAMILY_GENERAL_SIGMA_ACCEPTANCE_v01.json": "4a7ca37d4de7a9c0f6f82222ac9e0dec5cf5be4790e43d69300b187129a899c0"
       },
       "review_records": [
         {
@@ -921,10 +935,24 @@
         {
           "path": "outputs/continuation_20261209/Asharp_review/endpoint_adversarial_review.json",
           "sha256": "236a4df2057e186800506842b8e8a88923fa4695100c41ce8e0f35fed288f151"
+        },
+        {
+          "path": "outputs/continuation_20261209/Afamily_review/source_equation_v02.json",
+          "sha256": "da57c2367b19f74edf54a6ab26a1ec5402a2c3cba57b1cc85daf84f7c43c1656"
+        },
+        {
+          "path": "outputs/continuation_20261209/Afamily_review/qedge_adversarial_v01.json",
+          "sha256": "304301ceacb694a85b548bd2b5845efc52cb0bf1cf96983c72f5b1036f71d092"
         }
       ],
       "blocking_issues": [],
-      "next_action": "继续判定固定根式 inf_Q Q²d(Q) 的正负，以及 [3/2,2] 内的精确低谷指数和原冻结族逐组匹配；有限高度证书不替代无限证明。"
+      "next_action": "判定固定根式inf_Q Q²d(Q)是否正、[3/2,2]内的精确低谷指数；逐组扩展Afamily的κ/几何域及σ=2。不要重复有限高度扫描或单位扭转来冒充无限证明。",
+      "accepted_subresults": [
+        {
+          "path": "outputs/continuation_20261209/integration/AFAMILY_GENERAL_SIGMA_ACCEPTANCE_v01.json",
+          "sha256": "4a7ca37d4de7a9c0f6f82222ac9e0dec5cf5be4790e43d69300b187129a899c0"
+        }
+      ]
     },
     {
       "id": "A-L2.4",
@@ -1192,7 +1220,7 @@
       "question_sha256": "222df52f488cfc78d13573773f54067fa42a01a7887342b1318b242fbf27f734",
       "answers_original_question": false,
       "scope_changed": false,
-      "answer_summary": "B3 的真实有序强迫生成函数给同物理轨道严格扩大的对数比较区间。 γ<b 下全联合路径的有序物理收敛有新增双审子定理；全 (T,L) 有效界与同域匹配仍待完成。 新增同版双审：固定立方数混合系统真实有限槽误差 O(L/t+L²/√t)，短对数二倍窗口指数在 c log(1/q*)<1/2 下成立，含两物理输出；q*=1 时旧、新可用斜率域均为全部 c>0。临界、实际谱边缘及一般父域仍未关闭。",
+      "answer_summary": "已有真实有限有序展开、全有限(T,L)可计算比较和短增长改进；固定立方混合实际系统给O(L/t+L²/√t)。新同版双审证明该例第一物理输出q*=1，因此每个固定正对数斜率的规定窗口物理误差趋零且对数指数为0；不存在有限正c的c log(1/q*)=1/2分支。一般实际度量、算术及未覆盖增长深度上的同轨道有序Duhamel定量接口和紧性比较仍未完成。BP.3的有效全尾起点已另完整关闭。",
       "author_ids": [
         "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d",
         "/root"
@@ -1217,7 +1245,7 @@
         }
       ],
       "blocking_issues": [],
-      "next_action": "核新有序界并连接一般非守恒非周期的中间层与必要界。"
+      "next_action": "补未覆盖增长域的同轨道真实强迫差及原指定路径接口；声称紧或不可改进须同系统、同目标、同量词的强迫差下界。物理总误差窗口下界不等于强迫差下界。"
     },
     {
       "id": "BP.3",
@@ -1342,13 +1370,15 @@
       "question_sha256": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
       "answers_original_question": false,
       "scope_changed": false,
-      "answer_summary": "一般实际 G 的 matched row 剩余域仍开放。原 source 已有守恒直流混合指定路径，以及已同版双审的固定无直流四周期子定理（原回执在 B3.4 下）；后者只覆盖其声明的固定系统与取整路径，不关闭本父题。 本次补充：共同 Fourier 条带 γ<b 下所有联合整数路径的 matched-row 真实末槽收敛已同版双审；强小除数余域及必要率不随此关闭。 新增同版双审：固定立方数混合系统真实有限槽误差 O(L/t+L²/√t)，短对数二倍窗口指数在 c log(1/q*)<1/2 下成立，含两物理输出；q*=1 时旧、新可用斜率域均为全部 c>0。临界、实际谱边缘及一般父域仍未关闭。 新增同版双审：任意非零实际系统的 source 永久精确终止深度为 T-s（s∈{1,2}），固定 T 的 matched-row 物理误差地板与全后续容差判据已保留交叉项；指定非周期多频卷积族的固定线性与正次线性幂次路径、临界对数偏移及附加间距条件下全部正对数斜率已分类，固定双频例的 c*∈(0.165,0.166) 有独立有理证书。一般非卷积父域与增长 T 的 matched-row 必要率仍开放。 新增同版双审：任意非零紧致实际系统和任意 SPD G 的每个固定正层数均有真实发散子列；多项式小除数条件下，每个充分小固定 c log T 在每个充分晚的二倍窗口都有发散下界槽。非平凡有限轨道必须保留有限阶角色，不能把不完整周期的差异当零。 新增同版双审：任意固定系统及实际 G 的 matched-row 求解误差 ≤C(1+log(2+T))(1+1/(KT))^{-L}，故 T→∞ 且 L≥(K+η)T log log(T+3) 时真实残差收敛；一般算术的高频绝对积分与低频带符号积分界已证明，中间频带仍未闭合。改进前因子的有效计算采用文中关系/固定精度平均证书接口，不声称最优或全部固定线性斜率。 2026-12-09 新增六稿同版逐式/对抗子定理双审：任意实际G的有符号压力/入口理论；有限周期完整路径准则；连接闭包或pc非整数的正压线性失败；非零物理轨道、多项式小除数下任意固定正对数深度以及0<β<1/(σ+2)、σ≥0的每个晚期二进窗口坏槽。一般无限闭包例外零入口、强小除数与剩余幂区间仍未判定，父题不关闭。 2026-12-09 新增任意实际G、无需算术条件的带符号尾|Im p|≥aL消失及L^{-k/2-1/4}前缀率/可比层数最大均方收敛双审；原指定对数与0<β≤1幂路径有密度一物理收敛。可能的稀疏末槽异常与中间带符号积分仍未排除，不声称逐槽全路径收敛。",
+      "answer_summary": "Source已有固定L坏子列、永久精确终止、周期/卷积特例与多项式小除数下每个晚期窗口结果。新增：所有正压力线性斜率含混合入口零点均有有界间隔全指数坏槽；临界等号有各入口阶数的正鞍点/Hermite充要测试，次指数逆除数给每槽成功，秩一任意无理数给显式成功子列；两个固定Liouville临界反例分别带DC及零DC。稀疏良好除数覆盖秩一全部正对数及β<1/3。固定弱度量Diophantine旋转全初相覆盖全部logT≪L≪T逐槽发散；一般实际G、连通闭包、次指数逆除数在一个固定真解析零集外有同样全槽结论。取消全部算术条件后，每条预定正对数或次线性幂路径在Haar几乎每个固定初相有log范数/[L log(T/L)]的limsup=1。指定例外初相与未覆盖分量仍开放。Matched row已有严格条带全联合正域、深层充分尾、时间密度一和每个终端的层密度结果；新增高频响应与中央窗口控制仍不能排除指定路径上的稀疏坏槽。",
       "author_ids": [
         "chat_ae00aa1a-5a06-3fc1-59c8-b0582c3272f5",
         "chat_2cb37310-a5a6-49fd-b3a9-de6b086abaab",
         "/root",
         "/root/review_bfixed_full",
-        "/root/research_bfixed"
+        "/root/research_bfixed",
+        "/root/research_source_04",
+        "/root/research_joint_04"
       ],
       "primary_artifact": {
         "path": "outputs/theory/B3.md",
@@ -1399,7 +1429,107 @@
         "outputs/continuation_20261209/Buniversal_finish/prefix_author_manifest_v01.json": "c18d512dff14d6073f788f7a3c9b31be3f29de8bbea133ae15bb7c2517da463c",
         "outputs/continuation_20261209/Buniversal_finish/prefix_maximal_v01.md": "63bc6195ad62956258a739d078549c58d1ebeb3a15938d0cbc5f01bb213e24f8",
         "outputs/continuation_20261209/Buniversal_finish/verify_prefix_energy_v01.py": "a8fa7b0ac179959fd4d295b8b9477b28bf250407707762987f163ae3aaa2cd7a",
-        "outputs/continuation_20261209/Buniversal_finish/prefix_energy_checks_v01.json": "fec2b097b598caa1f658fff23b3da1fc0b054afe010f5740265caea6e144c38e"
+        "outputs/continuation_20261209/Buniversal_finish/prefix_energy_checks_v01.json": "fec2b097b598caa1f658fff23b3da1fc0b054afe010f5740265caea6e144c38e",
+        "outputs/continuation_20261209/Bsource_completion_review/root_linear_v01.md": "2d47c9b07ab78fd8285f4867b68622f0ef079fb3077b6f6464381b8a3473e14b",
+        "outputs/continuation_20261209/Bsource_completion/linear_renewal_manifest_v01.json": "71921ae2feea1083a01c9c9bbd44f6bff6470069116baf7e821c084e78d15ee1",
+        "outputs/continuation_20261209/Bsource_completion/linear_renewal_v01.md": "87f10e6bf5c57dbfbcef4bc64f82b776c26c860ebc30f86b405e48b8a43535ee",
+        "outputs/continuation_20261209/Bsource_completion/check_linear_renewal_v01.py": "a13d389e643c6c390b4214349ca9efa9e2d600ad610f945c5b8c6f8dc9b6a039",
+        "outputs/continuation_20261209/Bsource_completion/linear_renewal_checks_v01.json": "914991a56cd0ad5bb7b25e9e507d7a5062b7a95027357501a8ecb942e25cd656",
+        "outputs/theory/B_SOURCE_MATCHEDROW.md": "0ebb6d8f12090aa0ccb5030043d1bd55728cc732e1ea5f1530b8379ede44d44b",
+        "outputs/continuation_20261209/integration/BSOURCE_GENERAL_ACCEPTANCE.json": "4565323a774f0c1f21fbdba776e9c7e8bac4b50716c8894b102b381ac68d2156",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_adversarial_v01.md": "a9b4d21986c204cbc44af008b7a4582aa5ee6ff537e29cb930d23ffac95de50a",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_independent_renewal_v01.py": "6a81981eab7812e529b1dc4271d5b4bff0038901ebd8f43f1232f54fb855ff0f",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_independent_renewal_v01.json": "1dd3eaa456de216e3928c6a3a71b175dc6068b656fa34f9fab238cd8b1039732",
+        "outputs/continuation_20261209/integration/BSOURCE_LINEAR_RENEWAL_ACCEPTANCE_v01.json": "d1ec64c08b53080f6d6661324fc5544d03c128e8cf5972a94499b082269f7163",
+        "outputs/continuation_20261209/Bsource_completion/sparse_divisors_manifest_v01.json": "027b98cfd30e01b284022f6b14d6202fd46def1c1f6ee48028e9892e9426ef6b",
+        "outputs/continuation_20261209/Bsource_completion/sparse_divisors_v01.md": "68af57c7c8cbf2ee97a264959fd5590ab39723ad34b96a8e1deb64e9a822ba3c",
+        "outputs/continuation_20261209/Bsource_completion/check_sparse_divisors_v01.py": "2a8490ab441434e2674842c176bc796fced30b317dd35d3ffcac1394c9c9ef94",
+        "outputs/continuation_20261209/Bsource_completion/sparse_divisors_checks_v01.json": "91ba065294aa5510b81652078a9b0e714d89710cbcae96576233dbd3844b8775",
+        "outputs/continuation_20261209/Bsource_completion_review/root_sparse_v01.md": "96daca7ee061071d418ea2cb65d610f64015ed8b09f7148223778ce556b9a061",
+        "outputs/continuation_20261209/Bsource_completion_review/joint_sparse_adversarial_v01.md": "66a89aaaefde97ec9478bdc6849c536e0af40a51d196dbd3a597656544e644f8",
+        "outputs/continuation_20261209/Bsource_completion_review/joint_sparse_independent_v01.py": "70dbb605395be48b4a26c611e0acc4203f965735e0f08247a81a6cc0c09a55f2",
+        "outputs/continuation_20261209/Bsource_completion_review/joint_sparse_independent_v01.json": "7eec82e03c13fb6fb7faa254fdc923b042c29c28368b7ee1d953a2399928d004",
+        "outputs/continuation_20261209/integration/BSOURCE_SPARSE_DIVISORS_ACCEPTANCE_v01.json": "73cd2ca9e29d186ff066f1ab2f52a9b05cee49cf20312b93a2de8804d7180524",
+        "outputs/continuation_20261209/Bsource_completion/critical_saddle_manifest_v01.json": "e4c5ece4e404c5aca260c5464bb1c46d082300a1a65ed64b85b027ffd48a1a8e",
+        "outputs/continuation_20261209/Bsource_completion_review/root_critical_v01.md": "f862dd806715d72c9caf1587c67a3d34944b9d3f103205b8436194a7adbc3fca",
+        "outputs/continuation_20261209/Bsource_completion/critical_saddle_v01.md": "ddb25a57e85c9135e7e935d5240b4e063af0aa6c6492eff2a3ff4997a5b840e1",
+        "outputs/continuation_20261209/Bsource_completion/check_critical_saddle_v01.py": "e348a452d1829ebb9c78e4f28de1ab4ef53c50b0255214807a8824c2a6b52f47",
+        "outputs/continuation_20261209/Bsource_completion/critical_saddle_checks_v01.json": "8418c4a301dd5117dd86c9993883acb7d026e65a214c88586e4f3fd949331cff",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_critical_adversarial_v01.md": "1ab77f04e2babdcaa367ffb317a40f75237943f112ea862c4abe049cb1a61b4c",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_critical_checks_v01.py": "e2d04e5d2adeb9812d1641c7fd4762b0c841f105073fa0c3bb496793d084494d",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_critical_checks_v01.json": "c921edcda254167c9e378c31b207da1faec35e7f3555138255bac4bbe0da9574",
+        "outputs/continuation_20261209/integration/BSOURCE_CRITICAL_SADDLE_ACCEPTANCE_v01.json": "5da0f0ac827132d3d469ef0cc53717b66b3095f80d93d8b49f8df416d0b33641",
+        "outputs/continuation_20261209/Bjoint_stability/candidate_v01.sha256": "550998071b28fd005fa7133c41ce4c9c12924fb22391c00bb8852afb5f69de93",
+        "outputs/continuation_20261209/Bjoint_stability/imaginary_axis_drive_v01.md": "a3454fac251428430378f8e0daa902398ebbf3ca6cc3128ac53b2cf7deda30d3",
+        "outputs/continuation_20261209/Bjoint_stability/check_imaginary_axis_v01.py": "990f3cb38993a54966f975c7d2e09dd49a534e9b8438263c9745d4c65e4c9c2c",
+        "outputs/continuation_20261209/Bjoint_stability/check_imaginary_axis_v01.txt": "56c33a190bb73e2582d0bb2166858f0caf8ecbd431418c2e334a9a3911e66edc",
+        "outputs/continuation_20261209/Bjoint_stability/dependencies_v01.sha256": "a6295541337f56c5e647bb502cffc58e6314a283e220e832a5d9a4d5e5b370ec",
+        "outputs/theory/B3_metric_prefix_to_terminal.md": "6e0b0105dfed16a085addc8bc1ac4b26f6c6b5c211af03dcb74d30a550bf99b0",
+        "outputs/continuation_20261209/Buniversal_finish/sandwich_reduction_v01.md": "f031e6d2609bc7f81d6e4c3ce5f97ccddc7f62d413cafd8de458caae224e2ef7",
+        "outputs/continuation_20261209/Bjoint_stability_review/root_equation_v01.md": "b64d2b329ce21e631772a0e1429c36a6cb06a69e4e4d6dadc6a056e43ff9af92",
+        "outputs/continuation_20261209/Bjoint_stability_review/qedge_adversarial_v01.md": "ff22800e726ff22b226b52f49dd88f8cfeaa02cc69797cbc6aa2fa73b8f738e7",
+        "outputs/continuation_20261209/Bjoint_stability_review/qedge_projected_drive_check_v01.py": "3315302fd79d16ddf75d77a46e32b8da44b7d830d5d383513228235cc2b2bdfc",
+        "outputs/continuation_20261209/Bjoint_stability_review/qedge_projected_drive_check_v01.json": "a17376a3f5e9b562e1c79ee662427be539cbbb441e1469b990f3056b7de5b476",
+        "outputs/continuation_20261209/integration/BJOINT_BOUNDARY_RESPONSE_ACCEPTANCE_v01.json": "06f3af6c6fb808216eef004773342c6ac0f6fa98f955edc6ea861118fa86e78e",
+        "outputs/continuation_20261209/Bjoint_stability/terminal_layer_means_candidate_v01.sha256": "e0462086ccdf1ee71b2fd8d05328b2a98693e0f889da13fff4e1fdb01b4bb362",
+        "outputs/continuation_20261209/Bjoint_stability/terminal_layer_means_v01.md": "2cb02f49dd063a7ad27d0cd08b946a1e1ce84095c1e60f578139b63e7b74f61a",
+        "outputs/continuation_20261209/Bjoint_stability/terminal_layer_means_dependencies_v01.sha256": "ba16ae8cb0b2951136a19f4bf0047fc3e296e2e8e6a705ba4000d0f86a64d702",
+        "outputs/continuation_20261209/Bjoint_stability_review/root_terminal_layer_v01.md": "d19c6cc6e499fd5b3e28e250e16b45b71a50042b4831319f6bf744334a21d980",
+        "outputs/continuation_20261209/Bjoint_stability_review/qedge_terminal_layer_v01.md": "6e684e5925595009c7c6300730551dd0851a4ea83a812f665d94cd524656509d",
+        "outputs/continuation_20261209/integration/BJOINT_TERMINAL_LAYER_MEANS_ACCEPTANCE_v01.json": "16e88c68615de9ebd13f4f669352b0da65461977e3f0aa2c7cc84cf2eee174f5",
+        "outputs/continuation_20261209/Bsource_completion/critical_liouville_witness_v02.md": "4403074aeb93af0bce9640c9990989b3e5ba1896064f10f0216252650e9b43df",
+        "outputs/continuation_20261209/Bsource_completion/check_liouville_witness_v01.py": "e21d79fa326ff43bd8e54a472226a3a3d2b7ca5df963d80477d9fa43ff421cfe",
+        "outputs/continuation_20261209/Bsource_completion/critical_liouville_witness_checks_v01.json": "4ec70483da89136da4119e4d68636dc6664111c2e89c294c1e355e21b4489f19",
+        "outputs/continuation_20261209/Bsource_completion/critical_liouville_witness_manifest_v01.json": "15aab443b25bcc6b2fd6d75308accae455b465e58f44688c03b389941ff1ffd9",
+        "outputs/continuation_20261209/Bsource_completion/critical_liouville_witness_manifest_v02.json": "d78ba85fa6e81cc6bb1c90aa253ec99bc3699904a113d6ee79f8d930db646d00",
+        "outputs/continuation_20261209/Bsource_completion_review/joint_critical_witness_equation_v02.md": "c4f03a03a4979a0f4dbc6f3e2d2ebb453e0eb93337b6d0e72eec62f6adeb41bb",
+        "outputs/continuation_20261209/Bsource_completion_review/joint_critical_witness_independent_v01.py": "74c1351f5d68c278527281311bca12d917fed9f1532fac6da0cf1a28cfc28ae8",
+        "outputs/continuation_20261209/Bsource_completion_review/joint_critical_witness_independent_v01.json": "8e92ac32a7805240c99455e7f97c128c5eedae47b1ee2dc0013e902bd6a1a17f",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_critical_witness_adversarial_v01.md": "d1851567001da7d3f41440330e17f5b908f47b430fd7026d343310b5c632bd05",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_witness_cyclotomic_v01.py": "f04f9492448d2fd90d6567a06c327ec9e993b2aa20ca2e758a2e107c9ca54a0c",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_witness_cyclotomic_v01.json": "0ad911a57e266689d94530ef1974ab37a468d0b349505402906fb4af604c80df",
+        "outputs/continuation_20261209/integration/BSOURCE_CRITICAL_LIOUVILLE_ACCEPTANCE_v01.json": "e91360c28b538a5999be465e4bed7ad9fd135cc41825654faa8846231ec3da7f",
+        "outputs/continuation_20261209/Bsource_completion/critical_zero_dc_v01.md": "c101bf02c1f61921ca01b6249fa776e7582483475eff7b05cc324cf8a785e64e",
+        "outputs/continuation_20261209/Bsource_completion/check_zero_dc_switch_v01.py": "6db82c23dd5834667ccd32e88a9e27c35747a923f13b8c1ad2bbf9898dcef9c0",
+        "outputs/continuation_20261209/Bsource_completion/critical_zero_dc_checks_v01.json": "c6d3a6ccd939b73e675303a0703f684019c4d8e38568c294887a43e8a01c8cc7",
+        "outputs/continuation_20261209/Bsource_completion/critical_zero_dc_manifest_v01.json": "ecea2f48834c413bfc28fd409fcf5ed823ce1e84b525332c95bbe397797c951d",
+        "outputs/continuation_20261209/Bsource_completion_review/joint_zero_dc_equation_v01.md": "70daf946468709583dabd8dba110f659f54d7620d3bf4f11d35391a373ffa121",
+        "outputs/continuation_20261209/Bsource_completion_review/joint_zero_dc_independent_v01.py": "cc1bbfc705b363c7dc96002ecf8a9d5599b32ef66131b72d0658fc6eaef9d697",
+        "outputs/continuation_20261209/Bsource_completion_review/joint_zero_dc_independent_v01.json": "c02c0148be22f6f04f0f44cc373cbb8de51eb2d0af6b0aaed579f34172c7a248",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_zero_dc_adversarial_v01.md": "96acbcd6aa40c0c15a2c05244a2f1dfb47e3ebe28a4b4117f5f0b998c6d5f699",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_zero_dc_switch_v01.py": "d62feb234e1b0c4953e3b37b786748aced578355c119b1d32d019f675a01bac4",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_zero_dc_switch_v01.json": "c2b758fbea4ece01d9ec84f8812773ab17e1ba9fe5ab3217d7a86d032d400e9a",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_critical_witness_adversarial_v01.json": "d49ba7bb388a30814e7e2b473402c843e7283743b89d4703495a431574a817a1",
+        "outputs/continuation_20261209/integration/BSOURCE_CRITICAL_ZERO_DC_ACCEPTANCE_v01.json": "4a0ef1c1d91852a894938b457667ea4e391f5d411fa656f0463f648f29540588",
+        "outputs/continuation_20261209/Bsource_completion/all_powers_weak_metric_v01.md": "b889233f5a9b6eb3fb9a0065878a9ce582573dcf4731c31d8066746222c075df",
+        "outputs/continuation_20261209/Bsource_completion/check_weak_metric_v01.py": "419b33a5d66b347647a386375dffa8806866675bf455cc2416b903d8d8cc6180",
+        "outputs/continuation_20261209/Bsource_completion/weak_metric_checks_v01.json": "28e1a2c697fd4180a9d24e2b4f1e6f55b12098210fd18236c0b66ec0797c335b",
+        "outputs/continuation_20261209/Bsource_completion/weak_metric_manifest_v01.json": "001587e930f62b8e68bbaf0f565371e85e7970492f99fe3a1248fd3c3eefe4e3",
+        "outputs/continuation_20261209/Bsource_completion_review/root_weak_metric_equation_v01.md": "a07112dea0eabff0eb0ab9ddfe6b1f22211a08808f9c9a3db13a46d930f46e34",
+        "outputs/continuation_20261209/Bsource_completion_review/root_weak_metric_independent_v01.py": "5b1bb3d38fe183e85b93d90293084e0c163ca6f87355c7882804663dfbdd4dfe",
+        "outputs/continuation_20261209/Bsource_completion_review/root_weak_metric_independent_v01.json": "71d572b6471a4921efcc9cf61f8f9691b431b7aa5fee3f2ee69fdcd78d2be8f9",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_weak_metric_adversarial_v01.md": "f70e1a6dd5a90a1484edbe6f08d0d9349b99d8021d19c71a6925f1c2db33d2eb",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_weak_metric_checks_v01.py": "11ecc635df6c027166a6c1c7f97a2d67f266c5cb7a8f91a1110f353a1e16ee7d",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_weak_metric_checks_v01.json": "0c553f69494645ccf0ccbbab155bd629ea135f1ab10caede1936614321b44c7c",
+        "outputs/continuation_20261209/integration/BSOURCE_ALL_SUBLINEAR_WEAK_METRIC_ACCEPTANCE_v01.json": "a10470294143e21684e13c7693cb53a2d02b7435aea6610630b6c6820a800c03",
+        "outputs/continuation_20261209/Bsource_completion/generic_phase_all_powers_v01.md": "21e198a52e09bf7607e2e1e8caefbdbd9f18e0175d14241ac287f728c8285fd1",
+        "outputs/continuation_20261209/Bsource_completion/check_generic_entrance_v01.py": "f513d2a149b05e9e823aa284c6314c169d2583a8c72a15efc344a0a0a23521de",
+        "outputs/continuation_20261209/Bsource_completion/generic_phase_checks_v01.json": "052bf2844736b9ecf30361108941b91cbf8c35c317af731033751e943b186875",
+        "outputs/continuation_20261209/Bsource_completion/generic_phase_manifest_v01.json": "42cb709e2e95edf6f2f668414f649fd9eab5f3585f306004160f2337e14a0c54",
+        "outputs/continuation_20261209/Bsource_completion_review/root_generic_phase_equation_v01.md": "0018a3edc1cd32e662f1f94d1cd218ac75949c86cc5100fc057bd86796d9d827",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_generic_phase_adversarial_v01.md": "eb00a944fd15a38f25e1e00fcf0cf88bda8e442d23cf2862951f24a1e8956821",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_generic_entrance_v01.py": "820cc8c89429de80c0c6ffd97a0ca997ebecb0830776c6502b3e6d37cb4010ec",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_generic_entrance_v01.json": "7802ad6732f7ff49f88e6f1365d0182b4be4f5d189ecc014b052793ed7255265",
+        "outputs/continuation_20261209/integration/BSOURCE_GENERIC_PHASE_ALL_POWERS_ACCEPTANCE_v01.json": "8f209522c289814f7fb5fc3e6181f4d3621aafbce41045eaaddd13a26ab83986",
+        "outputs/continuation_20261209/Bsource_completion/arbitrary_arithmetic_generic_v01.md": "e7127d32c45ad6edef3dafd0c69faa90125f22ac1b3373a24cb84690caec688e",
+        "outputs/continuation_20261209/Bsource_completion/check_arbitrary_arithmetic_v01.py": "aece6391fc538d9fef6b61eabf813441c12e9b26eae22909af312dd478e83591",
+        "outputs/continuation_20261209/Bsource_completion/arbitrary_arithmetic_checks_v01.json": "6266100a108399282e941ca77dc6032b0ef80cc2735a1dd65f1ce3a1f7be13d1",
+        "outputs/continuation_20261209/Bsource_completion/arbitrary_arithmetic_manifest_v01.json": "7a9e6d18c3844d2becb159f70a20215106fbd60b623597300cd1cccb3471df66",
+        "outputs/continuation_20261209/Bsource_completion_review/root_arbitrary_arithmetic_equation_v01.md": "fb4acae15df272a6a6b6af18eddb09b4bb4d2a58b505931fb5abba154ad57145",
+        "outputs/continuation_20261209/Bsource_completion_review/joint_arbitrary_arithmetic_adversarial_v01.md": "c2b8435559c2ba7bde03d471975078308ea7c4e68a9427dc3d1465ece44b4be7",
+        "outputs/continuation_20261209/Bsource_completion_review/joint_arbitrary_arithmetic_independent_v01.py": "1517e9b1d68abd26f14882725fe51b02bc79481add37f00e8eac25899dc681f5",
+        "outputs/continuation_20261209/Bsource_completion_review/joint_arbitrary_arithmetic_independent_v01.json": "1a962a6100d97a09e132703b875fdfd992dfe22071a6b9630596903d23f1b552",
+        "outputs/continuation_20261209/integration/BSOURCE_ARBITRARY_ARITHMETIC_GENERIC_ACCEPTANCE_v01.json": "6e9b21f837893a5414a30c3b1f56a8ee4e43832fac63dd555694a3eab4f963d3"
       },
       "review_records": [
         {
@@ -1461,10 +1591,90 @@
         {
           "path": "outputs/continuation_20261209/Buniversal_finish_review/adversarial_review_v01.json",
           "sha256": "2686f2dc958ed6f244bd34ec4358920db1dee365f4b4ebba1c8269ab10e0532c"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/root_linear_v01.json",
+          "sha256": "0da974fb2c47f20a033d9e25ea4d16d0ecf584c929647cc01562b6b56683afa9"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/qedge_adversarial_v01.json",
+          "sha256": "efbdf80be5f2c7e926870e38bae065588dea2ddbd0a6d59dd551c0f95b7c30a6"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/root_sparse_v01.json",
+          "sha256": "ed69b89c4c5c6f9b3b2e85354a2a4b9187b900ea6de823965f24c467a6965ca4"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/joint_sparse_adversarial_v01.json",
+          "sha256": "a240c79feebd8ee16135532d73258e64515a606049a949b9d2165856a574c40a"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/root_critical_v01.json",
+          "sha256": "60b0e84543940243f62aec9044e263892e42cac0d3a3cb4dd5fdaace2d80f18f"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/qedge_critical_adversarial_v01.json",
+          "sha256": "5ff0c69df77763d87f67eaba96182649345e0a41972527153219cfaa8f9db7bb"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bjoint_stability_review/root_equation_v01.json",
+          "sha256": "1a95228df1c9fd5fe60e4cc70cc618e3d8d832a7630988bdf031664023a6e0a3"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bjoint_stability_review/qedge_adversarial_v01.json",
+          "sha256": "f65a9f619251a0acb40b0cd3aa8d40497101110f2eca632863ea6258f0585cdb"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bjoint_stability_review/root_terminal_layer_v01.json",
+          "sha256": "a29f2d1fbbe60cbdddb5cf49e1c5f9f4ccebd5c937ede999f21fe35b30ed0b35"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bjoint_stability_review/qedge_terminal_layer_v01.json",
+          "sha256": "b31747c45056381fa5cb200c92ef7cf60f22c7868b88b0b482cc6405cf0a095a"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/joint_critical_witness_equation_v02.json",
+          "sha256": "7f01ddfc860e0215d3b5898ab17169619cf73069edbfda8f2ac36ec9eab909e7"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/qedge_critical_witness_adversarial_v01.json",
+          "sha256": "d49ba7bb388a30814e7e2b473402c843e7283743b89d4703495a431574a817a1"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/joint_zero_dc_equation_v01.json",
+          "sha256": "0fa6d022e7fd6779c30afc8eb7c53b27c5d95e17e8b8fe22d3dcbd83ef20fa73"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/qedge_zero_dc_adversarial_v01.json",
+          "sha256": "b523619ee91c2704a7ef389e6d6148fe041abbdad3f627456f2260f7b11ca0d9"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/root_weak_metric_equation_v01.json",
+          "sha256": "f48120c84d954aa59051a177763b2f382caa53cb6a2999cf73ffad901a7ecdad"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/qedge_weak_metric_adversarial_v01.json",
+          "sha256": "1f02b5b006f7af9ff48bf1fd9382e55f9961d76547bbfa109b3792a8414f8839"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/root_generic_phase_equation_v01.json",
+          "sha256": "ff85ec0ac5e0f5cfb1b71d0457c2164cf1717520f0da6bc3bbc4fd777fddfc74"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/qedge_generic_phase_adversarial_v01.json",
+          "sha256": "84d3d01b005f1f230a507bb012a7d0abbb6abd73496c0798e2470b16d7454105"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/root_arbitrary_arithmetic_equation_v01.json",
+          "sha256": "7e79a21a04c99c8448b81e72d868f93dbb3bfe89206ef7b1d1b33447b7ed0e98"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/joint_arbitrary_arithmetic_adversarial_v01.json",
+          "sha256": "b2cb0c8a5be0d377f10e06485249621123c1eb9cd0290a3e38741140bdf498c8"
         }
       ],
       "blocking_issues": [],
-      "next_action": "保留全部已接受子域与真实量词，完成一般非卷积 source 路径、matched-row 中间频带及增长前缀的同域必要界；不以这些子定理关闭父题。",
+      "next_action": "逐项处理source指定例外初相、未覆盖分量和更强逐槽量词；matched row处理原指定对数、幂和线性路径的实际末槽。临界测试、q*=1和几乎处处推广不要重复列作未知。",
       "accepted_subresults": [
         {
           "path": "outputs/continuation_20261209/integration/BNECESSARY_MAIN_ACCEPTANCE.json",
@@ -1485,6 +1695,46 @@
         {
           "path": "outputs/continuation_20261209/integration/BUNIVERSAL_TAIL_PREFIX_ACCEPTANCE.json",
           "sha256": "55675f6c9de81d88fd2cf208fcb72be1a4665b09c6da49b4d8337ffc802739ef"
+        },
+        {
+          "path": "outputs/continuation_20261209/integration/BSOURCE_LINEAR_RENEWAL_ACCEPTANCE_v01.json",
+          "sha256": "d1ec64c08b53080f6d6661324fc5544d03c128e8cf5972a94499b082269f7163"
+        },
+        {
+          "path": "outputs/continuation_20261209/integration/BSOURCE_SPARSE_DIVISORS_ACCEPTANCE_v01.json",
+          "sha256": "73cd2ca9e29d186ff066f1ab2f52a9b05cee49cf20312b93a2de8804d7180524"
+        },
+        {
+          "path": "outputs/continuation_20261209/integration/BSOURCE_CRITICAL_SADDLE_ACCEPTANCE_v01.json",
+          "sha256": "5da0f0ac827132d3d469ef0cc53717b66b3095f80d93d8b49f8df416d0b33641"
+        },
+        {
+          "path": "outputs/continuation_20261209/integration/BJOINT_BOUNDARY_RESPONSE_ACCEPTANCE_v01.json",
+          "sha256": "06f3af6c6fb808216eef004773342c6ac0f6fa98f955edc6ea861118fa86e78e"
+        },
+        {
+          "path": "outputs/continuation_20261209/integration/BJOINT_TERMINAL_LAYER_MEANS_ACCEPTANCE_v01.json",
+          "sha256": "16e88c68615de9ebd13f4f669352b0da65461977e3f0aa2c7cc84cf2eee174f5"
+        },
+        {
+          "path": "outputs/continuation_20261209/integration/BSOURCE_CRITICAL_LIOUVILLE_ACCEPTANCE_v01.json",
+          "sha256": "e91360c28b538a5999be465e4bed7ad9fd135cc41825654faa8846231ec3da7f"
+        },
+        {
+          "path": "outputs/continuation_20261209/integration/BSOURCE_CRITICAL_ZERO_DC_ACCEPTANCE_v01.json",
+          "sha256": "4a0ef1c1d91852a894938b457667ea4e391f5d411fa656f0463f648f29540588"
+        },
+        {
+          "path": "outputs/continuation_20261209/integration/BSOURCE_ALL_SUBLINEAR_WEAK_METRIC_ACCEPTANCE_v01.json",
+          "sha256": "a10470294143e21684e13c7693cb53a2d02b7435aea6610630b6c6820a800c03"
+        },
+        {
+          "path": "outputs/continuation_20261209/integration/BSOURCE_GENERIC_PHASE_ALL_POWERS_ACCEPTANCE_v01.json",
+          "sha256": "8f209522c289814f7fb5fc3e6181f4d3621aafbce41045eaaddd13a26ab83986"
+        },
+        {
+          "path": "outputs/continuation_20261209/integration/BSOURCE_ARBITRARY_ARITHMETIC_GENERIC_ACCEPTANCE_v01.json",
+          "sha256": "6e9b21f837893a5414a30c3b1f56a8ee4e43832fac63dd555694a3eab4f963d3"
         }
       ]
     },
@@ -1494,11 +1744,12 @@
       "question_sha256": "3d003ec22cbfb9d3a729f3c676b6c9029aac6f397fbe7f35bca73ed201190ae1",
       "answers_original_question": false,
       "scope_changed": false,
-      "answer_summary": "新非保角交叉稿证明全联合路径的物理前缀均方恢复，实际同奇次数角色的归一化主块可趋秩一。末槽全称仍开放；新增守恒直流混合的 source 指定路径边界。 本次补充：共同 Fourier 条带 γ<b 下所有联合整数路径的 matched-row 真实末槽收敛已同版双审；强小除数余域及必要率不随此关闭。 新增同版双审：任意固定系统及实际 G 的 matched-row 求解误差 ≤C(1+log(2+T))(1+1/(KT))^{-L}，故 T→∞ 且 L≥(K+η)T log log(T+3) 时真实残差收敛；一般算术的高频绝对积分与低频带符号积分界已证明，中间频带仍未闭合。改进前因子的有效计算采用文中关系/固定精度平均证书接口，不声称最优或全部固定线性斜率。 2026-12-09 新增任意实际G、无需算术条件的带符号尾|Im p|≥aL消失及L^{-k/2-1/4}前缀率/可比层数最大均方收敛双审；原指定对数与0<β≤1幂路径有密度一物理收敛。可能的稀疏末槽异常与中间带符号积分仍未排除，不声称逐槽全路径收敛。 补充双审只接受条件性J算子归约和无条件稠密输入类；J=sup||D A^{-1}M^L D||有限仍未证明，不改变父题状态。",
+      "answer_summary": "Source全联合全称已被同一个固定非零常值系统反驳。Matched row在周期、轨道保角、共同解析条带γ<b等域有全联合正结论；任意实际G还有L≥(K+η)T log log(T+3)充分深度尾、带符号线性频率尾、时间密度一。新增双审：实际高频边界响应一致趋零，固定比例环带贡献趋零，中央窗扩至√L g_L且g_L→∞；每个晚期终端T在N≤L≤CN的层均方联合趋零，允许自适应至少δ_N N层。两种密度结论均不排除稀疏坏对。未控制的是数量无界的中间环带合成；算子夹层J是未证的充分路线。",
       "author_ids": [
         "chat_ae00aa1a-5a06-3fc1-59c8-b0582c3272f5",
         "chat_2cb37310-a5a6-49fd-b3a9-de6b086abaab",
-        "/root/research_bfixed"
+        "/root/research_bfixed",
+        "/root/research_joint_04"
       ],
       "primary_artifact": {
         "path": "outputs/theory/B3.md",
@@ -1532,7 +1783,24 @@
         "outputs/continuation_20261209/Buniversal_finish/verify_prefix_energy_v01.py": "a8fa7b0ac179959fd4d295b8b9477b28bf250407707762987f163ae3aaa2cd7a",
         "outputs/continuation_20261209/Buniversal_finish/prefix_energy_checks_v01.json": "fec2b097b598caa1f658fff23b3da1fc0b054afe010f5740265caea6e144c38e",
         "outputs/continuation_20261209/Buniversal_finish/sandwich_author_manifest_v01.json": "fa295cc96aafba1504d68273364eaf36802bc61e9f9ae4d0520b483ab13861f1",
-        "outputs/continuation_20261209/Buniversal_finish/sandwich_reduction_v01.md": "f031e6d2609bc7f81d6e4c3ce5f97ccddc7f62d413cafd8de458caae224e2ef7"
+        "outputs/continuation_20261209/Buniversal_finish/sandwich_reduction_v01.md": "f031e6d2609bc7f81d6e4c3ce5f97ccddc7f62d413cafd8de458caae224e2ef7",
+        "outputs/continuation_20261209/Bjoint_stability/candidate_v01.sha256": "550998071b28fd005fa7133c41ce4c9c12924fb22391c00bb8852afb5f69de93",
+        "outputs/continuation_20261209/Bjoint_stability/imaginary_axis_drive_v01.md": "a3454fac251428430378f8e0daa902398ebbf3ca6cc3128ac53b2cf7deda30d3",
+        "outputs/continuation_20261209/Bjoint_stability/check_imaginary_axis_v01.py": "990f3cb38993a54966f975c7d2e09dd49a534e9b8438263c9745d4c65e4c9c2c",
+        "outputs/continuation_20261209/Bjoint_stability/check_imaginary_axis_v01.txt": "56c33a190bb73e2582d0bb2166858f0caf8ecbd431418c2e334a9a3911e66edc",
+        "outputs/continuation_20261209/Bjoint_stability/dependencies_v01.sha256": "a6295541337f56c5e647bb502cffc58e6314a283e220e832a5d9a4d5e5b370ec",
+        "outputs/theory/B3_metric_prefix_to_terminal.md": "6e0b0105dfed16a085addc8bc1ac4b26f6c6b5c211af03dcb74d30a550bf99b0",
+        "outputs/continuation_20261209/Bjoint_stability_review/root_equation_v01.md": "b64d2b329ce21e631772a0e1429c36a6cb06a69e4e4d6dadc6a056e43ff9af92",
+        "outputs/continuation_20261209/Bjoint_stability_review/qedge_adversarial_v01.md": "ff22800e726ff22b226b52f49dd88f8cfeaa02cc69797cbc6aa2fa73b8f738e7",
+        "outputs/continuation_20261209/Bjoint_stability_review/qedge_projected_drive_check_v01.py": "3315302fd79d16ddf75d77a46e32b8da44b7d830d5d383513228235cc2b2bdfc",
+        "outputs/continuation_20261209/Bjoint_stability_review/qedge_projected_drive_check_v01.json": "a17376a3f5e9b562e1c79ee662427be539cbbb441e1469b990f3056b7de5b476",
+        "outputs/continuation_20261209/integration/BJOINT_BOUNDARY_RESPONSE_ACCEPTANCE_v01.json": "06f3af6c6fb808216eef004773342c6ac0f6fa98f955edc6ea861118fa86e78e",
+        "outputs/continuation_20261209/Bjoint_stability/terminal_layer_means_candidate_v01.sha256": "e0462086ccdf1ee71b2fd8d05328b2a98693e0f889da13fff4e1fdb01b4bb362",
+        "outputs/continuation_20261209/Bjoint_stability/terminal_layer_means_v01.md": "2cb02f49dd063a7ad27d0cd08b946a1e1ce84095c1e60f578139b63e7b74f61a",
+        "outputs/continuation_20261209/Bjoint_stability/terminal_layer_means_dependencies_v01.sha256": "ba16ae8cb0b2951136a19f4bf0047fc3e296e2e8e6a705ba4000d0f86a64d702",
+        "outputs/continuation_20261209/Bjoint_stability_review/root_terminal_layer_v01.md": "d19c6cc6e499fd5b3e28e250e16b45b71a50042b4831319f6bf744334a21d980",
+        "outputs/continuation_20261209/Bjoint_stability_review/qedge_terminal_layer_v01.md": "6e684e5925595009c7c6300730551dd0851a4ea83a812f665d94cd524656509d",
+        "outputs/continuation_20261209/integration/BJOINT_TERMINAL_LAYER_MEANS_ACCEPTANCE_v01.json": "16e88c68615de9ebd13f4f669352b0da65461977e3f0aa2c7cc84cf2eee174f5"
       },
       "review_records": [
         {
@@ -1578,10 +1846,26 @@
         {
           "path": "outputs/continuation_20261209/Buniversal_finish_review/adversarial_sandwich_review_v01.json",
           "sha256": "65211347d40cbfa560809f7cae92f93d2341c92480b45954890cb55926a97fff"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bjoint_stability_review/root_equation_v01.json",
+          "sha256": "1a95228df1c9fd5fe60e4cc70cc618e3d8d832a7630988bdf031664023a6e0a3"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bjoint_stability_review/qedge_adversarial_v01.json",
+          "sha256": "f65a9f619251a0acb40b0cd3aa8d40497101110f2eca632863ea6258f0585cdb"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bjoint_stability_review/root_terminal_layer_v01.json",
+          "sha256": "a29f2d1fbbe60cbdddb5cf49e1c5f9f4ccebd5c937ede999f21fe35b30ed0b35"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bjoint_stability_review/qedge_terminal_layer_v01.json",
+          "sha256": "b31747c45056381fa5cb200c92ef7cf60f22c7868b88b0b482cc6405cf0a095a"
         }
       ],
       "blocking_issues": [],
-      "next_action": "保留全部已接受子域与真实量词，完成一般非卷积 source 路径、matched-row 中间频带及增长前缀的同域必要界；不以这些子定理关闭父题。",
+      "next_action": "证明一般matched row原末槽对所有T,L→∞联合路径收敛，或构造一个固定系统的真实违例路径。J路线失败不能直接作为反例；不能移到相邻好层代替原调度。",
       "accepted_subresults": [
         {
           "path": "outputs/continuation_20261209/integration/BUNIFORM_ACCEPTANCE.json",
@@ -1594,6 +1878,14 @@
         {
           "path": "outputs/continuation_20261209/integration/BUNIVERSAL_CONDITIONAL_ACCEPTANCE.json",
           "sha256": "7d6ce2943c9f5abe33b6aa34f81e5c777095992dff946f8f64ddff171284741b"
+        },
+        {
+          "path": "outputs/continuation_20261209/integration/BJOINT_BOUNDARY_RESPONSE_ACCEPTANCE_v01.json",
+          "sha256": "06f3af6c6fb808216eef004773342c6ac0f6fa98f955edc6ea861118fa86e78e"
+        },
+        {
+          "path": "outputs/continuation_20261209/integration/BJOINT_TERMINAL_LAYER_MEANS_ACCEPTANCE_v01.json",
+          "sha256": "16e88c68615de9ebd13f4f669352b0da65461977e3f0aa2c7cc84cf2eee174f5"
         }
       ]
     },
@@ -1603,11 +1895,12 @@
       "question_sha256": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
       "answers_original_question": false,
       "scope_changed": false,
-      "answer_summary": "含直流非恒定 source 的三项定理及无直流固定四周期双实输出子定理均有同版逐式与对抗局部 PASS。已补登记原逐式回执；后者覆盖正次线性发散、固定取整线性斜率临界、等号真实物理误差 T^-1/2。一般非周期/多频/实际 G 及 matched-row 物理必要性仍开放；父题保持 PARTIAL。 新增同版双审：任意非零实际系统的 source 永久精确终止深度为 T-s（s∈{1,2}），固定 T 的 matched-row 物理误差地板与全后续容差判据已保留交叉项；指定非周期多频卷积族的固定线性与正次线性幂次路径、临界对数偏移及附加间距条件下全部正对数斜率已分类，固定双频例的 c*∈(0.165,0.166) 有独立有理证书。一般非卷积父域与增长 T 的 matched-row 必要率仍开放。 新增同版双审：任意非零紧致实际系统和任意 SPD G 的每个固定正层数均有真实发散子列；多项式小除数条件下，每个充分小固定 c log T 在每个充分晚的二倍窗口都有发散下界槽。非平凡有限轨道必须保留有限阶角色，不能把不完整周期的差异当零。 2026-12-09 新增六稿同版逐式/对抗子定理双审：任意实际G的有符号压力/入口理论；有限周期完整路径准则；连接闭包或pc非整数的正压线性失败；非零物理轨道、多项式小除数下任意固定正对数深度以及0<β<1/(σ+2)、σ≥0的每个晚期二进窗口坏槽。一般无限闭包例外零入口、强小除数与剩余幂区间仍未判定，父题不关闭。",
+      "answer_summary": "已接受常值、四周期零DC、旋转多频及一般固定L的真实必要性；source首非零物理标签s∈{1,2}的永久精确终止深度为max(0,T−s)，允许更早孤立相等。固定T的matched-row物理底噪、交叉项与容差反演已按原条件完成。新source正压力有界间隔率、临界充要测试和带DC/零DC固定Liouville见证、全部次线性弱度量全初相与一般G几乎处处结果均通过双审；它们证明具体路径失败，但尚未给所有增长前缀的最少同物理容差深度。一般matched-row必要/充分配对仍开放。",
       "author_ids": [
         "chat_ae00aa1a-5a06-3fc1-59c8-b0582c3272f5",
         "chat_2cb37310-a5a6-49fd-b3a9-de6b086abaab",
-        "/root/review_bfixed_full"
+        "/root/review_bfixed_full",
+        "/root/research_source_04"
       ],
       "primary_artifact": {
         "path": "outputs/theory/B_SOURCE_MATCHEDROW.md",
@@ -1636,7 +1929,89 @@
         "outputs/continuation_20261209/Bsource_general/signed_sublinear_powers_v01.md": "8f95c96298bdd6c6af5bbebf75a33ab66916a7954b782021899faabf80c79e16",
         "outputs/continuation_20261209/Bsource_general/signed_filter_certificate.py": "918d9347800694b30200a66196714658d01e46ba880abbde31ce2e7d29a17efa",
         "outputs/continuation_20261209/Bsource_general/signed_filter_certificate.json": "a3dacb0c16bf3cf3313c65115367683bfcce6d5c15575db702f9d746cc4a633b",
-        "outputs/continuation_20261209/Bsource_general/FULL_PACKET_v01.json": "b552e39984aeef4ca4da3697af4d7cb426c95b76e4e6912bb06dc6d0427cedb7"
+        "outputs/continuation_20261209/Bsource_general/FULL_PACKET_v01.json": "b552e39984aeef4ca4da3697af4d7cb426c95b76e4e6912bb06dc6d0427cedb7",
+        "outputs/continuation_20261209/Bsource_completion_review/root_linear_v01.md": "2d47c9b07ab78fd8285f4867b68622f0ef079fb3077b6f6464381b8a3473e14b",
+        "outputs/continuation_20261209/Bsource_completion/linear_renewal_manifest_v01.json": "71921ae2feea1083a01c9c9bbd44f6bff6470069116baf7e821c084e78d15ee1",
+        "outputs/continuation_20261209/Bsource_completion/linear_renewal_v01.md": "87f10e6bf5c57dbfbcef4bc64f82b776c26c860ebc30f86b405e48b8a43535ee",
+        "outputs/continuation_20261209/Bsource_completion/check_linear_renewal_v01.py": "a13d389e643c6c390b4214349ca9efa9e2d600ad610f945c5b8c6f8dc9b6a039",
+        "outputs/continuation_20261209/Bsource_completion/linear_renewal_checks_v01.json": "914991a56cd0ad5bb7b25e9e507d7a5062b7a95027357501a8ecb942e25cd656",
+        "outputs/theory/B_SOURCE_MATCHEDROW.md": "0ebb6d8f12090aa0ccb5030043d1bd55728cc732e1ea5f1530b8379ede44d44b",
+        "outputs/continuation_20261209/integration/BSOURCE_GENERAL_ACCEPTANCE.json": "4565323a774f0c1f21fbdba776e9c7e8bac4b50716c8894b102b381ac68d2156",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_adversarial_v01.md": "a9b4d21986c204cbc44af008b7a4582aa5ee6ff537e29cb930d23ffac95de50a",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_independent_renewal_v01.py": "6a81981eab7812e529b1dc4271d5b4bff0038901ebd8f43f1232f54fb855ff0f",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_independent_renewal_v01.json": "1dd3eaa456de216e3928c6a3a71b175dc6068b656fa34f9fab238cd8b1039732",
+        "outputs/continuation_20261209/integration/BSOURCE_LINEAR_RENEWAL_ACCEPTANCE_v01.json": "d1ec64c08b53080f6d6661324fc5544d03c128e8cf5972a94499b082269f7163",
+        "outputs/continuation_20261209/Bsource_completion/sparse_divisors_manifest_v01.json": "027b98cfd30e01b284022f6b14d6202fd46def1c1f6ee48028e9892e9426ef6b",
+        "outputs/continuation_20261209/Bsource_completion/sparse_divisors_v01.md": "68af57c7c8cbf2ee97a264959fd5590ab39723ad34b96a8e1deb64e9a822ba3c",
+        "outputs/continuation_20261209/Bsource_completion/check_sparse_divisors_v01.py": "2a8490ab441434e2674842c176bc796fced30b317dd35d3ffcac1394c9c9ef94",
+        "outputs/continuation_20261209/Bsource_completion/sparse_divisors_checks_v01.json": "91ba065294aa5510b81652078a9b0e714d89710cbcae96576233dbd3844b8775",
+        "outputs/continuation_20261209/Bsource_completion_review/root_sparse_v01.md": "96daca7ee061071d418ea2cb65d610f64015ed8b09f7148223778ce556b9a061",
+        "outputs/continuation_20261209/Bsource_completion_review/joint_sparse_adversarial_v01.md": "66a89aaaefde97ec9478bdc6849c536e0af40a51d196dbd3a597656544e644f8",
+        "outputs/continuation_20261209/Bsource_completion_review/joint_sparse_independent_v01.py": "70dbb605395be48b4a26c611e0acc4203f965735e0f08247a81a6cc0c09a55f2",
+        "outputs/continuation_20261209/Bsource_completion_review/joint_sparse_independent_v01.json": "7eec82e03c13fb6fb7faa254fdc923b042c29c28368b7ee1d953a2399928d004",
+        "outputs/continuation_20261209/integration/BSOURCE_SPARSE_DIVISORS_ACCEPTANCE_v01.json": "73cd2ca9e29d186ff066f1ab2f52a9b05cee49cf20312b93a2de8804d7180524",
+        "outputs/continuation_20261209/Bsource_completion/critical_saddle_manifest_v01.json": "e4c5ece4e404c5aca260c5464bb1c46d082300a1a65ed64b85b027ffd48a1a8e",
+        "outputs/continuation_20261209/Bsource_completion_review/root_critical_v01.md": "f862dd806715d72c9caf1587c67a3d34944b9d3f103205b8436194a7adbc3fca",
+        "outputs/continuation_20261209/Bsource_completion/critical_saddle_v01.md": "ddb25a57e85c9135e7e935d5240b4e063af0aa6c6492eff2a3ff4997a5b840e1",
+        "outputs/continuation_20261209/Bsource_completion/check_critical_saddle_v01.py": "e348a452d1829ebb9c78e4f28de1ab4ef53c50b0255214807a8824c2a6b52f47",
+        "outputs/continuation_20261209/Bsource_completion/critical_saddle_checks_v01.json": "8418c4a301dd5117dd86c9993883acb7d026e65a214c88586e4f3fd949331cff",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_critical_adversarial_v01.md": "1ab77f04e2babdcaa367ffb317a40f75237943f112ea862c4abe049cb1a61b4c",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_critical_checks_v01.py": "e2d04e5d2adeb9812d1641c7fd4762b0c841f105073fa0c3bb496793d084494d",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_critical_checks_v01.json": "c921edcda254167c9e378c31b207da1faec35e7f3555138255bac4bbe0da9574",
+        "outputs/continuation_20261209/integration/BSOURCE_CRITICAL_SADDLE_ACCEPTANCE_v01.json": "5da0f0ac827132d3d469ef0cc53717b66b3095f80d93d8b49f8df416d0b33641",
+        "outputs/continuation_20261209/Bsource_completion/critical_liouville_witness_v02.md": "4403074aeb93af0bce9640c9990989b3e5ba1896064f10f0216252650e9b43df",
+        "outputs/continuation_20261209/Bsource_completion/check_liouville_witness_v01.py": "e21d79fa326ff43bd8e54a472226a3a3d2b7ca5df963d80477d9fa43ff421cfe",
+        "outputs/continuation_20261209/Bsource_completion/critical_liouville_witness_checks_v01.json": "4ec70483da89136da4119e4d68636dc6664111c2e89c294c1e355e21b4489f19",
+        "outputs/continuation_20261209/Bsource_completion/critical_liouville_witness_manifest_v01.json": "15aab443b25bcc6b2fd6d75308accae455b465e58f44688c03b389941ff1ffd9",
+        "outputs/continuation_20261209/Bsource_completion/critical_liouville_witness_manifest_v02.json": "d78ba85fa6e81cc6bb1c90aa253ec99bc3699904a113d6ee79f8d930db646d00",
+        "outputs/continuation_20261209/Bsource_completion_review/joint_critical_witness_equation_v02.md": "c4f03a03a4979a0f4dbc6f3e2d2ebb453e0eb93337b6d0e72eec62f6adeb41bb",
+        "outputs/continuation_20261209/Bsource_completion_review/joint_critical_witness_independent_v01.py": "74c1351f5d68c278527281311bca12d917fed9f1532fac6da0cf1a28cfc28ae8",
+        "outputs/continuation_20261209/Bsource_completion_review/joint_critical_witness_independent_v01.json": "8e92ac32a7805240c99455e7f97c128c5eedae47b1ee2dc0013e902bd6a1a17f",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_critical_witness_adversarial_v01.md": "d1851567001da7d3f41440330e17f5b908f47b430fd7026d343310b5c632bd05",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_witness_cyclotomic_v01.py": "f04f9492448d2fd90d6567a06c327ec9e993b2aa20ca2e758a2e107c9ca54a0c",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_witness_cyclotomic_v01.json": "0ad911a57e266689d94530ef1974ab37a468d0b349505402906fb4af604c80df",
+        "outputs/continuation_20261209/integration/BSOURCE_CRITICAL_LIOUVILLE_ACCEPTANCE_v01.json": "e91360c28b538a5999be465e4bed7ad9fd135cc41825654faa8846231ec3da7f",
+        "outputs/continuation_20261209/Bsource_completion/critical_zero_dc_v01.md": "c101bf02c1f61921ca01b6249fa776e7582483475eff7b05cc324cf8a785e64e",
+        "outputs/continuation_20261209/Bsource_completion/check_zero_dc_switch_v01.py": "6db82c23dd5834667ccd32e88a9e27c35747a923f13b8c1ad2bbf9898dcef9c0",
+        "outputs/continuation_20261209/Bsource_completion/critical_zero_dc_checks_v01.json": "c6d3a6ccd939b73e675303a0703f684019c4d8e38568c294887a43e8a01c8cc7",
+        "outputs/continuation_20261209/Bsource_completion/critical_zero_dc_manifest_v01.json": "ecea2f48834c413bfc28fd409fcf5ed823ce1e84b525332c95bbe397797c951d",
+        "outputs/continuation_20261209/Bsource_completion_review/joint_zero_dc_equation_v01.md": "70daf946468709583dabd8dba110f659f54d7620d3bf4f11d35391a373ffa121",
+        "outputs/continuation_20261209/Bsource_completion_review/joint_zero_dc_independent_v01.py": "cc1bbfc705b363c7dc96002ecf8a9d5599b32ef66131b72d0658fc6eaef9d697",
+        "outputs/continuation_20261209/Bsource_completion_review/joint_zero_dc_independent_v01.json": "c02c0148be22f6f04f0f44cc373cbb8de51eb2d0af6b0aaed579f34172c7a248",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_zero_dc_adversarial_v01.md": "96acbcd6aa40c0c15a2c05244a2f1dfb47e3ebe28a4b4117f5f0b998c6d5f699",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_zero_dc_switch_v01.py": "d62feb234e1b0c4953e3b37b786748aced578355c119b1d32d019f675a01bac4",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_zero_dc_switch_v01.json": "c2b758fbea4ece01d9ec84f8812773ab17e1ba9fe5ab3217d7a86d032d400e9a",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_critical_witness_adversarial_v01.json": "d49ba7bb388a30814e7e2b473402c843e7283743b89d4703495a431574a817a1",
+        "outputs/continuation_20261209/integration/BSOURCE_CRITICAL_ZERO_DC_ACCEPTANCE_v01.json": "4a0ef1c1d91852a894938b457667ea4e391f5d411fa656f0463f648f29540588",
+        "outputs/continuation_20261209/Bsource_completion/all_powers_weak_metric_v01.md": "b889233f5a9b6eb3fb9a0065878a9ce582573dcf4731c31d8066746222c075df",
+        "outputs/continuation_20261209/Bsource_completion/check_weak_metric_v01.py": "419b33a5d66b347647a386375dffa8806866675bf455cc2416b903d8d8cc6180",
+        "outputs/continuation_20261209/Bsource_completion/weak_metric_checks_v01.json": "28e1a2c697fd4180a9d24e2b4f1e6f55b12098210fd18236c0b66ec0797c335b",
+        "outputs/continuation_20261209/Bsource_completion/weak_metric_manifest_v01.json": "001587e930f62b8e68bbaf0f565371e85e7970492f99fe3a1248fd3c3eefe4e3",
+        "outputs/continuation_20261209/Bsource_completion_review/root_weak_metric_equation_v01.md": "a07112dea0eabff0eb0ab9ddfe6b1f22211a08808f9c9a3db13a46d930f46e34",
+        "outputs/continuation_20261209/Bsource_completion_review/root_weak_metric_independent_v01.py": "5b1bb3d38fe183e85b93d90293084e0c163ca6f87355c7882804663dfbdd4dfe",
+        "outputs/continuation_20261209/Bsource_completion_review/root_weak_metric_independent_v01.json": "71d572b6471a4921efcc9cf61f8f9691b431b7aa5fee3f2ee69fdcd78d2be8f9",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_weak_metric_adversarial_v01.md": "f70e1a6dd5a90a1484edbe6f08d0d9349b99d8021d19c71a6925f1c2db33d2eb",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_weak_metric_checks_v01.py": "11ecc635df6c027166a6c1c7f97a2d67f266c5cb7a8f91a1110f353a1e16ee7d",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_weak_metric_checks_v01.json": "0c553f69494645ccf0ccbbab155bd629ea135f1ab10caede1936614321b44c7c",
+        "outputs/continuation_20261209/integration/BSOURCE_ALL_SUBLINEAR_WEAK_METRIC_ACCEPTANCE_v01.json": "a10470294143e21684e13c7693cb53a2d02b7435aea6610630b6c6820a800c03",
+        "outputs/continuation_20261209/Bsource_completion/generic_phase_all_powers_v01.md": "21e198a52e09bf7607e2e1e8caefbdbd9f18e0175d14241ac287f728c8285fd1",
+        "outputs/continuation_20261209/Bsource_completion/check_generic_entrance_v01.py": "f513d2a149b05e9e823aa284c6314c169d2583a8c72a15efc344a0a0a23521de",
+        "outputs/continuation_20261209/Bsource_completion/generic_phase_checks_v01.json": "052bf2844736b9ecf30361108941b91cbf8c35c317af731033751e943b186875",
+        "outputs/continuation_20261209/Bsource_completion/generic_phase_manifest_v01.json": "42cb709e2e95edf6f2f668414f649fd9eab5f3585f306004160f2337e14a0c54",
+        "outputs/continuation_20261209/Bsource_completion_review/root_generic_phase_equation_v01.md": "0018a3edc1cd32e662f1f94d1cd218ac75949c86cc5100fc057bd86796d9d827",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_generic_phase_adversarial_v01.md": "eb00a944fd15a38f25e1e00fcf0cf88bda8e442d23cf2862951f24a1e8956821",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_generic_entrance_v01.py": "820cc8c89429de80c0c6ffd97a0ca997ebecb0830776c6502b3e6d37cb4010ec",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_generic_entrance_v01.json": "7802ad6732f7ff49f88e6f1365d0182b4be4f5d189ecc014b052793ed7255265",
+        "outputs/continuation_20261209/integration/BSOURCE_GENERIC_PHASE_ALL_POWERS_ACCEPTANCE_v01.json": "8f209522c289814f7fb5fc3e6181f4d3621aafbce41045eaaddd13a26ab83986",
+        "outputs/continuation_20261209/Bsource_completion/arbitrary_arithmetic_generic_v01.md": "e7127d32c45ad6edef3dafd0c69faa90125f22ac1b3373a24cb84690caec688e",
+        "outputs/continuation_20261209/Bsource_completion/check_arbitrary_arithmetic_v01.py": "aece6391fc538d9fef6b61eabf813441c12e9b26eae22909af312dd478e83591",
+        "outputs/continuation_20261209/Bsource_completion/arbitrary_arithmetic_checks_v01.json": "6266100a108399282e941ca77dc6032b0ef80cc2735a1dd65f1ce3a1f7be13d1",
+        "outputs/continuation_20261209/Bsource_completion/arbitrary_arithmetic_manifest_v01.json": "7a9e6d18c3844d2becb159f70a20215106fbd60b623597300cd1cccb3471df66",
+        "outputs/continuation_20261209/Bsource_completion_review/root_arbitrary_arithmetic_equation_v01.md": "fb4acae15df272a6a6b6af18eddb09b4bb4d2a58b505931fb5abba154ad57145",
+        "outputs/continuation_20261209/Bsource_completion_review/joint_arbitrary_arithmetic_adversarial_v01.md": "c2b8435559c2ba7bde03d471975078308ea7c4e68a9427dc3d1465ece44b4be7",
+        "outputs/continuation_20261209/Bsource_completion_review/joint_arbitrary_arithmetic_independent_v01.py": "1517e9b1d68abd26f14882725fe51b02bc79481add37f00e8eac25899dc681f5",
+        "outputs/continuation_20261209/Bsource_completion_review/joint_arbitrary_arithmetic_independent_v01.json": "1a962a6100d97a09e132703b875fdfd992dfe22071a6b9630596903d23f1b552",
+        "outputs/continuation_20261209/integration/BSOURCE_ARBITRARY_ARITHMETIC_GENERIC_ACCEPTANCE_v01.json": "6e9b21f837893a5414a30c3b1f56a8ee4e43832fac63dd555694a3eab4f963d3"
       },
       "review_records": [
         {
@@ -1686,10 +2061,74 @@
         {
           "path": "outputs/continuation_20261209/Bsource_general_review/adversarial_review_v01.json",
           "sha256": "14b7dbd144520c44675afac3e64eca6bf723e391f0ed91870e2406cf2bf28434"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/root_linear_v01.json",
+          "sha256": "0da974fb2c47f20a033d9e25ea4d16d0ecf584c929647cc01562b6b56683afa9"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/qedge_adversarial_v01.json",
+          "sha256": "efbdf80be5f2c7e926870e38bae065588dea2ddbd0a6d59dd551c0f95b7c30a6"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/root_sparse_v01.json",
+          "sha256": "ed69b89c4c5c6f9b3b2e85354a2a4b9187b900ea6de823965f24c467a6965ca4"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/joint_sparse_adversarial_v01.json",
+          "sha256": "a240c79feebd8ee16135532d73258e64515a606049a949b9d2165856a574c40a"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/root_critical_v01.json",
+          "sha256": "60b0e84543940243f62aec9044e263892e42cac0d3a3cb4dd5fdaace2d80f18f"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/qedge_critical_adversarial_v01.json",
+          "sha256": "5ff0c69df77763d87f67eaba96182649345e0a41972527153219cfaa8f9db7bb"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/joint_critical_witness_equation_v02.json",
+          "sha256": "7f01ddfc860e0215d3b5898ab17169619cf73069edbfda8f2ac36ec9eab909e7"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/qedge_critical_witness_adversarial_v01.json",
+          "sha256": "d49ba7bb388a30814e7e2b473402c843e7283743b89d4703495a431574a817a1"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/joint_zero_dc_equation_v01.json",
+          "sha256": "0fa6d022e7fd6779c30afc8eb7c53b27c5d95e17e8b8fe22d3dcbd83ef20fa73"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/qedge_zero_dc_adversarial_v01.json",
+          "sha256": "b523619ee91c2704a7ef389e6d6148fe041abbdad3f627456f2260f7b11ca0d9"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/root_weak_metric_equation_v01.json",
+          "sha256": "f48120c84d954aa59051a177763b2f382caa53cb6a2999cf73ffad901a7ecdad"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/qedge_weak_metric_adversarial_v01.json",
+          "sha256": "1f02b5b006f7af9ff48bf1fd9382e55f9961d76547bbfa109b3792a8414f8839"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/root_generic_phase_equation_v01.json",
+          "sha256": "ff85ec0ac5e0f5cfb1b71d0457c2164cf1717520f0da6bc3bbc4fd777fddfc74"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/qedge_generic_phase_adversarial_v01.json",
+          "sha256": "84d3d01b005f1f230a507bb012a7d0abbb6abd73496c0798e2470b16d7454105"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/root_arbitrary_arithmetic_equation_v01.json",
+          "sha256": "7e79a21a04c99c8448b81e72d868f93dbb3bfe89206ef7b1d1b33447b7ed0e98"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/joint_arbitrary_arithmetic_adversarial_v01.json",
+          "sha256": "b2cb0c8a5be0d377f10e06485249621123c1eb9cd0290a3e38741140bdf498c8"
         }
       ],
       "blocking_issues": [],
-      "next_action": "保留全部已接受子域与真实量词，完成一般非卷积 source 路径、matched-row 中间频带及增长前缀的同域必要界；不以这些子定理关闭父题。",
+      "next_action": "针对增长前缀在同一系统、同一实际G、同一末槽物理读数、同一容差下配对必要与充分深度；保留固定点底噪与相消。不要把永久精确终止或一条路径反例当最小容差深度。",
       "accepted_subresults": [
         {
           "path": "outputs/continuation_20261209/integration/BNECESSARY_MAIN_ACCEPTANCE.json",
@@ -1702,6 +2141,38 @@
         {
           "path": "outputs/continuation_20261209/integration/BSOURCE_GENERAL_ACCEPTANCE.json",
           "sha256": "4565323a774f0c1f21fbdba776e9c7e8bac4b50716c8894b102b381ac68d2156"
+        },
+        {
+          "path": "outputs/continuation_20261209/integration/BSOURCE_LINEAR_RENEWAL_ACCEPTANCE_v01.json",
+          "sha256": "d1ec64c08b53080f6d6661324fc5544d03c128e8cf5972a94499b082269f7163"
+        },
+        {
+          "path": "outputs/continuation_20261209/integration/BSOURCE_SPARSE_DIVISORS_ACCEPTANCE_v01.json",
+          "sha256": "73cd2ca9e29d186ff066f1ab2f52a9b05cee49cf20312b93a2de8804d7180524"
+        },
+        {
+          "path": "outputs/continuation_20261209/integration/BSOURCE_CRITICAL_SADDLE_ACCEPTANCE_v01.json",
+          "sha256": "5da0f0ac827132d3d469ef0cc53717b66b3095f80d93d8b49f8df416d0b33641"
+        },
+        {
+          "path": "outputs/continuation_20261209/integration/BSOURCE_CRITICAL_LIOUVILLE_ACCEPTANCE_v01.json",
+          "sha256": "e91360c28b538a5999be465e4bed7ad9fd135cc41825654faa8846231ec3da7f"
+        },
+        {
+          "path": "outputs/continuation_20261209/integration/BSOURCE_CRITICAL_ZERO_DC_ACCEPTANCE_v01.json",
+          "sha256": "4a0ef1c1d91852a894938b457667ea4e391f5d411fa656f0463f648f29540588"
+        },
+        {
+          "path": "outputs/continuation_20261209/integration/BSOURCE_ALL_SUBLINEAR_WEAK_METRIC_ACCEPTANCE_v01.json",
+          "sha256": "a10470294143e21684e13c7693cb53a2d02b7435aea6610630b6c6820a800c03"
+        },
+        {
+          "path": "outputs/continuation_20261209/integration/BSOURCE_GENERIC_PHASE_ALL_POWERS_ACCEPTANCE_v01.json",
+          "sha256": "8f209522c289814f7fb5fc3e6181f4d3621aafbce41045eaaddd13a26ab83986"
+        },
+        {
+          "path": "outputs/continuation_20261209/integration/BSOURCE_ARBITRARY_ARITHMETIC_GENERIC_ACCEPTANCE_v01.json",
+          "sha256": "6e9b21f837893a5414a30c3b1f56a8ee4e43832fac63dd555694a3eab4f963d3"
         }
       ]
     },
@@ -1744,14 +2215,16 @@
       "question_sha256": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8",
       "answers_original_question": false,
       "scope_changed": false,
-      "answer_summary": "固定真实紧致有限频 AR(2) 在共同 Fourier 条带严格预算 γ<b 内，任意实际 G 及任意整数 T,L→∞ 的 matched-row 真实末槽收敛已获同版双审；这是原 2γ<b 的严格放宽。已接受的原立方数物理谱证书仍保留。更强新谱证书、短对数路径改进正在分别审查；强小除数剩余域、完整必要率及 source 有效整尾门槛仍开放。 新增同版双审：固定立方数混合系统真实有限槽误差 O(L/t+L²/√t)，短对数二倍窗口指数在 c log(1/q*)<1/2 下成立，含两物理输出；q*=1 时旧、新可用斜率域均为全部 c>0。临界、实际谱边缘及一般父域仍未关闭。 新谱阈值现已取得同版双审和独立未压缩细网格复算：原固定系统第一物理输出 q*>0.98009420；旧0.9795阈值也直接认证。真实谱边缘仍未决定。 2026-12-09 新增六稿同版逐式/对抗子定理双审：任意实际G的有符号压力/入口理论；有限周期完整路径准则；连接闭包或pc非整数的正压线性失败；非零物理轨道、多项式小除数下任意固定正对数深度以及0<β<1/(σ+2)、σ≥0的每个晚期二进窗口坏槽。一般无限闭包例外零入口、强小除数与剩余幂区间仍未判定，父题不关闭。",
+      "answer_summary": "已接受γ<b全联合正域、同轨道短增长比较、全部固定正对数窗口结论。新谱定理在原固定立方实际系统第一物理输出上证明q*=1、y不在ran A^(3/2)、逆三阶谱矩发散；规定窗口误差趋零、log E/log T→0、对每个δ>0有T^δE→∞，并有逆对数子列下界。旧有限q*>0.98009420正确但已被更强等式覆盖。Source正压力线性例外已消除，临界判据与两个固定反例已证；一般G解析零集外全次线性每槽结果及无算术几乎处处归一化limsup=1也已接受。仍缺剩余同系统/算法/目标/量词/路径的必要与充分率配对，以及若声称精细最优则需要的立方窗口双边对数包络。",
       "author_ids": [
         "chat_11f4cc12-f664-19c6-df31-417ed645eee3",
         "chat_2abe98a6-a974-6962-cf42-87b01eab2296",
         "chat_28e92091-e107-9d6e-bc72-9b6b8963122e",
         "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d",
         "/root",
-        "/root/research_bspectral"
+        "/root/research_bspectral",
+        "/root/research_qedge_04",
+        "/root/research_source_04"
       ],
       "primary_artifact": {
         "path": "outputs/theory/B3.md",
@@ -1789,7 +2262,104 @@
         "outputs/continuation_20261209/Bsource_general/signed_sublinear_powers_v01.md": "8f95c96298bdd6c6af5bbebf75a33ab66916a7954b782021899faabf80c79e16",
         "outputs/continuation_20261209/Bsource_general/signed_filter_certificate.py": "918d9347800694b30200a66196714658d01e46ba880abbde31ce2e7d29a17efa",
         "outputs/continuation_20261209/Bsource_general/signed_filter_certificate.json": "a3dacb0c16bf3cf3313c65115367683bfcce6d5c15575db702f9d746cc4a633b",
-        "outputs/continuation_20261209/Bsource_general/FULL_PACKET_v01.json": "b552e39984aeef4ca4da3697af4d7cb426c95b76e4e6912bb06dc6d0427cedb7"
+        "outputs/continuation_20261209/Bsource_general/FULL_PACKET_v01.json": "b552e39984aeef4ca4da3697af4d7cb426c95b76e4e6912bb06dc6d0427cedb7",
+        "outputs/continuation_20261209/Bspectral_edge/dependency_manifest_v01.json": "1b64ca251050d798216008bac0ac94f0515317d66177926edc634b600679eae4",
+        "outputs/continuation_20261209/Bspectral_edge_review/root_equation_v01.md": "1cede84fbf68e924c20f9b49d14d1fee5f029bd0f00006960a1d01f18fe6c1ec",
+        "outputs/continuation_20261209/Bspectral_edge/physical_spectral_edge_v01.md": "8da24c7593ef85b6eb18da1a3bbbe50e7e4402f624528e48698268d836fe8b0b",
+        "outputs/continuation_20261209/Bspectral_edge/certify_tube_v01.py": "7b8963c4b6ed61bf8692fdd970e78eb783ab20d5b77bca31e6b6124bf13e5144",
+        "outputs/continuation_20261209/Bspectral_edge/tube_certificate_v01.json": "009150e3f48424d5943e66f97c2d8415b607ea263fc93a54b98deca139f6cd32",
+        "outputs/theory/B_METRIC_ORBIT.md": "d13efa2d2b619f3c7cad862004bed4db825c506ffcbf1c35a7a953093a576880",
+        "outputs/theory/B3_physical_short_log_window_rate.md": "ba5f6503d2f80fd38fef672006c47b66aba5287eb54092d4c8823577c6458388",
+        "outputs/continuation_20261209/Bwindow/dependency_manifest_v01.json": "7bf3b6a52124ddb8ce6a5b3e0a3817632f13a36f29210fa02af22fab0782405d",
+        "outputs/continuation_20261209/Bwindow/ACCEPTED_SCOPE.md": "320f64522b95576d4ff204a4a21419269382530dd824aea140bd8224384280bd",
+        "outputs/continuation_20261209/integration/BWINDOW_ACCEPTANCE.json": "f0ce3306ddb59cdcbe9402aa786b388c0985148391efdf59a340df99ecf28249",
+        "outputs/continuation_20261209/next/TASK_SPECTRAL.md": "f887447c0f90acd05f1481fe8423f116f81d51393f58e3149a4c85609ae6f7ff",
+        "outputs/continuation_20261209/Bspectral_edge_review/source_adversarial_v01.md": "42da5b7cf02764668144a94cef3b04e18174cefb71137701ba6d5d41845d3845",
+        "outputs/continuation_20261209/Bspectral_edge_review/source_adversarial_tube_v01.py": "c3ec806d8d282aed7c1f3e6112a9bd854d1beb8edf473b4df97cadce23c1df99",
+        "outputs/continuation_20261209/Bspectral_edge_review/source_adversarial_tube_v01.json": "f2b48e048163f656559b30c8a9e60a3a5d9f8ecaab4df39645d8149665de002e",
+        "outputs/continuation_20261209/integration/BSPECTRAL_EDGE_ACCEPTANCE_v01.json": "f7debe911e865ecd98b2b153cae7fa8a6578bce54ba74f5c4bd792333ebf186d",
+        "outputs/continuation_20261209/Bsource_completion_review/root_linear_v01.md": "2d47c9b07ab78fd8285f4867b68622f0ef079fb3077b6f6464381b8a3473e14b",
+        "outputs/continuation_20261209/Bsource_completion/linear_renewal_manifest_v01.json": "71921ae2feea1083a01c9c9bbd44f6bff6470069116baf7e821c084e78d15ee1",
+        "outputs/continuation_20261209/Bsource_completion/linear_renewal_v01.md": "87f10e6bf5c57dbfbcef4bc64f82b776c26c860ebc30f86b405e48b8a43535ee",
+        "outputs/continuation_20261209/Bsource_completion/check_linear_renewal_v01.py": "a13d389e643c6c390b4214349ca9efa9e2d600ad610f945c5b8c6f8dc9b6a039",
+        "outputs/continuation_20261209/Bsource_completion/linear_renewal_checks_v01.json": "914991a56cd0ad5bb7b25e9e507d7a5062b7a95027357501a8ecb942e25cd656",
+        "outputs/theory/B_SOURCE_MATCHEDROW.md": "0ebb6d8f12090aa0ccb5030043d1bd55728cc732e1ea5f1530b8379ede44d44b",
+        "outputs/continuation_20261209/integration/BSOURCE_GENERAL_ACCEPTANCE.json": "4565323a774f0c1f21fbdba776e9c7e8bac4b50716c8894b102b381ac68d2156",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_adversarial_v01.md": "a9b4d21986c204cbc44af008b7a4582aa5ee6ff537e29cb930d23ffac95de50a",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_independent_renewal_v01.py": "6a81981eab7812e529b1dc4271d5b4bff0038901ebd8f43f1232f54fb855ff0f",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_independent_renewal_v01.json": "1dd3eaa456de216e3928c6a3a71b175dc6068b656fa34f9fab238cd8b1039732",
+        "outputs/continuation_20261209/integration/BSOURCE_LINEAR_RENEWAL_ACCEPTANCE_v01.json": "d1ec64c08b53080f6d6661324fc5544d03c128e8cf5972a94499b082269f7163",
+        "outputs/continuation_20261209/Bsource_completion/sparse_divisors_manifest_v01.json": "027b98cfd30e01b284022f6b14d6202fd46def1c1f6ee48028e9892e9426ef6b",
+        "outputs/continuation_20261209/Bsource_completion/sparse_divisors_v01.md": "68af57c7c8cbf2ee97a264959fd5590ab39723ad34b96a8e1deb64e9a822ba3c",
+        "outputs/continuation_20261209/Bsource_completion/check_sparse_divisors_v01.py": "2a8490ab441434e2674842c176bc796fced30b317dd35d3ffcac1394c9c9ef94",
+        "outputs/continuation_20261209/Bsource_completion/sparse_divisors_checks_v01.json": "91ba065294aa5510b81652078a9b0e714d89710cbcae96576233dbd3844b8775",
+        "outputs/continuation_20261209/Bsource_completion_review/root_sparse_v01.md": "96daca7ee061071d418ea2cb65d610f64015ed8b09f7148223778ce556b9a061",
+        "outputs/continuation_20261209/Bsource_completion_review/joint_sparse_adversarial_v01.md": "66a89aaaefde97ec9478bdc6849c536e0af40a51d196dbd3a597656544e644f8",
+        "outputs/continuation_20261209/Bsource_completion_review/joint_sparse_independent_v01.py": "70dbb605395be48b4a26c611e0acc4203f965735e0f08247a81a6cc0c09a55f2",
+        "outputs/continuation_20261209/Bsource_completion_review/joint_sparse_independent_v01.json": "7eec82e03c13fb6fb7faa254fdc923b042c29c28368b7ee1d953a2399928d004",
+        "outputs/continuation_20261209/integration/BSOURCE_SPARSE_DIVISORS_ACCEPTANCE_v01.json": "73cd2ca9e29d186ff066f1ab2f52a9b05cee49cf20312b93a2de8804d7180524",
+        "outputs/continuation_20261209/Bsource_completion/critical_saddle_manifest_v01.json": "e4c5ece4e404c5aca260c5464bb1c46d082300a1a65ed64b85b027ffd48a1a8e",
+        "outputs/continuation_20261209/Bsource_completion_review/root_critical_v01.md": "f862dd806715d72c9caf1587c67a3d34944b9d3f103205b8436194a7adbc3fca",
+        "outputs/continuation_20261209/Bsource_completion/critical_saddle_v01.md": "ddb25a57e85c9135e7e935d5240b4e063af0aa6c6492eff2a3ff4997a5b840e1",
+        "outputs/continuation_20261209/Bsource_completion/check_critical_saddle_v01.py": "e348a452d1829ebb9c78e4f28de1ab4ef53c50b0255214807a8824c2a6b52f47",
+        "outputs/continuation_20261209/Bsource_completion/critical_saddle_checks_v01.json": "8418c4a301dd5117dd86c9993883acb7d026e65a214c88586e4f3fd949331cff",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_critical_adversarial_v01.md": "1ab77f04e2babdcaa367ffb317a40f75237943f112ea862c4abe049cb1a61b4c",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_critical_checks_v01.py": "e2d04e5d2adeb9812d1641c7fd4762b0c841f105073fa0c3bb496793d084494d",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_critical_checks_v01.json": "c921edcda254167c9e378c31b207da1faec35e7f3555138255bac4bbe0da9574",
+        "outputs/continuation_20261209/integration/BSOURCE_CRITICAL_SADDLE_ACCEPTANCE_v01.json": "5da0f0ac827132d3d469ef0cc53717b66b3095f80d93d8b49f8df416d0b33641",
+        "outputs/continuation_20261209/Bsource_completion/critical_liouville_witness_v02.md": "4403074aeb93af0bce9640c9990989b3e5ba1896064f10f0216252650e9b43df",
+        "outputs/continuation_20261209/Bsource_completion/check_liouville_witness_v01.py": "e21d79fa326ff43bd8e54a472226a3a3d2b7ca5df963d80477d9fa43ff421cfe",
+        "outputs/continuation_20261209/Bsource_completion/critical_liouville_witness_checks_v01.json": "4ec70483da89136da4119e4d68636dc6664111c2e89c294c1e355e21b4489f19",
+        "outputs/continuation_20261209/Bsource_completion/critical_liouville_witness_manifest_v01.json": "15aab443b25bcc6b2fd6d75308accae455b465e58f44688c03b389941ff1ffd9",
+        "outputs/continuation_20261209/Bsource_completion/critical_liouville_witness_manifest_v02.json": "d78ba85fa6e81cc6bb1c90aa253ec99bc3699904a113d6ee79f8d930db646d00",
+        "outputs/continuation_20261209/Bsource_completion_review/joint_critical_witness_equation_v02.md": "c4f03a03a4979a0f4dbc6f3e2d2ebb453e0eb93337b6d0e72eec62f6adeb41bb",
+        "outputs/continuation_20261209/Bsource_completion_review/joint_critical_witness_independent_v01.py": "74c1351f5d68c278527281311bca12d917fed9f1532fac6da0cf1a28cfc28ae8",
+        "outputs/continuation_20261209/Bsource_completion_review/joint_critical_witness_independent_v01.json": "8e92ac32a7805240c99455e7f97c128c5eedae47b1ee2dc0013e902bd6a1a17f",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_critical_witness_adversarial_v01.md": "d1851567001da7d3f41440330e17f5b908f47b430fd7026d343310b5c632bd05",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_witness_cyclotomic_v01.py": "f04f9492448d2fd90d6567a06c327ec9e993b2aa20ca2e758a2e107c9ca54a0c",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_witness_cyclotomic_v01.json": "0ad911a57e266689d94530ef1974ab37a468d0b349505402906fb4af604c80df",
+        "outputs/continuation_20261209/integration/BSOURCE_CRITICAL_LIOUVILLE_ACCEPTANCE_v01.json": "e91360c28b538a5999be465e4bed7ad9fd135cc41825654faa8846231ec3da7f",
+        "outputs/continuation_20261209/Bsource_completion/critical_zero_dc_v01.md": "c101bf02c1f61921ca01b6249fa776e7582483475eff7b05cc324cf8a785e64e",
+        "outputs/continuation_20261209/Bsource_completion/check_zero_dc_switch_v01.py": "6db82c23dd5834667ccd32e88a9e27c35747a923f13b8c1ad2bbf9898dcef9c0",
+        "outputs/continuation_20261209/Bsource_completion/critical_zero_dc_checks_v01.json": "c6d3a6ccd939b73e675303a0703f684019c4d8e38568c294887a43e8a01c8cc7",
+        "outputs/continuation_20261209/Bsource_completion/critical_zero_dc_manifest_v01.json": "ecea2f48834c413bfc28fd409fcf5ed823ce1e84b525332c95bbe397797c951d",
+        "outputs/continuation_20261209/Bsource_completion_review/joint_zero_dc_equation_v01.md": "70daf946468709583dabd8dba110f659f54d7620d3bf4f11d35391a373ffa121",
+        "outputs/continuation_20261209/Bsource_completion_review/joint_zero_dc_independent_v01.py": "cc1bbfc705b363c7dc96002ecf8a9d5599b32ef66131b72d0658fc6eaef9d697",
+        "outputs/continuation_20261209/Bsource_completion_review/joint_zero_dc_independent_v01.json": "c02c0148be22f6f04f0f44cc373cbb8de51eb2d0af6b0aaed579f34172c7a248",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_zero_dc_adversarial_v01.md": "96acbcd6aa40c0c15a2c05244a2f1dfb47e3ebe28a4b4117f5f0b998c6d5f699",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_zero_dc_switch_v01.py": "d62feb234e1b0c4953e3b37b786748aced578355c119b1d32d019f675a01bac4",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_zero_dc_switch_v01.json": "c2b758fbea4ece01d9ec84f8812773ab17e1ba9fe5ab3217d7a86d032d400e9a",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_critical_witness_adversarial_v01.json": "d49ba7bb388a30814e7e2b473402c843e7283743b89d4703495a431574a817a1",
+        "outputs/continuation_20261209/integration/BSOURCE_CRITICAL_ZERO_DC_ACCEPTANCE_v01.json": "4a0ef1c1d91852a894938b457667ea4e391f5d411fa656f0463f648f29540588",
+        "outputs/continuation_20261209/Bsource_completion/all_powers_weak_metric_v01.md": "b889233f5a9b6eb3fb9a0065878a9ce582573dcf4731c31d8066746222c075df",
+        "outputs/continuation_20261209/Bsource_completion/check_weak_metric_v01.py": "419b33a5d66b347647a386375dffa8806866675bf455cc2416b903d8d8cc6180",
+        "outputs/continuation_20261209/Bsource_completion/weak_metric_checks_v01.json": "28e1a2c697fd4180a9d24e2b4f1e6f55b12098210fd18236c0b66ec0797c335b",
+        "outputs/continuation_20261209/Bsource_completion/weak_metric_manifest_v01.json": "001587e930f62b8e68bbaf0f565371e85e7970492f99fe3a1248fd3c3eefe4e3",
+        "outputs/continuation_20261209/Bsource_completion_review/root_weak_metric_equation_v01.md": "a07112dea0eabff0eb0ab9ddfe6b1f22211a08808f9c9a3db13a46d930f46e34",
+        "outputs/continuation_20261209/Bsource_completion_review/root_weak_metric_independent_v01.py": "5b1bb3d38fe183e85b93d90293084e0c163ca6f87355c7882804663dfbdd4dfe",
+        "outputs/continuation_20261209/Bsource_completion_review/root_weak_metric_independent_v01.json": "71d572b6471a4921efcc9cf61f8f9691b431b7aa5fee3f2ee69fdcd78d2be8f9",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_weak_metric_adversarial_v01.md": "f70e1a6dd5a90a1484edbe6f08d0d9349b99d8021d19c71a6925f1c2db33d2eb",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_weak_metric_checks_v01.py": "11ecc635df6c027166a6c1c7f97a2d67f266c5cb7a8f91a1110f353a1e16ee7d",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_weak_metric_checks_v01.json": "0c553f69494645ccf0ccbbab155bd629ea135f1ab10caede1936614321b44c7c",
+        "outputs/continuation_20261209/integration/BSOURCE_ALL_SUBLINEAR_WEAK_METRIC_ACCEPTANCE_v01.json": "a10470294143e21684e13c7693cb53a2d02b7435aea6610630b6c6820a800c03",
+        "outputs/continuation_20261209/Bsource_completion/generic_phase_all_powers_v01.md": "21e198a52e09bf7607e2e1e8caefbdbd9f18e0175d14241ac287f728c8285fd1",
+        "outputs/continuation_20261209/Bsource_completion/check_generic_entrance_v01.py": "f513d2a149b05e9e823aa284c6314c169d2583a8c72a15efc344a0a0a23521de",
+        "outputs/continuation_20261209/Bsource_completion/generic_phase_checks_v01.json": "052bf2844736b9ecf30361108941b91cbf8c35c317af731033751e943b186875",
+        "outputs/continuation_20261209/Bsource_completion/generic_phase_manifest_v01.json": "42cb709e2e95edf6f2f668414f649fd9eab5f3585f306004160f2337e14a0c54",
+        "outputs/continuation_20261209/Bsource_completion_review/root_generic_phase_equation_v01.md": "0018a3edc1cd32e662f1f94d1cd218ac75949c86cc5100fc057bd86796d9d827",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_generic_phase_adversarial_v01.md": "eb00a944fd15a38f25e1e00fcf0cf88bda8e442d23cf2862951f24a1e8956821",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_generic_entrance_v01.py": "820cc8c89429de80c0c6ffd97a0ca997ebecb0830776c6502b3e6d37cb4010ec",
+        "outputs/continuation_20261209/Bsource_completion_review/qedge_generic_entrance_v01.json": "7802ad6732f7ff49f88e6f1365d0182b4be4f5d189ecc014b052793ed7255265",
+        "outputs/continuation_20261209/integration/BSOURCE_GENERIC_PHASE_ALL_POWERS_ACCEPTANCE_v01.json": "8f209522c289814f7fb5fc3e6181f4d3621aafbce41045eaaddd13a26ab83986",
+        "outputs/continuation_20261209/Bsource_completion/arbitrary_arithmetic_generic_v01.md": "e7127d32c45ad6edef3dafd0c69faa90125f22ac1b3373a24cb84690caec688e",
+        "outputs/continuation_20261209/Bsource_completion/check_arbitrary_arithmetic_v01.py": "aece6391fc538d9fef6b61eabf813441c12e9b26eae22909af312dd478e83591",
+        "outputs/continuation_20261209/Bsource_completion/arbitrary_arithmetic_checks_v01.json": "6266100a108399282e941ca77dc6032b0ef80cc2735a1dd65f1ce3a1f7be13d1",
+        "outputs/continuation_20261209/Bsource_completion/arbitrary_arithmetic_manifest_v01.json": "7a9e6d18c3844d2becb159f70a20215106fbd60b623597300cd1cccb3471df66",
+        "outputs/continuation_20261209/Bsource_completion_review/root_arbitrary_arithmetic_equation_v01.md": "fb4acae15df272a6a6b6af18eddb09b4bb4d2a58b505931fb5abba154ad57145",
+        "outputs/continuation_20261209/Bsource_completion_review/joint_arbitrary_arithmetic_adversarial_v01.md": "c2b8435559c2ba7bde03d471975078308ea7c4e68a9427dc3d1465ece44b4be7",
+        "outputs/continuation_20261209/Bsource_completion_review/joint_arbitrary_arithmetic_independent_v01.py": "1517e9b1d68abd26f14882725fe51b02bc79481add37f00e8eac25899dc681f5",
+        "outputs/continuation_20261209/Bsource_completion_review/joint_arbitrary_arithmetic_independent_v01.json": "1a962a6100d97a09e132703b875fdfd992dfe22071a6b9630596903d23f1b552",
+        "outputs/continuation_20261209/integration/BSOURCE_ARBITRARY_ARITHMETIC_GENERIC_ACCEPTANCE_v01.json": "6e9b21f837893a5414a30c3b1f56a8ee4e43832fac63dd555694a3eab4f963d3"
       },
       "review_records": [
         {
@@ -1919,14 +2489,122 @@
         {
           "path": "outputs/continuation_20261209/Bsource_general_review/adversarial_review_v01.json",
           "sha256": "14b7dbd144520c44675afac3e64eca6bf723e391f0ed91870e2406cf2bf28434"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bspectral_edge_review/root_equation_v01.json",
+          "sha256": "9cc6fca29997678e13b35530571282d90f9672cdf1e5746dbfeed22498125aa3"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bspectral_edge_review/source_adversarial_v01.json",
+          "sha256": "9f9118bffe6350a506ec0f9416540a92ad0ae6b64168fc8bb922b418039d0607"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/root_linear_v01.json",
+          "sha256": "0da974fb2c47f20a033d9e25ea4d16d0ecf584c929647cc01562b6b56683afa9"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/qedge_adversarial_v01.json",
+          "sha256": "efbdf80be5f2c7e926870e38bae065588dea2ddbd0a6d59dd551c0f95b7c30a6"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/root_sparse_v01.json",
+          "sha256": "ed69b89c4c5c6f9b3b2e85354a2a4b9187b900ea6de823965f24c467a6965ca4"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/joint_sparse_adversarial_v01.json",
+          "sha256": "a240c79feebd8ee16135532d73258e64515a606049a949b9d2165856a574c40a"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/root_critical_v01.json",
+          "sha256": "60b0e84543940243f62aec9044e263892e42cac0d3a3cb4dd5fdaace2d80f18f"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/qedge_critical_adversarial_v01.json",
+          "sha256": "5ff0c69df77763d87f67eaba96182649345e0a41972527153219cfaa8f9db7bb"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/joint_critical_witness_equation_v02.json",
+          "sha256": "7f01ddfc860e0215d3b5898ab17169619cf73069edbfda8f2ac36ec9eab909e7"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/qedge_critical_witness_adversarial_v01.json",
+          "sha256": "d49ba7bb388a30814e7e2b473402c843e7283743b89d4703495a431574a817a1"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/joint_zero_dc_equation_v01.json",
+          "sha256": "0fa6d022e7fd6779c30afc8eb7c53b27c5d95e17e8b8fe22d3dcbd83ef20fa73"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/qedge_zero_dc_adversarial_v01.json",
+          "sha256": "b523619ee91c2704a7ef389e6d6148fe041abbdad3f627456f2260f7b11ca0d9"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/root_weak_metric_equation_v01.json",
+          "sha256": "f48120c84d954aa59051a177763b2f382caa53cb6a2999cf73ffad901a7ecdad"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/qedge_weak_metric_adversarial_v01.json",
+          "sha256": "1f02b5b006f7af9ff48bf1fd9382e55f9961d76547bbfa109b3792a8414f8839"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/root_generic_phase_equation_v01.json",
+          "sha256": "ff85ec0ac5e0f5cfb1b71d0457c2164cf1717520f0da6bc3bbc4fd777fddfc74"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/qedge_generic_phase_adversarial_v01.json",
+          "sha256": "84d3d01b005f1f230a507bb012a7d0abbb6abd73496c0798e2470b16d7454105"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/root_arbitrary_arithmetic_equation_v01.json",
+          "sha256": "7e79a21a04c99c8448b81e72d868f93dbb3bfe89206ef7b1d1b33447b7ed0e98"
+        },
+        {
+          "path": "outputs/continuation_20261209/Bsource_completion_review/joint_arbitrary_arithmetic_adversarial_v01.json",
+          "sha256": "b2cb0c8a5be0d377f10e06485249621123c1eb9cd0290a3e38741140bdf498c8"
         }
       ],
       "blocking_issues": [],
-      "next_action": "继续强小除数实际系统、物理必要率和 source 有效整尾起点；独立审查新谱证书与短对数路径，局部通过不得关闭本父题。",
+      "next_action": "把BP.2真实强迫差和B3.4同物理容差深度接入统一率表；只研究尚未匹配的条目。q*、有限正c临界分支、BP.3有效全尾起点及已证source临界测试不再列待办。",
       "accepted_subresults": [
         {
           "path": "outputs/continuation_20261209/integration/BSOURCE_GENERAL_ACCEPTANCE.json",
           "sha256": "4565323a774f0c1f21fbdba776e9c7e8bac4b50716c8894b102b381ac68d2156"
+        },
+        {
+          "path": "outputs/continuation_20261209/integration/BSPECTRAL_EDGE_ACCEPTANCE_v01.json",
+          "sha256": "f7debe911e865ecd98b2b153cae7fa8a6578bce54ba74f5c4bd792333ebf186d"
+        },
+        {
+          "path": "outputs/continuation_20261209/integration/BSOURCE_LINEAR_RENEWAL_ACCEPTANCE_v01.json",
+          "sha256": "d1ec64c08b53080f6d6661324fc5544d03c128e8cf5972a94499b082269f7163"
+        },
+        {
+          "path": "outputs/continuation_20261209/integration/BSOURCE_SPARSE_DIVISORS_ACCEPTANCE_v01.json",
+          "sha256": "73cd2ca9e29d186ff066f1ab2f52a9b05cee49cf20312b93a2de8804d7180524"
+        },
+        {
+          "path": "outputs/continuation_20261209/integration/BSOURCE_CRITICAL_SADDLE_ACCEPTANCE_v01.json",
+          "sha256": "5da0f0ac827132d3d469ef0cc53717b66b3095f80d93d8b49f8df416d0b33641"
+        },
+        {
+          "path": "outputs/continuation_20261209/integration/BSOURCE_CRITICAL_LIOUVILLE_ACCEPTANCE_v01.json",
+          "sha256": "e91360c28b538a5999be465e4bed7ad9fd135cc41825654faa8846231ec3da7f"
+        },
+        {
+          "path": "outputs/continuation_20261209/integration/BSOURCE_CRITICAL_ZERO_DC_ACCEPTANCE_v01.json",
+          "sha256": "4a0ef1c1d91852a894938b457667ea4e391f5d411fa656f0463f648f29540588"
+        },
+        {
+          "path": "outputs/continuation_20261209/integration/BSOURCE_ALL_SUBLINEAR_WEAK_METRIC_ACCEPTANCE_v01.json",
+          "sha256": "a10470294143e21684e13c7693cb53a2d02b7435aea6610630b6c6820a800c03"
+        },
+        {
+          "path": "outputs/continuation_20261209/integration/BSOURCE_GENERIC_PHASE_ALL_POWERS_ACCEPTANCE_v01.json",
+          "sha256": "8f209522c289814f7fb5fc3e6181f4d3621aafbce41045eaaddd13a26ab83986"
+        },
+        {
+          "path": "outputs/continuation_20261209/integration/BSOURCE_ARBITRARY_ARITHMETIC_GENERIC_ACCEPTANCE_v01.json",
+          "sha256": "6e9b21f837893a5414a30c3b1f56a8ee4e43832fac63dd555694a3eab4f963d3"
         }
       ]
     },
@@ -2671,7 +3349,7 @@
       "question_sha256": "dbc2c2a7b2d3845a85b849bfc01e0910f199cf31fc78f9520c9075fafdf825dd",
       "answers_original_question": false,
       "scope_changed": false,
-      "answer_summary": "本阶段七份规范工作稿、覆盖索引、全量逐题状态和阶段报告已留档。A3.4 第九档、A-L2.3 固定根式轨道与冻结族、B3.6 指数条带子域等已审结论纳入适用范围。完整闭合计数 51/62；数学全覆盖与最终两名非作者审查未完成。",
+      "answer_summary": "原七卷规范稿及阶段覆盖已保存。当前原题53/62：A3.4与BP.3完整关闭，六个数学父题尚有余项。本轮12个新子包均按同版双审登记并重建准确余项；这不等于全原题覆盖或最终规范卷两名非作者终审。",
       "author_ids": [
         "chat_219d1dee-0554-8520-36c6-4603ef7912c4",
         "chat_2cb37310-a5a6-49fd-b3a9-de6b086abaab"
@@ -2693,7 +3371,7 @@
       },
       "review_records": [],
       "blocking_issues": [],
-      "next_action": "原完整合同如获新续研授权：补齐开放的八项数学原题后，冻结规范卷与最终采用状态并安排两名非作者全量终审。"
+      "next_action": "数学余项闭合后冻结七卷、逐题完整映射及采用状态，再按原合同做两名非作者全量终审；不要新增未注册的算法义务或缩小既有合同。"
     },
     {
       "id": "I0.2",
@@ -2701,7 +3379,7 @@
       "question_sha256": "dff367f95ced6a59e6fbd69ecd25d8a3e73790821af9b19ef79e858413762eee",
       "answers_original_question": false,
       "scope_changed": false,
-      "answer_summary": "已按用户公开仓库授权完成 main 与续研分支检查点同步，并更新现有 Notion；检查点02已读回 GitHub、Notion 并在干净 git archive 中验证52/62及零结构错误。当前继续研究后的最终规范稿尚未冻结，本条保持 PARTIAL，不能把阶段同步当作最终I0验收。",
+      "answer_summary": "检查点01至03已有实际公开GitHub及Notion同步回执。第四检查点新增12个经同版双审的子包，以独立检查点保存；本轮实际发布内容和服务回执以runtime/CHECKPOINT_04_PUBLICATION.json为准。原研究仍INCOMPLETE，阶段同步不等于最终规范成果同步，本条保持PARTIAL。",
       "author_ids": [],
       "primary_artifact": {
         "path": "outputs/integration/I0_SYNC_RECEIPTS.md",
@@ -2710,7 +3388,7 @@
       "required_artifacts": {},
       "review_records": [],
       "blocking_issues": [],
-      "next_action": "冻结本次最终规范状态后同步 GitHub/Notion，取得同版真实回执并完成两名非作者终验。"
+      "next_action": "完成本检查点实际同步并保存读回/服务回执；全题数学闭合后的最终冻结内容仍须按I0原合同取得同版真实同步和终验。"
     },
     {
       "id": "I0.3",
@@ -2718,7 +3396,7 @@
       "question_sha256": "4ae53a0352e461fdcd6cc37b194dc1acf53f24095bee5e68c64421b6d836ad7e",
       "answers_original_question": false,
       "scope_changed": false,
-      "answer_summary": "本阶段工作组与自动复查停止，计算、成员和 44 个委派终态已读回，机械归档由本会话完成。阶段 ZIP 的独立目录验证见包外回执；原任务的两名最终非作者与全量终验没有开展。",
+      "answer_summary": "旧停止回执仅描述旧运行。用户授权恢复后，本轮12个子包的研究和双审已完成；本轮活动、干净导出、复算和检查点收尾由对应runtime记录按实际动作登记。六个数学父题尚未闭合，不把阶段停止或干净导出当成最终研究交付。",
       "author_ids": [
         "chat_2cb37310-a5a6-49fd-b3a9-de6b086abaab"
       ],
@@ -2732,7 +3410,7 @@
       },
       "review_records": [],
       "blocking_issues": [],
-      "next_action": "本阶段停止；若恢复完整原合同，待数学和同步前置条件满足后按任务卡取得两名终验审稿人签核。"
+      "next_action": "按本平台真实状态关闭或合法交接当前活动，记录干净导出及关键复算；最终数学和同步前置条件满足后，再按原任务卡的无循环顺序完成最终ZIP、包外回执及两名终验签核。"
     }
   ]
 }

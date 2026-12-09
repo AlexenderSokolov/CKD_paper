@@ -1,0 +1,10 @@
+{
+  "rotation": "1/6",
+  "actual_metric": "g diag(2,1,1,1), g=8 log(1+2^-24)",
+  "max_history": 14,
+  "canonical_mass_bounds": 28,
+  "exact_signed_scalar_power_checks": 56,
+  "first_mark_lower_bound": "exp(-15g/2)",
+  "min_projected_to_first2_mass_at_two_highest_legal_densities_lower_millionths": 999998,
+  "finite_scope": "Backward first-site cardinality polynomials and separate forward true row powers, with signed rotating labels."
+}

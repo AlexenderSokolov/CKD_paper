@@ -1,0 +1,61 @@
+{
+  "author": "/root/research_source_04",
+  "version": "critical-saddle-v01",
+  "status": "AUTHOR_SUBMITTED_FOR_NONAUTHOR_REVIEW",
+  "original_parents": [
+    "B3.3-paths",
+    "B3.4",
+    "B3.6"
+  ],
+  "claim": "Scalar positive saddle-Hermite necessary and sufficient all-slot critical convergence test including entrance zeros; arbitrary rank-one critical-success subsequence; subexponential global divisors imply all-slot success.",
+  "outside_scope": "Analytic order not claimed decidable from unrestricted real inputs. Positive critical fluctuations on unrestricted arithmetic not unconditionally classified.",
+  "packet": [
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_completion/critical_saddle_v01.md",
+      "sha256": "ddb25a57e85c9135e7e935d5240b4e063af0aa6c6492eff2a3ff4997a5b840e1"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_completion/check_critical_saddle_v01.py",
+      "sha256": "e348a452d1829ebb9c78e4f28de1ab4ef53c50b0255214807a8824c2a6b52f47"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_completion/critical_saddle_checks_v01.json",
+      "sha256": "8418c4a301dd5117dd86c9993883acb7d026e65a214c88586e4f3fd949331cff"
+    }
+  ],
+  "dependencies": [
+    {
+      "work_relative_file": "tasks/B_DEPTH_ALL_REMAINING.md",
+      "sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6"
+    },
+    {
+      "work_relative_file": "outputs/theory/B_SOURCE_MATCHEDROW.md",
+      "sha256": "0ebb6d8f12090aa0ccb5030043d1bd55728cc732e1ea5f1530b8379ede44d44b"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_general/nonconvolution_pressure_v01.md",
+      "sha256": "ac7862820568c00bc1e382bee41d8cca0870640f22badc37651736e7a29e9d6e"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_general/signed_entrance_v01.md",
+      "sha256": "3ad519b090237db269bc2f40bbc15caec6abac4f0689c632b8a83eae47fba95c"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_general/signed_zero_slopes_v01.md",
+      "sha256": "d990864be24f0e5e53f97eab6ff45af5704e67cb8586c029a9a93ca320a1726b"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_completion/linear_renewal_v01.md",
+      "sha256": "87f10e6bf5c57dbfbcef4bc64f82b776c26c860ebc30f86b405e48b8a43535ee"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_completion/linear_renewal_manifest_v01.json",
+      "sha256": "71921ae2feea1083a01c9c9bbd44f6bff6470069116baf7e821c084e78d15ee1"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/integration/BSOURCE_GENERAL_ACCEPTANCE.json",
+      "sha256": "4565323a774f0c1f21fbdba776e9c7e8bac4b50716c8894b102b381ac68d2156"
+    }
+  ],
+  "exact_replay": "python3 -B check_critical_saddle_v01.py; compare stdout with critical_saddle_checks_v01.json"
+}

@@ -1,0 +1,65 @@
+{
+  "version": "linear-renewal-v01",
+  "author": "/root/research_source_04",
+  "status": "AUTHOR_SUBMITTED_FOR_NONAUTHOR_REVIEW",
+  "original_parents": [
+    "B3.3-paths",
+    "B3.4",
+    "B3.6"
+  ],
+  "claim": "Positive-pressure physical bounded-gap limsup for every fixed interior floor slope including mixed rational entrance zeros; local saddle-normalized lower bound at any interior amplitude zero.",
+  "outside_scope": "General low-density powers, arbitrary-arithmetic critical classification, matched row and parent closure.",
+  "packet": [
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_completion/linear_renewal_v01.md",
+      "sha256": "87f10e6bf5c57dbfbcef4bc64f82b776c26c860ebc30f86b405e48b8a43535ee"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_completion/check_linear_renewal_v01.py",
+      "sha256": "a13d389e643c6c390b4214349ca9efa9e2d600ad610f945c5b8c6f8dc9b6a039"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_completion/linear_renewal_checks_v01.json",
+      "sha256": "914991a56cd0ad5bb7b25e9e507d7a5062b7a95027357501a8ecb942e25cd656"
+    }
+  ],
+  "dependencies": [
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_general/nonconvolution_pressure_v01.md",
+      "sha256": "ac7862820568c00bc1e382bee41d8cca0870640f22badc37651736e7a29e9d6e"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_general/periodic_signed_paths_v01.md",
+      "sha256": "85fb77770d1f298191c51f50e209f5f1d20186910a7efde3b259089f34367299"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_general/signed_entrance_v01.md",
+      "sha256": "3ad519b090237db269bc2f40bbc15caec6abac4f0689c632b8a83eae47fba95c"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_general/signed_zero_slopes_v01.md",
+      "sha256": "d990864be24f0e5e53f97eab6ff45af5704e67cb8586c029a9a93ca320a1726b"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_general/all_log_signed_v01.md",
+      "sha256": "765f2a0e77550d800ac3c8d4210dd9bb01359c1478fcf0940d38f9105e9d95e8"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_general/signed_sublinear_powers_v01.md",
+      "sha256": "8f95c96298bdd6c6af5bbebf75a33ab66916a7954b782021899faabf80c79e16"
+    },
+    {
+      "work_relative_file": "outputs/theory/B_SOURCE_MATCHEDROW.md",
+      "sha256": "0ebb6d8f12090aa0ccb5030043d1bd55728cc732e1ea5f1530b8379ede44d44b"
+    },
+    {
+      "work_relative_file": "tasks/B_DEPTH_ALL_REMAINING.md",
+      "sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/integration/BSOURCE_GENERAL_ACCEPTANCE.json",
+      "sha256": "4565323a774f0c1f21fbdba776e9c7e8bac4b50716c8894b102b381ac68d2156"
+    }
+  ],
+  "exact_replay": "python3 -B check_linear_renewal_v01.py; compare stdout to linear_renewal_checks_v01.json"
+}

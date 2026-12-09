@@ -1,0 +1,52 @@
+{
+  "id": "BSOURCE_CRITICAL_ZERO_DC",
+  "parent_status": "PARTIAL",
+  "answers_original_contract": false,
+  "scope_changed": false,
+  "authors": [
+    "/root/research_source_04"
+  ],
+  "reviewers": [
+    "/root/research_joint_04",
+    "/root/research_qedge_04"
+  ],
+  "covered_questions": {
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+    "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "accepted_scope": "There exists one fixed actual nonconvolution two-output Liouville AR(2), with every physical output of zero Haar mean, whose source error at its own fixed critical slope has zero liminf and infinite limsup. Its signed physical entrance is nonzero. A separate true signed second-site dominance argument proves the lower bound; it is not inherited from a DC output.",
+  "review_records": [
+    {
+      "path": "outputs/continuation_20261209/Bsource_completion_review/joint_zero_dc_equation_v01.json",
+      "sha256": "0fa6d022e7fd6779c30afc8eb7c53b27c5d95e17e8b8fe22d3dcbd83ef20fa73"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_completion_review/qedge_zero_dc_adversarial_v01.json",
+      "sha256": "b523619ee91c2704a7ef389e6d6148fe041abbdad3f627456f2260f7b11ca0d9"
+    }
+  ],
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/Bsource_completion/critical_zero_dc_v01.md": "c101bf02c1f61921ca01b6249fa776e7582483475eff7b05cc324cf8a785e64e",
+    "outputs/continuation_20261209/Bsource_completion/check_zero_dc_switch_v01.py": "6db82c23dd5834667ccd32e88a9e27c35747a923f13b8c1ad2bbf9898dcef9c0",
+    "outputs/continuation_20261209/Bsource_completion/critical_zero_dc_checks_v01.json": "c6d3a6ccd939b73e675303a0703f684019c4d8e38568c294887a43e8a01c8cc7",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "outputs/theory/B_SOURCE_MATCHEDROW.md": "0ebb6d8f12090aa0ccb5030043d1bd55728cc732e1ea5f1530b8379ede44d44b",
+    "outputs/continuation_20261209/Bsource_general/nonconvolution_pressure_v01.md": "ac7862820568c00bc1e382bee41d8cca0870640f22badc37651736e7a29e9d6e",
+    "outputs/continuation_20261209/Bsource_general/signed_entrance_v01.md": "3ad519b090237db269bc2f40bbc15caec6abac4f0689c632b8a83eae47fba95c",
+    "outputs/continuation_20261209/Bsource_completion/critical_saddle_v01.md": "ddb25a57e85c9135e7e935d5240b4e063af0aa6c6492eff2a3ff4997a5b840e1",
+    "outputs/continuation_20261209/Bsource_completion/critical_liouville_witness_v02.md": "4403074aeb93af0bce9640c9990989b3e5ba1896064f10f0216252650e9b43df",
+    "outputs/continuation_20261209/Bsource_completion/critical_liouville_witness_manifest_v02.json": "d78ba85fa6e81cc6bb1c90aa253ec99bc3699904a113d6ee79f8d930db646d00",
+    "outputs/continuation_20261209/Bsource_completion/critical_zero_dc_manifest_v01.json": "ecea2f48834c413bfc28fd409fcf5ed823ce1e84b525332c95bbe397797c951d",
+    "outputs/continuation_20261209/Bsource_completion_review/joint_zero_dc_equation_v01.md": "70daf946468709583dabd8dba110f659f54d7620d3bf4f11d35391a373ffa121",
+    "outputs/continuation_20261209/Bsource_completion_review/joint_zero_dc_independent_v01.py": "cc1bbfc705b363c7dc96002ecf8a9d5599b32ef66131b72d0658fc6eaef9d697",
+    "outputs/continuation_20261209/Bsource_completion_review/joint_zero_dc_independent_v01.json": "c02c0148be22f6f04f0f44cc373cbb8de51eb2d0af6b0aaed579f34172c7a248",
+    "outputs/continuation_20261209/Bsource_completion_review/qedge_zero_dc_adversarial_v01.md": "96acbcd6aa40c0c15a2c05244a2f1dfb47e3ebe28a4b4117f5f0b998c6d5f699",
+    "outputs/continuation_20261209/Bsource_completion_review/qedge_zero_dc_switch_v01.py": "d62feb234e1b0c4953e3b37b786748aced578355c119b1d32d019f675a01bac4",
+    "outputs/continuation_20261209/Bsource_completion_review/qedge_zero_dc_switch_v01.json": "c2b758fbea4ece01d9ec84f8812773ab17e1ba9fe5ab3217d7a86d032d400e9a",
+    "outputs/continuation_20261209/Bsource_completion_review/qedge_critical_witness_adversarial_v01.json": "d49ba7bb388a30814e7e2b473402c843e7283743b89d4703495a431574a817a1"
+  },
+  "all_bound_hashes_verified": true,
+  "independent_implementations_replayed": true,
+  "verification_notice": "Independent mathematical reviews establish only the scope above. Finite checks do not prove asymptotics; the terminal-layer corollary has an analytic proof with no new numerical certificate."
+}

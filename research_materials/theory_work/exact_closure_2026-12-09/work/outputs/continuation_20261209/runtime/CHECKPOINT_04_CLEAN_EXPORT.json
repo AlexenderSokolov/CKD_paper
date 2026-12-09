@@ -1,0 +1,41 @@
+{
+  "scope": "Clean export of the frozen proof/navigation snapshot; later commits add this verification record and actual publication metadata. This is not the final whole-research I0 package.",
+  "tested_git_tree": "454cfd9de73484947787c8eae186b70a2255db02",
+  "archive_sha256": "1ee1ff0a1212b6066ef58d45b37edf7e2b49dc83027cdb36cf4f47f588d505e5",
+  "archive_bytes": 21227520,
+  "exported_paths": [
+    "research_materials/theory_work/exact_closure_2026-12-09",
+    "README.md",
+    "START_HERE.md",
+    "docs"
+  ],
+  "exported_file_count": 1490,
+  "gate_exit_code": 2,
+  "accepted_parents": 53,
+  "pending_parents": 9,
+  "errors": [],
+  "navigation_review_bound_files_match": true,
+  "twelve_packets_twentyfour_nonauthor_reviews_verified": true,
+  "register_idempotent_without_ledger_or_index_change": true,
+  "selected_independent_or_exact_replays": [
+    {
+      "script": "Bspectral_edge/certify_tube_v01.py",
+      "expected_certificate": "Bspectral_edge/tube_certificate_v01.json",
+      "byte_identical": true,
+      "certificate_sha256": "009150e3f48424d5943e66f97c2d8415b607ea263fc93a54b98deca139f6cd32"
+    },
+    {
+      "script": "Afamily_review/qedge_arithmetic_checks_v01.py",
+      "expected_certificate": "Afamily_review/qedge_arithmetic_checks_v01.json",
+      "byte_identical": true,
+      "certificate_sha256": "01a70c0b9c01305ada61830b871d42d284e471eafe4bef23ef79df2dc5aeb72a"
+    },
+    {
+      "script": "Bsource_completion_review/root_weak_metric_independent_v01.py",
+      "expected_certificate": "Bsource_completion_review/root_weak_metric_independent_v01.json",
+      "byte_identical": true,
+      "certificate_sha256": "71d572b6471a4921efcc9cf61f8f9691b431b7aa5fee3f2ee69fdcd78d2be8f9"
+    }
+  ],
+  "research_complete": false
+}

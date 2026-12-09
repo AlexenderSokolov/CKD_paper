@@ -1,0 +1,30 @@
+{
+  "cases": [
+    {
+      "sigma": "75/37",
+      "q0": 19007,
+      "m": 360,
+      "q": 18829,
+      "next": 462572403,
+      "checked_u_through": 18860
+    },
+    {
+      "sigma": "13/5",
+      "q0": 7351,
+      "m": 33,
+      "q": 7336,
+      "next": 11225202441,
+      "checked_u_through": 7367
+    },
+    {
+      "sigma": "23/4",
+      "q0": 26011,
+      "m": 10,
+      "q": 26003,
+      "next": 24343603843179980562896389,
+      "checked_u_through": 26034
+    }
+  ],
+  "physical_squared_norm_for_two_test_blocks": "197/72",
+  "arithmetic": "integer and Fraction, no quadratic-root oracle"
+}

@@ -1,0 +1,8 @@
+{
+  "scope": "Finite exact double counts, plus an explicit rational lower bound on the asymptotic signed bracket on 0<g<=10^-5.",
+  "genuine_quarter_turn_density_cases": 54,
+  "explicit_single_site_switches": 4097,
+  "uniform_small_scale_maximum": "1/100000",
+  "signed_bracket_lower_bound": "18792200688475160243/19994900287996760000",
+  "strictly_above_three_quarters": true
+}

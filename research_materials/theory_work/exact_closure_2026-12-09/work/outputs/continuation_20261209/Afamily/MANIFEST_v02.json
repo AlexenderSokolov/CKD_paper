@@ -1,0 +1,27 @@
+{
+  "author": "/root",
+  "question_id": "A-L2.3",
+  "question_sha256": "545349d87ac7d7d684c7562995c7007311256c317bdc3f04c5cce6ce44787fd5",
+  "state": "AUTHOR_CANDIDATE",
+  "answers_original_contract": false,
+  "scope_changed": false,
+  "scope": "All-integer frozen-family envelope M_N^(2 sigma)/N for sigma>2 and displayed fixed geometry and kappa range; original radical endpoint and other tuples remain open.",
+  "artifacts": {
+    "outputs/continuation_20261209/Afamily/check_construction_v01.json": "2cf6a769d30e52ac3255e9e65cae005f0ea49e3293686a82949036c37de1966d",
+    "outputs/continuation_20261209/Afamily/check_construction_v01.py": "1c80ce5c5ab50c5070f851b04ea61355cca43a5ac85a787dee3e5b6fe4850c17",
+    "outputs/continuation_20261209/Afamily/general_sigma_v02.md": "89cbbc01bbe6c0b6ca96f597ebe9deda22903cc10fc43df089e8d9cafb08aa76"
+  },
+  "dependencies": {
+    "tasks/A_L1_L2_ALL_REMAINING.md": "a0349d35f28a6b4b387a4add98354ede3f41ebca27d7d36b8246a7cb92aeab72",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "outputs/theory/A_L2_two_frequency_target_tail_remainders.md": "ffa9cc65a1b60aead0f7c668b1510354ae3b6a0dddf7bbc11bd14f6952051301",
+    "outputs/theory/A_L2_frozen_sigma3_all_integer_envelope.md": "0c4a5bfad0de04d1f44d5cd702f53d7e979f7e7d545cee31903939fdcc6d7098",
+    "outputs/theory/A_L2_sigma_gt_two_arithmetic_failover.md": "176ccfb22e4c24362ab18a51451b52afab13ff87d707eda8a3ffa341f1cf40ff"
+  },
+  "version": 2,
+  "revision": "Optional effective selection now uses computable rational kappa_max; existence theorem and mathematical scope unchanged.",
+  "prior_version": {
+    "path": "outputs/continuation_20261209/Afamily/MANIFEST_v01.json",
+    "sha256": "45638e4b6fcec613c460993392ad44ac21f12c319445f58a0ff1bae850971516"
+  }
+}

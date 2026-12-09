@@ -1,0 +1,37 @@
+{
+  "reviewer": "/root/research_source_04",
+  "author": "/root/research_qedge_04",
+  "review_type": "independent adversarial review",
+  "decision": "ACCEPT_SUBTHEOREM",
+  "answers_original_contract": false,
+  "parent": "B3.6",
+  "question_sha256": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8",
+  "scope": "Fixed cubic AR(2), actual frozen mixed metric, physical first output. Actual Haar spectral lower endpoint zero, physical q*=1, cubic inverse-moment divergence, all fixed logarithmic-depth doubled-window exponent zero and quantitative subsequence lower consequence.",
+  "bound_author_manifest": {
+    "outputs/continuation_20261209/Bspectral_edge/dependency_manifest_v01.json": "1b64ca251050d798216008bac0ac94f0515317d66177926edc634b600679eae4"
+  },
+  "verified_artifacts": {
+    "outputs/continuation_20261209/Bspectral_edge/physical_spectral_edge_v01.md": "8da24c7593ef85b6eb18da1a3bbbe50e7e4402f624528e48698268d836fe8b0b",
+    "outputs/continuation_20261209/Bspectral_edge/certify_tube_v01.py": "7b8963c4b6ed61bf8692fdd970e78eb783ab20d5b77bca31e6b6124bf13e5144",
+    "outputs/continuation_20261209/Bspectral_edge/tube_certificate_v01.json": "009150e3f48424d5943e66f97c2d8415b607ea263fc93a54b98deca139f6cd32"
+  },
+  "verified_dependencies": {
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "outputs/theory/B_METRIC_ORBIT.md": "d13efa2d2b619f3c7cad862004bed4db825c506ffcbf1c35a7a953093a576880",
+    "outputs/theory/B3_fixed_nonconformal_high_frequency_compact.md": "ad3cadb0f8bb95a7d3fd4a515d660e9808a53c7b83ca8d918d81923902f3d62a",
+    "outputs/theory/B3_physical_short_log_window_rate.md": "ba5f6503d2f80fd38fef672006c47b66aba5287eb54092d4c8823577c6458388",
+    "outputs/continuation_20261209/Bspectral/report.md": "cb8f79f5b3488ea2a7ff7838826bc3dfb7be3c459e54eef41f4e292a44ac9e31",
+    "outputs/continuation_20261209/Bwindow/short_log_half_window_v01.md": "bb215dc399e424091df58115199c3e7611615ef501554afe9d0eb318d0db8b35",
+    "outputs/continuation_20261209/Bwindow/dependency_manifest_v01.json": "7bf3b6a52124ddb8ce6a5b3e0a3817632f13a36f29210fa02af22fab0782405d",
+    "outputs/continuation_20261209/Bwindow/ACCEPTED_SCOPE.md": "320f64522b95576d4ff204a4a21419269382530dd824aea140bd8224384280bd",
+    "outputs/continuation_20261209/integration/BWINDOW_ACCEPTANCE.json": "f0ce3306ddb59cdcbe9402aa786b388c0985148391efdf59a340df99ecf28249",
+    "outputs/continuation_20261209/next/TASK_SPECTRAL.md": "f887447c0f90acd05f1481fe8423f116f81d51393f58e3149a4c85609ae6f7ff"
+  },
+  "review_artifacts": {
+    "outputs/continuation_20261209/Bspectral_edge_review/source_adversarial_v01.md": "42da5b7cf02764668144a94cef3b04e18174cefb71137701ba6d5d41845d3845",
+    "outputs/continuation_20261209/Bspectral_edge_review/source_adversarial_tube_v01.py": "c3ec806d8d282aed7c1f3e6112a9bd854d1beb8edf473b4df97cadce23c1df99",
+    "outputs/continuation_20261209/Bspectral_edge_review/source_adversarial_tube_v01.json": "f2b48e048163f656559b30c8a9e60a3a5d9f8ecaab4df39645d8149665de002e"
+  },
+  "replay": "Exact author-output replay and independent source-plane tube certificate both pass."
+}

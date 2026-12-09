@@ -1,0 +1,48 @@
+{
+  "finite_field_prime": 65521,
+  "cases": [
+    {
+      "rotation": "1/6",
+      "d": 3,
+      "root_mod_prime": 16674,
+      "actual_nonzero_top_coefficient_mod_prime": 40780,
+      "rotation_interval": "1/10 < rotation < 1/5"
+    },
+    {
+      "rotation": "1/7",
+      "d": 7,
+      "root_mod_prime": 5862,
+      "actual_nonzero_top_coefficient_mod_prime": 9258,
+      "rotation_interval": "1/10 < rotation < 1/5"
+    },
+    {
+      "rotation": "1/8",
+      "d": 4,
+      "root_mod_prime": 57852,
+      "actual_nonzero_top_coefficient_mod_prime": 47389,
+      "rotation_interval": "1/10 < rotation < 1/5"
+    },
+    {
+      "rotation": "1/9",
+      "d": 9,
+      "root_mod_prime": 7315,
+      "actual_nonzero_top_coefficient_mod_prime": 26397,
+      "rotation_interval": "1/10 < rotation < 1/5"
+    },
+    {
+      "rotation": "2/13",
+      "d": 13,
+      "root_mod_prime": 18632,
+      "actual_nonzero_top_coefficient_mod_prime": 25721,
+      "rotation_interval": "1/10 < rotation < 1/5"
+    },
+    {
+      "rotation": "2/15",
+      "d": 15,
+      "root_mod_prime": 47505,
+      "actual_nonzero_top_coefficient_mod_prime": 30246,
+      "rotation_interval": "1/10 < rotation < 1/5"
+    }
+  ],
+  "scope": "Top-metric-order cyclic eigenbranch mixed derivative checked at six rational rotations inside the required interval; the general conclusion and final irrational selection are analytic."
+}

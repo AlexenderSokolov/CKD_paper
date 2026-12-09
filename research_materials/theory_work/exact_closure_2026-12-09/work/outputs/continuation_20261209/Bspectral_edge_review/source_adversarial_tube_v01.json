@@ -1,0 +1,23 @@
+{
+  "scope": "Independent rational lower bound for Re(e^4 d) on the correlated boundary.",
+  "grouping": "One source plane per Laurent product; direct convolution in both query indices.",
+  "scale": 10000000000,
+  "radius": "17/8",
+  "mode_limits": [
+    13,
+    7,
+    6
+  ],
+  "power_series_inclusive_depth": 14,
+  "counts_by_source_plane": [
+    2256,
+    2256
+  ],
+  "source_index_bound": 17,
+  "center_lower_1e8": 580933664,
+  "off_mode_upper_1e8": 523535775,
+  "kernel_tail_upper_1e8": 164791,
+  "source_weight_error_upper_1e8": 26,
+  "real_part_lower_1e8": 57233073,
+  "zero_free_test": "PASS"
+}

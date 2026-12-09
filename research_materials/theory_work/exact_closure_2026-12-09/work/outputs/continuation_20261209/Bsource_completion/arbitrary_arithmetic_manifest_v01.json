@@ -1,0 +1,49 @@
+{
+  "author": "/root/research_source_04",
+  "version": "arbitrary-arithmetic-generic-v01",
+  "status": "AUTHOR_SUBMITTED_FOR_NONAUTHOR_REVIEW",
+  "original_parents": [
+    "B3.3-paths",
+    "B3.4",
+    "B3.6"
+  ],
+  "claim": "Arbitrary arithmetic and fixed actual metric on a connected compact finite-frequency closure: for each prescribed c log T or c T^beta, beta<1, Haar-almost every fixed original initial phase has limsup log physical norm / [L log(T/L)] =1. Two adjacent common-start true slots achieve that log rate in Haar measure on any genuine common-depth pair.",
+  "outside_scope": "No all-slot conclusion or every-initial-pair conclusion. The almost-everywhere set may depend on the fixed schedule.",
+  "packet": [
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_completion/arbitrary_arithmetic_generic_v01.md",
+      "sha256": "e7127d32c45ad6edef3dafd0c69faa90125f22ac1b3373a24cb84690caec688e"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_completion/check_arbitrary_arithmetic_v01.py",
+      "sha256": "aece6391fc538d9fef6b61eabf813441c12e9b26eae22909af312dd478e83591"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_completion/arbitrary_arithmetic_checks_v01.json",
+      "sha256": "6266100a108399282e941ca77dc6032b0ef80cc2735a1dd65f1ce3a1f7be13d1"
+    }
+  ],
+  "dependencies": [
+    {
+      "work_relative_file": "tasks/B_DEPTH_ALL_REMAINING.md",
+      "sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6"
+    },
+    {
+      "work_relative_file": "outputs/theory/B_SOURCE_MATCHEDROW.md",
+      "sha256": "0ebb6d8f12090aa0ccb5030043d1bd55728cc732e1ea5f1530b8379ede44d44b"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_general/nonconvolution_pressure_v01.md",
+      "sha256": "ac7862820568c00bc1e382bee41d8cca0870640f22badc37651736e7a29e9d6e"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_completion/all_powers_weak_metric_v01.md",
+      "sha256": "b889233f5a9b6eb3fb9a0065878a9ce582573dcf4731c31d8066746222c075df"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_completion/weak_metric_manifest_v01.json",
+      "sha256": "001587e930f62b8e68bbaf0f565371e85e7970492f99fe3a1248fd3c3eefe4e3"
+    }
+  ],
+  "exact_replay": "python3 -B check_arbitrary_arithmetic_v01.py; compare stdout with arbitrary_arithmetic_checks_v01.json"
+}

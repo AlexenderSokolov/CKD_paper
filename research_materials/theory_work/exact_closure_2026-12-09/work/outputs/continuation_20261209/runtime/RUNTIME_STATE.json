@@ -1,42 +1,43 @@
 {
   "run_id": "chatgpt-ckd-research-20261209",
-  "state": "CHECKPOINT_03_PUBLISHED_RESEARCH_INCOMPLETE",
+  "state": "CHECKPOINT_04_PUBLISHING",
   "controller": "/root",
   "baseline_accepted": 51,
   "baseline_pending": 11,
   "activities": [
     {
       "agent": "/root",
-      "role": "controller and independent equation review",
-      "task": "publish accepted checkpoint, verify exact Git tree, synchronize Notion and report unresolved contracts",
-      "state": "DELIVERING_REPORT"
+      "role": "controller",
+      "task": "integration, verification, GitHub and Notion publication",
+      "state": "ACTIVE"
     },
     {
-      "agent": "/root/review_bnecessary",
-      "role": "independent checkpoint consistency audit",
-      "task": "current navigation, contract scope and receipts",
+      "agent": "/root/research_qedge_04",
+      "role": "independent reviewer",
+      "task": "final current navigation and scope consistency",
       "state": "COMPLETED"
     },
     {
-      "agent": "/root/research_buniversal_finish",
-      "role": "author",
-      "task": "signed tail, prefix maximal theorem and conditional stability reduction",
-      "state": "COMPLETED",
-      "mathematical_parent_complete": false
+      "agent": "/root/research_joint_04",
+      "role": "author and independent reviewer on separate packets",
+      "state": "COMPLETED"
     },
     {
-      "agent": "/root/review_buniversal_finish_fresh",
-      "role": "independent adversarial reviewer",
-      "task": "two unconditional scoped theorems and conditional implication",
+      "agent": "/root/research_source_04",
+      "role": "author and independent reviewer on separate packets",
       "state": "COMPLETED"
     }
   ],
   "next_actions": [
-    "Read integration/REMAINING_CONTRACT_AUDIT_v01.md and current accepted scopes; do not reopen A3.4 or BP.3",
-    "Decide the fixed radical infinite critical constant, exact valley rate and uncovered fixed-family rates",
-    "Control the actual matched-row signed intermediate band or construct a single fixed-system physical counterexample; J is an unproved sufficient route",
-    "Resolve the remaining general signed-source low-density, power and critical cases and same-physical-tolerance comparisons",
-    "Complete original I0 contracts only when their mathematical and final-runtime prerequisites hold"
+    "判定固定根式inf_Q Q²d(Q)是否正、[3/2,2]内的精确低谷指数；逐组扩展Afamily的κ/几何域及σ=2。不要重复有限高度扫描或单位扭转来冒充无限证明。",
+    "补未覆盖增长域的同轨道真实强迫差及原指定路径接口；声称紧或不可改进须同系统、同目标、同量词的强迫差下界。物理总误差窗口下界不等于强迫差下界。",
+    "逐项处理source指定例外初相、未覆盖分量和更强逐槽量词；matched row处理原指定对数、幂和线性路径的实际末槽。临界测试、q*=1和几乎处处推广不要重复列作未知。",
+    "证明一般matched row原末槽对所有T,L→∞联合路径收敛，或构造一个固定系统的真实违例路径。J路线失败不能直接作为反例；不能移到相邻好层代替原调度。",
+    "针对增长前缀在同一系统、同一实际G、同一末槽物理读数、同一容差下配对必要与充分深度；保留固定点底噪与相消。不要把永久精确终止或一条路径反例当最小容差深度。",
+    "把BP.2真实强迫差和B3.4同物理容差深度接入统一率表；只研究尚未匹配的条目。q*、有限正c临界分支、BP.3有效全尾起点及已证source临界测试不再列待办。",
+    "数学余项闭合后冻结七卷、逐题完整映射及采用状态，再按原合同做两名非作者全量终审；不要新增未注册的算法义务或缩小既有合同。",
+    "完成本检查点实际同步并保存读回/服务回执；全题数学闭合后的最终冻结内容仍须按I0原合同取得同版真实同步和终验。",
+    "按本平台真实状态关闭或合法交接当前活动，记录干净导出及关键复算；最终数学和同步前置条件满足后，再按原任务卡的无循环顺序完成最终ZIP、包外回执及两名终验签核。"
   ],
   "research_complete": false,
   "completed_recovery_actions": [
@@ -65,15 +66,15 @@
     "B3.3-paths/arithmetic-free-density-one-log-and-power-convergence",
     "B3.3-universal/conditional-sandwich-implication-J-unproved"
   ],
-  "snapshot_notice": "This is a point-in-time delivery snapshot. Child research and review tasks are complete; no background continuation is scheduled. Remaining mathematical questions are unsolved, not running silently. The controller is publishing the receipt and returning its report; this is not final I0 closure.",
+  "snapshot_notice": "Checkpoint04 integration after twelve new double-reviewed mathematical subresults. The remaining original mathematics is incomplete.",
   "current_accepted": 53,
   "current_pending": 9,
   "newly_closed_parent_questions": [
     "BP.3",
     "A3.4"
   ],
-  "as_of": "2026-12-09 Asia/Shanghai",
-  "controller_phase": "deliver self-contained report",
+  "as_of": "2026-12-10T00:59:33.986403+08:00",
+  "controller_phase": "clean export verified; publish reviewed snapshot and record real synchronization",
   "background_continuation_scheduled": false,
   "remaining_mathematical_questions": [
     "A-L2.3",
@@ -86,12 +87,31 @@
   "active_child_agents": [],
   "known_active_computation_sessions": [],
   "independent_checkpoint_review": {
-    "path": "outputs/continuation_20261209/integration/CHECKPOINT_03_REVIEW.json",
-    "sha256": "a0377fae1049d970326d1d14f4e68b2bf4f976ead218f94dbbc7da9ba850f787"
+    "path": "outputs/continuation_20261209/integration_review/navigation_checkpoint04_qedge_v01.json",
+    "sha256": "023d66d48b9cc40493eed061acce0ad6be069950f690f9459ef2ea0dbf14f2c7"
   },
   "controller_active_at_snapshot": true,
-  "publication_receipt": {
+  "accepted_packets_this_checkpoint": [
+    "AFAMILY_GENERAL_SIGMA",
+    "BSPECTRAL_EDGE",
+    "BSOURCE_LINEAR_RENEWAL",
+    "BSOURCE_SPARSE_DIVISORS",
+    "BSOURCE_CRITICAL_SADDLE",
+    "BJOINT_BOUNDARY_RESPONSE",
+    "BJOINT_TERMINAL_LAYER_MEANS",
+    "BSOURCE_CRITICAL_LIOUVILLE",
+    "BSOURCE_CRITICAL_ZERO_DC",
+    "BSOURCE_ALL_SUBLINEAR_WEAK_METRIC",
+    "BSOURCE_GENERIC_PHASE_ALL_POWERS",
+    "BSOURCE_ARBITRARY_ARITHMETIC_GENERIC"
+  ],
+  "previous_publication_receipt": {
     "path": "outputs/continuation_20261209/runtime/CHECKPOINT_03_PUBLICATION.json",
     "sha256": "083444f8536ccb9bc7ef70653736f91ec4b00beb1ed4913d284e47cba1da8d47"
+  },
+  "publication_status": "PENDING_ACTUAL_CHECKPOINT_04_SYNC",
+  "clean_export_receipt": {
+    "path": "outputs/continuation_20261209/runtime/CHECKPOINT_04_CLEAN_EXPORT.json",
+    "sha256": "0b32b191c6a0c0d0fc195ea18de25277f5e5f68d7fff48d7deaf3e4188defd7e"
   }
 }

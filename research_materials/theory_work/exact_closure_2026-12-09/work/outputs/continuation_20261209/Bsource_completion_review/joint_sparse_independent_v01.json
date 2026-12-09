@@ -1,0 +1,14 @@
+{
+  "physical_ar2": "x[t+1]=x[t]-x[t-1], G=log(2)*((3,1),(1,2)), initial (1,0)",
+  "verdict": "PASS",
+  "counts": {
+    "independent_leading_coefficient_coordinates": 48,
+    "mixed_character_divisor_interval_bounds": 11206,
+    "nonzero_omitted_slot_contributions": 298,
+    "paired_constant_and_nonconstant_box_checks": 240,
+    "pure_torsion_bounds": 50,
+    "raw_and_signed_slot_checks": 624,
+    "simultaneous_power_exponents": 12,
+    "true_label_moment_lower_checks": 7
+  }
+}

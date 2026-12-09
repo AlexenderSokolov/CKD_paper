@@ -1,0 +1,13 @@
+{
+  "verdict": "PASS",
+  "actual_system": "scalar AR(2) (6/5,-1), rotation (3+4i)/5, metric diag(1/16,1/8)",
+  "connected_circle": "rational trace 6/5 is not an algebraic integer, hence rotation is not a root of unity",
+  "finite_checks": {
+    "identity_enclosures": 342,
+    "adjacent_mandatory_mass_ratio_checks": 285,
+    "uniform_coefficient_lower_bounds": 132,
+    "two_start_anchor_lower_bounds": 132
+  },
+  "maximum_absolute_deletion_defect_enclosure_width": "<2^(-80)",
+  "exponential_evaluation": "degree 36 rational Taylor with outward interval and 3/37! error"
+}

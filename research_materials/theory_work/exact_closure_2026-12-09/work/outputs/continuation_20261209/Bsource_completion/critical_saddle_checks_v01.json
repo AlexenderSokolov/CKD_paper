@@ -1,0 +1,7 @@
+{
+  "scope": "Finite rational optimizer checks on a true constant orbit and exact checks of the return-grid lemma. No finite check proves (2).",
+  "exact_optimizer_slots": 70,
+  "neighbor_saddle_squared_ratio_checks": 69,
+  "max_symmetric_ratio_upper_integer": 9,
+  "exact_circle_return_cases": 640
+}

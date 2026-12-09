@@ -1,0 +1,195 @@
+{
+  "baseline_commit": "1ff13e825439f7e4a79a5dc6f920ba87da55a28a",
+  "registered_parents": 62,
+  "accepted_parents": 53,
+  "new_parent_closures": 0,
+  "accepted_packets": [
+    {
+      "id": "AFAMILY_GENERAL_SIGMA",
+      "parents": [
+        "A-L2.3"
+      ],
+      "scope": "For every fixed sigma>2, 0<kappa<=7(sigma-2)/(960(sigma-1)) and the displayed original physical geometry bounds, the fixed-family all-integer supremum is comparable to M_N^(2 sigma)/N. This includes and extends the previous sigma=3 family; it does not determine the fixed radical endpoint or valleys.",
+      "acceptance": {
+        "path": "outputs/continuation_20261209/integration/AFAMILY_GENERAL_SIGMA_ACCEPTANCE_v01.json",
+        "sha256": "4a7ca37d4de7a9c0f6f82222ac9e0dec5cf5be4790e43d69300b187129a899c0"
+      },
+      "manuscripts": [
+        "outputs/continuation_20261209/Afamily/general_sigma_v02.md"
+      ]
+    },
+    {
+      "id": "BSPECTRAL_EDGE",
+      "parents": [
+        "B3.6"
+      ],
+      "scope": "For the frozen cubic actual mixed metric and first physical output, q*=1, y is not in ran A^(3/2), and the inverse third spectral moment diverges. Every fixed positive logarithmic-depth window error tends to zero with logarithmic exponent zero; the displayed inverse-logarithmic subsequence bound holds.",
+      "acceptance": {
+        "path": "outputs/continuation_20261209/integration/BSPECTRAL_EDGE_ACCEPTANCE_v01.json",
+        "sha256": "f7debe911e865ecd98b2b153cae7fa8a6578bce54ba74f5c4bd792333ebf186d"
+      },
+      "manuscripts": [
+        "outputs/continuation_20261209/Bspectral_edge/physical_spectral_edge_v01.md"
+      ]
+    },
+    {
+      "id": "BSOURCE_LINEAR_RENEWAL",
+      "parents": [
+        "B3.3-paths",
+        "B3.4",
+        "B3.6"
+      ],
+      "scope": "At every fixed interior floor-linear slope of positive actual pressure, all nonzero physical systems have bounded gaps between slots with the full positive exponential rate. This removes mixed rational entrance-zero exceptions. The local saddle-normalized block lower bound holds at every interior entrance zero.",
+      "acceptance": {
+        "path": "outputs/continuation_20261209/integration/BSOURCE_LINEAR_RENEWAL_ACCEPTANCE_v01.json",
+        "sha256": "d1ec64c08b53080f6d6661324fc5544d03c128e8cf5972a94499b082269f7163"
+      },
+      "manuscripts": [
+        "outputs/continuation_20261209/Bsource_completion/linear_renewal_v01.md"
+      ]
+    },
+    {
+      "id": "BSOURCE_SPARSE_DIVISORS",
+      "parents": [
+        "B3.3-paths",
+        "B3.4",
+        "B3.6"
+      ],
+      "scope": "Unbounded good finite inverse-divisor cutoffs Psi(Q)<=D Q^tau give true signed source divergent subsequences on every positive logarithmic path and beta<1/(tau+2). Every rank-one irrational rotation, including arbitrary Liouville angles and finite components, supplies tau=1, hence all beta<1/3. Sparse cutoffs do not give every-late-window assertions.",
+      "acceptance": {
+        "path": "outputs/continuation_20261209/integration/BSOURCE_SPARSE_DIVISORS_ACCEPTANCE_v01.json",
+        "sha256": "73cd2ca9e29d186ff066f1ab2f52a9b05cee49cf20312b93a2de8804d7180524"
+      },
+      "manuscripts": [
+        "outputs/continuation_20261209/Bsource_completion/sparse_divisors_v01.md"
+      ]
+    },
+    {
+      "id": "BSOURCE_CRITICAL_SADDLE",
+      "parents": [
+        "B3.3-paths",
+        "B3.4",
+        "B3.6"
+      ],
+      "scope": "At critical pressure, true all-integer convergence is equivalent to the positive saddle-Hermite criterion J_T->0 at every analytic entrance order. Subexponential inverse divisors give all-slot success. Every rank-one irrational with p components gives critical success along T=pq_n+1. The exact analytic order is not claimed computable from unrestricted real inputs; unrestricted positive fluctuations are not classified.",
+      "acceptance": {
+        "path": "outputs/continuation_20261209/integration/BSOURCE_CRITICAL_SADDLE_ACCEPTANCE_v01.json",
+        "sha256": "5da0f0ac827132d3d469ef0cc53717b66b3095f80d93d8b49f8df416d0b33641"
+      },
+      "manuscripts": [
+        "outputs/continuation_20261209/Bsource_completion/critical_saddle_v01.md"
+      ]
+    },
+    {
+      "id": "BJOINT_BOUNDARY_RESPONSE",
+      "parents": [
+        "B3.3-universal",
+        "B3.3-paths"
+      ],
+      "scope": "For every fixed physical system and actual metric, the projected true boundary drive H_T/T and its v derivative vanish for |v|->infinity, |v|/T->0; the scalar response tends uniformly to zero at large boundary frequency. Each bounded-ratio annulus vanishes, and the signed central window extends to sqrt(L) g_L with g_L->infinity. An unbounded number of intermediate annuli remains open.",
+      "acceptance": {
+        "path": "outputs/continuation_20261209/integration/BJOINT_BOUNDARY_RESPONSE_ACCEPTANCE_v01.json",
+        "sha256": "06f3af6c6fb808216eef004773342c6ac0f6fa98f955edc6ea861118fa86e78e"
+      },
+      "manuscripts": [
+        "outputs/continuation_20261209/Bjoint_stability/imaginary_axis_drive_v01.md"
+      ]
+    },
+    {
+      "id": "BJOINT_TERMINAL_LAYER_MEANS",
+      "parents": [
+        "B3.3-universal",
+        "B3.3-paths"
+      ],
+      "scope": "For every late terminal T, even on any sparse terminal subsequence, physical mean-square error across N<=L<=CN vanishes jointly as T,N->infinity. The assertion holds for every adaptively selected subset of at least delta_N N depths for one fixed-system delta_N down to zero. One prescribed exceptional depth at each terminal is still not excluded.",
+      "acceptance": {
+        "path": "outputs/continuation_20261209/integration/BJOINT_TERMINAL_LAYER_MEANS_ACCEPTANCE_v01.json",
+        "sha256": "16e88c68615de9ebd13f4f669352b0da65461977e3f0aa2c7cc84cf2eee174f5"
+      },
+      "manuscripts": [
+        "outputs/continuation_20261209/Bjoint_stability/terminal_layer_means_v01.md"
+      ]
+    },
+    {
+      "id": "BSOURCE_CRITICAL_LIOUVILLE",
+      "parents": [
+        "B3.3-paths",
+        "B3.4",
+        "B3.6"
+      ],
+      "scope": "There exists one fixed actual nonconvolution Liouville AR(2) with a DC coordinate and rotating pair, one fixed metric and initial phase, whose source error at its own critical floor-linear slope has zero physical liminf and infinite limsup, including unbounded absolute DC-coordinate spikes. This is a nonconstructive existence theorem, not a classification of each prescribed Liouville system.",
+      "acceptance": {
+        "path": "outputs/continuation_20261209/integration/BSOURCE_CRITICAL_LIOUVILLE_ACCEPTANCE_v01.json",
+        "sha256": "e91360c28b538a5999be465e4bed7ad9fd135cc41825654faa8846231ec3da7f"
+      },
+      "manuscripts": [
+        "outputs/continuation_20261209/Bsource_completion/critical_liouville_witness_v02.md"
+      ]
+    },
+    {
+      "id": "BSOURCE_CRITICAL_ZERO_DC",
+      "parents": [
+        "B3.3-paths",
+        "B3.4",
+        "B3.6"
+      ],
+      "scope": "There exists one fixed actual nonconvolution two-output Liouville AR(2), with every physical output of zero Haar mean, whose source error at its own fixed critical slope has zero liminf and infinite limsup. Its signed physical entrance is nonzero. A separate true signed second-site dominance argument proves the lower bound; it is not inherited from a DC output.",
+      "acceptance": {
+        "path": "outputs/continuation_20261209/integration/BSOURCE_CRITICAL_ZERO_DC_ACCEPTANCE_v01.json",
+        "sha256": "4a0ef1c1d91852a894938b457667ea4e391f5d411fa656f0463f648f29540588"
+      },
+      "manuscripts": [
+        "outputs/continuation_20261209/Bsource_completion/critical_zero_dc_v01.md"
+      ]
+    },
+    {
+      "id": "BSOURCE_ALL_SUBLINEAR_WEAK_METRIC",
+      "parents": [
+        "B3.3-paths",
+        "B3.4",
+        "B3.6"
+      ],
+      "scope": "For every fixed Diophantine circle rotation there is g0(alpha)>0 such that every fixed actual G=g diag(2,1,1,1), 0<g<g0(alpha), and every fixed initial phase have true signed two-output source norm tending to infinity at every late slot whenever log T << L(T) << T. In particular this covers all fixed c>0 and 0<beta<1. The metric is fixed, the target is the stated physical rotating pair, and no all-metric or Liouville extension is asserted.",
+      "acceptance": {
+        "path": "outputs/continuation_20261209/integration/BSOURCE_ALL_SUBLINEAR_WEAK_METRIC_ACCEPTANCE_v01.json",
+        "sha256": "a10470294143e21684e13c7693cb53a2d02b7435aea6610630b6c6820a800c03"
+      },
+      "manuscripts": [
+        "outputs/continuation_20261209/Bsource_completion/all_powers_weak_metric_v01.md"
+      ]
+    },
+    {
+      "id": "BSOURCE_GENERIC_PHASE_ALL_POWERS",
+      "parents": [
+        "B3.3-paths",
+        "B3.4",
+        "B3.6"
+      ],
+      "scope": "On any fixed connected finite-frequency orbit closure with actual SPD metric, nonzero physical output and subexponential inverse divisors, every fixed initial phase outside one proper real analytic zero set has all-slot source divergence on every log T << L(T) << T schedule. The same zero set works for all such paths. If the actual Gaussian Perron mean of the gauged physical mark is nonzero, there is no exceptional phase. Prescribed phases in the zero set and stronger Liouville arithmetic are not decided.",
+      "acceptance": {
+        "path": "outputs/continuation_20261209/integration/BSOURCE_GENERIC_PHASE_ALL_POWERS_ACCEPTANCE_v01.json",
+        "sha256": "8f209522c289814f7fb5fc3e6181f4d3621aafbce41045eaaddd13a26ab83986"
+      },
+      "manuscripts": [
+        "outputs/continuation_20261209/Bsource_completion/generic_phase_all_powers_v01.md"
+      ]
+    },
+    {
+      "id": "BSOURCE_ARBITRARY_ARITHMETIC_GENERIC",
+      "parents": [
+        "B3.3-paths",
+        "B3.4",
+        "B3.6"
+      ],
+      "scope": "Without any inverse-divisor hypothesis, on any connected positive-dimensional compact finite-frequency closure with fixed actual SPD metric and nonzero physical output, each previously fixed positive logarithmic or sublinear-power schedule has limsup log norm/[L log(T/L)] = 1 for Haar-almost every fixed initial phase. The exceptional null set may depend on the prescribed path. A same-start two-slot maximum has rate one in Haar measure on genuine equal-depth pairs. No all-slot or every-initial-phase conclusion follows.",
+      "acceptance": {
+        "path": "outputs/continuation_20261209/integration/BSOURCE_ARBITRARY_ARITHMETIC_GENERIC_ACCEPTANCE_v01.json",
+        "sha256": "6e9b21f837893a5414a30c3b1f56a8ee4e43832fac63dd555694a3eab4f963d3"
+      },
+      "manuscripts": [
+        "outputs/continuation_20261209/Bsource_completion/arbitrary_arithmetic_generic_v01.md"
+      ]
+    }
+  ],
+  "research_complete": false
+}

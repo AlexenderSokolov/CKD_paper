@@ -6,6 +6,8 @@
 
 用户已委托当前 agent 直接执行。最新证明、区间证书、独立审查和研究检查点见 **[2026-12-09 续研结果](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/README.md)**。新结果在 `research/continuation-20261209` 分支保存，原题仍按冻结合同验收。本分支已有合法增量，核验使用 `python3 -B tools/verify_handoff.py --phase resume`；以下 `intake` 命令仅针对原始交接基线。
 
+第四检查点已新增12个同版双审子结果，原题仍53/62。先读[当前未解题与已排除待办](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v02.md)，再进入原任务卡。尤其不要继续把q*、source混合正压力例外或A3.4旧区间当作未解。
+
 ## 先建立整体理解
 
 | 顺序 | 文件 | 读完应知道什么 |
@@ -26,7 +28,7 @@
 | C：L3/L4 等 | 21/21 | 复用已审结果并做最终整编 |
 | I0：统一交付 | 0/3 | I0.1、I0.2、I0.3 |
 
-当前 **53/62** 是冻结原题的证据结构验收数。研究状态仍为 **INCOMPLETE**。本次完整关闭 A3.4 和 BP.3，其余新结果按子定理登记；余下 6 项数学和 3 项整合。依据为 [当前账本](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/CLOSURE_LEDGER.json) 与 [新检查记录](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/runtime/CHECKPOINT_03_GATE.json)。原交接的 51/62 基线保留作历史。
+当前 **53/62** 是冻结原题的证据结构验收数。研究状态仍为 **INCOMPLETE**。本次完整关闭 A3.4 和 BP.3，其余新结果按子定理登记；余下 6 项数学和 3 项整合。依据为 [当前账本](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/CLOSURE_LEDGER.json) 与 [新检查记录](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/runtime/CHECKPOINT_04_GATE.json)。原交接的 51/62 基线保留作历史。
 
 ## 克隆与首次检查
 

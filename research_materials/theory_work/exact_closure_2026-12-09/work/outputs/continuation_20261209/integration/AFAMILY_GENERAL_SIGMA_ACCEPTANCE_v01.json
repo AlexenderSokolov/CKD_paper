@@ -1,0 +1,49 @@
+{
+  "id": "AFAMILY_GENERAL_SIGMA",
+  "parent_status": "PARTIAL",
+  "answers_original_contract": false,
+  "scope_changed": false,
+  "authors": [
+    "/root"
+  ],
+  "reviewers": [
+    "/root/research_source_04",
+    "/root/research_qedge_04"
+  ],
+  "covered_questions": {
+    "A-L2.3": "545349d87ac7d7d684c7562995c7007311256c317bdc3f04c5cce6ce44787fd5"
+  },
+  "accepted_scope": "For every fixed sigma>2, 0<kappa<=7(sigma-2)/(960(sigma-1)) and the displayed original physical geometry bounds, the fixed-family all-integer supremum is comparable to M_N^(2 sigma)/N. This includes and extends the previous sigma=3 family; it does not determine the fixed radical endpoint or valleys.",
+  "review_records": [
+    {
+      "path": "outputs/continuation_20261209/Afamily_review/source_equation_v02.json",
+      "sha256": "da57c2367b19f74edf54a6ab26a1ec5402a2c3cba57b1cc85daf84f7c43c1656"
+    },
+    {
+      "path": "outputs/continuation_20261209/Afamily_review/qedge_adversarial_v01.json",
+      "sha256": "304301ceacb694a85b548bd2b5845efc52cb0bf1cf96983c72f5b1036f71d092"
+    }
+  ],
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/Afamily/MANIFEST_v02.json": "331d92c51e9c7c3298879b7ab9225c0b57ad80b4fbef9e06edbec3c14ab63a8f",
+    "outputs/continuation_20261209/Afamily/check_construction_v01.json": "2cf6a769d30e52ac3255e9e65cae005f0ea49e3293686a82949036c37de1966d",
+    "outputs/continuation_20261209/Afamily/check_construction_v01.py": "1c80ce5c5ab50c5070f851b04ea61355cca43a5ac85a787dee3e5b6fe4850c17",
+    "outputs/continuation_20261209/Afamily/general_sigma_v02.md": "89cbbc01bbe6c0b6ca96f597ebe9deda22903cc10fc43df089e8d9cafb08aa76",
+    "tasks/A_L1_L2_ALL_REMAINING.md": "a0349d35f28a6b4b387a4add98354ede3f41ebca27d7d36b8246a7cb92aeab72",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "outputs/theory/A_L2_two_frequency_target_tail_remainders.md": "ffa9cc65a1b60aead0f7c668b1510354ae3b6a0dddf7bbc11bd14f6952051301",
+    "outputs/theory/A_L2_frozen_sigma3_all_integer_envelope.md": "0c4a5bfad0de04d1f44d5cd702f53d7e979f7e7d545cee31903939fdcc6d7098",
+    "outputs/theory/A_L2_sigma_gt_two_arithmetic_failover.md": "176ccfb22e4c24362ab18a51451b52afab13ff87d707eda8a3ffa341f1cf40ff",
+    "outputs/continuation_20261209/Afamily_review/source_equation_v02.md": "1c9ed7db9fc0585f07027626fc25127f1a56e6dfbab2b9306ceaf894f18b5399",
+    "outputs/continuation_20261209/Afamily_review/source_equation_check_v01.py": "0aa3b6465fc76a03391902d290ce51fd6c163c77ae0a1f58dbedd3c635b1da25",
+    "outputs/continuation_20261209/Afamily_review/source_equation_checks_v01.json": "499a26bfc49b433a852b8818707309842c549398f8d5d6721327b1f419c938af",
+    "outputs/continuation_20261209/Afamily_review/source_equation_v01.json": "243cdede9c48de53201ec07b59906b6bddf50102ab6519f11be8b7134e8b7baf",
+    "outputs/continuation_20261209/Afamily/general_sigma_v01.md": "82b4c4815c2995423c602828d6aee05eb65e7c9e0e8f6eb10685cc009569d3fb",
+    "outputs/continuation_20261209/Afamily_review/qedge_adversarial_v01.md": "7554bd6591ce9cc904b054dd3d2f2db926029991f15573acb3aed1b416a1f649",
+    "outputs/continuation_20261209/Afamily_review/qedge_arithmetic_checks_v01.py": "95ae7ef50a2a0dbb92e90e07dced82e8801b015f745a329a5703ab7941404099",
+    "outputs/continuation_20261209/Afamily_review/qedge_arithmetic_checks_v01.json": "01a70c0b9c01305ada61830b871d42d284e471eafe4bef23ef79df2dc5aeb72a"
+  },
+  "all_bound_hashes_verified": true,
+  "independent_implementations_replayed": true,
+  "verification_notice": "Independent mathematical reviews establish only the scope above. Finite checks do not prove asymptotics; the terminal-layer corollary has an analytic proof with no new numerical certificate."
+}

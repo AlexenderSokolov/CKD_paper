@@ -1,0 +1,215 @@
+{
+  "as_of": "2026-12-10",
+  "timezone": "Asia/Shanghai",
+  "original_parent_count": 62,
+  "accepted_parent_count": 53,
+  "new_scoped_packets_this_checkpoint": 12,
+  "new_parent_closures_this_checkpoint": 0,
+  "research_complete": false,
+  "no_new_contract_obligations": true,
+  "do_not_reopen": [
+    "A3.4",
+    "BP.3",
+    "Q-EDGE",
+    "S-LINE-POS"
+  ],
+  "atomic_items": [
+    {
+      "id": "A-ENDPOINT",
+      "parents": [
+        "A-L2.3"
+      ],
+      "status": "OPEN",
+      "exact_remaining_or_accepted_scope": "固定根式inf_Q Q²d(Q)是否正；有限扫描不能决定。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/ASHARP_ENDPOINT_ACCEPTANCE.json"
+      ]
+    },
+    {
+      "id": "A-VALLEY",
+      "parents": [
+        "A-L2.3"
+      ],
+      "status": "OPEN",
+      "exact_remaining_or_accepted_scope": "同一个固定根式成员的准确下对数指数及包络，目前[3/2,2]。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/ASHARP_CURVED_MASS_ACCEPTANCE.json"
+      ]
+    },
+    {
+      "id": "A-FAMILY",
+      "parents": [
+        "A-L2.3"
+      ],
+      "status": "PARTIAL",
+      "exact_remaining_or_accepted_scope": "已解σ>2及正文κ/几何域；其余合法固定组含σ=2未全判。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/AFAMILY_GENERAL_SIGMA_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "M-ALL",
+      "parents": [
+        "B3.3-universal"
+      ],
+      "status": "OPEN",
+      "exact_remaining_or_accepted_scope": "一般matched row逐末槽任意T,L联合路径；或同一个固定系统反例。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/BJOINT_BOUNDARY_RESPONSE_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/BJOINT_TERMINAL_LAYER_MEANS_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "M-PATHS",
+      "parents": [
+        "B3.3-paths"
+      ],
+      "status": "OPEN",
+      "exact_remaining_or_accepted_scope": "原规定对数/幂/线性调度上的逐末槽剩余域。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/BJOINT_TERMINAL_LAYER_MEANS_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "M-J",
+      "parents": [
+        "B3.3-universal"
+      ],
+      "status": "UNPROVED_OPTIONAL_ROUTE",
+      "exact_remaining_or_accepted_scope": "夹层J有限为未证充分条件；不额外作为原合同必答项。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/BUNIVERSAL_CONDITIONAL_ACCEPTANCE.json"
+      ]
+    },
+    {
+      "id": "BP-DUHAMEL",
+      "parents": [
+        "BP.2"
+      ],
+      "status": "PARTIAL",
+      "exact_remaining_or_accepted_scope": "同轨道真强迫差在未覆盖增长域的定量比较和声称紧性时的同域下界。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/BWINDOW_ACCEPTANCE.json"
+      ]
+    },
+    {
+      "id": "S-LOG-FIXED",
+      "parents": [
+        "B3.3-paths",
+        "B3.4",
+        "B3.6"
+      ],
+      "status": "PARTIAL",
+      "exact_remaining_or_accepted_scope": "秩一全部指定初相已给坏子列；一般连通高秩无算术条件有每path几乎处处结果，指定例外初相和未覆盖分量保留。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/BSOURCE_SPARSE_DIVISORS_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/BSOURCE_ARBITRARY_ARITHMETIC_GENERIC_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "S-POWER-FIXED",
+      "parents": [
+        "B3.3-paths",
+        "B3.4",
+        "B3.6"
+      ],
+      "status": "PARTIAL",
+      "exact_remaining_or_accepted_scope": "弱度量旋转全初相全β<1已解；任意实际G/次指数逆除数解析零集外全部logT≪L≪T已解；任意算术每path几乎处处有率一坏子列。仍缺指定例外初相和未覆盖分量。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/BSOURCE_ALL_SUBLINEAR_WEAK_METRIC_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/BSOURCE_GENERIC_PHASE_ALL_POWERS_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/BSOURCE_ARBITRARY_ARITHMETIC_GENERIC_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "S-LINE-POS",
+      "parents": [
+        "B3.3-paths",
+        "B3.4",
+        "B3.6"
+      ],
+      "status": "RESOLVED_SCOPED",
+      "exact_remaining_or_accepted_scope": "所有正压力线性斜率包括混合闭包入口零点，已有有界间隔全指数坏槽。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/BSOURCE_LINEAR_RENEWAL_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "S-LINE-CRITICAL",
+      "parents": [
+        "B3.3-paths",
+        "B3.4",
+        "B3.6"
+      ],
+      "status": "CRITERION_AND_COUNTEREXAMPLES_PROVED",
+      "exact_remaining_or_accepted_scope": "全部入口阶数有一般充要测试；次指数逆除数每槽成功，秩一有成功子列，固定DC/零DC Liouville例有零liminf和无限limsup；更具体个体判定不冒充已得。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/BSOURCE_CRITICAL_SADDLE_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/BSOURCE_CRITICAL_LIOUVILLE_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/BSOURCE_CRITICAL_ZERO_DC_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "Q-EDGE",
+      "parents": [
+        "B3.6"
+      ],
+      "status": "RESOLVED_SCOPED",
+      "exact_remaining_or_accepted_scope": "原固定立方实际系统第一物理输出q*=1及逆三阶谱矩发散。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/BSPECTRAL_EDGE_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "Q-FINE-RATE",
+      "parents": [
+        "B3.6"
+      ],
+      "status": "PARTIAL",
+      "exact_remaining_or_accepted_scope": "已知全部固定正对数窗口趋零且次代数；精细双边对数包络未给。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/BSPECTRAL_EDGE_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "NECESSITY-GROWTH",
+      "parents": [
+        "B3.4",
+        "B3.6"
+      ],
+      "status": "PARTIAL",
+      "exact_remaining_or_accepted_scope": "增长前缀同系统同目标同容差的深度必要/充分匹配。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/BNECESSARY_MAIN_ACCEPTANCE.json"
+      ]
+    },
+    {
+      "id": "I-FINAL-COVERAGE",
+      "parents": [
+        "I0.1"
+      ],
+      "status": "OPEN",
+      "exact_remaining_or_accepted_scope": "六个数学父题完成后再作全量七卷终审。",
+      "evidence": []
+    },
+    {
+      "id": "I-FINAL-SYNC",
+      "parents": [
+        "I0.2"
+      ],
+      "status": "OPEN",
+      "exact_remaining_or_accepted_scope": "最终冻结内容的真实同步；阶段回执只证明阶段。",
+      "evidence": []
+    },
+    {
+      "id": "I-FINAL-RUNTIME",
+      "parents": [
+        "I0.3"
+      ],
+      "status": "OPEN",
+      "exact_remaining_or_accepted_scope": "最终研究活动/归档/干净复算/包外回执；本检查点不代替。",
+      "evidence": []
+    }
+  ],
+  "common_physical_scope": "All source divergence scopes require the true physical output y(v)=Bz(v) not identically zero on the fixed closure. Zero output has identically zero residual. The arithmetic-free phase theorem additionally requires a connected positive-dimensional closure; all changes of initial phase remain within that same fixed system and closure."
+}

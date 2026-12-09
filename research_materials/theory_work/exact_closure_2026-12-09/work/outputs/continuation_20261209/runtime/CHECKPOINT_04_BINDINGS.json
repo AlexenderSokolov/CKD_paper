@@ -1,0 +1,13 @@
+{
+  "checkpoint": 4,
+  "accepted_scoped_packets": 12,
+  "review_attestations_checked": 24,
+  "distinct_reviewed_bindings": 137,
+  "all_hashes_match": true,
+  "two_distinct_nonauthors_per_packet": true,
+  "all_original_parent_states_preserved": true,
+  "accepted_parents": 53,
+  "pending_parents": 9,
+  "research_complete": false,
+  "proof_notice": "Hashes and certificates support provenance and arithmetic, not independent mathematical completeness."
+}

@@ -1,0 +1,32 @@
+{
+  "scope": "Exact finite reviewer checks. Asymptotic proof audited separately.",
+  "independent_cf": [
+    {
+      "sigma": "33/16",
+      "q0": 401,
+      "q": 373,
+      "tested_denominators": 745
+    },
+    {
+      "sigma": "11/5",
+      "q0": 782,
+      "q": 769,
+      "tested_denominators": 1537
+    },
+    {
+      "sigma": "18/7",
+      "q0": 1203,
+      "q": 1198,
+      "tested_denominators": 2395
+    },
+    {
+      "sigma": "22/5",
+      "q0": 1001,
+      "q": 993,
+      "tested_denominators": 1985
+    }
+  ],
+  "brute_distance_inequalities": 6662,
+  "metric_trajectory_points": 105,
+  "sharp_dual_physical_norm_identity_cases": 5
+}

@@ -51,9 +51,13 @@ python3 -B tools/verify_handoff.py --phase resume
 
 ## 4. 先做什么
 
-先完整阅读 research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/README.md 和当前 CLOSURE_LEDGER.json。四周期补登记、γ<b、谱 q*>0.98009420、短对数半窗口、A-L2.3 新下界、A3.4 全扩张域分类和 BP.3 完整原题已经同版双审。一般实际 G 的 source 六稿带符号路径、matched-row 深层充分尾、带符号频率尾与密度一结果也已按子定理接受，不重复按旧停机计划从头做。
+先进入 research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/，读取 README.md、integration/CHECKPOINT_04_ACCEPTED_RESULTS.json、integration/REMAINING_CONTRACT_AUDIT_v02.md、integration/REMAINING_ATOMS_v02.json；原题账本位于该目录的 ../CLOSURE_LEDGER.json。第四检查点已新增12个同版双审子结果，原父题仍53/62。
 
-继续准确缺口：固定根式无限临界常数和 [3/2,2] 内的准确低谷指数及其余冻结族；一般 actual G 的 matched-row 中间带符号积分和可能的稀疏末槽异常；非周期 source 剩余低密度、幂次及临界路径；同轨道定量 Duhamel 接口和物理上下界配对。先查 integration/REMAINING_CONTRACT_AUDIT_v01.md 的逐量词审计。A3.4 已关闭，不再把它的旧桥梁列为任务；密度一收敛不等于每槽联合收敛。已有作者新稿须先看它是否有新双审，再决定作为定理还是候选。保留原题全部条件与量词。
+A3.4、BP.3已完整关闭。q*=1已证明，有限正c的旧谱临界等号不再存在。针对不恒零的真实输出，source所有正压力线性斜率包括混合入口零点已有结论，临界有完整测试和两个固定Liouville反例；一般G在连通闭包和次指数逆除数下公共解析零集外的全次线性逐槽结果、连通正维闭包中无算术限制的每条预定路径几乎处处坏子列也已完成。不要根据旧停机计划重复这些任务。
+
+继续真正余项：固定根式无限端点和准确低谷、其余冻结参数族；一般matched-row无界多个中间环带及可能的真实稀疏坏路径；source指定例外初相和未覆盖分量；同轨道Duhamel差与同物理容差的必要/充分深度。几乎处处、时间窗、密度一、固定前缀尾和逐末槽任意联合路径严格分列。新的一般充要测试不自动提供每个输入的算术判定，但也不要另造原合同未要求的通用算法义务。
+
+已有作者新稿先查同版接受登记；冻结正文保留的candidate是提交当时的状态，不因此重新排审。每次准备关闭父题均核冻结注册表的全部条件与量词。
 
 ## 5. 数学与研究纪律
 

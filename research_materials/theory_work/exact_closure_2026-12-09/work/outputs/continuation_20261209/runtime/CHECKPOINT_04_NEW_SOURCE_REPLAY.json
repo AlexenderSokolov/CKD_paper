@@ -1,0 +1,97 @@
+{
+  "scope": "Fresh controller replay of author and nonauthor independent source certificates; full list below. Infinite claims rely on reviewed proofs.",
+  "all_pass": true,
+  "replays": [
+    {
+      "script": "Bsource_completion/check_liouville_witness_v01.py",
+      "certificate": "Bsource_completion/critical_liouville_witness_checks_v01.json",
+      "exit_code": 0,
+      "byte_identical": true,
+      "certificate_sha256": "4ec70483da89136da4119e4d68636dc6664111c2e89c294c1e355e21b4489f19"
+    },
+    {
+      "script": "Bsource_completion/check_zero_dc_switch_v01.py",
+      "certificate": "Bsource_completion/critical_zero_dc_checks_v01.json",
+      "exit_code": 0,
+      "byte_identical": true,
+      "certificate_sha256": "c6d3a6ccd939b73e675303a0703f684019c4d8e38568c294887a43e8a01c8cc7"
+    },
+    {
+      "script": "Bsource_completion/check_weak_metric_v01.py",
+      "certificate": "Bsource_completion/weak_metric_checks_v01.json",
+      "exit_code": 0,
+      "byte_identical": true,
+      "certificate_sha256": "28e1a2c697fd4180a9d24e2b4f1e6f55b12098210fd18236c0b66ec0797c335b"
+    },
+    {
+      "script": "Bsource_completion_review/joint_critical_witness_independent_v01.py",
+      "certificate": "Bsource_completion_review/joint_critical_witness_independent_v01.json",
+      "exit_code": 0,
+      "byte_identical": true,
+      "certificate_sha256": "8e92ac32a7805240c99455e7f97c128c5eedae47b1ee2dc0013e902bd6a1a17f"
+    },
+    {
+      "script": "Bsource_completion_review/qedge_witness_cyclotomic_v01.py",
+      "certificate": "Bsource_completion_review/qedge_witness_cyclotomic_v01.json",
+      "exit_code": 0,
+      "byte_identical": true,
+      "certificate_sha256": "0ad911a57e266689d94530ef1974ab37a468d0b349505402906fb4af604c80df"
+    },
+    {
+      "script": "Bsource_completion_review/joint_zero_dc_independent_v01.py",
+      "certificate": "Bsource_completion_review/joint_zero_dc_independent_v01.json",
+      "exit_code": 0,
+      "byte_identical": true,
+      "certificate_sha256": "c02c0148be22f6f04f0f44cc373cbb8de51eb2d0af6b0aaed579f34172c7a248"
+    },
+    {
+      "script": "Bsource_completion_review/qedge_zero_dc_switch_v01.py",
+      "certificate": "Bsource_completion_review/qedge_zero_dc_switch_v01.json",
+      "exit_code": 0,
+      "byte_identical": true,
+      "certificate_sha256": "c2b758fbea4ece01d9ec84f8812773ab17e1ba9fe5ab3217d7a86d032d400e9a"
+    },
+    {
+      "script": "Bsource_completion_review/qedge_weak_metric_checks_v01.py",
+      "certificate": "Bsource_completion_review/qedge_weak_metric_checks_v01.json",
+      "exit_code": 0,
+      "byte_identical": true,
+      "certificate_sha256": "0c553f69494645ccf0ccbbab155bd629ea135f1ab10caede1936614321b44c7c"
+    },
+    {
+      "script": "Bsource_completion_review/root_weak_metric_independent_v01.py",
+      "certificate": "Bsource_completion_review/root_weak_metric_independent_v01.json",
+      "exit_code": 0,
+      "byte_identical": true,
+      "certificate_sha256": "71d572b6471a4921efcc9cf61f8f9691b431b7aa5fee3f2ee69fdcd78d2be8f9"
+    },
+    {
+      "script": "Bsource_completion/check_generic_entrance_v01.py",
+      "certificate": "Bsource_completion/generic_phase_checks_v01.json",
+      "exit_code": 0,
+      "byte_identical": true,
+      "certificate_sha256": "052bf2844736b9ecf30361108941b91cbf8c35c317af731033751e943b186875"
+    },
+    {
+      "script": "Bsource_completion_review/qedge_generic_entrance_v01.py",
+      "certificate": "Bsource_completion_review/qedge_generic_entrance_v01.json",
+      "exit_code": 0,
+      "byte_identical": true,
+      "certificate_sha256": "7802ad6732f7ff49f88e6f1365d0182b4be4f5d189ecc014b052793ed7255265"
+    },
+    {
+      "script": "Bsource_completion/check_arbitrary_arithmetic_v01.py",
+      "certificate": "Bsource_completion/arbitrary_arithmetic_checks_v01.json",
+      "exit_code": 0,
+      "byte_identical": true,
+      "certificate_sha256": "6266100a108399282e941ca77dc6032b0ef80cc2735a1dd65f1ce3a1f7be13d1"
+    },
+    {
+      "script": "Bsource_completion_review/joint_arbitrary_arithmetic_independent_v01.py",
+      "certificate": "Bsource_completion_review/joint_arbitrary_arithmetic_independent_v01.json",
+      "exit_code": 0,
+      "byte_identical": true,
+      "certificate_sha256": "1a962a6100d97a09e132703b875fdfd992dfe22071a6b9630596903d23f1b552"
+    }
+  ]
+}

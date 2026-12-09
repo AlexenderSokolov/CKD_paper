@@ -1,0 +1,25 @@
+{
+  "certificate": "CKD_Bspectral_edge_correlated_tube_v01",
+  "phase_radius": [
+    17,
+    8
+  ],
+  "integer_scale": 68719476736,
+  "bessel_last_included_j": 18,
+  "half_mode_cutoffs": [
+    16,
+    10,
+    9
+  ],
+  "nonzero_half_terms": 2954,
+  "source_index_extent": 27,
+  "scaled_center_exact": "58913672694653336895276901925301/10141204801825835211973625643008",
+  "scaled_off_sum_exact": "1698970726310018422783646871353601/324518553658426726783156020576256",
+  "outward_decimal_unit": "1e-8",
+  "scaled_center_lower_ticks": 580933664,
+  "scaled_off_sum_upper_ticks": 523535776,
+  "scaled_full_kernel_error_upper_ticks": 895,
+  "scaled_source_rounding_error_upper_ticks": 4,
+  "scaled_real_part_margin_lower_ticks": 57396991,
+  "proved_lower_bound_for_real_part_of_exp4_times_divisor": "1/2"
+}

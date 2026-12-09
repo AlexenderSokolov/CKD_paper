@@ -1,0 +1,59 @@
+{
+  "type": "delta_original_contract_scope_audit",
+  "reviewer_id": "/root/research_joint_04",
+  "version": "02",
+  "inherits_previous_nine_without_reaudit": [
+    {
+      "work_relative_file": "outputs/continuation_20261209/integration_review/contract_audit04_joint_v01.md",
+      "sha256": "c85377a1ce18154c18c8d91cad291c7d032a69a6ac6be6e59b9124affec1eee3"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/integration_review/contract_audit04_joint_v01.json",
+      "sha256": "137733bb89c1dda9ac15fd44f92a4e1e2bd9323b6c79e07bb71ed6ae7ef52eea"
+    }
+  ],
+  "additional_packets": 1,
+  "cumulative_packets": 10,
+  "new_parent_closures": 0,
+  "counts": {
+    "originals": 62,
+    "accepted_parents": 53,
+    "partial_mathematical": 6,
+    "partial_integration": 3
+  },
+  "packet": {
+    "manuscript": {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_completion/all_powers_weak_metric_v01.md",
+      "sha256": "b889233f5a9b6eb3fb9a0065878a9ce582573dcf4731c31d8066746222c075df"
+    },
+    "manifest": {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_completion/weak_metric_manifest_v01.json",
+      "sha256": "001587e930f62b8e68bbaf0f565371e85e7970492f99fe3a1248fd3c3eefe4e3"
+    },
+    "same_version_independent_reviews": [
+      {
+        "work_relative_file": "outputs/continuation_20261209/Bsource_completion_review/root_weak_metric_equation_v01.json",
+        "sha256": "f48120c84d954aa59051a177763b2f382caa53cb6a2999cf73ffad901a7ecdad"
+      },
+      {
+        "work_relative_file": "outputs/continuation_20261209/Bsource_completion_review/qedge_weak_metric_adversarial_v01.json",
+        "sha256": "1f02b5b006f7af9ff48bf1fd9382e55f9961d76547bbfa109b3792a8414f8839"
+      }
+    ]
+  },
+  "changes": {
+    "B3.3-paths": "Remove S-POWER on the specific Diophantine circle family and fixed small metric g diag(2,1,1,1), every c>0 and 0<beta<1, actual two-vector source error tends to infinity at every late terminal. More general log(T)<<L<<T.",
+    "B3.4": "Matching-target exclusion of this whole schedule region on that physical subclass. General physical necessary/sufficient depths remain.",
+    "B3.6": "Specific all-slot vector failure on that paired domain; broad matching map remains partial."
+  },
+  "exclusions": [
+    "Fixed c log(T) and fixed cT lie outside the new strict path interval",
+    "No assertion for arbitrary SPD metric, non-Diophantine frequency or arbitrary output; vector norm does not give individual component divergence",
+    "No change to BP.2, matched row, A or integration parents",
+    "No other unreviewed candidate counted"
+  ],
+  "body": {
+    "work_relative_file": "outputs/continuation_20261209/integration_review/contract_audit04_joint_v02.md",
+    "sha256": "2c8b08e42a6b5f3bc8bb61471baa681b03c10376d1bb53855da34ec353504d0b"
+  }
+}

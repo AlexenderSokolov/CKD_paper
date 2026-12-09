@@ -1,0 +1,47 @@
+{
+  "id": "BSOURCE_SPARSE_DIVISORS",
+  "parent_status": "PARTIAL",
+  "answers_original_contract": false,
+  "scope_changed": false,
+  "authors": [
+    "/root/research_source_04"
+  ],
+  "reviewers": [
+    "/root",
+    "/root/research_joint_04"
+  ],
+  "covered_questions": {
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+    "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "accepted_scope": "Unbounded good finite inverse-divisor cutoffs Psi(Q)<=D Q^tau give true signed source divergent subsequences on every positive logarithmic path and beta<1/(tau+2). Every rank-one irrational rotation, including arbitrary Liouville angles and finite components, supplies tau=1, hence all beta<1/3. Sparse cutoffs do not give every-late-window assertions.",
+  "review_records": [
+    {
+      "path": "outputs/continuation_20261209/Bsource_completion_review/root_sparse_v01.json",
+      "sha256": "ed69b89c4c5c6f9b3b2e85354a2a4b9187b900ea6de823965f24c467a6965ca4"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_completion_review/joint_sparse_adversarial_v01.json",
+      "sha256": "a240c79feebd8ee16135532d73258e64515a606049a949b9d2165856a574c40a"
+    }
+  ],
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/Bsource_completion/sparse_divisors_manifest_v01.json": "027b98cfd30e01b284022f6b14d6202fd46def1c1f6ee48028e9892e9426ef6b",
+    "outputs/continuation_20261209/Bsource_completion/sparse_divisors_v01.md": "68af57c7c8cbf2ee97a264959fd5590ab39723ad34b96a8e1deb64e9a822ba3c",
+    "outputs/continuation_20261209/Bsource_completion/check_sparse_divisors_v01.py": "2a8490ab441434e2674842c176bc796fced30b317dd35d3ffcac1394c9c9ef94",
+    "outputs/continuation_20261209/Bsource_completion/sparse_divisors_checks_v01.json": "91ba065294aa5510b81652078a9b0e714d89710cbcae96576233dbd3844b8775",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "outputs/theory/B_SOURCE_MATCHEDROW.md": "0ebb6d8f12090aa0ccb5030043d1bd55728cc732e1ea5f1530b8379ede44d44b",
+    "outputs/continuation_20261209/Bsource_general/all_log_signed_v01.md": "765f2a0e77550d800ac3c8d4210dd9bb01359c1478fcf0940d38f9105e9d95e8",
+    "outputs/continuation_20261209/Bsource_general/signed_sublinear_powers_v01.md": "8f95c96298bdd6c6af5bbebf75a33ab66916a7954b782021899faabf80c79e16",
+    "outputs/continuation_20261209/integration/BSOURCE_GENERAL_ACCEPTANCE.json": "4565323a774f0c1f21fbdba776e9c7e8bac4b50716c8894b102b381ac68d2156",
+    "outputs/continuation_20261209/Bsource_completion_review/root_sparse_v01.md": "96daca7ee061071d418ea2cb65d610f64015ed8b09f7148223778ce556b9a061",
+    "outputs/continuation_20261209/Bsource_completion_review/joint_sparse_adversarial_v01.md": "66a89aaaefde97ec9478bdc6849c536e0af40a51d196dbd3a597656544e644f8",
+    "outputs/continuation_20261209/Bsource_completion_review/joint_sparse_independent_v01.py": "70dbb605395be48b4a26c611e0acc4203f965735e0f08247a81a6cc0c09a55f2",
+    "outputs/continuation_20261209/Bsource_completion_review/joint_sparse_independent_v01.json": "7eec82e03c13fb6fb7faa254fdc923b042c29c28368b7ee1d953a2399928d004"
+  },
+  "all_bound_hashes_verified": true,
+  "independent_implementations_replayed": true,
+  "verification_notice": "Independent mathematical reviews establish only the scope above. Finite checks do not prove asymptotics; the terminal-layer corollary has an analytic proof with no new numerical certificate."
+}

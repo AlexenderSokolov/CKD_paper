@@ -1,0 +1,7 @@
+{
+  "scope": "Exact checks of the two-start transfer, endpoint insertion ratios and lower-coefficient comparison, on a real anisotropic zero-DC AR(2). No finite check proves the analytic strip or almost-everywhere limit.",
+  "true_quarter_turn_two_start_checks": 140,
+  "adjacent_positive_coefficient_ratios": 216,
+  "certified_geometric_lower_bounds": 76,
+  "metric": "4 log(1001/1000) diag(2,1,1,1)"
+}

@@ -1,0 +1,24 @@
+{
+  "test": "asymmetric 120-degree two-output physical cycle, extra current-cosine metric; both algebraic branches reduced modulo split prime",
+  "prime": 1009,
+  "branch_tests": [
+    {
+      "discriminant_root": 351,
+      "first_order_mean_correction": 518,
+      "three_complete_entrance_slopes": [
+        199,
+        199,
+        147
+      ]
+    },
+    {
+      "discriminant_root": 658,
+      "first_order_mean_correction": 908,
+      "three_complete_entrance_slopes": [
+        645,
+        645,
+        425
+      ]
+    }
+  ]
+}

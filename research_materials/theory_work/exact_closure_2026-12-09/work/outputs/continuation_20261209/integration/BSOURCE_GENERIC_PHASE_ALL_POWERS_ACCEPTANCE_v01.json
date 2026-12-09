@@ -1,0 +1,48 @@
+{
+  "id": "BSOURCE_GENERIC_PHASE_ALL_POWERS",
+  "parent_status": "PARTIAL",
+  "answers_original_contract": false,
+  "scope_changed": false,
+  "authors": [
+    "/root/research_source_04"
+  ],
+  "reviewers": [
+    "/root",
+    "/root/research_qedge_04"
+  ],
+  "covered_questions": {
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+    "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "accepted_scope": "On any fixed connected finite-frequency orbit closure with actual SPD metric, nonzero physical output and subexponential inverse divisors, every fixed initial phase outside one proper real analytic zero set has all-slot source divergence on every log T << L(T) << T schedule. The same zero set works for all such paths. If the actual Gaussian Perron mean of the gauged physical mark is nonzero, there is no exceptional phase. Prescribed phases in the zero set and stronger Liouville arithmetic are not decided.",
+  "review_records": [
+    {
+      "path": "outputs/continuation_20261209/Bsource_completion_review/root_generic_phase_equation_v01.json",
+      "sha256": "ff85ec0ac5e0f5cfb1b71d0457c2164cf1717520f0da6bc3bbc4fd777fddfc74"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_completion_review/qedge_generic_phase_adversarial_v01.json",
+      "sha256": "84d3d01b005f1f230a507bb012a7d0abbb6abd73496c0798e2470b16d7454105"
+    }
+  ],
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/Bsource_completion/generic_phase_all_powers_v01.md": "21e198a52e09bf7607e2e1e8caefbdbd9f18e0175d14241ac287f728c8285fd1",
+    "outputs/continuation_20261209/Bsource_completion/check_generic_entrance_v01.py": "f513d2a149b05e9e823aa284c6314c169d2583a8c72a15efc344a0a0a23521de",
+    "outputs/continuation_20261209/Bsource_completion/generic_phase_checks_v01.json": "052bf2844736b9ecf30361108941b91cbf8c35c317af731033751e943b186875",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "outputs/theory/B_SOURCE_MATCHEDROW.md": "0ebb6d8f12090aa0ccb5030043d1bd55728cc732e1ea5f1530b8379ede44d44b",
+    "outputs/continuation_20261209/Bsource_general/nonconvolution_pressure_v01.md": "ac7862820568c00bc1e382bee41d8cca0870640f22badc37651736e7a29e9d6e",
+    "outputs/continuation_20261209/Bsource_general/signed_entrance_v01.md": "3ad519b090237db269bc2f40bbc15caec6abac4f0689c632b8a83eae47fba95c",
+    "outputs/continuation_20261209/Bsource_completion/all_powers_weak_metric_v01.md": "b889233f5a9b6eb3fb9a0065878a9ce582573dcf4731c31d8066746222c075df",
+    "outputs/continuation_20261209/Bsource_completion/weak_metric_manifest_v01.json": "001587e930f62b8e68bbaf0f565371e85e7970492f99fe3a1248fd3c3eefe4e3",
+    "outputs/continuation_20261209/Bsource_completion/generic_phase_manifest_v01.json": "42cb709e2e95edf6f2f668414f649fd9eab5f3585f306004160f2337e14a0c54",
+    "outputs/continuation_20261209/Bsource_completion_review/root_generic_phase_equation_v01.md": "0018a3edc1cd32e662f1f94d1cd218ac75949c86cc5100fc057bd86796d9d827",
+    "outputs/continuation_20261209/Bsource_completion_review/qedge_generic_phase_adversarial_v01.md": "eb00a944fd15a38f25e1e00fcf0cf88bda8e442d23cf2862951f24a1e8956821",
+    "outputs/continuation_20261209/Bsource_completion_review/qedge_generic_entrance_v01.py": "820cc8c89429de80c0c6ffd97a0ca997ebecb0830776c6502b3e6d37cb4010ec",
+    "outputs/continuation_20261209/Bsource_completion_review/qedge_generic_entrance_v01.json": "7802ad6732f7ff49f88e6f1365d0182b4be4f5d189ecc014b052793ed7255265"
+  },
+  "all_bound_hashes_verified": true,
+  "independent_implementations_replayed": true,
+  "verification_notice": "Independent mathematical reviews establish only the scope above. Finite checks do not prove asymptotics; the terminal-layer corollary has an analytic proof with no new numerical certificate."
+}

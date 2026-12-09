@@ -1,0 +1,52 @@
+{
+  "id": "BSOURCE_CRITICAL_LIOUVILLE",
+  "parent_status": "PARTIAL",
+  "answers_original_contract": false,
+  "scope_changed": false,
+  "authors": [
+    "/root/research_source_04"
+  ],
+  "reviewers": [
+    "/root/research_joint_04",
+    "/root/research_qedge_04"
+  ],
+  "covered_questions": {
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+    "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "accepted_scope": "There exists one fixed actual nonconvolution Liouville AR(2) with a DC coordinate and rotating pair, one fixed metric and initial phase, whose source error at its own critical floor-linear slope has zero physical liminf and infinite limsup, including unbounded absolute DC-coordinate spikes. This is a nonconstructive existence theorem, not a classification of each prescribed Liouville system.",
+  "review_records": [
+    {
+      "path": "outputs/continuation_20261209/Bsource_completion_review/joint_critical_witness_equation_v02.json",
+      "sha256": "7f01ddfc860e0215d3b5898ab17169619cf73069edbfda8f2ac36ec9eab909e7"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_completion_review/qedge_critical_witness_adversarial_v01.json",
+      "sha256": "d49ba7bb388a30814e7e2b473402c843e7283743b89d4703495a431574a817a1"
+    }
+  ],
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/Bsource_completion/critical_liouville_witness_v02.md": "4403074aeb93af0bce9640c9990989b3e5ba1896064f10f0216252650e9b43df",
+    "outputs/continuation_20261209/Bsource_completion/check_liouville_witness_v01.py": "e21d79fa326ff43bd8e54a472226a3a3d2b7ca5df963d80477d9fa43ff421cfe",
+    "outputs/continuation_20261209/Bsource_completion/critical_liouville_witness_checks_v01.json": "4ec70483da89136da4119e4d68636dc6664111c2e89c294c1e355e21b4489f19",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "outputs/theory/B_SOURCE_MATCHEDROW.md": "0ebb6d8f12090aa0ccb5030043d1bd55728cc732e1ea5f1530b8379ede44d44b",
+    "outputs/continuation_20261209/Bsource_general/nonconvolution_pressure_v01.md": "ac7862820568c00bc1e382bee41d8cca0870640f22badc37651736e7a29e9d6e",
+    "outputs/continuation_20261209/Bsource_general/signed_entrance_v01.md": "3ad519b090237db269bc2f40bbc15caec6abac4f0689c632b8a83eae47fba95c",
+    "outputs/continuation_20261209/integration/BSOURCE_GENERAL_ACCEPTANCE.json": "4565323a774f0c1f21fbdba776e9c7e8bac4b50716c8894b102b381ac68d2156",
+    "outputs/continuation_20261209/Bsource_completion/critical_saddle_v01.md": "ddb25a57e85c9135e7e935d5240b4e063af0aa6c6492eff2a3ff4997a5b840e1",
+    "outputs/continuation_20261209/Bsource_completion/critical_saddle_manifest_v01.json": "e4c5ece4e404c5aca260c5464bb1c46d082300a1a65ed64b85b027ffd48a1a8e",
+    "outputs/continuation_20261209/Bsource_completion/critical_liouville_witness_manifest_v01.json": "15aab443b25bcc6b2fd6d75308accae455b465e58f44688c03b389941ff1ffd9",
+    "outputs/continuation_20261209/Bsource_completion/critical_liouville_witness_manifest_v02.json": "d78ba85fa6e81cc6bb1c90aa253ec99bc3699904a113d6ee79f8d930db646d00",
+    "outputs/continuation_20261209/Bsource_completion_review/joint_critical_witness_equation_v02.md": "c4f03a03a4979a0f4dbc6f3e2d2ebb453e0eb93337b6d0e72eec62f6adeb41bb",
+    "outputs/continuation_20261209/Bsource_completion_review/joint_critical_witness_independent_v01.py": "74c1351f5d68c278527281311bca12d917fed9f1532fac6da0cf1a28cfc28ae8",
+    "outputs/continuation_20261209/Bsource_completion_review/joint_critical_witness_independent_v01.json": "8e92ac32a7805240c99455e7f97c128c5eedae47b1ee2dc0013e902bd6a1a17f",
+    "outputs/continuation_20261209/Bsource_completion_review/qedge_critical_witness_adversarial_v01.md": "d1851567001da7d3f41440330e17f5b908f47b430fd7026d343310b5c632bd05",
+    "outputs/continuation_20261209/Bsource_completion_review/qedge_witness_cyclotomic_v01.py": "f04f9492448d2fd90d6567a06c327ec9e993b2aa20ca2e758a2e107c9ca54a0c",
+    "outputs/continuation_20261209/Bsource_completion_review/qedge_witness_cyclotomic_v01.json": "0ad911a57e266689d94530ef1974ab37a468d0b349505402906fb4af604c80df"
+  },
+  "all_bound_hashes_verified": true,
+  "independent_implementations_replayed": true,
+  "verification_notice": "Independent mathematical reviews establish only the scope above. Finite checks do not prove asymptotics; the terminal-layer corollary has an analytic proof with no new numerical certificate."
+}

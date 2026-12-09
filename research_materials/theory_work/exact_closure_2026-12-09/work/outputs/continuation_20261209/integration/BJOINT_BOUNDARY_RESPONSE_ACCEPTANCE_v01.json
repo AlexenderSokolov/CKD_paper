@@ -1,0 +1,52 @@
+{
+  "id": "BJOINT_BOUNDARY_RESPONSE",
+  "parent_status": "PARTIAL",
+  "answers_original_contract": false,
+  "scope_changed": false,
+  "authors": [
+    "/root/research_joint_04"
+  ],
+  "reviewers": [
+    "/root",
+    "/root/research_qedge_04"
+  ],
+  "covered_questions": {
+    "B3.3-universal": "3d003ec22cbfb9d3a729f3c676b6c9029aac6f397fbe7f35bca73ed201190ae1",
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4"
+  },
+  "accepted_scope": "For every fixed physical system and actual metric, the projected true boundary drive H_T/T and its v derivative vanish for |v|->infinity, |v|/T->0; the scalar response tends uniformly to zero at large boundary frequency. Each bounded-ratio annulus vanishes, and the signed central window extends to sqrt(L) g_L with g_L->infinity. An unbounded number of intermediate annuli remains open.",
+  "review_records": [
+    {
+      "path": "outputs/continuation_20261209/Bjoint_stability_review/root_equation_v01.json",
+      "sha256": "1a95228df1c9fd5fe60e4cc70cc618e3d8d832a7630988bdf031664023a6e0a3"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bjoint_stability_review/qedge_adversarial_v01.json",
+      "sha256": "f65a9f619251a0acb40b0cd3aa8d40497101110f2eca632863ea6258f0585cdb"
+    }
+  ],
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/Bjoint_stability/candidate_v01.sha256": "550998071b28fd005fa7133c41ce4c9c12924fb22391c00bb8852afb5f69de93",
+    "outputs/continuation_20261209/Bjoint_stability/imaginary_axis_drive_v01.md": "a3454fac251428430378f8e0daa902398ebbf3ca6cc3128ac53b2cf7deda30d3",
+    "outputs/continuation_20261209/Bjoint_stability/check_imaginary_axis_v01.py": "990f3cb38993a54966f975c7d2e09dd49a534e9b8438263c9745d4c65e4c9c2c",
+    "outputs/continuation_20261209/Bjoint_stability/check_imaginary_axis_v01.txt": "56c33a190bb73e2582d0bb2166858f0caf8ecbd431418c2e334a9a3911e66edc",
+    "outputs/continuation_20261209/Bjoint_stability/dependencies_v01.sha256": "a6295541337f56c5e647bb502cffc58e6314a283e220e832a5d9a4d5e5b370ec",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "outputs/theory/B3_matchedrow_residual_stability.md": "004f45ef46a3caa992dd04673ce3b791a1877f1d82e09f8223b2a34a0b5e9b96",
+    "outputs/theory/B3_metric_prefix_to_terminal.md": "6e0b0105dfed16a085addc8bc1ac4b26f6c6b5c211af03dcb74d30a550bf99b0",
+    "outputs/continuation_20261209/Buniversal_finish/signed_linear_tail_v01.md": "2a6eb6238601ff4f05ce4e1b2ae0dee2cf25aa8d067b8b5150e5282a4b0a2718",
+    "outputs/continuation_20261209/Buniversal_finish/prefix_maximal_v01.md": "63bc6195ad62956258a739d078549c58d1ebeb3a15938d0cbc5f01bb213e24f8",
+    "outputs/continuation_20261209/Buniversal_finish/sandwich_reduction_v01.md": "f031e6d2609bc7f81d6e4c3ce5f97ccddc7f62d413cafd8de458caae224e2ef7",
+    "outputs/continuation_20261209/Buniform/central_arc_v01.md": "60d21d63dd23ca54ef5d0fe359f53387378d25170b9c692fba0a65c9a1637db0",
+    "outputs/continuation_20261209/Buniform/deep_loglog_v01.md": "7fa726068ab65ff8005902d41f78ddab693dd8ee113437a6180f85bf08f21716",
+    "outputs/continuation_20261209/Buniform/outer_shell_v01.md": "63149ff28c31834c1267dfa8938e5580833756d7c3b3e3764223cc3a922e324b",
+    "outputs/continuation_20261209/Bjoint_stability_review/root_equation_v01.md": "b64d2b329ce21e631772a0e1429c36a6cb06a69e4e4d6dadc6a056e43ff9af92",
+    "outputs/continuation_20261209/Bjoint_stability_review/qedge_adversarial_v01.md": "ff22800e726ff22b226b52f49dd88f8cfeaa02cc69797cbc6aa2fa73b8f738e7",
+    "outputs/continuation_20261209/Bjoint_stability_review/qedge_projected_drive_check_v01.py": "3315302fd79d16ddf75d77a46e32b8da44b7d830d5d383513228235cc2b2bdfc",
+    "outputs/continuation_20261209/Bjoint_stability_review/qedge_projected_drive_check_v01.json": "a17376a3f5e9b562e1c79ee662427be539cbbb441e1469b990f3056b7de5b476"
+  },
+  "all_bound_hashes_verified": true,
+  "independent_implementations_replayed": true,
+  "verification_notice": "Independent mathematical reviews establish only the scope above. Finite checks do not prove asymptotics; the terminal-layer corollary has an analytic proof with no new numerical certificate."
+}

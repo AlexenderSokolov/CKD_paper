@@ -57,3 +57,14 @@
 - GitHub main and research branches are the authorized publication destinations. Earlier statements that main was unchanged described initial branch preparation; subsequent user-authorized checkpoints have been synchronized to both branches.
 
 - Checkpoint 03 actually published: fd0c9f7c291bbb2219b3cb18746763e4e7bcc853 on both main and research/continuation-20261209. Branch collection, remote commit tree, fetched local object and verified index match. Existing Notion page title and targeted current section updated successfully to 53/62. All child research/review tasks completed; no background continuation scheduled. This publication receipt is recorded in a later metadata commit to avoid self-reference.
+
+
+## Checkpoint 04 — new user-directed continuation
+
+Baseline 1ff13e8; fresh resume 53 accepted / 9 pending, errors=[]; dedicated research branch clean before new edits. Atomic gap register, preflight conflict rulings and three disjoint author briefs are in `../next/EXECUTION_04.md`. Active authors: research_qedge_04, research_joint_04, research_source_04; root works A-L2.3 and controls integration. Original contracts and frozen evidence retained. No artificial time limit or new publication approval.
+
+## 第四检查点实质进展 · 2026-12-10
+
+十二个新子包已同版双审并验收：A冻结族一般σ、固定立方q*=1、八个source子包及两个matched-row子包。source工作覆盖混合线性例外、完整临界测试、DC/零DC固定Liouville临界见证、稀疏算术、全次线性弱度量、一般实际G解析零集外全槽及无算术每path几乎处处子列。全部原题状态保持53/62；六个数学父题仍有准确余域，见integration/REMAINING_CONTRACT_AUDIT_v02.md及REMAINING_ATOMS_v02.json。最新resume核验退出2，完整性和schema有效，零错误；12包、24份独立回执及全部绑定另逐件复核。新增source作者及独立实现已鲜活复算13项，逐字节一致。当前在完成导航交叉审查与实际阶段发布；发布结果另记CHECKPOINT_04_PUBLICATION.json，不预填成功。
+
+第四检查点的独立导航复核已PASS；17原子的父题并集恰为9个PARTIAL。干净git archive导出中重跑resume门禁、全部12包及24审稿绑定，并重放物理谱精确管证书、A族独立算术构造和source独立实际矩阵恒等式，全部通过。注册脚本在干净目录重建账本和索引逐字节不变。发布动作及真实同步回执随后另记，不预填远端成功。

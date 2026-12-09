@@ -1,0 +1,110 @@
+{
+  "type": "independent navigation and original-contract crosscheck",
+  "reviewer": "/root/research_qedge_04",
+  "verdict": "PASS_SCOPED",
+  "project_state": "INCOMPLETE",
+  "registered": 62,
+  "accepted": 53,
+  "pending": [
+    "A-L2.3",
+    "B3.3-paths",
+    "B3.3-universal",
+    "B3.4",
+    "B3.6",
+    "BP.2",
+    "I0.1",
+    "I0.2",
+    "I0.3"
+  ],
+  "states": {
+    "FIXED": 4,
+    "INTEGRATED": 2,
+    "PROVED": 43,
+    "CLASSIFIED": 4,
+    "PARTIAL": 9
+  },
+  "checkpoint04_new_parent_closures": 0,
+  "accepted_scoped_packets": [
+    "AFAMILY_GENERAL_SIGMA",
+    "BSPECTRAL_EDGE",
+    "BSOURCE_LINEAR_RENEWAL",
+    "BSOURCE_SPARSE_DIVISORS",
+    "BSOURCE_CRITICAL_SADDLE",
+    "BJOINT_BOUNDARY_RESPONSE",
+    "BJOINT_TERMINAL_LAYER_MEANS",
+    "BSOURCE_CRITICAL_LIOUVILLE",
+    "BSOURCE_CRITICAL_ZERO_DC",
+    "BSOURCE_ALL_SUBLINEAR_WEAK_METRIC",
+    "BSOURCE_GENERIC_PHASE_ALL_POWERS",
+    "BSOURCE_ARBITRARY_ARITHMETIC_GENERIC"
+  ],
+  "independently_rehashed_distinct_artifacts_or_dependencies": 137,
+  "same_manuscript_digests_in_two_different_nonauthor_receipts_per_packet": true,
+  "distinct_receipts_checked": 24,
+  "observed_controller_exact_replays_whose_certificate_digests_were_rehashed": 13,
+  "atom_count": 17,
+  "old_ledger_digest_reconstructed_via_nine_saved_summary_pairs": "bed4a84273a6abcc3b7bc81b9a7709edc768f928e3bd42bf09effaaf82dc4f5b",
+  "local_navigation_target_checks": {
+    "README.md": {
+      "local_worktree": 19,
+      "repository_tree_outside_sparse_checkout": 6
+    },
+    "START_HERE.md": {
+      "local_worktree": 12,
+      "repository_tree_outside_sparse_checkout": 0
+    },
+    "docs/CKD_GitHub_Start_Prompt_2026-12-09.md": {
+      "local_worktree": 0,
+      "repository_tree_outside_sparse_checkout": 0
+    },
+    "docs/CKD_Project_Overview_2026-12-09.md": {
+      "local_worktree": 13,
+      "repository_tree_outside_sparse_checkout": 8
+    },
+    "docs/CKD_Repository_Guide_2026-12-09.md": {
+      "local_worktree": 36,
+      "repository_tree_outside_sparse_checkout": 49
+    },
+    "docs/RESEARCH_LEDGER.md": {
+      "local_worktree": 9,
+      "repository_tree_outside_sparse_checkout": 2
+    },
+    "docs/WORKFLOW.md": {
+      "local_worktree": 3,
+      "repository_tree_outside_sparse_checkout": 0
+    },
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/README.md": {
+      "local_worktree": 96,
+      "repository_tree_outside_sparse_checkout": 0
+    },
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v02.md": {
+      "local_worktree": 28,
+      "repository_tree_outside_sparse_checkout": 0
+    }
+  },
+  "scope": "Quantifier and provenance review of the frozen stage, not mathematical re-review or remote/final publication attestation. Mutable runtime and publication records excluded.",
+  "path_base": "repository root",
+  "bound_files": {
+    "README.md": "3d7ca8beaa27b0915a38eb412c9b410ce5f66132266925e173f243fa7a071c2b",
+    "START_HERE.md": "db7bb3e5bc0338b3c86de59d034d03bd15a8a2c5e2651c3b7284e0fedd30ec69",
+    "docs/CKD_GitHub_Start_Prompt_2026-12-09.md": "4a8f899c26fb5fc77ed0dd8c05b6e7c5699a31868aba0a484b00e06c15c22000",
+    "docs/CKD_Project_Overview_2026-12-09.md": "a776658dcd24188acaae347818b7793a3fccafa2bd98f858ad683b858571f182",
+    "docs/CKD_Repository_Guide_2026-12-09.md": "5288d7695f97d3878f11d002e9a5da8eb23839cccc52c2109600e6172d271c36",
+    "docs/RESEARCH_LEDGER.md": "555737e38e593d46f25b314148f4014ea12e9d521bc70b2c8975973c95feb83a",
+    "docs/WORKFLOW.md": "e97095b4178c235967377500ed22f5925c8d4f5214fd5dffbd9c540672850758",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/README.md": "9bc5021515eda541bad882d5bb722efa7f0858ab4659aecc58d71e85bb3d316d",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v02.md": "a12bd397299cd7fd0db424b277c3915af10c154f86137c077fe9e3ad453b3eba",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/CLOSURE_LEDGER.json": "0779abb97151ffcb0322bccf67354d90290a99986b36a58636ef3da0b2ab56d3",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/CHECKPOINT_04_PRE_UPDATE_SUMMARIES.json": "69c3a0e48fb8e2f4c6c15914d1e0c941ac50d63561909eb7da72b3a32887bddf",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_ATOMS_v02.json": "c15636e3bbd92a822d2092f29b2ca0717f7e639e250c9ac6319c281e1e02eb82",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/CHECKPOINT_04_ACCEPTED_RESULTS.json": "f9499ff75d8a2e8a222a5c64e999c637c839233f3d2cde3b19ac633237c8a3cd",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/runtime/CHECKPOINT_04_GATE.json": "ce13fce7dcb4e9e66934553e84e589ecc06428f7490b047053a967d8fc068506",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/runtime/CHECKPOINT_04_NEW_SOURCE_REPLAY.json": "5670903a3c7be3998d09f9bf52050c6334e8d22d2b6a3f890320e9c619b94e2a",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/runtime/CHECKPOINT_04_BINDINGS.json": "176a6af72b8b6aa2a901a078b6c1a50d6b8fcc4e6e07271043d576084cfb57f6",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration_review/contract_audit04_joint_v01.json": "137733bb89c1dda9ac15fd44f92a4e1e2bd9323b6c79e07bb71ed6ae7ef52eea",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration_review/contract_audit04_joint_v02.json": "68a19a61aa43aeb24ffb79cbc6493d05a3421f6dd4f1eef27ebc12ca60f798d0",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration_review/contract_audit04_qedge_v03.json": "fcdac7e0d19fe40e52551fb7dc161ec7cf84972c0f26a93aae4ff44e73df2c7f",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration_review/navigation_checkpoint04_qedge_v01.md": "75c071c539cb22e06d1e72a1ab96c8f17b977269589d96042c332c59dd89d867"
+  }
+}

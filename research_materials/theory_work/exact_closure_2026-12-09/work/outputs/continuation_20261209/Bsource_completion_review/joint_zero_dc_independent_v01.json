@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "phase_step": "1/6",
+  "phases": [
+    "0",
+    "1/12"
+  ],
+  "scale": "8 log(1000001/1000000) for finite identities",
+  "coordinatewise_physical_marked_source_checks": 52,
+  "dynamic_first_mass_switch_checks": 26,
+  "interior_chain_comparison_checks": 52,
+  "analytic_test_interval_g_upper": "1/1000000",
+  "exact_uniform_asymptotic_bracket_lower_bound": "195992200068849751600243/199994900028799967600000",
+  "lower_bound_exceeds": "97/100"
+}

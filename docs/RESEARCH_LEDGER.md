@@ -1,6 +1,6 @@
 # CKD research ledger
 
-## 当前精确理论接续 · 2026-12-09
+## 当前精确理论接续 · 2026-12-10
 
 **研究状态：INCOMPLETE。62 个冻结原题中 53 项结构通过；6 项数学和 3 项整合未闭合。**
 
@@ -15,6 +15,8 @@
 [当前课题总览](CKD_Project_Overview_2026-12-09.md) · [完整仓库导航](CKD_Repository_Guide_2026-12-09.md) · [原题账本](../research_materials/theory_work/exact_closure_2026-12-09/work/outputs/CLOSURE_LEDGER.json) · [接续计划](../research_materials/theory_work/exact_closure_2026-12-09/03_REMAINING_PLAN.md)。
 
 首次导入保留 1,015 个接续包文件，其中包含用户回传的 969 个原件。随后用户委托当前 agent 直接执行，现已完整关闭 A3.4 和 BP.3，并完成多组新证明、精确证书与非作者双审。当前成果、接受范围与原合同余项见[实际续研入口](../research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/README.md)。I0.2 已有实际阶段同步，但最终规范成果同步仍为 PARTIAL；论文采用另行审定。
+
+第四检查点新增12个同版双审子包，父题计数保持53/62。新证据覆盖q*=1、source正压力/临界/全部次线性幂的明确子域及matched-row边界和逐终端层均方。[十二包索引](../research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/CHECKPOINT_04_ACCEPTED_RESULTS.json) · [逐量词剩余清单](../research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v02.md)。
 
 下文为各阶段当时记录。“新 Swarm 尚未启动”“仅首轮 120 分钟”等历史说明不再支配当前接续任务。
 

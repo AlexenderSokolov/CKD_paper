@@ -4,7 +4,7 @@
 
 当前材料连接原始理论、Attention 构造、70 份正式训练权重及后续冻结模型实验。普通 Transformer 的补充实验已收尾：保留 row(source)，把稳定的部分功能对应和仍有失配的部分一起写清楚。
 
-## 当前入口 · 2026-12-09
+## 当前入口 · 2026-12-10
 
 **[新 agent 从这里接手](START_HERE.md)** · **[课题总览](docs/CKD_Project_Overview_2026-12-09.md)** · **[完整仓库导航](docs/CKD_Repository_Guide_2026-12-09.md)** · **[仓库启动提示词](docs/CKD_GitHub_Start_Prompt_2026-12-09.md)**
 
@@ -12,7 +12,7 @@
 
 62 个冻结原题中，**53 项结构验收通过，剩余 6 项数学问题与 3 项整合工作**。A 为 16/17，B 为 11/16，C 为 21/21，R0 为 5/5，I0 为 0/3。研究状态仍为 **INCOMPLETE**；数学结论按具体正文与审查的条件引用。
 
-**[直接续研的最新结果与审查](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/README.md)**：A3.4 已在全部 λ>1 上完成成功集合分类，BP.3 已完整关闭；一般实际度量下的 source 带符号路径、matched-row 深层充分界与密度一收敛也已双审接受。全项目尚未完成。
+**[直接续研的最新结果与审查](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/README.md)**：A3.4 已在全部 λ>1 上完成成功集合分类，BP.3 已完整关闭；一般实际度量下的 source 带符号路径、matched-row 深层充分界与密度一收敛也已双审接受。全项目尚未完成。 第四检查点新增12个同版双审子结果：真实谱边缘q*=1、source临界固定反例、连通闭包与次指数逆除数下公共解析零集外的逐槽结论、免算术时每条预定路径的几乎处处坏子列，以及matched-row高频和逐终端层均方改进。原题计数仍53/62。[当前精确余项](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v02.md)。
 
 [原交接基线与证据等级](research_materials/theory_work/exact_closure_2026-12-09/02_STATUS_AND_EVIDENCE.md) · [详细剩余计划](research_materials/theory_work/exact_closure_2026-12-09/03_REMAINING_PLAN.md) · [冻结原题与当前账本](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/CLOSURE_LEDGER.json)。
 

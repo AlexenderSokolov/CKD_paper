@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "in_range_rational": "1/6",
+  "tested_phases": [
+    "0",
+    "1/12"
+  ],
+  "phase_contrast_g0_to_g3": [
+    "0",
+    "0",
+    "0",
+    "1/96"
+  ],
+  "derived_complex_harmonic_u_g3": "1/384",
+  "circular_repetitions": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "exact_marked_physical_depths": 22,
+  "exact_completed_drift_trials": 3,
+  "drift_errors": [
+    "4751/28508160",
+    "27169/684195840",
+    "77861/7298088960"
+  ]
+}

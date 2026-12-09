@@ -1,0 +1,11 @@
+# Equation review of depth averages at each terminal slot
+
+Reviewer `/root`, author `/root/research_joint_04`. **PASS_SCOPED** for frozen manuscript SHA `2cb02f49dd063a7ad27d0cd08b946a1e1ce84095c1e60f578139b63e7b74f61a`. The boundary-response theorem is a separately reviewed dependency.
+
+The common cutoff |v|<=N is essential: it defines one truncated function whose Fourier coefficients can be summed over all L. Since w=p/(1+p), Re p=−1/2, the identities |1+p|²=v²+1/4 and |d arg w|=dv/(v²+1/4) cancel exactly in Parseval. Thus the total squared coefficient mass is (2pi)^(−1) integral_(|v|<=N)|u_T|² dv. The new uniform boundary tail and uniform response bound make this o(N) uniformly over all positive terminal integers T.
+
+The high part is controlled as a signed pair of tails, not in absolute value along the imaginary axis. On the right semicircle of radius N, the coefficient factor is bounded uniformly for N<=L<=CN by exp(2C); the right-sector physical response tends to zero at every interior angle as T,N→infinity. Its uniform half-plane bound gives a fixed angular majorant. Taking the supremum over the allowed L preserves this majorant and the pointwise convergence, proving the required joint uniform tail result.
+
+For any chosen subset E of the band, the low coefficient mean square is at most b_N/(2pi delta_N) when |E|>=delta_N N. The decreasing choice delta_N=sqrt(sup_(n>=N)b_n)+N^(−1/2) tends to zero and makes this bound vanish. It depends on the fixed system and C, not on T or on the selected set. The tail supremum and true fixed-point correction are added in the mean-square triangle inequality without dividing their bounds by delta_N. Both corrections already vanish uniformly over the depths under consideration. Physical normalization and finitely many output coordinates have bounded cost.
+
+Consequently the physical error mean over every such large subset tends to zero, including sets selected after seeing the errors and every sparse sequence of late terminal slots. The full-band average and vanishing fraction of depths above a fixed tolerance follow. Isolated bad depths, or sets of smaller cardinality, are not excluded. This does not identify a particular successful depth schedule or close B3.3-universal. There is no new numerical certificate needed for this analytic corollary; all its frozen dependency hashes were checked.

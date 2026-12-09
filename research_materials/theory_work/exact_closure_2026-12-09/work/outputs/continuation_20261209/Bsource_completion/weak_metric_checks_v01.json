@@ -1,0 +1,8 @@
+{
+  "scope": "Finite identities only. The irrational all-slot asymptotic follows from the manuscript.",
+  "physical_system": "zero-DC rotating pair, quarter turn, g=4 log(1001/1000), G=g diag(2,1,1,1)",
+  "enumerated_signed_chain_subsets": 4094,
+  "original_residual_coefficient_checks": 77,
+  "backward_functional_checks": 33,
+  "guard_conditional_probability_tests": 60
+}

@@ -1,0 +1,9 @@
+{
+  "scope": "Finite exact identities only; the infinite Diophantine assertion is proved analytically.",
+  "method": "Sixth-turn forward polynomial transfer versus direct actual matrix powers; two-block conditional factorization.",
+  "physical_geometry": "G=8 log(101/100) diag(2,1,1,1); two zero-DC outputs; rational coordinates in the basis (1,sqrt(3)).",
+  "signed_coordinate_checks": 190,
+  "actual_gaussian_gauge_checks": 285,
+  "positive_polynomial_coefficients_compared": 75,
+  "two_block_conditional_factorizations": 64
+}

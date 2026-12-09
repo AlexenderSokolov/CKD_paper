@@ -1,0 +1,57 @@
+{
+  "author": "/root/research_source_04",
+  "version": "all-powers-weak-metric-v01",
+  "status": "AUTHOR_SUBMITTED_FOR_NONAUTHOR_REVIEW",
+  "original_parents": [
+    "B3.3-paths",
+    "B3.4",
+    "B3.6"
+  ],
+  "claim": "All-slot true signed physical divergence on every sublinear power, and generally log(T)<<L<<T, for fixed Diophantine rotating pair and sufficiently small, fixed, genuinely nonconvolution actual metric G=g diag(2,1,1,1).",
+  "outside_scope": "No arbitrary-metric or all-target theorem; real small-activity branch relies on fixed arithmetic and two-coordinate physical phase.",
+  "packet": [
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_completion/all_powers_weak_metric_v01.md",
+      "sha256": "b889233f5a9b6eb3fb9a0065878a9ce582573dcf4731c31d8066746222c075df"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_completion/check_weak_metric_v01.py",
+      "sha256": "419b33a5d66b347647a386375dffa8806866675bf455cc2416b903d8d8cc6180"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_completion/weak_metric_checks_v01.json",
+      "sha256": "28e1a2c697fd4180a9d24e2b4f1e6f55b12098210fd18236c0b66ec0797c335b"
+    }
+  ],
+  "dependencies": [
+    {
+      "work_relative_file": "tasks/B_DEPTH_ALL_REMAINING.md",
+      "sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6"
+    },
+    {
+      "work_relative_file": "outputs/theory/B_SOURCE_MATCHEDROW.md",
+      "sha256": "0ebb6d8f12090aa0ccb5030043d1bd55728cc732e1ea5f1530b8379ede44d44b"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_general/nonconvolution_pressure_v01.md",
+      "sha256": "ac7862820568c00bc1e382bee41d8cca0870640f22badc37651736e7a29e9d6e"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_general/signed_entrance_v01.md",
+      "sha256": "3ad519b090237db269bc2f40bbc15caec6abac4f0689c632b8a83eae47fba95c"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_general/all_log_signed_v01.md",
+      "sha256": "765f2a0e77550d800ac3c8d4210dd9bb01359c1478fcf0940d38f9105e9d95e8"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_general/signed_sublinear_powers_v01.md",
+      "sha256": "8f95c96298bdd6c6af5bbebf75a33ab66916a7954b782021899faabf80c79e16"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/integration/BSOURCE_GENERAL_ACCEPTANCE.json",
+      "sha256": "4565323a774f0c1f21fbdba776e9c7e8bac4b50716c8894b102b381ac68d2156"
+    }
+  ],
+  "exact_replay": "python3 -B check_weak_metric_v01.py; compare stdout to weak_metric_checks_v01.json"
+}

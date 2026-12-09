@@ -1,0 +1,49 @@
+{
+  "author": "/root/research_source_04",
+  "version": "sparse-divisors-v01",
+  "status": "AUTHOR_SUBMITTED_FOR_NONAUTHOR_REVIEW",
+  "original_parents": [
+    "B3.3-paths",
+    "B3.4",
+    "B3.6"
+  ],
+  "claim": "Signed physical divergent subsequences at all c log T and beta<1/(tau+2) for polynomially controlled unbounded finite cutoffs; beta<1/3 for every one-continuous-frequency closure including arbitrary Liouville rotation and finite components.",
+  "outside_scope": "No every-dyadic claim on sparse cutoffs. Higher powers, equality endpoints, arbitrary multiple frequencies and parent closure remain open.",
+  "packet": [
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_completion/sparse_divisors_v01.md",
+      "sha256": "68af57c7c8cbf2ee97a264959fd5590ab39723ad34b96a8e1deb64e9a822ba3c"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_completion/check_sparse_divisors_v01.py",
+      "sha256": "2a8490ab441434e2674842c176bc796fced30b317dd35d3ffcac1394c9c9ef94"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_completion/sparse_divisors_checks_v01.json",
+      "sha256": "91ba065294aa5510b81652078a9b0e714d89710cbcae96576233dbd3844b8775"
+    }
+  ],
+  "dependencies": [
+    {
+      "work_relative_file": "tasks/B_DEPTH_ALL_REMAINING.md",
+      "sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6"
+    },
+    {
+      "work_relative_file": "outputs/theory/B_SOURCE_MATCHEDROW.md",
+      "sha256": "0ebb6d8f12090aa0ccb5030043d1bd55728cc732e1ea5f1530b8379ede44d44b"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_general/all_log_signed_v01.md",
+      "sha256": "765f2a0e77550d800ac3c8d4210dd9bb01359c1478fcf0940d38f9105e9d95e8"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_general/signed_sublinear_powers_v01.md",
+      "sha256": "8f95c96298bdd6c6af5bbebf75a33ab66916a7954b782021899faabf80c79e16"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/integration/BSOURCE_GENERAL_ACCEPTANCE.json",
+      "sha256": "4565323a774f0c1f21fbdba776e9c7e8bac4b50716c8894b102b381ac68d2156"
+    }
+  ],
+  "exact_replay": "python3 -B check_sparse_divisors_v01.py; compare stdout with sparse_divisors_checks_v01.json"
+}

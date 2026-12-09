@@ -1,0 +1,42 @@
+{
+  "id": "BJOINT_TERMINAL_LAYER_MEANS",
+  "parent_status": "PARTIAL",
+  "answers_original_contract": false,
+  "scope_changed": false,
+  "authors": [
+    "/root/research_joint_04"
+  ],
+  "reviewers": [
+    "/root",
+    "/root/research_qedge_04"
+  ],
+  "covered_questions": {
+    "B3.3-universal": "3d003ec22cbfb9d3a729f3c676b6c9029aac6f397fbe7f35bca73ed201190ae1",
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4"
+  },
+  "accepted_scope": "For every late terminal T, even on any sparse terminal subsequence, physical mean-square error across N<=L<=CN vanishes jointly as T,N->infinity. The assertion holds for every adaptively selected subset of at least delta_N N depths for one fixed-system delta_N down to zero. One prescribed exceptional depth at each terminal is still not excluded.",
+  "review_records": [
+    {
+      "path": "outputs/continuation_20261209/Bjoint_stability_review/root_terminal_layer_v01.json",
+      "sha256": "a29f2d1fbbe60cbdddb5cf49e1c5f9f4ccebd5c937ede999f21fe35b30ed0b35"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bjoint_stability_review/qedge_terminal_layer_v01.json",
+      "sha256": "b31747c45056381fa5cb200c92ef7cf60f22c7868b88b0b482cc6405cf0a095a"
+    }
+  ],
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/Bjoint_stability/terminal_layer_means_candidate_v01.sha256": "e0462086ccdf1ee71b2fd8d05328b2a98693e0f889da13fff4e1fdb01b4bb362",
+    "outputs/continuation_20261209/Bjoint_stability/terminal_layer_means_v01.md": "2cb02f49dd063a7ad27d0cd08b946a1e1ce84095c1e60f578139b63e7b74f61a",
+    "outputs/continuation_20261209/Bjoint_stability/terminal_layer_means_dependencies_v01.sha256": "ba16ae8cb0b2951136a19f4bf0047fc3e296e2e8e6a705ba4000d0f86a64d702",
+    "outputs/continuation_20261209/Bjoint_stability/imaginary_axis_drive_v01.md": "a3454fac251428430378f8e0daa902398ebbf3ca6cc3128ac53b2cf7deda30d3",
+    "outputs/continuation_20261209/Buniversal_finish/signed_linear_tail_v01.md": "2a6eb6238601ff4f05ce4e1b2ae0dee2cf25aa8d067b8b5150e5282a4b0a2718",
+    "outputs/continuation_20261209/Buniversal_finish/prefix_maximal_v01.md": "63bc6195ad62956258a739d078549c58d1ebeb3a15938d0cbc5f01bb213e24f8",
+    "outputs/theory/B3_matchedrow_residual_stability.md": "004f45ef46a3caa992dd04673ce3b791a1877f1d82e09f8223b2a34a0b5e9b96",
+    "outputs/continuation_20261209/Bjoint_stability_review/root_terminal_layer_v01.md": "d19c6cc6e499fd5b3e28e250e16b45b71a50042b4831319f6bf744334a21d980",
+    "outputs/continuation_20261209/Bjoint_stability_review/qedge_terminal_layer_v01.md": "6e684e5925595009c7c6300730551dd0851a4ea83a812f665d94cd524656509d"
+  },
+  "all_bound_hashes_verified": true,
+  "independent_implementations_replayed": false,
+  "verification_notice": "Independent mathematical reviews establish only the scope above. Finite checks do not prove asymptotics; the terminal-layer corollary has an analytic proof with no new numerical certificate."
+}

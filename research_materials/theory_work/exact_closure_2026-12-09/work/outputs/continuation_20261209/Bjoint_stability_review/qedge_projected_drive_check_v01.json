@@ -1,0 +1,15 @@
+{
+  "ar2": "x[t+1]=x[t]-x[t-1]; (1,0); G=2log(2)[[2,1],[1,3]]",
+  "physical_gram_span_dimension": 6,
+  "slots": 15,
+  "boundary_v": [
+    "-17/5",
+    "0",
+    "9/4",
+    "35"
+  ],
+  "scalar_resolvent_and_tangent_comparisons": 120,
+  "exact_projected_state_block_comparisons": 60,
+  "noncommuting_whole_cycle_linear_term_comparisons": 18,
+  "passed": true
+}

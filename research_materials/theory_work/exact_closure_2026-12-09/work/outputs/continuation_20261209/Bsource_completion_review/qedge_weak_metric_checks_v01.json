@@ -1,0 +1,7 @@
+{
+  "physical_rotation": "1/6, g=8 log(1+2^-18), G=g diag(2,1,1,1)",
+  "true_two_output_complex_activity_comparisons": 6,
+  "two_conditioned_guard_factorization_entries": 64,
+  "zero_metric_geometric_entrance_checks": 19,
+  "passed": true
+}

@@ -1,0 +1,45 @@
+{
+  "mixed_metric_moving_optimizer": {
+    "saddle_slots": 12,
+    "uniform_upper_for_finite_adjacent_ratio_of_2pi_D_squared": 6900,
+    "common_relative_interval_width_bound": "1/100000"
+  },
+  "rank_one_irrational_return_prefixes": [
+    {
+      "q": 3,
+      "T": 16,
+      "aggregate_error_upper": 1
+    },
+    {
+      "q": 4,
+      "T": 21,
+      "aggregate_error_upper": 1
+    },
+    {
+      "q": 11,
+      "T": 56,
+      "aggregate_error_upper": 1
+    },
+    {
+      "q": 15,
+      "T": 76,
+      "aggregate_error_upper": 1
+    },
+    {
+      "q": 41,
+      "T": 206,
+      "aggregate_error_upper": 1
+    },
+    {
+      "q": 56,
+      "T": 281,
+      "aggregate_error_upper": 1
+    },
+    {
+      "q": 153,
+      "T": 766,
+      "aggregate_error_upper": 1
+    }
+  ],
+  "scope": "Exact finite tests of two ingredients. Analytic comparison determines the theorem."
+}
