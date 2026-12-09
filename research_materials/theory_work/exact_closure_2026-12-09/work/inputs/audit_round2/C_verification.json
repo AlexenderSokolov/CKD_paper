@@ -1,0 +1,117 @@
+{
+  "source_root": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207",
+  "read_only_original_files": true,
+  "cpu_affinity": [
+    0
+  ],
+  "hashes": {
+    "results/C_L3_L4/C0_RESTART_THEOREMS.md": "57a22b98853324e9ffe06f857c97ba2b8005aff5438b030e50f6707d275081df",
+    "results/C_L3_L4/C1_FINITE_N.md": "350ef0b5d318b9640e7c80ca3ce48f53bd7b9b7f3343a48538f7bbb69020d085",
+    "results/C_L3_L4/check_c1_envelope.py": "6161d1a73b2eefc95323f64f257d50c5e1445ef1bfa8d3ee5493fe4fcb2054b4",
+    "results/C_L3_L4/c1_certificate.json": "dd496dab8c660aa9daf328967a753ec060055c56db994d9070da667636385e3b",
+    "results/checks/check_c1_certificate_independent.py": "5903960c9b16be5d3036a09d748d9314f43111994e96247b8f4139bf2b5f2f82",
+    "results/checks/check_restart_moments_exact.log": "ac6b3a3e5eb934bdc7d6475e786f820a25e44e1daf8394f8b945964e8344a666",
+    "inputs/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/check_restart_moments_exact.py": "46fa3200839670bafd8c96e699b81e876e9f6f1ca9c3517315b72faf5f8ed1d4"
+  },
+  "checks": [
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/results/C_L3_L4/check_c1_envelope.py",
+        "--package-root",
+        "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207",
+        "--check",
+        "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/results/C_L3_L4/c1_certificate.json"
+      ],
+      "exit_code": 0,
+      "seconds": 0.09151700100005655,
+      "log": "/workspace/scratch/72aee45cc396/audit_round2/C_generator_readonly.log",
+      "log_sha256": "fd45946060f528fa3b2b2eed208dcf74777783d1a76934b4c02c3307650789d2"
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/results/checks/check_c1_certificate_independent.py",
+        "--root",
+        "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207"
+      ],
+      "exit_code": 0,
+      "seconds": 0.0442468920000465,
+      "log": "/workspace/scratch/72aee45cc396/audit_round2/C_independent_readonly.log",
+      "log_sha256": "c833b4ef0050386f58105686f6d93c7033c3e11f8474bdc25012b5d314bdac12"
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/inputs/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/check_restart_moments_exact.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.022740689999977803,
+      "log": "/workspace/scratch/72aee45cc396/audit_round2/C_short_steps_readonly.log",
+      "log_sha256": "052be5701bd747a21aa0f90fcca0fa59914ef07aecb1ffa1b57448eb2877b0ad"
+    }
+  ],
+  "short_step_log_byte_match": false,
+  "short_step_log_newline_normalized_match": true,
+  "short_step_log_note": "Archived CRLF versus current LF, 25 newline bytes only; final JSON identical.",
+  "float_literal_scan": {
+    "results/C_L3_L4/check_c1_envelope.py": [],
+    "results/checks/check_c1_certificate_independent.py": [],
+    "inputs/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/check_restart_moments_exact.py": []
+  },
+  "independent_short_step_check": {
+    "method": "reciprocal positive exp-series bounds; exact radial integral identities; 20 positive angular terms",
+    "a1": [
+      "0.867879441171442321595523770161",
+      "0.867879441171442321595523770162"
+    ],
+    "a2": [
+      "0.713562426229713600081851972150",
+      "0.713562426229713600081851972151"
+    ],
+    "t": [
+      "0.018278993170463498273166525922",
+      "0.018278993170463498273166525923"
+    ],
+    "j": [
+      "0.058754442454098039655528620017",
+      "0.058754442454098039655528620018"
+    ],
+    "t_tail_upper": "1/546378089129952913486508502579440432814489600000000",
+    "j_tail_upper": "1/11811180770120490619427094528000000000",
+    "archived_intervals_contain_independent_enclosures": true
+  },
+  "improvements": {
+    "mean_squared_hs": {
+      "winner": {
+        "first_N_for_envelope": "349290431",
+        "rate": "gamma=5/18",
+        "start": 2
+      },
+      "same_exponent_raw_N": "483735490",
+      "warm_start_integer_reduction": "134445059",
+      "warm_start_percent_reduction": "27.79309390758160001863828515042384010319",
+      "quarter_raw_N": "644667909",
+      "reduction_vs_quarter_raw_percent": "45.81854841482422851608082759397908854185",
+      "original_beta_raw_N": "93983306437559770171966667239602895497217310401",
+      "original_beta_raw_N_divided_by_new_N": "269069227486394467450975395428461925134.2"
+    },
+    "rms_hs": {
+      "winner": {
+        "first_N_for_envelope": "5629989288",
+        "rate": "gamma=2/7",
+        "start": 2
+      },
+      "same_exponent_raw_N": "5777045681",
+      "warm_start_integer_reduction": "147056393",
+      "warm_start_percent_reduction": "2.545529343547525948670094997644177361318",
+      "quarter_raw_N": "10314686547",
+      "reduction_vs_quarter_raw_percent": "45.41773749162093660275724130543469824745",
+      "original_beta_raw_N": "27738976016874951071404192762845048480398820837044638650606246708964",
+      "original_beta_raw_N_divided_by_new_N": "4.927003338354300448076481804283860740518E+57"
+    }
+  }
+}

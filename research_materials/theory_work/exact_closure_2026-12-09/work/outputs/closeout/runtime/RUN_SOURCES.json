@@ -1,0 +1,1525 @@
+{
+  "source_scope": "Exact Git commit directories containing the invoked experiment entry and sibling text source; inline commands are in RUN_INDEX.json. No complete source tarballs or backend caches are included.",
+  "runs": [
+    {
+      "run_id": "8ddca77a-0afe-4351-ab90-476cea293225",
+      "commit": "36c7bd9a9235683a84b417c7c878e598552e8b10",
+      "command": "python -B experiments/ckd_exact_closure_20261207/b3_physical_spectral_sign.py",
+      "archived_entry": "outputs/closeout/run_sources/36c7bd9a9235683a84b417c7c878e598552e8b10/experiments/ckd_exact_closure_20261207/b3_physical_spectral_sign.py",
+      "inline": false
+    },
+    {
+      "run_id": "030e62ce-5f2e-4ab3-9ae2-51b4a1bb1b06",
+      "commit": "c5058d76fee1dc5a01b5a3850167ff37d63f938b",
+      "command": "python -B experiments/ckd_exact_closure_20261207/b3_physical_spectral_sign.py",
+      "archived_entry": "outputs/closeout/run_sources/c5058d76fee1dc5a01b5a3850167ff37d63f938b/experiments/ckd_exact_closure_20261207/b3_physical_spectral_sign.py",
+      "inline": false
+    },
+    {
+      "run_id": "07c5c191-ac1e-4c7e-a54b-5fa1f539d1c7",
+      "commit": "f1924d4ae5d0ba95b9c14d4a05ef2d93e48318e8",
+      "command": "python -B experiments/ckd_exact_closure_20261207/b3_ordered_transition_arc.py",
+      "archived_entry": "outputs/closeout/run_sources/f1924d4ae5d0ba95b9c14d4a05ef2d93e48318e8/experiments/ckd_exact_closure_20261207/b3_ordered_transition_arc.py",
+      "inline": false
+    },
+    {
+      "run_id": "ff8c5644-6f49-4144-8a00-b9de537e1440",
+      "commit": "62a1eb651abc8039fdf168a2513f387a140f0ba6",
+      "command": "python -B experiments/ckd_exact_closure_20261207/b3_ordered_transition_arc.py",
+      "archived_entry": "outputs/closeout/run_sources/62a1eb651abc8039fdf168a2513f387a140f0ba6/experiments/ckd_exact_closure_20261207/b3_ordered_transition_arc.py",
+      "inline": false
+    },
+    {
+      "run_id": "12a7ff76-0af5-43a7-bd69-0b8b3058a04c",
+      "commit": "2a1cd86d7356b6699164a2aa35c2493533fa6dfa",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a_l2_ordered_pole_model.py",
+      "archived_entry": "outputs/closeout/run_sources/2a1cd86d7356b6699164a2aa35c2493533fa6dfa/experiments/ckd_exact_closure_20261207/a_l2_ordered_pole_model.py",
+      "inline": false
+    },
+    {
+      "run_id": "48520d0a-7ecb-4b71-a675-d169bf28f83a",
+      "commit": "9703e1f1a8e71bd77ebdf7e223833b6aee4579d3",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a_l2_ordered_pole_model.py",
+      "archived_entry": "outputs/closeout/run_sources/9703e1f1a8e71bd77ebdf7e223833b6aee4579d3/experiments/ckd_exact_closure_20261207/a_l2_ordered_pole_model.py",
+      "inline": false
+    },
+    {
+      "run_id": "0b594e6f-f4f4-4444-8c2c-fc999ac4c2cf",
+      "commit": "3c1b8fa278cfe772c43d95d72f843e8fd02851f6",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a_l2_ordered_pole_model.py",
+      "archived_entry": "outputs/closeout/run_sources/3c1b8fa278cfe772c43d95d72f843e8fd02851f6/experiments/ckd_exact_closure_20261207/a_l2_ordered_pole_model.py",
+      "inline": false
+    },
+    {
+      "run_id": "aff98d47-6839-49d0-9b5e-a7e4c4b67c81",
+      "commit": "6c3a048f86c5584258f25a4dba8e718ef2fdde91",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a_l2_a1_box_distance.py",
+      "archived_entry": "outputs/closeout/run_sources/6c3a048f86c5584258f25a4dba8e718ef2fdde91/experiments/ckd_exact_closure_20261207/a_l2_a1_box_distance.py",
+      "inline": false
+    },
+    {
+      "run_id": "2604b941-dd62-401a-96f7-98d7e989df91",
+      "commit": "e3157de74732b6115889cfdcad795b9692449b07",
+      "command": "python -B experiments/ckd_exact_closure_20261207/bp3_joint_harmonic_contraction.py",
+      "archived_entry": "outputs/closeout/run_sources/e3157de74732b6115889cfdcad795b9692449b07/experiments/ckd_exact_closure_20261207/bp3_joint_harmonic_contraction.py",
+      "inline": false
+    },
+    {
+      "run_id": "7b89ee72-5a81-49a4-b1d1-f762b7eda307",
+      "commit": "589de9e4849a553669d50768017944843ae8a86e",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a_l2_single_orbit_peak_trough.py",
+      "archived_entry": "outputs/closeout/run_sources/589de9e4849a553669d50768017944843ae8a86e/experiments/ckd_exact_closure_20261207/a_l2_single_orbit_peak_trough.py",
+      "inline": false
+    },
+    {
+      "run_id": "37a47b36-d9d6-4a94-91b2-a54b9384e46b",
+      "commit": "6179b96888ab7f267477327f1e2f33791da4d293",
+      "command": "python -B experiments/ckd_exact_closure_20261207/bp3_joint_detuning_discrete_tail.py",
+      "archived_entry": "outputs/closeout/run_sources/6179b96888ab7f267477327f1e2f33791da4d293/experiments/ckd_exact_closure_20261207/bp3_joint_detuning_discrete_tail.py",
+      "inline": false
+    },
+    {
+      "run_id": "b8970611-5d14-4db0-a617-22a8761d73e3",
+      "commit": "fcbd8441516bb21a407b6b369dad6fccd6c1a080",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a_l2_cubic_resonance_constants.py",
+      "archived_entry": "outputs/closeout/run_sources/fcbd8441516bb21a407b6b369dad6fccd6c1a080/experiments/ckd_exact_closure_20261207/a_l2_cubic_resonance_constants.py",
+      "inline": false
+    },
+    {
+      "run_id": "868d1222-f160-4d71-a9fe-837388d9d8ac",
+      "commit": "07653ee16246414bae461327db2644e67ad0a6a6",
+      "command": "python -B experiments/ckd_exact_closure_20261207/bp3_volterra_stationary_profile.py",
+      "archived_entry": "outputs/closeout/run_sources/07653ee16246414bae461327db2644e67ad0a6a6/experiments/ckd_exact_closure_20261207/bp3_volterra_stationary_profile.py",
+      "inline": false
+    },
+    {
+      "run_id": "99aba1d6-518f-49ac-96ac-db2b9b526ed8",
+      "commit": "c3f29394332d592c40a6578c2d87a2a1ebcc49ca",
+      "command": "python -B experiments/ckd_exact_closure_20261207/bp3_volterra_detuning_limit.py",
+      "archived_entry": "outputs/closeout/run_sources/c3f29394332d592c40a6578c2d87a2a1ebcc49ca/experiments/ckd_exact_closure_20261207/bp3_volterra_detuning_limit.py",
+      "inline": false
+    },
+    {
+      "run_id": "6e5a9031-8fb4-47b9-9ae4-4df0acb6e12b",
+      "commit": "0858ee9c552bd67f8e4d00dc85084400a6b94573",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a_l2_ordered_pole_model.py",
+      "archived_entry": "outputs/closeout/run_sources/0858ee9c552bd67f8e4d00dc85084400a6b94573/experiments/ckd_exact_closure_20261207/a_l2_ordered_pole_model.py",
+      "inline": false
+    },
+    {
+      "run_id": "e7761513-c87f-4124-985c-cf2b3372a79b",
+      "commit": "7e110c94e7032aeda65fb4d53ee2ab09bc0a28fe",
+      "command": "python -B experiments/ckd_exact_closure_20261207/bp3_joint_detuning_prefix.py",
+      "archived_entry": "outputs/closeout/run_sources/7e110c94e7032aeda65fb4d53ee2ab09bc0a28fe/experiments/ckd_exact_closure_20261207/bp3_joint_detuning_prefix.py",
+      "inline": false
+    },
+    {
+      "run_id": "2b587351-22c2-4788-972a-dedd99a187dc",
+      "commit": "b472080ca11a544546061f2b84a9c2692933f656",
+      "command": "python -B experiments/ckd_exact_closure_20261207/bp3_periodic_ramp_limit.py",
+      "archived_entry": "outputs/closeout/run_sources/b472080ca11a544546061f2b84a9c2692933f656/experiments/ckd_exact_closure_20261207/bp3_periodic_ramp_limit.py",
+      "inline": false
+    },
+    {
+      "run_id": "f5bf013a-3865-4066-b8bb-b311f08c1003",
+      "commit": "34ddf4e95381a2115466932cc49642ddab7d9d7d",
+      "command": "python -B experiments/ckd_exact_closure_20261207/bp3_near_fourth_resonance.py",
+      "archived_entry": "outputs/closeout/run_sources/34ddf4e95381a2115466932cc49642ddab7d9d7d/experiments/ckd_exact_closure_20261207/bp3_near_fourth_resonance.py",
+      "inline": false
+    },
+    {
+      "run_id": "b21bdd6a-1439-43fb-b277-540f32487cf2",
+      "commit": "bcab05623914e3a8407b6e29af342df4d766917c",
+      "command": "python -B experiments/ckd_exact_closure_20261207/c2_full_angular_spectral_bands.py",
+      "archived_entry": "outputs/closeout/run_sources/bcab05623914e3a8407b6e29af342df4d766917c/experiments/ckd_exact_closure_20261207/c2_full_angular_spectral_bands.py",
+      "inline": false
+    },
+    {
+      "run_id": "e1f35e62-9a7c-496b-b231-5944d20c9d8a",
+      "commit": "2bb6509e65c43c2ad24cd95fb5979456f75fe8a9",
+      "command": "python -B experiments/ckd_exact_closure_20261207/bp3_integer_depth_peak.py",
+      "archived_entry": "outputs/closeout/run_sources/2bb6509e65c43c2ad24cd95fb5979456f75fe8a9/experiments/ckd_exact_closure_20261207/bp3_integer_depth_peak.py",
+      "inline": false
+    },
+    {
+      "run_id": "0f04458e-db61-4081-a04d-b60a5200af96",
+      "commit": "0957571dba976c7560043454e5361584807addd2",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a_l2_physical_hardy_tail_recovery.py",
+      "archived_entry": "outputs/closeout/run_sources/0957571dba976c7560043454e5361584807addd2/experiments/ckd_exact_closure_20261207/a_l2_physical_hardy_tail_recovery.py",
+      "inline": false
+    },
+    {
+      "run_id": "7fbda42c-183b-4b7a-a222-050a3fb4cc6c",
+      "commit": "945e5e66cdb5ba14a7f587b4f79910f1fe415dfe",
+      "command": "python -B experiments/ckd_exact_closure_20261207/bp3_fourier_preimage_energy.py",
+      "archived_entry": "outputs/closeout/run_sources/945e5e66cdb5ba14a7f587b4f79910f1fe415dfe/experiments/ckd_exact_closure_20261207/bp3_fourier_preimage_energy.py",
+      "inline": false
+    },
+    {
+      "run_id": "db9c5f2f-50ed-482a-bbe3-47430fe2ceee",
+      "commit": "b96e675665f7e8fd8606450d24af19c57cc32d13",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a_l2_extreme_scale_band_witnesses.py",
+      "archived_entry": "outputs/closeout/run_sources/b96e675665f7e8fd8606450d24af19c57cc32d13/experiments/ckd_exact_closure_20261207/a_l2_extreme_scale_band_witnesses.py",
+      "inline": false
+    },
+    {
+      "run_id": "a85a2663-72f0-434b-be54-73e275aa4d93",
+      "commit": "a17c0ede4e0a885d823f8f9542251cf26275d60d",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a_l2_physical_mass_band_coverage.py",
+      "archived_entry": "outputs/closeout/run_sources/a17c0ede4e0a885d823f8f9542251cf26275d60d/experiments/ckd_exact_closure_20261207/a_l2_physical_mass_band_coverage.py",
+      "inline": false
+    },
+    {
+      "run_id": "32b81ea2-79f7-4cb3-99c8-d8f21ad3a815",
+      "commit": "a1a522a7d5f73b0f5b2585d5396bbf21e7156d3c",
+      "command": "python -B experiments/ckd_exact_closure_20261207/bp3_dyadic_terminal_tail.py",
+      "archived_entry": "outputs/closeout/run_sources/a1a522a7d5f73b0f5b2585d5396bbf21e7156d3c/experiments/ckd_exact_closure_20261207/bp3_dyadic_terminal_tail.py",
+      "inline": false
+    },
+    {
+      "run_id": "e5997646-865e-4a3e-b6ab-06ce40578e8b",
+      "commit": "c5a7135e089c9ac7801e58ba834d8aa631a0f217",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a_l2_combined_exterior_zero_bounds.py",
+      "archived_entry": "outputs/closeout/run_sources/c5a7135e089c9ac7801e58ba834d8aa631a0f217/experiments/ckd_exact_closure_20261207/a_l2_combined_exterior_zero_bounds.py",
+      "inline": false
+    },
+    {
+      "run_id": "df415a0b-f4de-43cc-8352-c2648dbdb435",
+      "commit": "8d07a4d7193df18e33640f7ca92210a08faa1541",
+      "command": "python -B experiments/ckd_exact_closure_20261207/bp3_terminal_fourier_operator.py",
+      "archived_entry": "outputs/closeout/run_sources/8d07a4d7193df18e33640f7ca92210a08faa1541/experiments/ckd_exact_closure_20261207/bp3_terminal_fourier_operator.py",
+      "inline": false
+    },
+    {
+      "run_id": "68a877e5-8b66-472b-9a1e-ee09e8d6b6ec",
+      "commit": "9c018885acc8bf3f803e798d7d5bf036d169b2e7",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a_l2_full_spectrum_exterior_zeros.py",
+      "archived_entry": "outputs/closeout/run_sources/9c018885acc8bf3f803e798d7d5bf036d169b2e7/experiments/ckd_exact_closure_20261207/a_l2_full_spectrum_exterior_zeros.py",
+      "inline": false
+    },
+    {
+      "run_id": "0bb98092-9167-4f13-8266-dd5322c928b0",
+      "commit": "d9768e95785c21b3ffbdf8be07fe9b9a7c609e18",
+      "command": "python -B experiments/ckd_exact_closure_20261207/c2_radial_eigenvalue_gaps.py",
+      "archived_entry": "outputs/closeout/run_sources/d9768e95785c21b3ffbdf8be07fe9b9a7c609e18/experiments/ckd_exact_closure_20261207/c2_radial_eigenvalue_gaps.py",
+      "inline": false
+    },
+    {
+      "run_id": "cd1d8a9d-4d69-45ec-ab3a-f502e97a571b",
+      "commit": "255c3beb2b8fa899f290c1932bb97bdfe9773c33",
+      "command": "python -B experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+      "archived_entry": "outputs/closeout/run_sources/255c3beb2b8fa899f290c1932bb97bdfe9773c33/experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+      "inline": false
+    },
+    {
+      "run_id": "f793f22c-0afc-4628-9426-91d65b950ce2",
+      "commit": "ac5ecf7e87f3e5ebd4a40c5263311e0167a94e0b",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a_l2_hardy_pole_isolation.py",
+      "archived_entry": "outputs/closeout/run_sources/ac5ecf7e87f3e5ebd4a40c5263311e0167a94e0b/experiments/ckd_exact_closure_20261207/a_l2_hardy_pole_isolation.py",
+      "inline": false
+    },
+    {
+      "run_id": "a9c6b7a6-9187-4366-9245-336135a077af",
+      "commit": "11fa01a195e159543ccfd915039a9468e8fb87c8",
+      "command": "python -B experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+      "archived_entry": "outputs/closeout/run_sources/11fa01a195e159543ccfd915039a9468e8fb87c8/experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+      "inline": false
+    },
+    {
+      "run_id": "238b3040-6536-4516-98ec-b2896464b375",
+      "commit": "09f0188cbb24bf4404a1f1f79edcd33e0f4d9b20",
+      "command": "python -B experiments/ckd_exact_closure_20261207/c2_radial_eigenvalue_gaps.py",
+      "archived_entry": "outputs/closeout/run_sources/09f0188cbb24bf4404a1f1f79edcd33e0f4d9b20/experiments/ckd_exact_closure_20261207/c2_radial_eigenvalue_gaps.py",
+      "inline": false
+    },
+    {
+      "run_id": "8a02ec55-29de-4e68-94b1-b3af8bafbc44",
+      "commit": "d7e6a743ff38bedc759a9bba5736403af181bfb1",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a_l2_hardy_cutoff_defect.py",
+      "archived_entry": "outputs/closeout/run_sources/d7e6a743ff38bedc759a9bba5736403af181bfb1/experiments/ckd_exact_closure_20261207/a_l2_hardy_cutoff_defect.py",
+      "inline": false
+    },
+    {
+      "run_id": "8f31c70c-b559-4d7d-9eaf-00357241a485",
+      "commit": "66f6722aa1025cad1c3b655fae052064666ffdd2",
+      "command": "python -B experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+      "archived_entry": "outputs/closeout/run_sources/66f6722aa1025cad1c3b655fae052064666ffdd2/experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+      "inline": false
+    },
+    {
+      "run_id": "fb87b799-9515-4dd1-bb17-ec81379af432",
+      "commit": "c0e7bc93d7aa4e83d5ef0357549bf42e91805222",
+      "command": "python -B experiments/ckd_exact_closure_20261207/c2_leading_inverse_moment.py",
+      "archived_entry": "outputs/closeout/run_sources/c0e7bc93d7aa4e83d5ef0357549bf42e91805222/experiments/ckd_exact_closure_20261207/c2_leading_inverse_moment.py",
+      "inline": false
+    },
+    {
+      "run_id": "879a2660-62ac-4296-a5dd-fc6fab42a2c7",
+      "commit": "c386aedb875220bd8ed6bd672c2f800b9aabe638",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a_l2_balanced_mass_coverage.py",
+      "archived_entry": "outputs/closeout/run_sources/c386aedb875220bd8ed6bd672c2f800b9aabe638/experiments/ckd_exact_closure_20261207/a_l2_balanced_mass_coverage.py",
+      "inline": false
+    },
+    {
+      "run_id": "82d4fa41-d0d5-41ac-9d50-a8912d8947f8",
+      "commit": "1209c7671458a945241758711df94b40296800b7",
+      "command": "python -B experiments/ckd_exact_closure_20261207/c2_leading_inverse_moment.py",
+      "archived_entry": "outputs/closeout/run_sources/1209c7671458a945241758711df94b40296800b7/experiments/ckd_exact_closure_20261207/c2_leading_inverse_moment.py",
+      "inline": false
+    },
+    {
+      "run_id": "ab25cca7-5109-4f98-b78d-0125e5e30499",
+      "commit": "3cf0f40b540a0c442786eb5a03784dddf04ca374",
+      "command": "python -B experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+      "archived_entry": "outputs/closeout/run_sources/3cf0f40b540a0c442786eb5a03784dddf04ca374/experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+      "inline": false
+    },
+    {
+      "run_id": "9250cb36-d2c8-46bc-b04c-3e2b82128fa9",
+      "commit": "ce1e7bb54344a393f43134c38bd41bd2a8e394fe",
+      "command": "python -B experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+      "archived_entry": "outputs/closeout/run_sources/ce1e7bb54344a393f43134c38bd41bd2a8e394fe/experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+      "inline": false
+    },
+    {
+      "run_id": "65ca648e-9f69-4701-a030-d968c41701cd",
+      "commit": "bd8b1961c22367ccff9748b61f0c5e3398819f2f",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a_l2_hardy_radial_probe.py",
+      "archived_entry": "outputs/closeout/run_sources/bd8b1961c22367ccff9748b61f0c5e3398819f2f/experiments/ckd_exact_closure_20261207/a_l2_hardy_radial_probe.py",
+      "inline": false
+    },
+    {
+      "run_id": "8cfd1082-3365-41f6-a320-ea2a92139ac9",
+      "commit": "9ef8a60e63ddb8c63b4b7d154387492dba9117f5",
+      "command": "python -B experiments/ckd_exact_closure_20261207/c2_unit_disk_long_horizon.py",
+      "archived_entry": "outputs/closeout/run_sources/9ef8a60e63ddb8c63b4b7d154387492dba9117f5/experiments/ckd_exact_closure_20261207/c2_unit_disk_long_horizon.py",
+      "inline": false
+    },
+    {
+      "run_id": "7ded4170-b6a4-4903-8496-5ac208ea02a5",
+      "commit": "dc75955f99499d4db8b8bbe002e8f9a0e169ec74",
+      "command": "python -B experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+      "archived_entry": "outputs/closeout/run_sources/dc75955f99499d4db8b8bbe002e8f9a0e169ec74/experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+      "inline": false
+    },
+    {
+      "run_id": "ca9d5724-81f1-419d-a944-39b15e6ca6ce",
+      "commit": "14f04d8246e09024da64f44ba0a877ac39213e60",
+      "command": "python -B experiments/ckd_exact_closure_20261207/c2_radial_band_certificate.py",
+      "archived_entry": "outputs/closeout/run_sources/14f04d8246e09024da64f44ba0a877ac39213e60/experiments/ckd_exact_closure_20261207/c2_radial_band_certificate.py",
+      "inline": false
+    },
+    {
+      "run_id": "4a9dae55-4072-44f3-b1bc-c9c5fef387cb",
+      "commit": "60d09b343cd78464404f44805732838dec7ce133",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a_l2_target_pair_coupling.py",
+      "archived_entry": "outputs/closeout/run_sources/60d09b343cd78464404f44805732838dec7ce133/experiments/ckd_exact_closure_20261207/a_l2_target_pair_coupling.py",
+      "inline": false
+    },
+    {
+      "run_id": "47b99545-624c-4e8d-8eb7-595a8e93ad19",
+      "commit": "fb257967575e6cf7e6c65cb5ac6b80f75c450618",
+      "command": "python -B experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+      "archived_entry": "outputs/closeout/run_sources/fb257967575e6cf7e6c65cb5ac6b80f75c450618/experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+      "inline": false
+    },
+    {
+      "run_id": "80534039-6e71-498d-b73e-0b77369e2c42",
+      "commit": "b3541d1226bdbb5948e283935e9ecf0ae6f59c2e",
+      "command": "python -B experiments/ckd_exact_closure_20261207/c2_unit_disk_certified_drop.py",
+      "archived_entry": "outputs/closeout/run_sources/b3541d1226bdbb5948e283935e9ecf0ae6f59c2e/experiments/ckd_exact_closure_20261207/c2_unit_disk_certified_drop.py",
+      "inline": false
+    },
+    {
+      "run_id": "19eb1099-3841-4acc-ae7c-b7afa94cdbdd",
+      "commit": "b73020208cbcb2d3e829452327255995cd6cb5df",
+      "command": "python -B experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+      "archived_entry": "outputs/closeout/run_sources/b73020208cbcb2d3e829452327255995cd6cb5df/experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+      "inline": false
+    },
+    {
+      "run_id": "5fe97446-e22f-4118-947e-b9aa23fc4dd4",
+      "commit": "0d356c3077f6197cfd3b980a9d6266dc29816014",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a_l2_mixed_torsion_mass.py",
+      "archived_entry": "outputs/closeout/run_sources/0d356c3077f6197cfd3b980a9d6266dc29816014/experiments/ckd_exact_closure_20261207/a_l2_mixed_torsion_mass.py",
+      "inline": false
+    },
+    {
+      "run_id": "0130007c-97e4-42b4-984c-fa096d4f98bf",
+      "commit": "1e99638a03d6b1853ca2fc69ecc9bed3030e2f5e",
+      "command": "python -B experiments/ckd_exact_closure_20261207/c2_unit_disk_long_horizon.py",
+      "archived_entry": "outputs/closeout/run_sources/1e99638a03d6b1853ca2fc69ecc9bed3030e2f5e/experiments/ckd_exact_closure_20261207/c2_unit_disk_long_horizon.py",
+      "inline": false
+    },
+    {
+      "run_id": "cc880163-60b4-4829-86ea-1e9ed9bb27e5",
+      "commit": "256f51ed54e7904db5ab9d4ff44575bf658070cb",
+      "command": "python -B experiments/ckd_exact_closure_20261207/b2_mode_leakage_probe.py",
+      "archived_entry": "outputs/closeout/run_sources/256f51ed54e7904db5ab9d4ff44575bf658070cb/experiments/ckd_exact_closure_20261207/b2_mode_leakage_probe.py",
+      "inline": false
+    },
+    {
+      "run_id": "aa58dd51-9b78-40bc-ac01-d648d33a0df2",
+      "commit": "b38376559a6fac54ac2d89cb2642039be2cec3d6",
+      "command": "python -B experiments/ckd_exact_closure_20261207/c2_endpoint_constant_probe.py",
+      "archived_entry": "outputs/closeout/run_sources/b38376559a6fac54ac2d89cb2642039be2cec3d6/experiments/ckd_exact_closure_20261207/c2_endpoint_constant_probe.py",
+      "inline": false
+    },
+    {
+      "run_id": "5d471aef-68c0-44be-b7f4-4b631e1cc3cc",
+      "commit": "28ae2dd775a637f28bfd3547637edc30b9f35332",
+      "command": "python -B experiments/ckd_exact_closure_20261207/b2_mode_leakage_probe.py",
+      "archived_entry": "outputs/closeout/run_sources/28ae2dd775a637f28bfd3547637edc30b9f35332/experiments/ckd_exact_closure_20261207/b2_mode_leakage_probe.py",
+      "inline": false
+    },
+    {
+      "run_id": "1c61d9d7-2a37-443e-9a37-063c6941e8c7",
+      "commit": "d439a67c5407ebda88cb429477aca4c2afd4341a",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a2_golden_energy_tail.py",
+      "archived_entry": "outputs/closeout/run_sources/d439a67c5407ebda88cb429477aca4c2afd4341a/experiments/ckd_exact_closure_20261207/a2_golden_energy_tail.py",
+      "inline": false
+    },
+    {
+      "run_id": "bb2f33be-ef9c-456b-ad9d-de75015d239b",
+      "commit": "3483e8c88ddf035262f83ade200ef26b13389839",
+      "command": "python -B experiments/ckd_exact_closure_20261207/c2_spectral_step_checks.py",
+      "archived_entry": "outputs/closeout/run_sources/3483e8c88ddf035262f83ade200ef26b13389839/experiments/ckd_exact_closure_20261207/c2_spectral_step_checks.py",
+      "inline": false
+    },
+    {
+      "run_id": "b8a604b9-53c9-4ebc-b9ce-09c6df64933d",
+      "commit": "b675a43b336134ef6a3b6975315921e42bc786e3",
+      "command": "python -B experiments/ckd_exact_closure_20261207/b2_mode_leakage_probe.py",
+      "archived_entry": "outputs/closeout/run_sources/b675a43b336134ef6a3b6975315921e42bc786e3/experiments/ckd_exact_closure_20261207/b2_mode_leakage_probe.py",
+      "inline": false
+    },
+    {
+      "run_id": "c92c9936-0699-4f3e-a7bb-d0be6b664082",
+      "commit": "b9703edab72a10f82045d20d2f9f0317e3af994b",
+      "command": "python -B experiments/ckd_exact_closure_20261207/c2_difference_remainder_probe.py",
+      "archived_entry": "outputs/closeout/run_sources/b9703edab72a10f82045d20d2f9f0317e3af994b/experiments/ckd_exact_closure_20261207/c2_difference_remainder_probe.py",
+      "inline": false
+    },
+    {
+      "run_id": "28b654cb-cfcc-430d-b2e9-a2d70f6ce7da",
+      "commit": "1e347235c01e5a5aac985aec87667922d1870943",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a2_factorial_cutoff_probe.py",
+      "archived_entry": "outputs/closeout/run_sources/1e347235c01e5a5aac985aec87667922d1870943/experiments/ckd_exact_closure_20261207/a2_factorial_cutoff_probe.py",
+      "inline": false
+    },
+    {
+      "run_id": "2f64b21d-5223-47ba-8ef3-a28c8b1c3243",
+      "commit": "745f49be0b722e3803677dc33e92a532041fbb41",
+      "command": "python -B research_materials/theory_work/noiseless_swarm/checks/check_c4_critical_prefix.py",
+      "archived_entry": "outputs/closeout/run_sources/745f49be0b722e3803677dc33e92a532041fbb41/research_materials/theory_work/noiseless_swarm/checks/check_c4_critical_prefix.py",
+      "inline": false
+    },
+    {
+      "run_id": "8809e5ec-ae88-4125-a3cf-547680678de8",
+      "commit": "da55a1387b638aecd6501b41c5520513ee90014c",
+      "command": "python -B -c \"import json; print('::orx:: '+json.dumps({'plan':[{'phase':'exact-kernel','of':16,'unit':'pairs'}]}),flush=True); states=[(1,0)]; [states.append((-states[-1][1],states[-1][0])) for _ in range(4)]; assert states[-1]==states[0]; states=states[:-1]; labels=[-lag for x,lag in states]; assert labels==[0,-1,0,1]; assert [state[0] for state in states[1:]+states[:1]]==labels; assert [state[1] for state in states[1:]+states[:1]]==[state[0] for state in states]; energy=[2*x*x+lag*lag for x,lag in states]; h=[[2*x*u+lag*v-energy[j] for j,(u,v) in enumerate(states)] for x,lag in states]; assert h==[[0,-1,-4,-1],[-2,0,-2,-2],[-4,-1,0,-1],[-2,-2,-2,0]]; assert h[0][1]!=h[1][2]; assert all(h[i][j]-energy[i]==h[j][i]-energy[j] for i in range(4) for j in range(4)); print(json.dumps({'arithmetic':'integer kernel exponents','states':states,'labels':labels,'actual_G_diagonal':[2,1],'exponents':h,'phase_shift_one_exponents':[h[i][(i+1)%4] for i in range(4)],'detailed_balance_pairs':16}),flush=True); print('::orx:: '+json.dumps({'phase':'exact-kernel','step':16,'of':16,'unit':'pairs','m':{'exact_kernel_pairs':16}}),flush=True)\"",
+      "archived_entry": null,
+      "inline": true
+    },
+    {
+      "run_id": "4c85dcc8-d35d-45cc-85fa-678a03e72515",
+      "commit": "e3e816dd8e58f0dbf1079c96e9147c3e9621d121",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a3_decay_probe.py",
+      "archived_entry": "outputs/closeout/run_sources/e3e816dd8e58f0dbf1079c96e9147c3e9621d121/experiments/ckd_exact_closure_20261207/a3_decay_probe.py",
+      "inline": false
+    }
+  ],
+  "versioned_subtrees": [
+    {
+      "commit": "36c7bd9a9235683a84b417c7c878e598552e8b10",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/36c7bd9a9235683a84b417c7c878e598552e8b10/experiments/ckd_exact_closure_20261207/b3_physical_spectral_sign.py",
+          "bytes": 6775,
+          "sha256": "bb8f7db01805094b61449c9c76936540a688744d56fe6c48e35b8f98e2f15d55"
+        }
+      ]
+    },
+    {
+      "commit": "c5058d76fee1dc5a01b5a3850167ff37d63f938b",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/c5058d76fee1dc5a01b5a3850167ff37d63f938b/experiments/ckd_exact_closure_20261207/b3_physical_spectral_sign.py",
+          "bytes": 6244,
+          "sha256": "2c59dfd8000f2c5f697a7ee84ac0820bfc7a4cd179ed820adba9793ae1f0434b"
+        }
+      ]
+    },
+    {
+      "commit": "f1924d4ae5d0ba95b9c14d4a05ef2d93e48318e8",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/f1924d4ae5d0ba95b9c14d4a05ef2d93e48318e8/experiments/ckd_exact_closure_20261207/b3_ordered_transition_arc.py",
+          "bytes": 7082,
+          "sha256": "fff5e7c10daacd439c2cd476af29e667e54922b9cd0b04d38d21ac82910414f5"
+        }
+      ]
+    },
+    {
+      "commit": "62a1eb651abc8039fdf168a2513f387a140f0ba6",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/62a1eb651abc8039fdf168a2513f387a140f0ba6/experiments/ckd_exact_closure_20261207/b3_ordered_transition_arc.py",
+          "bytes": 6034,
+          "sha256": "dce6b64890b6420f9a3241c4bdcc7fa2ca2305ffe1a629673009ad7846f905aa"
+        }
+      ]
+    },
+    {
+      "commit": "2a1cd86d7356b6699164a2aa35c2493533fa6dfa",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/2a1cd86d7356b6699164a2aa35c2493533fa6dfa/experiments/ckd_exact_closure_20261207/a_l2_ordered_pole_model.py",
+          "bytes": 16512,
+          "sha256": "63fcbad96407d41193a891f4f7e7666b33d320fab637bc309439e794ef552e03"
+        }
+      ]
+    },
+    {
+      "commit": "9703e1f1a8e71bd77ebdf7e223833b6aee4579d3",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/9703e1f1a8e71bd77ebdf7e223833b6aee4579d3/experiments/ckd_exact_closure_20261207/a_l2_ordered_pole_model.py",
+          "bytes": 16107,
+          "sha256": "bee8cf27d5405a156861e5b785195d27506e9b9a69be439a5f7d4c63f813ec48"
+        }
+      ]
+    },
+    {
+      "commit": "3c1b8fa278cfe772c43d95d72f843e8fd02851f6",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/3c1b8fa278cfe772c43d95d72f843e8fd02851f6/experiments/ckd_exact_closure_20261207/a_l2_ordered_pole_model.py",
+          "bytes": 11053,
+          "sha256": "f712d6e25e3a75bc1ddd0b0be01a5d40de3d8e6b36aa487d87c8190db77ef973"
+        }
+      ]
+    },
+    {
+      "commit": "6c3a048f86c5584258f25a4dba8e718ef2fdde91",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/6c3a048f86c5584258f25a4dba8e718ef2fdde91/experiments/ckd_exact_closure_20261207/a_l2_a1_box_distance.py",
+          "bytes": 5825,
+          "sha256": "18f6bdcdc8d95172b5ab22917b9b0ef4a0dfee791b13acf00dcaaf1e1c726567"
+        },
+        {
+          "path": "outputs/closeout/run_sources/6c3a048f86c5584258f25a4dba8e718ef2fdde91/experiments/ckd_exact_closure_20261207/run_a_l2_a1_box_distance.sh",
+          "bytes": 144,
+          "sha256": "90bff8919964ff7e794ad2d5e16e056bb47275dce7d7b25a705d2bddc8124142"
+        }
+      ]
+    },
+    {
+      "commit": "e3157de74732b6115889cfdcad795b9692449b07",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/e3157de74732b6115889cfdcad795b9692449b07/experiments/ckd_exact_closure_20261207/bp3_dyadic_terminal_tail.py",
+          "bytes": 6355,
+          "sha256": "5381ecd0201982f1f3838cc354ecd5c0e25a65fde5a5c79c38c3a019d475369b"
+        },
+        {
+          "path": "outputs/closeout/run_sources/e3157de74732b6115889cfdcad795b9692449b07/experiments/ckd_exact_closure_20261207/bp3_fourier_preimage_energy.py",
+          "bytes": 3555,
+          "sha256": "bc837928c53b5fb5ee6981cbd470d268949215a0e6b0a5a6b173e48132027838"
+        },
+        {
+          "path": "outputs/closeout/run_sources/e3157de74732b6115889cfdcad795b9692449b07/experiments/ckd_exact_closure_20261207/bp3_integer_depth_peak.py",
+          "bytes": 6577,
+          "sha256": "1d07673f6a47a36f1e017848b3457e8b6eefc9e6a70880043c4a310e1f55b7cc"
+        },
+        {
+          "path": "outputs/closeout/run_sources/e3157de74732b6115889cfdcad795b9692449b07/experiments/ckd_exact_closure_20261207/bp3_joint_detuning_discrete_tail.py",
+          "bytes": 4865,
+          "sha256": "96ccc1b3354f6df041336eb6e0d347be86f8aa23957cd074727c2ffecbf52c83"
+        },
+        {
+          "path": "outputs/closeout/run_sources/e3157de74732b6115889cfdcad795b9692449b07/experiments/ckd_exact_closure_20261207/bp3_joint_detuning_prefix.py",
+          "bytes": 4612,
+          "sha256": "588e76d12fcbe681e73b7c6b763802c2134cf02da42c8e23020d48404c1a1f76"
+        },
+        {
+          "path": "outputs/closeout/run_sources/e3157de74732b6115889cfdcad795b9692449b07/experiments/ckd_exact_closure_20261207/bp3_joint_harmonic_contraction.py",
+          "bytes": 4952,
+          "sha256": "5f325f5c61971291fb78125377a6e64b2d179faec8abf6688a7e2a70f73786c9"
+        },
+        {
+          "path": "outputs/closeout/run_sources/e3157de74732b6115889cfdcad795b9692449b07/experiments/ckd_exact_closure_20261207/bp3_near_fourth_resonance.py",
+          "bytes": 5249,
+          "sha256": "ecfb9c4fe1dceefea6defdde6075f4c69435b6c90ca5f8caec8e7ee6e2224718"
+        },
+        {
+          "path": "outputs/closeout/run_sources/e3157de74732b6115889cfdcad795b9692449b07/experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+          "bytes": 10615,
+          "sha256": "90a79a9aee0cfb301212c422b49fdca2d93590144e75519d5090602ca82f249f"
+        },
+        {
+          "path": "outputs/closeout/run_sources/e3157de74732b6115889cfdcad795b9692449b07/experiments/ckd_exact_closure_20261207/bp3_periodic_ramp_limit.py",
+          "bytes": 5520,
+          "sha256": "16364e2566655987019f03e0ecafe702c331cd4d243ba6613695ff4ad59e7d20"
+        },
+        {
+          "path": "outputs/closeout/run_sources/e3157de74732b6115889cfdcad795b9692449b07/experiments/ckd_exact_closure_20261207/bp3_terminal_fourier_operator.py",
+          "bytes": 6738,
+          "sha256": "7cd626b9558557d67090a85e36221f89e4b5c9771c7a16fa3d87374f899f4c78"
+        },
+        {
+          "path": "outputs/closeout/run_sources/e3157de74732b6115889cfdcad795b9692449b07/experiments/ckd_exact_closure_20261207/bp3_volterra_detuning_limit.py",
+          "bytes": 4858,
+          "sha256": "4c0df2224b4b7223d054098256e30d2432fc20b6dc723190b74deb7d211e9db9"
+        },
+        {
+          "path": "outputs/closeout/run_sources/e3157de74732b6115889cfdcad795b9692449b07/experiments/ckd_exact_closure_20261207/bp3_volterra_stationary_profile.py",
+          "bytes": 5464,
+          "sha256": "ad6eea405a2b2d41159dd01455c6f051f230ce8d848581a779c98b6f9051a1f4"
+        }
+      ]
+    },
+    {
+      "commit": "589de9e4849a553669d50768017944843ae8a86e",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/589de9e4849a553669d50768017944843ae8a86e/experiments/ckd_exact_closure_20261207/a_l2_single_orbit_peak_trough.py",
+          "bytes": 3834,
+          "sha256": "15c510c3ae6a4046c5731c94f828e3488243e0c5ccf5da372f8d2e42b4b7eabc"
+        }
+      ]
+    },
+    {
+      "commit": "6179b96888ab7f267477327f1e2f33791da4d293",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/6179b96888ab7f267477327f1e2f33791da4d293/experiments/ckd_exact_closure_20261207/bp3_dyadic_terminal_tail.py",
+          "bytes": 6355,
+          "sha256": "5381ecd0201982f1f3838cc354ecd5c0e25a65fde5a5c79c38c3a019d475369b"
+        },
+        {
+          "path": "outputs/closeout/run_sources/6179b96888ab7f267477327f1e2f33791da4d293/experiments/ckd_exact_closure_20261207/bp3_fourier_preimage_energy.py",
+          "bytes": 3555,
+          "sha256": "bc837928c53b5fb5ee6981cbd470d268949215a0e6b0a5a6b173e48132027838"
+        },
+        {
+          "path": "outputs/closeout/run_sources/6179b96888ab7f267477327f1e2f33791da4d293/experiments/ckd_exact_closure_20261207/bp3_integer_depth_peak.py",
+          "bytes": 6577,
+          "sha256": "1d07673f6a47a36f1e017848b3457e8b6eefc9e6a70880043c4a310e1f55b7cc"
+        },
+        {
+          "path": "outputs/closeout/run_sources/6179b96888ab7f267477327f1e2f33791da4d293/experiments/ckd_exact_closure_20261207/bp3_joint_detuning_discrete_tail.py",
+          "bytes": 4865,
+          "sha256": "96ccc1b3354f6df041336eb6e0d347be86f8aa23957cd074727c2ffecbf52c83"
+        },
+        {
+          "path": "outputs/closeout/run_sources/6179b96888ab7f267477327f1e2f33791da4d293/experiments/ckd_exact_closure_20261207/bp3_joint_detuning_prefix.py",
+          "bytes": 4612,
+          "sha256": "588e76d12fcbe681e73b7c6b763802c2134cf02da42c8e23020d48404c1a1f76"
+        },
+        {
+          "path": "outputs/closeout/run_sources/6179b96888ab7f267477327f1e2f33791da4d293/experiments/ckd_exact_closure_20261207/bp3_near_fourth_resonance.py",
+          "bytes": 5249,
+          "sha256": "ecfb9c4fe1dceefea6defdde6075f4c69435b6c90ca5f8caec8e7ee6e2224718"
+        },
+        {
+          "path": "outputs/closeout/run_sources/6179b96888ab7f267477327f1e2f33791da4d293/experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+          "bytes": 10615,
+          "sha256": "90a79a9aee0cfb301212c422b49fdca2d93590144e75519d5090602ca82f249f"
+        },
+        {
+          "path": "outputs/closeout/run_sources/6179b96888ab7f267477327f1e2f33791da4d293/experiments/ckd_exact_closure_20261207/bp3_periodic_ramp_limit.py",
+          "bytes": 5520,
+          "sha256": "16364e2566655987019f03e0ecafe702c331cd4d243ba6613695ff4ad59e7d20"
+        },
+        {
+          "path": "outputs/closeout/run_sources/6179b96888ab7f267477327f1e2f33791da4d293/experiments/ckd_exact_closure_20261207/bp3_terminal_fourier_operator.py",
+          "bytes": 6738,
+          "sha256": "7cd626b9558557d67090a85e36221f89e4b5c9771c7a16fa3d87374f899f4c78"
+        },
+        {
+          "path": "outputs/closeout/run_sources/6179b96888ab7f267477327f1e2f33791da4d293/experiments/ckd_exact_closure_20261207/bp3_volterra_detuning_limit.py",
+          "bytes": 4858,
+          "sha256": "4c0df2224b4b7223d054098256e30d2432fc20b6dc723190b74deb7d211e9db9"
+        },
+        {
+          "path": "outputs/closeout/run_sources/6179b96888ab7f267477327f1e2f33791da4d293/experiments/ckd_exact_closure_20261207/bp3_volterra_stationary_profile.py",
+          "bytes": 5464,
+          "sha256": "ad6eea405a2b2d41159dd01455c6f051f230ce8d848581a779c98b6f9051a1f4"
+        }
+      ]
+    },
+    {
+      "commit": "fcbd8441516bb21a407b6b369dad6fccd6c1a080",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/fcbd8441516bb21a407b6b369dad6fccd6c1a080/experiments/ckd_exact_closure_20261207/a_l2_cubic_resonance_constants.py",
+          "bytes": 4323,
+          "sha256": "596ebda2550838821dd35027b7cbddd800d5e67bdebc000d223085f352aed8d7"
+        }
+      ]
+    },
+    {
+      "commit": "07653ee16246414bae461327db2644e67ad0a6a6",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/07653ee16246414bae461327db2644e67ad0a6a6/experiments/ckd_exact_closure_20261207/bp3_dyadic_terminal_tail.py",
+          "bytes": 6355,
+          "sha256": "5381ecd0201982f1f3838cc354ecd5c0e25a65fde5a5c79c38c3a019d475369b"
+        },
+        {
+          "path": "outputs/closeout/run_sources/07653ee16246414bae461327db2644e67ad0a6a6/experiments/ckd_exact_closure_20261207/bp3_fourier_preimage_energy.py",
+          "bytes": 3555,
+          "sha256": "bc837928c53b5fb5ee6981cbd470d268949215a0e6b0a5a6b173e48132027838"
+        },
+        {
+          "path": "outputs/closeout/run_sources/07653ee16246414bae461327db2644e67ad0a6a6/experiments/ckd_exact_closure_20261207/bp3_integer_depth_peak.py",
+          "bytes": 6577,
+          "sha256": "1d07673f6a47a36f1e017848b3457e8b6eefc9e6a70880043c4a310e1f55b7cc"
+        },
+        {
+          "path": "outputs/closeout/run_sources/07653ee16246414bae461327db2644e67ad0a6a6/experiments/ckd_exact_closure_20261207/bp3_joint_detuning_prefix.py",
+          "bytes": 4612,
+          "sha256": "588e76d12fcbe681e73b7c6b763802c2134cf02da42c8e23020d48404c1a1f76"
+        },
+        {
+          "path": "outputs/closeout/run_sources/07653ee16246414bae461327db2644e67ad0a6a6/experiments/ckd_exact_closure_20261207/bp3_near_fourth_resonance.py",
+          "bytes": 5249,
+          "sha256": "ecfb9c4fe1dceefea6defdde6075f4c69435b6c90ca5f8caec8e7ee6e2224718"
+        },
+        {
+          "path": "outputs/closeout/run_sources/07653ee16246414bae461327db2644e67ad0a6a6/experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+          "bytes": 10615,
+          "sha256": "90a79a9aee0cfb301212c422b49fdca2d93590144e75519d5090602ca82f249f"
+        },
+        {
+          "path": "outputs/closeout/run_sources/07653ee16246414bae461327db2644e67ad0a6a6/experiments/ckd_exact_closure_20261207/bp3_periodic_ramp_limit.py",
+          "bytes": 5520,
+          "sha256": "16364e2566655987019f03e0ecafe702c331cd4d243ba6613695ff4ad59e7d20"
+        },
+        {
+          "path": "outputs/closeout/run_sources/07653ee16246414bae461327db2644e67ad0a6a6/experiments/ckd_exact_closure_20261207/bp3_terminal_fourier_operator.py",
+          "bytes": 6738,
+          "sha256": "7cd626b9558557d67090a85e36221f89e4b5c9771c7a16fa3d87374f899f4c78"
+        },
+        {
+          "path": "outputs/closeout/run_sources/07653ee16246414bae461327db2644e67ad0a6a6/experiments/ckd_exact_closure_20261207/bp3_volterra_detuning_limit.py",
+          "bytes": 4858,
+          "sha256": "4c0df2224b4b7223d054098256e30d2432fc20b6dc723190b74deb7d211e9db9"
+        },
+        {
+          "path": "outputs/closeout/run_sources/07653ee16246414bae461327db2644e67ad0a6a6/experiments/ckd_exact_closure_20261207/bp3_volterra_stationary_profile.py",
+          "bytes": 5464,
+          "sha256": "ad6eea405a2b2d41159dd01455c6f051f230ce8d848581a779c98b6f9051a1f4"
+        }
+      ]
+    },
+    {
+      "commit": "c3f29394332d592c40a6578c2d87a2a1ebcc49ca",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/c3f29394332d592c40a6578c2d87a2a1ebcc49ca/experiments/ckd_exact_closure_20261207/bp3_dyadic_terminal_tail.py",
+          "bytes": 6355,
+          "sha256": "5381ecd0201982f1f3838cc354ecd5c0e25a65fde5a5c79c38c3a019d475369b"
+        },
+        {
+          "path": "outputs/closeout/run_sources/c3f29394332d592c40a6578c2d87a2a1ebcc49ca/experiments/ckd_exact_closure_20261207/bp3_fourier_preimage_energy.py",
+          "bytes": 3555,
+          "sha256": "bc837928c53b5fb5ee6981cbd470d268949215a0e6b0a5a6b173e48132027838"
+        },
+        {
+          "path": "outputs/closeout/run_sources/c3f29394332d592c40a6578c2d87a2a1ebcc49ca/experiments/ckd_exact_closure_20261207/bp3_integer_depth_peak.py",
+          "bytes": 6577,
+          "sha256": "1d07673f6a47a36f1e017848b3457e8b6eefc9e6a70880043c4a310e1f55b7cc"
+        },
+        {
+          "path": "outputs/closeout/run_sources/c3f29394332d592c40a6578c2d87a2a1ebcc49ca/experiments/ckd_exact_closure_20261207/bp3_joint_detuning_prefix.py",
+          "bytes": 4612,
+          "sha256": "588e76d12fcbe681e73b7c6b763802c2134cf02da42c8e23020d48404c1a1f76"
+        },
+        {
+          "path": "outputs/closeout/run_sources/c3f29394332d592c40a6578c2d87a2a1ebcc49ca/experiments/ckd_exact_closure_20261207/bp3_near_fourth_resonance.py",
+          "bytes": 5249,
+          "sha256": "ecfb9c4fe1dceefea6defdde6075f4c69435b6c90ca5f8caec8e7ee6e2224718"
+        },
+        {
+          "path": "outputs/closeout/run_sources/c3f29394332d592c40a6578c2d87a2a1ebcc49ca/experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+          "bytes": 10615,
+          "sha256": "90a79a9aee0cfb301212c422b49fdca2d93590144e75519d5090602ca82f249f"
+        },
+        {
+          "path": "outputs/closeout/run_sources/c3f29394332d592c40a6578c2d87a2a1ebcc49ca/experiments/ckd_exact_closure_20261207/bp3_periodic_ramp_limit.py",
+          "bytes": 5520,
+          "sha256": "16364e2566655987019f03e0ecafe702c331cd4d243ba6613695ff4ad59e7d20"
+        },
+        {
+          "path": "outputs/closeout/run_sources/c3f29394332d592c40a6578c2d87a2a1ebcc49ca/experiments/ckd_exact_closure_20261207/bp3_terminal_fourier_operator.py",
+          "bytes": 6738,
+          "sha256": "7cd626b9558557d67090a85e36221f89e4b5c9771c7a16fa3d87374f899f4c78"
+        },
+        {
+          "path": "outputs/closeout/run_sources/c3f29394332d592c40a6578c2d87a2a1ebcc49ca/experiments/ckd_exact_closure_20261207/bp3_volterra_detuning_limit.py",
+          "bytes": 4858,
+          "sha256": "4c0df2224b4b7223d054098256e30d2432fc20b6dc723190b74deb7d211e9db9"
+        }
+      ]
+    },
+    {
+      "commit": "0858ee9c552bd67f8e4d00dc85084400a6b94573",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/0858ee9c552bd67f8e4d00dc85084400a6b94573/experiments/ckd_exact_closure_20261207/a_l2_ordered_pole_model.py",
+          "bytes": 7409,
+          "sha256": "80bd8584c6024ebb43103deb32258a5256c251ce4a4ea0c0ccc529ebe46fefc0"
+        }
+      ]
+    },
+    {
+      "commit": "7e110c94e7032aeda65fb4d53ee2ab09bc0a28fe",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/7e110c94e7032aeda65fb4d53ee2ab09bc0a28fe/experiments/ckd_exact_closure_20261207/bp3_dyadic_terminal_tail.py",
+          "bytes": 6355,
+          "sha256": "5381ecd0201982f1f3838cc354ecd5c0e25a65fde5a5c79c38c3a019d475369b"
+        },
+        {
+          "path": "outputs/closeout/run_sources/7e110c94e7032aeda65fb4d53ee2ab09bc0a28fe/experiments/ckd_exact_closure_20261207/bp3_fourier_preimage_energy.py",
+          "bytes": 3555,
+          "sha256": "bc837928c53b5fb5ee6981cbd470d268949215a0e6b0a5a6b173e48132027838"
+        },
+        {
+          "path": "outputs/closeout/run_sources/7e110c94e7032aeda65fb4d53ee2ab09bc0a28fe/experiments/ckd_exact_closure_20261207/bp3_integer_depth_peak.py",
+          "bytes": 6577,
+          "sha256": "1d07673f6a47a36f1e017848b3457e8b6eefc9e6a70880043c4a310e1f55b7cc"
+        },
+        {
+          "path": "outputs/closeout/run_sources/7e110c94e7032aeda65fb4d53ee2ab09bc0a28fe/experiments/ckd_exact_closure_20261207/bp3_joint_detuning_prefix.py",
+          "bytes": 4612,
+          "sha256": "588e76d12fcbe681e73b7c6b763802c2134cf02da42c8e23020d48404c1a1f76"
+        },
+        {
+          "path": "outputs/closeout/run_sources/7e110c94e7032aeda65fb4d53ee2ab09bc0a28fe/experiments/ckd_exact_closure_20261207/bp3_near_fourth_resonance.py",
+          "bytes": 5249,
+          "sha256": "ecfb9c4fe1dceefea6defdde6075f4c69435b6c90ca5f8caec8e7ee6e2224718"
+        },
+        {
+          "path": "outputs/closeout/run_sources/7e110c94e7032aeda65fb4d53ee2ab09bc0a28fe/experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+          "bytes": 10615,
+          "sha256": "90a79a9aee0cfb301212c422b49fdca2d93590144e75519d5090602ca82f249f"
+        },
+        {
+          "path": "outputs/closeout/run_sources/7e110c94e7032aeda65fb4d53ee2ab09bc0a28fe/experiments/ckd_exact_closure_20261207/bp3_periodic_ramp_limit.py",
+          "bytes": 5520,
+          "sha256": "16364e2566655987019f03e0ecafe702c331cd4d243ba6613695ff4ad59e7d20"
+        },
+        {
+          "path": "outputs/closeout/run_sources/7e110c94e7032aeda65fb4d53ee2ab09bc0a28fe/experiments/ckd_exact_closure_20261207/bp3_terminal_fourier_operator.py",
+          "bytes": 6738,
+          "sha256": "7cd626b9558557d67090a85e36221f89e4b5c9771c7a16fa3d87374f899f4c78"
+        }
+      ]
+    },
+    {
+      "commit": "b472080ca11a544546061f2b84a9c2692933f656",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/b472080ca11a544546061f2b84a9c2692933f656/experiments/ckd_exact_closure_20261207/bp3_dyadic_terminal_tail.py",
+          "bytes": 6355,
+          "sha256": "5381ecd0201982f1f3838cc354ecd5c0e25a65fde5a5c79c38c3a019d475369b"
+        },
+        {
+          "path": "outputs/closeout/run_sources/b472080ca11a544546061f2b84a9c2692933f656/experiments/ckd_exact_closure_20261207/bp3_fourier_preimage_energy.py",
+          "bytes": 3555,
+          "sha256": "bc837928c53b5fb5ee6981cbd470d268949215a0e6b0a5a6b173e48132027838"
+        },
+        {
+          "path": "outputs/closeout/run_sources/b472080ca11a544546061f2b84a9c2692933f656/experiments/ckd_exact_closure_20261207/bp3_integer_depth_peak.py",
+          "bytes": 6577,
+          "sha256": "1d07673f6a47a36f1e017848b3457e8b6eefc9e6a70880043c4a310e1f55b7cc"
+        },
+        {
+          "path": "outputs/closeout/run_sources/b472080ca11a544546061f2b84a9c2692933f656/experiments/ckd_exact_closure_20261207/bp3_near_fourth_resonance.py",
+          "bytes": 5249,
+          "sha256": "ecfb9c4fe1dceefea6defdde6075f4c69435b6c90ca5f8caec8e7ee6e2224718"
+        },
+        {
+          "path": "outputs/closeout/run_sources/b472080ca11a544546061f2b84a9c2692933f656/experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+          "bytes": 10615,
+          "sha256": "90a79a9aee0cfb301212c422b49fdca2d93590144e75519d5090602ca82f249f"
+        },
+        {
+          "path": "outputs/closeout/run_sources/b472080ca11a544546061f2b84a9c2692933f656/experiments/ckd_exact_closure_20261207/bp3_periodic_ramp_limit.py",
+          "bytes": 5520,
+          "sha256": "16364e2566655987019f03e0ecafe702c331cd4d243ba6613695ff4ad59e7d20"
+        },
+        {
+          "path": "outputs/closeout/run_sources/b472080ca11a544546061f2b84a9c2692933f656/experiments/ckd_exact_closure_20261207/bp3_terminal_fourier_operator.py",
+          "bytes": 6738,
+          "sha256": "7cd626b9558557d67090a85e36221f89e4b5c9771c7a16fa3d87374f899f4c78"
+        }
+      ]
+    },
+    {
+      "commit": "34ddf4e95381a2115466932cc49642ddab7d9d7d",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/34ddf4e95381a2115466932cc49642ddab7d9d7d/experiments/ckd_exact_closure_20261207/bp3_dyadic_terminal_tail.py",
+          "bytes": 6355,
+          "sha256": "5381ecd0201982f1f3838cc354ecd5c0e25a65fde5a5c79c38c3a019d475369b"
+        },
+        {
+          "path": "outputs/closeout/run_sources/34ddf4e95381a2115466932cc49642ddab7d9d7d/experiments/ckd_exact_closure_20261207/bp3_fourier_preimage_energy.py",
+          "bytes": 3555,
+          "sha256": "bc837928c53b5fb5ee6981cbd470d268949215a0e6b0a5a6b173e48132027838"
+        },
+        {
+          "path": "outputs/closeout/run_sources/34ddf4e95381a2115466932cc49642ddab7d9d7d/experiments/ckd_exact_closure_20261207/bp3_integer_depth_peak.py",
+          "bytes": 6577,
+          "sha256": "1d07673f6a47a36f1e017848b3457e8b6eefc9e6a70880043c4a310e1f55b7cc"
+        },
+        {
+          "path": "outputs/closeout/run_sources/34ddf4e95381a2115466932cc49642ddab7d9d7d/experiments/ckd_exact_closure_20261207/bp3_near_fourth_resonance.py",
+          "bytes": 5249,
+          "sha256": "ecfb9c4fe1dceefea6defdde6075f4c69435b6c90ca5f8caec8e7ee6e2224718"
+        },
+        {
+          "path": "outputs/closeout/run_sources/34ddf4e95381a2115466932cc49642ddab7d9d7d/experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+          "bytes": 10615,
+          "sha256": "90a79a9aee0cfb301212c422b49fdca2d93590144e75519d5090602ca82f249f"
+        },
+        {
+          "path": "outputs/closeout/run_sources/34ddf4e95381a2115466932cc49642ddab7d9d7d/experiments/ckd_exact_closure_20261207/bp3_terminal_fourier_operator.py",
+          "bytes": 6738,
+          "sha256": "7cd626b9558557d67090a85e36221f89e4b5c9771c7a16fa3d87374f899f4c78"
+        }
+      ]
+    },
+    {
+      "commit": "bcab05623914e3a8407b6e29af342df4d766917c",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/bcab05623914e3a8407b6e29af342df4d766917c/experiments/ckd_exact_closure_20261207/c2_full_angular_spectral_bands.py",
+          "bytes": 5665,
+          "sha256": "b13127ee2da60fd73af17ee7f9ecf7b18928c3101f9054566e3d23fb878f0d81"
+        }
+      ]
+    },
+    {
+      "commit": "2bb6509e65c43c2ad24cd95fb5979456f75fe8a9",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/2bb6509e65c43c2ad24cd95fb5979456f75fe8a9/experiments/ckd_exact_closure_20261207/bp3_dyadic_terminal_tail.py",
+          "bytes": 6355,
+          "sha256": "5381ecd0201982f1f3838cc354ecd5c0e25a65fde5a5c79c38c3a019d475369b"
+        },
+        {
+          "path": "outputs/closeout/run_sources/2bb6509e65c43c2ad24cd95fb5979456f75fe8a9/experiments/ckd_exact_closure_20261207/bp3_fourier_preimage_energy.py",
+          "bytes": 3555,
+          "sha256": "bc837928c53b5fb5ee6981cbd470d268949215a0e6b0a5a6b173e48132027838"
+        },
+        {
+          "path": "outputs/closeout/run_sources/2bb6509e65c43c2ad24cd95fb5979456f75fe8a9/experiments/ckd_exact_closure_20261207/bp3_integer_depth_peak.py",
+          "bytes": 6577,
+          "sha256": "1d07673f6a47a36f1e017848b3457e8b6eefc9e6a70880043c4a310e1f55b7cc"
+        },
+        {
+          "path": "outputs/closeout/run_sources/2bb6509e65c43c2ad24cd95fb5979456f75fe8a9/experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+          "bytes": 10615,
+          "sha256": "90a79a9aee0cfb301212c422b49fdca2d93590144e75519d5090602ca82f249f"
+        },
+        {
+          "path": "outputs/closeout/run_sources/2bb6509e65c43c2ad24cd95fb5979456f75fe8a9/experiments/ckd_exact_closure_20261207/bp3_terminal_fourier_operator.py",
+          "bytes": 6738,
+          "sha256": "7cd626b9558557d67090a85e36221f89e4b5c9771c7a16fa3d87374f899f4c78"
+        }
+      ]
+    },
+    {
+      "commit": "0957571dba976c7560043454e5361584807addd2",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/0957571dba976c7560043454e5361584807addd2/experiments/ckd_exact_closure_20261207/a_l2_combined_exterior_zero_bounds.py",
+          "bytes": 5125,
+          "sha256": "55b6a52e241c868a4ea2178a492623d9174c5f07ffb1b0b6ea8b0caeb4f5acf9"
+        },
+        {
+          "path": "outputs/closeout/run_sources/0957571dba976c7560043454e5361584807addd2/experiments/ckd_exact_closure_20261207/a_l2_extreme_scale_band_witnesses.py",
+          "bytes": 2931,
+          "sha256": "34447e83b110a421d81eb87d7e31d5005fc2607ec33cb586b9c83ee409a89854"
+        },
+        {
+          "path": "outputs/closeout/run_sources/0957571dba976c7560043454e5361584807addd2/experiments/ckd_exact_closure_20261207/a_l2_full_spectrum_exterior_zeros.py",
+          "bytes": 4427,
+          "sha256": "5341361d40e9f8085e9409f6f374f2adb1ff38642352edf6dac2864be489666a"
+        },
+        {
+          "path": "outputs/closeout/run_sources/0957571dba976c7560043454e5361584807addd2/experiments/ckd_exact_closure_20261207/a_l2_hardy_pole_isolation.py",
+          "bytes": 4797,
+          "sha256": "1f7cd4dbefe8686deefd02221ad83498ef0991b08757bca5ac808d53df39d1f1"
+        },
+        {
+          "path": "outputs/closeout/run_sources/0957571dba976c7560043454e5361584807addd2/experiments/ckd_exact_closure_20261207/a_l2_physical_hardy_tail_recovery.py",
+          "bytes": 4696,
+          "sha256": "e958899e42e4fa5a79810a7856300b219614cd8caeca00e5e24a390da9858c78"
+        },
+        {
+          "path": "outputs/closeout/run_sources/0957571dba976c7560043454e5361584807addd2/experiments/ckd_exact_closure_20261207/a_l2_physical_mass_band_coverage.py",
+          "bytes": 5010,
+          "sha256": "dc83b18893a0076448d3c614962dc6fe9063c92b37fea87834c9f4dec0e38699"
+        }
+      ]
+    },
+    {
+      "commit": "945e5e66cdb5ba14a7f587b4f79910f1fe415dfe",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/945e5e66cdb5ba14a7f587b4f79910f1fe415dfe/experiments/ckd_exact_closure_20261207/bp3_dyadic_terminal_tail.py",
+          "bytes": 6355,
+          "sha256": "5381ecd0201982f1f3838cc354ecd5c0e25a65fde5a5c79c38c3a019d475369b"
+        },
+        {
+          "path": "outputs/closeout/run_sources/945e5e66cdb5ba14a7f587b4f79910f1fe415dfe/experiments/ckd_exact_closure_20261207/bp3_fourier_preimage_energy.py",
+          "bytes": 3555,
+          "sha256": "bc837928c53b5fb5ee6981cbd470d268949215a0e6b0a5a6b173e48132027838"
+        },
+        {
+          "path": "outputs/closeout/run_sources/945e5e66cdb5ba14a7f587b4f79910f1fe415dfe/experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+          "bytes": 10615,
+          "sha256": "90a79a9aee0cfb301212c422b49fdca2d93590144e75519d5090602ca82f249f"
+        },
+        {
+          "path": "outputs/closeout/run_sources/945e5e66cdb5ba14a7f587b4f79910f1fe415dfe/experiments/ckd_exact_closure_20261207/bp3_terminal_fourier_operator.py",
+          "bytes": 6738,
+          "sha256": "7cd626b9558557d67090a85e36221f89e4b5c9771c7a16fa3d87374f899f4c78"
+        }
+      ]
+    },
+    {
+      "commit": "b96e675665f7e8fd8606450d24af19c57cc32d13",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/b96e675665f7e8fd8606450d24af19c57cc32d13/experiments/ckd_exact_closure_20261207/a_l2_combined_exterior_zero_bounds.py",
+          "bytes": 5125,
+          "sha256": "55b6a52e241c868a4ea2178a492623d9174c5f07ffb1b0b6ea8b0caeb4f5acf9"
+        },
+        {
+          "path": "outputs/closeout/run_sources/b96e675665f7e8fd8606450d24af19c57cc32d13/experiments/ckd_exact_closure_20261207/a_l2_extreme_scale_band_witnesses.py",
+          "bytes": 2931,
+          "sha256": "34447e83b110a421d81eb87d7e31d5005fc2607ec33cb586b9c83ee409a89854"
+        },
+        {
+          "path": "outputs/closeout/run_sources/b96e675665f7e8fd8606450d24af19c57cc32d13/experiments/ckd_exact_closure_20261207/a_l2_full_spectrum_exterior_zeros.py",
+          "bytes": 4427,
+          "sha256": "5341361d40e9f8085e9409f6f374f2adb1ff38642352edf6dac2864be489666a"
+        },
+        {
+          "path": "outputs/closeout/run_sources/b96e675665f7e8fd8606450d24af19c57cc32d13/experiments/ckd_exact_closure_20261207/a_l2_hardy_pole_isolation.py",
+          "bytes": 4797,
+          "sha256": "1f7cd4dbefe8686deefd02221ad83498ef0991b08757bca5ac808d53df39d1f1"
+        },
+        {
+          "path": "outputs/closeout/run_sources/b96e675665f7e8fd8606450d24af19c57cc32d13/experiments/ckd_exact_closure_20261207/a_l2_physical_mass_band_coverage.py",
+          "bytes": 5010,
+          "sha256": "dc83b18893a0076448d3c614962dc6fe9063c92b37fea87834c9f4dec0e38699"
+        }
+      ]
+    },
+    {
+      "commit": "a17c0ede4e0a885d823f8f9542251cf26275d60d",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/a17c0ede4e0a885d823f8f9542251cf26275d60d/experiments/ckd_exact_closure_20261207/a_l2_combined_exterior_zero_bounds.py",
+          "bytes": 5118,
+          "sha256": "7228fda3ee95393f57f4682493cf48ee305c108c503506b2116cc2702bb09719"
+        },
+        {
+          "path": "outputs/closeout/run_sources/a17c0ede4e0a885d823f8f9542251cf26275d60d/experiments/ckd_exact_closure_20261207/a_l2_full_spectrum_exterior_zeros.py",
+          "bytes": 4427,
+          "sha256": "5341361d40e9f8085e9409f6f374f2adb1ff38642352edf6dac2864be489666a"
+        },
+        {
+          "path": "outputs/closeout/run_sources/a17c0ede4e0a885d823f8f9542251cf26275d60d/experiments/ckd_exact_closure_20261207/a_l2_hardy_pole_isolation.py",
+          "bytes": 4797,
+          "sha256": "1f7cd4dbefe8686deefd02221ad83498ef0991b08757bca5ac808d53df39d1f1"
+        },
+        {
+          "path": "outputs/closeout/run_sources/a17c0ede4e0a885d823f8f9542251cf26275d60d/experiments/ckd_exact_closure_20261207/a_l2_physical_mass_band_coverage.py",
+          "bytes": 5010,
+          "sha256": "dc83b18893a0076448d3c614962dc6fe9063c92b37fea87834c9f4dec0e38699"
+        }
+      ]
+    },
+    {
+      "commit": "a1a522a7d5f73b0f5b2585d5396bbf21e7156d3c",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/a1a522a7d5f73b0f5b2585d5396bbf21e7156d3c/experiments/ckd_exact_closure_20261207/bp3_dyadic_terminal_tail.py",
+          "bytes": 6274,
+          "sha256": "a2eb0728e3c421cfb0f8b57c2196fde56d8f53f5aeb685f42b6bf43e32d7dae7"
+        },
+        {
+          "path": "outputs/closeout/run_sources/a1a522a7d5f73b0f5b2585d5396bbf21e7156d3c/experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+          "bytes": 10615,
+          "sha256": "90a79a9aee0cfb301212c422b49fdca2d93590144e75519d5090602ca82f249f"
+        },
+        {
+          "path": "outputs/closeout/run_sources/a1a522a7d5f73b0f5b2585d5396bbf21e7156d3c/experiments/ckd_exact_closure_20261207/bp3_terminal_fourier_operator.py",
+          "bytes": 6742,
+          "sha256": "b1c6ffea72c4bd4fd2d53de87fa3a611ac01009cdcd792751eae89bc34501f42"
+        }
+      ]
+    },
+    {
+      "commit": "c5a7135e089c9ac7801e58ba834d8aa631a0f217",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/c5a7135e089c9ac7801e58ba834d8aa631a0f217/experiments/ckd_exact_closure_20261207/a_l2_combined_exterior_zero_bounds.py",
+          "bytes": 5118,
+          "sha256": "7228fda3ee95393f57f4682493cf48ee305c108c503506b2116cc2702bb09719"
+        },
+        {
+          "path": "outputs/closeout/run_sources/c5a7135e089c9ac7801e58ba834d8aa631a0f217/experiments/ckd_exact_closure_20261207/a_l2_full_spectrum_exterior_zeros.py",
+          "bytes": 4427,
+          "sha256": "5341361d40e9f8085e9409f6f374f2adb1ff38642352edf6dac2864be489666a"
+        },
+        {
+          "path": "outputs/closeout/run_sources/c5a7135e089c9ac7801e58ba834d8aa631a0f217/experiments/ckd_exact_closure_20261207/a_l2_hardy_pole_isolation.py",
+          "bytes": 4797,
+          "sha256": "1f7cd4dbefe8686deefd02221ad83498ef0991b08757bca5ac808d53df39d1f1"
+        }
+      ]
+    },
+    {
+      "commit": "8d07a4d7193df18e33640f7ca92210a08faa1541",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/8d07a4d7193df18e33640f7ca92210a08faa1541/experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+          "bytes": 10615,
+          "sha256": "90a79a9aee0cfb301212c422b49fdca2d93590144e75519d5090602ca82f249f"
+        },
+        {
+          "path": "outputs/closeout/run_sources/8d07a4d7193df18e33640f7ca92210a08faa1541/experiments/ckd_exact_closure_20261207/bp3_terminal_fourier_operator.py",
+          "bytes": 6742,
+          "sha256": "b1c6ffea72c4bd4fd2d53de87fa3a611ac01009cdcd792751eae89bc34501f42"
+        }
+      ]
+    },
+    {
+      "commit": "9c018885acc8bf3f803e798d7d5bf036d169b2e7",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/9c018885acc8bf3f803e798d7d5bf036d169b2e7/experiments/ckd_exact_closure_20261207/a_l2_full_spectrum_exterior_zeros.py",
+          "bytes": 4258,
+          "sha256": "3f1cf95ded6ffa9a3d1c1fb33a632bd891d44c3a7959c8e667b1a539e82653db"
+        },
+        {
+          "path": "outputs/closeout/run_sources/9c018885acc8bf3f803e798d7d5bf036d169b2e7/experiments/ckd_exact_closure_20261207/a_l2_hardy_pole_isolation.py",
+          "bytes": 4797,
+          "sha256": "1f7cd4dbefe8686deefd02221ad83498ef0991b08757bca5ac808d53df39d1f1"
+        }
+      ]
+    },
+    {
+      "commit": "d9768e95785c21b3ffbdf8be07fe9b9a7c609e18",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/d9768e95785c21b3ffbdf8be07fe9b9a7c609e18/experiments/ckd_exact_closure_20261207/c2_radial_eigenvalue_gaps.py",
+          "bytes": 7413,
+          "sha256": "d7be04c16c71a51243639cbc0dc19d23e9c17348a6e589ccfb6716b334945d85"
+        }
+      ]
+    },
+    {
+      "commit": "255c3beb2b8fa899f290c1932bb97bdfe9773c33",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/255c3beb2b8fa899f290c1932bb97bdfe9773c33/experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+          "bytes": 10615,
+          "sha256": "90a79a9aee0cfb301212c422b49fdca2d93590144e75519d5090602ca82f249f"
+        }
+      ]
+    },
+    {
+      "commit": "ac5ecf7e87f3e5ebd4a40c5263311e0167a94e0b",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/ac5ecf7e87f3e5ebd4a40c5263311e0167a94e0b/experiments/ckd_exact_closure_20261207/a_l2_hardy_pole_isolation.py",
+          "bytes": 4797,
+          "sha256": "1f7cd4dbefe8686deefd02221ad83498ef0991b08757bca5ac808d53df39d1f1"
+        }
+      ]
+    },
+    {
+      "commit": "11fa01a195e159543ccfd915039a9468e8fb87c8",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/11fa01a195e159543ccfd915039a9468e8fb87c8/experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+          "bytes": 5685,
+          "sha256": "8d7702e8e4337b1d2ade865f9d974237896ababfdf960602bef56b0b871eb299"
+        }
+      ]
+    },
+    {
+      "commit": "09f0188cbb24bf4404a1f1f79edcd33e0f4d9b20",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/09f0188cbb24bf4404a1f1f79edcd33e0f4d9b20/experiments/ckd_exact_closure_20261207/c2_radial_eigenvalue_gaps.py",
+          "bytes": 4729,
+          "sha256": "1bcfa5065b86ae6f92d1aee80415485801c01fa005ec03533eced8db80ab48f4"
+        }
+      ]
+    },
+    {
+      "commit": "d7e6a743ff38bedc759a9bba5736403af181bfb1",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/d7e6a743ff38bedc759a9bba5736403af181bfb1/experiments/ckd_exact_closure_20261207/a_l2_hardy_cutoff_defect.py",
+          "bytes": 5626,
+          "sha256": "a7ac75937e0dc7d43c0a309f4e6924a313ba2da48c3a23ac6c31331bfbce9513"
+        }
+      ]
+    },
+    {
+      "commit": "66f6722aa1025cad1c3b655fae052064666ffdd2",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/66f6722aa1025cad1c3b655fae052064666ffdd2/experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+          "bytes": 9860,
+          "sha256": "aecd0107d44d8e63db7b9a6b3000317d5c96aa48b5a85cac7a6ef89092928e34"
+        }
+      ]
+    },
+    {
+      "commit": "c0e7bc93d7aa4e83d5ef0357549bf42e91805222",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/c0e7bc93d7aa4e83d5ef0357549bf42e91805222/experiments/ckd_exact_closure_20261207/c2_leading_inverse_moment.py",
+          "bytes": 3596,
+          "sha256": "af42232652591e7fcdb197dc79e90a0696912fd83697614f1e54c57286045b3b"
+        }
+      ]
+    },
+    {
+      "commit": "c386aedb875220bd8ed6bd672c2f800b9aabe638",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/c386aedb875220bd8ed6bd672c2f800b9aabe638/experiments/ckd_exact_closure_20261207/a_l2_balanced_mass_coverage.py",
+          "bytes": 4341,
+          "sha256": "0e6ba2a0bcf7caf599c09618e744f56d3d38f60fff352940699ef2731f366aa6"
+        }
+      ]
+    },
+    {
+      "commit": "1209c7671458a945241758711df94b40296800b7",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/1209c7671458a945241758711df94b40296800b7/experiments/ckd_exact_closure_20261207/c2_leading_inverse_moment.py",
+          "bytes": 3281,
+          "sha256": "8bfa5b95cd4af76349545465cc233d42db417fc3033a9ea435ac67b7d1a2515f"
+        }
+      ]
+    },
+    {
+      "commit": "3cf0f40b540a0c442786eb5a03784dddf04ca374",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/3cf0f40b540a0c442786eb5a03784dddf04ca374/experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+          "bytes": 8232,
+          "sha256": "4df74813ff6432e5144b5be2db0ca6e55077b809fd87a020c3ef7dfd425b55b6"
+        }
+      ]
+    },
+    {
+      "commit": "ce1e7bb54344a393f43134c38bd41bd2a8e394fe",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/ce1e7bb54344a393f43134c38bd41bd2a8e394fe/experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+          "bytes": 8200,
+          "sha256": "218d8b4ec1ec515707943d2f10c196e0613ad4d71e7cba9809f9d5452108e44b"
+        }
+      ]
+    },
+    {
+      "commit": "bd8b1961c22367ccff9748b61f0c5e3398819f2f",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/bd8b1961c22367ccff9748b61f0c5e3398819f2f/experiments/ckd_exact_closure_20261207/a_l2_hardy_radial_probe.py",
+          "bytes": 6375,
+          "sha256": "bd66db14424978fc571dbedd2978101f71868128e4ff265d89ee2a2f60a3051a"
+        }
+      ]
+    },
+    {
+      "commit": "9ef8a60e63ddb8c63b4b7d154387492dba9117f5",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/9ef8a60e63ddb8c63b4b7d154387492dba9117f5/experiments/ckd_exact_closure_20261207/c2_unit_disk_long_horizon.py",
+          "bytes": 6146,
+          "sha256": "815de233313cd51d466b8df9176fa605555a007de2db84e39894890ac5491bb5"
+        }
+      ]
+    },
+    {
+      "commit": "dc75955f99499d4db8b8bbe002e8f9a0e169ec74",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/dc75955f99499d4db8b8bbe002e8f9a0e169ec74/experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+          "bytes": 5997,
+          "sha256": "59e52aa415678f1c5d9cece110a0ae3af15c87d4704e8ff33703451c6e9327af"
+        }
+      ]
+    },
+    {
+      "commit": "14f04d8246e09024da64f44ba0a877ac39213e60",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/14f04d8246e09024da64f44ba0a877ac39213e60/experiments/ckd_exact_closure_20261207/c2_radial_band_certificate.py",
+          "bytes": 5210,
+          "sha256": "02771886d02aa182134b7cc0b386d9e4fad770cf549f684159f82d9715d33389"
+        }
+      ]
+    },
+    {
+      "commit": "60d09b343cd78464404f44805732838dec7ce133",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/60d09b343cd78464404f44805732838dec7ce133/experiments/ckd_exact_closure_20261207/a_l2_target_pair_coupling.py",
+          "bytes": 5067,
+          "sha256": "5c128c4f3e4c8b92e845628281172dc28136a25adb2e987c685ac76978584c48"
+        }
+      ]
+    },
+    {
+      "commit": "fb257967575e6cf7e6c65cb5ac6b80f75c450618",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/fb257967575e6cf7e6c65cb5ac6b80f75c450618/experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+          "bytes": 5731,
+          "sha256": "886abfadad1f9785a37ee0490dda06df339d84c1942c40a8357ed015c8bcecde"
+        }
+      ]
+    },
+    {
+      "commit": "b3541d1226bdbb5948e283935e9ecf0ae6f59c2e",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/b3541d1226bdbb5948e283935e9ecf0ae6f59c2e/experiments/ckd_exact_closure_20261207/c2_unit_disk_certified_drop.py",
+          "bytes": 8720,
+          "sha256": "e64463f3722d8b0580f6d452d03d607f0763afe9f9654bc3435c8e272eb54b00"
+        }
+      ]
+    },
+    {
+      "commit": "b73020208cbcb2d3e829452327255995cd6cb5df",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/b73020208cbcb2d3e829452327255995cd6cb5df/experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+          "bytes": 5628,
+          "sha256": "053a3f627d84f9232497a986539b0021861346a6768f24afb88b2a24d29a6b3c"
+        }
+      ]
+    },
+    {
+      "commit": "0d356c3077f6197cfd3b980a9d6266dc29816014",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/0d356c3077f6197cfd3b980a9d6266dc29816014/experiments/ckd_exact_closure_20261207/a_l2_mixed_torsion_mass.py",
+          "bytes": 3496,
+          "sha256": "efcb26346946e2aefa379edd4adb895701aa5dcddc33f396f8c7a39622fb24fb"
+        }
+      ]
+    },
+    {
+      "commit": "1e99638a03d6b1853ca2fc69ecc9bed3030e2f5e",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/1e99638a03d6b1853ca2fc69ecc9bed3030e2f5e/experiments/ckd_exact_closure_20261207/c2_unit_disk_long_horizon.py",
+          "bytes": 7112,
+          "sha256": "beb69d43127ce640bb664848b891824dfde9a2283407643ec217508995f82c59"
+        }
+      ]
+    },
+    {
+      "commit": "256f51ed54e7904db5ab9d4ff44575bf658070cb",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/256f51ed54e7904db5ab9d4ff44575bf658070cb/experiments/ckd_exact_closure_20261207/b2_mode_leakage_probe.py",
+          "bytes": 5289,
+          "sha256": "707481f164d2adafb59ef4456f3a782dda20865ef5c3ea7321b88418c931ae74"
+        }
+      ]
+    },
+    {
+      "commit": "b38376559a6fac54ac2d89cb2642039be2cec3d6",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/b38376559a6fac54ac2d89cb2642039be2cec3d6/experiments/ckd_exact_closure_20261207/c2_endpoint_constant_probe.py",
+          "bytes": 3522,
+          "sha256": "624fe7a3550293c495bbd5c6df36ca3ed84bc1c1cef601142da1d78a4184e236"
+        }
+      ]
+    },
+    {
+      "commit": "28ae2dd775a637f28bfd3547637edc30b9f35332",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/28ae2dd775a637f28bfd3547637edc30b9f35332/experiments/ckd_exact_closure_20261207/b2_mode_leakage_probe.py",
+          "bytes": 7437,
+          "sha256": "9a578b4be87a1686c70dbb7a6f35cedcf9d8579b7c12804b0fd962033a52b4c2"
+        }
+      ]
+    },
+    {
+      "commit": "d439a67c5407ebda88cb429477aca4c2afd4341a",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/d439a67c5407ebda88cb429477aca4c2afd4341a/experiments/ckd_exact_closure_20261207/a2_golden_energy_tail.py",
+          "bytes": 4250,
+          "sha256": "5dbd5cf2f367ba3b8b3873e742213a9105db3134812ab8c68ef70c4f475f7806"
+        }
+      ]
+    },
+    {
+      "commit": "3483e8c88ddf035262f83ade200ef26b13389839",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/3483e8c88ddf035262f83ade200ef26b13389839/experiments/ckd_exact_closure_20261207/c2_spectral_step_checks.py",
+          "bytes": 3093,
+          "sha256": "0a7ffbba814aa28cc7c3b3edbb258fa60178c7d2033f8b761dff8b48e89b1056"
+        }
+      ]
+    },
+    {
+      "commit": "b675a43b336134ef6a3b6975315921e42bc786e3",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/b675a43b336134ef6a3b6975315921e42bc786e3/experiments/ckd_exact_closure_20261207/b2_mode_leakage_probe.py",
+          "bytes": 5149,
+          "sha256": "dc155b41610051636de5e10697311dec80562e4fff258409737600b924d4d7fd"
+        }
+      ]
+    },
+    {
+      "commit": "b9703edab72a10f82045d20d2f9f0317e3af994b",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/b9703edab72a10f82045d20d2f9f0317e3af994b/experiments/ckd_exact_closure_20261207/c2_difference_remainder_probe.py",
+          "bytes": 3786,
+          "sha256": "ee7619639bd149df5a05c48eab4b7b6a1c366aa78c008124fd531d77c7d41546"
+        }
+      ]
+    },
+    {
+      "commit": "1e347235c01e5a5aac985aec87667922d1870943",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/1e347235c01e5a5aac985aec87667922d1870943/experiments/ckd_exact_closure_20261207/a2_factorial_cutoff_probe.py",
+          "bytes": 3747,
+          "sha256": "7912b3099e0ab6e1eb9516029e789c8cedc38ded82a82c9fda58b166928c6763"
+        }
+      ]
+    },
+    {
+      "commit": "745f49be0b722e3803677dc33e92a532041fbb41",
+      "git_path": "research_materials/theory_work/noiseless_swarm/checks",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/745f49be0b722e3803677dc33e92a532041fbb41/research_materials/theory_work/noiseless_swarm/checks/README.md",
+          "bytes": 904,
+          "sha256": "00cf9b68f829237318ee5279b2ad07391046b0ffec6b0b5074df104e277ad4f3"
+        },
+        {
+          "path": "outputs/closeout/run_sources/745f49be0b722e3803677dc33e92a532041fbb41/research_materials/theory_work/noiseless_swarm/checks/check_c4_critical_prefix.py",
+          "bytes": 4333,
+          "sha256": "95d7bffbea609dda7ad40cef75dbefb96e3b78ea1ffd1d63f8b41cb7d857a259"
+        }
+      ]
+    },
+    {
+      "commit": "e3e816dd8e58f0dbf1079c96e9147c3e9621d121",
+      "git_path": "experiments/ckd_exact_closure_20261207",
+      "files": [
+        {
+          "path": "outputs/closeout/run_sources/e3e816dd8e58f0dbf1079c96e9147c3e9621d121/experiments/ckd_exact_closure_20261207/a3_decay_probe.py",
+          "bytes": 3155,
+          "sha256": "c4df87b254e6bf15a7264c9c6256378acf952d09cfb155d79ebc9464a19405fa"
+        }
+      ]
+    }
+  ],
+  "non_stdlib_import_names_seen": [
+    "a_l2_combined_exterior_zero_bounds",
+    "a_l2_full_spectrum_exterior_zeros",
+    "a_l2_hardy_pole_isolation",
+    "bp3_dyadic_terminal_tail",
+    "bp3_joint_detuning_discrete_tail",
+    "bp3_joint_detuning_prefix",
+    "bp3_near_fourth_resonance",
+    "bp3_nonperiodic_depth",
+    "bp3_periodic_ramp_limit",
+    "bp3_terminal_fourier_operator",
+    "bp3_volterra_detuning_limit",
+    "mpmath",
+    "numpy"
+  ],
+  "errors": []
+}

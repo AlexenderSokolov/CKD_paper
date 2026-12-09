@@ -1,0 +1,60 @@
+::orx:: {"plan": [{"phase": "rational-enclosures", "of": 51, "unit": "cases"}]}
+::orx:: {"phase": "rational-enclosures", "step": 0, "of": 51, "unit": "cases"}
+::orx:: {"step": 1, "m": {"certified_candidates": 1}}
+::orx:: {"step": 2, "m": {"certified_candidates": 2}}
+::orx:: {"step": 3, "m": {"certified_candidates": 3}}
+::orx:: {"step": 4, "m": {"certified_candidates": 4}}
+::orx:: {"step": 5, "m": {"certified_candidates": 5}}
+::orx:: {"step": 6, "m": {"certified_candidates": 6}}
+::orx:: {"step": 7, "m": {"certified_candidates": 7}}
+::orx:: {"step": 8, "m": {"certified_candidates": 8}}
+::orx:: {"step": 9, "m": {"certified_candidates": 9}}
+::orx:: {"step": 10, "m": {"certified_candidates": 10}}
+::orx:: {"step": 11, "m": {"certified_candidates": 11}}
+{"endpoint_k": 1, "gamma": "1/3", "best_order_through_12": 2, "B_best": ["226.26027619", "226.26027620"], "B_first": ["226.26027619", "226.26027620"], "B_first_over_best": ["1.00000000", "1.00000000"]}
+::orx:: {"step": 12, "m": {"certified_candidates": 12}}
+::orx:: {"step": 13, "m": {"certified_candidates": 13}}
+::orx:: {"step": 14, "m": {"certified_candidates": 14}}
+::orx:: {"step": 15, "m": {"certified_candidates": 15}}
+::orx:: {"step": 16, "m": {"certified_candidates": 16}}
+::orx:: {"step": 17, "m": {"certified_candidates": 17}}
+::orx:: {"step": 18, "m": {"certified_candidates": 18}}
+::orx:: {"step": 19, "m": {"certified_candidates": 19}}
+::orx:: {"step": 20, "m": {"certified_candidates": 20}}
+::orx:: {"step": 21, "m": {"certified_candidates": 21}}
+{"endpoint_k": 2, "gamma": "2/5", "best_order_through_12": 3, "B_best": ["2545.39409695", "2545.39409696"], "B_first": ["2545.39409695", "2545.39409696"], "B_first_over_best": ["1.00000000", "1.00000000"]}
+::orx:: {"step": 22, "m": {"certified_candidates": 22}}
+::orx:: {"step": 23, "m": {"certified_candidates": 23}}
+::orx:: {"step": 24, "m": {"certified_candidates": 24}}
+::orx:: {"step": 25, "m": {"certified_candidates": 25}}
+::orx:: {"step": 26, "m": {"certified_candidates": 26}}
+::orx:: {"step": 27, "m": {"certified_candidates": 27}}
+::orx:: {"step": 28, "m": {"certified_candidates": 28}}
+::orx:: {"step": 29, "m": {"certified_candidates": 29}}
+::orx:: {"step": 30, "m": {"certified_candidates": 30}}
+{"endpoint_k": 3, "gamma": "3/7", "best_order_through_12": 5, "B_best": ["12306.69055256", "12306.69055257"], "B_first": ["12453.01304689", "12453.01304690"], "B_first_over_best": ["1.01188967", "1.01188968"]}
+::orx:: {"step": 31, "m": {"certified_candidates": 31}}
+::orx:: {"step": 32, "m": {"certified_candidates": 32}}
+::orx:: {"step": 33, "m": {"certified_candidates": 33}}
+::orx:: {"step": 34, "m": {"certified_candidates": 34}}
+::orx:: {"step": 35, "m": {"certified_candidates": 35}}
+::orx:: {"step": 36, "m": {"certified_candidates": 36}}
+::orx:: {"step": 37, "m": {"certified_candidates": 37}}
+::orx:: {"step": 38, "m": {"certified_candidates": 38}}
+{"endpoint_k": 4, "gamma": "4/9", "best_order_through_12": 6, "B_best": ["35468.96434107", "35468.96434108"], "B_first": ["40263.11902344", "40263.11902345"], "B_first_over_best": ["1.13516477", "1.13516478"]}
+::orx:: {"step": 39, "m": {"certified_candidates": 39}}
+::orx:: {"step": 40, "m": {"certified_candidates": 40}}
+::orx:: {"step": 41, "m": {"certified_candidates": 41}}
+::orx:: {"step": 42, "m": {"certified_candidates": 42}}
+::orx:: {"step": 43, "m": {"certified_candidates": 43}}
+::orx:: {"step": 44, "m": {"certified_candidates": 44}}
+::orx:: {"step": 45, "m": {"certified_candidates": 45}}
+{"endpoint_k": 5, "gamma": "5/11", "best_order_through_12": 7, "B_best": ["82760.44512697", "82760.44512699"], "B_first": ["101979.76633588", "101979.76633590"], "B_first_over_best": ["1.23222834", "1.23222835"]}
+::orx:: {"step": 46, "m": {"certified_candidates": 46}}
+::orx:: {"step": 47, "m": {"certified_candidates": 47}}
+::orx:: {"step": 48, "m": {"certified_candidates": 48}}
+::orx:: {"step": 49, "m": {"certified_candidates": 49}}
+::orx:: {"step": 50, "m": {"certified_candidates": 50}}
+::orx:: {"step": 51, "m": {"certified_candidates": 51}}
+{"endpoint_k": 6, "gamma": "6/13", "best_order_through_12": 9, "B_best": ["162508.18768957", "162508.18768959"], "B_first": ["220020.92211011", "220020.92211013"], "B_first_over_best": ["1.35390668", "1.35390669"]}
+{"certified_candidates": 51, "endpoint_k_strictly_improved_by_higher_order": [3, 4, 5, 6]}

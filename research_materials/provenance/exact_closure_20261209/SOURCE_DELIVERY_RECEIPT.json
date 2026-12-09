@@ -1,0 +1,48 @@
+{
+  "record_type": "online_continuation_preparation_delivery_receipt",
+  "date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "handoff_preparation_status": "COMPLETE",
+  "research_status": "INCOMPLETE",
+  "online_research_launched": false,
+  "artifacts": [
+    {
+      "filename": "CKD_Online_Continuation_2026-12-09.zip",
+      "size_bytes": 10620753,
+      "sha256": "465b87fead2dc1016be4b69310a899d9237c8f6f8a667c05af4275c338ee7255"
+    },
+    {
+      "filename": "CKD_Online_Continuation_Handbook_2026-12-09.md",
+      "size_bytes": 98097,
+      "sha256": "eca9733ab964ba0c4706fa18541c2ee3a2c797ab6b5800474d721639948a7ada"
+    },
+    {
+      "filename": "CKD_Online_Continuation_Start_Prompt_2026-12-09.md",
+      "size_bytes": 4238,
+      "sha256": "f139c2c98adf117ccb958f6bfdc5a715fad370db12a4b6018a703cc1bf4d61fd"
+    }
+  ],
+  "archive_file_count": 1015,
+  "transfer_manifest_entries": 1014,
+  "transfer_manifest_sha256": "b227e1113b52363997f22d4cf8055085d36d9d8e9c6af39e43753b5663d8369a",
+  "original_uploaded_files_preserved": 969,
+  "source_archive_sha256": "ace458d553dc06cb1bc910c7a3ba14b58c44f7b6552c6bb3da105256178589be",
+  "original_frozen_files_verified": 268,
+  "source_result_manifest_entries_verified": 968,
+  "clean_unpacked_gate": {
+    "exit_code": 2,
+    "integrity_valid": true,
+    "registered": 62,
+    "accepted": 51,
+    "pending": 11,
+    "errors": []
+  },
+  "migration_guard_cases_passed": 8,
+  "C_finite_check_commands_passed": 4,
+  "independent_handoff_content_review": "audit/HANDOFF_REVIEW.md: all reported issues corrected and verified",
+  "notion_handoff_page": "https://app.notion.com/p/431b41f6f15281658890d79fc5cca788",
+  "I0_2_completed": false,
+  "github_results_published_by_this_preparation": false,
+  "source_external_Dec09_delivery_receipt_supplied": false,
+  "notice": "This receipt certifies the organized handoff and checks performed here. It does not reprove all original mathematics, close the remaining original contracts or claim final research integration complete."
+}

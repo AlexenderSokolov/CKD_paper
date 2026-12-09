@@ -1,0 +1,11 @@
+::orx:: {"plan": [{"phase": "exact-prefix", "of": 6, "unit": "prefixes"}, {"phase": "tail-bound", "of": 1, "unit": "bounds"}]}
+::orx:: {"phase": "exact-prefix", "step": 0, "of": 6, "unit": "prefixes", "m": {"matched_prefixes": 0}}
+::orx:: {"phase": "exact-prefix", "step": 1, "of": 6, "unit": "prefixes", "m": {"matched_prefixes": 1}}
+::orx:: {"phase": "exact-prefix", "step": 2, "of": 6, "unit": "prefixes", "m": {"matched_prefixes": 2}}
+::orx:: {"phase": "exact-prefix", "step": 3, "of": 6, "unit": "prefixes", "m": {"matched_prefixes": 3}}
+::orx:: {"phase": "exact-prefix", "step": 4, "of": 6, "unit": "prefixes", "m": {"matched_prefixes": 4}}
+::orx:: {"phase": "exact-prefix", "step": 5, "of": 6, "unit": "prefixes", "m": {"matched_prefixes": 5}}
+::orx:: {"phase": "exact-prefix", "step": 6, "of": 6, "unit": "prefixes", "m": {"matched_prefixes": 6}}
+::orx:: {"phase": "tail-bound", "step": 0, "of": 1, "unit": "bounds", "m": {"verified_tail_bounds": 0}}
+::orx:: {"phase": "tail-bound", "step": 1, "of": 1, "unit": "bounds", "m": {"verified_tail_bounds": 1}}
+{"arithmetic": "fractions.Fraction", "coefficients": [3, -2], "initial_state": [2, 1], "kernel_metric": "(2 log(2)/5) I_2", "matched_prefixes": 6, "normalized_correction_2": "-1/2", "first_feature_residual_after_2": "1/4", "tail_gram_squared_upper": "1/196608", "entire_tail_residual_upper": "1/50", "visible_hs_lower_for_all_n_ge_2": "23/100"}

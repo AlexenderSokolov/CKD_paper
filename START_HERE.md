@@ -1,0 +1,65 @@
+# 新 agent 从这里接手 CKD
+
+**当前任务：在精确无噪条件下，接续完成 L1–L4 与长度/深度收敛的剩余研究。** 用户已于 2026-12-09 授权把当前材料整理到现有 GitHub 仓库，并由在线 agent 从仓库接手。直接克隆本仓库即可，不需要上传 ZIP 或恢复旧电脑。
+
+## 先建立整体理解
+
+| 顺序 | 文件 | 读完应知道什么 |
+|---|---|---|
+| 1 | **[课题总览](docs/CKD_Project_Overview_2026-12-09.md)** | 研究动机、真实数据、模型、CKD 的几种含义、L1–L4、训练实验与当前精确理论的关系 |
+| 2 | **[完整仓库导航](docs/CKD_Repository_Guide_2026-12-09.md)** | 原论文、历史轮次、训练模型、外部审查及最新成果分别在哪里，引用哪一版 |
+| 3 | [当前接续包入口](research_materials/theory_work/exact_closure_2026-12-09/00_START_HERE.md) | 51/62 的当前基线、证据等级、剩余 8 项数学与 3 项整合 |
+| 4 | [详细接续计划](research_materials/theory_work/exact_closure_2026-12-09/03_REMAINING_PLAN.md) | 优先审稿、五条研究方向、依赖、验收与持续推进要求 |
+| 5 | **[仓库版启动提示词](docs/CKD_GitHub_Start_Prompt_2026-12-09.md)** | 按本平台实际能力直接执行的完整指令 |
+
+## 当前状态
+
+| 分组 | 已闭合 / 原题 | 剩余 |
+|---|---:|---|
+| R0：修正和基线 | 5/5 | 新平台另作运行预检 |
+| A：L1/L2 | 15/17 | A3.4、A-L2.3 |
+| B：长度与深度 | 10/16 | BP.2、BP.3、B3.3-paths、B3.3-universal、B3.4、B3.6 |
+| C：L3/L4 等 | 21/21 | 复用已审结果并做最终整编 |
+| I0：统一交付 | 0/3 | I0.1、I0.2、I0.3 |
+
+总计 51/62 是冻结原题的证据结构验收数，其中包含修正与整合。研究状态为 **INCOMPLETE**。依据是 [原题账本](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/CLOSURE_LEDGER.json) 与 [原门槛记录](research_materials/theory_work/exact_closure_2026-12-09/audit/IMPORTED_GATE_RESULT.json)。本次仓库整理不改原题完成数，也不将阶段归档标记成 I0.2 的最终同步完成。
+
+## 克隆与首次检查
+
+完整克隆：
+
+```bash
+git clone https://github.com/AlexenderSokolov/CKD_paper.git
+cd CKD_paper
+```
+
+如果平台空间或传输有限，只取当前理论研究需要的目录：
+
+```bash
+git clone --depth 1 --filter=blob:none --sparse https://github.com/AlexenderSokolov/CKD_paper.git
+cd CKD_paper
+git sparse-checkout set docs research_materials/theory_work/exact_closure_2026-12-09
+```
+
+后一方式得到全部最新理论原件及接手说明；查其他历史材料时用 `git sparse-checkout add` 补所需目录。只读课题总览时也可以直接打开网页链接。
+
+在接续目录执行：
+
+```bash
+cd research_materials/theory_work/exact_closure_2026-12-09
+python3 -B tools/verify_handoff.py --phase intake
+```
+
+Python 3.10+，仅需标准库。初始预期 `integrity_valid=true`、51 项结构通过、11 项待办、无错误，退出码 **2**。退出 1 表示文件或证据结构有误。开始续研后使用 `--phase resume`。检查脚本验证合同、文件和签署结构，数学判断由正文及独立审查承担。
+
+## 正确接续的位置
+
+- 完整接续目录含 **1,015 个原包文件**，其中 `work/` 是用户回传的 **969 个原件**；两层原目录和清单保持原字节。
+- 原题范围来自 `work/plan/04_QUESTION_REGISTER.json` 和 `work/tasks/`。正式原题状态仍在 `work/outputs/CLOSURE_LEDGER.json`。
+- 新证明、计算、审稿和运行记录放入 `work/outputs/continuation_20261209/` 的版本化目录。总账里的证据路径仍相对 `work/`，以 `outputs/` 开头。
+- 对已审主稿和回执保留字节。新工作通过增量稿和可变规范卷连接，避免破坏既有完成项的哈希绑定。
+- 包内旧首次启动词、Windows 盘符、Swarm 会话与历史“正在运行”信息用于追溯。当前按本页和仓库版提示词启动，继承 51/62 的现状。
+
+新平台应先补登记已有四周期局部审稿，再复核停机前四份接近完成的稿件，随后沿具体未证步骤推进。每题的正文、回执、待审范围与第一处缺口见 [A 线接手卡](research_materials/theory_work/exact_closure_2026-12-09/tasks/A_REMAINING.md)、[B 线接手卡](research_materials/theory_work/exact_closure_2026-12-09/tasks/B_REMAINING.md) 和 [C 线复用索引](research_materials/theory_work/exact_closure_2026-12-09/tasks/C_REUSABLE.md)。
+
+仓库迁移的文件、版本与验证信息见 [导入说明](docs/CKD_Repository_Import_2026-12-09.md)。用户没有设置项目总时间或费用上限；在平台实际权限和能力内持续推进，按原任务卡完成独立审稿与最终交付。

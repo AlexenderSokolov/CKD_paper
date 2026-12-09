@@ -1,0 +1,14 @@
+{"one_common_second_frequency_set_length_lower": "199/2058", "uniform_peak_rouche_ratio_upper": "45/64"}
+::orx:: {"phase": "single-orbit-peak-trough", "step": 0, "of": 6, "unit": "continued-fraction jumps"}
+{"q_if_small": 47, "q_floor_log2": 5, "next_q_floor_log2": 16, "peak_lower_factor_log2": 7, "trough_binary_exponent_floor_log2": 13, "trough_q_inverse_square_upper_log2": -10}
+::orx:: {"step": 1, "of": 6, "m": {"certified_jumps": 1, "denominator_log2": 5}}
+{"q_if_small": 103852, "q_floor_log2": 16, "next_q_floor_log2": 49, "peak_lower_factor_log2": 73, "trough_binary_exponent_floor_log2": 37, "trough_q_inverse_square_upper_log2": -32}
+::orx:: {"step": 2, "of": 6, "m": {"certified_jumps": 2, "denominator_log2": 16}}
+{"q_if_small": null, "q_floor_log2": 49, "next_q_floor_log2": 149, "peak_lower_factor_log2": 271, "trough_binary_exponent_floor_log2": 105, "trough_q_inverse_square_upper_log2": -98}
+::orx:: {"step": 3, "of": 6, "m": {"certified_jumps": 3, "denominator_log2": 49}}
+{"q_if_small": null, "q_floor_log2": 149, "next_q_floor_log2": 449, "peak_lower_factor_log2": 871, "trough_binary_exponent_floor_log2": 307, "trough_q_inverse_square_upper_log2": -298}
+::orx:: {"step": 4, "of": 6, "m": {"certified_jumps": 4, "denominator_log2": 149}}
+{"q_if_small": null, "q_floor_log2": 449, "next_q_floor_log2": 1349, "peak_lower_factor_log2": 2671, "trough_binary_exponent_floor_log2": 908, "trough_q_inverse_square_upper_log2": -898}
+::orx:: {"step": 5, "of": 6, "m": {"certified_jumps": 5, "denominator_log2": 449}}
+{"q_if_small": null, "q_floor_log2": 1349, "next_q_floor_log2": 4049, "peak_lower_factor_log2": 8071, "trough_binary_exponent_floor_log2": 2709, "trough_q_inverse_square_upper_log2": -2698}
+::orx:: {"step": 6, "of": 6, "m": {"certified_jumps": 6, "denominator_log2": 1349}}

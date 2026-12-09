@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "purpose": "Repository migration and online-agent handoff; no mathematical research or completion reclassification.",
+  "repository": "https://github.com/AlexenderSokolov/CKD_paper",
+  "base_commit": "414f251e8c4e2284f0b2080075104b34bb6b0c46",
+  "source_archive": {
+    "filename": "CKD_Online_Continuation_2026-12-09.zip",
+    "size_bytes": 10620753,
+    "sha256": "465b87fead2dc1016be4b69310a899d9237c8f6f8a667c05af4275c338ee7255"
+  },
+  "import_path": "research_materials/theory_work/exact_closure_2026-12-09/",
+  "source_files_in_index": 1015,
+  "source_git_blob_mismatches": [],
+  "fresh_checkout": {
+    "fresh_git_index_checkout": true,
+    "checkout_core_autocrlf": true,
+    "files_compared_to_source": 1015,
+    "byte_mismatches": [],
+    "total_source_bytes": 16729377,
+    "source_crlf_file_count": 237,
+    "intake_exit_code": 2,
+    "integrity_valid": true,
+    "original_uploaded_file_count": 969,
+    "checked_manifest_entries": 1014,
+    "structurally_accepted_count": 51,
+    "pending_count": 11,
+    "errors": [],
+    "stderr": "",
+    "crlf_text_file_count": 236,
+    "binary_files_with_crlf_bytes": 1
+  },
+  "navigation": {
+    "relative_links_checked": 155,
+    "broken_links": [],
+    "documents": [
+      "START_HERE.md",
+      "AGENTS.md",
+      "README.md",
+      "docs/WORKFLOW.md",
+      "docs/RESEARCH_LEDGER.md",
+      "docs/CKD_Project_Overview_2026-12-09.md",
+      "docs/CKD_Repository_Guide_2026-12-09.md",
+      "docs/CKD_GitHub_Start_Prompt_2026-12-09.md",
+      "docs/CKD_Repository_Import_2026-12-09.md"
+    ]
+  },
+  "research_baseline": {
+    "registered_questions": 62,
+    "structurally_accepted": 51,
+    "pending": 11,
+    "status": "INCOMPLETE",
+    "pending_mathematical": [
+      "A3.4",
+      "A-L2.3",
+      "BP.2",
+      "BP.3",
+      "B3.3-paths",
+      "B3.3-universal",
+      "B3.4",
+      "B3.6"
+    ],
+    "pending_integration": [
+      "I0.1",
+      "I0.2",
+      "I0.3"
+    ],
+    "state_changed_by_migration": false
+  },
+  "publication_authorization": {
+    "date": "2026-12-09",
+    "destination": "existing public AlexenderSokolov/CKD_paper repository",
+    "explicit_user_authorization": true
+  },
+  "scope_limits": [
+    "Transport and evidence structure, not a new proof of mathematical claims.",
+    "Final mathematical synchronization I0.2 remains open.",
+    "Older missing experiment source data remain documented in repository guide.",
+    "The final commit identifier is supplied by Git history and the external Notion pointer, not embedded in its own content."
+  ],
+  "publication_review": {
+    "file": "PUBLICATION_REVIEW.md",
+    "sha256": "79515dcdb67ae6358b9b9db8ce8d3d0768e748c5248b19a961192f3fbe8cb2c7",
+    "reviewer": "independent repository handoff reviewer",
+    "verdict": "APPROVED",
+    "scope": "Navigation, provenance, summaries, status inheritance; not an independent reproof of all mathematics."
+  }
+}

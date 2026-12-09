@@ -1,0 +1,12 @@
+::orx:: {"plan": [{"phase": "haar", "of": 256, "unit": "rows"}, {"phase": "preimage", "of": 5, "unit": "prefixes"}]}
+::orx:: {"phase": "haar", "step": 16, "of": 256, "unit": "rows", "m": {"rows_enclosed": 16}}
+::orx:: {"phase": "haar", "step": 32, "of": 256, "unit": "rows", "m": {"rows_enclosed": 32}}
+::orx:: {"phase": "haar", "step": 64, "of": 256, "unit": "rows", "m": {"rows_enclosed": 64}}
+::orx:: {"phase": "haar", "step": 128, "of": 256, "unit": "rows", "m": {"rows_enclosed": 128}}
+::orx:: {"phase": "haar", "step": 256, "of": 256, "unit": "rows", "m": {"rows_enclosed": 256}}
+::orx:: {"phase": "preimage", "step": 1, "of": 5, "unit": "prefixes", "m": {"prefixes_checked": 1}}
+::orx:: {"phase": "preimage", "step": 2, "of": 5, "unit": "prefixes", "m": {"prefixes_checked": 2}}
+::orx:: {"phase": "preimage", "step": 3, "of": 5, "unit": "prefixes", "m": {"prefixes_checked": 3}}
+::orx:: {"phase": "preimage", "step": 4, "of": 5, "unit": "prefixes", "m": {"prefixes_checked": 4}}
+::orx:: {"phase": "preimage", "step": 5, "of": 5, "unit": "prefixes", "m": {"prefixes_checked": 5}}
+{"A1": "6/5", "A2": "-1", "initial": [1, 0], "G_diagonal": [2, 1], "mesh": 256, "quadrature_error": "1/18446744073709551616", "observable": "T^(-1/2) sum Z_t |[Q^-1 Z P_T A_H y-y]_t|^2/(t^(3/2) K_tt)", "rows": [{"T": 16, "weighted_first_forcing_preimage_squared": ["0.018035916819", "0.018035916820"], "signed_haar_layer_zero_at_T": ["0.059586094396", "0.059586094397"], "signed_first_forcing_preimage_at_T": ["-0.057387479534", "-0.057387479533"]}, {"T": 32, "weighted_first_forcing_preimage_squared": ["0.012917971273", "0.012917971274"], "signed_haar_layer_zero_at_T": ["-0.480418989102", "-0.480418989101"], "signed_first_forcing_preimage_at_T": ["-0.223078688920", "-0.223078688919"]}, {"T": 64, "weighted_first_forcing_preimage_squared": ["0.009249374723", "0.009249374724"], "signed_haar_layer_zero_at_T": ["-0.299244362392", "-0.299244362391"], "signed_first_forcing_preimage_at_T": ["0.034029158548", "0.034029158549"]}, {"T": 128, "weighted_first_forcing_preimage_squared": ["0.006616274125", "0.006616274126"], "signed_haar_layer_zero_at_T": ["0.057604654511", "0.057604654512"], "signed_first_forcing_preimage_at_T": ["-0.038767573899", "-0.038767573898"]}, {"T": 256, "weighted_first_forcing_preimage_squared": ["0.004727245745", "0.004727245746"], "signed_haar_layer_zero_at_T": ["-0.322835585848", "-0.322835585847"], "signed_first_forcing_preimage_at_T": ["0.153650706494", "0.153650706495"]}]}

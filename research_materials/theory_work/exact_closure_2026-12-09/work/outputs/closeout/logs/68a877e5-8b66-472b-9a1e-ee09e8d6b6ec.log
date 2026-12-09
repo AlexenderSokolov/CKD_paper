@@ -1,0 +1,21 @@
+::orx:: {"phase": "exterior-zeros", "step": 0, "of": 10, "unit": "disk checks"}
+{"box": 8, "index": [-4, 4], "center": ["-0.8605581039882867", "0.5093522866749275"], "radius": "1.4255577274191467e-10", "finite_ratio_upper_display": 0.002973357127826231, "full_ratio_upper_display": 690.3924067766987, "finite_zero": true, "full_zero": false, "physical_numerator_nonzero": true}
+::orx:: {"step": 1, "m": {"checked_disks": 1, "full_zero_disks": 0}}
+{"box": 8, "index": [-6, 2], "center": ["0.9498514462515394", "0.3127015840242318"], "radius": "3.1623377527711938e-09", "finite_ratio_upper_display": 0.02236040455689348, "full_ratio_upper_display": 31.144637398061416, "finite_zero": true, "full_zero": false, "physical_numerator_nonzero": true}
+::orx:: {"step": 2, "m": {"checked_disks": 2, "full_zero_disks": 0}}
+{"box": 10, "index": [-4, 4], "center": ["-0.8605581039882867", "0.5093522866749274"], "radius": "1.4255577274191467e-10", "finite_ratio_upper_display": 0.002973571139485626, "full_ratio_upper_display": 1.5720405396718, "finite_zero": true, "full_zero": false, "physical_numerator_nonzero": true}
+::orx:: {"step": 3, "m": {"checked_disks": 3, "full_zero_disks": 0}}
+{"box": 10, "index": [-6, 2], "center": ["0.9498514462515394", "0.31270158402423204"], "radius": "3.1623377805267694e-09", "finite_ratio_upper_display": 0.022360424213515303, "full_ratio_upper_display": 0.09309287094734772, "finite_zero": true, "full_zero": true, "physical_numerator_nonzero": true}
+::orx:: {"step": 4, "m": {"checked_disks": 4, "full_zero_disks": 1}}
+{"box": 12, "index": [-4, 4], "center": ["-0.8605581039882867", "0.5093522866749274"], "radius": "1.4255577274191467e-10", "finite_ratio_upper_display": 0.002973571202834613, "full_ratio_upper_display": 0.0054881016011235784, "finite_zero": true, "full_zero": true, "physical_numerator_nonzero": true}
+::orx:: {"step": 5, "m": {"checked_disks": 5, "full_zero_disks": 2}}
+{"box": 12, "index": [-6, 2], "center": ["0.9498514462515396", "0.3127015840242321"], "radius": "3.162337808282345e-09", "finite_ratio_upper_display": 0.0223603982285564, "full_ratio_upper_display": 0.022473751506722782, "finite_zero": true, "full_zero": true, "physical_numerator_nonzero": true}
+::orx:: {"step": 6, "m": {"checked_disks": 6, "full_zero_disks": 3}}
+{"box": 16, "index": [-4, 4], "center": ["-0.8605581039882867", "0.5093522866749274"], "radius": "1.4255577274191467e-10", "finite_ratio_upper_display": 0.0029735712030929534, "full_ratio_upper_display": 0.002973573954461124, "finite_zero": true, "full_zero": true, "physical_numerator_nonzero": true}
+::orx:: {"step": 7, "m": {"checked_disks": 7, "full_zero_disks": 4}}
+{"box": 16, "index": [-6, 2], "center": ["0.9498514462515396", "0.3127015840242321"], "radius": "3.162337808282345e-09", "finite_ratio_upper_display": 0.022360398228141794, "full_ratio_upper_display": 0.022360398352171552, "finite_zero": true, "full_zero": true, "physical_numerator_nonzero": true}
+::orx:: {"step": 8, "m": {"checked_disks": 8, "full_zero_disks": 5}}
+{"box": 20, "index": [-4, 4], "center": ["-0.8605581039882867", "0.5093522866749274"], "radius": "1.4255577274191467e-10", "finite_ratio_upper_display": 0.0029735712030929534, "full_ratio_upper_display": 0.002973571203094151, "finite_zero": true, "full_zero": true, "physical_numerator_nonzero": true}
+::orx:: {"step": 9, "m": {"checked_disks": 9, "full_zero_disks": 6}}
+{"box": 20, "index": [-6, 2], "center": ["0.9498514462515396", "0.3127015840242321"], "radius": "3.162337808282345e-09", "finite_ratio_upper_display": 0.022360398228141794, "full_ratio_upper_display": 0.02236039822814185, "finite_zero": true, "full_zero": true, "physical_numerator_nonzero": true}
+::orx:: {"step": 10, "m": {"checked_disks": 10, "full_zero_disks": 7}}

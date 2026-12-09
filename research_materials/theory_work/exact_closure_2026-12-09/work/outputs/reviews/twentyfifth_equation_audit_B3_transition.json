@@ -1,0 +1,36 @@
+{
+  "question_id": "B3.6",
+  "proof_path": "outputs/theory/B3_nonconformal_transition_dyadic.md",
+  "proof_sha256": "7c8ece8ec826bab065b4e56072aa846fbd708abf5665c1261e5755ba1c384e54",
+  "reviewer": "ses_da9edcaf3ffeK2QWoPoXSGcQXu",
+  "reviewer_id": "chat_469a9ca5-5170-e2ad-4cd3-76eef6374e5e",
+  "review_role": "equation_audit",
+  "independence_confirmed": true,
+  "author_participation": false,
+  "verdict": "NEEDS_REVISION",
+  "subtheorem_verdict": "PASS",
+  "scope": "所审固定立方数双频实际系统、真实标签与 L≈T 下过渡弧的逐式证明，限 (1)–(5)、(A)–(B) 及其明确的范围限制。",
+  "answers_original_contract": false,
+  "original_contract_status": "PARTIAL",
+  "covered_questions": {
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "reviewed_artifacts": {
+    "outputs/theory/B3_nonconformal_transition_dyadic.md": "7c8ece8ec826bab065b4e56072aa846fbd708abf5665c1261e5755ba1c384e54",
+    "outputs/theory/B3_nonconformal_ordered_readout.md": "5a66c5c58e416bad7c4edf152406bf11d44a8f81e98a451d093abec09107c790",
+    "outputs/theory/B3_fixed_nonconformal_high_frequency_compact.md": "ad3cadb0f8bb95a7d3fd4a515d660e9808a53c7b83ca8d918d81923902f3d62a",
+    "outputs/theory/B3_nonconformal_linear_depth.md": "f0ecfe2218a83c797f72af4ec6d0c9c5a735a04834830625e7141dd0d8f9816c",
+    "outputs/theory/B3_nonconformal_normal_rate.md": "c07eebc95e87df960aaabe7d7c354a274d3227d6b41693ac3fe664e91232c1f0",
+    "outputs/theory/B3_matchedrow_general_metric_forcing.md": "9c500ed74c3003530221df244bd90d98528c7541b91af312d45d18e686750f3f"
+  },
+  "review_note_path": "outputs/reviews/twentyfifth_equation_audit_B3_transition.md",
+  "review_note_sha256": "5768ebc3b46b77504cea74aabd8a1750c9bdf492ce0dc08edbf25db15d779732",
+  "checks": [
+    "实际同槽配对、复伴随系数、行和误差、分部求和及与 Haar 项的精确合并成立。",
+    "实际半阶源通过极分解给出同一谱测度及无零谱原子的余量；方向一致的谱估计成立。",
+    "固定条带与真实几何和给出对测试向量范数线性的前缀差分界；岭逼近给出终端伴随均值 (4)–(5)。",
+    "真实末槽分子、分母与两侧长弧的壳长控制合并给出 (A)；(B) 给出 R0=o(T) 以上 O(sqrt(beta_T)) 的绝对积分。"
+  ],
+  "unresolved_findings": [],
+  "remaining_scope": "用 (A) 覆盖整条过渡弧还差实际 eta(sqrt(T)/W)*log(W) -> 0，或另一项能直接累加实际伴随均值的估计；有限半阶源质量单独不能推出该速率。此条件不是原积分趋零的已证必要条件。"
+}

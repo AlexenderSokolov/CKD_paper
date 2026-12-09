@@ -1,0 +1,10 @@
+{
+  "plan": [
+    {"phase": "joint-forcing", "of": 9, "unit": "checks"}
+  ],
+  "brief": {
+    "question": "Do the five constants of @cobalt's single-frequency joint-forcing candidate (lambda, q, J, F, K) hold on the golden-conjugate orbit, including the two row bounds the B-FORCE review flagged?",
+    "healthy": "The zero-frequency coefficient vanishes exactly at x=1/10 and x=log 2; the star norm of I-A stays below K=1+2exp(2x); the forcing stays inside F; the end-to-end bound holds on the (L,T) grid; the row denominator is at least t*exp(-x) and every entry is at most exp(2x)/t.",
+    "worth_a_flag": "A failed step means a real gap in the candidate's constants, not a tolerance artefact; steps 1-2 are exact rational enclosures, steps 3-9 are float64 simulations of the concrete orbit."
+  }
+}

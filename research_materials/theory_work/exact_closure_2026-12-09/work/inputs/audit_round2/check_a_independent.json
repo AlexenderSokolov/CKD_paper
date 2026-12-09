@@ -1,0 +1,29 @@
+{
+  "ar2_metric_invariance": true,
+  "actual_target_squared_norm_per_block": "1/(1-cos(theta)^2)",
+  "algebraic_norm_identity": "a**4 - 4*a**2*b**2 - 6*a**2*d**2 + 4*b**4 - 12*b**2*d**2 + 9*d**4",
+  "negative_frequency_sign_pair": true,
+  "alternating_two_direction_squared_residuals": [
+    "1/2",
+    "1/8",
+    "1/32",
+    "1/128",
+    "1/512",
+    "1/2048",
+    "1/8192",
+    "1/32768"
+  ],
+  "rec10_order_and_gram_identities": true,
+  "expanding_normalized_coefficients": [
+    "2",
+    "-1/2",
+    "113/4096"
+  ],
+  "expanding_first_feature_defect_after_two": "1/4",
+  "expanding_tail_gram_bound": "1/196608",
+  "expanding_uniform_visible_lower_bound": "23/100",
+  "support_preserving_clark_identity": true,
+  "finite_probability_renormalization_cancels": true,
+  "method": "SymPy exact symbolic arithmetic and exact rational numbers; no floating point",
+  "limits": "Finite algebra checks only; the infinite-N conclusions use the analytic proof in A_review.md."
+}

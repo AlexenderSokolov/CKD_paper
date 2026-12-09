@@ -1,0 +1,25 @@
+::orx:: {"plan": [{"phase": "cutoff-checks", "of": 11, "unit": "cutoffs"}]}
+::orx:: {"phase": "cutoff-checks", "step": 0, "of": 11, "unit": "cutoffs"}
+{"t": 256, "trial_m": 18, "tail_m": 29, "weight_approximation_degree": 4, "R_enclosure": ["144120.08091638", "1432759.83019472"], "R_over_asymptotic_scale_approx": [1.6728380069138613, 16.63040350441989], "exact_upper_over_lower": ["9.94143093", "9.94143094"]}
+::orx:: {"step": 1, "of": 11, "unit": "cutoffs", "m": {"verified_cutoffs": 1}}
+{"t": 512, "trial_m": 33, "tail_m": 49, "weight_approximation_degree": 4, "R_enclosure": ["1416094.63135399", "8872685.97384766"], "R_over_asymptotic_scale_approx": [1.697927147257209, 10.638536472438755], "exact_upper_over_lower": ["6.26560243", "6.26560244"]}
+::orx:: {"step": 2, "of": 11, "unit": "cutoffs", "m": {"verified_cutoffs": 2}}
+{"t": 1024, "trial_m": 61, "tail_m": 86, "weight_approximation_degree": 4, "R_enclosure": ["15256834.25849237", "70295927.51734891"], "R_over_asymptotic_scale_approx": [1.7865319292166948, 8.231453319599492], "exact_upper_over_lower": ["4.60750417", "4.60750418"]}
+::orx:: {"step": 3, "of": 11, "unit": "cutoffs", "m": {"verified_cutoffs": 3}}
+{"t": 2048, "trial_m": 113, "tail_m": 151, "weight_approximation_degree": 5, "R_enclosure": ["171870658.07699590", "616239449.68564364"], "R_over_asymptotic_scale_approx": [1.8792878710207035, 6.73815610178145], "exact_upper_over_lower": ["3.58548373", "3.58548374"]}
+::orx:: {"step": 4, "of": 11, "unit": "cutoffs", "m": {"verified_cutoffs": 4}}
+{"t": 4096, "trial_m": 208, "tail_m": 268, "weight_approximation_degree": 5, "R_enclosure": ["1926326796.82816596", "5681781930.23762932"], "R_over_asymptotic_scale_approx": [1.896053800314735, 5.592490453398197], "exact_upper_over_lower": ["2.94954207", "2.94954208"]}
+::orx:: {"step": 5, "of": 11, "unit": "cutoffs", "m": {"verified_cutoffs": 5}}
+{"t": 8192, "trial_m": 384, "tail_m": 483, "weight_approximation_degree": 5, "R_enclosure": ["22084638098.77420370", "57433979917.67657872"], "R_over_asymptotic_scale_approx": [1.8979648068709414, 4.935904863586285], "exact_upper_over_lower": ["2.60063034", "2.60063035"]}
+::orx:: {"step": 6, "of": 11, "unit": "cutoffs", "m": {"verified_cutoffs": 6}}
+{"t": 16384, "trial_m": 711, "tail_m": 877, "weight_approximation_degree": 5, "R_enclosure": ["257713128504.90266865", "609404218809.28305424"], "R_over_asymptotic_scale_approx": [1.8845438217253452, 4.456307531374161], "exact_upper_over_lower": ["2.36466113", "2.36466114"]}
+::orx:: {"step": 7, "of": 11, "unit": "cutoffs", "m": {"verified_cutoffs": 7}}
+{"t": 32768, "trial_m": 1321, "tail_m": 1605, "weight_approximation_degree": 6, "R_enclosure": ["3059021988023.57023839", "6761430213979.86165397"], "R_over_asymptotic_scale_approx": [1.8617658558186716, 4.115106056175051], "exact_upper_over_lower": ["2.21032416", "2.21032417"]}
+::orx:: {"step": 8, "of": 11, "unit": "cutoffs", "m": {"verified_cutoffs": 8}}
+{"t": 65536, "trial_m": 2466, "tail_m": 2956, "weight_approximation_degree": 6, "R_enclosure": ["37070514165039.70554713", "77132886113790.31960893"], "R_over_asymptotic_scale_approx": [1.8421655112001496, 3.8330070617730065], "exact_upper_over_lower": ["2.08070721", "2.08070722"]}
+::orx:: {"step": 9, "of": 11, "unit": "cutoffs", "m": {"verified_cutoffs": 9}}
+{"t": 131072, "trial_m": 4620, "tail_m": 5472, "weight_approximation_degree": 6, "R_enclosure": ["456175355660582.17397884", "901516454765682.48240781"], "R_over_asymptotic_scale_approx": [1.8201895043782612, 3.597149141501917], "exact_upper_over_lower": ["1.97624979", "1.97624980"]}
+::orx:: {"step": 10, "of": 11, "unit": "cutoffs", "m": {"verified_cutoffs": 10}}
+{"t": 262144, "trial_m": 8686, "tail_m": 10183, "weight_approximation_degree": 6, "R_enclosure": ["5696121772600607.04963927", "10784175360915307.46478900"], "R_over_asymptotic_scale_approx": [1.798182822748012, 3.404407360948452], "exact_upper_over_lower": ["1.89324873", "1.89324874"]}
+::orx:: {"step": 11, "of": 11, "unit": "cutoffs", "m": {"verified_cutoffs": 11}}
+{"verified_cutoffs": 11, "first_exact_upper_over_lower": ["9.94143093", "9.94143094"], "last_exact_upper_over_lower": ["1.89324873", "1.89324874"]}

@@ -1,0 +1,20 @@
+{
+  "source_relative_path": "research_materials/theory_work/noiseless_swarm/checks/check_restart_moments_exact.py",
+  "script_sha256": "46fa3200839670bafd8c96e699b81e876e9f6f1ca9c3517315b72faf5f8ed1d4",
+  "input_manifest_sha256": "cdc8116dd2ef7568cb5a4e8697265e24ff8db0134f6eb90a2b9a01ebce16f23a",
+  "cwd": "inputs/source_snapshot",
+  "command": [
+    "C:\\Python314\\python.exe",
+    "-B",
+    "C:\\Users\\20600\\.local\\share\\openresearch\\files\\ckd-paper\\CKD_EXACT_REFINEMENT_2026-12-07\\inputs\\source_snapshot\\research_materials\\theory_work\\noiseless_swarm\\checks\\check_restart_moments_exact.py"
+  ],
+  "started_utc": "2026-12-07T06:00:46.659972+00:00",
+  "elapsed_seconds": 0.097,
+  "timeout_seconds": 60,
+  "status": "exited",
+  "exit_code": 0,
+  "log": "results/checks/check_restart_moments_exact.log",
+  "log_bytes": 3105,
+  "log_sha256": "ac6b3a3e5eb934bdc7d6475e786f820a25e44e1daf8394f8b945964e8344a666",
+  "scope": "records this program's execution and assertions only"
+}

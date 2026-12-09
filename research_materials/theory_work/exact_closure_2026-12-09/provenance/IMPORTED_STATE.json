@@ -1,0 +1,140 @@
+{
+  "handoff_date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "kind": "online_agent_continuation_preparation",
+  "source_archive": {
+    "filename": "CKD_Exact_Closure_2026-12-09_Handoff.zip",
+    "size_bytes": 10289691,
+    "sha256": "ace458d553dc06cb1bc910c7a3ba14b58c44f7b6552c6bb3da105256178589be",
+    "file_count": 969
+  },
+  "source_result_manifest_sha256": "105dce50dace5ee605c2050343b1d9ed3d03e7c96aa9be95f88d6b22498d06be",
+  "frozen_input_manifest_sha256": "e5210bcbf49cb1ec7215028072902eba50575c0acc93a85b339c6b5ae922d02d",
+  "frozen_register_sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+  "original_git_baseline": "da55a1387b638aecd6501b41c5520513ee90014c",
+  "research_status": "INCOMPLETE",
+  "accepted_original_questions": [
+    "R0.1",
+    "R0.2",
+    "R0.3",
+    "R0.4",
+    "R0.5",
+    "A2.1",
+    "A2.2",
+    "A2.3-pointwise",
+    "A2.3-uniform",
+    "A2.4",
+    "A3.1",
+    "A3.2",
+    "A3.3",
+    "A3.5",
+    "A4.1",
+    "A4.2",
+    "A4.3",
+    "A-L2.1",
+    "A-L2.2",
+    "A-L2.4",
+    "B2.1",
+    "B2.2",
+    "B2.3",
+    "B2.4",
+    "B2.5",
+    "B2.6",
+    "BP.1",
+    "B3.1",
+    "B3.2",
+    "B3.5",
+    "C1.X.1",
+    "C1.X.2",
+    "C1.X.3",
+    "C1.X.4",
+    "C2.1",
+    "C2.2",
+    "C2.3-old",
+    "C2.3-finite",
+    "C2.3-limit",
+    "C2.4",
+    "C2.6",
+    "C3.1",
+    "C3.2",
+    "C3.3",
+    "C3.4",
+    "C4.0",
+    "C4.1",
+    "C4.2",
+    "C4.3",
+    "C4.4",
+    "C4.5"
+  ],
+  "open_original_questions": [
+    {
+      "id": "A3.4",
+      "state": "PARTIAL"
+    },
+    {
+      "id": "A-L2.3",
+      "state": "PARTIAL"
+    },
+    {
+      "id": "BP.2",
+      "state": "PARTIAL"
+    },
+    {
+      "id": "BP.3",
+      "state": "PARTIAL"
+    },
+    {
+      "id": "B3.3-paths",
+      "state": "PARTIAL"
+    },
+    {
+      "id": "B3.3-universal",
+      "state": "PARTIAL"
+    },
+    {
+      "id": "B3.4",
+      "state": "PARTIAL"
+    },
+    {
+      "id": "B3.6",
+      "state": "PARTIAL"
+    },
+    {
+      "id": "I0.1",
+      "state": "PARTIAL"
+    },
+    {
+      "id": "I0.2",
+      "state": "NOT_STARTED"
+    },
+    {
+      "id": "I0.3",
+      "state": "PARTIAL"
+    }
+  ],
+  "mutable_import_paths": [
+    "work/outputs/CLAIMS.csv",
+    "work/outputs/CLOSURE_LEDGER.json",
+    "work/outputs/FINAL_REPORT.md",
+    "work/outputs/OPEN_ITEMS.md",
+    "work/outputs/REPRODUCE.md",
+    "work/outputs/RESULT_MANIFEST.json",
+    "work/outputs/RESUME.md",
+    "work/outputs/RUN_STATE.json",
+    "work/outputs/STOP_RECEIPTS.json",
+    "work/outputs/canonical/00_OBJECTS_AND_PROTOCOLS.md",
+    "work/outputs/canonical/01_L1_PREDICTION.md",
+    "work/outputs/canonical/02_L2_VISIBLE_RECOVERY.md",
+    "work/outputs/canonical/03_DEPTH_AND_LENGTH.md",
+    "work/outputs/canonical/04_L3_FULL_RECOVERY.md",
+    "work/outputs/canonical/05_L4_RATES_AND_COMPLEXITY.md",
+    "work/outputs/canonical/06_THEOREM_MAP.md",
+    "work/outputs/closeout/QUESTION_STATUS.csv",
+    "work/outputs/integration/I0_COVERAGE.md",
+    "work/outputs/integration/I0_RUN_AND_ARCHIVE_READY.md",
+    "work/outputs/integration/I0_SYNC_RECEIPTS.md"
+  ],
+  "all_original_bytes_preserved_at_delivery": true,
+  "external_source_delivery_receipt_supplied": false,
+  "source_delivery_receipt_note": "The uploaded ZIP references an external 2026-12-09 Delivery_Receipt, but that outer receipt was not attached. Archive hash and all available manifests were verified independently. No receipt is reconstructed or claimed."
+}

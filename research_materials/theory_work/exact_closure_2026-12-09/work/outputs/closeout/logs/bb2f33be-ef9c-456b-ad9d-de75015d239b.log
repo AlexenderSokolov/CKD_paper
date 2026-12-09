@@ -1,0 +1,75 @@
+::orx:: {"plan": [{"phase": "exact-comparisons", "of": 36, "unit": "cases"}]}
+::orx:: {"phase": "exact-comparisons", "step": 0, "of": 36, "unit": "cases"}
+::orx:: {"step": 1, "m": {"verified_cases": 1}}
+{"p": 2, "radius": "1/4", "k": 2, "lambda_root_v": "1/4", "branch": "saturated", "rational_target_moment_upper_at_half_exponent": "103081038657/2147483648"}
+::orx:: {"step": 2, "m": {"verified_cases": 2}}
+{"p": 2, "radius": "1/4", "k": 2, "lambda_root_v": "1/2", "branch": "saturated", "rational_target_moment_upper_at_half_exponent": "103081038657/2147483648"}
+::orx:: {"step": 3, "m": {"verified_cases": 3}}
+{"p": 2, "radius": "1/4", "k": 2, "lambda_root_v": "3/4", "branch": "saturated", "rational_target_moment_upper_at_half_exponent": "103081038657/2147483648"}
+::orx:: {"step": 4, "m": {"verified_cases": 4}}
+{"p": 2, "radius": "1/4", "k": 2, "lambda_root_v": "1", "branch": "saturated", "rational_target_moment_upper_at_half_exponent": "103081038657/2147483648"}
+::orx:: {"step": 5, "m": {"verified_cases": 5}}
+{"p": 2, "radius": "1/4", "k": 3, "lambda_root_v": "1/4", "branch": "saturated", "rational_target_moment_upper_at_half_exponent": "11480449296457/130459631616"}
+::orx:: {"step": 6, "m": {"verified_cases": 6}}
+{"p": 2, "radius": "1/4", "k": 3, "lambda_root_v": "1/2", "branch": "saturated", "rational_target_moment_upper_at_half_exponent": "11480449296457/130459631616"}
+::orx:: {"step": 7, "m": {"verified_cases": 7}}
+{"p": 2, "radius": "1/4", "k": 3, "lambda_root_v": "3/4", "branch": "saturated", "rational_target_moment_upper_at_half_exponent": "11480449296457/130459631616"}
+::orx:: {"step": 8, "m": {"verified_cases": 8}}
+{"p": 2, "radius": "1/4", "k": 3, "lambda_root_v": "1", "branch": "saturated", "rational_target_moment_upper_at_half_exponent": "11480449296457/130459631616"}
+::orx:: {"step": 9, "m": {"verified_cases": 9}}
+{"p": 2, "radius": "1/4", "k": 4, "lambda_root_v": "1/4", "branch": "saturated", "rational_target_moment_upper_at_half_exponent": "300239998125226005/2251799813685248"}
+::orx:: {"step": 10, "m": {"verified_cases": 10}}
+{"p": 2, "radius": "1/4", "k": 4, "lambda_root_v": "1/2", "branch": "saturated", "rational_target_moment_upper_at_half_exponent": "300239998125226005/2251799813685248"}
+::orx:: {"step": 11, "m": {"verified_cases": 11}}
+{"p": 2, "radius": "1/4", "k": 4, "lambda_root_v": "3/4", "branch": "saturated", "rational_target_moment_upper_at_half_exponent": "300239998125226005/2251799813685248"}
+::orx:: {"step": 12, "m": {"verified_cases": 12}}
+{"p": 2, "radius": "1/4", "k": 4, "lambda_root_v": "1", "branch": "saturated", "rational_target_moment_upper_at_half_exponent": "300239998125226005/2251799813685248"}
+::orx:: {"step": 13, "m": {"verified_cases": 13}}
+{"p": 2, "radius": "1", "k": 2, "lambda_root_v": "1/4", "branch": "interior", "rational_target_moment_upper_at_half_exponent": "144150209/8388608"}
+::orx:: {"step": 14, "m": {"verified_cases": 14}}
+{"p": 2, "radius": "1", "k": 2, "lambda_root_v": "1/2", "branch": "interior", "rational_target_moment_upper_at_half_exponent": "144150209/8388608"}
+::orx:: {"step": 15, "m": {"verified_cases": 15}}
+{"p": 2, "radius": "1", "k": 2, "lambda_root_v": "3/4", "branch": "saturated", "rational_target_moment_upper_at_half_exponent": "144150209/8388608"}
+::orx:: {"step": 16, "m": {"verified_cases": 16}}
+{"p": 2, "radius": "1", "k": 2, "lambda_root_v": "1", "branch": "saturated", "rational_target_moment_upper_at_half_exponent": "144150209/8388608"}
+::orx:: {"step": 17, "m": {"verified_cases": 17}}
+{"p": 2, "radius": "1", "k": 3, "lambda_root_v": "1/4", "branch": "interior", "rational_target_moment_upper_at_half_exponent": "3966695815/127401984"}
+::orx:: {"step": 18, "m": {"verified_cases": 18}}
+{"p": 2, "radius": "1", "k": 3, "lambda_root_v": "1/2", "branch": "saturated", "rational_target_moment_upper_at_half_exponent": "3966695815/127401984"}
+::orx:: {"step": 19, "m": {"verified_cases": 19}}
+{"p": 2, "radius": "1", "k": 3, "lambda_root_v": "3/4", "branch": "saturated", "rational_target_moment_upper_at_half_exponent": "3966695815/127401984"}
+::orx:: {"step": 20, "m": {"verified_cases": 20}}
+{"p": 2, "radius": "1", "k": 3, "lambda_root_v": "1", "branch": "saturated", "rational_target_moment_upper_at_half_exponent": "3966695815/127401984"}
+::orx:: {"step": 21, "m": {"verified_cases": 21}}
+{"p": 2, "radius": "1", "k": 4, "lambda_root_v": "1/4", "branch": "interior", "rational_target_moment_upper_at_half_exponent": "1619794475029/34359738368"}
+::orx:: {"step": 22, "m": {"verified_cases": 22}}
+{"p": 2, "radius": "1", "k": 4, "lambda_root_v": "1/2", "branch": "saturated", "rational_target_moment_upper_at_half_exponent": "1619794475029/34359738368"}
+::orx:: {"step": 23, "m": {"verified_cases": 23}}
+{"p": 2, "radius": "1", "k": 4, "lambda_root_v": "3/4", "branch": "saturated", "rational_target_moment_upper_at_half_exponent": "1619794475029/34359738368"}
+::orx:: {"step": 24, "m": {"verified_cases": 24}}
+{"p": 2, "radius": "1", "k": 4, "lambda_root_v": "1", "branch": "saturated", "rational_target_moment_upper_at_half_exponent": "1619794475029/34359738368"}
+::orx:: {"step": 25, "m": {"verified_cases": 25}}
+{"p": 2, "radius": "4", "k": 2, "lambda_root_v": "1/4", "branch": "interior", "rational_target_moment_upper_at_half_exponent": "66202583/1048576"}
+::orx:: {"step": 26, "m": {"verified_cases": 26}}
+{"p": 2, "radius": "4", "k": 2, "lambda_root_v": "1/2", "branch": "interior", "rational_target_moment_upper_at_half_exponent": "66202583/1048576"}
+::orx:: {"step": 27, "m": {"verified_cases": 27}}
+{"p": 2, "radius": "4", "k": 2, "lambda_root_v": "3/4", "branch": "interior", "rational_target_moment_upper_at_half_exponent": "66202583/1048576"}
+::orx:: {"step": 28, "m": {"verified_cases": 28}}
+{"p": 2, "radius": "4", "k": 2, "lambda_root_v": "1", "branch": "interior", "rational_target_moment_upper_at_half_exponent": "66202583/1048576"}
+::orx:: {"step": 29, "m": {"verified_cases": 29}}
+{"p": 2, "radius": "4", "k": 3, "lambda_root_v": "1/4", "branch": "interior", "rational_target_moment_upper_at_half_exponent": "55042846189/509607936"}
+::orx:: {"step": 30, "m": {"verified_cases": 30}}
+{"p": 2, "radius": "4", "k": 3, "lambda_root_v": "1/2", "branch": "interior", "rational_target_moment_upper_at_half_exponent": "55042846189/509607936"}
+::orx:: {"step": 31, "m": {"verified_cases": 31}}
+{"p": 2, "radius": "4", "k": 3, "lambda_root_v": "3/4", "branch": "interior", "rational_target_moment_upper_at_half_exponent": "55042846189/509607936"}
+::orx:: {"step": 32, "m": {"verified_cases": 32}}
+{"p": 2, "radius": "4", "k": 3, "lambda_root_v": "1", "branch": "interior", "rational_target_moment_upper_at_half_exponent": "55042846189/509607936"}
+::orx:: {"step": 33, "m": {"verified_cases": 33}}
+{"p": 2, "radius": "4", "k": 4, "lambda_root_v": "1/4", "branch": "interior", "rational_target_moment_upper_at_half_exponent": "9132285/65536"}
+::orx:: {"step": 34, "m": {"verified_cases": 34}}
+{"p": 2, "radius": "4", "k": 4, "lambda_root_v": "1/2", "branch": "interior", "rational_target_moment_upper_at_half_exponent": "9132285/65536"}
+::orx:: {"step": 35, "m": {"verified_cases": 35}}
+{"p": 2, "radius": "4", "k": 4, "lambda_root_v": "3/4", "branch": "interior", "rational_target_moment_upper_at_half_exponent": "9132285/65536"}
+::orx:: {"step": 36, "m": {"verified_cases": 36}}
+{"p": 2, "radius": "4", "k": 4, "lambda_root_v": "1", "branch": "interior", "rational_target_moment_upper_at_half_exponent": "9132285/65536"}
+{"verified_cases": 36, "branch_counts": {"saturated": 20, "interior": 16}}

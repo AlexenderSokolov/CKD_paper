@@ -4,17 +4,25 @@
 
 当前材料连接原始理论、Attention 构造、70 份正式训练权重及后续冻结模型实验。普通 Transformer 的补充实验已收尾：保留 row(source)，把稳定的部分功能对应和仍有失配的部分一起写清楚。
 
-## 最新理论成果与继续研究 · 2026-12-07
+## 当前入口 · 2026-12-09
 
-本地无噪首轮成果、完整审查和补证已归档。[当前复核](research_materials/reviews/2026-12-07/README.md) 表明 L1–L4 的核心结论在各自声明域内成立；B 联合深度的错误式已有完整修复。下一轮继续精确理论：纠错规范化、多频 L2、真实轨道联合深度、L4 更紧保证及必要性边界。
+**[新 agent 从这里接手](START_HERE.md)** · **[课题总览](docs/CKD_Project_Overview_2026-12-09.md)** · **[完整仓库导航](docs/CKD_Repository_Guide_2026-12-09.md)** · **[仓库启动提示词](docs/CKD_GitHub_Start_Prompt_2026-12-09.md)**
 
-[下一轮计划与任务卡](research_materials/theory_work/exact_refinement_2026-12-07/README.md) · [本地启动提示词](research_materials/theory_work/exact_refinement_2026-12-07/05_START_SWARM_PROMPT.md)。本次只归档和安排，新 Swarm 尚未启动。普通模型实验收尾不表示 CKD 理论收尾。
+本地精确理论研究因电脑问题中断，当前全部已收存成果与接续说明已解压归档到 [12 月 9 日工作目录](research_materials/theory_work/exact_closure_2026-12-09/)。新 agent 可以直接克隆仓库，继承现有成果，无需上传 ZIP 或恢复旧会话。
+
+62 个冻结原题中，**51 项结构验收通过，剩余 8 项数学问题与 3 项整合工作**。A 为 15/17，B 为 10/16，C 为 21/21，R0 为 5/5，I0 为 0/3。研究状态仍为 **INCOMPLETE**；数学结论按具体正文与审查的条件引用。
+
+[当前成果与证据等级](research_materials/theory_work/exact_closure_2026-12-09/02_STATUS_AND_EVIDENCE.md) · [详细剩余计划](research_materials/theory_work/exact_closure_2026-12-09/03_REMAINING_PLAN.md) · [冻结原题与当前账本](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/CLOSURE_LEDGER.json)。
+
+12 月 7 日的首轮审查、第二轮计划和后续返回成果均按时间保留，路径与对应关系见完整导航。新执行端按当前入口接续，保留原账本，不使用旧首次启动模板重置任务。
 
 ## 从这里阅读
 
 | 入口 | 内容 |
 | --- | --- |
-| **[研究总览](docs/CKD_Research_Overview.md)** | 数据、模型、理论主线、实验结果、研究地图与结论范围 |
+| **[当前课题总览](docs/CKD_Project_Overview_2026-12-09.md)** | 研究对象、CKD 协议、L1–L4、深度、实验关系与当前 8+3 余项 |
+| [完整历史导航](docs/CKD_Repository_Guide_2026-12-09.md) | 原论文、全部历史轮次、实验权重、外部审查与最新接续证据 |
+| [此前理论与实验综述](docs/CKD_Research_Overview.md) | 截至 12 月 5 日的数据、模型、实验结果与结论范围 |
 | [完整复现说明](research_materials/REPRODUCE_20261205.md) | 代码、权重、数据、环境、核验命令与早期原始文件缺口 |
 | [整合清单](research_materials/INTEGRATION_MANIFEST_20261205.json) | 逐文件来源、字节数、SHA-256 与兼容路径 |
 | [原始实验](runs/route_a/README.md) | M1/M2/M3/R1、正式训练与评测 |
@@ -43,24 +51,26 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 experiments/ckd_archive_2026120
 
 ## 稿件与发布状态
 
-稿件尚未发表，目标为 ICML 2027。仓库当前公开；研究负责人于 2026 年 12 月 5 日明确授权把本次代码、数据和结果上传到当前公开仓库。此授权替代旧 README 和工作规范中针对本次归档的私有仓库限制。研究材料中的已核验命题与论文正式采用分开管理，主要数学主张的定稿仍由作者及数学合作者审定。
+稿件尚未发表，目标为 ICML 2027。仓库当前公开；研究负责人于 2026 年 12 月 5 日授权归档当时的代码、数据和结果，并于 2026 年 12 月 9 日再次明确同意将本次完整接续材料上传到现有公开的 AlexenderSokolov/CKD_paper 仓库。此次授权覆盖当前成果整理与在线接续。研究材料中的已核验命题与论文正式采用分开管理，主要数学主张的定稿仍由作者及数学合作者审定。
 
 原始稿件与历史版本保持可追溯。归档不将研究结论自动写成已被作者采纳的论文定理。
 
 ## Author source
 
-- `paper/` contains the 10 original LaTeX/Bib/CSV files imported **byte-for-byte unchanged** from `Final_version_for_CKD （论文源码）.zip` (2026-11-24).
+- The 10 original LaTeX/Bib/CSV files were imported **byte-for-byte unchanged** from `Final_version_for_CKD （论文源码）.zip` on 2026-11-24. The import manifest and Git history preserve that baseline; the current main TeX also includes later title/PDF-metadata maintenance described in `paper/BUILD_PREFLIGHT_2026-11-25.md`.
 - `paper/SOURCE_IMPORT_MANIFEST.json` records the input archive SHA-256 and each file's hash. Git blobs were independently checked against original local `git hash-object` values.
 - The archive contains no Python script that generated the CSVs.
-- The original main `.tex` includes a stray `\\` after its title; fix only through a separate, reviewable commit and keep the original snapshot reachable.
+- The original main `.tex` contained an extra line break after its title. The separate 2026-11-25 maintenance documented in `paper/BUILD_PREFLIGHT_2026-11-25.md` already repaired it; the original snapshot remains reachable.
 
 ## Collaboration workflow
 
-1. ChatGPT manages research planning, GitHub branches, proof review, integration, and manuscript editing.
-2. The user gives a standalone task ZIP to a local DeepSeek agent. The agent **does not clone, read, or push to this repository**.
-3. Agent generates a self-contained `CKD_R01_RESULTS.zip` with proof statements, exact checks, logs, limitations, and candidate prose, and returns it to the user.
-4. The user uploads the results to ChatGPT; ChatGPT independently audits findings and archives research evidence in this repository. Coauthors approve substantive mathematical claims before manuscript integration.
-5. Unresolved or disproved claims remain explicitly documented rather than silently included in the paper.
+1. The online agent clones this repository and reads `START_HERE.md`, the current overview, repository guide and GitHub start prompt.
+2. It verifies the imported evidence and continues the 8 open mathematical questions plus 3 final-integration questions, using the existing 51/62 ledger.
+3. New results, exact certificates, independent reviews and runtime records are versioned under the continuation workspace. Original reviewed evidence remains traceable.
+4. Research acceptance, coauthor approval and manuscript integration remain separate states. Substantive changes to `paper/` are reviewed separately.
+5. Results are returned through a dedicated research branch and a self-contained report. The original I0 contract also requires a reproducible complete ZIP and a delivery receipt outside that ZIP, with final synchronization and runtime closure recorded separately.
+
+The earlier offline DeepSeek ZIP workflow is preserved in [the previous workflow](docs/history/WORKFLOW_pre_continuation_20261209.md). The user's current instruction authorizes repository-based online continuation.
 
 ## Directories
 
@@ -68,7 +78,8 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 experiments/ckd_archive_2026120
 - `agent_tasks/`: internal task definitions
 - `docs/WORKFLOW.md`: operational policy
 - `docs/RESEARCH_LEDGER.md`: current task status
-- `research/round-XX/`: audited agent outputs after the user returns them
+- `research_materials/archive/round-XX/`: historical agent outputs and provenance
+- `research_materials/theory_work/exact_closure_2026-12-09/`: complete current continuation workspace
 - `experiments/`: completed experiment code and configuration
 - `runs/`: original experiment reports, metrics and frozen weights
 - `research_materials/`: checked theory, later experiment data, analysis and provenance
@@ -80,3 +91,5 @@ Finite-order linear recurrences; state lifting vs. CKD fixed-point semantics; so
 
 The pre-integration README is retained at [docs/history/README_pre_integration_20261205.md](docs/history/README_pre_integration_20261205.md). Historical confidentiality language there records the previous workflow; current publication scope is specified above.
 
+
+The README before this handoff is preserved at [docs/history/README_pre_continuation_20261209.md](docs/history/README_pre_continuation_20261209.md).

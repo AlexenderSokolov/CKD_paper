@@ -1,0 +1,2 @@
+mean_squared_hs: {'first_N_for_envelope': '349290431', 'rate': 'gamma=5/18', 'start': 2}
+rms_hs: {'first_N_for_envelope': '5629989288', 'rate': 'gamma=2/7', 'start': 2}

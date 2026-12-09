@@ -1,0 +1,459 @@
+{
+  "claim_hash_checks": [
+    {
+      "claim_id": "REP-HS",
+      "kind": "source_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/inputs/source_snapshot/research_materials/theory_work/noiseless_swarm/A_foundations/REP-HS.md",
+      "expected": "sha256:b07edc3ae0d98562dc1c0572209dac8f3e0400e93419311e541205f694311f08",
+      "actual": "b07edc3ae0d98562dc1c0572209dac8f3e0400e93419311e541205f694311f08"
+    },
+    {
+      "claim_id": "REP-HS",
+      "kind": "review_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/inputs/audit/CKD_L1-L4_Review_2026-12-07.md",
+      "expected": "sha256:c24fabb8cc42af59b921bb6f5ed5657b27fb4cc351cdf61364f2b0cfd080c2b0",
+      "actual": "c24fabb8cc42af59b921bb6f5ed5657b27fb4cc351cdf61364f2b0cfd080c2b0"
+    },
+    {
+      "claim_id": "L1-SOURCE",
+      "kind": "source_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/inputs/source_snapshot/research_materials/theory_work/noiseless_swarm/A_foundations/L1-SOURCE.md",
+      "expected": "sha256:2228265b5dcc1fc5aa83fa6cf7b990521d332524fc8b4ec0622e2e526085f631",
+      "actual": "2228265b5dcc1fc5aa83fa6cf7b990521d332524fc8b4ec0622e2e526085f631"
+    },
+    {
+      "claim_id": "L1-SOURCE",
+      "kind": "review_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/inputs/audit/CKD_L1-L4_Review_2026-12-07.md",
+      "expected": "sha256:c24fabb8cc42af59b921bb6f5ed5657b27fb4cc351cdf61364f2b0cfd080c2b0",
+      "actual": "c24fabb8cc42af59b921bb6f5ed5657b27fb4cc351cdf61364f2b0cfd080c2b0"
+    },
+    {
+      "claim_id": "REC-07",
+      "kind": "source_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/inputs/source_snapshot/research_materials/theory_work/noiseless_swarm/inputs/02_CKD_Current_Theory_Snapshot.md",
+      "expected": "sha256:a379e346ecbb4bbd0a8438878cccb690bca90c32a13728bb4d8278cec23d7943",
+      "actual": "a379e346ecbb4bbd0a8438878cccb690bca90c32a13728bb4d8278cec23d7943"
+    },
+    {
+      "claim_id": "REC-07",
+      "kind": "review_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/inputs/audit/CKD_L1-L4_Review_2026-12-07.md",
+      "expected": "sha256:c24fabb8cc42af59b921bb6f5ed5657b27fb4cc351cdf61364f2b0cfd080c2b0",
+      "actual": "c24fabb8cc42af59b921bb6f5ed5657b27fb4cc351cdf61364f2b0cfd080c2b0"
+    },
+    {
+      "claim_id": "REC-08-10-WINDOW",
+      "kind": "source_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/inputs/source_snapshot/research_materials/theory_work/noiseless_swarm/inputs/02_CKD_Current_Theory_Snapshot.md",
+      "expected": "sha256:a379e346ecbb4bbd0a8438878cccb690bca90c32a13728bb4d8278cec23d7943",
+      "actual": "a379e346ecbb4bbd0a8438878cccb690bca90c32a13728bb4d8278cec23d7943"
+    },
+    {
+      "claim_id": "REC-08-10-WINDOW",
+      "kind": "review_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/inputs/audit/CKD_L1-L4_Review_2026-12-07.md",
+      "expected": "sha256:c24fabb8cc42af59b921bb6f5ed5657b27fb4cc351cdf61364f2b0cfd080c2b0",
+      "actual": "c24fabb8cc42af59b921bb6f5ed5657b27fb4cc351cdf61364f2b0cfd080c2b0"
+    },
+    {
+      "claim_id": "REC-09",
+      "kind": "source_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/inputs/source_snapshot/research_materials/theory_work/noiseless_swarm/inputs/02_CKD_Current_Theory_Snapshot.md",
+      "expected": "sha256:a379e346ecbb4bbd0a8438878cccb690bca90c32a13728bb4d8278cec23d7943",
+      "actual": "a379e346ecbb4bbd0a8438878cccb690bca90c32a13728bb4d8278cec23d7943"
+    },
+    {
+      "claim_id": "REC-09",
+      "kind": "review_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/inputs/audit/CKD_L1-L4_Review_2026-12-07.md",
+      "expected": "sha256:c24fabb8cc42af59b921bb6f5ed5657b27fb4cc351cdf61364f2b0cfd080c2b0",
+      "actual": "c24fabb8cc42af59b921bb6f5ed5657b27fb4cc351cdf61364f2b0cfd080c2b0"
+    },
+    {
+      "claim_id": "HIST-C1-DYNAMIC",
+      "kind": "source_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/inputs/source_snapshot/research_materials/theory_work/noiseless_swarm/inputs/02_CKD_Current_Theory_Snapshot.md",
+      "expected": "sha256:a379e346ecbb4bbd0a8438878cccb690bca90c32a13728bb4d8278cec23d7943",
+      "actual": "a379e346ecbb4bbd0a8438878cccb690bca90c32a13728bb4d8278cec23d7943"
+    },
+    {
+      "claim_id": "HIST-C1-DYNAMIC",
+      "kind": "review_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/inputs/audit/CKD_L1-L4_Review_2026-12-07.md",
+      "expected": "sha256:c24fabb8cc42af59b921bb6f5ed5657b27fb4cc351cdf61364f2b0cfd080c2b0",
+      "actual": "c24fabb8cc42af59b921bb6f5ed5657b27fb4cc351cdf61364f2b0cfd080c2b0"
+    },
+    {
+      "claim_id": "HIST-C2-RAW",
+      "kind": "source_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/inputs/source_snapshot/research_materials/theory_work/noiseless_swarm/inputs/02_CKD_Current_Theory_Snapshot.md",
+      "expected": "sha256:a379e346ecbb4bbd0a8438878cccb690bca90c32a13728bb4d8278cec23d7943",
+      "actual": "a379e346ecbb4bbd0a8438878cccb690bca90c32a13728bb4d8278cec23d7943"
+    },
+    {
+      "claim_id": "HIST-C2-RAW",
+      "kind": "review_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/inputs/audit/CKD_L1-L4_Review_2026-12-07.md",
+      "expected": "sha256:c24fabb8cc42af59b921bb6f5ed5657b27fb4cc351cdf61364f2b0cfd080c2b0",
+      "actual": "c24fabb8cc42af59b921bb6f5ed5657b27fb4cc351cdf61364f2b0cfd080c2b0"
+    },
+    {
+      "claim_id": "HIST-C3-SHELLS",
+      "kind": "source_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/inputs/source_snapshot/research_materials/theory_work/noiseless_swarm/inputs/02_CKD_Current_Theory_Snapshot.md",
+      "expected": "sha256:a379e346ecbb4bbd0a8438878cccb690bca90c32a13728bb4d8278cec23d7943",
+      "actual": "a379e346ecbb4bbd0a8438878cccb690bca90c32a13728bb4d8278cec23d7943"
+    },
+    {
+      "claim_id": "HIST-C3-SHELLS",
+      "kind": "review_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/inputs/audit/CKD_L1-L4_Review_2026-12-07.md",
+      "expected": "sha256:c24fabb8cc42af59b921bb6f5ed5657b27fb4cc351cdf61364f2b0cfd080c2b0",
+      "actual": "c24fabb8cc42af59b921bb6f5ed5657b27fb4cc351cdf61364f2b0cfd080c2b0"
+    },
+    {
+      "claim_id": "HIST-EXPANDING",
+      "kind": "source_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/inputs/source_snapshot/research_materials/theory_work/noiseless_swarm/A_foundations/A-DIVERGENT.md",
+      "expected": "sha256:ba6da637104f453598c939ae5f0a8245f2cbb5e591476f9cd23f3314752ec40c",
+      "actual": "ba6da637104f453598c939ae5f0a8245f2cbb5e591476f9cd23f3314752ec40c"
+    },
+    {
+      "claim_id": "HIST-EXPANDING",
+      "kind": "review_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/inputs/audit/CKD_L1-L4_Review_2026-12-07.md",
+      "expected": "sha256:c24fabb8cc42af59b921bb6f5ed5657b27fb4cc351cdf61364f2b0cfd080c2b0",
+      "actual": "c24fabb8cc42af59b921bb6f5ed5657b27fb4cc351cdf61364f2b0cfd080c2b0"
+    },
+    {
+      "claim_id": "L2-CONSERVATIVE",
+      "kind": "source_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/inputs/source_snapshot/research_materials/theory_work/noiseless_swarm/C_visible_rate/C-L2-RATE.md",
+      "expected": "sha256:0bf3c8b04f59271958f6840bf845a805670061202916b462ba3966ad12a2e13d",
+      "actual": "0bf3c8b04f59271958f6840bf845a805670061202916b462ba3966ad12a2e13d"
+    },
+    {
+      "claim_id": "L2-CONSERVATIVE",
+      "kind": "review_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/inputs/audit/CKD_L1-L4_Review_2026-12-07.md",
+      "expected": "sha256:c24fabb8cc42af59b921bb6f5ed5657b27fb4cc351cdf61364f2b0cfd080c2b0",
+      "actual": "c24fabb8cc42af59b921bb6f5ed5657b27fb4cc351cdf61364f2b0cfd080c2b0"
+    },
+    {
+      "claim_id": "L3-OPEN-SUPPORT",
+      "kind": "source_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/inputs/source_snapshot/research_materials/theory_work/noiseless_swarm/A_foundations/L3-RESTART.md",
+      "expected": "sha256:8ab743b7da86fb109ea82b3fd318c0bd30b5dd1bd8d83a7732dded823d0f77aa",
+      "actual": "8ab743b7da86fb109ea82b3fd318c0bd30b5dd1bd8d83a7732dded823d0f77aa"
+    },
+    {
+      "claim_id": "L3-OPEN-SUPPORT",
+      "kind": "review_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/inputs/audit/CKD_L1-L4_Review_2026-12-07.md",
+      "expected": "sha256:c24fabb8cc42af59b921bb6f5ed5657b27fb4cc351cdf61364f2b0cfd080c2b0",
+      "actual": "c24fabb8cc42af59b921bb6f5ed5657b27fb4cc351cdf61364f2b0cfd080c2b0"
+    },
+    {
+      "claim_id": "L4-BETA",
+      "kind": "source_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/inputs/source_snapshot/research_materials/theory_work/noiseless_swarm/D_full_rate/D-L4_negative_covariance_candidate.md",
+      "expected": "sha256:65e5c6c8598c77d4f8a981de4705b9ac237d23549b3da1194de266a294f9770f",
+      "actual": "65e5c6c8598c77d4f8a981de4705b9ac237d23549b3da1194de266a294f9770f"
+    },
+    {
+      "claim_id": "L4-BETA",
+      "kind": "review_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/inputs/audit/CKD_L1-L4_Review_2026-12-07.md",
+      "expected": "sha256:c24fabb8cc42af59b921bb6f5ed5657b27fb4cc351cdf61364f2b0cfd080c2b0",
+      "actual": "c24fabb8cc42af59b921bb6f5ed5657b27fb4cc351cdf61364f2b0cfd080c2b0"
+    },
+    {
+      "claim_id": "DEP-SOURCE",
+      "kind": "source_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/inputs/source_snapshot/research_materials/theory_work/noiseless_swarm/A_foundations/DEP-FIXED.md",
+      "expected": "sha256:6289460f918b477bc05a8d33d410f93be1d9c957a7b5abeaac7b85bf166f8a08",
+      "actual": "6289460f918b477bc05a8d33d410f93be1d9c957a7b5abeaac7b85bf166f8a08"
+    },
+    {
+      "claim_id": "DEP-SOURCE",
+      "kind": "review_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/inputs/audit/CKD_L1-L4_Review_2026-12-07.md",
+      "expected": "sha256:c24fabb8cc42af59b921bb6f5ed5657b27fb4cc351cdf61364f2b0cfd080c2b0",
+      "actual": "c24fabb8cc42af59b921bb6f5ed5657b27fb4cc351cdf61364f2b0cfd080c2b0"
+    },
+    {
+      "claim_id": "B-JOINT-CORRECTED",
+      "kind": "source_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/inputs/audit/CKD_Proof_Corrections_2026-12-07.md",
+      "expected": "sha256:a5ed7021b75e3e9b65860dda7c1205c33ce80442826ce0331de7adea42ca1f51",
+      "actual": "a5ed7021b75e3e9b65860dda7c1205c33ce80442826ce0331de7adea42ca1f51"
+    },
+    {
+      "claim_id": "B-JOINT-CORRECTED",
+      "kind": "review_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/inputs/audit/CKD_L1-L4_Review_2026-12-07.md",
+      "expected": "sha256:c24fabb8cc42af59b921bb6f5ed5657b27fb4cc351cdf61364f2b0cfd080c2b0",
+      "actual": "c24fabb8cc42af59b921bb6f5ed5657b27fb4cc351cdf61364f2b0cfd080c2b0"
+    },
+    {
+      "claim_id": "B-ROW-OLD-3478fa4",
+      "kind": "source_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/inputs/source_snapshot/research_materials/theory_work/noiseless_swarm/B_exact_depth/B-FORCE-matched-row-forcing.md",
+      "expected": "sha256:6638250159dd1fc0c571ed41e05f022c2a397d2f6f0ddd15ed9e6520a2926b4b",
+      "actual": "6638250159dd1fc0c571ed41e05f022c2a397d2f6f0ddd15ed9e6520a2926b4b"
+    },
+    {
+      "claim_id": "B-ROW-OLD-3478fa4",
+      "kind": "review_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/inputs/audit/CKD_Proof_Corrections_2026-12-07.md",
+      "expected": "sha256:a5ed7021b75e3e9b65860dda7c1205c33ce80442826ce0331de7adea42ca1f51",
+      "actual": "a5ed7021b75e3e9b65860dda7c1205c33ce80442826ce0331de7adea42ca1f51"
+    },
+    {
+      "claim_id": "REVIEW-L3-IFF",
+      "kind": "source_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/inputs/audit/CKD_Proof_Corrections_2026-12-07.md",
+      "expected": "sha256:a5ed7021b75e3e9b65860dda7c1205c33ce80442826ce0331de7adea42ca1f51",
+      "actual": "a5ed7021b75e3e9b65860dda7c1205c33ce80442826ce0331de7adea42ca1f51"
+    },
+    {
+      "claim_id": "REVIEW-L3-IFF",
+      "kind": "review_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/inputs/audit/CKD_L1-L4_Review_2026-12-07.md",
+      "expected": "sha256:c24fabb8cc42af59b921bb6f5ed5657b27fb4cc351cdf61364f2b0cfd080c2b0",
+      "actual": "c24fabb8cc42af59b921bb6f5ed5657b27fb4cc351cdf61364f2b0cfd080c2b0"
+    },
+    {
+      "claim_id": "REVIEW-L3-NOUNIFORM",
+      "kind": "source_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/inputs/audit/CKD_Proof_Corrections_2026-12-07.md",
+      "expected": "sha256:a5ed7021b75e3e9b65860dda7c1205c33ce80442826ce0331de7adea42ca1f51",
+      "actual": "a5ed7021b75e3e9b65860dda7c1205c33ce80442826ce0331de7adea42ca1f51"
+    },
+    {
+      "claim_id": "REVIEW-L3-NOUNIFORM",
+      "kind": "review_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/inputs/audit/CKD_Proof_Corrections_2026-12-07.md",
+      "expected": "sha256:a5ed7021b75e3e9b65860dda7c1205c33ce80442826ce0331de7adea42ca1f51",
+      "actual": "a5ed7021b75e3e9b65860dda7c1205c33ce80442826ce0331de7adea42ca1f51"
+    },
+    {
+      "claim_id": "REVIEW-L4-GAMMA",
+      "kind": "source_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/inputs/audit/CKD_Proof_Corrections_2026-12-07.md",
+      "expected": "sha256:a5ed7021b75e3e9b65860dda7c1205c33ce80442826ce0331de7adea42ca1f51",
+      "actual": "a5ed7021b75e3e9b65860dda7c1205c33ce80442826ce0331de7adea42ca1f51"
+    },
+    {
+      "claim_id": "REVIEW-L4-GAMMA",
+      "kind": "review_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/inputs/audit/CKD_L1-L4_Review_2026-12-07.md",
+      "expected": "sha256:c24fabb8cc42af59b921bb6f5ed5657b27fb4cc351cdf61364f2b0cfd080c2b0",
+      "actual": "c24fabb8cc42af59b921bb6f5ed5657b27fb4cc351cdf61364f2b0cfd080c2b0"
+    },
+    {
+      "claim_id": "REVIEW-C3-SPARSE",
+      "kind": "source_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/inputs/audit/CKD_Proof_Corrections_2026-12-07.md",
+      "expected": "sha256:a5ed7021b75e3e9b65860dda7c1205c33ce80442826ce0331de7adea42ca1f51",
+      "actual": "a5ed7021b75e3e9b65860dda7c1205c33ce80442826ce0331de7adea42ca1f51"
+    },
+    {
+      "claim_id": "REVIEW-C3-SPARSE",
+      "kind": "review_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/inputs/audit/CKD_L1-L4_Review_2026-12-07.md",
+      "expected": "sha256:c24fabb8cc42af59b921bb6f5ed5657b27fb4cc351cdf61364f2b0cfd080c2b0",
+      "actual": "c24fabb8cc42af59b921bb6f5ed5657b27fb4cc351cdf61364f2b0cfd080c2b0"
+    },
+    {
+      "claim_id": "PLAN-A1",
+      "kind": "source_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/results/A_L1_L2/A1_two_frequency_rate.md",
+      "expected": "sha256:f5da3977bd6b8bf19ed3c46c5dc60a613b39b4aa26e8fb7624b0ed4b21b89b8a",
+      "actual": "f5da3977bd6b8bf19ed3c46c5dc60a613b39b4aa26e8fb7624b0ed4b21b89b8a"
+    },
+    {
+      "claim_id": "PLAN-A1",
+      "kind": "review_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/results/reviews/A1_review_cobalt.md",
+      "expected": "sha256:a0fed221b613824010b38c2a5677b74dba66707b6504766246ba867b2499c7aa",
+      "actual": "a0fed221b613824010b38c2a5677b74dba66707b6504766246ba867b2499c7aa"
+    },
+    {
+      "claim_id": "PLAN-B1",
+      "kind": "source_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/results/B_exact_depth/B1_orbit_propagation.md",
+      "expected": "sha256:a8b6791a6cd5bd45259cf039250eb15ca8477a1b486cdfe1d382e041274caa9a",
+      "actual": "a8b6791a6cd5bd45259cf039250eb15ca8477a1b486cdfe1d382e041274caa9a"
+    },
+    {
+      "claim_id": "PLAN-B1",
+      "kind": "review_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/results/reviews/B1_review_cobalt.md",
+      "expected": "sha256:5f37cee6cc83b5587b27fc29d17398cc4c552d4c9d3e08022a4053f73d38513f",
+      "actual": "5f37cee6cc83b5587b27fc29d17398cc4c552d4c9d3e08022a4053f73d38513f"
+    },
+    {
+      "claim_id": "PLAN-C1",
+      "kind": "source_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/results/C_L3_L4/C1_FINITE_N.md",
+      "expected": "sha256:350ef0b5d318b9640e7c80ca3ce48f53bd7b9b7f3343a48538f7bbb69020d085",
+      "actual": "350ef0b5d318b9640e7c80ca3ce48f53bd7b9b7f3343a48538f7bbb69020d085"
+    },
+    {
+      "claim_id": "PLAN-C1",
+      "kind": "review_path",
+      "ok": true,
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/results/reviews/C0_C1_review_quartz.md",
+      "expected": "sha256:842ace124533676d4a7939c4aa4e72cd375ba15868d3506cbc95c0ae893a7737",
+      "actual": "842ace124533676d4a7939c4aa4e72cd375ba15868d3506cbc95c0ae893a7737"
+    }
+  ],
+  "review_index_checks": [
+    {
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/results/A_L1_L2/A0_errata.md",
+      "sha256_ok": true,
+      "git_blob_ok": true
+    },
+    {
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/results/A_L1_L2/A1_two_frequency_rate.md",
+      "sha256_ok": true,
+      "git_blob_ok": true
+    },
+    {
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/results/B_exact_depth/B0_canonical_corrections.md",
+      "sha256_ok": true,
+      "git_blob_ok": true
+    },
+    {
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/results/B_exact_depth/B1_orbit_propagation.md",
+      "sha256_ok": true,
+      "git_blob_ok": true
+    },
+    {
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/results/C_L3_L4/C0_RESTART_THEOREMS.md",
+      "sha256_ok": true,
+      "git_blob_ok": true
+    },
+    {
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/results/C_L3_L4/C1_FINITE_N.md",
+      "sha256_ok": true,
+      "git_blob_ok": true
+    },
+    {
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/results/C_L3_L4/check_c1_envelope.py",
+      "sha256_ok": true,
+      "git_blob_ok": true
+    },
+    {
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/results/C_L3_L4/c1_certificate.json",
+      "sha256_ok": true,
+      "git_blob_ok": true
+    },
+    {
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/results/C_L3_L4/HANDOFF.md",
+      "sha256_ok": true,
+      "git_blob_ok": true
+    },
+    {
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/results/reviews/A0_review_cobalt.md",
+      "sha256_ok": true,
+      "git_blob_ok": true
+    },
+    {
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/results/reviews/A1_review_cobalt.md",
+      "sha256_ok": true,
+      "git_blob_ok": true
+    },
+    {
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/results/reviews/B0_source_alignment_cobalt.md",
+      "sha256_ok": true,
+      "git_blob_ok": true
+    },
+    {
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/results/reviews/B1_review_cobalt.md",
+      "sha256_ok": true,
+      "git_blob_ok": true
+    },
+    {
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/results/reviews/C0_C1_review_director.md",
+      "sha256_ok": true,
+      "git_blob_ok": true
+    },
+    {
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/results/checks/check_c1_certificate_independent.py",
+      "sha256_ok": true,
+      "git_blob_ok": true
+    },
+    {
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/results/checks/c1_independent_certificate_check.json",
+      "sha256_ok": true,
+      "git_blob_ok": true
+    },
+    {
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/results/reviews/B0_review_quartz.md",
+      "sha256_ok": true,
+      "git_blob_ok": null
+    },
+    {
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/results/reviews/C0_L4_dependency_review.md",
+      "sha256_ok": true,
+      "git_blob_ok": null
+    },
+    {
+      "path": "/workspace/scratch/72aee45cc396/ckd_exact_results_20261207/results/reviews/C0_C1_review_quartz.md",
+      "sha256_ok": true,
+      "git_blob_ok": null
+    }
+  ],
+  "status_counts": {
+    "pending_canonical_revision": 6,
+    "canonical_reviewed": 15,
+    "replacement_reviewed": 1,
+    "not_started": 8
+  }
+}

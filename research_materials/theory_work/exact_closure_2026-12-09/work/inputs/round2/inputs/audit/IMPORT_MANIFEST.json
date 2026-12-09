@@ -1,0 +1,1004 @@
+{
+  "date": "2026-12-07",
+  "baseline_main": "750cd0f4eb2560881828513a13d74d93779d0516",
+  "uploaded_label": "fc84d2c",
+  "uploaded_git_object_verified_on_remote": false,
+  "source_zip_sha256": "20eabd89a3d2f4265b4f941b3ba43856f148cc67b25ab2ae72226a8f76583bbe",
+  "source_files": 131,
+  "source_paths_already_identical_on_remote": 38,
+  "source_paths_with_conflicting_bytes_on_remote": 0,
+  "policy": "All source bytes preserved; review overlay governs current status",
+  "files": [
+    {
+      "source_path": "00_START_HERE.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/00_START_HERE.md",
+      "bytes": 7850,
+      "sha256": "705d2a965a1ad8e44f4f4d392640bcd49dd9eca56fe06f30ba51467128181eec",
+      "git_blob_sha1": "d9777f28b4e8584d380283cf87607fa72ceec958"
+    },
+    {
+      "source_path": "CKD_core_review.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/CKD_core_review.md",
+      "bytes": 214762,
+      "sha256": "2d28cc5c0c5ecbddf65755cc4c6b1a371668056bec2baa1e2fdcfa358e89b0da",
+      "git_blob_sha1": "ca952971da7d74d344c810f33077495a2860ad14"
+    },
+    {
+      "source_path": "MANIFEST.csv",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/MANIFEST.csv",
+      "bytes": 32230,
+      "sha256": "90f9cd731c8c36ea9ed8e514faab7778a26777f2eac7978b137d396f3cee8da5",
+      "git_blob_sha1": "b43d14ff8ef1523b63d141ee809b0f48513bbbf3"
+    },
+    {
+      "source_path": "evidence/runs/A-DIVERGENT_88fd745a-3efc-4792-8556-5b4ca87a1572.log",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/evidence/runs/A-DIVERGENT_88fd745a-3efc-4792-8556-5b4ca87a1572.log",
+      "bytes": 1419,
+      "sha256": "8b260bcc695e31f83da702fa5047c5d0a68a29fa22de52d53b38d48ed4d06f48",
+      "git_blob_sha1": "2dcff0fb24e858ebb51f6c95c4e4d99f3624ffcc"
+    },
+    {
+      "source_path": "evidence/runs/B-JOINT_6dd07150-ddd4-48f0-b9f4-9e36ec5c64be.log",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/evidence/runs/B-JOINT_6dd07150-ddd4-48f0-b9f4-9e36ec5c64be.log",
+      "bytes": 1999,
+      "sha256": "41891133016b1761b49d15f7cb5cbdaa6cbe26de4ee6b8fee66373fc9696a06f",
+      "git_blob_sha1": "d4b1d838c6d629ab029d17fe5e1ba58416e78573"
+    },
+    {
+      "source_path": "evidence/runs/C-L2-RATE_83bd1ca9-6d72-4f25-9988-a890f07e4456.log",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/evidence/runs/C-L2-RATE_83bd1ca9-6d72-4f25-9988-a890f07e4456.log",
+      "bytes": 2201,
+      "sha256": "24c53005843d0a9510d2ec5fb066df58e8a64ae721cc95260e58ffaaa4876e2a",
+      "git_blob_sha1": "7cba4541649aa341953ceba09a309369d3207be9"
+    },
+    {
+      "source_path": "evidence/runs/C3-FINITE_b173906b-c9b4-46f7-a427-97516ec6bee5.log",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/evidence/runs/C3-FINITE_b173906b-c9b4-46f7-a427-97516ec6bee5.log",
+      "bytes": 818,
+      "sha256": "18aaca1308ed96f894d5ae09a2c06dc7e6ffcaac805fa2dac099a11b5e3b9bac",
+      "git_blob_sha1": "ba4c18279538b360a5efc6ef3b4f8e746b6237fd"
+    },
+    {
+      "source_path": "evidence/runs/D-L4-RESTART_1fb4f5bf-217b-41fa-ade2-8975700a867c.log",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/evidence/runs/D-L4-RESTART_1fb4f5bf-217b-41fa-ade2-8975700a867c.log",
+      "bytes": 3105,
+      "sha256": "ac6b3a3e5eb934bdc7d6475e786f820a25e44e1daf8394f8b945964e8344a666",
+      "git_blob_sha1": "edf5a8f822ed4fb3e6022eb1b34f6909be3fb707"
+    },
+    {
+      "source_path": "evidence/runs/INDEX.csv",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/evidence/runs/INDEX.csv",
+      "bytes": 1215,
+      "sha256": "df0f8090bb24ae5070e0b3210f632c594ae53bbc5d1c00b00f69eb8f6c3b34f0",
+      "git_blob_sha1": "a7ddf528d74f940cc98a8c290b3295b3d16d817e"
+    },
+    {
+      "source_path": "research_materials/external_reviews/2026-12-06/01_Gemini_CKD_Theory_Convergence.docx",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/external_reviews/2026-12-06/01_Gemini_CKD_Theory_Convergence.docx",
+      "bytes": 6506347,
+      "sha256": "9c0f6cc1630fac2c2acd0b7998d37c0974fcc01ab25bebae3004b9da82e880ab",
+      "git_blob_sha1": "5a650eb437cffca125e31b86599db079f61f9bdb"
+    },
+    {
+      "source_path": "research_materials/external_reviews/2026-12-06/02_CKD_Mathematical_Review_Full.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/external_reviews/2026-12-06/02_CKD_Mathematical_Review_Full.md",
+      "bytes": 46663,
+      "sha256": "78514d7bdfa76b40eef2372d707fc026b7ce4a62bd783c721db539ef490d24e0",
+      "git_blob_sha1": "b92296398fae7e8808fa030478f04e3cb2864c69"
+    },
+    {
+      "source_path": "research_materials/external_reviews/2026-12-06/README.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/external_reviews/2026-12-06/README.md",
+      "bytes": 2064,
+      "sha256": "0957b1c6fbf0a1b7aa988af69f049002b5d1c0326c21259a3709fb273188895d",
+      "git_blob_sha1": "dd5b9ab3d193d324c3e48adbdb72a38afbbe303e"
+    },
+    {
+      "source_path": "research_materials/theory/01_representation.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory/01_representation.md",
+      "bytes": 21096,
+      "sha256": "81454ef5a5ef05b6bc08e62186a897df0525051f4c4a13e0b9a35b202d577633",
+      "git_blob_sha1": "23ffe001eda0d7e0ab0290af740506ed64441c26"
+    },
+    {
+      "source_path": "research_materials/theory/02_targets.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory/02_targets.md",
+      "bytes": 25897,
+      "sha256": "f550bdb543db31d63dc808eae6ea7b2a75bdcc826dd554f0c12d309bc6f46eed",
+      "git_blob_sha1": "4c36c04a17d8eea77a210e8e912abf61a4e8aaf6"
+    },
+    {
+      "source_path": "research_materials/theory/03_compatibility.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory/03_compatibility.md",
+      "bytes": 33593,
+      "sha256": "654a3e72e657e650780af202e3089968f09132a1ab3ba9956d227fc704bf81c5",
+      "git_blob_sha1": "0ace3703954ea5facd062b3d85a1e823df3a8931"
+    },
+    {
+      "source_path": "research_materials/theory/04_prediction.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory/04_prediction.md",
+      "bytes": 15343,
+      "sha256": "6d4d41f3a31e1825b021a975f425c1056e8b9fac145c3f4fb153c761f52b2c23",
+      "git_blob_sha1": "f41f6e7e21b3580b4dc09d06116285eddcfc4af0"
+    },
+    {
+      "source_path": "research_materials/theory/05_geometry.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory/05_geometry.md",
+      "bytes": 21195,
+      "sha256": "5ca09f4cbaa71139b1410661ef61592db0f6b27830dd7f9abb4523b3f4531ab4",
+      "git_blob_sha1": "027ee13fbff453d7f0a719e5306ecfcc916366b1"
+    },
+    {
+      "source_path": "research_materials/theory/06_recovery.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory/06_recovery.md",
+      "bytes": 37334,
+      "sha256": "8f9372d88496135ad721d08a5a6a020a969a366d9781a7479f9013df5807ab7e",
+      "git_blob_sha1": "af8ca62b35d65134dba15888c2f301697840ed89"
+    },
+    {
+      "source_path": "research_materials/theory/07_realization.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory/07_realization.md",
+      "bytes": 20506,
+      "sha256": "45df2a484c7b7c5bd58fcdc0c50c75dd59a176072c322211ee4b715bc4b37650",
+      "git_blob_sha1": "1a7fcd9b8fcc93119245c3d937322fa779b3c198"
+    },
+    {
+      "source_path": "research_materials/theory_work/2026-11-30/00_overview.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/2026-11-30/00_overview.md",
+      "bytes": 3313,
+      "sha256": "e99ae08b8a10f218d4d78a46c2ee5114400be05653e50a0d698fb4d6e7054986",
+      "git_blob_sha1": "fb4025ad9f8215c22976faeb0daa63c5b9bead12"
+    },
+    {
+      "source_path": "research_materials/theory_work/2026-11-30/01_definitions_and_baseline.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/2026-11-30/01_definitions_and_baseline.md",
+      "bytes": 9067,
+      "sha256": "05bf4a90d996beb277b40ba127867749a3ddf117780af1ef889c6a6b22d4023b",
+      "git_blob_sha1": "6db23c3e19cd4b8707d57ee8bae1eba708912b46"
+    },
+    {
+      "source_path": "research_materials/theory_work/2026-11-30/02_target_compatibility.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/2026-11-30/02_target_compatibility.md",
+      "bytes": 13192,
+      "sha256": "9a7a2227efea1e770f28efcb6f2b6b5001a69918054a511036ef7ca5dd84bb9a",
+      "git_blob_sha1": "10f778a4489a1ea488335d0698bd01e59eb049de"
+    },
+    {
+      "source_path": "research_materials/theory_work/2026-11-30/03_finite_precision.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/2026-11-30/03_finite_precision.md",
+      "bytes": 19427,
+      "sha256": "67b3758ad88b6e351bd63ed21bc56c696ebd8bbce46e4cd2f38aaba92193d438",
+      "git_blob_sha1": "fcac6dc7f3faf0eb1bd01484bce0d892358a18cf"
+    },
+    {
+      "source_path": "research_materials/theory_work/2026-11-30/04_depth_and_length.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/2026-11-30/04_depth_and_length.md",
+      "bytes": 11629,
+      "sha256": "20c9185d0c33541a642e93306a055b43193cb302f40aa4dd2550c4e8c6fe2b00",
+      "git_blob_sha1": "8ead254f4a51183f840ccc8421a456efc70c8a6e"
+    },
+    {
+      "source_path": "research_materials/theory_work/2026-11-30/05_operator_recovery.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/2026-11-30/05_operator_recovery.md",
+      "bytes": 19191,
+      "sha256": "433c4f34ee1fd8ee787a6b7b69d9be3e16f433ba4d4610680a1dc71f32659087",
+      "git_blob_sha1": "a27e9cd75371565e2072bb664d7c1ada0a971b79"
+    },
+    {
+      "source_path": "research_materials/theory_work/2026-11-30/06_noise_and_information.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/2026-11-30/06_noise_and_information.md",
+      "bytes": 19030,
+      "sha256": "10896b59e6182fd75ea1807490f5ccfbf87adb6a84fe29dde32b91ba66db9e9c",
+      "git_blob_sha1": "d5dfec30799662c55b50c1bbc92f277289cd4844"
+    },
+    {
+      "source_path": "research_materials/theory_work/2026-11-30/07_next_experiments.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/2026-11-30/07_next_experiments.md",
+      "bytes": 13519,
+      "sha256": "f3899ed82674cad83a006a9925d5fab3aa8a8f386bdead2f47bcb82f1cb1916b",
+      "git_blob_sha1": "c2880a5b490ff35f7545c2722629a1ea6522708b"
+    },
+    {
+      "source_path": "research_materials/theory_work/2026-11-30/08_author_decisions.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/2026-11-30/08_author_decisions.md",
+      "bytes": 2310,
+      "sha256": "980b48544b803d4cbe277c147dfc95b9fc0c2a894d3995286e440074298228f7",
+      "git_blob_sha1": "2efec19ac47f1ee4e5b7b0c83bc493ba829e9b6b"
+    },
+    {
+      "source_path": "research_materials/theory_work/2026-11-30/RETURN_TO_CHAT.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/2026-11-30/RETURN_TO_CHAT.md",
+      "bytes": 3992,
+      "sha256": "5e5e2b6e9d7e904ca58a23a34884fd44dc089bd104c3012ad1031fa93a67cc4f",
+      "git_blob_sha1": "079a988e763247873770a6169b527f7eb6daefeb"
+    },
+    {
+      "source_path": "research_materials/theory_work/2026-11-30/bibliography_notes.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/2026-11-30/bibliography_notes.md",
+      "bytes": 2145,
+      "sha256": "07f3c95c5c972ba1d2cb0fe5a4075ab73142265bea32271a97df794e0101c217",
+      "git_blob_sha1": "bc2b8251f9effa786403bb94511f810d7e727124"
+    },
+    {
+      "source_path": "research_materials/theory_work/2026-11-30/claim_ledger.csv",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/2026-11-30/claim_ledger.csv",
+      "bytes": 15939,
+      "sha256": "4b13a0a3f769ce8326756a10cbe839d830a83221abf6a1ecd8910bffdd9364ac",
+      "git_blob_sha1": "d50b2fe7683b7849ead99a403f480adead094e29"
+    },
+    {
+      "source_path": "research_materials/theory_work/2026-11-30/evidence_index.csv",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/2026-11-30/evidence_index.csv",
+      "bytes": 7923,
+      "sha256": "5c2deca3b030d8806cca9cc708bcc0d5de14a090b71473caa786032fb8b93825",
+      "git_blob_sha1": "da0b7413a7cc0e64c3a4bb28a0466fd4f09bc836"
+    },
+    {
+      "source_path": "research_materials/theory_work/2026-11-30/open_questions.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/2026-11-30/open_questions.md",
+      "bytes": 2893,
+      "sha256": "6eb5dc76ad5a0ae756d85b9e472f625b15b041d943f10307df404a4b393631bc",
+      "git_blob_sha1": "6eb42b1a17a06d9eb4578400d9e2bff528e0a8d9"
+    },
+    {
+      "source_path": "research_materials/theory_work/2026-11-30/proof_review.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/2026-11-30/proof_review.md",
+      "bytes": 2325,
+      "sha256": "cc782c2870d4d1b4670da438e7f6ad2589457dac1cc2932ae1e6e7b6e2016768",
+      "git_blob_sha1": "d706be52a4f780a2db4d27390fd509251ce7ed71"
+    },
+    {
+      "source_path": "research_materials/theory_work/2026-11-30/references.bib",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/2026-11-30/references.bib",
+      "bytes": 2563,
+      "sha256": "b3f80c615deef7ba0908c836978d1570e2be49186be8ff361d6149ca94bb9708",
+      "git_blob_sha1": "ab6beea4e25dc7235dc9785a576d9d53586bc954"
+    },
+    {
+      "source_path": "research_materials/theory_work/2026-11-30/verification/README.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/2026-11-30/verification/README.md",
+      "bytes": 1431,
+      "sha256": "5fc6a0102a1778d5964b023ec850531d9563bf4437abf7ea9e28016c764d8031",
+      "git_blob_sha1": "eee09c1ff7262e82e56d6c595d55781e1869cfce"
+    },
+    {
+      "source_path": "research_materials/theory_work/2026-11-30/verification/check_t1.py",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/2026-11-30/verification/check_t1.py",
+      "bytes": 14354,
+      "sha256": "273b765b0c94bbc0fa4faddb654daa2512b397688c98b2aa5f44d9c1f529fcbc",
+      "git_blob_sha1": "7601b2df5a7b648c0157faced956d476af3192ab"
+    },
+    {
+      "source_path": "research_materials/theory_work/2026-11-30/verification/check_t2.py",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/2026-11-30/verification/check_t2.py",
+      "bytes": 18239,
+      "sha256": "5f689d41841881deb52d5d4f07538a3b2d1a7f5f096f4266947cec4f85b23b94",
+      "git_blob_sha1": "a4febc21bc6f3beaef1295bd1a8dc337c440856e"
+    },
+    {
+      "source_path": "research_materials/theory_work/2026-11-30/verification/check_t3.py",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/2026-11-30/verification/check_t3.py",
+      "bytes": 14477,
+      "sha256": "cacac26e8859b631b0f2a5fe7904f3bf086c9cab2c6971024df9324b04244e14",
+      "git_blob_sha1": "d4462a368b7519fa71502c6c4ff1c4746ea5b39c"
+    },
+    {
+      "source_path": "research_materials/theory_work/2026-11-30/verification/check_t4.py",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/2026-11-30/verification/check_t4.py",
+      "bytes": 15175,
+      "sha256": "a5ac14d71023822be551fe01eaaf032e65746dc8a196d93111eca2b579c58df3",
+      "git_blob_sha1": "3148df66849b3c7e327b18d416d7a89c59017db6"
+    },
+    {
+      "source_path": "research_materials/theory_work/2026-11-30/verification/check_t5.py",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/2026-11-30/verification/check_t5.py",
+      "bytes": 13007,
+      "sha256": "1814c5829c4094e4efd5439abeb783391d16dbd6119e462d72a106a44f2d61cb",
+      "git_blob_sha1": "cddc43130a9bf379a22c8ad32f2599964505cf85"
+    },
+    {
+      "source_path": "research_materials/theory_work/2026-11-30/verification/checks.py",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/2026-11-30/verification/checks.py",
+      "bytes": 1919,
+      "sha256": "ed575a2febcce61c60fecbc4d53b606a8fb50b0542be52c901e4731133fd8493",
+      "git_blob_sha1": "a0ae725ca681c2306997a269c11fd2006a44cd40"
+    },
+    {
+      "source_path": "research_materials/theory_work/2026-11-30/verification/results.json",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/2026-11-30/verification/results.json",
+      "bytes": 174015,
+      "sha256": "7f2f75ba5685b16d280d3e9f50993a941c9e66bb82f198353d90345f47af20d6",
+      "git_blob_sha1": "d4e4f265d98e445bbaffe3ffc8519ca974845515"
+    },
+    {
+      "source_path": "research_materials/theory_work/2026-11-30/verification/review_t0_t2.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/2026-11-30/verification/review_t0_t2.md",
+      "bytes": 9028,
+      "sha256": "b672adf3eec60b9ff4b3abaa5bd00dbaed5df796f0b2abf1089de379dc53b6f8",
+      "git_blob_sha1": "705c871986a527303addc1e207efd5a061fd769b"
+    },
+    {
+      "source_path": "research_materials/theory_work/2026-11-30/verification/review_t1_t3.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/2026-11-30/verification/review_t1_t3.md",
+      "bytes": 9000,
+      "sha256": "4a2539430308586c35d77c91d7c41a1803635b8242ea161e7f60abfe09bbe28b",
+      "git_blob_sha1": "0b071058c66021be5be25757df5e8a7158642622"
+    },
+    {
+      "source_path": "research_materials/theory_work/2026-11-30/verification/review_t4_t5.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/2026-11-30/verification/review_t4_t5.md",
+      "bytes": 8836,
+      "sha256": "f5bb2e24bc6af69ea4f9ded5cbf291cd6f92791b2768d9825235ccbc35b6963f",
+      "git_blob_sha1": "f56314da71e30f46b39f61c3e379f55fc013a5fb"
+    },
+    {
+      "source_path": "research_materials/theory_work/2026-11-30/verification/review_t6.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/2026-11-30/verification/review_t6.md",
+      "bytes": 4685,
+      "sha256": "50d95555435cf8f34bd4cecd4f09ad1a610c302784b271ee9460b9b145c0787d",
+      "git_blob_sha1": "26dc6c799ad62e059c9735220937f97e6fa9ed5f"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/00_scope.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/00_scope.md",
+      "bytes": 6322,
+      "sha256": "e3fb6a8f89681927091703e7bb715b89c3be1e493a1e8f3cb54ed512c06639bd",
+      "git_blob_sha1": "973af4df85eb542c8a49132cda201725b3f15962",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/00_scope.md"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/01_claims.csv",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/01_claims.csv",
+      "bytes": 13341,
+      "sha256": "f51bcb19f0ac7e7f727b929cc05290c3e067b4998ff4e09f47d7d6d2e0173e42",
+      "git_blob_sha1": "46196b573364adef4c2c9ac68569392fa8c53edb",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/01_claims.csv"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/02_tasks.csv",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/02_tasks.csv",
+      "bytes": 2198,
+      "sha256": "b0c54adfe48ef1c43d37570ef2240fdc1130faf5ecfb6948c63dec155989d4b9",
+      "git_blob_sha1": "d538b5644a47af1e92bbd554c2f77e59e6a90417",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/02_tasks.csv"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/A_foundations/A-DIVERGENT.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/A_foundations/A-DIVERGENT.md",
+      "bytes": 11103,
+      "sha256": "ba6da637104f453598c939ae5f0a8245f2cbb5e591476f9cd23f3314752ec40c",
+      "git_blob_sha1": "098dae0c3af659be4d193ea59315cdf921c8e0d6",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/A_foundations/A-DIVERGENT.md"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/A_foundations/DEP-FIXED.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/A_foundations/DEP-FIXED.md",
+      "bytes": 17524,
+      "sha256": "6289460f918b477bc05a8d33d410f93be1d9c957a7b5abeaac7b85bf166f8a08",
+      "git_blob_sha1": "466bfc2921c7d49547ae95b61b36e18edee90fa9",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/A_foundations/DEP-FIXED.md"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/A_foundations/L1-SOURCE.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/A_foundations/L1-SOURCE.md",
+      "bytes": 14344,
+      "sha256": "2228265b5dcc1fc5aa83fa6cf7b990521d332524fc8b4ec0622e2e526085f631",
+      "git_blob_sha1": "8bf969ee6a32bca9e23784a736f4d4ffab6c6653",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/A_foundations/L1-SOURCE.md"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/A_foundations/L3-RESTART.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/A_foundations/L3-RESTART.md",
+      "bytes": 21248,
+      "sha256": "8ab743b7da86fb109ea82b3fd318c0bd30b5dd1bd8d83a7732dded823d0f77aa",
+      "git_blob_sha1": "780f8b4b7b213f34d03e8270eae3dc5a7afbdc94",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/A_foundations/L3-RESTART.md"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/A_foundations/REP-HS.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/A_foundations/REP-HS.md",
+      "bytes": 21301,
+      "sha256": "b07edc3ae0d98562dc1c0572209dac8f3e0400e93419311e541205f694311f08",
+      "git_blob_sha1": "69d8896f3c2a69580b46da374973a54a7ec256a1",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/A_foundations/REP-HS.md"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/B_exact_depth/B-FORCE-matched-row-forcing.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/B_exact_depth/B-FORCE-matched-row-forcing.md",
+      "bytes": 6520,
+      "sha256": "6638250159dd1fc0c571ed41e05f022c2a397d2f6f0ddd15ed9e6520a2926b4b",
+      "git_blob_sha1": "e8457db76de28188a4d005cbea1435b6939fec49",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/B_exact_depth/B-FORCE-matched-row-forcing.md"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/B_exact_depth/B-JOINT_forcing_candidate_cobalt.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/B_exact_depth/B-JOINT_forcing_candidate_cobalt.md",
+      "bytes": 3473,
+      "sha256": "99bf00ff535aa4d82a94354c77d6367ea0ddc85c8efd37738c53625594c85c84",
+      "git_blob_sha1": "8d0659935b9e6ef5e443a29dadba69abdf2a4897",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/B_exact_depth/B-JOINT_forcing_candidate_cobalt.md"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/C_visible_rate/C-L2-RATE.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/C_visible_rate/C-L2-RATE.md",
+      "bytes": 12823,
+      "sha256": "0bf3c8b04f59271958f6840bf845a805670061202916b462ba3966ad12a2e13d",
+      "git_blob_sha1": "e04437726c0224d886931db1e68cd43a39a4e44e",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/C_visible_rate/C-L2-RATE.md"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/D_full_rate/D-L4_negative_covariance_candidate.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/D_full_rate/D-L4_negative_covariance_candidate.md",
+      "bytes": 7548,
+      "sha256": "65e5c6c8598c77d4f8a981de4705b9ac237d23549b3da1194de266a294f9770f",
+      "git_blob_sha1": "9dc0aa8cdf039d176b8ca54cc359d413ade17b5b",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/D_full_rate/D-L4_negative_covariance_candidate.md"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/FINAL_REPORT.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/FINAL_REPORT.md",
+      "bytes": 6149,
+      "sha256": "61f5a9dd72194a73811a3171fbc16ed982a7c1cc3dd10ea75964f4975b5ed9fe",
+      "git_blob_sha1": "5f15fe25267799bb1e8ffa468e9e89b0150a17e5",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/FINAL_REPORT.md"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/KICKOFF.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/KICKOFF.md",
+      "bytes": 3862,
+      "sha256": "f5d6b540536911013a8ae9878283c3e2a4399211bd7c6d30070f12248cd8f804",
+      "git_blob_sha1": "16558890bf3ba1f7db0bc51c988a9164f315bcdb",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/KICKOFF.md"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/A-DIVERGENT_exact_witness.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/A-DIVERGENT_exact_witness.md",
+      "bytes": 2185,
+      "sha256": "9fcdf7985ebb463a0235796180969b8a4c9316dbf35171770979621830d49e13",
+      "git_blob_sha1": "3b21366ca55a41c9ed6b737ca667a87e5ef042f0",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/A-DIVERGENT_exact_witness.md"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/B-JOINT_candidate_check_note.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/B-JOINT_candidate_check_note.md",
+      "bytes": 11463,
+      "sha256": "84fc800cf1479c6c6e0334eed78024146ec213f8895b756178b2d93e7310199e",
+      "git_blob_sha1": "9cac1ef7acc9e823c4ccca0c3255e339e2abe651",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/B-JOINT_candidate_check_note.md"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/B-JOINT_forcing_exact.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/B-JOINT_forcing_exact.md",
+      "bytes": 1963,
+      "sha256": "4c255138e8181c5ef4b63e9b41269e9f413dbbdb0e3ed8b037e6296420057198",
+      "git_blob_sha1": "cd59a71f9e03dfc27bc08c3e8119562ebd5f9b0a",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/B-JOINT_forcing_exact.md"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/C3-FINITE_two_shell_exact.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/C3-FINITE_two_shell_exact.md",
+      "bytes": 1548,
+      "sha256": "142d9046769c93ecc5ef8a92a7074308bf4d194bcfae1709d497b875697fa9d9",
+      "git_blob_sha1": "9c44afa07165763456e24275bd2799c777738593",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/C3-FINITE_two_shell_exact.md"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/D-RESTART_two_step_exact.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/D-RESTART_two_step_exact.md",
+      "bytes": 2816,
+      "sha256": "1f317ead6ffe22431b61201c4e3c0f12706a48cfc683a7a792bddbba77597ff2",
+      "git_blob_sha1": "f6e5061f19698a046053d60572415fabf423b7dd",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/D-RESTART_two_step_exact.md"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/README.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/README.md",
+      "bytes": 18395,
+      "sha256": "18bf1e3022ab29b0a34bc853e92a325251e37aa17729e31939dfc117b395f92b",
+      "git_blob_sha1": "f9111f6f170094f60fb8ff9ce058c0edc2292f38",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/README.md"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/check_a_conservative_exact.py",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/check_a_conservative_exact.py",
+      "bytes": 22982,
+      "sha256": "b0658338a0b273e15fe478cb3f5400f37362bdda7680581dc25787e83958d1f6",
+      "git_blob_sha1": "976c90cdf730f6c767364fe490a50423d375a672",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/check_a_conservative_exact.py"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/check_c1_exact.py",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/check_c1_exact.py",
+      "bytes": 17542,
+      "sha256": "3c118b45d9b8771927701888b21cb7716243ff6c98661cbc785dd4c28c2bb78c",
+      "git_blob_sha1": "fe1b2e5c8c5988a996180a227052b71309527022",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/check_c1_exact.py"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/check_c2_exact.py",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/check_c2_exact.py",
+      "bytes": 18042,
+      "sha256": "63a5153b9de759ad70930c734fa30c2a5ee1b042cd06e9ed80a1ceef45a532fd",
+      "git_blob_sha1": "de604e5fdcc3a98279ffc56055ddf5220e2159ff",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/check_c2_exact.py"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/check_c3_infinite_exact.py",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/check_c3_infinite_exact.py",
+      "bytes": 15630,
+      "sha256": "bc7180690cc8e3e85719f86b1d87b6099a529324dd3264c79886ef378e96d724",
+      "git_blob_sha1": "141c26110327ed89a949588f2a3db8640e95155f",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/check_c3_infinite_exact.py"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/check_dep_fixed.py",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/check_dep_fixed.py",
+      "bytes": 16553,
+      "sha256": "3bda8c0050b6f2c9e8dfa1b45c08e6c126d66b21e0ada98943e9f6afce60c5b6",
+      "git_blob_sha1": "9e83f4f0d18ab31c03c3aca276118510b1373b17",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/check_dep_fixed.py"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/check_divergent_exact.py",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/check_divergent_exact.py",
+      "bytes": 4359,
+      "sha256": "28c4edd7d6477d2b56beb82c70be615536b57488f57173898513ab634dcb9241",
+      "git_blob_sha1": "799ab03feb820d2a2306bda5d471ebd90aaaf834",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/check_divergent_exact.py"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/check_f_sharpness.py",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/check_f_sharpness.py",
+      "bytes": 7561,
+      "sha256": "198bac24cdc2de2a58fbd1d33978d084ac907f6f92913ef94d01da8a5873fa29",
+      "git_blob_sha1": "979f0e96ba383e66d253850835f75a22d4cb6412",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/check_f_sharpness.py"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/check_joint_forcing_candidate.py",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/check_joint_forcing_candidate.py",
+      "bytes": 15523,
+      "sha256": "d839cebfabd55556cba0375a119667ca9608b97e3726c5111a2f7ed16579fac5",
+      "git_blob_sha1": "ae89ad9dcfd325345f67b090aabf3545f112bde7",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/check_joint_forcing_candidate.py"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/check_k_sharpness.py",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/check_k_sharpness.py",
+      "bytes": 18376,
+      "sha256": "4c1b379d9bfea9d3e3604b12a1c6f7ebe022f11912ffba322ef9e998cd421106",
+      "git_blob_sha1": "1efd4f36a02a65538984e4323d309b5267e90efc",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/check_k_sharpness.py"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/check_l1_source.py",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/check_l1_source.py",
+      "bytes": 14657,
+      "sha256": "bb4b3dbfee104a4017e78992ac1389c8d060e3f0395339d9ea892fb1e1b1a53c",
+      "git_blob_sha1": "74da06513ef24af707fc8984a3e2915ea3fededb",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/check_l1_source.py"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/check_l3_restart.py",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/check_l3_restart.py",
+      "bytes": 6122,
+      "sha256": "0d458e992b395409cbac60b72fa95c867c7336d59c9679d7d3e4a7d1e7d8a390",
+      "git_blob_sha1": "2be51eff6288eb2e994241e50c5aa0a8b732ad65",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/check_l3_restart.py"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/check_matched_row_forcing.py",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/check_matched_row_forcing.py",
+      "bytes": 5842,
+      "sha256": "0d198cf72a047d9840ad28e86d770fae8e923f889a357f61fb9e407d3731ac51",
+      "git_blob_sha1": "e57c37d4a2d936f54d8eaa0c262e7ce6169558f9",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/check_matched_row_forcing.py"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/check_rec07_order.py",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/check_rec07_order.py",
+      "bytes": 8584,
+      "sha256": "2eea2dd3f0cda7c5bd3b4d789b74be0911c13258566457de29600021bc3348e4",
+      "git_blob_sha1": "671f50b40984593c54a1c6bc876fac101ba674a3",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/check_rec07_order.py"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/check_rec09_witnesses.py",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/check_rec09_witnesses.py",
+      "bytes": 18351,
+      "sha256": "a49eccdb3d20558edf706c2e41a2a611365e8c0daf0163be3e01c4f674067c9a",
+      "git_blob_sha1": "6dfe636bcbaa77a66cc11bf125206ea85980be1b",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/check_rec09_witnesses.py"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/check_rep_hs.py",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/check_rep_hs.py",
+      "bytes": 7422,
+      "sha256": "95a4083e1a0f6339461d61975aa706ee1431e63d2193ff835d8962c12e56261b",
+      "git_blob_sha1": "2e2424c681bf7606890ea8f8991b32b11f89f7cc",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/check_rep_hs.py"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/check_restart_moments_exact.py",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/check_restart_moments_exact.py",
+      "bytes": 4523,
+      "sha256": "46fa3200839670bafd8c96e699b81e876e9f6f1ca9c3517315b72faf5f8ed1d4",
+      "git_blob_sha1": "371f890539d02614a296f16d92fb9d1ff67182c7",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/check_restart_moments_exact.py"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/check_two_shell_gap.py",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/check_two_shell_gap.py",
+      "bytes": 3524,
+      "sha256": "3f976bee2bc08bb500651070dfa2913a26b685b54befdaceca998214cffc2bd1",
+      "git_blob_sha1": "9a6757d92bd4ec46f2d0fdbe9a25e670de1b92a0",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/check_two_shell_gap.py"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/check_visible_rate_exact.py",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/check_visible_rate_exact.py",
+      "bytes": 6407,
+      "sha256": "baea23970f2dcfdc55e2e6a29f185150192f9e4a272b9676797e7942fccbb50c",
+      "git_blob_sha1": "28fb55044d5c970c12737d06f7d23a3f98a7ee70",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/check_visible_rate_exact.py"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/check_window_constants.py",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/check_window_constants.py",
+      "bytes": 14320,
+      "sha256": "0016e5c3f89202feaff557db8bb99651791ca30ea8e48d48d0170c6cb6e6b298",
+      "git_blob_sha1": "fba25596e3ec7ba2a7803e0db78629ec973e279b",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/check_window_constants.py"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/divergent_exact_run.json",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/divergent_exact_run.json",
+      "bytes": 528,
+      "sha256": "373dbe4672954c18fc48d527a00afd8b03b344a4dd132bdba7105e200c0a8c94",
+      "git_blob_sha1": "d3ef3f7f6918c0f9adc51547ef377317918f15cd",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/divergent_exact_run.json"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/joint_forcing_candidate_run.json",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/joint_forcing_candidate_run.json",
+      "bytes": 802,
+      "sha256": "50e10365b2add12618d08bdca2b58b0a2a4e55f0590b99449198e772679a8eed",
+      "git_blob_sha1": "7adaf7e153c57b019733807b7b6a3147dd0f86d9",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/joint_forcing_candidate_run.json"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/matched_row_forcing_run.json",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/matched_row_forcing_run.json",
+      "bytes": 599,
+      "sha256": "c0e7a6d2677d9bd6a2a72f77c4282bdf935e2349db477816ba3ef126994d9466",
+      "git_blob_sha1": "7d895a174d2d60201974db2ee01c7b9f6c511529",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/matched_row_forcing_run.json"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/restart_moments_exact_run.json",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/restart_moments_exact_run.json",
+      "bytes": 613,
+      "sha256": "5b1afb80c4c62cd05605253e64f506ac5fb3a65b6425b7853fc7ad522783b213",
+      "git_blob_sha1": "4890ffb48716ee8642c4c91b6d1371de19810265",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/restart_moments_exact_run.json"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/run_a_conservative_exact.sh",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/run_a_conservative_exact.sh",
+      "bytes": 120,
+      "sha256": "d67e4839226e91f9ecb83003e5cdbf685f9ebe3af42143488890851474258f75",
+      "git_blob_sha1": "d0b2a2c33e9f793ee6379bd5a6edf35dcecb43cd",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/run_a_conservative_exact.sh"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/run_c1_exact.sh",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/run_c1_exact.sh",
+      "bytes": 108,
+      "sha256": "0e4a15aef71847288d6a585c4363c2e04b13afda92896abe607216d6dbc67f91",
+      "git_blob_sha1": "ce97868d13777af1188bdbf4c0498755f0f8df10",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/run_c1_exact.sh"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/run_c2_exact.sh",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/run_c2_exact.sh",
+      "bytes": 108,
+      "sha256": "6465d1929e728756ce370e372b65fd51fd56759094b43642114bdc445114f071",
+      "git_blob_sha1": "8b35fa92d6d0276b19a6265d42ee6a408f6aebe9",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/run_c2_exact.sh"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/run_c3_infinite_exact.sh",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/run_c3_infinite_exact.sh",
+      "bytes": 117,
+      "sha256": "3043ea9693114d9c11fabcc0461d1e36936e33257a7ca5224a25c9174ea437bc",
+      "git_blob_sha1": "54d48cb5c030d577bc7dd387c4741bc975130c77",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/run_c3_infinite_exact.sh"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/run_dep_fixed.sh",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/run_dep_fixed.sh",
+      "bytes": 109,
+      "sha256": "0ee4f20f7a331ccc802a3f3bf37cd43b0bdad9efd9653dd9c314f77e50c82302",
+      "git_blob_sha1": "804deb47de9e25d6d3ac6657beb8bb1345bf62b0",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/run_dep_fixed.sh"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/run_divergent_exact.sh",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/run_divergent_exact.sh",
+      "bytes": 115,
+      "sha256": "4f4970f4308a33de70c154d366e5972d2b7e7ee7acc66e789038e0fd595d1841",
+      "git_blob_sha1": "2f918b31dc7a8d9b432585b46c660614728c948e",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/run_divergent_exact.sh"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/run_f_sharpness.sh",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/run_f_sharpness.sh",
+      "bytes": 111,
+      "sha256": "21f8637e095a51c55273ca37f1f562a7d1bc334f12fdbddb1cc9294e00e64dc5",
+      "git_blob_sha1": "c7db84a182fe9d9c886eb852c4fc8b6d0598fa53",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/run_f_sharpness.sh"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/run_joint_forcing_candidate.sh",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/run_joint_forcing_candidate.sh",
+      "bytes": 123,
+      "sha256": "888db4a741ec886daeb07ab6d42b3d896f0ff95aee871f4a3e5f78cc83c2e3c1",
+      "git_blob_sha1": "7732bfdc85dc45122f59a01974e5ba674c9bfe95",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/run_joint_forcing_candidate.sh"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/run_k_sharpness.sh",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/run_k_sharpness.sh",
+      "bytes": 111,
+      "sha256": "fafa03bb1ce0e1b3faeb11edd812606ec6cabcdc42e9884af0b6b6596dcd2585",
+      "git_blob_sha1": "229bdc76d980af5acbf35879967ceae24af0f64e",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/run_k_sharpness.sh"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/run_matched_row_forcing.sh",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/run_matched_row_forcing.sh",
+      "bytes": 119,
+      "sha256": "5d40fb19f19bf9e63090a5fbbab38469c146e6a9992311153ecaa4ab6f3ab643",
+      "git_blob_sha1": "1c4ed2af5ae6fb007c5c74687ad742f19acce3ab",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/run_matched_row_forcing.sh"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/run_rec07_order.sh",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/run_rec07_order.sh",
+      "bytes": 111,
+      "sha256": "95edaa002afd2f2557c74b38ef64c73549021a9099c563b2a21bba9d0f644b16",
+      "git_blob_sha1": "b81ce8a14aa78a4363fb79d8a5f840ceca08e185",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/run_rec07_order.sh"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/run_rec09_witnesses.sh",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/run_rec09_witnesses.sh",
+      "bytes": 115,
+      "sha256": "5bac0a84c91628e8aa0ff5b72c37084fb7b698e288ae54e39ff7a25f25506242",
+      "git_blob_sha1": "c378a21aebeaec6408b98a1782210e2d4daba41a",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/run_rec09_witnesses.sh"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/run_restart_moments_exact.sh",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/run_restart_moments_exact.sh",
+      "bytes": 121,
+      "sha256": "cee8d43af1262b0da0d06c0d983bede49f526dac4b06cab6d4363b383b6e8915",
+      "git_blob_sha1": "c674290d7656052fca362c94c8c8fe47f027d7b8",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/run_restart_moments_exact.sh"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/run_two_shell_gap.sh",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/run_two_shell_gap.sh",
+      "bytes": 113,
+      "sha256": "1f5b73bfd925917e0ee537cbb07a9dc83482948dfb5af3abe416a88f9b4fac16",
+      "git_blob_sha1": "8a868be8ca2f5dadc197eae9c914c014083ec797",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/run_two_shell_gap.sh"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/run_visible_rate_exact.sh",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/run_visible_rate_exact.sh",
+      "bytes": 118,
+      "sha256": "30f99a79806a388d6b9c3b361f489ebe912d05eddf1a4970f294c30adabc7147",
+      "git_blob_sha1": "85de01dae26452025656a6649c9dc322628841bd",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/run_visible_rate_exact.sh"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/run_window_constants.sh",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/run_window_constants.sh",
+      "bytes": 116,
+      "sha256": "7fd818fbc3f49b4e1f99d4bd388ef0e8ef9b04114a464b6eaa0f2fc1e96052f6",
+      "git_blob_sha1": "f1457fb9db7219a3ad206fbb37df758a4ed15adc",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/run_window_constants.sh"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/two_shell_gap_run.json",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/two_shell_gap_run.json",
+      "bytes": 452,
+      "sha256": "7026669a092c0fb2f294beb10490df49d36af9bdd59663da5f5ef3fd004d1c9e",
+      "git_blob_sha1": "1a4d9659657c850c69700ced8080aa3fecda11fb",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/two_shell_gap_run.json"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/checks/visible_rate_exact_run.json",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/checks/visible_rate_exact_run.json",
+      "bytes": 436,
+      "sha256": "6ca2c4049fe98666a6b1a574d41ae842ef516bf81b01ffbe9d789a218f52c0a2",
+      "git_blob_sha1": "0d886c7d63c8279af581628eaa7b5c2dcad575c3",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/checks/visible_rate_exact_run.json"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/inputs/.gitattributes",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/inputs/.gitattributes",
+      "bytes": 77,
+      "sha256": "e3fc23594047c0212a1caa3497e0960d376fc806d419f1ea571e246ea0f25d82",
+      "git_blob_sha1": "673736009e3d77907d44d70bcee50e82c0674385",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/inputs/.gitattributes"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/inputs/01_CKD_Noiseless_Swarm_Plan.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/inputs/01_CKD_Noiseless_Swarm_Plan.md",
+      "bytes": 34890,
+      "sha256": "6cf526a5692390179e5346173c35464db15b51d0107846370b4b608bf27545fd",
+      "git_blob_sha1": "253ace8de1b2ef2b06560b26a54993dcecad996a",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/inputs/01_CKD_Noiseless_Swarm_Plan.md"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/inputs/02_CKD_Current_Theory_Snapshot.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/inputs/02_CKD_Current_Theory_Snapshot.md",
+      "bytes": 230492,
+      "sha256": "a379e346ecbb4bbd0a8438878cccb690bca90c32a13728bb4d8278cec23d7943",
+      "git_blob_sha1": "5d6820fbed6826fd83cdf84783644334d17eb493",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/inputs/02_CKD_Current_Theory_Snapshot.md"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/inputs/SOURCES.json",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/inputs/SOURCES.json",
+      "bytes": 1157,
+      "sha256": "782c85b8c97799374e70960c2095f848d3d5d0ad543edc561906585edc368d85",
+      "git_blob_sha1": "c8bb3e91a2bbfb1f7149322bc66a515c1aa2f97d",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/inputs/SOURCES.json"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/reviews/B-FORCE_review_quartz.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/reviews/B-FORCE_review_quartz.md",
+      "bytes": 14193,
+      "sha256": "8be7a1394162817dac9b45fc1242d920b1ee08604e29c2df482c2e10ae18fc8c",
+      "git_blob_sha1": "df262eeea6047796d7d37241768e941979108085",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/reviews/B-FORCE_review_quartz.md"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/reviews/C-L2-RATE-director.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/reviews/C-L2-RATE-director.md",
+      "bytes": 3805,
+      "sha256": "301a0056af208e43a3a44ba5d545de61097b90f3918f9ba488b444caefa11c1f",
+      "git_blob_sha1": "bbd1d3e48f4f895fe6fb946435200ff1fe04ea0d",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/reviews/C-L2-RATE-director.md"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/reviews/C-L2-RATE-review-prism.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/reviews/C-L2-RATE-review-prism.md",
+      "bytes": 9417,
+      "sha256": "b24eb42896cfe304180b386d4b3e76c5d3e5bc82793d4fb47ecd4bc4067e1e93",
+      "git_blob_sha1": "20dc8ffa373ccbd672603c2257ea19eb00254609",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/reviews/C-L2-RATE-review-prism.md"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/reviews/D-L4-RESTART_review_quartz.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/reviews/D-L4-RESTART_review_quartz.md",
+      "bytes": 14261,
+      "sha256": "53da9218087aa9fab63eaab395bee49c67984fef38f66b845d9f0115e008fd12",
+      "git_blob_sha1": "290847f73bfae0de858325cc3cdbe1d9c19409d2",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/reviews/D-L4-RESTART_review_quartz.md"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/reviews/DEP-FIXED-review-prism.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/reviews/DEP-FIXED-review-prism.md",
+      "bytes": 5086,
+      "sha256": "1ad636db02a4dd59726cd9dd17681c1e7cb8f61017030d9326c3a01e7bb60a40",
+      "git_blob_sha1": "47188e10537524544230464bb232b06cae44d088",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/reviews/DEP-FIXED-review-prism.md"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/reviews/L3-RESTART-review-prism.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/reviews/L3-RESTART-review-prism.md",
+      "bytes": 7650,
+      "sha256": "7419c0fb3f9ee330fc8e0437bc4b5cf1b26f93c44679007cb7408c4daad94105",
+      "git_blob_sha1": "ab3bf30d9e7466ac10de17d579d3f723149cc949",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/reviews/L3-RESTART-review-prism.md"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/reviews/L3-RESTART_review_cobalt.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/reviews/L3-RESTART_review_cobalt.md",
+      "bytes": 4207,
+      "sha256": "d82a0902fc2ed886c5620aca9a3d95a5f224e65aefcbc40fc84d410b1ecc2fd3",
+      "git_blob_sha1": "7436b65f9508571670a60b12a57072105353e820",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/reviews/L3-RESTART_review_cobalt.md"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/reviews/REC-07_review_readiness_quartz.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/reviews/REC-07_review_readiness_quartz.md",
+      "bytes": 7401,
+      "sha256": "cdad9a0b1e46e1fc759f607cf8bc8a7de3bf1861d9af607c33b2fe3d11b585b6",
+      "git_blob_sha1": "91799be4f48dc49469458175e19c1510a6ce56c6",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/reviews/REC-07_review_readiness_quartz.md"
+    },
+    {
+      "source_path": "research_materials/theory_work/noiseless_swarm/reviews/REP-HS_cobalt.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/research_materials/theory_work/noiseless_swarm/reviews/REP-HS_cobalt.md",
+      "bytes": 4897,
+      "sha256": "5a6dac3ca32ea3cecacdca6f435fbf694e5661e8a1843ddd6c51c06a4d9563c6",
+      "git_blob_sha1": "90f0b4d25445e200ee09279626cca158223c3930",
+      "canonical_copy": "research_materials/theory_work/noiseless_swarm/reviews/REP-HS_cobalt.md"
+    },
+    {
+      "source_path": "versions/0cd97c2/C-L2-RATE.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/versions/0cd97c2/C-L2-RATE.md",
+      "bytes": 12698,
+      "sha256": "475f4f5126cf0bcc735f214014c093dc0ccbba4f7d4fd5cf7870cac0b53a15c2",
+      "git_blob_sha1": "24815f8acda1151e4719b8394189370ce9c78cdc"
+    },
+    {
+      "source_path": "versions/111bc95/L3-RESTART.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/versions/111bc95/L3-RESTART.md",
+      "bytes": 20885,
+      "sha256": "d9a70e7097c154b009dd7b765d34f16a47269eb4ef34cc408d0b9c6357e41108",
+      "git_blob_sha1": "f88d2c20b37956a6b03418d8a6106ea4d61cb0c9"
+    },
+    {
+      "source_path": "versions/2d2547a/L3-RESTART.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/versions/2d2547a/L3-RESTART.md",
+      "bytes": 16231,
+      "sha256": "3f1ee1e1cf4a4b4604703ecb16ded4e35507633c42a9d71fd929cd24998ef6fb",
+      "git_blob_sha1": "4982cd7993a229df9020abe8b49ba9e119198321"
+    },
+    {
+      "source_path": "versions/43a40b5/B-FORCE_crosscheck_cobalt.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/versions/43a40b5/B-FORCE_crosscheck_cobalt.md",
+      "bytes": 3396,
+      "sha256": "86dc19cd7fe2f453b61fa1ccc9eca081f2131bf3a3df6c34bcd6deb0027c35f8",
+      "git_blob_sha1": "875e81796f344135e0ef1c6c4ab702bc5104ac9b"
+    },
+    {
+      "source_path": "versions/6c94476/D-L4_negative_covariance_candidate.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/versions/6c94476/D-L4_negative_covariance_candidate.md",
+      "bytes": 5596,
+      "sha256": "0b124644a91014cdcb50db61dbe3d1d39fc4a9940ee2054aff3ab698b257de10",
+      "git_blob_sha1": "cdb43a25757f4a6ff29a38ccec0c2e9ad6fe73f0"
+    },
+    {
+      "source_path": "versions/7ee1ac5/D-L4_negative_covariance_candidate.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/versions/7ee1ac5/D-L4_negative_covariance_candidate.md",
+      "bytes": 6395,
+      "sha256": "bbc1b82136554aa3019d35c7bd1dceadfc09aa34d17a310ddb2841b031fba391",
+      "git_blob_sha1": "12d4476ec3ff2a85272faefeef731a60c2dd0b8c"
+    },
+    {
+      "source_path": "versions/INDEX.csv",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/versions/INDEX.csv",
+      "bytes": 4534,
+      "sha256": "dccf10e74da0f4d9b70e4117136c686dd1cae0ad0381a80f993645eda15bcb6a",
+      "git_blob_sha1": "33e33f37d9a6343deea543894da1acbf9712f650"
+    },
+    {
+      "source_path": "versions/a15220d/REP-HS.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/versions/a15220d/REP-HS.md",
+      "bytes": 21038,
+      "sha256": "6dfcbf08b45c4ba4af90d260b17418df6dbafdcdf4a2c61f03e87e85be04f39f",
+      "git_blob_sha1": "191956689ca3e55ddf3417a892a4261fe877015e"
+    },
+    {
+      "source_path": "versions/bfc4cf0/B-FORCE-matched-row-forcing.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/versions/bfc4cf0/B-FORCE-matched-row-forcing.md",
+      "bytes": 5063,
+      "sha256": "e356e82178bf81b2ba16191c2b43e46921a14a42f82fc27ed0f392af92b6ef02",
+      "git_blob_sha1": "cb4acbf2bfc29d20d5b09a29512f9d194f295440"
+    },
+    {
+      "source_path": "versions/db8da8c/DEP-FIXED.md",
+      "archive_path": "research_materials/reviews/2026-12-07/source_snapshot/versions/db8da8c/DEP-FIXED.md",
+      "bytes": 15255,
+      "sha256": "640c76b61b2410642b32546ad32b837a3641615d5cde7a4b8d0258b450bac90c",
+      "git_blob_sha1": "d3a3f3385c73559aa418afcb578189f0af8b1782"
+    }
+  ]
+}

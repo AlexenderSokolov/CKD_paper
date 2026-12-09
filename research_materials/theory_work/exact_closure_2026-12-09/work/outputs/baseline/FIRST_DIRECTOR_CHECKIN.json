@@ -1,0 +1,57 @@
+{
+  "package_id": "CKD_EXACT_CLOSURE_2026-12-07",
+  "question_sha256": "599a89ef2d9d92119aac3d56346708a438290e2efb5bfaba975bd1de0c5f8a45",
+  "installed_platform_version": "0.2.32",
+  "observed_utc": "2026-12-08T05:50:15.489742+00:00",
+  "read_only_swarm_row": {
+    "id": "swarm_e18c4e43-23d8-483a-ade5-2e7885e31680",
+    "status": "running",
+    "started_at": 1796705982432,
+    "ends_at": null,
+    "companion_session_id": "chat_2cb37310-a5a6-49fd-b3a9-de6b086abaab",
+    "checkin_interval_ms": 3600000,
+    "checkin_paused": 0,
+    "next_checkin_at": 1796708782713,
+    "last_checkin_at": 1796708352027
+  },
+  "first_checkin_utc": "2026-12-08T05:39:12.027000+00:00",
+  "next_checkin_utc_at_readback": "2026-12-08T05:46:22.713000+00:00",
+  "actual_checkin_turn": {
+    "kind": "automatic_director_checkin",
+    "source": "structured board signals or post-steer follow-up",
+    "elapsed_minutes_at_notification": 39,
+    "signal_ids": [
+      193,
+      208,
+      209,
+      210,
+      212,
+      214
+    ],
+    "board_posts_at_trigger": 62,
+    "runs_at_trigger": {
+      "active": 0,
+      "concurrent_limit": 2,
+      "queued": 0,
+      "completed": 10
+    },
+    "independent_readbacks": [
+      "swarm_read",
+      "swarm_who",
+      "chats relation children"
+    ],
+    "status_at_swarm_readback": "0/2 running, 0 queued, 13 completed; three 6.2-sol members working"
+  },
+  "started_receipt": {
+    "path": "outputs/baseline/STARTED_RUNTIME_CONFIGURATION.json",
+    "sha256": "bfae3592022fc600b650b1d4e135af3dc2db7a3df135bbe36e2d56135ed23876"
+  },
+  "read_only_legacy_scope_check": {
+    "candidate": "chat_4fe37f46-d7a4-407a-a048-e3aee9b032cd",
+    "basis": "historic C0/C1 backup assignment and old swarm receipt",
+    "actual": "idle with completed correction review",
+    "belongs_to_this_launch": false,
+    "historical_director": "chat_32d55d4a-0afa-4af5-afd3-c6061bc803c7",
+    "historical_director_actual": "idle, last turn interrupted"
+  }
+}

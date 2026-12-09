@@ -1,0 +1,45 @@
+evidence_id,title,version_or_status,source_anchor,canonical_url,used_by
+S00,S00｜研究总纲,2026-11-30 整理快照,CKD_Theory_Context_2026-11-30.md#source-s00,https://app.notion.com/p/425b41f6f15281afa383d702658bc28f,"T0,T7"
+S01,S01｜01｜问题设定与 CKD 方法,2026-11-30 整理快照,CKD_Theory_Context_2026-11-30.md#source-s01,https://app.notion.com/p/425b41f6f152819b959dd8b3402691b3,"T0,T2"
+S02,S02｜02｜固定点的目标机制,2026-11-30 整理快照,CKD_Theory_Context_2026-11-30.md#source-s02,https://app.notion.com/p/425b41f6f15281c28dd2fc56ee49fa05,"T0,T1"
+S03,S03｜03｜预测预算与一致性,2026-11-30 整理快照,CKD_Theory_Context_2026-11-30.md#source-s03,https://app.notion.com/p/425b41f6f15281578d76ca3bdcd6669d,"T0,T4,T5"
+S04,S04｜04｜二阶共享几何与统一预算,2026-11-30 整理快照,CKD_Theory_Context_2026-11-30.md#source-s04,https://app.notion.com/p/425b41f6f1528128b881f7c985a04b43,"T0,T4"
+S05,S05｜05｜Attention 实现、深度与整体保证,2026-11-30 整理快照,CKD_Theory_Context_2026-11-30.md#source-s05,https://app.notion.com/p/425b41f6f152814aa376da208d0317b6,"T0,T2,T3"
+S06,S06｜06｜预测与算子恢复,2026-11-30 整理快照,CKD_Theory_Context_2026-11-30.md#source-s06,https://app.notion.com/p/425b41f6f152817880d4dd42c0be65dd,"T0,T4"
+S07,S07｜07｜实验结果与证据,2026-11-30 整理快照,CKD_Theory_Context_2026-11-30.md#source-s07,https://app.notion.com/p/425b41f6f15281639809e00c4b25268a,"T5,T6"
+S08,S08｜专题 A｜周期相容性与稳态残差,2026-11-30 整理快照,CKD_Theory_Context_2026-11-30.md#source-s08,https://app.notion.com/p/425b41f6f15281578557dfebb5cbe8f2,T1
+S09,S09｜专题 B｜实例与反例详算,2026-11-30 整理快照,CKD_Theory_Context_2026-11-30.md#source-s09,https://app.notion.com/p/425b41f6f1528190b5a1e97c3db0f567,"T1,T2,T3,T4"
+S10,S10｜论文成果与论证关系,2026-11-30 整理快照,CKD_Theory_Context_2026-11-30.md#source-s10,https://app.notion.com/p/425b41f6f15281fea01ee2fa6c61c0cb,"T0,T7"
+S11,S11｜结论与证明索引,2026-11-30 整理快照,CKD_Theory_Context_2026-11-30.md#source-s11,https://app.notion.com/p/425b41f6f15281148d0fdb12ddcad5fa,"T0,T7"
+S12,S12｜参考资料与原始材料,2026-11-30 整理快照,CKD_Theory_Context_2026-11-30.md#source-s12,https://app.notion.com/p/425b41f6f152814694ecf89e812658e7,"T0,T7"
+S13,S13｜08｜研究问题与计划（上轮讨论稿）,2026-11-30 整理快照,CKD_Theory_Context_2026-11-30.md#source-s13,https://app.notion.com/p/426b41f6f15281e68403f10131caccf0,T6
+R00,R00｜两轮外部建议的综合审查,已有审计或候选,CKD_Theory_Context_2026-11-30.md#source-r00,,"T6,T7"
+R01,R01｜恢复与几何审计：候选推导与逐项评价,已有审计或候选,CKD_Theory_Context_2026-11-30.md#source-r01,,T4
+R02,R02｜数值与长度审计：候选推导与逐项评价,已有审计或候选,CKD_Theory_Context_2026-11-30.md#source-r02,,"T2,T3"
+R03,R03｜噪声审计：候选推导与逐项评价,已有审计或候选,CKD_Theory_Context_2026-11-30.md#source-r03,,T5
+R04,R04｜第一轮数值审计：交替轨迹的候选推导,已有审计或候选,CKD_Theory_Context_2026-11-30.md#source-r04,,"T2,T3"
+F00,F00｜T1 与 T3 的定向起点、索引和符号映射,2026-11-30 交接说明,CKD_Theory_Context_2026-11-30.md#source-f00,,"T1,T3"
+E00,E00｜冻结实验总览,冻结 Git 提交,CKD_Theory_Context_2026-11-30.md#source-e00,https://github.com/AlexenderSokolov/CKD_paper/blob/68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/README.md,"T0,T2,T6"
+E01,E01｜冻结正式训练评测摘要,冻结 Git 提交,CKD_Theory_Context_2026-11-30.md#source-e01,https://github.com/AlexenderSokolov/CKD_paper/blob/68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/results/summary.md,"T0,T6"
+E02,E02｜M1 原始周期生成器（冻结代码）,冻结 Git 提交,CKD_Theory_Context_2026-11-30.md#source-e02,https://github.com/AlexenderSokolov/CKD_paper/blob/68dfcbe609d47c9437132970b9fb252772a807f4/experiments/route_a_local/periodic.py,T1
+E03,E03｜M1 定向六周期原表（冻结 CSV）,冻结 Git 提交,CKD_Theory_Context_2026-11-30.md#source-e03,https://github.com/AlexenderSokolov/CKD_paper/blob/68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/m1r1_full/tables/m1_directed_six.csv,T1
+G01,当前论文入口,02698c446bd0357e2626da279e547ed02c96d21f,paper/ckd_two_lag_revised.tex,https://github.com/AlexenderSokolov/CKD_paper/blob/02698c446bd0357e2626da279e547ed02c96d21f/paper/ckd_two_lag_revised.tex,"T0,T7"
+G02,当前项目工作流,02698c446bd0357e2626da279e547ed02c96d21f,docs/WORKFLOW.md,https://github.com/AlexenderSokolov/CKD_paper/blob/02698c446bd0357e2626da279e547ed02c96d21f/docs/WORKFLOW.md,"T0,T7"
+G03,当前旧理论,02698c446bd0357e2626da279e547ed02c96d21f,research_materials/theory,https://github.com/AlexenderSokolov/CKD_paper/blob/02698c446bd0357e2626da279e547ed02c96d21f/research_materials/theory,"T0,T7"
+G04,当前历史档案索引,02698c446bd0357e2626da279e547ed02c96d21f,research_materials/archive/README.md,https://github.com/AlexenderSokolov/CKD_paper/blob/02698c446bd0357e2626da279e547ed02c96d21f/research_materials/archive/README.md,T0
+G05,当前证明索引,02698c446bd0357e2626da279e547ed02c96d21f,research_materials/reference/proofs.md,https://github.com/AlexenderSokolov/CKD_paper/blob/02698c446bd0357e2626da279e547ed02c96d21f/research_materials/reference/proofs.md,T0
+G-M1,M1 与 R1 精确生成器和正式结果,68dfcbe609d47c9437132970b9fb252772a807f4,runs/route_a/m1r1_full,https://github.com/AlexenderSokolov/CKD_paper/blob/68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/m1r1_full,"T1,T4"
+G-M2,M2 正式结果,68dfcbe609d47c9437132970b9fb252772a807f4,runs/route_a/m2_formal,https://github.com/AlexenderSokolov/CKD_paper/blob/68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/m2_formal,"T0,T4,T6"
+G-M3,M3 正式结果,68dfcbe609d47c9437132970b9fb252772a807f4,runs/route_a/m3_formal/RESULTS.md,https://github.com/AlexenderSokolov/CKD_paper/blob/68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/m3_formal/RESULTS.md,"T2,T3"
+G-TRAIN,七种模型定义,68dfcbe609d47c9437132970b9fb252772a807f4,experiments/route_a_local/train_models.py,https://github.com/AlexenderSokolov/CKD_paper/blob/68dfcbe609d47c9437132970b9fb252772a807f4/experiments/route_a_local/train_models.py,T6
+G-DATA,二阶训练生成器,68dfcbe609d47c9437132970b9fb252772a807f4,experiments/route_a_local/train_data.py,https://github.com/AlexenderSokolov/CKD_paper/blob/68dfcbe609d47c9437132970b9fb252772a807f4/experiments/route_a_local/train_data.py,T6
+G-EVAL,已有正式训练与评分结果,68dfcbe609d47c9437132970b9fb252772a807f4,runs/route_a/train_eval/results/summary.md,https://github.com/AlexenderSokolov/CKD_paper/blob/68dfcbe609d47c9437132970b9fb252772a807f4/runs/route_a/train_eval/results/summary.md,T6
+L01,Sander–Peyré CKD 原文,公开原始文献,bibliography_notes.md,https://arxiv.org/html/2410.03011v2,"T0,T2,T3,T4"
+L02,Kwapień–Mycielski 原文,公开原始文献,bibliography_notes.md,https://www.impan.pl/shop/en/publication/transaction/download/product/90510,T4
+L03,Haller–Szwarc 原文,公开原始文献,bibliography_notes.md,https://www.math.uni.wroc.pl/~szwarc/pdf/rainis.pdf,T4
+L04,Higham 数值分析,公开原始文献,bibliography_notes.md,https://doi.org/10.1137/1.9780898718027,T2
+L05,Brown–Halmos–Shields 原文,公开原始文献,bibliography_notes.md,https://acta.bibl.u-szeged.hu/14062/1/math_026_fasc_001_002_125-137.pdf,T3
+L06,Bottou–Curtis–Nocedal 原文,公开原始文献,bibliography_notes.md,https://doi.org/10.1137/16M1080173,T5
+L07,Fuller 测量误差,公开原始文献,bibliography_notes.md,https://doi.org/10.1002/9780470316665,T5
+L08,Tsybakov 两点下界,公开原始文献,bibliography_notes.md,https://doi.org/10.1007/b13794,T5
+L09,Strohmer–Vershynin 原文,公开原始文献,bibliography_notes.md,https://arxiv.org/abs/math/0702226,T4

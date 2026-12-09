@@ -1,0 +1,24 @@
+{
+  "reviewer_id": "chat_a164ff29-6f9f-8718-de98-af6980c94fee",
+  "review_role": "adversarial_audit",
+  "verdict": "PASS",
+  "independence_confirmed": true,
+  "answers_original_contract": false,
+  "covered_questions": {
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "reviewed_artifacts": {
+    "outputs/theory/B3_nonconformal_variable_contour.md": "6b4945e1cb44ebeafec126ffa0e7d8642e7b53f10a9591199cd3c32db1bd9efc",
+    "outputs/theory/B3_nonconformal_weak_source_rate.md": "b36000277e702308df7d9a3a7cbc9de275ac11b30db4685393e1bca72ea94e5e",
+    "outputs/theory/B3_nonconformal_normal_rate.md": "c07eebc95e87df960aaabe7d7c354a274d3227d6b41693ac3fe664e91232c1f0",
+    "outputs/theory/B3_nonconformal_ordered_readout.md": "5a66c5c58e416bad7c4edf152406bf11d44a8f81e98a451d093abec09107c790",
+    "outputs/theory/B3_nonconformal_transition_dyadic.md": "7c8ece8ec826bab065b4e56072aa846fbd708abf5665c1261e5755ba1c384e54",
+    "outputs/theory/B3_fixed_nonconformal_high_frequency_compact.md": "ad3cadb0f8bb95a7d3fd4a515d660e9808a53c7b83ca8d918d81923902f3d62a",
+    "outputs/theory/B3_matchedrow_general_metric_forcing.md": "9c500ed74c3003530221df244bd90d98528c7541b91af312d45d18e686750f3f",
+    "outputs/theory/B3_matchedrow_residual_stability.md": "004f45ef46a3caa992dd04673ce3b791a1877f1d82e09f8223b2a34a0b5e9b96",
+    "outputs/theory/B_PROPAGATION_LONG_DEPTH.md": "6c6a70ba8d1a63c56878e34fa697fc27e945de853d686723250fdffecb6b115a"
+  },
+  "review_note_path": "outputs/reviews/twentyseventh_adversarial_audit_B3_variable_contour.md",
+  "review_note_sha256": "a75c880d42bd327bae4aa3a2d34b34bee6fce84eccd6895e6f6842bec54e5d1b",
+  "unresolved_findings": []
+}

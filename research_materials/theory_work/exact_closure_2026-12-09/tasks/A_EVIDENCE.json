@@ -1,0 +1,197 @@
+{
+  "as_of": "2026-12-09 stop snapshot",
+  "verification": "本次做定位、量词和文件字节核对；以下均为原执行端审查回执。原问题的 PARTIAL/NEEDS_REVISION 与单个子定理 PASS 可以同时成立。review_links 只表示所标章节；作为依赖被列入回执的文件不等于该依赖整稿获双审。",
+  "tasks": [
+    {
+      "task_id": "A3.4",
+      "ledger_status": "PARTIAL",
+      "question_sha256": "a9ca7293f60cf9ba1bac5a67a7188e75d2ae9fb68311e4875fe1dea3f51818f0",
+      "latest_paths": [
+        "work/outputs/theory/A3_k10_band_partition.md",
+        "work/outputs/theory/A3_beyond_k9_signed_gap.md",
+        "work/outputs/theory/A3_near_one_signed_separation.md",
+        "work/outputs/theory/A3_expanding_two_scale_separation.md"
+      ],
+      "pending_review_paths": [
+        "work/outputs/theory/A3_k10_band_partition.md"
+      ],
+      "first_unresolved": "首审 μ10 下端 J 的 96 槽外向包围及无穷尾。其后补 [μ10,μ9) 除已签 I 外的整档覆盖、主根和条件次主迹。在充分近一且 U=0 的真实前缀上证 |X_m|>R_m 或等效分离，覆盖中间高档及每个并列点通过相对匹配后的原单位余项。",
+      "evidence": [
+        {
+          "scope": "衔接判据｜§§1–4, (4)–(7)",
+          "proof_path": "work/outputs/theory/A3_growth.md",
+          "proof_sha256": "fdc87ec0b9cbeb64ade7645900e5d9f085c9263bfa3b82fc3a460b17fcdca6d0",
+          "review_paths": [
+            "work/outputs/reviews/fifth_equation_audit_A3_4.json",
+            "work/outputs/reviews/fifth_adversarial_audit_A3.4.json"
+          ]
+        },
+        {
+          "scope": "第一档唯一例外｜§2",
+          "proof_path": "work/outputs/theory/A3_expanding_root_isolation.md",
+          "proof_sha256": "ba701080ca2493b2438aee45ef57e42b5c4e3a5548d57fc036c7862590b7e6d6",
+          "review_paths": [
+            "work/outputs/reviews/sixth_equation_audit_A3_root_isolation.json",
+            "work/outputs/reviews/sixth_adversarial_audit_A3_4_k1.json"
+          ]
+        },
+        {
+          "scope": "第二至六档｜有限前缀、主系数、并列点、闭区间零点有限",
+          "proof_path": "work/outputs/theory/A3_expanding_higher_lag_roots.md",
+          "proof_sha256": "a0e7f18562df99e03c5c29db75e49edbe05d6313e98e059c36c8ba960bd3458f",
+          "review_paths": [
+            "work/outputs/reviews/eighth_equation_audit_A3_higher.json"
+          ]
+        },
+        {
+          "scope": "第七档｜第七档有理排除",
+          "proof_path": "work/outputs/theory/A3_expanding_near_one.md",
+          "proof_sha256": "cf52f1e17c09bc1ecc1e99ee8ef13ff8e3363e6f5b6f1a776912c4a135110622",
+          "review_paths": [
+            "work/outputs/reviews/tenth_equation_audit_A3_k7.json"
+          ]
+        },
+        {
+          "scope": "第八档｜§6，仅此节的整档结论",
+          "proof_path": "work/outputs/theory/A3_expanding_k_ge_8.md",
+          "proof_sha256": "1208a16203382f93eef867a9283eef9be094f2c34855f4c86a466f34401e3b26",
+          "review_paths": [
+            "work/outputs/reviews/eleventh_equation_audit_A3_k8.json"
+          ]
+        },
+        {
+          "scope": "第九档｜§5；原逐式两段、原静态对抗、原执行端 11/11 复算依次读取；§6 一般逐级公式未由本组签署",
+          "proof_path": "work/outputs/theory/A3_expanding_two_scale_separation.md",
+          "proof_sha256": "291887a358cfad692c33e89d965322c272a8e03539d2d0b795b89a134adbc167",
+          "review_paths": [
+            "work/outputs/reviews/twentieth_equation_audit_A3_k9.json",
+            "work/outputs/reviews/twentieth_adversarial_audit_A3_k9.json",
+            "work/outputs/reviews/A3_k9_segmented_recompute.json"
+          ]
+        },
+        {
+          "scope": "共零必要界｜(A)–(D)；充分近一",
+          "proof_path": "work/outputs/theory/A3_near_one_common_zero_analytic.md",
+          "proof_sha256": "e3fa0f099a0de95a9238d68a94303ab34dcffba6a1561d8858aa257f9e70102e",
+          "review_paths": [
+            "work/outputs/reviews/nineteenth_equation_audit_A3_common_zero.json",
+            "work/outputs/reviews/nineteenth_adversarial_audit_A3_common_zero.json"
+          ]
+        },
+        {
+          "scope": "带符号缩减｜§§1–4, (1)–(3)，实际前向差的严格下界仍缺",
+          "proof_path": "work/outputs/theory/A3_near_one_signed_separation.md",
+          "proof_sha256": "5b64c225554d004fb2ce66c66c906424018d5fda540c272a8e7f25b20f4ee994",
+          "review_paths": [
+            "work/outputs/reviews/twentieth_equation_audit_A3_signed.json",
+            "work/outputs/reviews/twentieth_adversarial_audit_A3_signed.json"
+          ]
+        },
+        {
+          "scope": "第十档内闭区间｜§§1–4，48 节点和 47 层差分，连续插值及无限尾",
+          "proof_path": "work/outputs/theory/A3_beyond_k9_signed_gap.md",
+          "proof_sha256": "c39d48d9dd074c2a68cda914ab9522176f1030b0c99b080a9abe953b3c2a4747",
+          "review_paths": [
+            "work/outputs/reviews/twentyfifth_equation_audit_A3_k10_interval.json",
+            "work/outputs/reviews/twentyfifth_adversarial_audit_A3_k10_interval.json"
+          ]
+        },
+        {
+          "scope": "第十档下端作者稿｜§§1–3，10^-40 宽的下端盒；作者稿，未双审；不在父行 required_artifacts 中",
+          "proof_path": "work/outputs/theory/A3_k10_band_partition.md",
+          "proof_sha256": "32829f91dc64c0e04bbc7a68446cd103537008204aeba36ad6e20c3d757cb82c",
+          "review_paths": []
+        }
+      ],
+      "certificate_paths": [
+        "work/outputs/checks/A3_k9_transition_certificate.py",
+        "work/outputs/reviews/A3_k9_segmented_recompute.json",
+        "work/outputs/theory/A3_beyond_k9_signed_gap.md",
+        "work/outputs/theory/A3_k10_band_partition.md"
+      ]
+    },
+    {
+      "task_id": "A-L2.3",
+      "ledger_status": "PARTIAL",
+      "question_sha256": "545349d87ac7d7d684c7562995c7007311256c317bdc3f04c5cce6ce44787fd5",
+      "latest_paths": [
+        "work/outputs/theory/A_L2_A1_fixed_orbit_lower_envelope_failover.md",
+        "work/outputs/theory/A_L2_A1_algebraic_endpoint.md",
+        "work/outputs/theory/A_L2_frozen_sigma3_all_integer_envelope.md",
+        "work/outputs/theory/A_L2_two_frequency_target_tail_remainders.md"
+      ],
+      "pending_review_paths": [],
+      "first_unresolved": "在固定 A1 的真实主谱上联合控制同一 Bessel 质量带的物理角秩和径向中心，以匹配低谷上下端。另判 inf_Q Q²d(Q)>0 或构造其为零的无界 Q_j；其他固定可行参数组的显式匹配须另证。",
+      "evidence": [
+        {
+          "scope": "截断与有限窗｜质量阈值、窗长及容差",
+          "proof_path": "work/outputs/theory/A_L2_SHARPNESS.md",
+          "proof_sha256": "b52b5e9b41c6aa575d182622773f0230475def8ead7050829c7b458f9ca301d5",
+          "review_paths": [
+            "work/outputs/reviews/seventh_equation_audit_A_L2_sharpness.json",
+            "work/outputs/reviews/seventh_adversarial_audit_A_L2_3_sharpness.json"
+          ]
+        },
+        {
+          "scope": "真正全谱尾｜(1)–(4)、(7)–(9)、§§5–6",
+          "proof_path": "work/outputs/theory/A_L2_two_frequency_target_tail_remainders.md",
+          "proof_sha256": "ffa9cc65a1b60aead0f7c668b1510354ae3b6a0dddf7bbc11bd14f6952051301",
+          "review_paths": [
+            "work/outputs/reviews/twelfth_equation_audit_A_L2_3_full_spectrum.json",
+            "work/outputs/reviews/twelfth_adversarial_audit_A_L2_3_full_spectrum.json"
+          ]
+        },
+        {
+          "scope": "冻结组峰值与其他组算术和｜§§2–7、(6)–(10)；正截线余量另验",
+          "proof_path": "work/outputs/theory/A_L2_sigma_gt_two_arithmetic_failover.md",
+          "proof_sha256": "176ccfb22e4c24362ab18a51451b52afab13ff87d707eda8a3ffa341f1cf40ff",
+          "review_paths": [
+            "work/outputs/reviews/fifteenth_equation_audit_A_L2_3_frozen_sigma3.json",
+            "work/outputs/reviews/fifteenth_adversarial_audit_A_L2_3_frozen_sigma3.json"
+          ]
+        },
+        {
+          "scope": "指定组全整数｜命题 (1) 及两类时间量词",
+          "proof_path": "work/outputs/theory/A_L2_frozen_sigma3_all_integer_envelope.md",
+          "proof_sha256": "0c4a5bfad0de04d1f44d5cd702f53d7e979f7e7d545cee31903939fdcc6d7098",
+          "review_paths": [
+            "work/outputs/reviews/sixteenth_equation_audit_A_L2_3_all_integer_sigma3.json",
+            "work/outputs/reviews/sixteenth_adversarial_audit_A_L2_3_all_integer_sigma3.json"
+          ]
+        },
+        {
+          "scope": "固定 A1 临界归约｜(1)–(6)；第 37 行标签以 BZ_t=x_(t+1) 为准",
+          "proof_path": "work/outputs/theory/A_L2_A1_algebraic_endpoint.md",
+          "proof_sha256": "fe8a2560febeaabc06be238cfc7955f852eb21db692205cb6e3cc7e51aa60487",
+          "review_paths": [
+            "work/outputs/reviews/seventeenth_equation_audit_BP3_A1.json",
+            "work/outputs/reviews/seventeenth_adversarial_audit_BP3_A1.json"
+          ]
+        },
+        {
+          "scope": "固定 A1 低谷｜(1)–(8)、§4；第 138 行哈希见对抗回执 R1",
+          "proof_path": "work/outputs/theory/A_L2_A1_fixed_orbit_lower_envelope_failover.md",
+          "proof_sha256": "164e245411911bdfab09f0d8710ec340f9d8209d158f680f9d08e02caaf7b86a",
+          "review_paths": [
+            "work/outputs/reviews/eighteenth_equation_audit_A1_lower_envelope.json",
+            "work/outputs/reviews/eighteenth_adversarial_audit_A1_lower_envelope.json"
+          ]
+        },
+        {
+          "scope": "时间窗依赖｜§§1–2；第十八轮对低包络稿 §4 使用的时间窗论证有明确复核",
+          "proof_path": "work/outputs/theory/A_L2_fixed_orbit_log_time_valleys.md",
+          "proof_sha256": "67fb3506c9dc58f07ba62d59450d8f26e7eb31ff6a28d152836b9dc1120b07f4",
+          "review_paths": [
+            "work/outputs/reviews/eighteenth_equation_audit_A1_lower_envelope.json",
+            "work/outputs/reviews/eighteenth_adversarial_audit_A1_lower_envelope.json"
+          ]
+        }
+      ],
+      "certificate_paths": [
+        "work/outputs/checks/A_L2_physical_lower_bounds.md",
+        "work/outputs/checks/A_L2_truncation_comparison.md",
+        "work/outputs/checks/A_L2_window_constants.md"
+      ]
+    }
+  ]
+}

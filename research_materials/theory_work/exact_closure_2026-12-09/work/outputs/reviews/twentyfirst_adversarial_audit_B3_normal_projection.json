@@ -1,0 +1,64 @@
+{
+  "reviewer_id": "chat_023e0761-85a1-00f4-6cdf-bac40e7a7932",
+  "reviewer_model": "openai/gpt-6.2-sol",
+  "review_role": "adversarial_audit",
+  "independence_confirmed": true,
+  "covered_questions": {
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "question_sha256": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8",
+  "question_hash_source": "冻结登记值，由父会话提供",
+  "answers_original_contract": false,
+  "verdict": "NEEDS_REVISION",
+  "subtheorem_verdict": "PASS",
+  "reviewed_artifacts": {
+    "outputs/theory/B3_nonconformal_schur_extrapolation.md": "c04420aae2eaaf1070e5fce013e5089a781bc199062db8f023907efa55b0536e",
+    "outputs/theory/B3_fixed_nonconformal_ridge_decay.md": "3d2649f86b37f346138236c29e1fe7006b14393b3735331157f3f878bfe0b458"
+  },
+  "review_scope": [
+    {
+      "path": "outputs/theory/B3_nonconformal_schur_extrapolation.md",
+      "lines_read": ["1-88"],
+      "matches_requested_hash": true
+    },
+    {
+      "path": "outputs/theory/B3_fixed_nonconformal_ridge_decay.md",
+      "lines_read": ["14-37", "55-87"],
+      "scope": "实际伴随、高角色界、低角色对偶与 Schur 接口"
+    }
+  ],
+  "parent_conclusion": {
+    "question_id": "B3.6",
+    "verdict": "NEEDS_REVISION",
+    "reason": "固定实例真实横向投影的 o(K^-2) 尚未建立；有限理想证书的残量也没有衰减证明，因而没有闭合真实加权岭极限。"
+  },
+  "subtheorem_conclusion": {
+    "verdict": "PASS",
+    "verified": "切向分部积分、Schur 与带符号横向投影的渐近等价、有限理想充分上界和全 Fock 空间的零迹障碍成立。",
+    "implication": "有限距离的 o(K_-^-2) 足以推出横向投影的 o(K^-2)；后者与实际 Schur 外推范数的 o(K^-2) 等价，并单向推出真实加权岭极限。",
+    "scope_limit": "零迹反例不属于 E；有限充分证书没有反向蕴含，且不证明实际衰减。"
+  },
+  "checks": [
+    {
+      "topic": "切向分部积分",
+      "status": "VERIFIED",
+      "finding": "环面无边界，负号和 η 的导数均保留。实际 P* 的积分权重为 η，不需要额外 d_G；实际高角色界一致控制切向配对。"
+    },
+    {
+      "topic": "Schur 与带符号横向投影",
+      "status": "VERIFIED",
+      "finding": "残量 Gram 的对偶范数就是实际投影范数。第二变量线性的约定只造成配对共轭，绝对值不变。直接目标项与切向项均为阶乘尺度误差。"
+    },
+    {
+      "topic": "有限理想充分证书",
+      "status": "VERIFIED",
+      "finding": "次数受控的消去与 Laurent 角色独立性给有限理想。截断低角色与理想正交，低角色对偶关系在 N≥m_0 时保留。N=2m_0 时两处尾误差足够小，但未估计最小二乘残量的实际速率。"
+    },
+    {
+      "topic": "零迹反例适用范围",
+      "status": "VERIFIED",
+      "finding": "给定零迹向量的横向导数积分严格为正，否定全 Fock 迹范数估计。该向量在 ker P，而 E 在其正交补，不能作为 Schur 衰减的反例。"
+    }
+  ],
+  "blocking_gap_for_parent": "建立实际横向投影（等价地实际 Schur 外推范数）的 o(K^-2)，例如证明有限距离的充分衰减，或直接证明真实加权岭极限。"
+}

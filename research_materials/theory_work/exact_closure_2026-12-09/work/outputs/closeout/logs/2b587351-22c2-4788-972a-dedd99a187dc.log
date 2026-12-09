@@ -1,0 +1,109 @@
+::orx:: {"plan": [{"phase": "ramp-propagation", "of": 12288, "unit": "integer layers"}]}
+::orx:: {"phase": "ramp-propagation", "step": 128, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 256, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 384, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 512, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 640, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 768, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 896, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 1024, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 1152, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 1280, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 1408, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 1536, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 1664, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 1792, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 1920, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 2048, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 2176, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 2304, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 2432, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 2560, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 2688, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 2816, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 2944, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 3072, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 3200, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 3328, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 3456, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 3584, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 3712, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 3840, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 3968, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 4096, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 4224, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 4352, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 4480, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 4608, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 4736, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 4864, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 4992, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 5120, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 5248, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 5376, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 5504, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 5632, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 5760, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 5888, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 6016, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 6144, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 6272, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 6400, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 6528, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 6656, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 6784, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 6912, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 7040, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 7168, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 7296, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 7424, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 7552, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 7680, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 7808, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 7936, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 8064, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 8192, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 8320, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 8448, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 8576, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 8704, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 8832, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 8960, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 9088, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 9216, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 9344, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 9472, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 9600, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 9728, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 9856, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 9984, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 10112, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 10240, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 10368, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 10496, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 10624, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 10752, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 10880, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 11008, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 11136, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 11264, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 11392, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 11520, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 11648, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 11776, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 11904, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 12032, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 12160, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "ramp-propagation", "step": 12288, "of": 12288, "unit": "integer layers", "m": {"prefixes_enclosed": 12}}
+{"T": 64, "terminal_phase": 3, "depths": 12288, "dense_peak": ["3.161893718046426811", "3.161893718046426812"], "candidate_layer": 9, "fixed_point_abs": ["3.125014014969182084", "3.125014014969182085"], "later_upper": "3.125014014969182085", "all_depth_upper": "3.161893718046426812"}
+{"T": 65, "terminal_phase": 0, "depths": 12288, "dense_peak": ["2.202819854341630289", "2.202819854341630290"], "candidate_layer": 2, "fixed_point_abs": ["1.670153257095471954", "1.670153257095471955"], "later_upper": "1.670153257095471955", "all_depth_upper": "2.202819854341630290"}
+{"T": 66, "terminal_phase": 1, "depths": 12288, "dense_peak": ["3.143785144512618189", "3.143785144512618190"], "candidate_layer": 10, "fixed_point_abs": ["3.125014014970220706", "3.125014014970220707"], "later_upper": "3.125014014970220707", "all_depth_upper": "3.143785144512618190"}
+{"T": 67, "terminal_phase": 2, "depths": 12288, "dense_peak": ["2.240981012517753076", "2.240981012517753077"], "candidate_layer": 1, "fixed_point_abs": ["1.670153257094238040", "1.670153257094238041"], "later_upper": "1.670153257094238041", "all_depth_upper": "2.240981012517753077"}
+{"T": 256, "terminal_phase": 3, "depths": 12288, "dense_peak": ["3.137261405621128634", "3.137261405621128635"], "candidate_layer": 7, "fixed_point_abs": ["3.125014014970961282", "3.125014014970961283"], "later_upper": "3.125014014970961283", "all_depth_upper": "3.137261405621128635"}
+{"T": 257, "terminal_phase": 0, "depths": 12288, "dense_peak": ["2.260270713762869779", "2.260270713762869780"], "candidate_layer": 1, "fixed_point_abs": ["1.670153257093349933", "1.670153257093349934"], "later_upper": "1.670153257093349934", "all_depth_upper": "2.260270713762869780"}
+{"T": 258, "terminal_phase": 1, "depths": 12288, "dense_peak": ["3.130563444191695187", "3.130563444191695188"], "candidate_layer": 17, "fixed_point_abs": ["3.125014014970961282", "3.125014014970961283"], "later_upper": "3.125014014970961283", "all_depth_upper": "3.130563444191695188"}
+{"T": 259, "terminal_phase": 2, "depths": 12288, "dense_peak": ["2.270188220810291153", "2.270188220810291154"], "candidate_layer": 1, "fixed_point_abs": ["1.670153257093349933", "1.670153257093349934"], "later_upper": "1.670153257093349934", "all_depth_upper": "2.270188220810291154"}
+{"T": 1021, "terminal_phase": 0, "depths": 12288, "dense_peak": ["2.275317916276287622", "2.275317916276287623"], "candidate_layer": 1, "fixed_point_abs": ["1.670153257093349933", "1.670153257093349934"], "later_upper": "1.670153257093349934", "all_depth_upper": "2.275317916276287623"}
+{"T": 1022, "terminal_phase": 1, "depths": 12288, "dense_peak": ["3.129585474830922673", "3.129585474830922674"], "candidate_layer": 13, "fixed_point_abs": ["3.125014014970961282", "3.125014014970961283"], "later_upper": "3.125014014970961283", "all_depth_upper": "3.129585474830922674"}
+{"T": 1023, "terminal_phase": 2, "depths": 12288, "dense_peak": ["2.277817014555341621", "2.277817014555341622"], "candidate_layer": 1, "fixed_point_abs": ["1.670153257093349933", "1.670153257093349934"], "later_upper": "1.670153257093349934", "all_depth_upper": "2.277817014555341622"}
+{"T": 1024, "terminal_phase": 3, "depths": 12288, "dense_peak": ["3.131949257001051690", "3.131949257001051691"], "candidate_layer": 13, "fixed_point_abs": ["3.125014014970961282", "3.125014014970961283"], "later_upper": "3.125014014970961283", "all_depth_upper": "3.131949257001051691"}

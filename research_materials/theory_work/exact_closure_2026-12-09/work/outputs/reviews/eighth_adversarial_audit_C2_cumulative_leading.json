@@ -1,0 +1,32 @@
+{
+  "reviewer_id": "chat_3139a9b3-b15e-cc03-a3e0-ecf50b175aaa",
+  "review_role": "adversarial_audit",
+  "verdict": "PASS",
+  "independence_confirmed": true,
+  "answers_original_contract": false,
+  "covered_questions": {
+    "C2.6": "b5f47a730eef68e82f7a82bbee2c91f60d01cbc10732f4002ab4a332ff3bffa2"
+  },
+  "reviewed_artifacts": {
+    "outputs/theory/C2_cumulative_leading_term.md": "ea842f702771aa0227ccbcf179859717c999fd73d6c5971f5e7ab4218afdac77",
+    "outputs/theory/C2_discounted_second_moment.md": "3fea92119026dbd7a0a012425f62a0e05b0932c81740751053439de0afa438bc",
+    "outputs/theory/C2_logarithmic_sharpness_bounds.md": "dd6a15e17711836f4fd9216709f038aeab74f72fe92ef0d8230c70de8251b3ee",
+    "outputs/theory/C2_cumulative_actual_error.md": "0e0b26664122571df40dbd2bdb9f6c99a7df59d31f56a2d339df888e883355a5",
+    "outputs/theory/C2_sharpness.md": "ba6e0376150e07f877a06605045bfee6b60b4a7366620930159955b4e193f184"
+  },
+  "review_note_path": "outputs/reviews/eighth_adversarial_audit_C2_cumulative_leading.md",
+  "review_note_sha256": "f13a0e270515940620179ea208e86a5cb1bc8ba005be6c5d5064d6dd68f145c5",
+  "unresolved_findings": [],
+  "review_scope": "cumulative_leading_term_only",
+  "certified_subclaim": "For every fixed even p=2d, R_0>0, and nonzero physical first-order readout, the true squared-error cumulative sum has the stated sharp leading coefficient a_0/[R_0^2(d+1)(d!)^2] on the stated logarithmic scale.",
+  "remaining_parent_work": "The pointwise C2.6 scale and its logarithmic corrections remain open.",
+  "author_ids": [
+    "chat_2cb37310-a5a6-49fd-b3a9-de6b086abaab",
+    "chat_c3b3d7f3-0f3a-4ed4-9039-55477d1586c6"
+  ],
+  "verified_worktree_head": "da55a1387b638aecd6501b41c5520513ee90014c",
+  "frozen_inputs": {
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/C_L3_L4_ALL_REMAINING.md": "e70f97b9acc382eb4eba251929034e64096ea85e1578568a6f4a8c94fa83feb3"
+  }
+}

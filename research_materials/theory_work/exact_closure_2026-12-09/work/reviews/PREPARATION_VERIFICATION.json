@@ -1,0 +1,12 @@
+{
+  "status": "PREPARATION_CHECKS_ONLY",
+  "research_questions_proved": 0,
+  "synthetic_gate_tests_passed": 26,
+  "synthetic_package_tests_passed": 4,
+  "round2_inputs_compared": 224,
+  "round2_input_mismatches": [],
+  "registered_questions": 62,
+  "initial_research_state": "NOT_STARTED",
+  "task_card_hash_mismatches": [],
+  "register_sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740"
+}

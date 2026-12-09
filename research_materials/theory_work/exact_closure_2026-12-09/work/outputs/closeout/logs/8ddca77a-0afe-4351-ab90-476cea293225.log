@@ -1,0 +1,10 @@
+::orx:: {"plan": [{"phase": "physical-moments", "of": 5}]}
+::orx:: {"phase": "physical-moments", "step": 1, "of": 5}
+{"grid": 192, "depth": 48, "threshold": 0.04, "grid_norm_squared": 3.1654247133691e-10, "grid_moment": -5.1229252936284616e-12, "grid_state_error_upper": 5.3745056839095604e-11, "radius": 2.8226640122897962e-14, "interval": [-5.15115193375136e-12, -5.094698653505563e-12], "sign_certified_negative": true}
+::orx:: {"phase": "physical-moments", "step": 2, "of": 5, "m": {"certificates_checked": 1}}
+{"grid": 192, "depth": 48, "threshold": 0.025, "grid_norm_squared": 3.1654247133691e-10, "grid_moment": -3.7478822357481147e-13, "grid_state_error_upper": 5.3745056839095604e-11, "radius": 1.8771911031698424e-14, "interval": [-3.935601346065099e-13, -3.5601631254311303e-13], "sign_certified_negative": true}
+::orx:: {"phase": "physical-moments", "step": 3, "of": 5, "m": {"certificates_checked": 2}}
+{"grid": 192, "depth": 96, "threshold": 0.04, "grid_norm_squared": 3.829811013302078e-11, "grid_moment": -7.695746867173502e-13, "grid_state_error_upper": 5.427054927968929e-11, "radius": 2.664184255941372e-14, "interval": [-7.962165292767639e-13, -7.429328441579365e-13], "sign_certified_negative": true}
+::orx:: {"phase": "physical-moments", "step": 4, "of": 5, "m": {"certificates_checked": 3}}
+{"grid": 192, "depth": 96, "threshold": 0.025, "grid_norm_squared": 3.829811013302078e-11, "grid_moment": -1.951030347220385e-13, "grid_state_error_upper": 5.427054927968929e-11, "radius": 1.7187113468214187e-14, "interval": [-2.122901481902527e-13, -1.779159212538243e-13], "sign_certified_negative": true}
+::orx:: {"phase": "physical-moments", "step": 5, "of": 5, "m": {"certificates_checked": 4}}

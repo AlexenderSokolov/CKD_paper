@@ -1,0 +1,37 @@
+{
+  "reviewer_id": "chat_3139a9b3-b15e-cc03-a3e0-ecf50b175aaa",
+  "review_role": "adversarial_audit",
+  "verdict": "PASS",
+  "independence_confirmed": true,
+  "answers_original_contract": false,
+  "covered_questions": {
+    "A2.3-pointwise": "fa1073d2ca156be9e07e292b894ed8f7beadd2b3958d2000bfb0c5ff63e04282",
+    "A2.3-uniform": "563354662c2ab2ef6f52156bea4ab6c1fc4e04468e76149bea497265b521af68",
+    "A-L2.3": "545349d87ac7d7d684c7562995c7007311256c317bdc3f04c5cce6ce44787fd5"
+  },
+  "reviewed_artifacts": {
+    "outputs/theory/A_LOCAL_HARDY_ENDPOINT.md": "5f96ce40dfb92a4fd7ed091212b4665a0f7eb575830247c027c8866844cb5536",
+    "outputs/theory/A_LOCAL_HARDY_PHYSICAL_LOWER.md": "6dd3172c20604f59642ddf78a5fe5631e33c61805ee89c17aaf99b04c612aab1",
+    "outputs/theory/A2.md": "a52ab25d3ee433f29f558b6feff305ff60a0a3f56b8daf4b86ba5ea3816fcd20",
+    "outputs/theory/A_L2_SHARPNESS.md": "b52b5e9b41c6aa575d182622773f0230475def8ead7050829c7b458f9ca301d5",
+    "outputs/baseline/SMALL_DIVISOR_ERRATUM.md": "4e0d49f07e8b7f422ea3598544a88f73b33c396df342dc05b0e75ad2b4084ddb",
+    "outputs/baseline/L1_CANONICAL_ERRATUM.md": "eae462c9d3ef2fccfeefd0a35bda00ed7d4797e9c90b3665819db389d4dd2645",
+    "outputs/reviews/eighth_equation_audit_A_Hardy_endpoint.json": "6433d844b393cfcd33504d6e0c7988c6d344045a002bfa03b90f2f08927baaab",
+    "outputs/reviews/eighth_equation_audit_A_Hardy_endpoint.md": "5eabe4dde6c87874a0d501c69c3cd96352cf31c4238e130d056dd6603a5fd84b",
+    "outputs/checks/A_L2_physical_lower_bounds.md": "6731020883af4334d51341f2fbcebbe54bf9b87f647bfd39a5892191889b6f52"
+  },
+  "review_note_path": "outputs/reviews/eighth_adversarial_audit_A_Hardy_endpoint.md",
+  "review_note_sha256": "8120dd2f9d031630cae152763417ca975ac59767f806873d095c2dc572ea5822",
+  "unresolved_findings": [],
+  "review_scope": "endpoint_subclaim_only",
+  "certified_subclaim": "A fixed physical trajectory in each stated one- and two-frequency class has squared Hardy tail at least c*(log N/log log N)^2/N on a strictly increasing subsequence, disproving a pure O(1/N) upper bound at those trajectories and for the containing fixed classes.",
+  "remaining_parent_work": "Matching logarithmic rates in the three parent questions remain open.",
+  "author_ids": [
+    "chat_2cb37310-a5a6-49fd-b3a9-de6b086abaab"
+  ],
+  "verified_worktree_head": "da55a1387b638aecd6501b41c5520513ee90014c",
+  "frozen_inputs": {
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/A_L1_L2_ALL_REMAINING.md": "a0349d35f28a6b4b387a4add98354ede3f41ebca27d7d36b8246a7cb92aeab72"
+  }
+}

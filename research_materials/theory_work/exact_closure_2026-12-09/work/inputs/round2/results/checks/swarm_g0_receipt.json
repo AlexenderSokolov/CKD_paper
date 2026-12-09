@@ -1,0 +1,90 @@
+{
+  "observed_utc": "2026-12-07T06:15:27.292017+00:00",
+  "swarm_id": "swarm_c387b76a-24f7-41d4-9b68-04be48bd0672",
+  "proposed": {
+    "timeLimitMs": 7200000,
+    "maxConcurrentRuns": 2,
+    "computeBackend": "local_job",
+    "spendLimitUsd": 25.0,
+    "computeSpendLimitUsd": 0.0,
+    "assignReviewers": false,
+    "autoPostRuns": true,
+    "allowModelSwap": null
+  },
+  "proposed_agents": [
+    {
+      "harness": "antigravity",
+      "model": "gemini-pro-orchestrator-neon",
+      "count": 1
+    },
+    {
+      "harness": "antigravity",
+      "model": "claude-opus-5-5-high",
+      "count": 1
+    },
+    {
+      "harness": "codex",
+      "model": "gpt-6.2-astra",
+      "count": 1
+    }
+  ],
+  "launch_and_stop_receipt": {
+    "status": "stopped",
+    "startedAt": 1796623647006,
+    "endsAt": 1796645247006,
+    "endedAt": 1796623990841,
+    "stopReason": "CKD exact G0: actual hard limit 360 min differed from the approved 120 min; research not released",
+    "checkinIntervalMs": 3600000
+  },
+  "started_config": {
+    "timeLimitMs": 21600000,
+    "maxConcurrentRuns": 2,
+    "computeBackend": "local_job",
+    "spendLimitUsd": null,
+    "computeSpendLimitUsd": null,
+    "assignReviewers": false,
+    "autoPostRuns": true,
+    "allowModelSwap": true
+  },
+  "goal_matches_proposal": true,
+  "kickoff_notes_match_proposal": true,
+  "actual_members": [
+    {
+      "name": "quartz",
+      "harness": "claude-code",
+      "model": "opus"
+    },
+    {
+      "name": "prism",
+      "harness": "claude-code",
+      "model": "fable"
+    },
+    {
+      "name": "cobalt",
+      "harness": "codex",
+      "model": "gpt-6.2-sol"
+    }
+  ],
+  "tracked_swarm_runs": 0,
+  "swarm_board_events": [
+    {
+      "id": 129,
+      "author_kind": "user",
+      "created_at_ms": 1796623647008
+    },
+    {
+      "id": 130,
+      "author_kind": "member",
+      "created_at_ms": 1796623927485
+    },
+    {
+      "id": 131,
+      "author_kind": "system",
+      "created_at_ms": 1796623990841
+    }
+  ],
+  "observed_spend": {
+    "agentsUsd": 0.329857,
+    "computeUsd": 0.0
+  }
+}

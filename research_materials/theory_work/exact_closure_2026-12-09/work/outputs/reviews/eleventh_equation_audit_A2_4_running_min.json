@@ -1,0 +1,23 @@
+{
+  "reviewer_id": "chat_ddf639ce-0557-1558-dd10-3d5870bcd20f",
+  "review_role": "equation_audit",
+  "verdict": "PASS",
+  "independence_confirmed": true,
+  "answers_original_contract": true,
+  "covered_questions": {
+    "A2.4": "775e54f7b084e521665f5f85798b3526bbcff627dadfd281b119af82464943b1"
+  },
+  "reviewed_artifacts": {
+    "outputs/theory/A2.md": "a52ab25d3ee433f29f558b6feff305ff60a0a3f56b8daf4b86ba5ea3816fcd20",
+    "outputs/theory/A2_edge_and_integer_contracts.md": "7578693aec6164a769e6f952a781ce09c4b2d253b9f2e32a4a3584edea23f980",
+    "outputs/theory/A2_single_frequency_upper.md": "c788d2d900bc4a61fca1e8691c0c01ce027707469fde88a17693bf3610ea6da6",
+    "outputs/checks/A2_integer_certificate.md": "b919b136c18824e11309431ca932ab81340ec3da1b25e86bb7be31da501c7674",
+    "outputs/checks/A2_factorial_inversion.md": "b815194cfd18fdb11a4a2733001d06ae71b3c7d6bf85b80473da074b43fbfbc6",
+    "outputs/checks/A2_near_resonance_witness.md": "6641af6f0b27faa9ecfab9dcef111720ec9f6942cd8c4ee7a8952d28c24f5e1e",
+    "outputs/baseline/L1_CANONICAL_ERRATUM.md": "eae462c9d3ef2fccfeefd0a35bda00ed7d4797e9c90b3665819db389d4dd2645",
+    "outputs/theory/A_L2_ARITHMETIC.md": "919dee1c66f60ec06426691d5e96cddcde662054f839bb4de0e83d6b8a471314"
+  },
+  "review_note_path": "outputs/reviews/eleventh_equation_audit_A2_4_running_min.md",
+  "review_note_sha256": "a2e0f2f1f5c74d6db1cd4e51381ef722676a7535714c65f274d34ba466ec19fc",
+  "unresolved_findings": []
+}

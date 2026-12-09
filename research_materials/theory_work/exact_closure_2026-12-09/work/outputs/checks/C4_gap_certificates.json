@@ -1,0 +1,86 @@
+{
+  "author_id": "chat_2cb37310-a5a6-49fd-b3a9-de6b086abaab",
+  "formula_scope": "Every p>=1 and 0<rational lower<=rho<=1/(2*pi); see proof for all rho. Examples cover intervals indicated by their rho_lower.",
+  "witness": "normalized product of two shifted sines divided by J removable negative simple zeros",
+  "factorial_bound": "k! <= e*sqrt(k)*(k/e)^k",
+  "examples": [
+    {
+      "p": 2,
+      "rho_lower": "1/8",
+      "d": 1,
+      "J": 2,
+      "u": "26",
+      "K": 26,
+      "norm_sq_finite_upper": "6937533749374303909820828920831728",
+      "norm_sq_infinite_tail_upper": "131609088/25",
+      "norm_sq_upper": "173438343734357597745520723152402288/25",
+      "normalized_target_gap_sq_lower": "25/173438343734357597745520723152402288"
+    },
+    {
+      "p": 2,
+      "rho_lower": "7/44",
+      "d": 1,
+      "J": 2,
+      "u": "143/7",
+      "K": 21,
+      "norm_sq_finite_upper": "386816894275914021494511864875376/117649",
+      "norm_sq_infinite_tail_upper": "30107635272/12005",
+      "norm_sq_upper": "1934084471379570107474034598505208/588245",
+      "normalized_target_gap_sq_lower": "588245/1934084471379570107474034598505208"
+    },
+    {
+      "p": 4,
+      "rho_lower": "1/8",
+      "d": 2,
+      "J": 3,
+      "u": "42",
+      "K": 42,
+      "norm_sq_finite_upper": "842490858044713411778898022044304608481837218894018288",
+      "norm_sq_infinite_tail_upper": "1580841142272/41",
+      "norm_sq_upper": "34542125179833249882934818903816488947755327555495892080/41",
+      "normalized_target_gap_sq_lower": "41/34542125179833249882934818903816488947755327555495892080"
+    },
+    {
+      "p": 4,
+      "rho_lower": "7/44",
+      "d": 2,
+      "J": 3,
+      "u": "33",
+      "K": 33,
+      "norm_sq_finite_upper": "4247297196838226025157701315600870127546224",
+      "norm_sq_infinite_tail_upper": "11623211721",
+      "norm_sq_upper": "4247297196838226025157701315600881750757945",
+      "normalized_target_gap_sq_lower": "1/4247297196838226025157701315600881750757945"
+    },
+    {
+      "p": 8,
+      "rho_lower": "1/8",
+      "d": 4,
+      "J": 4,
+      "u": "58",
+      "K": 58,
+      "norm_sq_finite_upper": "102311694754140610447900651338380764112719639502087347762125911427668971248",
+      "norm_sq_infinite_tail_upper": "4098018614976512/19",
+      "norm_sq_upper": "1943922200328671598510112375429234518141673150539659607480396415144325430224/19",
+      "normalized_target_gap_sq_lower": "19/1943922200328671598510112375429234518141673150539659607480396415144325430224"
+    },
+    {
+      "p": 8,
+      "rho_lower": "7/44",
+      "d": 4,
+      "J": 4,
+      "u": "319/7",
+      "K": 46,
+      "norm_sq_finite_upper": "592735173138942038597666724410898142194749388095817146187203975175269586468303/7223155940142305296",
+      "norm_sq_infinite_tail_upper": "3431432361810683412512/86472015",
+      "norm_sq_upper": "8891027597084130578965000866163472132921240825736758779664115551241493128798497/108347339102134579440",
+      "normalized_target_gap_sq_lower": "108347339102134579440/8891027597084130578965000866163472132921240825736758779664115551241493128798497"
+    }
+  ],
+  "proof_sha256": {
+    "C4.md": "779ef79603dfceff3d53adbbe95906943be87e00887d53ab9f9a2bb9283420a9",
+    "C4_radial_interface.md": "77a40257552e2170bae76d61b740af5197621df8f51eee445d7f113246bb78d0",
+    "C4_irregular_regions.md": "8e2531267769128f2cdc2953ee0f0a9297fae6a1fe8c3902119031596c6f28e1",
+    "C4_critical.md": "84327517763442314a87df1c38654a02e15c2bf2b39b224dcdfc0d8d9f33fe46"
+  }
+}

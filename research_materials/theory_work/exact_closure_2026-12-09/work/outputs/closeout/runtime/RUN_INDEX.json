@@ -1,0 +1,1888 @@
+{
+  "data_scope": "Swarm board run IDs joined to live project run records; older project runs are excluded.",
+  "runs": [
+    {
+      "id": "8ddca77a-0afe-4351-ab90-476cea293225",
+      "experimentId": "2862015a-9162-4785-ab69-c4e9267934fe",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/b3_physical_spectral_sign.py",
+      "commitSha": "36c7bd9a9235683a84b417c7c878e598552e8b10",
+      "createdAt": 1796745553133,
+      "startedAt": 1796745554341,
+      "endedAt": 1796745792484,
+      "exitCode": 0,
+      "chatSessionId": "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "c2ec30bae61047b158592d49c4786f819813d919cf4701fb05aa02a71ceced9b",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        574,
+        578
+      ],
+      "original_log": "outputs/closeout/logs/8ddca77a-0afe-4351-ab90-476cea293225.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 1724,
+          "file": "E:\\openresearch\\run-logs\\8ddca77a-0afe-4351-ab90-476cea293225.log",
+          "ident": "810052295-281474977974883",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "030e62ce-5f2e-4ab3-9ae2-51b4a1bb1b06",
+      "experimentId": "9bd28e5f-9ee1-4948-93a1-0543eb28ef05",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/b3_physical_spectral_sign.py",
+      "commitSha": "c5058d76fee1dc5a01b5a3850167ff37d63f938b",
+      "createdAt": 1796744377131,
+      "startedAt": 1796744378386,
+      "endedAt": 1796744484011,
+      "exitCode": 0,
+      "chatSessionId": "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "7ccd98cd1eca967c90a4026a828f80684048b2491e905ec9f980f32ccfc4b7a3",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        557,
+        559
+      ],
+      "original_log": "outputs/closeout/logs/030e62ce-5f2e-4ab3-9ae2-51b4a1bb1b06.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 1536,
+          "file": "E:\\openresearch\\run-logs\\030e62ce-5f2e-4ab3-9ae2-51b4a1bb1b06.log",
+          "ident": "810052295-281474977969196",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "07c5c191-ac1e-4c7e-a54b-5fa1f539d1c7",
+      "experimentId": "679ad7e7-849f-42c5-ae39-22b81304af3e",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/b3_ordered_transition_arc.py",
+      "commitSha": "f1924d4ae5d0ba95b9c14d4a05ef2d93e48318e8",
+      "createdAt": 1796742146946,
+      "startedAt": 1796742148141,
+      "endedAt": 1796742156383,
+      "exitCode": 0,
+      "chatSessionId": "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "db05afc31a520cf6c4b2186937a59788c42c5140f709731ac362bc2f2cf56f4e",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        529,
+        530
+      ],
+      "original_log": "outputs/closeout/logs/07c5c191-ac1e-4c7e-a54b-5fa1f539d1c7.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 7201,
+          "file": "E:\\openresearch\\run-logs\\07c5c191-ac1e-4c7e-a54b-5fa1f539d1c7.log",
+          "ident": "810052295-281474977963481",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "ff8c5644-6f49-4144-8a00-b9de537e1440",
+      "experimentId": "b6ed20fe-3644-4524-a9c0-a4789976d33e",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/b3_ordered_transition_arc.py",
+      "commitSha": "62a1eb651abc8039fdf168a2513f387a140f0ba6",
+      "createdAt": 1796740172133,
+      "startedAt": 1796740173368,
+      "endedAt": 1796740180565,
+      "exitCode": 0,
+      "chatSessionId": "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "6063681b4f395c9f89ccdcbcf68d5d935229af432666a15508c1bd3381e0dcf9",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        514,
+        515
+      ],
+      "original_log": "outputs/closeout/logs/ff8c5644-6f49-4144-8a00-b9de537e1440.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 3892,
+          "file": "E:\\openresearch\\run-logs\\ff8c5644-6f49-4144-8a00-b9de537e1440.log",
+          "ident": "810052295-281474977957762",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "12a7ff76-0af5-43a7-bd69-0b8b3058a04c",
+      "experimentId": "d6a869b1-06f6-4dc2-8b76-7b51848e11e2",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a_l2_ordered_pole_model.py",
+      "commitSha": "2a1cd86d7356b6699164a2aa35c2493533fa6dfa",
+      "createdAt": 1796739550998,
+      "startedAt": 1796739552184,
+      "endedAt": 1796739585914,
+      "exitCode": 0,
+      "chatSessionId": "chat_c3b3d7f3-0f3a-4ed4-9039-55477d1586c6",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "c3e3cd01e816be9447909b48fe6bcfd440967cd2805e10b646f39501f001be7e",
+        "sourceSize": 284026880
+      },
+      "board_posts": [
+        505,
+        507
+      ],
+      "original_log": "outputs/closeout/logs/12a7ff76-0af5-43a7-bd69-0b8b3058a04c.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 9528,
+          "file": "E:\\openresearch\\run-logs\\12a7ff76-0af5-43a7-bd69-0b8b3058a04c.log",
+          "ident": "810052295-281474977952116",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "48520d0a-7ecb-4b71-a675-d169bf28f83a",
+      "experimentId": "79c7bb97-9a90-4147-a34e-267ebc005777",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a_l2_ordered_pole_model.py",
+      "commitSha": "9703e1f1a8e71bd77ebdf7e223833b6aee4579d3",
+      "createdAt": 1796739315172,
+      "startedAt": 1796739316352,
+      "endedAt": 1796739350072,
+      "exitCode": 0,
+      "chatSessionId": "chat_c3b3d7f3-0f3a-4ed4-9039-55477d1586c6",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "465347e851e364ad976335e1392b33eec8bc3ef3a1005cd37b53d91ec610d584",
+        "sourceSize": 284026880
+      },
+      "board_posts": [
+        497,
+        500
+      ],
+      "original_log": "outputs/closeout/logs/48520d0a-7ecb-4b71-a675-d169bf28f83a.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 10378,
+          "file": "E:\\openresearch\\run-logs\\48520d0a-7ecb-4b71-a675-d169bf28f83a.log",
+          "ident": "810052295-281474977946496",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "0b594e6f-f4f4-4444-8c2c-fc999ac4c2cf",
+      "experimentId": "ca2726e7-2526-487c-bade-9ac17667e539",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a_l2_ordered_pole_model.py",
+      "commitSha": "3c1b8fa278cfe772c43d95d72f843e8fd02851f6",
+      "createdAt": 1796738944424,
+      "startedAt": 1796738945589,
+      "endedAt": 1796738977311,
+      "exitCode": 0,
+      "chatSessionId": "chat_c3b3d7f3-0f3a-4ed4-9039-55477d1586c6",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "e67b98fc61a023e950e39850787c7e7c1897ed1782cb0948f72d256f34509089",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        491,
+        493
+      ],
+      "original_log": "outputs/closeout/logs/0b594e6f-f4f4-4444-8c2c-fc999ac4c2cf.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 7918,
+          "file": "E:\\openresearch\\run-logs\\0b594e6f-f4f4-4444-8c2c-fc999ac4c2cf.log",
+          "ident": "810052295-281474977940872",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "aff98d47-6839-49d0-9b5e-a7e4c4b67c81",
+      "experimentId": "aa3b280b-2afa-45f9-862c-c54abb5d74d0",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a_l2_a1_box_distance.py",
+      "commitSha": "6c3a048f86c5584258f25a4dba8e718ef2fdde91",
+      "createdAt": 1796738248045,
+      "startedAt": 1796738249425,
+      "endedAt": 1796738257673,
+      "exitCode": 0,
+      "chatSessionId": "chat_0d5643c9-f354-4eee-b085-c30986c72233",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "4740db58daf495326abcdc623d81bf9c5251414c75e4a703fba135947e53cd50",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        475,
+        476
+      ],
+      "original_log": "outputs/closeout/logs/aff98d47-6839-49d0-9b5e-a7e4c4b67c81.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 14492,
+          "file": "E:\\openresearch\\run-logs\\aff98d47-6839-49d0-9b5e-a7e4c4b67c81.log",
+          "ident": "810052295-281474977935221",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "2604b941-dd62-401a-96f7-98d7e989df91",
+      "experimentId": "4b17a59d-4fd5-4fe9-9b74-b188a21a230e",
+      "status": "failed",
+      "command": "python -B experiments/ckd_exact_closure_20261207/bp3_joint_harmonic_contraction.py",
+      "commitSha": "e3157de74732b6115889cfdcad795b9692449b07",
+      "createdAt": 1796720250996,
+      "startedAt": 1796720252375,
+      "endedAt": 1796720258550,
+      "exitCode": 2,
+      "chatSessionId": "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "f427cd84de72f55dc6b150584545734d3b67d9fcf0a37a68179eb27f89166f05",
+        "sourceSize": 43980800
+      },
+      "board_posts": [
+        441,
+        442
+      ],
+      "original_log": "outputs/closeout/logs/2604b941-dd62-401a-96f7-98d7e989df91.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 345,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\2604b941-dd62-401a-96f7-98d7e989df91.log",
+          "ident": "1310444375-844424937269344",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "7b89ee72-5a81-49a4-b1d1-f762b7eda307",
+      "experimentId": "5e59333c-8da6-4d5b-96a8-ac5c581315e6",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a_l2_single_orbit_peak_trough.py",
+      "commitSha": "589de9e4849a553669d50768017944843ae8a86e",
+      "createdAt": 1796718962631,
+      "startedAt": 1796718963875,
+      "endedAt": 1796718971123,
+      "exitCode": 0,
+      "chatSessionId": "chat_c3b3d7f3-0f3a-4ed4-9039-55477d1586c6",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "e8ce57b7fcf665573b399815e1dae38d0f6e2e727d982c38171bb21c6b78c83a",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        425,
+        426
+      ],
+      "original_log": "outputs/closeout/logs/7b89ee72-5a81-49a4-b1d1-f762b7eda307.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 1819,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\7b89ee72-5a81-49a4-b1d1-f762b7eda307.log",
+          "ident": "1310444375-281474983884951",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "37a47b36-d9d6-4a94-91b2-a54b9384e46b",
+      "experimentId": "b0aa390d-7ef3-4539-bcac-3ae871948021",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/bp3_joint_detuning_discrete_tail.py",
+      "commitSha": "6179b96888ab7f267477327f1e2f33791da4d293",
+      "createdAt": 1796718959422,
+      "startedAt": 1796718960634,
+      "endedAt": 1796718996549,
+      "exitCode": 0,
+      "chatSessionId": "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "3be54341adc5ba74f65d0b70124298391e8b69858b9032268ccbdbd9e15c1829",
+        "sourceSize": 284078080
+      },
+      "board_posts": [
+        424,
+        428
+      ],
+      "original_log": "outputs/closeout/logs/37a47b36-d9d6-4a94-91b2-a54b9384e46b.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 5310,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\37a47b36-d9d6-4a94-91b2-a54b9384e46b.log",
+          "ident": "1310444375-5066549587951944",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "b8970611-5d14-4db0-a617-22a8761d73e3",
+      "experimentId": "73805fc3-8ea2-4f63-9b8a-c8bba7458ff2",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a_l2_cubic_resonance_constants.py",
+      "commitSha": "fcbd8441516bb21a407b6b369dad6fccd6c1a080",
+      "createdAt": 1796718262605,
+      "startedAt": 1796718263911,
+      "endedAt": 1796718273088,
+      "exitCode": 0,
+      "chatSessionId": "chat_c3b3d7f3-0f3a-4ed4-9039-55477d1586c6",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "af5b3e9fa3c5f6e3067990849cda928ab87d386df3132f12c71b43b825f342d6",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        414,
+        415
+      ],
+      "original_log": "outputs/closeout/logs/b8970611-5d14-4db0-a617-22a8761d73e3.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 2913,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\b8970611-5d14-4db0-a617-22a8761d73e3.log",
+          "ident": "1310444375-281474983876587",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "868d1222-f160-4d71-a9fe-837388d9d8ac",
+      "experimentId": "430e8caa-79a5-425b-ab7a-d367c1c7cd62",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/bp3_volterra_stationary_profile.py",
+      "commitSha": "07653ee16246414bae461327db2644e67ad0a6a6",
+      "createdAt": 1796718243933,
+      "startedAt": 1796718245294,
+      "endedAt": 1796718259599,
+      "exitCode": 0,
+      "chatSessionId": "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "bfce0043b9922038a8a56f6e9596ae767a26834012f0729ceb2af30a5ccedbbb",
+        "sourceSize": 284078080
+      },
+      "board_posts": [
+        412,
+        413
+      ],
+      "original_log": "outputs/closeout/logs/868d1222-f160-4d71-a9fe-837388d9d8ac.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 6854,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\868d1222-f160-4d71-a9fe-837388d9d8ac.log",
+          "ident": "1310444375-3659174704358035",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "99aba1d6-518f-49ac-96ac-db2b9b526ed8",
+      "experimentId": "b06c837c-b720-4bdc-8b30-4c4fa0bd6960",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/bp3_volterra_detuning_limit.py",
+      "commitSha": "c3f29394332d592c40a6578c2d87a2a1ebcc49ca",
+      "createdAt": 1796717516448,
+      "startedAt": 1796717517850,
+      "endedAt": 1796717528058,
+      "exitCode": 0,
+      "chatSessionId": "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "4798928664f992aa3e67df51c290a57bb988a09b6cede554b41054bf5e537cd9",
+        "sourceSize": 284067840
+      },
+      "board_posts": [
+        405,
+        406
+      ],
+      "original_log": null,
+      "log_note": "No retained log at the run-log path at freeze time."
+    },
+    {
+      "id": "6e5a9031-8fb4-47b9-9ae4-4df0acb6e12b",
+      "experimentId": "8e12ce00-0425-4939-b22d-83a1c653658f",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a_l2_ordered_pole_model.py",
+      "commitSha": "0858ee9c552bd67f8e4d00dc85084400a6b94573",
+      "createdAt": 1796716851506,
+      "startedAt": 1796716852805,
+      "endedAt": 1796716896709,
+      "exitCode": 0,
+      "chatSessionId": "chat_c3b3d7f3-0f3a-4ed4-9039-55477d1586c6",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "d8b7ab791e9408e0c54cc3b87fcb8dd31fb2740432528fe80225b1e89e829b31",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        402,
+        403
+      ],
+      "original_log": "outputs/closeout/logs/6e5a9031-8fb4-47b9-9ae4-4df0acb6e12b.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 6333,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\6e5a9031-8fb4-47b9-9ae4-4df0acb6e12b.log",
+          "ident": "1310444375-7599824378294833",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "e7761513-c87f-4124-985c-cf2b3372a79b",
+      "experimentId": "3ddc117a-b4f9-4c22-a4a6-9e3af91a8d74",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/bp3_joint_detuning_prefix.py",
+      "commitSha": "7e110c94e7032aeda65fb4d53ee2ab09bc0a28fe",
+      "createdAt": 1796716437326,
+      "startedAt": 1796716438627,
+      "endedAt": 1796716493553,
+      "exitCode": 0,
+      "chatSessionId": "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "4454b4dbf9bfead0edf85c61a750d9fbd02bb4c47257a0b6fc26295f542fec7b",
+        "sourceSize": 284057600
+      },
+      "board_posts": [
+        395,
+        397
+      ],
+      "original_log": "outputs/closeout/logs/e7761513-c87f-4124-985c-cf2b3372a79b.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 8162,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\e7761513-c87f-4124-985c-cf2b3372a79b.log",
+          "ident": "1310444375-22517998137697436",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "2b587351-22c2-4788-972a-dedd99a187dc",
+      "experimentId": "2a9e976a-7eba-4801-abc4-2f978c18da4f",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/bp3_periodic_ramp_limit.py",
+      "commitSha": "b472080ca11a544546061f2b84a9c2692933f656",
+      "createdAt": 1796715964026,
+      "startedAt": 1796715965440,
+      "endedAt": 1796715982968,
+      "exitCode": 0,
+      "chatSessionId": "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "7f9ce0f656d2f9fd59899f08ab578e11a7e5c2c8e9b707574a44676b283a533f",
+        "sourceSize": 284057600
+      },
+      "board_posts": [
+        387,
+        388
+      ],
+      "original_log": "outputs/closeout/logs/2b587351-22c2-4788-972a-dedd99a187dc.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 15358,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\2b587351-22c2-4788-972a-dedd99a187dc.log",
+          "ident": "1310444375-562949960513622",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "f5bf013a-3865-4066-b8bb-b311f08c1003",
+      "experimentId": "e3f10b42-575e-472a-8fc2-9f14c1f82e38",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/bp3_near_fourth_resonance.py",
+      "commitSha": "34ddf4e95381a2115466932cc49642ddab7d9d7d",
+      "createdAt": 1796715449504,
+      "startedAt": 1796715450957,
+      "endedAt": 1796715467372,
+      "exitCode": 0,
+      "chatSessionId": "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "ab201d62fe4e93354ea6cb8e08f8fdd73b4b2c6518587f664f1186507a6c7255",
+        "sourceSize": 284047360
+      },
+      "board_posts": [
+        381,
+        382
+      ],
+      "original_log": "outputs/closeout/logs/f5bf013a-3865-4066-b8bb-b311f08c1003.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 5565,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\f5bf013a-3865-4066-b8bb-b311f08c1003.log",
+          "ident": "1310444375-562949960540335",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "b21bdd6a-1439-43fb-b277-540f32487cf2",
+      "experimentId": "d445e154-b62f-4200-9e64-53e97b7f9d2b",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/c2_full_angular_spectral_bands.py",
+      "commitSha": "bcab05623914e3a8407b6e29af342df4d766917c",
+      "createdAt": 1796715298810,
+      "startedAt": 1796715300267,
+      "endedAt": 1796715333039,
+      "exitCode": 0,
+      "chatSessionId": "chat_c3b3d7f3-0f3a-4ed4-9039-55477d1586c6",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "df4c2f7cd041e261a2dd1d8ef0969f9d3830947cca11aba1af1e0f0c8b5c48f2",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        378,
+        379
+      ],
+      "original_log": "outputs/closeout/logs/b21bdd6a-1439-43fb-b277-540f32487cf2.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 10100,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\b21bdd6a-1439-43fb-b277-540f32487cf2.log",
+          "ident": "1310444375-4503599634384939",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "e1f35e62-9a7c-496b-b231-5944d20c9d8a",
+      "experimentId": "a8021f84-091f-4769-9e39-e74ad7259b10",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/bp3_integer_depth_peak.py",
+      "commitSha": "2bb6509e65c43c2ad24cd95fb5979456f75fe8a9",
+      "createdAt": 1796714881426,
+      "startedAt": 1796714882979,
+      "endedAt": 1796714970291,
+      "exitCode": 0,
+      "chatSessionId": "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "d95a6ac6ae1a85787791513c0cb19b88b67756ee2079ef4634bb8435a83e78ed",
+        "sourceSize": 284047360
+      },
+      "board_posts": [
+        371,
+        374
+      ],
+      "original_log": "outputs/closeout/logs/e1f35e62-9a7c-496b-b231-5944d20c9d8a.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 78220,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\e1f35e62-9a7c-496b-b231-5944d20c9d8a.log",
+          "ident": "1310444375-8725724285105083",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "0f04458e-db61-4081-a04d-b60a5200af96",
+      "experimentId": "db6a9404-0627-4d72-b807-afd07ea2f52e",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a_l2_physical_hardy_tail_recovery.py",
+      "commitSha": "0957571dba976c7560043454e5361584807addd2",
+      "createdAt": 1796714811987,
+      "startedAt": 1796714813358,
+      "endedAt": 1796714831749,
+      "exitCode": 0,
+      "chatSessionId": "chat_0d5643c9-f354-4eee-b085-c30986c72233",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "4c921179f25fc1dd3b0b0d8893543418fa4d897ae4be1eab81ef4fcab5fad76f",
+        "sourceSize": 284037120
+      },
+      "board_posts": [
+        368,
+        369
+      ],
+      "original_log": "outputs/closeout/logs/0f04458e-db61-4081-a04d-b60a5200af96.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 5577,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\0f04458e-db61-4081-a04d-b60a5200af96.log",
+          "ident": "1310444375-844424937189613",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "7fbda42c-183b-4b7a-a222-050a3fb4cc6c",
+      "experimentId": "9421340f-2781-467c-9f42-41114fbfe0b0",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/bp3_fourier_preimage_energy.py",
+      "commitSha": "945e5e66cdb5ba14a7f587b4f79910f1fe415dfe",
+      "createdAt": 1796714514400,
+      "startedAt": 1796714515994,
+      "endedAt": 1796714560938,
+      "exitCode": 0,
+      "chatSessionId": "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "9fd7b2a5b04dbdb0324ce49c3270704a383ae6edcf267f6b2a3a3fcee9d18c46",
+        "sourceSize": 284037120
+      },
+      "board_posts": [
+        361,
+        363
+      ],
+      "original_log": "outputs/closeout/logs/7fbda42c-183b-4b7a-a222-050a3fb4cc6c.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 66078,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\7fbda42c-183b-4b7a-a222-050a3fb4cc6c.log",
+          "ident": "1310444375-18577348469594775",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "db9c5f2f-50ed-482a-bbe3-47430fe2ceee",
+      "experimentId": "df8f32ea-0dac-48b9-ad90-b7f3185632df",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a_l2_extreme_scale_band_witnesses.py",
+      "commitSha": "b96e675665f7e8fd8606450d24af19c57cc32d13",
+      "createdAt": 1796714399192,
+      "startedAt": 1796714400469,
+      "endedAt": 1796714426107,
+      "exitCode": 0,
+      "chatSessionId": "chat_0d5643c9-f354-4eee-b085-c30986c72233",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "5fdf40da3ad6e4fa72120547169e31d5c9b7b79a2fe30c8cba76d87ba56c020c",
+        "sourceSize": 284037120
+      },
+      "board_posts": [
+        356,
+        358
+      ],
+      "original_log": "outputs/closeout/logs/db9c5f2f-50ed-482a-bbe3-47430fe2ceee.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 2174,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\db9c5f2f-50ed-482a-bbe3-47430fe2ceee.log",
+          "ident": "1310444375-562949960513869",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "a85a2663-72f0-434b-be54-73e275aa4d93",
+      "experimentId": "08fbf549-b372-4f1b-b5d9-411f2ddcaee5",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a_l2_physical_mass_band_coverage.py",
+      "commitSha": "a17c0ede4e0a885d823f8f9542251cf26275d60d",
+      "createdAt": 1796714038179,
+      "startedAt": 1796714039698,
+      "endedAt": 1796714070326,
+      "exitCode": 0,
+      "chatSessionId": "chat_0d5643c9-f354-4eee-b085-c30986c72233",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "4484793c456def90040ca4f8f205f430f376eb645098d578164b44f987df4c8c",
+        "sourceSize": 284026880
+      },
+      "board_posts": [
+        347,
+        348
+      ],
+      "original_log": "outputs/closeout/logs/a85a2663-72f0-434b-be54-73e275aa4d93.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 16142,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\a85a2663-72f0-434b-be54-73e275aa4d93.log",
+          "ident": "1310444375-8725724284749481",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "32b81ea2-79f7-4cb3-99c8-d8f21ad3a815",
+      "experimentId": "9246fe5f-cdac-435c-8094-d4eef5a5aa04",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/bp3_dyadic_terminal_tail.py",
+      "commitSha": "a1a522a7d5f73b0f5b2585d5396bbf21e7156d3c",
+      "createdAt": 1796713868689,
+      "startedAt": 1796713870054,
+      "endedAt": 1796713911454,
+      "exitCode": 0,
+      "chatSessionId": "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "096f32ba2f9a0fbce1956af0df0200816e6bb15f93f7781b96b83b0c9fff98b2",
+        "sourceSize": 284037120
+      },
+      "board_posts": [
+        344,
+        345
+      ],
+      "original_log": "outputs/closeout/logs/32b81ea2-79f7-4cb3-99c8-d8f21ad3a815.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 98147,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\32b81ea2-79f7-4cb3-99c8-d8f21ad3a815.log",
+          "ident": "1310444375-281474983791691",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "e5997646-865e-4a3e-b6ab-06ce40578e8b",
+      "experimentId": "42cbc8a8-784d-4d80-9aad-9fb4b0ebbcdb",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a_l2_combined_exterior_zero_bounds.py",
+      "commitSha": "c5a7135e089c9ac7801e58ba834d8aa631a0f217",
+      "createdAt": 1796713551727,
+      "startedAt": 1796713553117,
+      "endedAt": 1796713580271,
+      "exitCode": 0,
+      "chatSessionId": "chat_0d5643c9-f354-4eee-b085-c30986c72233",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "7cd41c4c9a9599be816034e822095fedd5bad7523e851ee2c1516737a0e35817",
+        "sourceSize": 284026880
+      },
+      "board_posts": [
+        337,
+        339
+      ],
+      "original_log": "outputs/closeout/logs/e5997646-865e-4a3e-b6ab-06ce40578e8b.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 7941,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\e5997646-865e-4a3e-b6ab-06ce40578e8b.log",
+          "ident": "1310444375-6192449494691737",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "df415a0b-f4de-43cc-8352-c2648dbdb435",
+      "experimentId": "8faa4f06-4fff-49ca-9ec0-a1cf98eea192",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/bp3_terminal_fourier_operator.py",
+      "commitSha": "8d07a4d7193df18e33640f7ca92210a08faa1541",
+      "createdAt": 1796713321068,
+      "startedAt": 1796713322489,
+      "endedAt": 1796713378243,
+      "exitCode": 0,
+      "chatSessionId": "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "8edc67ca08d0c62b36681e3e9985fb94e8e14ad5a371b45d1d6ae6745f752839",
+        "sourceSize": 284026880
+      },
+      "board_posts": [
+        333,
+        335
+      ],
+      "original_log": "outputs/closeout/logs/df415a0b-f4de-43cc-8352-c2648dbdb435.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 41885,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\df415a0b-f4de-43cc-8352-c2648dbdb435.log",
+          "ident": "1310444375-844424937200640",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "68a877e5-8b66-472b-9a1e-ee09e8d6b6ec",
+      "experimentId": "43c81a8e-ff85-4fa7-bb40-724db45170d0",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a_l2_full_spectrum_exterior_zeros.py",
+      "commitSha": "9c018885acc8bf3f803e798d7d5bf036d169b2e7",
+      "createdAt": 1796712792948,
+      "startedAt": 1796712794374,
+      "endedAt": 1796712810756,
+      "exitCode": 0,
+      "chatSessionId": "chat_0d5643c9-f354-4eee-b085-c30986c72233",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "fc860a23e6fcf4f9c773a803be904be34d5014d9b0a670b78419fc77e4f1ae96",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        327,
+        328
+      ],
+      "original_log": "outputs/closeout/logs/68a877e5-8b66-472b-9a1e-ee09e8d6b6ec.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 3785,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\68a877e5-8b66-472b-9a1e-ee09e8d6b6ec.log",
+          "ident": "1310444375-1125899913789275",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "0bb98092-9167-4f13-8266-dd5322c928b0",
+      "experimentId": "d9b6a970-c453-428f-8a97-cddafeb16b6f",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/c2_radial_eigenvalue_gaps.py",
+      "commitSha": "d9768e95785c21b3ffbdf8be07fe9b9a7c609e18",
+      "createdAt": 1796712664364,
+      "startedAt": 1796712665874,
+      "endedAt": 1796712682270,
+      "exitCode": 0,
+      "chatSessionId": "chat_c3b3d7f3-0f3a-4ed4-9039-55477d1586c6",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "98c22f3eb349604a29d062901f878890017bf89f25fe4d7e793dae974f688b1c",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        325,
+        326
+      ],
+      "original_log": "outputs/closeout/logs/0bb98092-9167-4f13-8266-dd5322c928b0.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 36386,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\0bb98092-9167-4f13-8266-dd5322c928b0.log",
+          "ident": "1310444375-2251799820591698",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "cd1d8a9d-4d69-45ec-ab3a-f502e97a571b",
+      "experimentId": "5d26d2f3-9548-4673-8dab-d54ca5893b57",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+      "commitSha": "255c3beb2b8fa899f290c1932bb97bdfe9773c33",
+      "createdAt": 1796712149143,
+      "startedAt": 1796712150612,
+      "endedAt": 1796712197012,
+      "exitCode": 0,
+      "chatSessionId": "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "376dc8ba4b0010f1710b761a96ed7e5a427b0f44ebfe7f1d4cd29a8f8f642fe3",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        317,
+        319
+      ],
+      "original_log": "outputs/closeout/logs/cd1d8a9d-4d69-45ec-ab3a-f502e97a571b.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 12632,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\cd1d8a9d-4d69-45ec-ab3a-f502e97a571b.log",
+          "ident": "1310444375-1125899913891489",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "f793f22c-0afc-4628-9426-91d65b950ce2",
+      "experimentId": "fad0f66f-b86f-45df-97bc-bafe794536eb",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a_l2_hardy_pole_isolation.py",
+      "commitSha": "ac5ecf7e87f3e5ebd4a40c5263311e0167a94e0b",
+      "createdAt": 1796712026169,
+      "startedAt": 1796712027555,
+      "endedAt": 1796712038787,
+      "exitCode": 0,
+      "chatSessionId": "chat_0d5643c9-f354-4eee-b085-c30986c72233",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "be5630b9660830523444c7e1f4db60a3ec8d3f9aaedc045a66f077845296130d",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        313,
+        314
+      ],
+      "original_log": "outputs/closeout/logs/f793f22c-0afc-4628-9426-91d65b950ce2.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 4428,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\f793f22c-0afc-4628-9426-91d65b950ce2.log",
+          "ident": "1310444375-4785074611101810",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "a9c6b7a6-9187-4366-9245-336135a077af",
+      "experimentId": "6f212fe4-2911-49f9-94e7-9064ecae704d",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+      "commitSha": "11fa01a195e159543ccfd915039a9468e8fb87c8",
+      "createdAt": 1796711639418,
+      "startedAt": 1796711640778,
+      "endedAt": 1796711687961,
+      "exitCode": 0,
+      "chatSessionId": "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "8c44a7cadea0712f843b636a76c8ca0400747233ea401ad486d21893a42b7604",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        304,
+        307
+      ],
+      "original_log": "outputs/closeout/logs/a9c6b7a6-9187-4366-9245-336135a077af.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 5201,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\a9c6b7a6-9187-4366-9245-336135a077af.log",
+          "ident": "1310444375-3940649680970850",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "238b3040-6536-4516-98ec-b2896464b375",
+      "experimentId": "f770f787-aed0-4e70-9fd6-204aa7c589f3",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/c2_radial_eigenvalue_gaps.py",
+      "commitSha": "09f0188cbb24bf4404a1f1f79edcd33e0f4d9b20",
+      "createdAt": 1796711608192,
+      "startedAt": 1796711609581,
+      "endedAt": 1796711623996,
+      "exitCode": 0,
+      "chatSessionId": "chat_c3b3d7f3-0f3a-4ed4-9039-55477d1586c6",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "7f6e2f00705ffb0e552aa19afee859147bf8b22d77d147c5f84083a0b74cfdaf",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        302,
+        303
+      ],
+      "original_log": "outputs/closeout/logs/238b3040-6536-4516-98ec-b2896464b375.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 9127,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\238b3040-6536-4516-98ec-b2896464b375.log",
+          "ident": "1310444375-562949960453305",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "8a02ec55-29de-4e68-94b1-b3af8bafbc44",
+      "experimentId": "814c21d7-e8b5-4050-a756-625913a83662",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a_l2_hardy_cutoff_defect.py",
+      "commitSha": "d7e6a743ff38bedc759a9bba5736403af181bfb1",
+      "createdAt": 1796711343130,
+      "startedAt": 1796711344626,
+      "endedAt": 1796711366340,
+      "exitCode": 0,
+      "chatSessionId": "chat_0d5643c9-f354-4eee-b085-c30986c72233",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "20034c1b637b6294f3907a7c914cb50969f6e5a895be53318edb882a69cc587e",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        297,
+        298
+      ],
+      "original_log": "outputs/closeout/logs/8a02ec55-29de-4e68-94b1-b3af8bafbc44.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 2956,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\8a02ec55-29de-4e68-94b1-b3af8bafbc44.log",
+          "ident": "1310444375-562949960447611",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "8f31c70c-b559-4d7d-9eaf-00357241a485",
+      "experimentId": "2d082f88-b1c8-49cd-8d62-b9d518bf3d6b",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+      "commitSha": "66f6722aa1025cad1c3b655fae052064666ffdd2",
+      "createdAt": 1796711285962,
+      "startedAt": 1796711287423,
+      "endedAt": 1796711324624,
+      "exitCode": 0,
+      "chatSessionId": "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "e9e3b9b605185a38320565dee4aed90093682b3ecad5d8a2701c01dee0137866",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        294,
+        295
+      ],
+      "original_log": "outputs/closeout/logs/8f31c70c-b559-4d7d-9eaf-00357241a485.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 9435,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\8f31c70c-b559-4d7d-9eaf-00357241a485.log",
+          "ident": "1310444375-562949960441986",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "fb87b799-9515-4dd1-bb17-ec81379af432",
+      "experimentId": "281d548a-db8e-4476-b57b-8690d198a7ab",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/c2_leading_inverse_moment.py",
+      "commitSha": "c0e7bc93d7aa4e83d5ef0357549bf42e91805222",
+      "createdAt": 1796710872517,
+      "startedAt": 1796710873974,
+      "endedAt": 1796710886257,
+      "exitCode": 0,
+      "chatSessionId": "chat_c3b3d7f3-0f3a-4ed4-9039-55477d1586c6",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "19c916b65cb8aef81dd15bf9b8e7aec0713a73dd63024f4f878237487b72d5e8",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        286,
+        287
+      ],
+      "original_log": "outputs/closeout/logs/fb87b799-9515-4dd1-bb17-ec81379af432.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 4208,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\fb87b799-9515-4dd1-bb17-ec81379af432.log",
+          "ident": "1310444375-281474983725105",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "879a2660-62ac-4296-a5dd-fc6fab42a2c7",
+      "experimentId": "41317004-294b-45f0-b6e2-379895599c77",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a_l2_balanced_mass_coverage.py",
+      "commitSha": "c386aedb875220bd8ed6bd672c2f800b9aabe638",
+      "createdAt": 1796710752366,
+      "startedAt": 1796710753830,
+      "endedAt": 1796710768538,
+      "exitCode": 0,
+      "chatSessionId": "chat_0d5643c9-f354-4eee-b085-c30986c72233",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "e3a74b09e766e6e4cb340eec7a6b69d3f346d794cb58c8e748469d4909d8ad3c",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        281,
+        283
+      ],
+      "original_log": "outputs/closeout/logs/879a2660-62ac-4296-a5dd-fc6fab42a2c7.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 3346,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\879a2660-62ac-4296-a5dd-fc6fab42a2c7.log",
+          "ident": "1310444375-281474983717410",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "82d4fa41-d0d5-41ac-9d50-a8912d8947f8",
+      "experimentId": "281d548a-db8e-4476-b57b-8690d198a7ab",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/c2_leading_inverse_moment.py",
+      "commitSha": "1209c7671458a945241758711df94b40296800b7",
+      "createdAt": 1796710744515,
+      "startedAt": 1796710745978,
+      "endedAt": 1796710759088,
+      "exitCode": 0,
+      "chatSessionId": "chat_c3b3d7f3-0f3a-4ed4-9039-55477d1586c6",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "16c9e24ba16eb83a2e8e1a92c98c36383a13fdebeea91edecbec8fcb9285c731",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        280,
+        282
+      ],
+      "original_log": "outputs/closeout/logs/82d4fa41-d0d5-41ac-9d50-a8912d8947f8.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 4203,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\82d4fa41-d0d5-41ac-9d50-a8912d8947f8.log",
+          "ident": "1310444375-281474983713848",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "ab25cca7-5109-4f98-b78d-0125e5e30499",
+      "experimentId": "a35e0ed8-776e-46a3-991b-a031b863827e",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+      "commitSha": "3cf0f40b540a0c442786eb5a03784dddf04ca374",
+      "createdAt": 1796710601141,
+      "startedAt": 1796710602556,
+      "endedAt": 1796710634283,
+      "exitCode": 0,
+      "chatSessionId": "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "930bcd75d046c41f633fa2da07f61c14eb4f321fc9064cc1b36a330f5ea1df08",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        276,
+        278
+      ],
+      "original_log": "outputs/closeout/logs/ab25cca7-5109-4f98-b78d-0125e5e30499.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 2509,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\ab25cca7-5109-4f98-b78d-0125e5e30499.log",
+          "ident": "1310444375-6192449494628071",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "9250cb36-d2c8-46bc-b04c-3e2b82128fa9",
+      "experimentId": "a35e0ed8-776e-46a3-991b-a031b863827e",
+      "status": "failed",
+      "command": "python -B experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+      "commitSha": "ce1e7bb54344a393f43134c38bd41bd2a8e394fe",
+      "createdAt": 1796710523814,
+      "startedAt": 1796710525189,
+      "endedAt": 1796710536430,
+      "exitCode": 1,
+      "chatSessionId": "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "ba0647ff741bbf932949f3b1ee99560af6a759f702ee6a8055eddcc55c56a443",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        274,
+        275
+      ],
+      "original_log": "outputs/closeout/logs/9250cb36-d2c8-46bc-b04c-3e2b82128fa9.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 1493,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\9250cb36-d2c8-46bc-b04c-3e2b82128fa9.log",
+          "ident": "1310444375-4222124657651717",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "65ca648e-9f69-4701-a030-d968c41701cd",
+      "experimentId": "e540a674-9d0d-4f63-a1de-bb9876e68fe3",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a_l2_hardy_radial_probe.py",
+      "commitSha": "bd8b1961c22367ccff9748b61f0c5e3398819f2f",
+      "createdAt": 1796710152167,
+      "startedAt": 1796710153603,
+      "endedAt": 1796710175105,
+      "exitCode": 0,
+      "chatSessionId": "chat_0d5643c9-f354-4eee-b085-c30986c72233",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "9ae669f9abb37914d56fa9c866c6bcbd7d4db8916d34018fa9f9bb76f903aac5",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        266,
+        267
+      ],
+      "original_log": "outputs/closeout/logs/65ca648e-9f69-4701-a030-d968c41701cd.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 2185,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\65ca648e-9f69-4701-a030-d968c41701cd.log",
+          "ident": "1310444375-562949960407529",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "8cfd1082-3365-41f6-a320-ea2a92139ac9",
+      "experimentId": "d9a3f1f6-6416-4f25-a2f5-bd6bd312017e",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/c2_unit_disk_long_horizon.py",
+      "commitSha": "9ef8a60e63ddb8c63b4b7d154387492dba9117f5",
+      "createdAt": 1796710052364,
+      "startedAt": 1796710053758,
+      "endedAt": 1796710067062,
+      "exitCode": 0,
+      "chatSessionId": "chat_c3b3d7f3-0f3a-4ed4-9039-55477d1586c6",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "66df44b2b0790861907a2a17259c4680f1d00fd26e592beb03902df57d3dd17c",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        263,
+        264
+      ],
+      "original_log": "outputs/closeout/logs/8cfd1082-3365-41f6-a320-ea2a92139ac9.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 7361,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\8cfd1082-3365-41f6-a320-ea2a92139ac9.log",
+          "ident": "1310444375-1407374890523153",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "7ded4170-b6a4-4903-8496-5ac208ea02a5",
+      "experimentId": "f0572756-0685-45bf-bdf1-eea8dbaf94b3",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+      "commitSha": "dc75955f99499d4db8b8bbe002e8f9a0e169ec74",
+      "createdAt": 1796709715576,
+      "startedAt": 1796709717099,
+      "endedAt": 1796709837620,
+      "exitCode": 0,
+      "chatSessionId": "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "b95270dcac2f1f7766baf0c60ae9c80776913ec091d71eddb4fe9bc7eb8673b7",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        254,
+        258
+      ],
+      "original_log": "outputs/closeout/logs/7ded4170-b6a4-4903-8496-5ac208ea02a5.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 2899,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\7ded4170-b6a4-4903-8496-5ac208ea02a5.log",
+          "ident": "1310444375-281474983685611",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "ca9d5724-81f1-419d-a944-39b15e6ca6ce",
+      "experimentId": "2d906175-931a-4682-8ef7-a879e0b358ab",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/c2_radial_band_certificate.py",
+      "commitSha": "14f04d8246e09024da64f44ba0a877ac39213e60",
+      "createdAt": 1796709488051,
+      "startedAt": 1796709489479,
+      "endedAt": 1796709505948,
+      "exitCode": 0,
+      "chatSessionId": "chat_c3b3d7f3-0f3a-4ed4-9039-55477d1586c6",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "427b8f6d23bb858f2bc55e1c37f0c4aaf5301bd7329aef21d46f45e1d02619f2",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        248,
+        250
+      ],
+      "original_log": "outputs/closeout/logs/ca9d5724-81f1-419d-a944-39b15e6ca6ce.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 12469,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\ca9d5724-81f1-419d-a944-39b15e6ca6ce.log",
+          "ident": "1310444375-562949960390578",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "4a9dae55-4072-44f3-b1bc-c9c5fef387cb",
+      "experimentId": "1583004b-67e8-4454-93d0-1577a0de44ae",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a_l2_target_pair_coupling.py",
+      "commitSha": "60d09b343cd78464404f44805732838dec7ce133",
+      "createdAt": 1796709317339,
+      "startedAt": 1796709318692,
+      "endedAt": 1796709329097,
+      "exitCode": 0,
+      "chatSessionId": "chat_0d5643c9-f354-4eee-b085-c30986c72233",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "a7f260f7d6d17e5b5d91e95bc9f0679bc835f6bab64f749478a45503f54201a3",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        243,
+        245
+      ],
+      "original_log": "outputs/closeout/logs/4a9dae55-4072-44f3-b1bc-c9c5fef387cb.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 3732,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\4a9dae55-4072-44f3-b1bc-c9c5fef387cb.log",
+          "ident": "1310444375-562949960384956",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "47b99545-624c-4e8d-8eb7-595a8e93ad19",
+      "experimentId": "7a14f980-c8d3-48c6-b439-e220106779e7",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+      "commitSha": "fb257967575e6cf7e6c65cb5ac6b80f75c450618",
+      "createdAt": 1796709248153,
+      "startedAt": 1796709249591,
+      "endedAt": 1796709328008,
+      "exitCode": 0,
+      "chatSessionId": "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "7afeb1fcc42d046019abb8c386e2cd251853c4ef9fbf3c8e83026041c5fe3855",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        241,
+        244
+      ],
+      "original_log": "outputs/closeout/logs/47b99545-624c-4e8d-8eb7-595a8e93ad19.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 1973,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\47b99545-624c-4e8d-8eb7-595a8e93ad19.log",
+          "ident": "1310444375-1407374890496685",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "80534039-6e71-498d-b73e-0b77369e2c42",
+      "experimentId": "7c23e32e-e559-4d02-a515-67df450c9588",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/c2_unit_disk_certified_drop.py",
+      "commitSha": "b3541d1226bdbb5948e283935e9ecf0ae6f59c2e",
+      "createdAt": 1796708931735,
+      "startedAt": 1796708933176,
+      "endedAt": 1796708970988,
+      "exitCode": 0,
+      "chatSessionId": "chat_c3b3d7f3-0f3a-4ed4-9039-55477d1586c6",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "a77d41f302b0412b4dca00d3a6d9810da97265e7d2da307aa53fc5ca57c0e1cf",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        229,
+        231
+      ],
+      "original_log": "outputs/closeout/logs/80534039-6e71-498d-b73e-0b77369e2c42.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 2174,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\80534039-6e71-498d-b73e-0b77369e2c42.log",
+          "ident": "1310444375-281474983663475",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "19eb1099-3841-4acc-ae7c-b7afa94cdbdd",
+      "experimentId": "c21d03d5-e0de-4d3f-9709-2e44fa547501",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/bp3_nonperiodic_depth.py",
+      "commitSha": "b73020208cbcb2d3e829452327255995cd6cb5df",
+      "createdAt": 1796708917310,
+      "startedAt": 1796708918852,
+      "endedAt": 1796708945808,
+      "exitCode": 0,
+      "chatSessionId": "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "90a7466df63eff69cf8f6ecd26466b1ad5c5cd80f8ee1600d4e8089c33422e06",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        228,
+        230
+      ],
+      "original_log": "outputs/closeout/logs/19eb1099-3841-4acc-ae7c-b7afa94cdbdd.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 11844,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\19eb1099-3841-4acc-ae7c-b7afa94cdbdd.log",
+          "ident": "1310444375-1688849867141024",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "5fe97446-e22f-4118-947e-b9aa23fc4dd4",
+      "experimentId": "1345dc8c-633f-4047-b8d9-6485dea152bc",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a_l2_mixed_torsion_mass.py",
+      "commitSha": "0d356c3077f6197cfd3b980a9d6266dc29816014",
+      "createdAt": 1796708526945,
+      "startedAt": 1796708528355,
+      "endedAt": 1796708541656,
+      "exitCode": 0,
+      "chatSessionId": "chat_0d5643c9-f354-4eee-b085-c30986c72233",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "3a53d70b70ac35c8243cfb6f3cbefaa91454c6fcbef033b08479f69720a050f6",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        222,
+        223
+      ],
+      "original_log": "outputs/closeout/logs/5fe97446-e22f-4118-947e-b9aa23fc4dd4.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 4465,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\5fe97446-e22f-4118-947e-b9aa23fc4dd4.log",
+          "ident": "1310444375-844424937072939",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "0130007c-97e4-42b4-984c-fa096d4f98bf",
+      "experimentId": "1dc6778a-3963-4735-a98f-272fdba520a3",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/c2_unit_disk_long_horizon.py",
+      "commitSha": "1e99638a03d6b1853ca2fc69ecc9bed3030e2f5e",
+      "createdAt": 1796708453575,
+      "startedAt": 1796708454931,
+      "endedAt": 1796708468224,
+      "exitCode": 0,
+      "chatSessionId": "chat_c3b3d7f3-0f3a-4ed4-9039-55477d1586c6",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "a54b575f45cfd7848fea9333b3dee46dd1956ca53bafd269c92ae4040ce1c13e",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        218,
+        219
+      ],
+      "original_log": "outputs/closeout/logs/0130007c-97e4-42b4-984c-fa096d4f98bf.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 42762,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\0130007c-97e4-42b4-984c-fa096d4f98bf.log",
+          "ident": "1310444375-3659174704156221",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "cc880163-60b4-4829-86ea-1e9ed9bb27e5",
+      "experimentId": "711c0f40-6f4a-448c-a034-810617888aad",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/b2_mode_leakage_probe.py",
+      "commitSha": "256f51ed54e7904db5ab9d4ff44575bf658070cb",
+      "createdAt": 1796708429201,
+      "startedAt": 1796708430613,
+      "endedAt": 1796708442887,
+      "exitCode": 0,
+      "chatSessionId": "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "b12cdc6a4056af956a58603eda836df2579ffd1805f5d12f30cfa5578c6d8740",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        216,
+        217
+      ],
+      "original_log": "outputs/closeout/logs/cc880163-60b4-4829-86ea-1e9ed9bb27e5.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 2742,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\cc880163-60b4-4829-86ea-1e9ed9bb27e5.log",
+          "ident": "1310444375-23925373020874924",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "aa58dd51-9b78-40bc-ac01-d648d33a0df2",
+      "experimentId": "43a92015-68c6-419c-9793-75dfdf37877e",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/c2_endpoint_constant_probe.py",
+      "commitSha": "b38376559a6fac54ac2d89cb2642039be2cec3d6",
+      "createdAt": 1796707972032,
+      "startedAt": 1796707973416,
+      "endedAt": 1796707984641,
+      "exitCode": 0,
+      "chatSessionId": "chat_c3b3d7f3-0f3a-4ed4-9039-55477d1586c6",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "ceba5ceca71eda29cc6f4053a3edf1126d6fb42df0e488a95eff1cec9828d49f",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        206,
+        207
+      ],
+      "original_log": "outputs/closeout/logs/aa58dd51-9b78-40bc-ac01-d648d33a0df2.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 4404,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\aa58dd51-9b78-40bc-ac01-d648d33a0df2.log",
+          "ident": "1310444375-20829148276963312",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "5d471aef-68c0-44be-b7f4-4b631e1cc3cc",
+      "experimentId": "0c401190-4160-4e45-b602-d5e1e250bf35",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/b2_mode_leakage_probe.py",
+      "commitSha": "28ae2dd775a637f28bfd3547637edc30b9f35332",
+      "createdAt": 1796707678448,
+      "startedAt": 1796707679811,
+      "endedAt": 1796707694133,
+      "exitCode": 0,
+      "chatSessionId": "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "725331d275f182678427f5e7cf523ed8d266f52847db3dc307871a669911ffd7",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        198,
+        200
+      ],
+      "original_log": "outputs/closeout/logs/5d471aef-68c0-44be-b7f4-4b631e1cc3cc.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 7170,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\5d471aef-68c0-44be-b7f4-4b631e1cc3cc.log",
+          "ident": "1310444375-562949960339038",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "1c61d9d7-2a37-443e-9a37-063c6941e8c7",
+      "experimentId": "b0d9da9c-f35e-4650-a134-3944b3abf684",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a2_golden_energy_tail.py",
+      "commitSha": "d439a67c5407ebda88cb429477aca4c2afd4341a",
+      "createdAt": 1796707595229,
+      "startedAt": 1796707596719,
+      "endedAt": 1796707616190,
+      "exitCode": 0,
+      "chatSessionId": "chat_0d5643c9-f354-4eee-b085-c30986c72233",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "a03f16b8d830735e963c3b263dd79f466712248ee43c5c0d64edca4e66ec7302",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        195,
+        196
+      ],
+      "original_log": "outputs/closeout/logs/1c61d9d7-2a37-443e-9a37-063c6941e8c7.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 8405,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\1c61d9d7-2a37-443e-9a37-063c6941e8c7.log",
+          "ident": "1310444375-562949960339110",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "bb2f33be-ef9c-456b-ad9d-de75015d239b",
+      "experimentId": "45466584-7130-4af8-8701-ac53d77f3cf2",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/c2_spectral_step_checks.py",
+      "commitSha": "3483e8c88ddf035262f83ade200ef26b13389839",
+      "createdAt": 1796707510811,
+      "startedAt": 1796707512349,
+      "endedAt": 1796707524592,
+      "exitCode": 0,
+      "chatSessionId": "chat_c3b3d7f3-0f3a-4ed4-9039-55477d1586c6",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "971e672bc06594ab9c7a8c899e0166f8274cd26d59d0facc3a7738d940649f3a",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        191,
+        192
+      ],
+      "original_log": "outputs/closeout/logs/bb2f33be-ef9c-456b-ad9d-de75015d239b.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 7617,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\bb2f33be-ef9c-456b-ad9d-de75015d239b.log",
+          "ident": "1310444375-2814749773797847",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "b8a604b9-53c9-4ebc-b9ce-09c6df64933d",
+      "experimentId": "548f101b-9b53-435a-99c0-7e83e4c8d3a2",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/b2_mode_leakage_probe.py",
+      "commitSha": "b675a43b336134ef6a3b6975315921e42bc786e3",
+      "createdAt": 1796707388123,
+      "startedAt": 1796707389646,
+      "endedAt": 1796707404979,
+      "exitCode": 0,
+      "chatSessionId": "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "832a0d56380f95de5f42441818b1f2b5d35d8f861443c45cd20d08e5674c1182",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        186,
+        187
+      ],
+      "original_log": "outputs/closeout/logs/b8a604b9-53c9-4ebc-b9ce-09c6df64933d.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 1653,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\b8a604b9-53c9-4ebc-b9ce-09c6df64933d.log",
+          "ident": "1310444375-13229323912277188",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "c92c9936-0699-4f3e-a7bb-d0be6b664082",
+      "experimentId": "3abb2347-292e-4013-a8ab-71b910fec45f",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/c2_difference_remainder_probe.py",
+      "commitSha": "b9703edab72a10f82045d20d2f9f0317e3af994b",
+      "createdAt": 1796707005451,
+      "startedAt": 1796707006821,
+      "endedAt": 1796707018060,
+      "exitCode": 0,
+      "chatSessionId": "chat_c3b3d7f3-0f3a-4ed4-9039-55477d1586c6",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "298bb9082841d6a7de5b7b1d1ddc58bd26f7df02affba272a5fcd8e6bc744e4d",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        178,
+        179
+      ],
+      "original_log": "outputs/closeout/logs/c92c9936-0699-4f3e-a7bb-d0be6b664082.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 3272,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\c92c9936-0699-4f3e-a7bb-d0be6b664082.log",
+          "ident": "1310444375-16607023632797555",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "28b654cb-cfcc-430d-b2e9-a2d70f6ce7da",
+      "experimentId": "5ebc6595-3ed0-4ca3-b770-621cdaf1fd68",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a2_factorial_cutoff_probe.py",
+      "commitSha": "1e347235c01e5a5aac985aec87667922d1870943",
+      "createdAt": 1796706911633,
+      "startedAt": 1796706913046,
+      "endedAt": 1796706924252,
+      "exitCode": 0,
+      "chatSessionId": "chat_0d5643c9-f354-4eee-b085-c30986c72233",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "33937b70ff59db1896c9bb2604df74fd5658c5fc708861369d31bbdd109747b1",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        175,
+        176
+      ],
+      "original_log": "outputs/closeout/logs/28b654cb-cfcc-430d-b2e9-a2d70f6ce7da.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 21505,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\28b654cb-cfcc-430d-b2e9-a2d70f6ce7da.log",
+          "ident": "1310444375-562949960316965",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "2f64b21d-5223-47ba-8ef3-a28c8b1c3243",
+      "experimentId": "6a8c0219-2c4d-427e-9b44-7b2b0a195606",
+      "status": "done",
+      "command": "python -B research_materials/theory_work/noiseless_swarm/checks/check_c4_critical_prefix.py",
+      "commitSha": "745f49be0b722e3803677dc33e92a532041fbb41",
+      "createdAt": 1796706564482,
+      "startedAt": 1796706565853,
+      "endedAt": 1796706577079,
+      "exitCode": 0,
+      "chatSessionId": "chat_c3b3d7f3-0f3a-4ed4-9039-55477d1586c6",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "3f52382c39e5f080e3abb651dd89626a98ac4d748388259c45731ac815d52488",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        166,
+        168
+      ],
+      "original_log": "outputs/closeout/logs/2f64b21d-5223-47ba-8ef3-a28c8b1c3243.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 4245,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\2f64b21d-5223-47ba-8ef3-a28c8b1c3243.log",
+          "ident": "1310444375-1407374890442565",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "8809e5ec-ae88-4125-a3cf-547680678de8",
+      "experimentId": "da922f1e-5da2-4486-a0e2-43a05f5fa88e",
+      "status": "done",
+      "command": "python -B -c \"import json; print('::orx:: '+json.dumps({'plan':[{'phase':'exact-kernel','of':16,'unit':'pairs'}]}),flush=True); states=[(1,0)]; [states.append((-states[-1][1],states[-1][0])) for _ in range(4)]; assert states[-1]==states[0]; states=states[:-1]; labels=[-lag for x,lag in states]; assert labels==[0,-1,0,1]; assert [state[0] for state in states[1:]+states[:1]]==labels; assert [state[1] for state in states[1:]+states[:1]]==[state[0] for state in states]; energy=[2*x*x+lag*lag for x,lag in states]; h=[[2*x*u+lag*v-energy[j] for j,(u,v) in enumerate(states)] for x,lag in states]; assert h==[[0,-1,-4,-1],[-2,0,-2,-2],[-4,-1,0,-1],[-2,-2,-2,0]]; assert h[0][1]!=h[1][2]; assert all(h[i][j]-energy[i]==h[j][i]-energy[j] for i in range(4) for j in range(4)); print(json.dumps({'arithmetic':'integer kernel exponents','states':states,'labels':labels,'actual_G_diagonal':[2,1],'exponents':h,'phase_shift_one_exponents':[h[i][(i+1)%4] for i in range(4)],'detailed_balance_pairs':16}),flush=True); print('::orx:: '+json.dumps({'phase':'exact-kernel','step':16,'of':16,'unit':'pairs','m':{'exact_kernel_pairs':16}}),flush=True)\"",
+      "commitSha": "da55a1387b638aecd6501b41c5520513ee90014c",
+      "createdAt": 1796706503975,
+      "startedAt": 1796706505370,
+      "endedAt": 1796706517770,
+      "exitCode": 0,
+      "chatSessionId": "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "cfb8bec7fcdbd73fb8ea7f8ce693d6f9fa2bc6cd3f617783e505480afe5e54ce",
+        "sourceSize": 284006400
+      },
+      "board_posts": [
+        163,
+        164
+      ],
+      "original_log": "outputs/closeout/logs/8809e5ec-ae88-4125-a3cf-547680678de8.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 485,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\8809e5ec-ae88-4125-a3cf-547680678de8.log",
+          "ident": "1310444375-281474983594286",
+          "eof": true
+        }
+      ]
+    },
+    {
+      "id": "4c85dcc8-d35d-45cc-85fa-678a03e72515",
+      "experimentId": "89ba5b60-84f5-43c4-80d6-0cb21ebd6880",
+      "status": "done",
+      "command": "python -B experiments/ckd_exact_closure_20261207/a3_decay_probe.py",
+      "commitSha": "e3e816dd8e58f0dbf1079c96e9147c3e9621d121",
+      "createdAt": 1796706404170,
+      "startedAt": 1796706405647,
+      "endedAt": 1796706414810,
+      "exitCode": 0,
+      "chatSessionId": "chat_0d5643c9-f354-4eee-b085-c30986c72233",
+      "backend": {
+        "kind": "local_job",
+        "sourceDigest": "3a2533c1b3794e69122c7aa4dfe012238dde5a2b8780f20f7f516de86b7c78c2",
+        "sourceSize": 284016640
+      },
+      "board_posts": [
+        159,
+        161
+      ],
+      "original_log": "outputs/closeout/logs/4c85dcc8-d35d-45cc-85fa-678a03e72515.log",
+      "log_ranges": [
+        {
+          "offset": 0,
+          "len": 15440,
+          "file": "C:\\Users\\20600\\.local\\share\\openresearch\\run-logs\\4c85dcc8-d35d-45cc-85fa-678a03e72515.log",
+          "ident": "1310444375-28428972648638913",
+          "eof": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+::orx:: {"plan": [{"phase": "spectra", "of": 2, "unit": "degrees"}, {"phase": "discounts", "of": 15, "unit": "cutoffs"}]}
+::orx:: {"phase": "spectra", "step": 0, "of": 2, "unit": "degrees"}
+::orx:: {"step": 1, "of": 2, "unit": "degrees"}
+::orx:: {"step": 2, "of": 2, "unit": "degrees"}
+::orx:: {"phase": "discounts", "step": 0, "of": 15, "unit": "cutoffs"}
+{"t": 4, "delta": 0.0625, "discounted_trace_times_z": 3.6207225881926735, "half_radial_inverse_moment": 2.7348217510495263, "relative_injection": 0.323933666537197, "identity_relative_residual": 1.2178742810558965e-15, "cross_degree_trace_relative": 6.132604736113393e-16, "analytic_tail_width_only": 3.720962937058141e-34}
+::orx:: {"step": 1, "of": 15, "unit": "cutoffs", "m": {"cutoffs": 1, "relative_injection": 0.323933666537197}}
+{"t": 6, "delta": 0.015625, "discounted_trace_times_z": 6.497094962314055, "half_radial_inverse_moment": 4.470834226577664, "relative_injection": 0.45321759498281966, "identity_relative_residual": 2.880578082965541e-15, "cross_degree_trace_relative": 1.0936314458716607e-15, "analytic_tail_width_only": 2.3449660305378753e-32}
+::orx:: {"step": 2, "of": 15, "unit": "cutoffs", "m": {"cutoffs": 2, "relative_injection": 0.45321759498281966}}
+{"t": 8, "delta": 0.00390625, "discounted_trace_times_z": 11.267771456796073, "half_radial_inverse_moment": 7.993936233360957, "relative_injection": 0.40953982216827733, "identity_relative_residual": 9.888480098630508e-15, "cross_degree_trace_relative": 5.675376578554825e-15, "analytic_tail_width_only": 1.494946219675533e-30}
+::orx:: {"step": 3, "of": 15, "unit": "cutoffs", "m": {"cutoffs": 3, "relative_injection": 0.40953982216827733}}
+{"t": 10, "delta": 0.0009765625, "discounted_trace_times_z": 19.49384286376997, "half_radial_inverse_moment": 14.91742965097985, "relative_injection": 0.3067829592539852, "identity_relative_residual": 4.167774933996419e-14, "cross_degree_trace_relative": 1.3486351258111759e-14, "analytic_tail_width_only": 9.558324542132734e-29}
+::orx:: {"step": 4, "of": 15, "unit": "cutoffs", "m": {"cutoffs": 4, "relative_injection": 0.3067829592539852}}
+{"t": 12, "delta": 0.000244140625, "discounted_trace_times_z": 27.91872496668298, "half_radial_inverse_moment": 21.98653804322324, "relative_injection": 0.2698099587939118, "identity_relative_residual": 1.409028707395297e-13, "cross_degree_trace_relative": 1.0816420272000725e-14, "analytic_tail_width_only": 6.11583470476013e-27}
+::orx:: {"step": 5, "of": 15, "unit": "cutoffs", "m": {"cutoffs": 5, "relative_injection": 0.2698099587939118}}
+{"t": 14, "delta": 6.103515625e-05, "discounted_trace_times_z": 34.39401004002872, "half_radial_inverse_moment": 27.051156649669444, "relative_injection": 0.271443232001599, "identity_relative_residual": 3.159547313803584e-13, "cross_degree_trace_relative": 1.0122865583781704e-13, "analytic_tail_width_only": 3.9138953306927954e-25}
+::orx:: {"step": 6, "of": 15, "unit": "cutoffs", "m": {"cutoffs": 6, "relative_injection": 0.271443232001599}}
+{"t": 16, "delta": 1.52587890625e-05, "discounted_trace_times_z": 43.88390075255724, "half_radial_inverse_moment": 35.08945213082322, "relative_injection": 0.25062940820391494, "identity_relative_residual": 3.9344716196612937e-13, "cross_degree_trace_relative": 9.128723462400962e-13, "analytic_tail_width_only": 2.5048547907866906e-23}
+::orx:: {"step": 7, "of": 15, "unit": "cutoffs", "m": {"cutoffs": 7, "relative_injection": 0.25062940820391494}}
+{"t": 18, "delta": 3.814697265625e-06, "discounted_trace_times_z": 63.343969085271524, "half_radial_inverse_moment": 53.02533893635751, "relative_injection": 0.1945980988691742, "identity_relative_residual": 9.895944483987864e-14, "cross_degree_trace_relative": 3.945430007905997e-12, "analytic_tail_width_only": 1.603100950766579e-21}
+::orx:: {"step": 8, "of": 15, "unit": "cutoffs", "m": {"cutoffs": 8, "relative_injection": 0.1945980988691742}}
+{"t": 20, "delta": 9.5367431640625e-07, "discounted_trace_times_z": 87.49520814579171, "half_radial_inverse_moment": 75.5717705872216, "relative_injection": 0.15777634248671688, "identity_relative_residual": 9.665486552526169e-13, "cross_degree_trace_relative": 6.590137246242491e-12, "analytic_tail_width_only": 1.0259836300478835e-19}
+::orx:: {"step": 9, "of": 15, "unit": "cutoffs", "m": {"cutoffs": 9, "relative_injection": 0.15777634248671688}}
+{"t": 22, "delta": 2.384185791015625e-07, "discounted_trace_times_z": 103.20624667976419, "half_radial_inverse_moment": 89.63047009876476, "relative_injection": 0.15146385560814568, "identity_relative_residual": 1.4514402228055436e-12, "cross_degree_trace_relative": 3.0394517490468413e-12, "analytic_tail_width_only": 6.566293666712988e-18}
+::orx:: {"step": 10, "of": 15, "unit": "cutoffs", "m": {"cutoffs": 10, "relative_injection": 0.15146385560814568}}
+{"t": 24, "delta": 5.960464477539063e-08, "discounted_trace_times_z": 115.12679748936252, "half_radial_inverse_moment": 99.78039597955839, "relative_injection": 0.15380176999870152, "identity_relative_residual": 3.02993147959042e-11, "cross_degree_trace_relative": 2.389842704353662e-11, "analytic_tail_width_only": 4.20242769620942e-16}
+::orx:: {"step": 11, "of": 15, "unit": "cutoffs", "m": {"cutoffs": 11, "relative_injection": 0.15380176999870152}}
+{"t": 26, "delta": 1.4901161193847656e-08, "discounted_trace_times_z": 137.86451179879467, "half_radial_inverse_moment": 120.74192035588543, "relative_injection": 0.14181148875813063, "identity_relative_residual": 3.1699438404773003e-10, "cross_degree_trace_relative": 1.9031882288682372e-10, "analytic_tail_width_only": 2.6895536854964486e-14}
+::orx:: {"step": 12, "of": 15, "unit": "cutoffs", "m": {"cutoffs": 12, "relative_injection": 0.14181148875813063}}
+{"t": 28, "delta": 3.725290298461914e-09, "discounted_trace_times_z": 184.31856654484665, "half_radial_inverse_moment": 165.2832628407095, "relative_injection": 0.11516776505876533, "identity_relative_residual": 1.6870907072649232e-09, "cross_degree_trace_relative": 1.3336044091000635e-09, "analytic_tail_width_only": 1.7213143138309533e-12}
+::orx:: {"step": 13, "of": 15, "unit": "cutoffs", "m": {"cutoffs": 13, "relative_injection": 0.11516776505876533}}
+{"t": 30, "delta": 9.313225746154785e-10, "discounted_trace_times_z": 234.03116070708086, "half_radial_inverse_moment": 213.06739490853508, "relative_injection": 0.09839030950458687, "identity_relative_residual": 5.312126827033853e-09, "cross_degree_trace_relative": 5.163643262566702e-09, "analytic_tail_width_only": 1.101641178293526e-10}
+::orx:: {"step": 14, "of": 15, "unit": "cutoffs", "m": {"cutoffs": 14, "relative_injection": 0.09839030950458687}}
+{"t": 32, "delta": 2.3283064365386963e-10, "discounted_trace_times_z": 261.72117363348445, "half_radial_inverse_moment": 238.75139325027027, "relative_injection": 0.09620796480264662, "identity_relative_residual": 2.201114132238977e-08, "cross_degree_trace_relative": 2.330091533415583e-08, "analytic_tail_width_only": 7.0505035689853124e-09}
+::orx:: {"step": 15, "of": 15, "unit": "cutoffs", "m": {"cutoffs": 15, "relative_injection": 0.09620796480264662}}
+{"cutoffs": 15, "first_relative_injection": 0.323933666537197, "last_relative_injection": 0.09620796480264662, "maximum_identity_relative_residual": 2.201114132238977e-08, "maximum_cross_degree_trace_change": 2.330091533415583e-08}

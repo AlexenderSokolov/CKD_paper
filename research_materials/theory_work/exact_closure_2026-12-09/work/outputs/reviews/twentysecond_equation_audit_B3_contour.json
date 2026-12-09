@@ -1,0 +1,45 @@
+{
+  "reviewer_id": "chat_4f401078-aa05-0943-1e7f-350f4a9fecae",
+  "reviewer_model": "gpt-6.2-sol",
+  "review_role": "equation_audit",
+  "question_id": "B3.6",
+  "proof_path": "outputs/theory/B3_nonconformal_normal_rate.md",
+  "proof_sha256": "c07eebc95e87df960aaabe7d7c354a274d3227d6b41693ac3fe664e91232c1f0",
+  "verdict": "NEEDS_REVISION",
+  "verdict_scope": "frozen_parent_contract",
+  "subtheorem_verdict": "PASS",
+  "independence_confirmed": true,
+  "answers_original_contract": false,
+  "covered_questions": {
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "reviewed_artifacts": {
+    "outputs/theory/B3_nonconformal_normal_rate.md": "c07eebc95e87df960aaabe7d7c354a274d3227d6b41693ac3fe664e91232c1f0",
+    "outputs/theory/B3_fixed_nonconformal_high_frequency_compact.md": "ad3cadb0f8bb95a7d3fd4a515d660e9808a53c7b83ca8d918d81923902f3d62a",
+    "outputs/theory/B3_matchedrow_general_metric_forcing.md": "9c500ed74c3003530221df244bd90d98528c7541b91af312d45d18e686750f3f",
+    "outputs/theory/B3_matchedrow_residual_stability.md": "004f45ef46a3caa992dd04673ce3b791a1877f1d82e09f8223b2a34a0b5e9b96",
+    "outputs/theory/B3_matchedrow_joint.md": "b3d8df9b168cb1acf08efd886c064847071b14e975c35bbdbe18125881c54443"
+  },
+  "review_note_path": "outputs/reviews/twentysecond_equation_audit_B3_contour.md",
+  "review_note_sha256": "234a6dedca2c26aec66541b91cb50a9cc1fd76c7f8fad7862ebbcdb30570ee59",
+  "original_B3_6_status": "OPEN",
+  "checks": {
+    "actual_half_plane_forcing_uniform_radial_decay": "PASS",
+    "actual_layer_coefficient_power_jacobian_and_analytic_domain": "PASS",
+    "contour_orientation_infinity_and_low_high_splice": "PASS",
+    "actual_terminal_denominator_and_long_arc_energy_gain": "PASS",
+    "fixed_instance_physical_joint_limit_sublinear_powers_and_log_endpoint": "PASS",
+    "fixed_instance_linear_depth": "UNPROVEN",
+    "prior_schur_normal_projection_o_K_minus_2": "UNPROVEN",
+    "full_frozen_parent_contract": "UNPROVEN"
+  },
+  "unresolved_findings": [
+    {
+      "id": "B3-CONTOUR-01",
+      "severity": "BLOCKING_FOR_PARENT",
+      "location": "outputs/theory/B3_nonconformal_normal_rate.md:93-95",
+      "note": "固定实例的真实末槽在所述近线性对数端点及所有严格次线性正幂路径下收敛。L~T 时长弧项仍含未受控的 eps(V)*W(T)^2；无失败下界、无全域必要性配对或 BP.3 全尾，冻结父题保持开放。"
+    }
+  ],
+  "summary": "实际层系数的内移轮廓、三段积分和联合极限通过，覆盖固定实例 L=O(T*(log log T)^(3/2)/(log T)^2)、L→∞。线性深度及冻结 B3.6 父题仍开放。"
+}

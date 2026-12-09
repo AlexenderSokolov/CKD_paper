@@ -1,0 +1,33 @@
+{
+  "reviewer_id": "chat_ddf639ce-0557-1558-dd10-3d5870bcd20f",
+  "review_role": "equation_audit",
+  "verdict": "PASS",
+  "independence_confirmed": true,
+  "answers_original_contract": true,
+  "covered_questions": {
+    "R0.1": "188a95a044b649651b827fdef9f66427dac672a488f195e6eb90429117e37ea4",
+    "R0.2": "be920722726e9ac07dbe7907919dda81c5baff87e3284277c5bdcfccd4d21f98",
+    "R0.3": "b1dda9645c5b8c796ea8242cdbae509d600e9da37542ad85c331ddb444d0fe4b",
+    "R0.4": "42bd4f4f143e1c8f16c715a6c24234652ee6018125cf7cebff9de3587ea7d6ca",
+    "A2.2": "dae498efeb08fc6d1e17f4e5db5596de7c00afe4d35941653a08b7bafa80c771",
+    "C1.X.3": "8dc9a76d5b96c8ff04d13f3af31cebac4bd33848d079f135ebe01ce4e415c6fd"
+  },
+  "reviewed_artifacts": {
+    "outputs/baseline/PROPAGATION_NORM_ERRATUM.md": "dcfa18b3e0bfb4804c1ae9e6d9f21e5891e0da592b2a162d5f90a3dd559bf957",
+    "outputs/checks/r0_exact_diagnostics.py": "1d3053920564daf225fe69c0ba96a72ede315e5b93fb62d403e135c8da9cfc20",
+    "outputs/baseline/SMALL_DIVISOR_ERRATUM.md": "4e0d49f07e8b7f422ea3598544a88f73b33c396df342dc05b0e75ad2b4084ddb",
+    "outputs/baseline/L1_CANONICAL_ERRATUM.md": "eae462c9d3ef2fccfeefd0a35bda00ed7d4797e9c90b3665819db389d4dd2645",
+    "outputs/baseline/REVIEW_AND_STATUS_ALIGNMENT.md": "32487c5b031c2d8e92e6f705cf4d33537e4a03c9286b75b4cd7010af977dedbb",
+    "outputs/BASELINE.md": "c61eca77c34e421aeed1bf704b088de8c1fd00d14d3b6b02f94435d38c700333",
+    "outputs/theory/A2.md": "a52ab25d3ee433f29f558b6feff305ff60a0a3f56b8daf4b86ba5ea3816fcd20",
+    "outputs/checks/A2_near_resonance_witness.md": "6641af6f0b27faa9ecfab9dcef111720ec9f6942cd8c4ee7a8952d28c24f5e1e",
+    "outputs/theory/C1_true_error_bounds.md": "cff0462c3625854da29c96f3100cfb42de12858798b1c6020af17b948e5cf7bd",
+    "outputs/theory/C1_actual_error.md": "9c9b6a8945c02262a8168e1fc06c43bdd2374e5c450e13c40b0cc1f2d344931d",
+    "outputs/checks/C1_true_first_hit.py": "f74ff35b86f5ca9d38864b0519b8368c439949b34c3befb9e77f23c874ad39b6",
+    "outputs/checks/C1_true_first_hit.json": "6973e2c6317f430f5b087593a05a7f0c7b11996e802a6df49ea0159e396eebdf",
+    "outputs/checks/C1_true_first_hit_real_check.py": "f7e337190a65aca2983071a391a150ac7c09159b15dd2058de4afb8ba03c2e75"
+  },
+  "review_note_path": "outputs/reviews/first_equation_audit.md",
+  "review_note_sha256": "d4afd5c470e3af9921fd132245af1ffc9d1b49abbfb062faeb6be38b505094ff",
+  "unresolved_findings": []
+}

@@ -1,0 +1,61 @@
+{
+  "reviewer_id": "chat_7afddff3-bca9-4b50-5124-7183d75c901b",
+  "reviewer_model": "openai/gpt-6.2-sol",
+  "review_role": "adversarial_audit",
+  "independence_confirmed": true,
+  "independence_basis": "独立推导，未参与受审稿写作，未读本轮第一审；受审稿未署名，作者全名单未独立核验。",
+  "question_id": "B3.6",
+  "covered_questions": {
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "question_sha256": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8",
+  "question_hash_source": "父会话提供的冻结登记值",
+  "answers_original_contract": false,
+  "verdict": "NEEDS_REVISION",
+  "subtheorem_verdict": "PASS",
+  "proof_path": "outputs/theory/B3_nonconformal_ordered_readout.md",
+  "proof_sha256": "5a66c5c58e416bad7c4edf152406bf11d44a8f81e98a451d093abec09107c790",
+  "reviewed_artifacts": {
+    "outputs/theory/B3_nonconformal_ordered_readout.md": "5a66c5c58e416bad7c4edf152406bf11d44a8f81e98a451d093abec09107c790",
+    "outputs/theory/B3_fixed_nonconformal_high_frequency_compact.md": "ad3cadb0f8bb95a7d3fd4a515d660e9808a53c7b83ca8d918d81923902f3d62a",
+    "outputs/theory/B3_matchedrow_general_metric_forcing.md": "9c500ed74c3003530221df244bd90d98528c7541b91af312d45d18e686750f3f",
+    "outputs/theory/B3_nonconformal_normal_rate.md": "c07eebc95e87df960aaabe7d7c354a274d3227d6b41693ac3fe664e91232c1f0",
+    "outputs/theory/B3_nonconformal_linear_depth.md": "f0ecfe2218a83c797f72af4ec6d0c9c5a735a04834830625e7141dd0d8f9816c"
+  },
+  "review_scope": [
+    {"path": "outputs/theory/B3_nonconformal_ordered_readout.md", "lines_read": ["1-118"], "matches_requested_hash": true},
+    {"path": "outputs/theory/B3_fixed_nonconformal_high_frequency_compact.md", "relevant_lines": ["14-45"], "scope": "实际物理轨道、算术、半阶源及阶乘尾"},
+    {"path": "outputs/theory/B3_matchedrow_general_metric_forcing.md", "relevant_lines": ["19-44", "97-122"], "scope": "实际行差、原内积约定和复因果递推"},
+    {"path": "outputs/theory/B3_nonconformal_normal_rate.md", "relevant_lines": ["9-91"], "scope": "实际谱估计、长弧、分母及层系数"},
+    {"path": "outputs/theory/B3_nonconformal_linear_depth.md", "relevant_lines": ["5-25", "74-84"], "scope": "小弧截断及实际有序乘积"}
+  ],
+  "review_note_path": "outputs/reviews/twentyfourth_adversarial_audit_B3_ordered.md",
+  "review_note_sha256": "bca3a157f9da963140412608aadcdb68c329f540e336d951892473a67620cda9",
+  "parent_conclusion": {
+    "question_id": "B3.6",
+    "verdict": "NEEDS_REVISION",
+    "coverage_status": "PARTIAL",
+    "reason": "过渡弧未闭合，完整线性深度收敛和原题要求的上下界覆盖均未证成。"
+  },
+  "subtheorem_conclusion": {
+    "verdict": "PASS",
+    "verified": "对固定实际系统、固定 κ>0 及固定深度比范围 0<c_-≤L/T≤c_+<∞，真实末槽在内移长弧 |p|≥κT 上的绝对积分趋零，故带符号积分亦趋零。",
+    "scope_limit": "不提供 κ 随 T 下降到 1/W(T)^4 的一致控制；无实际系统反例。"
+  },
+  "checks": [
+    {"topic": "终端伴随递推与分部求和", "status": "VERIFIED", "location": "L7-L40", "finding": "B_t^*=I−conj(d_t)P_t；第一变量共轭还原 d_t，有序乘积顺序、同槽 v_t 及真实首末端点均正确。"},
+    {"topic": "相位集合耗散", "status": "VERIFIED", "location": "L44-L69", "finding": "R²+2Z_t Re p≥R²/2；(3) 和 (4) 对真实分母及任意槽集合成立，更新后配对换算仍含 T/R。"},
+    {"topic": "长段与相位窗口质量", "status": "VERIFIED", "location": "L71-L87", "finding": "实际 d_G F_p 截断、N+O(K^4) Gram 界以及 δ^(-5) 加权 Fourier 误差成立；没有独立的局部耗散率。"},
+    {"topic": "固定比例主弧", "status": "VERIFIED", "location": "L89-L114", "finding": "实际半阶源、行平均项、前缀端点、Haar 均值及轮廓分母依次给出一致 o(T^(-1)) 被积幅值和趋零绝对积分。"},
+    {"topic": "过渡尺度和量词", "status": "OPEN", "location": "L116-L118", "finding": "慢对角截断无接合速率；R≈T/W(T)^2 的环带上，同槽绝对积分界仍可留下 W(T) 乘无已知速率的谱小量，Haar 逼近同样非定量。"}
+  ],
+  "unresolved_findings": [
+    {
+      "id": "B3.6-transition-arc",
+      "severity": "BLOCKING_FOR_PARENT",
+      "location": "outputs/theory/B3_nonconformal_ordered_readout.md:L116-L118",
+      "finding": "未控制实际有符号读出在 T/W(T)^4 < |p| < κ(T)T 的过渡弧积分。",
+      "closure_condition": "证明实际过渡弧积分趋零，或提供同一固定实际系统和线性深度量词下的独立证明或严格反例。"
+    }
+  ]
+}

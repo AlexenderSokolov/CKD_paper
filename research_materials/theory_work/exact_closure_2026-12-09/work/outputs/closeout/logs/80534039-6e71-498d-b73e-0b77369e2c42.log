@@ -1,0 +1,29 @@
+::orx:: {"plan": [{"phase": "moment-intervals", "of": 1, "unit": "matrix"}, {"phase": "exact-squaring", "of": 19, "unit": "powers"}, {"phase": "true-enclosures", "of": 2, "unit": "points"}]}
+::orx:: {"phase": "moment-intervals", "step": 0, "of": 1, "unit": "matrix"}
+::orx:: {"step": 1, "of": 1, "unit": "matrix"}
+::orx:: {"phase": "exact-squaring", "step": 0, "of": 19, "unit": "powers"}
+::orx:: {"step": 1, "of": 19, "unit": "powers"}
+::orx:: {"step": 2, "of": 19, "unit": "powers"}
+::orx:: {"step": 3, "of": 19, "unit": "powers"}
+::orx:: {"step": 4, "of": 19, "unit": "powers"}
+::orx:: {"step": 5, "of": 19, "unit": "powers"}
+::orx:: {"step": 6, "of": 19, "unit": "powers"}
+::orx:: {"step": 7, "of": 19, "unit": "powers"}
+::orx:: {"step": 8, "of": 19, "unit": "powers"}
+::orx:: {"step": 9, "of": 19, "unit": "powers"}
+::orx:: {"step": 10, "of": 19, "unit": "powers"}
+::orx:: {"step": 11, "of": 19, "unit": "powers"}
+::orx:: {"step": 12, "of": 19, "unit": "powers"}
+::orx:: {"step": 13, "of": 19, "unit": "powers"}
+::orx:: {"step": 14, "of": 19, "unit": "powers"}
+::orx:: {"step": 15, "of": 19, "unit": "powers"}
+::orx:: {"step": 16, "of": 19, "unit": "powers"}
+::orx:: {"step": 17, "of": 19, "unit": "powers"}
+::orx:: {"step": 18, "of": 19, "unit": "powers"}
+::orx:: {"step": 19, "of": 19, "unit": "powers"}
+::orx:: {"phase": "true-enclosures", "step": 0, "of": 2, "unit": "points"}
+{"N": 524288, "dimension": 506, "degree": 20, "true_mse_enclosure": ["0.0000261577500351", "0.0000261967635056"], "scaled_true_mse_enclosure": ["13.7141944504482555", "13.7346487448034448"], "arithmetic_error_upper": "0.0000000110521946", "truncation_width": "0.0000000169090813"}
+::orx:: {"step": 1, "of": 2, "unit": "points"}
+{"N": 655360, "dimension": 506, "degree": 20, "true_mse_enclosure": ["0.0000142896867011", "0.0000143437376263"], "scaled_true_mse_enclosure": ["9.3648890764536419", "9.4003118907470828"], "arithmetic_error_upper": "0.0000000138152395", "truncation_width": "0.0000000264204463"}
+::orx:: {"step": 2, "of": 2, "unit": "points"}
+{"certified_points": 2, "strict_scaled_mse_drop_fraction": ["0.3145560299066760", "0.3181559098847081"]}

@@ -1,0 +1,129 @@
+{
+  "reviewer_id": "chat_4cbbd330-a4f1-0634-2203-bda398af51f2",
+  "review_role": "equation_audit",
+  "project_head": "da55a1387b638aecd6501b41c5520513ee90014c",
+  "independence_confirmed": true,
+  "recusals": [],
+  "author_ids": [
+    "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d",
+    "chat_0d5643c9-f354-4eee-b085-c30986c72233",
+    "chat_2cb37310-a5a6-49fd-b3a9-de6b086abaab"
+  ],
+  "verdict": "NEEDS_REVISION",
+  "answers_original_contract": false,
+  "covered_questions": {
+    "BP.3": "3839df321075dc40f09eb0eb2aafd155de5cdb002ec41429ec122f012269fafe",
+    "A-L2.3": "545349d87ac7d7d684c7562995c7007311256c317bdc3f04c5cce6ce44787fd5"
+  },
+  "frozen_inputs": {
+    "PACKAGE_MANIFEST.json": "e5210bcbf49cb1ec7215028072902eba50575c0acc93a85b339c6b5ae922d02d",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "plan/03_REVIEW_AND_CLOSURE.md": "d172afbb700ff39225106165d7922f42ba3e2f483cc7f6888c9ea12ce267454a",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "tasks/A_L1_L2_ALL_REMAINING.md": "a0349d35f28a6b4b387a4add98354ede3f41ebca27d7d36b8246a7cb92aeab72",
+    "inputs/round2/results/A_L1_L2/A1_two_frequency_rate.md": "f5da3977bd6b8bf19ed3c46c5dc60a613b39b4aa26e8fb7624b0ed4b21b89b8a"
+  },
+  "reviewed_artifacts": {
+    "outputs/theory/B_PROPAGATION_JOINT_DETUNING_HARMONIC_TAIL.md": "24e801b1a042f03f3e448198fdafc65d46d46bc008baa34105cdfa15b83d3079",
+    "outputs/theory/B_PROPAGATION_JOINT_DETUNING_PHYSICAL.md": "d277f6c8e1f47252122971e40dc1a73abc8997b33d55dbac45b2937c7ff8638d",
+    "outputs/theory/B_PROPAGATION_JOINT_DETUNING_FIRST_LAYER.md": "7d078823647343f7b04dcdccd361d7685cdc3c4d2b32157cb858bf364a26798a",
+    "outputs/theory/B_PROPAGATION_JOINT_DETUNING_FIXED_DEPTH.md": "c95481fdfee0e3234846ba49a565a61409fe30b3ce0bd975047ce87845d2e7ca",
+    "outputs/theory/B_PROPAGATION_JOINT_DETUNING_FIXED_POINT.md": "5134bc75a85e30d5ab199330e53a9c824f03346353fc6396eee2bd7634a34ced",
+    "outputs/theory/B_PROPAGATION_LONG_DEPTH.md": "6c6a70ba8d1a63c56878e34fa697fc27e945de853d686723250fdffecb6b115a",
+    "outputs/theory/B_SOURCE_MATCHEDROW.md": "0ebb6d8f12090aa0ccb5030043d1bd55728cc732e1ea5f1530b8379ede44d44b",
+    "outputs/reviews/fourteenth_equation_audit_BP3_fixed_detuning.md": "4359b9148dea37a8b73e9aa4578e37619eceae7b6102f65fa138d58f9313b84b",
+    "outputs/reviews/fourteenth_equation_audit_BP3_fixed_detuning.json": "95961c7d72ac8eecd22c2369fd2a3429d22b9758f8cb56c63c241f462c12e990",
+    "outputs/theory/A_L2_A1_algebraic_endpoint.md": "fe8a2560febeaabc06be238cfc7955f852eb21db692205cb6e3cc7e51aa60487",
+    "outputs/theory/A_L2_two_frequency_target_tail_remainders.md": "ffa9cc65a1b60aead0f7c668b1510354ae3b6a0dddf7bbc11bd14f6952051301",
+    "outputs/reviews/twelfth_equation_audit_A_L2_3_full_spectrum.md": "a3eb75e62d2409df12dea2d8b05a755d7ad485f6403a2f0c2838403d7f7f974f",
+    "outputs/reviews/twelfth_equation_audit_A_L2_3_full_spectrum.json": "9f13217e00e1046d5e0cb7fecda34914fa41abeb66ecb0c5de99ffc1741b2279",
+    "outputs/reviews/twelfth_adversarial_audit_A_L2_3_full_spectrum.md": "7cfdab73d7b4b4950d83a4a1203d38305393e19e15ffdf1006e953c4123caea4",
+    "outputs/reviews/twelfth_adversarial_audit_A_L2_3_full_spectrum.json": "3552ba57286c3e584a5d1c35c93d5f8cb5dafbd99c33715cddaa194898098008"
+  },
+  "comparison_only_artifacts": {
+    "outputs/theory/A_L2_frozen_sigma3_all_integer_envelope.md": "0c4a5bfad0de04d1f44d5cd702f53d7e979f7e7d545cee31903939fdcc6d7098",
+    "outputs/theory/A_L2_sigma_gt_two_arithmetic_failover.md": "176ccfb22e4c24362ab18a51451b52afab13ff87d707eda8a3ffa341f1cf40ff"
+  },
+  "external_dependencies": [
+    {
+      "title": "Yann Bugeaud, Distribution Modulo One and Diophantine Approximation (2012), Theorem E.10",
+      "url": "https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf#page=267",
+      "sha256": "21c2fb56d4872cd234c625450e88aad46cb4131dd88326f32b8540e0defb880e",
+      "printed_page": 249,
+      "pdf_page": 267,
+      "use": "实代数线性式的子空间定理，S 为空；逐维应用。"
+    }
+  ],
+  "child_results": [
+    {
+      "question_id": "BP.3",
+      "subresult": "四阶失谐商的全深度真实末槽",
+      "proof_path": "outputs/theory/B_PROPAGATION_JOINT_DETUNING_HARMONIC_TAIL.md",
+      "proof_sha256": "24e801b1a042f03f3e448198fdafc65d46d46bc008baa34105cdfa15b83d3079",
+      "verdict": "PASS",
+      "scope": "真实标量 AR(2)，G=diag(2,1)，固定 C0 且 0<=T beta<=C0；四阶失谐商及所有非负整数深度，四个真实末槽相位。",
+      "checked": [
+        "(2)–(4)：真实完整分母、两次有限分部求和、首端与末端预算、调和权统一等价和耗散。",
+        "(5)–(6)：因果早段和耗散晚段、交换性将选层估计传到目标层、全矩阵首尾块卷积。",
+        "(7)–(9)：紧 c 区间上 Gram 与 Volterra 逆一致，真实块差分、局部收缩及离散 Gronwall 一致。",
+        "(10)：两次预像、真实归一行的 O(1/t) 离散误差、短前缀预像及末槽截断。",
+        "任意增长深度；先固定相位与层的收敛，再以统一尾界拼接四相位及全深度。"
+      ],
+      "first_substantive_proof_gap": null,
+      "parent_open": true
+    },
+    {
+      "question_id": "BP.3",
+      "subresult": "实际物理标签：source 与 matched row",
+      "proof_path": "outputs/theory/B_PROPAGATION_JOINT_DETUNING_PHYSICAL.md",
+      "proof_sha256": "d277f6c8e1f47252122971e40dc1a73abc8997b33d55dbac45b2937c7ff8638d",
+      "verdict": "PASS",
+      "scope": "相同标量真实轨道族与有界 T beta；任一事先固定的正定矩阵紧集，轨道内实际 G、物理读出固定且读出统一有界，零初始化与原协议。",
+      "checked": [
+        "真实下一槽标签 Bz_t 的 B=(2 cos(alpha),-1)，source 的 Q r*=y 与 matched row 的有限层分解匹配各自协议。",
+        "块差分右端及远历史均 O(m^-1)，用统一 Gram 能量收缩得 source 末槽 O(T^-1+rho^floor((T-1)/4))；source 残差经 U 的任意幂后的末槽为 O(T^-1/2)。",
+        "Y 和 g1 的两次 Volterra 预像依次用 diag(d)Y 与 diag(d)g1；从 O(1/t) 行误差及末槽截断得 matched row 求解误差 O((L+1)^(-1/4)+T^(-1/4))。",
+        "任意 T,L 同时趋于无穷的本族路径；充分整数门槛依赖统一常数上界，短前缀证书只控制求解误差。"
+      ],
+      "first_substantive_proof_gap": null,
+      "parent_open": true
+    },
+    {
+      "question_id": "A-L2.3",
+      "subresult": "固定 A1 根式轨道的上对数指数与临界归约",
+      "proof_path": "outputs/theory/A_L2_A1_algebraic_endpoint.md",
+      "proof_sha256": "fe8a2560febeaabc06be238cfc7955f852eb21db692205cb6e3cc7e51aa60487",
+      "verdict": "PASS",
+      "scope": "固定 A1 §5 的 alpha=(sqrt(2)-1,2-sqrt(3))、原实际 G、物理读出、单遍零初始化单位增益 source；归一化可见平方 HS，V>0。",
+      "checked": [
+        "(3)：有效三次频距与 E.10 给出的非有效 2+epsilon 频距，逐个有理子空间降维。",
+        "(4)：主谱实际角间距和物理极点间距，平方倒数求和，径向权与真实全谱余量。",
+        "(5)：最小差频平移到实际非零物理留数，相异支撑无发散抵消，零点位移可忽略。",
+        "(6)：径向倒数选择整数时间，真实 Hardy 单点下界，M_N 与实际频率索引高度对应，严格递增子序列。",
+        "(1)–(2)：上对数指数为 4，临界上极限与 lambda^-2 双向比较，lambda=0 时发散；未给出精确比较常数或固定 A1 尖锐低包络。"
+      ],
+      "first_substantive_proof_gap": null,
+      "first_unresolved_question": "固定根式频率是否具有 inf_Q Q^2 d(Q)>0 的统一二次盒距；等价地，临界归一化的上极限是否有限。",
+      "minor_note": "正文第 37 行的物理标签下标按 A1 定义应为 BZ_t=x_{t+1}；首槽该标签确实非零。",
+      "parent_open": true
+    }
+  ],
+  "parent_results": {
+    "BP.3": {
+      "verdict": "NEEDS_REVISION",
+      "open": true,
+      "first_substantive_gap": "一般固定真实非周期系统、实际 G 超出有界缩放失谐子域时的有效 source 固定点物理门槛，以及在原域接入 BP.2 的联合深度覆盖。"
+    },
+    "A-L2.3": {
+      "verdict": "NEEDS_REVISION",
+      "open": true,
+      "first_substantive_gap": "固定 A1 的临界二次盒距正性未判定，尚无尖锐固定轨道低包络；本次点态结果不解决其余原域要求的显式同域匹配。"
+    }
+  },
+  "unresolved_findings": [
+    "BP.3 的两份子结果通过；完整冻结父题仍欠原域的一般 source 门槛及联合深度覆盖。",
+    "A-L2.3 的固定 A1 指数与临界归约通过；二次盒距正性、尖锐低包络及其余原域匹配仍开放。"
+  ],
+  "review_note_path": "outputs/reviews/seventeenth_equation_audit_BP3_A1.md",
+  "review_note_sha256": "49bc1c10b7dfd066057c4d6352eab80a21b2bb8a4e21218280932e9c463211cc"
+}

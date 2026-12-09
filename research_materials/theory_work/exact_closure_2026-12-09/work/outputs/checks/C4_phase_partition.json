@@ -1,0 +1,32 @@
+{
+  "author_id": "chat_2cb37310-a5a6-49fd-b3a9-de6b086abaab",
+  "question_id": "C4.4",
+  "dimension": "p>=1 radial, with even p for the frozen physical AR(2) state",
+  "positive_cut": "1/(2*pi)",
+  "regions": [
+    {
+      "lower": "0",
+      "lower_closed": false,
+      "upper": "1/(2*pi)",
+      "upper_closed": false,
+      "gap_for_nonzero_target": "positive"
+    },
+    {
+      "singleton": "1/(2*pi)",
+      "gap_for_nonzero_target": "positive"
+    },
+    {
+      "lower": "1/(2*pi)",
+      "lower_closed": false,
+      "upper": "+infinity",
+      "gap_for_nonzero_target": "zero"
+    }
+  ],
+  "zero_target": "zero in all three regions",
+  "proof_sha256": {
+    "C4.md": "779ef79603dfceff3d53adbbe95906943be87e00887d53ab9f9a2bb9283420a9",
+    "C4_radial_interface.md": "77a40257552e2170bae76d61b740af5197621df8f51eee445d7f113246bb78d0",
+    "C4_irregular_regions.md": "8e2531267769128f2cdc2953ee0f0a9297fae6a1fe8c3902119031596c6f28e1",
+    "C4_critical.md": "84327517763442314a87df1c38654a02e15c2bf2b39b224dcdfc0d8d9f33fe46"
+  }
+}

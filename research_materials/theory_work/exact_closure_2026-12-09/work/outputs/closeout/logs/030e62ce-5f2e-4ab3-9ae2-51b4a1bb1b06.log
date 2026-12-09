@@ -1,0 +1,10 @@
+::orx:: {"plan": [{"phase": "physical-moments", "of": 5}]}
+::orx:: {"phase": "physical-moments", "step": 1, "of": 5}
+{"grid": 160, "depth": 12, "threshold": 0.25, "grid_norm_squared": 1.1194229658764874e-08, "grid_moment": -1.1454862388619603e-09, "radius": 9.792826890220794e-11, "interval": [-1.2434145077641682e-09, -1.0475579699597524e-09], "sign_certified_negative": true}
+::orx:: {"phase": "physical-moments", "step": 2, "of": 5, "m": {"certificates_checked": 1}}
+{"grid": 160, "depth": 12, "threshold": 0.125, "grid_norm_squared": 1.1194229658764874e-08, "grid_moment": 2.5379246848364895e-10, "radius": 5.2221256244779994e-11, "interval": [2.0157121223886896e-10, 3.0601372472842896e-10], "sign_certified_negative": false}
+::orx:: {"phase": "physical-moments", "step": 3, "of": 5, "m": {"certificates_checked": 2}}
+{"grid": 160, "depth": 24, "threshold": 0.25, "grid_norm_squared": 1.265857044064434e-09, "grid_moment": -2.6485373248458404e-10, "radius": 9.562950828259334e-11, "interval": [-3.604832407671774e-10, -1.692242242019907e-10], "sign_certified_negative": true}
+::orx:: {"phase": "physical-moments", "step": 4, "of": 5, "m": {"certificates_checked": 3}}
+{"grid": 160, "depth": 24, "threshold": 0.125, "grid_norm_squared": 1.265857044064434e-09, "grid_moment": -1.0662160197652978e-10, "radius": 4.9922495625165406e-11, "interval": [-1.565440976016952e-10, -5.6699106351364374e-11], "sign_certified_negative": true}
+::orx:: {"phase": "physical-moments", "step": 5, "of": 5, "m": {"certificates_checked": 4}}

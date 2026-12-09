@@ -1,0 +1,61 @@
+{
+  "archive_file_count": 969,
+  "source_result_manifest_entries": 968,
+  "source_result_manifest_mismatches": [],
+  "frozen_input_manifest_entries": 268,
+  "frozen_input_manifest_sha256": "e5210bcbf49cb1ec7215028072902eba50575c0acc93a85b339c6b5ae922d02d",
+  "frozen_register_sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+  "gate_exit_code": 2,
+  "gate_schema_valid": true,
+  "structurally_accepted_count": 51,
+  "open_count": 11,
+  "open_items": [
+    {
+      "id": "A3.4",
+      "state": "PARTIAL"
+    },
+    {
+      "id": "A-L2.3",
+      "state": "PARTIAL"
+    },
+    {
+      "id": "BP.2",
+      "state": "PARTIAL"
+    },
+    {
+      "id": "BP.3",
+      "state": "PARTIAL"
+    },
+    {
+      "id": "B3.3-paths",
+      "state": "PARTIAL"
+    },
+    {
+      "id": "B3.3-universal",
+      "state": "PARTIAL"
+    },
+    {
+      "id": "B3.4",
+      "state": "PARTIAL"
+    },
+    {
+      "id": "B3.6",
+      "state": "PARTIAL"
+    },
+    {
+      "id": "I0.1",
+      "state": "PARTIAL"
+    },
+    {
+      "id": "I0.2",
+      "state": "NOT_STARTED"
+    },
+    {
+      "id": "I0.3",
+      "state": "PARTIAL"
+    }
+  ],
+  "errors": [],
+  "stderr": "",
+  "verification_scope": "File integrity, frozen original contracts and signed evidence structure; not a fresh full mathematical proof review."
+}

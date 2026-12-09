@@ -1,0 +1,22 @@
+{
+  "reviewer_id": "chat_ddf639ce-0557-1558-dd10-3d5870bcd20f",
+  "review_role": "equation_audit",
+  "verdict": "NEEDS_REVISION",
+  "independence_confirmed": true,
+  "answers_original_contract": false,
+  "covered_questions": {
+    "C1.X.4": "ccf6a02f0a8f4e08680a0cddccae38588e08dc0fb299ab2804f3ea73d61e130e"
+  },
+  "reviewed_artifacts": {
+    "outputs/theory/C1_efficiency_gap.md": "9c94c7ac1454cb2ce1dfb3f39cb97571bb2b946aed7ac880ab2b5fdf9bdbda78",
+    "outputs/theory/C1_actual_error.md": "9c9b6a8945c02262a8168e1fc06c43bdd2374e5c450e13c40b0cc1f2d344931d",
+    "outputs/checks/C1_true_first_hit.py": "f74ff35b86f5ca9d38864b0519b8368c439949b34c3befb9e77f23c874ad39b6",
+    "outputs/checks/C1_true_first_hit.json": "6973e2c6317f430f5b087593a05a7f0c7b11996e802a6df49ea0159e396eebdf",
+    "outputs/checks/C1_true_first_hit_real_check.py": "f7e337190a65aca2983071a391a150ac7c09159b15dd2058de4afb8ba03c2e75"
+  },
+  "review_note_path": "outputs/reviews/first_equation_audit_C1_X_4.md",
+  "review_note_sha256": "591177a2aa28eb327a19aea3954ef870d5d50c0156409949860ab5e512b43cbe",
+  "unresolved_findings": [
+    "C1.X.4: N_true(1/2)=4 and N_true(1/4)=8 pass. Full contract remains PARTIAL: first missing is the same-anchor certified old-continuous first integer at t=1/2, then t=1/4, both new C2 bounds, and the matched decomposition."
+  ]
+}

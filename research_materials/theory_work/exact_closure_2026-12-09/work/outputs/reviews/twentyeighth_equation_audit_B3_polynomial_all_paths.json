@@ -1,0 +1,50 @@
+{
+  "question_id": "B3.6",
+  "question_sha256": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8",
+  "proof_path": "outputs/theory/B3_mixed_metric_polynomial_divisors.md",
+  "proof_sha256": "882a3af4de2f98132d0d49b3b3aa43bff373fdcc0d93228db86343bdbc47d94a",
+  "reviewer_id": "chat_12722761-078f-5751-32cb-bc648aa6d6e9",
+  "reviewer": "chat_12722761-078f-5751-32cb-bc648aa6d6e9 (openai/gpt-6.2-sol)",
+  "review_role": "equation_audit",
+  "independence_confirmed": true,
+  "author_participation_excluded": true,
+  "verdict": "PASS",
+  "verdict_scope": "受审稿的固定多项式小除数子域：原有限频 AR(2)、真实物理标签、实际 G（含非守恒交叉块），原 matched-row 末槽残差沿任意整数 T,L 联合发散路径趋零。包含共振及有限相位因子。",
+  "answers_original_contract": false,
+  "parent_status": "PARTIAL",
+  "parent_unmatched": "本稿给出子域充分性。冻结 B3.6 的同域同精度量词必要性、充分／必要配对及完整父覆盖仍未由本稿建立。K_* T log T 仅为充分估计的接缝。",
+  "excluded_scope": ["#545", "#546"],
+  "covered_questions": {
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "review_note_path": "outputs/reviews/twentyeighth_equation_audit_B3_polynomial_all_paths.md",
+  "review_note_sha256": "8696a77aff49ad5d6425ac295d78c873bf9585f5c2c10e2e0529d78966d1b0d7",
+  "reviewed_artifacts": {
+    "outputs/theory/B3_mixed_metric_polynomial_divisors.md": "882a3af4de2f98132d0d49b3b3aa43bff373fdcc0d93228db86343bdbc47d94a",
+    "outputs/theory/B_METRIC_ORBIT.md": "d13efa2d2b619f3c7cad862004bed4db825c506ffcbf1c35a7a953093a576880",
+    "outputs/theory/B3_matchedrow_general_metric_forcing.md": "9c500ed74c3003530221df244bd90d98528c7541b91af312d45d18e686750f3f",
+    "outputs/theory/B3_matchedrow_residual_stability.md": "004f45ef46a3caa992dd04673ce3b791a1877f1d82e09f8223b2a34a0b5e9b96",
+    "outputs/theory/B3_nonconformal_normal_rate.md": "c07eebc95e87df960aaabe7d7c354a274d3227d6b41693ac3fe664e91232c1f0",
+    "outputs/theory/B3_nonconformal_weak_source_rate.md": "b36000277e702308df7d9a3a7cbc9de275ac11b30db4685393e1bca72ea94e5e",
+    "outputs/theory/B3_nonconformal_transition_dyadic.md": "7c8ece8ec826bab065b4e56072aa846fbd708abf5665c1261e5755ba1c384e54",
+    "outputs/theory/B3_nonconformal_ordered_readout.md": "5a66c5c58e416bad7c4edf152406bf11d44a8f81e98a451d093abec09107c790",
+    "outputs/theory/B3_nonconformal_variable_contour.md": "6b4945e1cb44ebeafec126ffa0e7d8642e7b53f10a9591199cd3c32db1bd9efc",
+    "outputs/theory/B3_matchedrow_joint.md": "b3d8df9b168cb1acf08efd886c064847071b14e975c35bbdbe18125881c54443",
+    "outputs/theory/B_PROPAGATION_CRITICAL_TAIL.md": "4ffcf2e7d0fde38fefc548b9f60acacf76f7693fa25b5035a95bdcbc99c835aa",
+    "outputs/theory/B_PROPAGATION_LONG_DEPTH.md": "6c6a70ba8d1a63c56878e34fa697fc27e945de853d686723250fdffecb6b115a"
+  },
+  "checks": [
+    "实际平衡权下的创建算子读出、半阶源谱极限、Fock 阶乘尾",
+    "有限闭包分量、共振商角色、移位盒角距逆平方计数及真实槽 Gram",
+    "真实 resolvent 恒等式、低弧滑窗估计、连接段与小模长长弧",
+    "R_0 阈值处的冻结耗散、两阶共轭、真实有序抵消及逐壳 T^-1/2 余项",
+    "外壳同槽质量、P^* Haar 逼近、端点及几何求和",
+    "原单位 source 固定点项、理想点值与 K_* T log T 指数深尾接桥",
+    "固定子域充分性与冻结父题充分／必要配对分开"
+  ],
+  "unresolved_findings": [],
+  "signature": {
+    "signed_by": "chat_12722761-078f-5751-32cb-bc648aa6d6e9",
+    "attestation": "独立逐式审稿；签署仅覆盖此回执明示的范围和哈希。"
+  }
+}

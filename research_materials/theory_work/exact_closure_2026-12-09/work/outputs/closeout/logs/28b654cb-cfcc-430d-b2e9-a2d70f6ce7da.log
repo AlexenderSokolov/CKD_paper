@@ -1,0 +1,241 @@
+::orx:: {"phase": "exact-cutoff", "step": 0, "of": 120, "unit": "cases"}
+{"s": "1/8", "sigma": 1, "bit": 42, "offset": -1, "n": 42, "h": 5, "L": 34, "K": 3, "L_minus_K": 31}
+::orx:: {"step": 1, "m": {"verified_cases": 1, "min_cutoff_gap": 31}}
+{"s": "1/8", "sigma": 1, "bit": 42, "offset": 0, "n": 42, "h": 5, "L": 34, "K": 3, "L_minus_K": 31}
+::orx:: {"step": 2, "m": {"verified_cases": 2, "min_cutoff_gap": 31}}
+{"s": "1/8", "sigma": 1, "bit": 42, "offset": 1, "n": 43, "h": 5, "L": 36, "K": 3, "L_minus_K": 33}
+::orx:: {"step": 3, "m": {"verified_cases": 3, "min_cutoff_gap": 31}}
+{"s": "1/8", "sigma": 1, "bit": 64, "offset": -1, "n": 64, "h": 6, "L": 44, "K": 7, "L_minus_K": 37}
+::orx:: {"step": 4, "m": {"verified_cases": 4, "min_cutoff_gap": 31}}
+{"s": "1/8", "sigma": 1, "bit": 64, "offset": 0, "n": 64, "h": 6, "L": 44, "K": 7, "L_minus_K": 37}
+::orx:: {"step": 5, "m": {"verified_cases": 5, "min_cutoff_gap": 31}}
+{"s": "1/8", "sigma": 1, "bit": 64, "offset": 1, "n": 65, "h": 6, "L": 44, "K": 7, "L_minus_K": 37}
+::orx:: {"step": 6, "m": {"verified_cases": 6, "min_cutoff_gap": 31}}
+{"s": "1/8", "sigma": 1, "bit": 65, "offset": -1, "n": 65, "h": 6, "L": 44, "K": 7, "L_minus_K": 37}
+::orx:: {"step": 7, "m": {"verified_cases": 7, "min_cutoff_gap": 31}}
+{"s": "1/8", "sigma": 1, "bit": 65, "offset": 0, "n": 65, "h": 6, "L": 44, "K": 7, "L_minus_K": 37}
+::orx:: {"step": 8, "m": {"verified_cases": 8, "min_cutoff_gap": 31}}
+{"s": "1/8", "sigma": 1, "bit": 65, "offset": 1, "n": 66, "h": 6, "L": 44, "K": 7, "L_minus_K": 37}
+::orx:: {"step": 9, "m": {"verified_cases": 9, "min_cutoff_gap": 31}}
+{"s": "1/8", "sigma": 1, "bit": 127, "offset": -1, "n": 127, "h": 6, "L": 86, "K": 16, "L_minus_K": 70}
+::orx:: {"step": 10, "m": {"verified_cases": 10, "min_cutoff_gap": 31}}
+{"s": "1/8", "sigma": 1, "bit": 127, "offset": 0, "n": 127, "h": 6, "L": 86, "K": 16, "L_minus_K": 70}
+::orx:: {"step": 11, "m": {"verified_cases": 11, "min_cutoff_gap": 31}}
+{"s": "1/8", "sigma": 1, "bit": 127, "offset": 1, "n": 128, "h": 7, "L": 74, "K": 16, "L_minus_K": 58}
+::orx:: {"step": 12, "m": {"verified_cases": 12, "min_cutoff_gap": 31}}
+{"s": "1/8", "sigma": 3, "bit": 82, "offset": -1, "n": 82, "h": 6, "L": 56, "K": 5, "L_minus_K": 51}
+::orx:: {"step": 13, "m": {"verified_cases": 13, "min_cutoff_gap": 31}}
+{"s": "1/8", "sigma": 3, "bit": 82, "offset": 0, "n": 82, "h": 6, "L": 56, "K": 5, "L_minus_K": 51}
+::orx:: {"step": 14, "m": {"verified_cases": 14, "min_cutoff_gap": 31}}
+{"s": "1/8", "sigma": 3, "bit": 82, "offset": 1, "n": 83, "h": 6, "L": 56, "K": 5, "L_minus_K": 51}
+::orx:: {"step": 15, "m": {"verified_cases": 15, "min_cutoff_gap": 31}}
+{"s": "1/8", "sigma": 3, "bit": 128, "offset": -1, "n": 128, "h": 7, "L": 74, "K": 12, "L_minus_K": 62}
+::orx:: {"step": 16, "m": {"verified_cases": 16, "min_cutoff_gap": 31}}
+{"s": "1/8", "sigma": 3, "bit": 128, "offset": 0, "n": 128, "h": 7, "L": 74, "K": 12, "L_minus_K": 62}
+::orx:: {"step": 17, "m": {"verified_cases": 17, "min_cutoff_gap": 31}}
+{"s": "1/8", "sigma": 3, "bit": 128, "offset": 1, "n": 129, "h": 7, "L": 74, "K": 12, "L_minus_K": 62}
+::orx:: {"step": 18, "m": {"verified_cases": 18, "min_cutoff_gap": 31}}
+{"s": "1/8", "sigma": 3, "bit": 129, "offset": -1, "n": 129, "h": 7, "L": 74, "K": 12, "L_minus_K": 62}
+::orx:: {"step": 19, "m": {"verified_cases": 19, "min_cutoff_gap": 31}}
+{"s": "1/8", "sigma": 3, "bit": 129, "offset": 0, "n": 129, "h": 7, "L": 74, "K": 12, "L_minus_K": 62}
+::orx:: {"step": 20, "m": {"verified_cases": 20, "min_cutoff_gap": 31}}
+{"s": "1/8", "sigma": 3, "bit": 129, "offset": 1, "n": 130, "h": 7, "L": 76, "K": 12, "L_minus_K": 64}
+::orx:: {"step": 21, "m": {"verified_cases": 21, "min_cutoff_gap": 31}}
+{"s": "1/8", "sigma": 3, "bit": 255, "offset": -1, "n": 255, "h": 7, "L": 146, "K": 28, "L_minus_K": 118}
+::orx:: {"step": 22, "m": {"verified_cases": 22, "min_cutoff_gap": 31}}
+{"s": "1/8", "sigma": 3, "bit": 255, "offset": 0, "n": 255, "h": 7, "L": 146, "K": 28, "L_minus_K": 118}
+::orx:: {"step": 23, "m": {"verified_cases": 23, "min_cutoff_gap": 31}}
+{"s": "1/8", "sigma": 3, "bit": 255, "offset": 1, "n": 256, "h": 8, "L": 128, "K": 28, "L_minus_K": 100}
+::orx:: {"step": 24, "m": {"verified_cases": 24, "min_cutoff_gap": 31}}
+{"s": "1/2", "sigma": 1, "bit": 45, "offset": -1, "n": 45, "h": 5, "L": 36, "K": 5, "L_minus_K": 31}
+::orx:: {"step": 25, "m": {"verified_cases": 25, "min_cutoff_gap": 31}}
+{"s": "1/2", "sigma": 1, "bit": 45, "offset": 0, "n": 45, "h": 5, "L": 36, "K": 5, "L_minus_K": 31}
+::orx:: {"step": 26, "m": {"verified_cases": 26, "min_cutoff_gap": 31}}
+{"s": "1/2", "sigma": 1, "bit": 45, "offset": 1, "n": 46, "h": 5, "L": 38, "K": 5, "L_minus_K": 33}
+::orx:: {"step": 27, "m": {"verified_cases": 27, "min_cutoff_gap": 31}}
+{"s": "1/2", "sigma": 1, "bit": 64, "offset": -1, "n": 64, "h": 6, "L": 44, "K": 10, "L_minus_K": 34}
+::orx:: {"step": 28, "m": {"verified_cases": 28, "min_cutoff_gap": 31}}
+{"s": "1/2", "sigma": 1, "bit": 64, "offset": 0, "n": 64, "h": 6, "L": 44, "K": 10, "L_minus_K": 34}
+::orx:: {"step": 29, "m": {"verified_cases": 29, "min_cutoff_gap": 31}}
+{"s": "1/2", "sigma": 1, "bit": 64, "offset": 1, "n": 65, "h": 6, "L": 44, "K": 10, "L_minus_K": 34}
+::orx:: {"step": 30, "m": {"verified_cases": 30, "min_cutoff_gap": 31}}
+{"s": "1/2", "sigma": 1, "bit": 65, "offset": -1, "n": 65, "h": 6, "L": 44, "K": 10, "L_minus_K": 34}
+::orx:: {"step": 31, "m": {"verified_cases": 31, "min_cutoff_gap": 31}}
+{"s": "1/2", "sigma": 1, "bit": 65, "offset": 0, "n": 65, "h": 6, "L": 44, "K": 10, "L_minus_K": 34}
+::orx:: {"step": 32, "m": {"verified_cases": 32, "min_cutoff_gap": 31}}
+{"s": "1/2", "sigma": 1, "bit": 65, "offset": 1, "n": 66, "h": 6, "L": 44, "K": 10, "L_minus_K": 34}
+::orx:: {"step": 33, "m": {"verified_cases": 33, "min_cutoff_gap": 31}}
+{"s": "1/2", "sigma": 1, "bit": 127, "offset": -1, "n": 127, "h": 6, "L": 86, "K": 22, "L_minus_K": 64}
+::orx:: {"step": 34, "m": {"verified_cases": 34, "min_cutoff_gap": 31}}
+{"s": "1/2", "sigma": 1, "bit": 127, "offset": 0, "n": 127, "h": 6, "L": 86, "K": 22, "L_minus_K": 64}
+::orx:: {"step": 35, "m": {"verified_cases": 35, "min_cutoff_gap": 31}}
+{"s": "1/2", "sigma": 1, "bit": 127, "offset": 1, "n": 128, "h": 7, "L": 74, "K": 22, "L_minus_K": 52}
+::orx:: {"step": 36, "m": {"verified_cases": 36, "min_cutoff_gap": 31}}
+{"s": "1/2", "sigma": 3, "bit": 85, "offset": -1, "n": 85, "h": 6, "L": 58, "K": 8, "L_minus_K": 50}
+::orx:: {"step": 37, "m": {"verified_cases": 37, "min_cutoff_gap": 31}}
+{"s": "1/2", "sigma": 3, "bit": 85, "offset": 0, "n": 85, "h": 6, "L": 58, "K": 8, "L_minus_K": 50}
+::orx:: {"step": 38, "m": {"verified_cases": 38, "min_cutoff_gap": 31}}
+{"s": "1/2", "sigma": 3, "bit": 85, "offset": 1, "n": 86, "h": 6, "L": 58, "K": 8, "L_minus_K": 50}
+::orx:: {"step": 39, "m": {"verified_cases": 39, "min_cutoff_gap": 31}}
+{"s": "1/2", "sigma": 3, "bit": 128, "offset": -1, "n": 128, "h": 7, "L": 74, "K": 17, "L_minus_K": 57}
+::orx:: {"step": 40, "m": {"verified_cases": 40, "min_cutoff_gap": 31}}
+{"s": "1/2", "sigma": 3, "bit": 128, "offset": 0, "n": 128, "h": 7, "L": 74, "K": 17, "L_minus_K": 57}
+::orx:: {"step": 41, "m": {"verified_cases": 41, "min_cutoff_gap": 31}}
+{"s": "1/2", "sigma": 3, "bit": 128, "offset": 1, "n": 129, "h": 7, "L": 74, "K": 17, "L_minus_K": 57}
+::orx:: {"step": 42, "m": {"verified_cases": 42, "min_cutoff_gap": 31}}
+{"s": "1/2", "sigma": 3, "bit": 129, "offset": -1, "n": 129, "h": 7, "L": 74, "K": 17, "L_minus_K": 57}
+::orx:: {"step": 43, "m": {"verified_cases": 43, "min_cutoff_gap": 31}}
+{"s": "1/2", "sigma": 3, "bit": 129, "offset": 0, "n": 129, "h": 7, "L": 74, "K": 17, "L_minus_K": 57}
+::orx:: {"step": 44, "m": {"verified_cases": 44, "min_cutoff_gap": 31}}
+{"s": "1/2", "sigma": 3, "bit": 129, "offset": 1, "n": 130, "h": 7, "L": 76, "K": 17, "L_minus_K": 59}
+::orx:: {"step": 45, "m": {"verified_cases": 45, "min_cutoff_gap": 31}}
+{"s": "1/2", "sigma": 3, "bit": 255, "offset": -1, "n": 255, "h": 7, "L": 146, "K": 37, "L_minus_K": 109}
+::orx:: {"step": 46, "m": {"verified_cases": 46, "min_cutoff_gap": 31}}
+{"s": "1/2", "sigma": 3, "bit": 255, "offset": 0, "n": 255, "h": 7, "L": 146, "K": 37, "L_minus_K": 109}
+::orx:: {"step": 47, "m": {"verified_cases": 47, "min_cutoff_gap": 31}}
+{"s": "1/2", "sigma": 3, "bit": 255, "offset": 1, "n": 256, "h": 8, "L": 128, "K": 38, "L_minus_K": 90}
+::orx:: {"step": 48, "m": {"verified_cases": 48, "min_cutoff_gap": 31}}
+{"s": "1", "sigma": 1, "bit": 51, "offset": -1, "n": 51, "h": 5, "L": 42, "K": 8, "L_minus_K": 34}
+::orx:: {"step": 49, "m": {"verified_cases": 49, "min_cutoff_gap": 31}}
+{"s": "1", "sigma": 1, "bit": 51, "offset": 0, "n": 51, "h": 5, "L": 42, "K": 8, "L_minus_K": 34}
+::orx:: {"step": 50, "m": {"verified_cases": 50, "min_cutoff_gap": 31}}
+{"s": "1", "sigma": 1, "bit": 51, "offset": 1, "n": 52, "h": 5, "L": 42, "K": 8, "L_minus_K": 34}
+::orx:: {"step": 51, "m": {"verified_cases": 51, "min_cutoff_gap": 31}}
+{"s": "1", "sigma": 1, "bit": 64, "offset": -1, "n": 64, "h": 6, "L": 44, "K": 12, "L_minus_K": 32}
+::orx:: {"step": 52, "m": {"verified_cases": 52, "min_cutoff_gap": 31}}
+{"s": "1", "sigma": 1, "bit": 64, "offset": 0, "n": 64, "h": 6, "L": 44, "K": 12, "L_minus_K": 32}
+::orx:: {"step": 53, "m": {"verified_cases": 53, "min_cutoff_gap": 31}}
+{"s": "1", "sigma": 1, "bit": 64, "offset": 1, "n": 65, "h": 6, "L": 44, "K": 12, "L_minus_K": 32}
+::orx:: {"step": 54, "m": {"verified_cases": 54, "min_cutoff_gap": 31}}
+{"s": "1", "sigma": 1, "bit": 65, "offset": -1, "n": 65, "h": 6, "L": 44, "K": 12, "L_minus_K": 32}
+::orx:: {"step": 55, "m": {"verified_cases": 55, "min_cutoff_gap": 31}}
+{"s": "1", "sigma": 1, "bit": 65, "offset": 0, "n": 65, "h": 6, "L": 44, "K": 12, "L_minus_K": 32}
+::orx:: {"step": 56, "m": {"verified_cases": 56, "min_cutoff_gap": 31}}
+{"s": "1", "sigma": 1, "bit": 65, "offset": 1, "n": 66, "h": 6, "L": 44, "K": 12, "L_minus_K": 32}
+::orx:: {"step": 57, "m": {"verified_cases": 57, "min_cutoff_gap": 31}}
+{"s": "1", "sigma": 1, "bit": 127, "offset": -1, "n": 127, "h": 6, "L": 86, "K": 26, "L_minus_K": 60}
+::orx:: {"step": 58, "m": {"verified_cases": 58, "min_cutoff_gap": 31}}
+{"s": "1", "sigma": 1, "bit": 127, "offset": 0, "n": 127, "h": 6, "L": 86, "K": 26, "L_minus_K": 60}
+::orx:: {"step": 59, "m": {"verified_cases": 59, "min_cutoff_gap": 31}}
+{"s": "1", "sigma": 1, "bit": 127, "offset": 1, "n": 128, "h": 7, "L": 74, "K": 26, "L_minus_K": 48}
+::orx:: {"step": 60, "m": {"verified_cases": 60, "min_cutoff_gap": 31}}
+{"s": "1", "sigma": 3, "bit": 92, "offset": -1, "n": 92, "h": 6, "L": 62, "K": 12, "L_minus_K": 50}
+::orx:: {"step": 61, "m": {"verified_cases": 61, "min_cutoff_gap": 31}}
+{"s": "1", "sigma": 3, "bit": 92, "offset": 0, "n": 92, "h": 6, "L": 62, "K": 12, "L_minus_K": 50}
+::orx:: {"step": 62, "m": {"verified_cases": 62, "min_cutoff_gap": 31}}
+{"s": "1", "sigma": 3, "bit": 92, "offset": 1, "n": 93, "h": 6, "L": 62, "K": 12, "L_minus_K": 50}
+::orx:: {"step": 63, "m": {"verified_cases": 63, "min_cutoff_gap": 31}}
+{"s": "1", "sigma": 3, "bit": 128, "offset": -1, "n": 128, "h": 7, "L": 74, "K": 20, "L_minus_K": 54}
+::orx:: {"step": 64, "m": {"verified_cases": 64, "min_cutoff_gap": 31}}
+{"s": "1", "sigma": 3, "bit": 128, "offset": 0, "n": 128, "h": 7, "L": 74, "K": 20, "L_minus_K": 54}
+::orx:: {"step": 65, "m": {"verified_cases": 65, "min_cutoff_gap": 31}}
+{"s": "1", "sigma": 3, "bit": 128, "offset": 1, "n": 129, "h": 7, "L": 74, "K": 20, "L_minus_K": 54}
+::orx:: {"step": 66, "m": {"verified_cases": 66, "min_cutoff_gap": 31}}
+{"s": "1", "sigma": 3, "bit": 129, "offset": -1, "n": 129, "h": 7, "L": 74, "K": 20, "L_minus_K": 54}
+::orx:: {"step": 67, "m": {"verified_cases": 67, "min_cutoff_gap": 31}}
+{"s": "1", "sigma": 3, "bit": 129, "offset": 0, "n": 129, "h": 7, "L": 74, "K": 20, "L_minus_K": 54}
+::orx:: {"step": 68, "m": {"verified_cases": 68, "min_cutoff_gap": 31}}
+{"s": "1", "sigma": 3, "bit": 129, "offset": 1, "n": 130, "h": 7, "L": 76, "K": 20, "L_minus_K": 56}
+::orx:: {"step": 69, "m": {"verified_cases": 69, "min_cutoff_gap": 31}}
+{"s": "1", "sigma": 3, "bit": 255, "offset": -1, "n": 255, "h": 7, "L": 146, "K": 44, "L_minus_K": 102}
+::orx:: {"step": 70, "m": {"verified_cases": 70, "min_cutoff_gap": 31}}
+{"s": "1", "sigma": 3, "bit": 255, "offset": 0, "n": 255, "h": 7, "L": 146, "K": 44, "L_minus_K": 102}
+::orx:: {"step": 71, "m": {"verified_cases": 71, "min_cutoff_gap": 31}}
+{"s": "1", "sigma": 3, "bit": 255, "offset": 1, "n": 256, "h": 8, "L": 128, "K": 44, "L_minus_K": 84}
+::orx:: {"step": 72, "m": {"verified_cases": 72, "min_cutoff_gap": 31}}
+{"s": "2", "sigma": 1, "bit": 256, "offset": -1, "n": 256, "h": 8, "L": 128, "K": 60, "L_minus_K": 68}
+::orx:: {"step": 73, "m": {"verified_cases": 73, "min_cutoff_gap": 31}}
+{"s": "2", "sigma": 1, "bit": 256, "offset": 0, "n": 256, "h": 8, "L": 128, "K": 60, "L_minus_K": 68}
+::orx:: {"step": 74, "m": {"verified_cases": 74, "min_cutoff_gap": 31}}
+{"s": "2", "sigma": 1, "bit": 256, "offset": 1, "n": 257, "h": 8, "L": 130, "K": 60, "L_minus_K": 70}
+::orx:: {"step": 75, "m": {"verified_cases": 75, "min_cutoff_gap": 31}}
+{"s": "2", "sigma": 1, "bit": 512, "offset": -1, "n": 512, "h": 9, "L": 228, "K": 107, "L_minus_K": 121}
+::orx:: {"step": 76, "m": {"verified_cases": 76, "min_cutoff_gap": 31}}
+{"s": "2", "sigma": 1, "bit": 512, "offset": 0, "n": 512, "h": 9, "L": 228, "K": 107, "L_minus_K": 121}
+::orx:: {"step": 77, "m": {"verified_cases": 77, "min_cutoff_gap": 31}}
+{"s": "2", "sigma": 1, "bit": 512, "offset": 1, "n": 513, "h": 9, "L": 228, "K": 107, "L_minus_K": 121}
+::orx:: {"step": 78, "m": {"verified_cases": 78, "min_cutoff_gap": 31}}
+{"s": "2", "sigma": 1, "bit": 513, "offset": -1, "n": 513, "h": 9, "L": 228, "K": 107, "L_minus_K": 121}
+::orx:: {"step": 79, "m": {"verified_cases": 79, "min_cutoff_gap": 31}}
+{"s": "2", "sigma": 1, "bit": 513, "offset": 0, "n": 513, "h": 9, "L": 228, "K": 107, "L_minus_K": 121}
+::orx:: {"step": 80, "m": {"verified_cases": 80, "min_cutoff_gap": 31}}
+{"s": "2", "sigma": 1, "bit": 513, "offset": 1, "n": 514, "h": 9, "L": 230, "K": 107, "L_minus_K": 123}
+::orx:: {"step": 81, "m": {"verified_cases": 81, "min_cutoff_gap": 31}}
+{"s": "2", "sigma": 1, "bit": 1023, "offset": -1, "n": 1023, "h": 9, "L": 456, "K": 189, "L_minus_K": 267}
+::orx:: {"step": 82, "m": {"verified_cases": 82, "min_cutoff_gap": 31}}
+{"s": "2", "sigma": 1, "bit": 1023, "offset": 0, "n": 1023, "h": 9, "L": 456, "K": 189, "L_minus_K": 267}
+::orx:: {"step": 83, "m": {"verified_cases": 83, "min_cutoff_gap": 31}}
+{"s": "2", "sigma": 1, "bit": 1023, "offset": 1, "n": 1024, "h": 10, "L": 410, "K": 189, "L_minus_K": 221}
+::orx:: {"step": 84, "m": {"verified_cases": 84, "min_cutoff_gap": 31}}
+{"s": "2", "sigma": 3, "bit": 256, "offset": -1, "n": 256, "h": 8, "L": 128, "K": 53, "L_minus_K": 75}
+::orx:: {"step": 85, "m": {"verified_cases": 85, "min_cutoff_gap": 31}}
+{"s": "2", "sigma": 3, "bit": 256, "offset": 0, "n": 256, "h": 8, "L": 128, "K": 53, "L_minus_K": 75}
+::orx:: {"step": 86, "m": {"verified_cases": 86, "min_cutoff_gap": 31}}
+{"s": "2", "sigma": 3, "bit": 256, "offset": 1, "n": 257, "h": 8, "L": 130, "K": 53, "L_minus_K": 77}
+::orx:: {"step": 87, "m": {"verified_cases": 87, "min_cutoff_gap": 31}}
+{"s": "2", "sigma": 3, "bit": 512, "offset": -1, "n": 512, "h": 9, "L": 228, "K": 101, "L_minus_K": 127}
+::orx:: {"step": 88, "m": {"verified_cases": 88, "min_cutoff_gap": 31}}
+{"s": "2", "sigma": 3, "bit": 512, "offset": 0, "n": 512, "h": 9, "L": 228, "K": 101, "L_minus_K": 127}
+::orx:: {"step": 89, "m": {"verified_cases": 89, "min_cutoff_gap": 31}}
+{"s": "2", "sigma": 3, "bit": 512, "offset": 1, "n": 513, "h": 9, "L": 228, "K": 101, "L_minus_K": 127}
+::orx:: {"step": 90, "m": {"verified_cases": 90, "min_cutoff_gap": 31}}
+{"s": "2", "sigma": 3, "bit": 513, "offset": -1, "n": 513, "h": 9, "L": 228, "K": 101, "L_minus_K": 127}
+::orx:: {"step": 91, "m": {"verified_cases": 91, "min_cutoff_gap": 31}}
+{"s": "2", "sigma": 3, "bit": 513, "offset": 0, "n": 513, "h": 9, "L": 228, "K": 101, "L_minus_K": 127}
+::orx:: {"step": 92, "m": {"verified_cases": 92, "min_cutoff_gap": 31}}
+{"s": "2", "sigma": 3, "bit": 513, "offset": 1, "n": 514, "h": 9, "L": 230, "K": 101, "L_minus_K": 129}
+::orx:: {"step": 93, "m": {"verified_cases": 93, "min_cutoff_gap": 31}}
+{"s": "2", "sigma": 3, "bit": 1023, "offset": -1, "n": 1023, "h": 9, "L": 456, "K": 183, "L_minus_K": 273}
+::orx:: {"step": 94, "m": {"verified_cases": 94, "min_cutoff_gap": 31}}
+{"s": "2", "sigma": 3, "bit": 1023, "offset": 0, "n": 1023, "h": 9, "L": 456, "K": 183, "L_minus_K": 273}
+::orx:: {"step": 95, "m": {"verified_cases": 95, "min_cutoff_gap": 31}}
+{"s": "2", "sigma": 3, "bit": 1023, "offset": 1, "n": 1024, "h": 10, "L": 410, "K": 183, "L_minus_K": 227}
+::orx:: {"step": 96, "m": {"verified_cases": 96, "min_cutoff_gap": 31}}
+{"s": "4", "sigma": 1, "bit": 16384, "offset": -1, "n": 16384, "h": 14, "L": 4682, "K": 2140, "L_minus_K": 2542}
+::orx:: {"step": 97, "m": {"verified_cases": 97, "min_cutoff_gap": 31}}
+{"s": "4", "sigma": 1, "bit": 16384, "offset": 0, "n": 16384, "h": 14, "L": 4682, "K": 2140, "L_minus_K": 2542}
+::orx:: {"step": 98, "m": {"verified_cases": 98, "min_cutoff_gap": 31}}
+{"s": "4", "sigma": 1, "bit": 16384, "offset": 1, "n": 16385, "h": 14, "L": 4682, "K": 2140, "L_minus_K": 2542}
+::orx:: {"step": 99, "m": {"verified_cases": 99, "min_cutoff_gap": 31}}
+{"s": "4", "sigma": 1, "bit": 32768, "offset": -1, "n": 32768, "h": 15, "L": 8740, "K": 3859, "L_minus_K": 4881}
+::orx:: {"step": 100, "m": {"verified_cases": 100, "min_cutoff_gap": 31}}
+{"s": "4", "sigma": 1, "bit": 32768, "offset": 0, "n": 32768, "h": 15, "L": 8740, "K": 3859, "L_minus_K": 4881}
+::orx:: {"step": 101, "m": {"verified_cases": 101, "min_cutoff_gap": 31}}
+{"s": "4", "sigma": 1, "bit": 32768, "offset": 1, "n": 32769, "h": 15, "L": 8740, "K": 3859, "L_minus_K": 4881}
+::orx:: {"step": 102, "m": {"verified_cases": 102, "min_cutoff_gap": 31}}
+{"s": "4", "sigma": 1, "bit": 32769, "offset": -1, "n": 32769, "h": 15, "L": 8740, "K": 3859, "L_minus_K": 4881}
+::orx:: {"step": 103, "m": {"verified_cases": 103, "min_cutoff_gap": 31}}
+{"s": "4", "sigma": 1, "bit": 32769, "offset": 0, "n": 32769, "h": 15, "L": 8740, "K": 3859, "L_minus_K": 4881}
+::orx:: {"step": 104, "m": {"verified_cases": 104, "min_cutoff_gap": 31}}
+{"s": "4", "sigma": 1, "bit": 32769, "offset": 1, "n": 32770, "h": 15, "L": 8740, "K": 3859, "L_minus_K": 4881}
+::orx:: {"step": 105, "m": {"verified_cases": 105, "min_cutoff_gap": 31}}
+{"s": "4", "sigma": 1, "bit": 65535, "offset": -1, "n": 65535, "h": 15, "L": 17476, "K": 7013, "L_minus_K": 10463}
+::orx:: {"step": 106, "m": {"verified_cases": 106, "min_cutoff_gap": 31}}
+{"s": "4", "sigma": 1, "bit": 65535, "offset": 0, "n": 65535, "h": 15, "L": 17476, "K": 7013, "L_minus_K": 10463}
+::orx:: {"step": 107, "m": {"verified_cases": 107, "min_cutoff_gap": 31}}
+{"s": "4", "sigma": 1, "bit": 65535, "offset": 1, "n": 65536, "h": 16, "L": 16384, "K": 7013, "L_minus_K": 9371}
+::orx:: {"step": 108, "m": {"verified_cases": 108, "min_cutoff_gap": 31}}
+{"s": "4", "sigma": 3, "bit": 16384, "offset": -1, "n": 16384, "h": 14, "L": 4682, "K": 2134, "L_minus_K": 2548}
+::orx:: {"step": 109, "m": {"verified_cases": 109, "min_cutoff_gap": 31}}
+{"s": "4", "sigma": 3, "bit": 16384, "offset": 0, "n": 16384, "h": 14, "L": 4682, "K": 2134, "L_minus_K": 2548}
+::orx:: {"step": 110, "m": {"verified_cases": 110, "min_cutoff_gap": 31}}
+{"s": "4", "sigma": 3, "bit": 16384, "offset": 1, "n": 16385, "h": 14, "L": 4682, "K": 2134, "L_minus_K": 2548}
+::orx:: {"step": 111, "m": {"verified_cases": 111, "min_cutoff_gap": 31}}
+{"s": "4", "sigma": 3, "bit": 32768, "offset": -1, "n": 32768, "h": 15, "L": 8740, "K": 3853, "L_minus_K": 4887}
+::orx:: {"step": 112, "m": {"verified_cases": 112, "min_cutoff_gap": 31}}
+{"s": "4", "sigma": 3, "bit": 32768, "offset": 0, "n": 32768, "h": 15, "L": 8740, "K": 3853, "L_minus_K": 4887}
+::orx:: {"step": 113, "m": {"verified_cases": 113, "min_cutoff_gap": 31}}
+{"s": "4", "sigma": 3, "bit": 32768, "offset": 1, "n": 32769, "h": 15, "L": 8740, "K": 3853, "L_minus_K": 4887}
+::orx:: {"step": 114, "m": {"verified_cases": 114, "min_cutoff_gap": 31}}
+{"s": "4", "sigma": 3, "bit": 32769, "offset": -1, "n": 32769, "h": 15, "L": 8740, "K": 3853, "L_minus_K": 4887}
+::orx:: {"step": 115, "m": {"verified_cases": 115, "min_cutoff_gap": 31}}
+{"s": "4", "sigma": 3, "bit": 32769, "offset": 0, "n": 32769, "h": 15, "L": 8740, "K": 3853, "L_minus_K": 4887}
+::orx:: {"step": 116, "m": {"verified_cases": 116, "min_cutoff_gap": 31}}
+{"s": "4", "sigma": 3, "bit": 32769, "offset": 1, "n": 32770, "h": 15, "L": 8740, "K": 3853, "L_minus_K": 4887}
+::orx:: {"step": 117, "m": {"verified_cases": 117, "min_cutoff_gap": 31}}
+{"s": "4", "sigma": 3, "bit": 65535, "offset": -1, "n": 65535, "h": 15, "L": 17476, "K": 7007, "L_minus_K": 10469}
+::orx:: {"step": 118, "m": {"verified_cases": 118, "min_cutoff_gap": 31}}
+{"s": "4", "sigma": 3, "bit": 65535, "offset": 0, "n": 65535, "h": 15, "L": 17476, "K": 7007, "L_minus_K": 10469}
+::orx:: {"step": 119, "m": {"verified_cases": 119, "min_cutoff_gap": 31}}
+{"s": "4", "sigma": 3, "bit": 65535, "offset": 1, "n": 65536, "h": 16, "L": 16384, "K": 7007, "L_minus_K": 9377}
+::orx:: {"step": 120, "m": {"verified_cases": 120, "min_cutoff_gap": 31}}

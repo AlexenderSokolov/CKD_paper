@@ -1,0 +1,90 @@
+{
+  "commit": "414f251e8c4e2284f0b2080075104b34bb6b0c46",
+  "tree": "afd000e0f23f7da48acd15b81b719e4503888de4",
+  "files_verified": 259,
+  "untouched_existing_blobs_verified": 1060,
+  "main_head_matches": true,
+  "tree_truncated": false,
+  "publication_date": "2026-12-07",
+  "repository": "https://github.com/AlexenderSokolov/CKD_paper",
+  "baseline_main": "750cd0f4eb2560881828513a13d74d93779d0516",
+  "notion": {
+    "audit": {
+      "id": "42fb41f6-f152-818b-ae77-c86061447183",
+      "url": "https://app.notion.com/p/42fb41f6f152818bae77c86061447183?pvs=204",
+      "properties": {
+        "title": "🔎 2026-12-07｜L1–L4 与收敛独立复核"
+      }
+    },
+    "proof": {
+      "id": "42fb41f6-f152-81ec-ad9c-de9dad4a531e",
+      "url": "https://app.notion.com/p/42fb41f6f15281ecad9cde9dad4a531e?pvs=204",
+      "properties": {
+        "title": "📐 勘误与补证全文｜B 修复、L4 加强、L3/C3 条件"
+      }
+    },
+    "plan": {
+      "id": "42fb41f6-f152-817f-9283-ee26775b0e89",
+      "url": "https://app.notion.com/p/42fb41f6f152817f9283ee26775b0e89?pvs=204",
+      "properties": {
+        "title": "🎯 2026-12-07｜精确 CKD 下一轮计划与 Swarm 分工"
+      }
+    },
+    "baseline": {
+      "id": "42fb41f6-f152-81d0-b271-d177789a1db9",
+      "url": "https://app.notion.com/p/42fb41f6f15281d0b271d177789a1db9?pvs=204",
+      "properties": {
+        "title": "📌 当前可信基线与 E01–E12 勘误清单"
+      }
+    },
+    "tasks": {
+      "id": "42fb41f6-f152-8183-a9f5-cc58bc9d0191",
+      "url": "https://app.notion.com/p/42fb41f6f1528183a9f5cc58bc9d0191?pvs=204",
+      "properties": {
+        "title": "🧩 Swarm 任务卡全文｜A、B、C 三条线"
+      }
+    },
+    "prompt": {
+      "id": "42fb41f6-f152-8100-b63c-d468d27415e8",
+      "url": "https://app.notion.com/p/42fb41f6f1528100b63cd468d27415e8?pvs=204",
+      "properties": {
+        "title": "▶ 启动提示词、续轮提示词与审查交付规程"
+      }
+    }
+  },
+  "scope": "Noiseless exact CKD; archived results and next-round plan only; new swarm not started",
+  "portable_plan_link_rewrites": [
+    {
+      "path": "plan/02_EXECUTION_PLAN.md",
+      "published_sha256": "276d51cf55b8852613e610459433dd97e2e346783a63b8b53b5a78b6eafb0e04",
+      "portable_sha256": "8799e0770cae1aac046c497b56d4ea50e2650806a85e04350880fcfccef2587b",
+      "change": "relative links only"
+    },
+    {
+      "path": "plan/06_CLAIMS.csv",
+      "published_sha256": "efde93b7616c60acd004e8085c76884c20a5374e92ba1d1647ce344ab8480fa4",
+      "portable_sha256": "f82f5af53ffecbcd5c9977199674b79be8e1ccf0c39accadae92e5bd4164d59f",
+      "change": "relative links only"
+    },
+    {
+      "path": "plan/01_BASELINE_AND_ERRATA.md",
+      "published_sha256": "22bfc22ffd4bda7904015161decab501a3012701334456d257aee2d253db324e",
+      "portable_sha256": "dbbf0bf65d91ac474271b8f9b05bca565d06cc7c164782d2ff83136a9148b1f0",
+      "change": "relative links only"
+    },
+    {
+      "path": "plan/00_SCOPE.md",
+      "published_sha256": "162870ee029711a28d1803ea0542e6afcc43f3e577a3ed63651697946ca8ddbd",
+      "portable_sha256": "200952939a84d3bedbf1929b01a054aa910acd0091aa4e041f6f2f009887b226",
+      "change": "relative links only"
+    },
+    {
+      "path": "plan/README.md",
+      "published_sha256": "61959ac6cc0d7066b57f749746a0cc4172b20e876c93c49a76b0f3f34fb2ce5c",
+      "portable_sha256": "cf89eee9aaf67976373e757a8838ebfe057e57819158ce138db4b15272526260",
+      "change": "relative links only"
+    }
+  ],
+  "immutable_source_snapshot_files": 131,
+  "packaging_scope": "Complete source, review evidence, plan and scripts; no new swarm run"
+}

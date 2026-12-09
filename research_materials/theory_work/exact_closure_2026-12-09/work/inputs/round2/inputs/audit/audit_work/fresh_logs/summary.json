@@ -1,0 +1,306 @@
+[
+  {
+    "script": "research_materials/theory_work/noiseless_swarm/checks/check_a_conservative_exact.py",
+    "sha256": "b0658338a0b273e15fe478cb3f5400f37362bdda7680581dc25787e83958d1f6",
+    "returncode": 0,
+    "checks_completed_without_error": true,
+    "verification_mode": "explicit_pass_marker",
+    "assertion_statements": 0,
+    "require_calls": 0,
+    "elapsed_seconds": 0.357,
+    "log": "audit_work/fresh_logs/check_a_conservative_exact.log",
+    "last_lines": [
+      "(d) CE-03 的 static 缺口 1 - 1/e 所在区间 = (1/2, 2/3)",
+      "共 54 项，通过 54 项。",
+      "ALL PASS"
+    ]
+  },
+  {
+    "script": "research_materials/theory_work/noiseless_swarm/checks/check_c1_exact.py",
+    "sha256": "3c118b45d9b8771927701888b21cb7716243ff6c98661cbc785dd4c28c2bb78c",
+    "returncode": 0,
+    "checks_completed_without_error": true,
+    "verification_mode": "explicit_pass_marker",
+    "assertion_statements": 1,
+    "require_calls": 0,
+    "elapsed_seconds": 0.042,
+    "log": "audit_work/fresh_logs/check_c1_exact.log",
+    "last_lines": [
+      "d10-d15 例的路径变化 = 5/3",
+      "共 51 项，通过 51 项。",
+      "ALL PASS"
+    ]
+  },
+  {
+    "script": "research_materials/theory_work/noiseless_swarm/checks/check_c2_exact.py",
+    "sha256": "63a5153b9de759ad70930c734fa30c2a5ee1b042cd06e9ed80a1ceef45a532fd",
+    "returncode": 0,
+    "checks_completed_without_error": true,
+    "verification_mode": "explicit_pass_marker",
+    "assertion_statements": 0,
+    "require_calls": 0,
+    "elapsed_seconds": 0.034,
+    "log": "audit_work/fresh_logs/check_c2_exact.log",
+    "last_lines": [
+      "(c) 系数和界 C_1, C_2, C_3 = [Fraction(3, 1), Fraction(2, 1), Fraction(2, 1)]",
+      "共 46 项，通过 46 项。",
+      "ALL PASS"
+    ]
+  },
+  {
+    "script": "research_materials/theory_work/noiseless_swarm/checks/check_c3_infinite_exact.py",
+    "sha256": "bc7180690cc8e3e85719f86b1d87b6099a529324dd3264c79886ef378e96d724",
+    "returncode": 0,
+    "checks_completed_without_error": true,
+    "verification_mode": "explicit_pass_marker",
+    "assertion_statements": 0,
+    "require_calls": 0,
+    "elapsed_seconds": 0.033,
+    "log": "audit_work/fresh_logs/check_c3_infinite_exact.log",
+    "last_lines": [
+      "(d) 临界序列所需最小整数 J：n=2->1, n=4->2, n=6->2, n=8->3 = 1",
+      "共 45 项，通过 45 项。",
+      "ALL PASS"
+    ]
+  },
+  {
+    "script": "research_materials/theory_work/noiseless_swarm/checks/check_dep_fixed.py",
+    "sha256": "3bda8c0050b6f2c9e8dfa1b45c08e6c126d66b21e0ada98943e9f6afce60c5b6",
+    "returncode": 0,
+    "checks_completed_without_error": true,
+    "verification_mode": "explicit_pass_marker",
+    "assertion_statements": 1,
+    "require_calls": 0,
+    "elapsed_seconds": 0.202,
+    "log": "audit_work/fresh_logs/check_dep_fixed.log",
+    "last_lines": [
+      "",
+      "共 58 项，通过 58 项。",
+      "ALL PASS"
+    ]
+  },
+  {
+    "script": "research_materials/theory_work/noiseless_swarm/checks/check_divergent_exact.py",
+    "sha256": "28c4edd7d6477d2b56beb82c70be615536b57488f57173898513ab634dcb9241",
+    "returncode": 0,
+    "checks_completed_without_error": true,
+    "verification_mode": "explicit_require_and_json",
+    "assertion_statements": 0,
+    "require_calls": 11,
+    "elapsed_seconds": 0.022,
+    "log": "audit_work/fresh_logs/check_divergent_exact.log",
+    "last_lines": [
+      "::orx:: {\"phase\": \"tail-bound\", \"step\": 0, \"of\": 1, \"unit\": \"bounds\", \"m\": {\"verified_tail_bounds\": 0}}",
+      "::orx:: {\"phase\": \"tail-bound\", \"step\": 1, \"of\": 1, \"unit\": \"bounds\", \"m\": {\"verified_tail_bounds\": 1}}",
+      "{\"arithmetic\": \"fractions.Fraction\", \"coefficients\": [3, -2], \"initial_state\": [2, 1], \"kernel_metric\": \"(2 log(2)/5) I_2\", \"matched_prefixes\": 6, \"normalized_correction_2\": \"-1/2\", \"first_feature_residual_after_2\": \"1/4\", \"tail_gram_squared_upper\": \"1/196608\", \"entire_tail_residual_upper\": \"1/50\", \"visible_hs_lower_for_all_n_ge_2\": \"23/100\"}"
+    ]
+  },
+  {
+    "script": "research_materials/theory_work/noiseless_swarm/checks/check_f_sharpness.py",
+    "sha256": "198bac24cdc2de2a58fbd1d33978d084ac907f6f92913ef94d01da8a5873fa29",
+    "returncode": 0,
+    "checks_completed_without_error": true,
+    "verification_mode": "explicit_pass_marker",
+    "assertion_statements": 0,
+    "require_calls": 11,
+    "elapsed_seconds": 0.022,
+    "log": "audit_work/fresh_logs/check_f_sharpness.log",
+    "last_lines": [
+      "these two elementary inequalities admit.",
+      "",
+      "ALL PASS"
+    ]
+  },
+  {
+    "script": "research_materials/theory_work/noiseless_swarm/checks/check_joint_forcing_candidate.py",
+    "sha256": "d839cebfabd55556cba0375a119667ca9608b97e3726c5111a2f7ed16579fac5",
+    "returncode": 0,
+    "checks_completed_without_error": true,
+    "verification_mode": "explicit_require_and_json",
+    "assertion_statements": 0,
+    "require_calls": 19,
+    "elapsed_seconds": 0.693,
+    "log": "audit_work/fresh_logs/check_joint_forcing_candidate.log",
+    "last_lines": [
+      "::orx:: {\"phase\": \"joint-forcing\", \"step\": 8, \"of\": 9, \"unit\": \"checks\", \"m\": {\"checks_passed\": 8}}",
+      "::orx:: {\"phase\": \"joint-forcing\", \"step\": 9, \"of\": 9, \"unit\": \"checks\", \"m\": {\"checks_passed\": 9}}",
+      "{\"arithmetic\": \"exact Fraction series with positive tails; protocol simulation in float64\", \"x_rational\": \"1/10\", \"label_phase\": 0.7, \"turns\": 240, \"layers\": 8, \"lambda\": [\"57741807912658881076117639205070781296272217430481592941712414694059686997863298366686226823362344080436078510366903221673290799/1156279102349501119370487479582069739904516561024904218860104763767530507430828145644573960518145133111307516922042050874277048000\", \"110889630972037150577898504059127109192262270108634747540673198029999818932385097868340682372646641243497314903765236502048040/2220563705836178050428436180293118843428093752908579621450442029271663774672390663934182070473534432100795205501699214168991999\"], \"q\": [\"2109674074864140899850537676233991734235831482799944873909768831241663955740005566065841388100887790857297890597933977666943959/2220563705836178050428436180293118843428093752908579621450442029271663774672390663934182070473534432100795205501699214168991999\", \"1098537294436842238294369840376998958608244343594422625918392349073470820432964847277887733694782789030871438411675147652603757201/1156279102349501119370487479582069739904516561024904218860104763767530507430828145644573960518145133111307516922042050874277048000\"], \"K_upper\": \"3561352466693327111397432755110013306416704219391152433274823415165290600516215370525599/1034433240510108765239805624650035037841796875000000000000000000000000000000000000000000\", \"J_upper\": \"703196301880656433188388787442959853591879411930901173284549833510868078898652691600693616453920433882022110304727117772179959248908779606651400470064545058014536874682102612626938705584453072682116936657005196239195301999227888451026031332746148168542726845844041102896105098778004528032788968760696644564840356294484760025143546894131842683979264092742251573700055593886717654334727082525413349590915988108767309387101250265194139139557335798741712945203691/350423695713476454813909972990745323189237448070010961852320960043245253689588826491422909382400298515915965973342178515866502233237470701047934879319604773353948983078214010742963649030127914861599328351977464019719045024751376438897553276996878358821224343773296447268698528718618271393244640418369769087767345011901262905269873801361929701664822612399960883200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000\", \"F_upper\": 1.087555549817623, \"star_norm_sampled\": 1.3041789007632663, \"forcing_seen\": 0.1590812293942295, \"mode_eigenvalue_sampled\": 0.049937603987938894, \"golden_orbit_eigenvalue_sampled\": 0.04998497669646257, \"diophantine_slack\": 0.6437544281401905, \"denominator_ratio_min\": 1.107736238248036, \"raw_denominator_ratio_min\": 1.0023211976812194, \"entry_overshoot_max\": 0.9027419754557923, \"zero_frequency_at_log2\": [\"-1742795953594016953482382274634984597282210447670963553459992553875661808721793666525926501380004960455107264586776790693648527269875865223431424819630854052643960113449879875723935815540477687359921381887484266821368990803277206784082973674657935702548125261884035999794707733465976365122101896057663839483050211639296013680545120163221955178175015738500353843225890291867674770148404067411354503817792475439688053441193337015981858716817209249127736518442763842221711004229262313042545013678187792602145394466514543472537298515687806645507463960348801085175103344118723466636618464807080045927042940244696602660701117277587363734988203612670065803276970837457645112387198191864181838118980515397720782531754532110774098290710242588698891269182588690591501432811071349841347160509638375247/2442543750404020320523040367059875895000051036885166132087359251012026160472195977209289765896738003066966871925990031983659452323451220607054921073195981930673327879762615367966983445643209575647615508204980803642542772182101112368069799175274655184546623584312241527968335530556100150065536587462084940534097535344001528842813894992458488641598133221538844665136600366610908076802127988141269701700266834876835711099921168855321300266054317308350210498793157165056000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000\", \"1742795953594016953482382274634984597282210447670963553459992553875661808721793666525926501380004960455107264586776790693648527269875865223431424819630854052643960113449879875723935815540477687359921381887484266821368990803277206784082973674657935702548125261884035999794707733465976365122101896057663839483050211639296013680545120163221955178175015738500353843225890291867674770148404067411354503817792475439688053441193337015981858716817209249127736518442763842221711004229262313042545013678187792602145394466514543472537298515687806645507463960348801085175103344118723466636618464807080045927042940244696602660701117277587363734988203612670065803276970837457645112387198191864181838118980515397720782531754532110774098290710242588698891269182588690591501432811071349841347160509638375247/2442544549846992269991812558715235836255148298706208612062365153071123839037875697818271135107285650243640853996020150756412270602323620127270277197218463813021361287589659725485228227558941474177989998900542868205276259302767763996454436180838493593816929704149203600607907586586194493429375975833121471997524104615800446312635355516379103736943406329220548323782342959831611220463195073931492073889039317591882351472502736936162894823624294238091476992000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000\"], \"end_to_end_margin_max\": 0.8898231570936271}"
+    ]
+  },
+  {
+    "script": "research_materials/theory_work/noiseless_swarm/checks/check_k_sharpness.py",
+    "sha256": "4c1b379d9bfea9d3e3604b12a1c6f7ebe022f11912ffba322ef9e998cd421106",
+    "returncode": 0,
+    "checks_completed_without_error": true,
+    "verification_mode": "explicit_pass_marker",
+    "assertion_statements": 0,
+    "require_calls": 19,
+    "elapsed_seconds": 0.614,
+    "log": "audit_work/fresh_logs/check_k_sharpness.log",
+    "last_lines": [
+      "[e^-x, e^x] and the pinned diagonal.",
+      "",
+      "ALL PASS"
+    ]
+  },
+  {
+    "script": "research_materials/theory_work/noiseless_swarm/checks/check_l1_source.py",
+    "sha256": "bb4b3dbfee104a4017e78992ac1389c8d060e3f0395339d9ea892fb1e1b1a53c",
+    "returncode": 0,
+    "checks_completed_without_error": true,
+    "verification_mode": "explicit_pass_marker",
+    "assertion_statements": 0,
+    "require_calls": 0,
+    "elapsed_seconds": 0.037,
+    "log": "audit_work/fresh_logs/check_l1_source.log",
+    "last_lines": [
+      "  \"n_checks\": 44",
+      "}",
+      "ALL PASS"
+    ]
+  },
+  {
+    "script": "research_materials/theory_work/noiseless_swarm/checks/check_l3_restart.py",
+    "sha256": "0d458e992b395409cbac60b72fa95c867c7336d59c9679d7d3e4a7d1e7d8a390",
+    "returncode": 0,
+    "checks_completed_without_error": true,
+    "verification_mode": "explicit_pass_marker",
+    "assertion_statements": 0,
+    "require_calls": 0,
+    "elapsed_seconds": 0.023,
+    "log": "audit_work/fresh_logs/check_l3_restart.log",
+    "last_lines": [
+      "  \"n_checks\": 27",
+      "}",
+      "ALL PASS"
+    ]
+  },
+  {
+    "script": "research_materials/theory_work/noiseless_swarm/checks/check_matched_row_forcing.py",
+    "sha256": "0d198cf72a047d9840ad28e86d770fae8e923f889a357f61fb9e407d3731ac51",
+    "returncode": 0,
+    "checks_completed_without_error": true,
+    "verification_mode": "explicit_require_and_json",
+    "assertion_statements": 0,
+    "require_calls": 6,
+    "elapsed_seconds": 0.045,
+    "log": "audit_work/fresh_logs/check_matched_row_forcing.log",
+    "last_lines": [
+      "::orx:: {\"phase\": \"layer-check\", \"step\": 3, \"of\": 4, \"unit\": \"layers\", \"m\": {\"layers_checked\": 3}}",
+      "::orx:: {\"phase\": \"layer-check\", \"step\": 4, \"of\": 4, \"unit\": \"layers\", \"m\": {\"layers_checked\": 4}}",
+      "{\"arithmetic\": \"outward rational intervals\", \"coefficients\": [\"6/5\", \"-1\"], \"initial_state\": [1, 0], \"kernel_metric\": [[\"1\", \"-3/5\"], [\"-3/5\", \"1\"]], \"positions\": 8, \"layers\": 4, \"haar_eigenvalue\": [\"0.446389965895\", \"0.446389965898\"], \"first_residual\": [\"1.200000000000\", \"1.200000000000\"], \"last_residual\": [\"0.306538026363\", \"0.306538026607\"], \"max_difference_interval_width\": \"573/1000000000000\", \"omitting_first_diagonal_term_differs_by_more_than\": \"1\"}"
+    ]
+  },
+  {
+    "script": "research_materials/theory_work/noiseless_swarm/checks/check_rec07_order.py",
+    "sha256": "2eea2dd3f0cda7c5bd3b4d789b74be0911c13258566457de29600021bc3348e4",
+    "returncode": 0,
+    "checks_completed_without_error": true,
+    "verification_mode": "explicit_pass_marker",
+    "assertion_statements": 1,
+    "require_calls": 0,
+    "elapsed_seconds": 0.03,
+    "log": "audit_work/fresh_logs/check_rec07_order.log",
+    "last_lines": [
+      "sum with extra direction = 1411/25",
+      "共 32 项，通过 32 项。",
+      "ALL PASS"
+    ]
+  },
+  {
+    "script": "research_materials/theory_work/noiseless_swarm/checks/check_rec09_witnesses.py",
+    "sha256": "a49eccdb3d20558edf706c2e41a2a611365e8c0daf0163be3e01c4f674067c9a",
+    "returncode": 0,
+    "checks_completed_without_error": true,
+    "verification_mode": "explicit_pass_marker",
+    "assertion_statements": 0,
+    "require_calls": 26,
+    "elapsed_seconds": 0.148,
+    "log": "audit_work/fresh_logs/check_rec09_witnesses.log",
+    "last_lines": [
+      "  the section 6.7 wording; they are not the non-author review.",
+      "",
+      "ALL PASS"
+    ]
+  },
+  {
+    "script": "research_materials/theory_work/noiseless_swarm/checks/check_rep_hs.py",
+    "sha256": "95a4083e1a0f6339461d61975aa706ee1431e63d2193ff835d8962c12e56261b",
+    "returncode": 0,
+    "checks_completed_without_error": true,
+    "verification_mode": "explicit_pass_marker",
+    "assertion_statements": 0,
+    "require_calls": 0,
+    "elapsed_seconds": 0.026,
+    "log": "audit_work/fresh_logs/check_rep_hs.log",
+    "last_lines": [
+      "  \"environment\": \"Python exact fractions, d=2, no numpy\"",
+      "}",
+      "ALL PASS"
+    ]
+  },
+  {
+    "script": "research_materials/theory_work/noiseless_swarm/checks/check_restart_moments_exact.py",
+    "sha256": "46fa3200839670bafd8c96e699b81e876e9f6f1ca9c3517315b72faf5f8ed1d4",
+    "returncode": 0,
+    "checks_completed_without_error": true,
+    "verification_mode": "explicit_require_and_json",
+    "assertion_statements": 0,
+    "require_calls": 5,
+    "elapsed_seconds": 0.021,
+    "log": "audit_work/fresh_logs/check_restart_moments_exact.log",
+    "last_lines": [
+      "::orx:: {\"phase\": \"identities\", \"step\": 2, \"of\": 3, \"unit\": \"checks\", \"m\": {\"identities_checked\": 2}}",
+      "::orx:: {\"phase\": \"identities\", \"step\": 3, \"of\": 3, \"unit\": \"checks\", \"m\": {\"identities_checked\": 3}}",
+      "{\"arithmetic\": \"exact Fraction intervals with outward decimal reporting\", \"coefficient_row\": [0, -1], \"kernel_metric\": \"I_2\", \"restart_distribution\": \"independent uniform unit disk\", \"radial_series_terms\": 8, \"moment_taylor_degrees\": [20, 21], \"mean_squared_hs_after_one\": [\"0.86787944\", \"0.86787945\"], \"mean_squared_hs_after_two\": [\"0.71356242\", \"0.71356243\"], \"covariance_off_target_squared_norm\": [\"0.00082315\", \"0.00082316\"], \"one_step_mean_squared_hs_squared_minus_two_step\": [\"0.03965229\", \"0.03965230\"]}"
+    ]
+  },
+  {
+    "script": "research_materials/theory_work/noiseless_swarm/checks/check_two_shell_gap.py",
+    "sha256": "3f976bee2bc08bb500651070dfa2913a26b685b54befdaceca998214cffc2bd1",
+    "returncode": 0,
+    "checks_completed_without_error": true,
+    "verification_mode": "explicit_require_and_json",
+    "assertion_statements": 0,
+    "require_calls": 6,
+    "elapsed_seconds": 0.021,
+    "log": "audit_work/fresh_logs/check_two_shell_gap.log",
+    "last_lines": [
+      "::orx:: {\"phase\": \"static-gap\", \"step\": 2, \"of\": 3, \"unit\": \"checks\", \"m\": {\"checks_completed\": 2}}",
+      "::orx:: {\"phase\": \"static-gap\", \"step\": 3, \"of\": 3, \"unit\": \"checks\", \"m\": {\"checks_completed\": 3}}",
+      "{\"arithmetic\": \"rational enclosures with outward decimal reporting\", \"coefficient_row\": [0, 1], \"kernel_metric\": [[1, 0], [0, 2]], \"initial_state\": [1, 0], \"squared_radii\": [1, 2], \"witness_lower_bound_hs_sq\": \"1/134\", \"complete_two_shell_gap_hs_sq\": [\"0.00868303\", \"0.00868304\"], \"actual_two_point_gap_hs_sq\": [\"0.35757373\", \"0.35757374\"]}"
+    ]
+  },
+  {
+    "script": "research_materials/theory_work/noiseless_swarm/checks/check_visible_rate_exact.py",
+    "sha256": "baea23970f2dcfdc55e2e6a29f185150192f9e4a272b9676797e7942fccbb50c",
+    "returncode": 0,
+    "checks_completed_without_error": true,
+    "verification_mode": "explicit_require_and_json",
+    "assertion_statements": 0,
+    "require_calls": 15,
+    "elapsed_seconds": 0.026,
+    "log": "audit_work/fresh_logs/check_visible_rate_exact.log",
+    "last_lines": [
+      "::orx:: {\"phase\": \"exact-check\", \"step\": 15, \"of\": 16, \"unit\": \"prefixes\", \"m\": {\"checked_prefixes\": 15}}",
+      "::orx:: {\"phase\": \"exact-check\", \"step\": 16, \"of\": 16, \"unit\": \"prefixes\", \"m\": {\"checked_prefixes\": 16}}",
+      "{\"arithmetic\": \"fractions.Fraction\", \"states\": [[1, 0], [0, 1], [-1, 0], [0, -1]], \"physical_labels\": [0, -1, 0, 1], \"spectral_mass\": [\"9/16\", \"3/16\", \"1/16\", \"3/16\"], \"retained_mass\": \"15/16\", \"initial_visible_hs_sq\": \"4/3\", \"final_visible_hs_sq\": \"439493/402653184\", \"checked_prefixes\": 16, \"checked_windows_per_model\": 4}"
+    ]
+  },
+  {
+    "script": "research_materials/theory_work/noiseless_swarm/checks/check_window_constants.py",
+    "sha256": "0016e5c3f89202feaff557db8bb99651791ca30ea8e48d48d0170c6cb6e6b298",
+    "returncode": 0,
+    "checks_completed_without_error": true,
+    "verification_mode": "explicit_pass_marker",
+    "assertion_statements": 0,
+    "require_calls": 13,
+    "elapsed_seconds": 0.166,
+    "log": "audit_work/fresh_logs/check_window_constants.log",
+    "last_lines": [
+      "  the finite-window condition of section 6.6.",
+      "",
+      "ALL PASS"
+    ]
+  }
+]

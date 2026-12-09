@@ -1,0 +1,25 @@
+{
+  "reviewer_id": "chat_432bc41a-6ddc-591d-0da0-6083ef307fce",
+  "review_role": "adversarial_audit",
+  "verdict": "NEEDS_REVISION",
+  "subtheorem_verdict": "PASS",
+  "independence_confirmed": true,
+  "answers_original_contract": false,
+  "covered_questions": {
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "reviewed_artifacts": {
+    "outputs/theory/B3_nonconformal_transition_dyadic.md": "7c8ece8ec826bab065b4e56072aa846fbd708abf5665c1261e5755ba1c384e54",
+    "outputs/theory/B3_fixed_nonconformal_high_frequency_compact.md": "ad3cadb0f8bb95a7d3fd4a515d660e9808a53c7b83ca8d918d81923902f3d62a",
+    "outputs/theory/B3_nonconformal_ordered_readout.md": "5a66c5c58e416bad7c4edf152406bf11d44a8f81e98a451d093abec09107c790",
+    "outputs/theory/B3_nonconformal_normal_rate.md": "c07eebc95e87df960aaabe7d7c354a274d3227d6b41693ac3fe664e91232c1f0",
+    "outputs/theory/B3_nonconformal_linear_depth.md": "f0ecfe2218a83c797f72af4ec6d0c9c5a735a04834830625e7141dd0d8f9816c",
+    "outputs/theory/B3_matchedrow_general_metric_forcing.md": "9c500ed74c3003530221df244bd90d98528c7541b91af312d45d18e686750f3f"
+  },
+  "review_note_path": "outputs/reviews/twentyfifth_adversarial_audit_B3_transition.md",
+  "review_note_sha256": "70fa033e66a67b301b9dffe6312a09c148c3f5571b6b57cf859f25979aa50027",
+  "unresolved_findings": [
+    "局部 (A)–(B) 通过。按 (A) 覆盖整个真实过渡弧仍缺 eta(sqrt(T)/W) log W -> 0，或能替代该条件的整弧控制；移动截点以上的衰减不能覆盖截点以下。",
+    "局部固定双频的轮廓上界没有回答冻结 B3.6 的整域充分与必要口径，原合同仍未闭合。"
+  ]
+}

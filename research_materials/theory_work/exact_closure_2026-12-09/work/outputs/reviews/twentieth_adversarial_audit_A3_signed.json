@@ -1,0 +1,27 @@
+{
+  "reviewer_id": "chat_f1fea880-4ba6-c4fe-834f-d8bd978eb519",
+  "review_role": "adversarial_audit",
+  "independence_confirmed": true,
+  "covered_questions": {
+    "A3.4": "a9ca7293f60cf9ba1bac5a67a7188e75d2ae9fb68311e4875fe1dea3f51818f0"
+  },
+  "reviewed_artifacts": {
+    "outputs/theory/A3_near_one_signed_separation.md": "5b64c225554d004fb2ce66c66c906424018d5fda540c272a8e7f25b20f4ee994"
+  },
+  "sha256_provenance": "supplied_with_assignment_not_recomputed",
+  "contextual_references": [
+    "outputs/theory/A3_expanding_two_scale_separation.md",
+    "outputs/theory/A3_near_one_common_zero_analytic.md"
+  ],
+  "verdict": "NEEDS_REVISION",
+  "subtheorem_verdict": "PASS",
+  "answers_original_contract": false,
+  "findings": {
+    "equal_maximal_weights": "Exact for every lambda > 1 and t >= 4; opposite alternating signs allow cancellation of the actual slots.",
+    "true_tail_boundary": "The weighted bounded tail matches the real sequence by uniqueness in the bounded u space on true U = 0; real V diverges in magnitude if U != 0.",
+    "remainders_1_to_3": "Valid with the stated cutoff conditions; (3) is sufficient for (D).",
+    "tilt_cancellation": "The tilt equals the first signed term of the difference tail starting at m+2; the later remainder R_(m+1) applies without assuming V_infinity = 0.",
+    "tie_quantifiers": "For each fixed p, one high-lag threshold covers every parameter and each lag tie in its assigned bin; applicability to the true V tail remains conditional on U = 0.",
+    "remaining_obligation": "A strict bound on the actual forward difference against R_m, or another exclusion of common zeros, is still required for the parent question. No real counterexample is established."
+  }
+}

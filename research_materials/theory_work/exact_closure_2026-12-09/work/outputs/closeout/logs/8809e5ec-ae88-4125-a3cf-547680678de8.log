@@ -1,0 +1,3 @@
+::orx:: {"plan": [{"phase": "exact-kernel", "of": 16, "unit": "pairs"}]}
+{"arithmetic": "integer kernel exponents", "states": [[1, 0], [0, 1], [-1, 0], [0, -1]], "labels": [0, -1, 0, 1], "actual_G_diagonal": [2, 1], "exponents": [[0, -1, -4, -1], [-2, 0, -2, -2], [-4, -1, 0, -1], [-2, -2, -2, 0]], "phase_shift_one_exponents": [-1, -2, -1, -2], "detailed_balance_pairs": 16}
+::orx:: {"phase": "exact-kernel", "step": 16, "of": 16, "unit": "pairs", "m": {"exact_kernel_pairs": 16}}

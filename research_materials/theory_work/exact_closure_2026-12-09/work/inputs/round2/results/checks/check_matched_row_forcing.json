@@ -1,0 +1,20 @@
+{
+  "source_relative_path": "research_materials/theory_work/noiseless_swarm/checks/check_matched_row_forcing.py",
+  "script_sha256": "0d198cf72a047d9840ad28e86d770fae8e923f889a357f61fb9e407d3731ac51",
+  "input_manifest_sha256": "cdc8116dd2ef7568cb5a4e8697265e24ff8db0134f6eb90a2b9a01ebce16f23a",
+  "cwd": "inputs/source_snapshot",
+  "command": [
+    "C:\\Python314\\python.exe",
+    "-B",
+    "C:\\Users\\20600\\.local\\share\\openresearch\\files\\ckd-paper\\CKD_EXACT_REFINEMENT_2026-12-07\\inputs\\source_snapshot\\research_materials\\theory_work\\noiseless_swarm\\checks\\check_matched_row_forcing.py"
+  ],
+  "started_utc": "2026-12-07T06:00:45.254788+00:00",
+  "elapsed_seconds": 0.876,
+  "timeout_seconds": 60,
+  "status": "exited",
+  "exit_code": 0,
+  "log": "results/checks/check_matched_row_forcing.log",
+  "log_bytes": 1999,
+  "log_sha256": "41891133016b1761b49d15f7cb5cbdaa6cbe26de4ee6b8fee66373fc9696a06f",
+  "scope": "records this program's execution and assertions only"
+}

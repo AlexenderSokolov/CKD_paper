@@ -1,0 +1,20 @@
+{
+  "source_relative_path": "research_materials/theory_work/noiseless_swarm/checks/check_visible_rate_exact.py",
+  "script_sha256": "baea23970f2dcfdc55e2e6a29f185150192f9e4a272b9676797e7942fccbb50c",
+  "input_manifest_sha256": "cdc8116dd2ef7568cb5a4e8697265e24ff8db0134f6eb90a2b9a01ebce16f23a",
+  "cwd": "inputs/source_snapshot",
+  "command": [
+    "C:\\Python314\\python.exe",
+    "-B",
+    "C:\\Users\\20600\\.local\\share\\openresearch\\files\\ckd-paper\\CKD_EXACT_REFINEMENT_2026-12-07\\inputs\\source_snapshot\\research_materials\\theory_work\\noiseless_swarm\\checks\\check_visible_rate_exact.py"
+  ],
+  "started_utc": "2026-12-07T06:00:44.551586+00:00",
+  "elapsed_seconds": 0.129,
+  "timeout_seconds": 60,
+  "status": "exited",
+  "exit_code": 0,
+  "log": "results/checks/check_visible_rate_exact.log",
+  "log_bytes": 2201,
+  "log_sha256": "24c53005843d0a9510d2ec5fb066df58e8a64ae721cc95260e58ffaaa4876e2a",
+  "scope": "records this program's execution and assertions only"
+}

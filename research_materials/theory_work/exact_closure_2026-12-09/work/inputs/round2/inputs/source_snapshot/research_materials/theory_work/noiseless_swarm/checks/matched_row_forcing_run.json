@@ -1,0 +1,11 @@
+{
+  "plan": [
+    {"phase": "weight-enclosures", "of": 8, "unit": "rows"},
+    {"phase": "layer-check", "of": 4, "unit": "layers"}
+  ],
+  "brief": {
+    "question": "Are the strictly causal matched-row update and the Haar-mode forcing identity consistent for one nonperiodic orbit?",
+    "healthy": "All 32 rational difference intervals contain zero with narrow width, and deleting the first diagonal term produces a discrepancy above one.",
+    "worth_a_flag": "A disjoint interval, an excessive width, or a failed first-slot control indicates a problem in the forcing formula or its check."
+  }
+}

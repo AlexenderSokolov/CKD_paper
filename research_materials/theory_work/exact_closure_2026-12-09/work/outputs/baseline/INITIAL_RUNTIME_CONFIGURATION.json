@@ -1,0 +1,133 @@
+{
+  "checkpoint_at": "2026-12-08T00:26:36.975949+08:00",
+  "loaded_platform_version": "0.2.32",
+  "git_project_baseline": "da55a1387b638aecd6501b41c5520513ee90014c",
+  "package_manifest_sha256": "e5210bcbf49cb1ec7215028072902eba50575c0acc93a85b339c6b5ae922d02d",
+  "register_sha256": "54d35b6443b0c81f8de6fbd8cdba61fe84b7d58fd18ee23fe426df2b7aa740",
+  "verification": {
+    "frozen_files": 268,
+    "core_files": 20,
+    "synthetic_gate_cases": 26,
+    "synthetic_package_cases": 4
+  },
+  "compute": {
+    "project_default": "local",
+    "custom_instructions_empty": true,
+    "active_new_runs": 0
+  },
+  "user_caps": {
+    "time_limit_minutes": null,
+    "token_limit": null,
+    "model_spend_limit_usd": null,
+    "compute_spend_limit_usd": null
+  },
+  "native_swarm": {
+    "proposal_title": "CKD 精确理论｜62 项完整闭合",
+    "proposal_readback": {
+      "title": "CKD 精确理论｜62 项完整闭合",
+      "agents": [
+        {
+          "model": "gpt-6.2-sol",
+          "count": 3,
+          "effort": "high",
+          "role": "Tends to be good at rigorous dynamics, exact certificates, and independent audits"
+        }
+      ],
+      "backend": "local_job",
+      "max_concurrent_runs": 2,
+      "time_limit_minutes": null,
+      "model_spend_limit_usd": null,
+      "compute_spend_limit_usd": null,
+      "raw_readback": "Updated the open Swarm proposal card \"CKD 精确理论｜62 项完整闭合\" in place.\n- Roster (3 agents): 3x gpt-6.2-sol (high) via codex\n- Compute: local_job (2 max concurrent)\n- Time limit: none\n- Agent spend limit: none\n- Compute spend limit: none\n\nThe user can review/tweak it and click Start swarm, or ask you to change anything. Calling `propose_swarm` again edits this same card in place (all fields: title, goal, kickoffNotes, agents, computeBackend, maxConcurrentRuns, timeLimitMinutes, spendLimitUsd, computeSpendLimitUsd, autoPostRuns, assignReviewers)."
+    },
+    "launch": "PENDING_USER_START",
+    "actual_run_config": null,
+    "known_platform_limits": [],
+    "limits_readback_pending": true
+  },
+  "workers": [
+    {
+      "id": "chat_2cb37310-a5a6-49fd-b3a9-de6b086abaab",
+      "role": "Director",
+      "model": "gpt-6.2-sol",
+      "state": "WORKING",
+      "ids": [
+        "R0.1",
+        "R0.2",
+        "R0.3",
+        "R0.4",
+        "R0.5",
+        "I0"
+      ]
+    },
+    {
+      "id": "chat_e20b6240-3d02-0b8e-5657-3859be1f9ad5",
+      "role": "A",
+      "model": "gpt-6.2-sol",
+      "state": "WORKING",
+      "ids": [
+        "A2.2"
+      ],
+      "files": [
+        "outputs/theory/A2.md",
+        "outputs/checks/A2_near_resonance_witness.md"
+      ],
+      "next": "求固定 θ 的 V²，再取固定 N 的归一化递推 θ→0 极限并认证余量"
+    },
+    {
+      "id": "chat_fed2c9e6-39c9-7278-30f0-82eb377a6593",
+      "role": "B",
+      "model": "deepseek[1M]",
+      "route": "claude-code",
+      "state": "FAILED_IDLE_VERIFIED",
+      "ids": [
+        "B3.4"
+      ],
+      "scope": "常值子域",
+      "files": [
+        "outputs/checks/B3_source_necessity.md"
+      ],
+      "next": "从真实两种因果更新导出末槽二项式与常值 matched row 分支",
+      "evidence": "503 No available channel for deepseek; reassigned to an authorized Sol session."
+    },
+    {
+      "id": "chat_aec7cec1-1625-9e6b-8d47-866d5fe21bc6",
+      "role": "C",
+      "model": "gpt-6.2-sol",
+      "state": "WORKING",
+      "ids": [
+        "C1.X.3",
+        "C1.X.4"
+      ],
+      "files": [
+        "outputs/theory/C1_actual_error.md",
+        "outputs/checks/C1_true_first_hit*"
+      ],
+      "next": "用投影积望远镜推指数尾传播，再确认证书区间隔离两个阈值的相邻整数"
+    },
+    {
+      "id": "chat_f3396b62-d2cd-491a-31d7-f96e51afd8c9",
+      "role": "原 R0.4 勘误",
+      "model": "gpt-6.2-astra",
+      "state": "INTERRUPTED_IDLE_VERIFIED",
+      "ids": [
+        "R0.4"
+      ],
+      "evidence": "2026-12-08 取消后读回 idle; latest turn interrupted，取消后未发现其专属文件。"
+    },
+    {
+      "id": "chat_ae00aa1a-5a06-3fc1-59c8-b0582c3272f5",
+      "role": "B",
+      "model": "gpt-6.2-sol",
+      "state": "WORKING",
+      "ids": [
+        "B3.4"
+      ],
+      "scope": "常值子域",
+      "files": [
+        "outputs/checks/B3_source_necessity.md"
+      ],
+      "next": "逐层验证 source 末槽有限二项式与 matched row 常值灭差"
+    }
+  ]
+}

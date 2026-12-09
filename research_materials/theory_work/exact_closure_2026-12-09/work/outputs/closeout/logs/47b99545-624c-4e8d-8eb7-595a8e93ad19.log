@@ -1,0 +1,12 @@
+::orx:: {"plan": [{"phase": "kernel", "of": 256, "unit": "rows"}, {"phase": "preimage", "of": 5, "unit": "prefixes"}]}
+::orx:: {"phase": "kernel", "step": 16, "of": 256, "unit": "rows", "m": {"kernel_rows": 16}}
+::orx:: {"phase": "kernel", "step": 32, "of": 256, "unit": "rows", "m": {"kernel_rows": 32}}
+::orx:: {"phase": "kernel", "step": 64, "of": 256, "unit": "rows", "m": {"kernel_rows": 64}}
+::orx:: {"phase": "kernel", "step": 128, "of": 256, "unit": "rows", "m": {"kernel_rows": 128}}
+::orx:: {"phase": "kernel", "step": 256, "of": 256, "unit": "rows", "m": {"kernel_rows": 256}}
+::orx:: {"phase": "preimage", "step": 1, "of": 5, "unit": "prefixes", "m": {"prefixes_checked": 1}}
+::orx:: {"phase": "preimage", "step": 2, "of": 5, "unit": "prefixes", "m": {"prefixes_checked": 2}}
+::orx:: {"phase": "preimage", "step": 3, "of": 5, "unit": "prefixes", "m": {"prefixes_checked": 3}}
+::orx:: {"phase": "preimage", "step": 4, "of": 5, "unit": "prefixes", "m": {"prefixes_checked": 4}}
+::orx:: {"phase": "preimage", "step": 5, "of": 5, "unit": "prefixes", "m": {"prefixes_checked": 5}}
+{"A1": "6/5", "A2": "-1", "initial": [1, 0], "G_diagonal": [2, 1], "observable": "T^(-1/2) sum Z_t |Q^-1(Z r_star)_t|^2/(t^(3/2) K_tt)", "rows": [{"T": 16, "N": 15, "weighted_preimage_squared": ["0.665274865197", "0.665274865198"], "source_residual": ["0.767080015965", "0.767080015966"]}, {"T": 32, "N": 31, "weighted_preimage_squared": ["0.649073785958", "0.649073785959"], "source_residual": ["0.063173122139", "0.063173122140"]}, {"T": 64, "N": 63, "weighted_preimage_squared": ["0.508492265315", "0.508492265316"], "source_residual": ["0.074095678604", "0.074095678605"]}, {"T": 128, "N": 127, "weighted_preimage_squared": ["0.494222955325", "0.494222955326"], "source_residual": ["0.037429247776", "0.037429247777"]}, {"T": 256, "N": 255, "weighted_preimage_squared": ["0.500925249387", "0.500925249388"], "source_residual": ["-0.016074641470", "-0.016074641469"]}]}

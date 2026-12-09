@@ -1,0 +1,268 @@
+{
+  "notice": "Unmodified question objects extracted from the frozen register. The full register and task cards in work/ remain authoritative.",
+  "questions": [
+    {
+      "id": "A3.4",
+      "title": "扩张域原单位与相对判据",
+      "group": "A3",
+      "contract": "对同一纯特征线族全部λ>1给原单位与相对成功集合及严格证明，不借A4可见HS正缺口推断L1。",
+      "task_card": "tasks/A_L1_L2_ALL_REMAINING.md",
+      "task_card_sha256": "a0349d35f28a6b4b387a4add98354ede3f41ebca27d7d36b8246a7cb92aeab72",
+      "source_heading": "6.4 A3.4",
+      "source_excerpt": "### 6.4 A3.4：扩张域的原单位与相对判据\n\n\\(\\lambda>1\\) 中，\\(d_t\\to0\\) 只来自归一化预算，不能推出 \\(r_t\\to0\\)。A4 的首方向可见缺口也不能推出当前时刻的绝对或相对残差失败。这一分支须独立研究 (A3-R)。\n\n主路线对实际三角递推求主导指数项，并证明其系数不会被其他历史项消去。若使用最后一项主导，必须比较全部 \\(s<t-1\\) 的和，而非只比较两项；λ 接近 1、首若干修正恰好为零、标签指数与核指数尺度不同都要处理。替代路线可通过规范化递推建立符号、比值或上下夹逼的不变量。\n\n先争取覆盖 A4 认证区间的原单位对照，再研究整个已声明正扩张域。区间结论是可单独验收的子定理；剩余 \\(\\lambda>1\\) 区域继续登记，不能由区间现象宣布普遍扩张失败。交付 `A3.md` 的扩张分节及 `outputs/checks/A3_expanding_raw.md`，每条结论同时列绝对与相对指标。如果最终只能证明其中一种，另一种继续开放；如果只能处理 λ 的真子区间，A3 父任务继续未完成。",
+      "primary_output": "outputs/theory/A3.md",
+      "allowed_outcomes": [
+        "PROVED",
+        "CLASSIFIED"
+      ],
+      "dependencies": [
+        "R0.3"
+      ],
+      "shared_requirements": [
+        "plan/00_SCOPE_AND_SUCCESS.md",
+        "plan/02_SWARM_RUNTIME.md",
+        "plan/03_REVIEW_AND_CLOSURE.md",
+        "本任务卡的共同对象、量词、证据和父问题覆盖要求"
+      ]
+    },
+    {
+      "id": "A-L2.3",
+      "title": "两频端点与真实紧性",
+      "group": "A-L2",
+      "contract": "审查并改善两频截断/窗口上界，判定端点及对数损失，给同物理目标的点态/固定算术类匹配下界；未匹配指数或仅方法障碍不能称最优或闭合。",
+      "task_card": "tasks/A_L1_L2_ALL_REMAINING.md",
+      "task_card_sha256": "a0349d35f28a6b4b387a4add98354ede3f41ebca27d7d36b8246a7cb92aeab72",
+      "source_heading": "10. A-L2.3",
+      "source_excerpt": "## 10. A-L2.3｜两频端点、上界结构与匹配下界\n\n### 10.1 固定比较对象\n\nA1 已证的是：固定系统与有效算术常数后，对每个固定 \\(0<\\eta<1/2\\)，\\(D_N^2=O_\\eta(N^{-1/2+\\eta})\\)。它没有证明 \\(\\eta=0\\)，没有给必要样本数，也没有把幂次证明为最优。\n\n本分支必须同时保留两类问题：固定实际轨道的真实渐近率；固定参数范围与共同算术常数后的族最坏率。若研究后者，预先冻结输出维数、旋转幅度上下界、常值能量上界、物理读出范数范围、\\(\\varkappa,\\sigma\\)，并验证族非空。可使用 \\(D_N^2/V^2\\) 作为无量纲量，但须排除 V=0 并说明这一归一化是否改变原问题。\n\n族问题采用以下明确合同：固定有限参数组\n\\(\\mathcal P=(d,g_-,g_+,r_-,r_+,c_+,L,\\varkappa,\\sigma)\\)，其中 \\(0<g_-\\le g_+<\\infty\\)、\\(0<r_-\\le r_+<\\infty\\)，其余界有限且算术类非空。\\(\\mathfrak F_2(\\mathcal P)\\) 由满足 A1 真实守恒合同、\\(g_-I\\preceq G\\preceq g_+I\\)、两个半径位于 \\([r_-,r_+]\\)、\\(\\|c\\|\\le c_+\\)、\\(\\|BG^{-1/2}\\|_{\\rm HS}\\le L\\)、同一 \\(\\varkappa,\\sigma\\) 的全部系统组成。需要相对能量比较时取 V>0，并研究\n\\(\\mathcal R_{\\mathcal P}(N)=\\sup_{\\mathfrak F_2(\\mathcal P),\\ V>0}D_N^2/V^2\\)。参数组一次冻结；从 A1 的合法实例认证一个非空参数组，不能用改变这些界的轨道匹配固定族上界。若另选更小自然子族研究尖锐性，给新子 ID，并保留此父问题。\n\n### 10.2 必做上界路线\n\n| 行动 | 研究问题 | 必交付 |\n| --- | --- | --- |\n| L2-S1 显式化基线 | 从 A1 的阶乘不等式给可认证 \\(C_\\eta,N_\\eta\\)，明确 \\(\\eta\\downarrow0\\) 的失控位置 | `A_L2_SHARPNESS.md` 的基线常数附节 |\n| L2-S2 盒截断诊断 | 两个阶乘的最小质量与单个阶乘尾是否造成证明损失 | `outputs/checks/A_L2_truncation_comparison.md` |\n| L2-S3 总阶数截断 | 尝试 \\(|k_1|+|k_2|\\le K\\)，重算点数、最小质量、尾和、频距、目标支撑 | 同文件的完整候选引理及失败位置 |\n| L2-S4 质量阈值截断 | 尝试 \\(\\Lambda_u=\\{k:p_k\\ge u\\}\\) 或加权总阶数，证明有限性、几何范围和被删质量上界 | `A_L2_SHARPNESS.md` 的新截断定理/未证引理 |\n| L2-S5 改进有限窗 | 比较初等行和窗与可用的一手大筛不等式，核对复相位及全起点统一性 | `outputs/checks/A_L2_window_constants.md` |\n| L2-S6 实际率整合 | 对每种合法截断重新平衡窗收缩与真实无限谱尾，给全 N 包络和精度证书 | `A_L2_SHARPNESS.md` 的严格上界比较表 |\n\n总阶数或质量阈值路线只在证明完毕后才能宣布改进。不能看到某个最小质量形式较好，就忽略被删尾、集合直径或窗长代价。改进窗口也只改进已证明的常数，除非重新完成整个平衡才能声称幂次提高。\n\n### 10.3 下界路线与“最优”的验收标准\n\n从真实 Hardy 尾出发，寻找近共振尺度对物理目标的影响；可分析有限谱矩阵的小奇异方向，但必须证明指定一次块目标投影到该方向的能量有共同下界，并控制完整无限谱与有限模型的差。算子最坏向量下界、任意目标下界和物理目标下界分别登记。\n\n若提出 \\(N^{-1/2}\\)、\\(N^{-1}\\) 或附对数的候选，先写清是上界端点、下界端点还是族最坏率。匹配下界必须使用同一个参数域、同一种误差、同一种点态/族量词；A2.2 的无共同算术常数反例不能匹配 A1 的固定常数上界。\n\n本分支的最终表至少有“旧上界”“新上界”“点态下界”“族下界”“未匹配差距”“是否可称最优”六列。若只能证明盒截断有损，关闭“盒法最优”候选后继续研究实际算法率；若所有当前下界路线未闭合，则明确最优性仍未完成，不以漂亮上界代替。\n\n交付 `outputs/checks/A_L2_physical_lower_bounds.md`。非作者分别审查上界作者与下界作者的量词是否相同，独立复核一条决定性主不等式；最终意见写 `outputs/reviews/A_L2_sharpness_review_<reviewer>.md`。",
+      "primary_output": "outputs/theory/A_L2_SHARPNESS.md",
+      "allowed_outcomes": [
+        "PROVED",
+        "CLASSIFIED"
+      ],
+      "dependencies": [
+        "R0.2",
+        "R0.3"
+      ],
+      "shared_requirements": [
+        "plan/00_SCOPE_AND_SUCCESS.md",
+        "plan/02_SWARM_RUNTIME.md",
+        "plan/03_REVIEW_AND_CLOSURE.md",
+        "本任务卡的共同对象、量词、证据和父问题覆盖要求"
+      ]
+    },
+    {
+      "id": "BP.2",
+      "title": "真实强迫的有序传播",
+      "group": "BP",
+      "contract": "控制同轨道实际Duhamel和，给可计算全T,L误差及增长L域上的更紧界/必要下界，完成冻结B3路径接口。菜单可替代，不要求所有形式成功。",
+      "task_card": "tasks/B_DEPTH_ALL_REMAINING.md",
+      "task_card_sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+      "source_heading": "6.2 BP.2",
+      "source_excerpt": "### 6.2 BP.2：直接控制真实强迫的有序传播\n\n必须估计实际表达式\n\n\\[\n\\rho_T^{(L)}=\n\\left[\\sum_{\\ell=0}^{L-1}(I-A)^{L-1-\\ell}H^{(\\ell)}\\right]_T,\n\\tag{BP-Duhamel}\n\\]\n\n其中 A 和全部 H 来自同一个轨道、同一个前缀和同一个物理目标。禁止把每层 H 或每行权重独立选到最坏后，把所得锐性称为真实轨道锐性。\n\n**主路线。** 保留强迫中的 \\(q^\\ell\\)、对角项和 Fourier 相位，先分析恒定平均核或周期闭包的可求解模型，再把真实前缀差作为受控扰动。对三角路径展开、离散 Volterra/Hardy 算子或生成函数保留符号与组合系数，寻求能消除一部分指数深度损失的解析式。\n\n**候选路线菜单，均需验证。** 可包括带显式多项式 L 因子的 \\(T^{-\\gamma}\\)；含 \\(\\log T\\) 与阶乘分母的层级项；按 Fourier 模式或相位的定向传播；随 T,L 变化的上界，或在指定 \\(L\\le c\\log T\\) 乃至更宽区间显著小于 B-base 的式子。这些是可替代的证明路线，不要求每一种形式都成功。原目标是实际 Duhamel 误差的可计算全 T,L 界及增长 L 区间的紧性；给出覆盖冻结 B3 路径问题的正确界和匹配接口后，无需为旧候选形式另作研究。若声称某增长区间不能改善，必须有同域物理下界；单一路线失败不够。\n\n**所需引理。** 有序矩阵幂的真实路径表示；平均核近似的统一误差；算子扰动插入和的界；层间强迫的相关性；首槽/前若干槽的单独贡献；点值残差的复化与实部恢复。若用解析函数空间或谱分解，必须证明目标和所有中间层均在其定义域中。\n\n**替代路线。** 若直接相消难以控制，分早槽/晚槽、低频/高频或短深度/长深度；采用随 L 变化的权重；用目标相关预解式或有限块加认证尾。任何预解式估计均保留维数 T 和参数依赖，不能借固定矩阵定理隐去联合极限常数。\n\n**验收。** 用同一 \\(\\mathcal P\\)、同一 \\(\\varepsilon\\)、同一误差指标与 B1 对比，报告严格改善区间、没有改善的区间、整数可能持平的区间。仅在固定 L 改善常数按固定 L 子结果登记；仍持续推进增长 L 的父问题。",
+      "primary_output": "outputs/theory/B_PROPAGATION_FORCING.md",
+      "allowed_outcomes": [
+        "PROVED",
+        "CLASSIFIED"
+      ],
+      "dependencies": [
+        "R0.1",
+        "R0.2"
+      ],
+      "shared_requirements": [
+        "plan/00_SCOPE_AND_SUCCESS.md",
+        "plan/02_SWARM_RUNTIME.md",
+        "plan/03_REVIEW_AND_CLOSURE.md",
+        "本任务卡的共同对象、量词、证据和父问题覆盖要求"
+      ]
+    },
+    {
+      "id": "BP.3",
+      "title": "固定点门槛和长深度全尾",
+      "group": "BP",
+      "contract": "先给真实source末槽误差和有效T0(ε,δ)，再给全部L≥L0(T,δ)的求解误差≤δ；控制随T变化的非正规瞬态，并与短深度包络衔接。一般G不能直接沿用A1。",
+      "task_card": "tasks/B_DEPTH_ALL_REMAINING.md",
+      "task_card_sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+      "source_heading": "6.3 BP.3",
+      "source_excerpt": "### 6.3 BP.3：长深度接桥及非正规瞬态\n\n将物理误差分解为\n\n\\[\nr_T^{(L)}=r_T^*-(v_T^{(L)}-v_T^*),\\qquad\nv_T^*=W_{T-1}\\phi(z_T),\n\\]\n\n并分别给 source 物理误差 \\(r_T^*\\) 和 matched row 求解误差。A1 接桥时使用 \\(\\|\\phi(z_T)\\|=e^{R^2/2}\\)（仅在相应常能量域），一般 G 时使用实际自核的正确上界。\n\n**动作。** 对 \\((I-A_T)^L\\) 建立显式依赖 T 的目标相关或算子上界，处理对角谱与非正规瞬态。将它与 BP.2 的短深度界取合法包络，列出所有被覆盖的 L(T) 区间，特别检查“对数深度以上而尚未到充分求解深度”的中间区。\n\n固定 T 的 \\(C(M_T,\\|\\cdot\\|,\\delta_T)(\\rho(M_T)+\\delta_T)^L\\) 只有在 C、\\(\\delta_T\\) 随 T 的依赖已经控制后才能进入联合定理。不能由 B-base 在大 L 时变大推出算法失败，也不能从每个固定 T 都收敛推出任意 \\(T,L\\to\\infty\\) 路径都收敛。\n\n**目标与固定点门槛。** 先证明 source 固定点物理误差 \\(\\|r_T^*\\|\\le\\varepsilon-\\delta\\)，其中 \\(0<\\delta<\\varepsilon\\)，或给出保证它成立的有效 \\(T\\ge T_0(\\varepsilon,\\delta)\\)。再求可计算的 \\(L_0(T,\\delta)\\)，使全部 \\(L\\ge L_0\\) 的求解误差不超过 \\(\\delta\\)。未满足固定点门槛的 T 不能承诺任意小最终物理误差；例如 T=1 的非零标签底误差不是非正规瞬态。一般实际 G 下的 source 物理误差及有效阈值由本任务另证，不能仅由自核有界或 A1 的原 G 版本移植。若候选失效，构造同域瞬态下界并继续寻找正确边界；不能默认物理误差随 L 单调。",
+      "primary_output": "outputs/theory/B_SOURCE_MATCHEDROW.md",
+      "allowed_outcomes": [
+        "PROVED",
+        "CLASSIFIED"
+      ],
+      "dependencies": [
+        "R0.1",
+        "R0.2"
+      ],
+      "shared_requirements": [
+        "plan/00_SCOPE_AND_SUCCESS.md",
+        "plan/02_SWARM_RUNTIME.md",
+        "plan/03_REVIEW_AND_CLOSURE.md",
+        "本任务卡的共同对象、量词、证据和父问题覆盖要求"
+      ]
+    },
+    {
+      "id": "B3.3-paths",
+      "title": "指定联合路径的完整边界",
+      "group": "B3",
+      "contract": "冻结固定L、max(1,floor(c logT))、max(1,floor(cT^β))（先固定c>0,0<β≤1）、满足固定点门槛的大L全尾，以及source T−1分界。给同域充分/必要区与临界；不扩展为所有自适应路径分类。",
+      "task_card": "tasks/B_DEPTH_ALL_REMAINING.md",
+      "task_card_sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+      "source_heading": "7.3 B3.3",
+      "source_excerpt": "### 7.3 B3.3：把四种极限与中间区真正对齐\n\n| 极限/问题 | 本轮必须给的结论 | 已有结果不能推出的结论 |\n| --- | --- | --- |\n| 固定 T，L→∞ | 各算法收敛到哪个固定点；物理误差是否仍非零 | 固定点求解精确等于正确预测 |\n| 固定 L，T→∞ | 末槽的极限、limsup、坏相位及直流例外 | 全相位统一正下界 |\n| 指定 L=L(T) | 足够、必要或失败的明确区域与边界等号 | “全 T,L 上界”即“任意联合路径收敛” |\n| 任意 T,L→∞ | 一致尾控制或合法反例；若未知保留独立 open | 交换两个固定变量极限 |\n| 固定精度选 T,L | 可计算充分整数对与同量词的必要限制 | 充分整数对是实际最少标签和最少层数 |\n\n**冻结的路径问题。** 在上述紧致有限频系统域内，必做：(i) 固定 L；(ii) \\(L(T)=\\max(1,\\lfloor c\\log T\\rfloor)\\)；(iii) \\(L(T)=\\max(1,\\lfloor cT^\\beta\\rfloor)\\)，其中先固定 \\(c>0,0<\\beta\\le1\\) 再令 T→∞；(iv) BP.3 满足固定点误差门槛后的充分大 L 全尾；(v) source 的 T−1 精确终止分界及真实必要性。对 (ii)、(iii) 给出同系统或明确参数类内的充分区、必要区及临界等号；跨 c、β 一致性若未证则不声称。上下界未匹配的已登记区间仍为未完成，不能只交一个可行对数调度和固定层下界。\n\n另独立判定“同一域内任意 T,L→∞ 均收敛”的原全称命题。若为真给一致尾证明；若为假给一个固定真实系统、明确路径及无界违例序列，该严格反例可关闭此真伪问题，但不代替前述五类路径的条件。反驳全称之后不自动产生所有可能路径、所有相位自适应策略的完整分类义务；覆盖表明确列出本次已冻结边界。",
+      "primary_output": "outputs/theory/B3.md",
+      "allowed_outcomes": [
+        "PROVED",
+        "CLASSIFIED"
+      ],
+      "dependencies": [
+        "R0.1",
+        "R0.2"
+      ],
+      "shared_requirements": [
+        "plan/00_SCOPE_AND_SUCCESS.md",
+        "plan/02_SWARM_RUNTIME.md",
+        "plan/03_REVIEW_AND_CLOSURE.md",
+        "本任务卡的共同对象、量词、证据和父问题覆盖要求"
+      ]
+    },
+    {
+      "id": "B3.3-universal",
+      "title": "任意联合极限原命题真伪",
+      "group": "B3",
+      "contract": "判定冻结紧致有限频域内任意T,L→∞都使所声明算法物理末槽误差趋零的原命题；source与matched row分别判定。真给统一尾，假给一个固定真实系统及明确路径的无界违例。该判定不替代指定路径分类。",
+      "task_card": "tasks/B_DEPTH_ALL_REMAINING.md",
+      "task_card_sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+      "source_heading": "7.3 B3.3",
+      "source_excerpt": "### 7.3 B3.3：把四种极限与中间区真正对齐\n\n| 极限/问题 | 本轮必须给的结论 | 已有结果不能推出的结论 |\n| --- | --- | --- |\n| 固定 T，L→∞ | 各算法收敛到哪个固定点；物理误差是否仍非零 | 固定点求解精确等于正确预测 |\n| 固定 L，T→∞ | 末槽的极限、limsup、坏相位及直流例外 | 全相位统一正下界 |\n| 指定 L=L(T) | 足够、必要或失败的明确区域与边界等号 | “全 T,L 上界”即“任意联合路径收敛” |\n| 任意 T,L→∞ | 一致尾控制或合法反例；若未知保留独立 open | 交换两个固定变量极限 |\n| 固定精度选 T,L | 可计算充分整数对与同量词的必要限制 | 充分整数对是实际最少标签和最少层数 |\n\n**冻结的路径问题。** 在上述紧致有限频系统域内，必做：(i) 固定 L；(ii) \\(L(T)=\\max(1,\\lfloor c\\log T\\rfloor)\\)；(iii) \\(L(T)=\\max(1,\\lfloor cT^\\beta\\rfloor)\\)，其中先固定 \\(c>0,0<\\beta\\le1\\) 再令 T→∞；(iv) BP.3 满足固定点误差门槛后的充分大 L 全尾；(v) source 的 T−1 精确终止分界及真实必要性。对 (ii)、(iii) 给出同系统或明确参数类内的充分区、必要区及临界等号；跨 c、β 一致性若未证则不声称。上下界未匹配的已登记区间仍为未完成，不能只交一个可行对数调度和固定层下界。\n\n另独立判定“同一域内任意 T,L→∞ 均收敛”的原全称命题。若为真给一致尾证明；若为假给一个固定真实系统、明确路径及无界违例序列，该严格反例可关闭此真伪问题，但不代替前述五类路径的条件。反驳全称之后不自动产生所有可能路径、所有相位自适应策略的完整分类义务；覆盖表明确列出本次已冻结边界。",
+      "primary_output": "outputs/theory/B3.md",
+      "allowed_outcomes": [
+        "PROVED",
+        "REFUTED_ORIGINAL",
+        "CLASSIFIED"
+      ],
+      "dependencies": [
+        "R0.1",
+        "R0.2"
+      ],
+      "shared_requirements": [
+        "plan/00_SCOPE_AND_SUCCESS.md",
+        "plan/02_SWARM_RUNTIME.md",
+        "plan/03_REVIEW_AND_CLOSURE.md",
+        "本任务卡的共同对象、量词、证据和父问题覆盖要求"
+      ]
+    },
+    {
+      "id": "B3.4",
+      "title": "source与row分别的必要深度",
+      "group": "B3",
+      "contract": "精确证明source T−1终止边界的物理必要见证，独立分析matched row；在冻结紧致系统及路径域比较旋转/多频/一般G，禁止用任意向量幂零指数代替物理下界。",
+      "task_card": "tasks/B_DEPTH_ALL_REMAINING.md",
+      "task_card_sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+      "source_heading": "7.4 B3.4",
+      "source_excerpt": "### 7.4 B3.4：source 与 matched row 的必要深度各自证明\n\nsource 已有零初值 \\(L\\ge T-1\\) 的固定点精确终止。要问它是否必要，须在真实物理目标上求下界，不能只用任意初始向量的幂零指数。\n\n**优先见证模板（候选，未验收）。** 取固定实系统 \\(x_{t+1}=x_{t-1}\\)、非零常值初态 \\(x_0=x_1=b\\)、实际 \\(G=I_2\\)。它满足真实 AR(2) 与物理非零常值标签要求；检查 Q 是否确为全一的下三角核。随后从实际 source 递推推导末槽的有限二项式表达式，重点验证候选\n\n\\[\nr_{T,\\mathrm{src}}^{(L)}=(-1)^L\\binom{T-2}{L}b,\n\\qquad T\\ge2,\\ 0\\le L\\le T-2,\n\\]\n\n以及 \\(L\\ge T-1\\) 的零残差分支。若成立，它给该固定常值物理系统在 \\(\\varepsilon<\\|b\\|\\) 下的必要深度，不只是求解误差见证。该候选必须经过递推、首槽、端点和非作者独立代数核验，当前不得写为已证新定理。\n\n**继续任务。** 对同一物理常值系统单独推导 matched row 的行为，展示不能移植 source 深度；再研究非零旋转、多频和一般 G 的 source 必要/充分深度。一个常值反例可以否定“所有 source 都有某种浅层保证”，但不关闭非退化旋转子域或完整 source 深度分类。\n\n对 matched row 的固定 T 慢特征值下界，必须证明实际初始误差在相应模式上有非零分量，并从求解误差转换为物理残差时控制 \\(r_T^*\\) 及相消。任意矩阵向量下界、\\(\\rho(I-A_T)\\approx1\\) 或条件数很大都不是物理必要层数证明。",
+      "primary_output": "outputs/theory/B_SOURCE_MATCHEDROW.md",
+      "allowed_outcomes": [
+        "PROVED",
+        "CLASSIFIED"
+      ],
+      "dependencies": [
+        "R0.1",
+        "R0.2"
+      ],
+      "shared_requirements": [
+        "plan/00_SCOPE_AND_SUCCESS.md",
+        "plan/02_SWARM_RUNTIME.md",
+        "plan/03_REVIEW_AND_CLOSURE.md",
+        "本任务卡的共同对象、量词、证据和父问题覆盖要求"
+      ]
+    },
+    {
+      "id": "B3.6",
+      "title": "深度上下界和父任务闭合",
+      "group": "B3",
+      "contract": "对已冻结系统域、算法、路径和精度量词配对充分与必要结果，关闭已登记间隙，准确使用最优/必要/阈值并完成B2/B3/BP父覆盖。",
+      "task_card": "tasks/B_DEPTH_ALL_REMAINING.md",
+      "task_card_sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+      "source_heading": "7.6 B3.6",
+      "source_excerpt": "### 7.6 B3.6：下界必须与正确上界相匹配\n\n建立“系统域—算法—目标—量词—充分率—必要率—未匹配区间”表。每个“最优”“必要”“阈值”“完整分类”用词都必须有表中的两端证据；缺一端则改为充分、局部下界或候选。\n\n与 A3/A4 的自然轨道边界只交换同一算法和物理目标的已审结论。单遍 source 的可见 HS 失败不直接等于 matched row 的有限层末槽失败；自核有界下的 source 绝对 L1 也不直接等于任意联合层数成功。",
+      "primary_output": "outputs/theory/B3.md",
+      "allowed_outcomes": [
+        "PROVED",
+        "CLASSIFIED"
+      ],
+      "dependencies": [
+        "R0.1",
+        "R0.2"
+      ],
+      "shared_requirements": [
+        "plan/00_SCOPE_AND_SUCCESS.md",
+        "plan/02_SWARM_RUNTIME.md",
+        "plan/03_REVIEW_AND_CLOSURE.md",
+        "本任务卡的共同对象、量词、证据和父问题覆盖要求"
+      ]
+    },
+    {
+      "id": "I0.1",
+      "title": "数学全覆盖和规范一致",
+      "group": "I0",
+      "contract": "全部原问题/子分支有同域答案，规范稿、上下界/反例/依赖及数学与论文采用状态一致，并经非作者最终审查。",
+      "task_card": "tasks/99_INTEGRATION.md",
+      "task_card_sha256": "a449e837254c4812161b82776b19b2e7e30eda81139ddde42d9896aae04ca82b",
+      "source_heading": "I0.1",
+      "source_excerpt": "### I0.1｜数学覆盖与依赖一致\n\n- [ ] 每个注册问题有明确答案，所有子分支覆盖。\n- [ ] 更弱子族和未达最优的结果保留其实际范围。\n- [ ] 统一符号不改变实际 G、核归一化和原目标。\n- [ ] 对同一物理误差列充分界与必要界，解释差距，原问题要求匹配时须匹配。\n- [ ] 错误命题保留 refuted，并绑定替代结论。\n- [ ] 最终版本经过逐式和对抗审稿，所有变动依赖重审。\n- [ ] 不把“论文已采用”“共同作者批准”从数学审稿中自动推出。\n\n## 3. 避免自我依赖的最终顺序\n\n1. 冻结数学正文、证书、独立审稿、规范覆盖表及 FINAL_REPORT.md 中全部数学结论。报告注明最终流程状态见包外交付回执，避免随后改数学正文。I0.1 的主证据为 outputs/integration/I0_COVERAGE.md，并绑定 FINAL_REPORT.md；不引用其自身最终账本哈希。\n2. 同步这些已冻结内容及其数学状态，取得真实回执。I0.2 的主证据为 outputs/integration/I0_SYNC_RECEIPTS.md，绑定规范产物及发布版本。外部可读状态表无需与包含其自身回执的 JSON 形成字节级自引用；最终交付状态由最后的交付指针补充。\n3. 停止其余研究、常规审稿和计算活动；保留具名 finalizer 及两位具名非作者终验审稿者。STOP_RECEIPTS.json 冻结已结束活动的实际状态，并如实登记剩余三者的终验职责与合法交接，不预称他们已停止。验证待交付载荷可完整读回且关键复算相符。I0.3 的主证据为 outputs/integration/I0_RUN_AND_ARCHIVE_READY.md，绑定该固定回执及载荷验证记录；不包含最终外层 ZIP 或本条自己的哈希。\n4. 两位非作者对上述 I0 证据签核后，冻结其回执并更新三条 I0 状态；再读回二者的终验结束状态，写入包外交付回执，不倒改已审 STOP_RECEIPTS.json。运行全量完成检查；它验证已存在的合同与证据，不把它自己本次成功输出作为自己的前置条件。若失败，修复实际问题后重审受影响部分。\n5. finalizer 依据冻结账本生成 RESULT_MANIFEST.json 和外层交付包，在干净解压目录检查完整性；不新增或改写已审报告的数学内容。清单不包含它自己，外层包哈希与最终完成状态放在包外 DELIVERY_RECEIPT.json，避免散列循环。任何 I0 required_artifacts 均不能反向绑定包含其账本的结果清单、最终 ZIP 或该最终回执。通过检查前不向用户宣布 COMPLETE。\n6. 写最终交付回执，补充仓库/Notion 交付指针，并归还控制或由外层控制者终止 finalizer。最终回执明确实际已完成的关闭/交接；未实现的动作不预先声称已完成。\n\n上述顺序只消除日志与哈希的自我依赖，不降低任何数学、同步或运行验收要求。最终向用户使用 COMPLETE，必须同时满足全量结构检查、独立数学覆盖审查、最终包读回和合法结束/交接；结构检查通过本身不等于这四项全部完成。",
+      "primary_output": "outputs/integration/I0_COVERAGE.md",
+      "allowed_outcomes": [
+        "INTEGRATED"
+      ],
+      "dependencies": [],
+      "shared_requirements": [
+        "plan/00_SCOPE_AND_SUCCESS.md",
+        "plan/02_SWARM_RUNTIME.md",
+        "plan/03_REVIEW_AND_CLOSURE.md",
+        "本任务卡的共同对象、量词、证据和父问题覆盖要求"
+      ]
+    },
+    {
+      "id": "I0.2",
+      "title": "来源和已授权项目同步",
+      "group": "I0",
+      "contract": "保持历史快照和正确入口，向现有授权仓库/Notion同步冻结规范内容及数学状态并取真实回执；不可用则保持未完成。按非循环顺序，不把全量检查自身作为前提。",
+      "task_card": "tasks/99_INTEGRATION.md",
+      "task_card_sha256": "a449e837254c4812161b82776b19b2e7e30eda81139ddde42d9896aae04ca82b",
+      "source_heading": "I0.2",
+      "source_excerpt": "### I0.2｜来源、规范稿和项目同步\n\n- [ ] 原始输入、原回执及旧错误文件可追溯。\n- [ ] 当前入口只把通过复核的结论作为采用基线。\n- [ ] Markdown、Notion 和仓库账本的任务与数学状态一致。\n- [ ] 发布遵循项目已有授权与现有访问权限，不改变仓库公开性。\n- [ ] 外部同步不可用时保留完整可导入材料，明确同步未完成；不能声称已经写入。\n- [ ] 运行 python -B scripts/verify_package.py；用完成脚本作中途诊断，但不要求尚未冻结的 I0 条目在此提前全绿。\n- [ ] 完成脚本只核证据结构；最终审稿人另外签核数学全覆盖。\n\n## 3. 避免自我依赖的最终顺序\n\n1. 冻结数学正文、证书、独立审稿、规范覆盖表及 FINAL_REPORT.md 中全部数学结论。报告注明最终流程状态见包外交付回执，避免随后改数学正文。I0.1 的主证据为 outputs/integration/I0_COVERAGE.md，并绑定 FINAL_REPORT.md；不引用其自身最终账本哈希。\n2. 同步这些已冻结内容及其数学状态，取得真实回执。I0.2 的主证据为 outputs/integration/I0_SYNC_RECEIPTS.md，绑定规范产物及发布版本。外部可读状态表无需与包含其自身回执的 JSON 形成字节级自引用；最终交付状态由最后的交付指针补充。\n3. 停止其余研究、常规审稿和计算活动；保留具名 finalizer 及两位具名非作者终验审稿者。STOP_RECEIPTS.json 冻结已结束活动的实际状态，并如实登记剩余三者的终验职责与合法交接，不预称他们已停止。验证待交付载荷可完整读回且关键复算相符。I0.3 的主证据为 outputs/integration/I0_RUN_AND_ARCHIVE_READY.md，绑定该固定回执及载荷验证记录；不包含最终外层 ZIP 或本条自己的哈希。\n4. 两位非作者对上述 I0 证据签核后，冻结其回执并更新三条 I0 状态；再读回二者的终验结束状态，写入包外交付回执，不倒改已审 STOP_RECEIPTS.json。运行全量完成检查；它验证已存在的合同与证据，不把它自己本次成功输出作为自己的前置条件。若失败，修复实际问题后重审受影响部分。\n5. finalizer 依据冻结账本生成 RESULT_MANIFEST.json 和外层交付包，在干净解压目录检查完整性；不新增或改写已审报告的数学内容。清单不包含它自己，外层包哈希与最终完成状态放在包外 DELIVERY_RECEIPT.json，避免散列循环。任何 I0 required_artifacts 均不能反向绑定包含其账本的结果清单、最终 ZIP 或该最终回执。通过检查前不向用户宣布 COMPLETE。\n6. 写最终交付回执，补充仓库/Notion 交付指针，并归还控制或由外层控制者终止 finalizer。最终回执明确实际已完成的关闭/交接；未实现的动作不预先声称已完成。\n\n上述顺序只消除日志与哈希的自我依赖，不降低任何数学、同步或运行验收要求。最终向用户使用 COMPLETE，必须同时满足全量结构检查、独立数学覆盖审查、最终包读回和合法结束/交接；结构检查通过本身不等于这四项全部完成。",
+      "primary_output": "outputs/integration/I0_SYNC_RECEIPTS.md",
+      "allowed_outcomes": [
+        "INTEGRATED"
+      ],
+      "dependencies": [],
+      "shared_requirements": [
+        "plan/00_SCOPE_AND_SUCCESS.md",
+        "plan/02_SWARM_RUNTIME.md",
+        "plan/03_REVIEW_AND_CLOSURE.md",
+        "本任务卡的共同对象、量词、证据和父问题覆盖要求"
+      ]
+    },
+    {
+      "id": "I0.3",
+      "title": "活动结束及可打包载荷验证",
+      "group": "I0",
+      "contract": "研究/审稿/备用/作业/进程全部停止或合法交接并读回，具名finalizer保留机械打包职责；待交付载荷可读回且关键复算成立，证据不引用自身账本或最终ZIP哈希。最终外层归档与回执依本卡§3执行，完成前不得向用户报COMPLETE。",
+      "task_card": "tasks/99_INTEGRATION.md",
+      "task_card_sha256": "a449e837254c4812161b82776b19b2e7e30eda81139ddde42d9896aae04ca82b",
+      "source_heading": "I0.3",
+      "source_excerpt": "### I0.3｜运行、归档与最终回执\n\n- [ ] 记录所有研究、审稿、备用会话和直接计算。\n- [ ] 逐项停止或合法交接并读回状态，不能只引用主Swarm标志；保留具名 finalizer 完成机械归档，不要求其先停再写回执。\n- [ ] 写最终报告与完整结果清单；将可复算脚本、证书、非作者意见一起打包。\n- [ ] 用干净解压目录验证结果清单和关键复算命令。\n- [ ] 若仍有未闭合数学问题或关键同步/停止回执，按实际状态写 INCOMPLETE；如仍可执行就继续自主处理，不能靠“下轮再说”提前完成。\n\n## 3. 避免自我依赖的最终顺序\n\n1. 冻结数学正文、证书、独立审稿、规范覆盖表及 FINAL_REPORT.md 中全部数学结论。报告注明最终流程状态见包外交付回执，避免随后改数学正文。I0.1 的主证据为 outputs/integration/I0_COVERAGE.md，并绑定 FINAL_REPORT.md；不引用其自身最终账本哈希。\n2. 同步这些已冻结内容及其数学状态，取得真实回执。I0.2 的主证据为 outputs/integration/I0_SYNC_RECEIPTS.md，绑定规范产物及发布版本。外部可读状态表无需与包含其自身回执的 JSON 形成字节级自引用；最终交付状态由最后的交付指针补充。\n3. 停止其余研究、常规审稿和计算活动；保留具名 finalizer 及两位具名非作者终验审稿者。STOP_RECEIPTS.json 冻结已结束活动的实际状态，并如实登记剩余三者的终验职责与合法交接，不预称他们已停止。验证待交付载荷可完整读回且关键复算相符。I0.3 的主证据为 outputs/integration/I0_RUN_AND_ARCHIVE_READY.md，绑定该固定回执及载荷验证记录；不包含最终外层 ZIP 或本条自己的哈希。\n4. 两位非作者对上述 I0 证据签核后，冻结其回执并更新三条 I0 状态；再读回二者的终验结束状态，写入包外交付回执，不倒改已审 STOP_RECEIPTS.json。运行全量完成检查；它验证已存在的合同与证据，不把它自己本次成功输出作为自己的前置条件。若失败，修复实际问题后重审受影响部分。\n5. finalizer 依据冻结账本生成 RESULT_MANIFEST.json 和外层交付包，在干净解压目录检查完整性；不新增或改写已审报告的数学内容。清单不包含它自己，外层包哈希与最终完成状态放在包外 DELIVERY_RECEIPT.json，避免散列循环。任何 I0 required_artifacts 均不能反向绑定包含其账本的结果清单、最终 ZIP 或该最终回执。通过检查前不向用户宣布 COMPLETE。\n6. 写最终交付回执，补充仓库/Notion 交付指针，并归还控制或由外层控制者终止 finalizer。最终回执明确实际已完成的关闭/交接；未实现的动作不预先声称已完成。\n\n上述顺序只消除日志与哈希的自我依赖，不降低任何数学、同步或运行验收要求。最终向用户使用 COMPLETE，必须同时满足全量结构检查、独立数学覆盖审查、最终包读回和合法结束/交接；结构检查通过本身不等于这四项全部完成。",
+      "primary_output": "outputs/integration/I0_RUN_AND_ARCHIVE_READY.md",
+      "allowed_outcomes": [
+        "INTEGRATED"
+      ],
+      "dependencies": [],
+      "shared_requirements": [
+        "plan/00_SCOPE_AND_SUCCESS.md",
+        "plan/02_SWARM_RUNTIME.md",
+        "plan/03_REVIEW_AND_CLOSURE.md",
+        "本任务卡的共同对象、量词、证据和父问题覆盖要求"
+      ]
+    }
+  ]
+}

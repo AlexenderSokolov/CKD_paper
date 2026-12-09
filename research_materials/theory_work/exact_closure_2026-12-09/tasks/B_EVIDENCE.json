@@ -1,0 +1,120 @@
+{
+  "snapshot": "2026-12-09",
+  "source_ledger": "work/outputs/CLOSURE_LEDGER.json",
+  "pending_review_paths_semantics": "仅列本交接识别的最新待双审作者稿。空数组不代表原题已签核。",
+  "first_action": {
+    "task_id": "B3.4",
+    "source_sha256": "d50ac5061492870ce8c3b7768196fa3d8fa675323590b4708e3ae5956516d16c",
+    "action": "在续研工作账本补登记现成逐式回执，与已登记对抗回执并列，再同步引用至 B3.3-paths；父项维持 PARTIAL。",
+    "evidence_paths": [
+      "work/outputs/theory/B3_source_quarter_turn_no_dc.md",
+      "work/outputs/reviews/sixteenth_equation_audit_B3_4_quarter_turn_no_dc.json",
+      "work/outputs/reviews/sixteenth_adversarial_audit_B3_4_quarter_turn_no_dc.json"
+    ]
+  },
+  "tasks": [
+    {
+      "task_id": "BP.2",
+      "question_sha256": "222df52f488cfc78d13573773f54067fa42a01a7887342b1318b242fbf27f734",
+      "ledger_state": "PARTIAL",
+      "latest_paths": [
+        "work/outputs/theory/B_PROPAGATION_FORCING.md",
+        "work/outputs/theory/B_PROPAGATION_FORCING_VARIATION.md",
+        "work/outputs/theory/B3_matchedrow_general_metric_forcing.md",
+        "work/outputs/theory/B3.md"
+      ],
+      "pending_review_paths": [],
+      "first_unresolved": "给指定固定系统与原物理目标求增长深度的可计算全前缀有序 Duhamel 余项，衔接 B3 指定路径并做同域紧性比较。"
+    },
+    {
+      "task_id": "BP.3",
+      "question_sha256": "3839df321075dc40f09eb0eb2aafd155de5cdb002ec41429ec122f012269fafe",
+      "ledger_state": "PARTIAL",
+      "latest_paths": [
+        "work/outputs/theory/B_PROPAGATION_LONG_DEPTH.md",
+        "work/outputs/checks/B_BP3_fixed_point_peak_all_depths.md",
+        "work/outputs/theory/B_PROPAGATION_PERIODIC_RAMP_LIMIT.md",
+        "work/outputs/theory/B_PROPAGATION_JOINT_DETUNING_FIXED_DEPTH.md",
+        "work/outputs/theory/B_PROPAGATION_JOINT_DETUNING_HARMONIC_TAIL.md",
+        "work/outputs/theory/B_PROPAGATION_JOINT_DETUNING_PHYSICAL.md",
+        "work/outputs/reviews/seventeenth_equation_audit_BP3_A1.json",
+        "work/outputs/reviews/seventeenth_adversarial_audit_BP3_A1.json"
+      ],
+      "pending_review_paths": [],
+      "first_unresolved": "对一般固定非周期实际 G 给物理 source 残差的有效全晚前缀门槛 T0，接已有 L0 的所有晚层与 BP.2 的中间区。"
+    },
+    {
+      "task_id": "B3.3-paths",
+      "question_sha256": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+      "ledger_state": "PARTIAL",
+      "latest_paths": [
+        "work/outputs/theory/B3_depth_matching_map.md",
+        "work/outputs/reviews/seventh_equation_audit_B3_paths.md",
+        "work/outputs/theory/B3_source_nonconstant_depth_threshold.md",
+        "work/outputs/theory/B3_source_quarter_turn_no_dc.md",
+        "work/outputs/reviews/sixteenth_equation_audit_B3_4_quarter_turn_no_dc.json",
+        "work/outputs/reviews/sixteenth_adversarial_audit_B3_4_quarter_turn_no_dc.json",
+        "work/outputs/theory/B3_mixed_metric_exponential_divisors.md"
+      ],
+      "pending_review_paths": [
+        "work/outputs/theory/B3_physical_short_log_window_rate.md"
+      ],
+      "first_unresolved": "分协议及五类指定路径，对无已审条带预算的固定非守恒系统补充分与失败区域，匹配同量词必要率及临界等号。"
+    },
+    {
+      "task_id": "B3.3-universal",
+      "question_sha256": "3d003ec22cbfb9d3a729f3c676b6c9029aac6f397fbe7f35bca73ed201190ae1",
+      "ledger_state": "PARTIAL",
+      "latest_paths": [
+        "work/outputs/reviews/seventh_equation_audit_B3_universal.md",
+        "work/outputs/checks/B3_source_necessity.md",
+        "work/outputs/theory/B3_matchedrow_residual_stability.md",
+        "work/outputs/theory/B3_mixed_metric_polynomial_divisors.md",
+        "work/outputs/theory/B3_mixed_metric_exponential_divisors.md",
+        "work/outputs/reviews/twentyninth_equation_audit_B3_exponential.json",
+        "work/outputs/reviews/twentyninth_adversarial_audit_B3_exponential.json"
+      ],
+      "pending_review_paths": [
+        "work/outputs/theory/B3_mixed_metric_truncated_second_average.md"
+      ],
+      "first_unresolved": "在剩余非守恒、非周期且超出已审条带的固定系统，对任意联合路径证明 matched-row 物理末槽衰减，或给固定真系统、明确路径及无界违例子序列。"
+    },
+    {
+      "task_id": "B3.4",
+      "question_sha256": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+      "ledger_state": "PARTIAL",
+      "latest_paths": [
+        "work/outputs/checks/B3_source_necessity.md",
+        "work/outputs/theory/B3_source_nonconstant_depth_threshold.md",
+        "work/outputs/reviews/thirteenth_equation_audit_B3_4_nonconstant_source.json",
+        "work/outputs/reviews/thirteenth_adversarial_audit_B3_4_nonconstant_source.json",
+        "work/outputs/theory/B3_source_quarter_turn_no_dc.md",
+        "work/outputs/reviews/sixteenth_equation_audit_B3_4_quarter_turn_no_dc.json",
+        "work/outputs/reviews/sixteenth_adversarial_audit_B3_4_quarter_turn_no_dc.json"
+      ],
+      "pending_review_paths": [],
+      "first_unresolved": "先补登记已存在的四周期逐式回执。数学缺口是一般度量、非周期/多频下 source 的物理必要深度与边界，以及独立的 matched-row 慢模物理下界。"
+    },
+    {
+      "task_id": "B3.6",
+      "question_sha256": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8",
+      "ledger_state": "PARTIAL",
+      "latest_paths": [
+        "work/outputs/theory/B3_depth_matching_map.md",
+        "work/outputs/theory/B3_mixed_metric_polynomial_divisors.md",
+        "work/outputs/theory/B3_mixed_metric_exponential_divisors.md",
+        "work/outputs/reviews/twentyninth_equation_audit_B3_exponential.json",
+        "work/outputs/reviews/twentyninth_adversarial_audit_B3_exponential.json",
+        "work/outputs/checks/B3_physical_spectral_sign_bound.md",
+        "work/outputs/reviews/thirtieth_equation_audit_B3_physical_spectrum.json",
+        "work/outputs/reviews/thirtieth_adversarial_audit_B3_physical_spectrum.json"
+      ],
+      "pending_review_paths": [
+        "work/outputs/theory/B3_mixed_metric_truncated_second_average.md",
+        "work/outputs/checks/B3_physical_spectral_sign_low_threshold.md",
+        "work/outputs/theory/B3_physical_short_log_window_rate.md"
+      ],
+      "first_unresolved": "在同一固定系统、目标、指标和深度路径上补充分与必要配对。当前应独审三稿，并续真实谱端点、超条带系统、有效非周期 source 起点。"
+    }
+  ]
+}

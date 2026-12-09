@@ -1,0 +1,43 @@
+{
+  "reviewer_id": "chat_4f401078-aa05-0943-1e7f-350f4a9fecae",
+  "reviewer_model": "gpt-6.2-sol",
+  "review_role": "equation_audit",
+  "question_id": "B3.6",
+  "proof_path": "outputs/theory/B3_nonconformal_schur_extrapolation.md",
+  "proof_sha256": "c04420aae2eaaf1070e5fce013e5089a781bc199062db8f023907efa55b0536e",
+  "verdict": "NEEDS_REVISION",
+  "verdict_scope": "frozen_parent_contract",
+  "subtheorem_verdict": "PASS",
+  "independence_confirmed": true,
+  "answers_original_contract": false,
+  "covered_questions": {
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "reviewed_artifacts": {
+    "outputs/theory/B3_nonconformal_schur_extrapolation.md": "c04420aae2eaaf1070e5fce013e5089a781bc199062db8f023907efa55b0536e",
+    "outputs/theory/B3_fixed_nonconformal_ridge_decay.md": "3d2649f86b37f346138236c29e1fe7006b14393b3735331157f3f878bfe0b458",
+    "outputs/theory/B3_fixed_nonconformal_high_frequency_compact.md": "ad3cadb0f8bb95a7d3fd4a515d660e9808a53c7b83ca8d918d81923902f3d62a"
+  },
+  "review_note_path": "outputs/reviews/twentyfirst_equation_audit_B3_normal_projection.md",
+  "review_note_sha256": "c65a50c74a27c724f9f26ddfd764f49568156aa6ba1574e2ad79b047afc32e44",
+  "original_B3_6_status": "OPEN",
+  "checks": {
+    "actual_schur_variational_identity_and_direct_label_bound": "PASS",
+    "weighted_tangential_integration_by_parts_and_factorial_bound": "PASS",
+    "equivalence_of_extrapolation_and_signed_normal_projection": "PASS",
+    "finite_ideal_and_single_target_sufficient_certificate": "PASS",
+    "zero_trace_polynomial_and_full_fock_counterexample_scope": "PASS",
+    "actual_signed_normal_projection_o_K_minus_2": "UNPROVEN",
+    "finite_certificate_residual_o_K_minus_2": "UNPROVEN",
+    "actual_weighted_ridge_decay": "UNPROVEN"
+  },
+  "unresolved_findings": [
+    {
+      "id": "B3-NORMAL-01",
+      "severity": "BLOCKING_FOR_PARENT",
+      "location": "outputs/theory/B3_nonconformal_schur_extrapolation.md:38-49,76,88",
+      "note": "式 (2) 只给出同一固定系统上两个环带范数速率条件的等价；式 (3) 只给充分界。真实法向投影 o(K^-2) 尚未证明，零迹反例也未给出环带下界，故不能闭合冻结 B3.6。"
+    }
+  ],
+  "summary": "实际 Schur 外推与真实标签的带符号法向投影等价，有限残量是充分证书。零迹多项式只否定全 Fock 空间上的纯迹控制。实际法向投影 o(K^-2) 及此路线的加权岭增量仍未证明，冻结 B3.6 父题仍开放。"
+}

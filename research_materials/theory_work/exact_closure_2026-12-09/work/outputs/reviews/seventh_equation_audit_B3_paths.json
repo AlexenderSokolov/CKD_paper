@@ -1,0 +1,27 @@
+{
+  "reviewer_id": "chat_ddf639ce-0557-1558-dd10-3d5870bcd20f",
+  "review_role": "equation_audit",
+  "verdict": "NEEDS_REVISION",
+  "independence_confirmed": true,
+  "answers_original_contract": false,
+  "covered_questions": {
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4"
+  },
+  "reviewed_artifacts": {
+    "outputs/theory/B3_matchedrow_residual_stability.md": "004f45ef46a3caa992dd04673ce3b791a1877f1d82e09f8223b2a34a0b5e9b96",
+    "outputs/theory/B3_matchedrow_aperiodic.md": "8d089930a7aee836d114ac5f713009b11334c52c573ec8eece980e220c1c1861",
+    "outputs/theory/B3_matchedrow_joint.md": "b3d8df9b168cb1acf08efd886c064847071b14e975c35bbdbe18125881c54443",
+    "outputs/theory/B_SOURCE_MATCHEDROW.md": "0ebb6d8f12090aa0ccb5030043d1bd55728cc732e1ea5f1530b8379ede44d44b",
+    "outputs/checks/B3_source_necessity.md": "76a8e9328c9a3c7ea6c909bee40ac1bcd0f7537347a1a63d0376217f27abce0e",
+    "outputs/theory/B_PROPAGATION_FORCING.md": "bc1e998678aa11e3ebcd018a2790329511fe32ecd9112a99467165abb1220adb",
+    "outputs/theory/B_PROPAGATION_LONG_DEPTH.md": "6c6a70ba8d1a63c56878e34fa697fc27e945de853d686723250fdffecb6b115a",
+    "outputs/baseline/PROPAGATION_NORM_ERRATUM.md": "dcfa18b3e0bfb4804c1ae9e6d9f21e5891e0da592b2a162d5f90a3dd559bf957",
+    "outputs/baseline/SMALL_DIVISOR_ERRATUM.md": "4e0d49f07e8b7f422ea3598544a88f73b33c396df342dc05b0e75ad2b4084ddb"
+  },
+  "review_note_path": "outputs/reviews/seventh_equation_audit_B3_paths.md",
+  "review_note_sha256": "df13da2403461d9b81d7c2723dd895a11a6d5e189279a69f4a91783463c97fcf",
+  "unresolved_findings": [
+    "Source 全系统路径边界、matched row 固定层和固定前缀、过物理固定点门槛的大深度尾及周期/守恒的全部指定增长路径已通过。一般非守恒非周期 matched row 的指定对数与中间幂分界仍未判定。",
+    "注册主入口 outputs/theory/B3.md 缺失；实际受审正文与附件已绑定。"
+  ]
+}

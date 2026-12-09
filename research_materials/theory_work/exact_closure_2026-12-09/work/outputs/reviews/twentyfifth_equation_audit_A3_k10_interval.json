@@ -1,0 +1,61 @@
+{
+  "reviewer_id": "chat_65970979-1114-eb25-7fe7-4be057716abc",
+  "reviewer_model": "openai/gpt-6.2-sol",
+  "review_role": "equation_audit",
+  "question_id": "A3.4",
+  "proof_path": "outputs/theory/A3_beyond_k9_signed_gap.md",
+  "proof_sha256": "c39d48d9dd074c2a68cda914ab9522176f1030b0c99b080a9abe953b3c2a4747",
+  "verdict": "NEEDS_REVISION",
+  "verdict_scope": "frozen_parent_contract",
+  "subtheorem_verdict": "PASS",
+  "independence_confirmed": true,
+  "answers_original_contract": false,
+  "covered_questions": {
+    "A3.4": "a9ca7293f60cf9ba1bac5a67a7188e75d2ae9fb68311e4875fe1dea3f51818f0"
+  },
+  "reviewed_artifacts": {
+    "outputs/theory/A3_beyond_k9_signed_gap.md": "c39d48d9dd074c2a68cda914ab9522176f1030b0c99b080a9abe953b3c2a4747",
+    "outputs/theory/A3_growth.md": "fdc87ec0b9cbeb64ade7645900e5d9f085c9263bfa3b82fc3a460b17fcdca6d0",
+    "outputs/theory/A3_expanding_root_isolation.md": "ba701080ca2493b2438aee45ef57e42b5c4e3a5548d57fc036c7862590b7e6d6",
+    "outputs/theory/A3_expanding_two_scale_separation.md": "291887a358cfad692c33e89d965322c272a8e03539d2d0b795b89a134adbc167"
+  },
+  "review_note_path": "outputs/reviews/twentyfifth_equation_audit_A3_k10_interval.md",
+  "review_note_sha256": "fa1206651a99cde55317a0ad6cd4edd3ff49a1638abf0cca6dab9de2e5dde793",
+  "original_A3_4_status": "OPEN",
+  "verified_scope": {
+    "lag": 10,
+    "closed_interval": ["15/14 - 1/25000", "15/14 + 1/25000"],
+    "main_trace_strict_bounds": ["-5.20e-10", "-4.18e-10"],
+    "absolute_error": "diverges_to_positive_infinity",
+    "relative_error": "diverges_to_positive_infinity",
+    "full_lag_10_covered": false
+  },
+  "checks": {
+    "physical_recurrence_and_real_lag_membership": "PASS",
+    "outward_rational_node_certificate": "PASS",
+    "analytic_interpolation_remainder": "PASS",
+    "infinite_tail_and_error_composition": "PASS",
+    "full_frozen_parent_contract": "UNPROVEN"
+  },
+  "recomputation": {
+    "mode": "independent_local_in_memory_integer_interval_execution",
+    "node_count": 48,
+    "truncation": 96,
+    "difference_layers": 47,
+    "denominator": "10^70",
+    "left_node_numerator_bounds": [
+      "-4683180666286501997891400837538835056218928033955124988166947",
+      "-4683180666286501997891400837538835056218928033924258055117484"
+    ],
+    "weighted_difference_upper_numerator": "493785445229636506094727023776632896871734247640700172684878"
+  },
+  "unresolved_findings": [
+    {
+      "id": "A3-K10-INTERVAL-01",
+      "severity": "BLOCKING_FOR_PARENT",
+      "location": "outputs/theory/A3_beyond_k9_signed_gap.md:3-7",
+      "note": "本稿只排除第 10 档内指定闭区间。该档其余参数（含下端并列点）未覆盖；本稿未完成对全部 λ>1 的两种成功集合的严格分类，也未给区间外真实 U=0 候选的次主迹下界。"
+    }
+  ],
+  "summary": "第 10 档内指定闭区间的真实主迹严格为负，两种误差均发散；48 节点证书已独立复算。全档及 A3.4 冻结原题未闭合。"
+}

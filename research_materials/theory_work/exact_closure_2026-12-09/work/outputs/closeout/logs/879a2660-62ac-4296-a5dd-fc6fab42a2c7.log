@@ -1,0 +1,18 @@
+::orx:: {"phase": "balanced-mass", "step": 0, "of": 8, "unit": "shells"}
+{"degree": 32, "tested_phases": 17, "usable_mass_levels": 9, "background_tail_radius": 12, "background_tail_cap": 0.06365331405248398, "center_to_next_center_log_width": 3.5263605246161616, "largest_sampled_log_mass_distance": 0.49699435559833116, "worst_selected_atom": [23, 9]}
+::orx:: {"step": 1, "m": {"checked_shells": 1, "largest_sampled_log_mass_distance": 0.49699435559833116}}
+{"degree": 64, "tested_phases": 27, "usable_mass_levels": 14, "background_tail_radius": 12, "background_tail_cap": 0.48642878848160426, "center_to_next_center_log_width": 4.189654742026425, "largest_sampled_log_mass_distance": 0.34731395585387936, "worst_selected_atom": [44, 20]}
+::orx:: {"step": 2, "m": {"checked_shells": 2, "largest_sampled_log_mass_distance": 0.34731395585387936}}
+{"degree": 128, "tested_phases": 41, "usable_mass_levels": 21, "background_tail_radius": 13, "background_tail_cap": 0.16702441902427406, "center_to_next_center_log_width": 4.867534450455582, "largest_sampled_log_mass_distance": 0.2566321360724828, "worst_selected_atom": [80, 48]}
+::orx:: {"step": 3, "m": {"checked_shells": 3, "largest_sampled_log_mass_distance": 0.2566321360724828}}
+{"degree": 256, "tested_phases": 59, "usable_mass_levels": 30, "background_tail_radius": 14, "background_tail_cap": 0.053428763687444245, "center_to_next_center_log_width": 5.552959584921617, "largest_sampled_log_mass_distance": 0.16266136085808558, "worst_selected_atom": [155, 101]}
+::orx:: {"step": 4, "m": {"checked_shells": 4, "largest_sampled_log_mass_distance": 0.16266136085808558}}
+{"degree": 512, "tested_phases": 89, "usable_mass_levels": 45, "background_tail_radius": 14, "background_tail_cap": 0.42494023164335665, "center_to_next_center_log_width": 6.2422232654551655, "largest_sampled_log_mass_distance": 0.10908670060934611, "worst_selected_atom": [291, 221]}
+::orx:: {"step": 5, "m": {"checked_shells": 5, "largest_sampled_log_mass_distance": 0.10908670060934611}}
+{"degree": 1024, "tested_phases": 131, "usable_mass_levels": 66, "background_tail_radius": 15, "background_tail_cap": 0.12705278492791386, "center_to_next_center_log_width": 6.933423025730715, "largest_sampled_log_mass_distance": 0.10709978038324852, "worst_selected_atom": [572, 452]}
+::orx:: {"step": 6, "m": {"checked_shells": 6, "largest_sampled_log_mass_distance": 0.10709978038324852}}
+{"degree": 2048, "tested_phases": 193, "usable_mass_levels": 97, "background_tail_radius": 16, "background_tail_cap": 0.03543482580561542, "center_to_next_center_log_width": 7.6255950721324535, "largest_sampled_log_mass_distance": 0.0734773419974184, "worst_selected_atom": [1101, 947]}
+::orx:: {"step": 7, "m": {"checked_shells": 7, "largest_sampled_log_mass_distance": 0.0734773419974184}}
+{"degree": 4096, "tested_phases": 283, "usable_mass_levels": 142, "background_tail_radius": 16, "background_tail_cap": 0.28327113247918084, "center_to_next_center_log_width": 8.318254328798846, "largest_sampled_log_mass_distance": 0.0630140749115995, "worst_selected_atom": [2178, 1918]}
+::orx:: {"step": 8, "m": {"checked_shells": 8, "largest_sampled_log_mass_distance": 0.0630140749115995}}
+{"checked_shells": 8, "targets_per_shell": 9, "phase_screening": "exact", "log_mass_display": "floating with analytic Bessel remainder"}

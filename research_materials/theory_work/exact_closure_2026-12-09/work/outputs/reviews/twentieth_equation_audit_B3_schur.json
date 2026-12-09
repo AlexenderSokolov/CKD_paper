@@ -1,0 +1,38 @@
+{
+  "reviewer_id": "chat_907062f5-2356-d998-0c1e-7585d92d47e5",
+  "reviewer_model": "gpt-6.2-sol",
+  "review_role": "equation_audit",
+  "question_id": "B3.6",
+  "proof_path": "outputs/theory/B3_fixed_nonconformal_ridge_decay.md",
+  "proof_sha256": "3d2649f86b37f346138236c29e1fe7006b14393b3735331157f3f878bfe0b458",
+  "verdict": "NEEDS_REVISION",
+  "verdict_scope": "frozen_parent_contract",
+  "subtheorem_verdict": "PASS",
+  "independence_confirmed": true,
+  "answers_original_contract": false,
+  "covered_questions": {
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "reviewed_artifacts": {
+    "outputs/theory/B3_fixed_nonconformal_ridge_decay.md": "3d2649f86b37f346138236c29e1fe7006b14393b3735331157f3f878bfe0b458",
+    "outputs/theory/B3_fixed_nonconformal_high_frequency_compact.md": "ad3cadb0f8bb95a7d3fd4a515d660e9808a53c7b83ca8d918d81923902f3d62a"
+  },
+  "original_B3_6_status": "OPEN",
+  "checks": {
+    "finite_role_preimage_and_factorial_readout_tail": "PASS",
+    "filtered_low_and_far_high_role_suppression": "PASS",
+    "narrow_annulus_schur_identity_and_direct_label_bound": "PASS",
+    "positive_distance_of_unprojected_creation_source": "PASS",
+    "actual_extrapolation_norm_o_K_minus_2": "UNPROVEN",
+    "actual_weighted_ridge_decay": "UNPROVEN"
+  },
+  "findings": [
+    {
+      "id": "B3-SCHUR-01",
+      "severity": "MINOR",
+      "location": "outputs/theory/B3_fixed_nonconformal_ridge_decay.md:100",
+      "note": "式 (1) 用到双正交代价、特征评估的阶乘尾和创建向量的有限范数；未用创建向量自身的阶数尾。"
+    }
+  ],
+  "summary": "窄环带 Schur 补归约成立。实际加权外推范数为 o(K^-2) 仍未证明，对岭增量只有充分性；冻结 B3.6 父题仍开放。"
+}

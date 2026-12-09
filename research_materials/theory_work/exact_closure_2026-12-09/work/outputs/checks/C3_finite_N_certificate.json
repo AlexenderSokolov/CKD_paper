@@ -1,0 +1,44 @@
+{
+  "physical": {
+    "A1": 0,
+    "A2": -1,
+    "G": "I2",
+    "B": [
+      0,
+      -1
+    ],
+    "a0": 1
+  },
+  "instances": [
+    {
+      "white_axes": [
+        "1",
+        "1"
+      ],
+      "eta": "1/2",
+      "contamination": "delta_0"
+    },
+    {
+      "white_axes": [
+        "1",
+        "1/2"
+      ],
+      "eta": "1",
+      "contamination": "irrelevant"
+    }
+  ],
+  "certified_shared_bounds": {
+    "eta0": "1/2",
+    "s_minus": "1/2",
+    "s_plus": "1",
+    "p": 2,
+    "M": 6
+  },
+  "gamma": "1/2",
+  "A_upper": 4225,
+  "J_upper": 65536,
+  "H_upper": 3030763958388294844313,
+  "t": "1/4",
+  "first_hit_in_conservative_envelope": "73484241371723886420743169822624455267535752",
+  "sufficient_for_actual_mean_square": true
+}

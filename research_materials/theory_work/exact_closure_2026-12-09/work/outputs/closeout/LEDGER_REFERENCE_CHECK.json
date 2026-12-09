@@ -1,0 +1,14 @@
+{
+  "kind": "Read-only audit of ledger-declared primary, required, and review file hashes. No author or reviewer files amended.",
+  "question_count": 62,
+  "binding_checks": 491,
+  "state_counts": {
+    "FIXED": 4,
+    "INTEGRATED": 2,
+    "PROVED": 42,
+    "PARTIAL": 10,
+    "CLASSIFIED": 3,
+    "NOT_STARTED": 1
+  },
+  "issues": []
+}

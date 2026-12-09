@@ -1,0 +1,17 @@
+::orx:: {"plan": [{"phase": "haar", "of": 256, "unit": "rows"}, {"phase": "preimage", "of": 5, "unit": "prefixes"}]}
+Traceback (most recent call last):
+  File "C:\Users\20600\.local\share\openresearch\local-runs\9250cb36-d2c8-46bc-b04c-3e2b82128fa9\repo\experiments\ckd_exact_closure_20261207\bp3_nonperiodic_depth.py", line 212, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\20600\.local\share\openresearch\local-runs\9250cb36-d2c8-46bc-b04c-3e2b82128fa9\repo\experiments\ckd_exact_closure_20261207\bp3_nonperiodic_depth.py", line 201, in main
+    kernel,masses,inverse_energy,averages=build_rows(states)
+                                          ~~~~~~~~~~^^^^^^^^
+  File "C:\Users\20600\.local\share\openresearch\local-runs\9250cb36-d2c8-46bc-b04c-3e2b82128fa9\repo\experiments\ckd_exact_closure_20261207\bp3_nonperiodic_depth.py", line 131, in build_rows
+    mesh,error=phase_mesh()
+               ~~~~~~~~~~^^
+  File "C:\Users\20600\.local\share\openresearch\local-runs\9250cb36-d2c8-46bc-b04c-3e2b82128fa9\repo\experiments\ckd_exact_closure_20261207\bp3_nonperiodic_depth.py", line 95, in phase_mesh
+    step_sin=rounded_tick(sin_box,NODE_GRID)
+  File "C:\Users\20600\.local\share\openresearch\local-runs\9250cb36-d2c8-46bc-b04c-3e2b82128fa9\repo\experiments\ckd_exact_closure_20261207\bp3_nonperiodic_depth.py", line 84, in rounded_tick
+    assert F(nearest-1,grid)<=lo<=hi<=F(nearest+1,grid)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

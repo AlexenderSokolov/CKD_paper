@@ -1,0 +1,112 @@
+{
+  "purpose": "Concrete migration guards: preserve reviewed bytes, allow current state changes, reject missing working files and silent baseline resets. Synthetic reopening is not a mathematical finding.",
+  "python": "3.12.16",
+  "verifier_sha256": "e57ade3af8ab2460a6a9c28cad6cbba3c28f3e75210f670ea148c2a7d18a993f",
+  "case_count": 8,
+  "passed": 8,
+  "tests": [
+    {
+      "test": "original_intake",
+      "phase": "intake",
+      "exit_code": 2,
+      "status": "HANDOFF_VALID_RESEARCH_INCOMPLETE",
+      "integrity_valid": true,
+      "accepted_count": 51,
+      "pending_count": 11,
+      "errors": [],
+      "reopened": []
+    },
+    {
+      "test": "unchanged_resume",
+      "phase": "resume",
+      "exit_code": 2,
+      "status": "HANDOFF_VALID_RESEARCH_INCOMPLETE",
+      "integrity_valid": true,
+      "accepted_count": 51,
+      "pending_count": 11,
+      "errors": [],
+      "reopened": []
+    },
+    {
+      "test": "legitimate_working_state_change",
+      "phase": "resume",
+      "exit_code": 2,
+      "status": "HANDOFF_VALID_RESEARCH_INCOMPLETE",
+      "integrity_valid": true,
+      "accepted_count": 51,
+      "pending_count": 11,
+      "errors": [],
+      "reopened": []
+    },
+    {
+      "test": "missing_mutable_working_document_rejected",
+      "phase": "resume",
+      "exit_code": 1,
+      "status": "INVALID_HANDOFF_OR_EVIDENCE",
+      "integrity_valid": false,
+      "accepted_count": 0,
+      "pending_count": 0,
+      "errors": [
+        "File missing or outside package: work/outputs/canonical/03_DEPTH_AND_LENGTH.md",
+        "Transport validation failed; original scripts were not executed"
+      ],
+      "reopened": []
+    },
+    {
+      "test": "changed_original_reviewed_proof_rejected",
+      "phase": "resume",
+      "exit_code": 1,
+      "status": "INVALID_HANDOFF_OR_EVIDENCE",
+      "integrity_valid": false,
+      "accepted_count": 0,
+      "pending_count": 0,
+      "errors": [
+        "File bytes changed: work/outputs/theory/A3.md",
+        "Transport validation failed; original scripts were not executed"
+      ],
+      "reopened": []
+    },
+    {
+      "test": "changed_frozen_register_rejected",
+      "phase": "resume",
+      "exit_code": 1,
+      "status": "INVALID_HANDOFF_OR_EVIDENCE",
+      "integrity_valid": false,
+      "accepted_count": 0,
+      "pending_count": 0,
+      "errors": [
+        "File bytes changed: work/plan/04_QUESTION_REGISTER.json",
+        "Transport validation failed; original scripts were not executed"
+      ],
+      "reopened": []
+    },
+    {
+      "test": "unexplained_baseline_reset_rejected",
+      "phase": "resume",
+      "exit_code": 1,
+      "status": "INVALID_HANDOFF_OR_EVIDENCE",
+      "integrity_valid": false,
+      "accepted_count": 50,
+      "pending_count": 12,
+      "errors": [
+        "File missing or outside package: work/outputs/continuation_20261209/REOPENED_ITEMS.json"
+      ],
+      "reopened": [
+        "R0.1"
+      ]
+    },
+    {
+      "test": "documented_reopening_stays_incomplete",
+      "phase": "resume",
+      "exit_code": 2,
+      "status": "HANDOFF_VALID_RESEARCH_INCOMPLETE",
+      "integrity_valid": true,
+      "accepted_count": 50,
+      "pending_count": 12,
+      "errors": [],
+      "reopened": [
+        "R0.1"
+      ]
+    }
+  ]
+}

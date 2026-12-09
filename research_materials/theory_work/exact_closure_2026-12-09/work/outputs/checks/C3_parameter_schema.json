@@ -1,0 +1,20 @@
+{
+  "scope": "Whitened ellipse with positive uniform main mass and arbitrary contamination supported in the same closed ellipse.",
+  "p": "Even state dimension p>=2 for physical real AR(2). Analytic constants extend to p>=1.",
+  "eta": "0 < eta0 <= eta <= 1",
+  "singular_values": "0 < s_- <= sigma_min(L) <= sigma_max(L) <= s_+ < infinity",
+  "energy": "a0 = ||B G^(-1/2)||_HS^2 <= A0",
+  "geometric_constants": {
+    "h0": "s_+",
+    "c": "eta0 / (2 s_+)^p",
+    "s": "p",
+    "admissible_nodes": "|j| t <= s_-"
+  },
+  "spectral_constants": [
+    "M=max(1,ceil(6*s_+^2))",
+    "D=2*8^(p/2)*(eta0^(-1/2)*exp(s_+^2/2)+1)",
+    "A=(D+1)^2",
+    "J=(2*D/s_-)^2"
+  ],
+  "deterministic_check": "Read actual G and B, certify positive definiteness and axis bounds, verify every contamination component is supported in the same closed ellipse; arbitrary listed probabilities can include atoms."
+}

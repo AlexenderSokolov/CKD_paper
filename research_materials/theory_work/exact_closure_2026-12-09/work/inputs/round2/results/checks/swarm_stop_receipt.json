@@ -1,0 +1,53 @@
+{
+    "swarm_id":  "swarm_c387b76a-24f7-41d4-9b68-04be48bd0672",
+    "project_id":  "87fcd4f6-1200-4f7d-bfed-c6e59eae9c5f",
+    "requested_stop":  true,
+    "request_reason":  "CKD exact refinement: six first-round deliverables accepted; closing verification and offline handoff",
+    "transport_error":  null,
+    "observed_local_time":  "2026-12-07T16:41:32.1945329+08:00",
+    "prior_state":  {
+                        "status":  "running",
+                        "startedAt":  1796623647006,
+                        "endsAt":  1796646031488,
+                        "nextCheckinAt":  1796632087160
+                    },
+    "control_reply":  {
+                          "id":  "swarm_c387b76a-24f7-41d4-9b68-04be48bd0672",
+                          "status":  "stopped",
+                          "endedAt":  1796632891387,
+                          "stopReason":  "CKD exact refinement: six first-round deliverables accepted; closing verification and offline handoff",
+                          "checkinPaused":  false,
+                          "nextCheckinAt":  1796632087160
+                      },
+    "readback":  {
+                     "status":  "stopped",
+                     "endedAt":  1796632891387,
+                     "stopReason":  "CKD exact refinement: six first-round deliverables accepted; closing verification and offline handoff",
+                     "checkinPaused":  false,
+                     "nextCheckinAt":  1796632087160,
+                     "running_or_paused_in_project":  0,
+                     "members":  [
+                                     {
+                                         "name":  "quartz",
+                                         "model":  "opus",
+                                         "sessionId":  "chat_4fe37f46-d7a4-407a-a048-e3aee9b032cd",
+                                         "busy":  false,
+                                         "activeRuns":  0
+                                     },
+                                     {
+                                         "name":  "prism",
+                                         "model":  "fable",
+                                         "sessionId":  "chat_fdc3cbc7-8b35-4683-bbcb-c2330e0a318f",
+                                         "busy":  false,
+                                         "activeRuns":  0
+                                     },
+                                     {
+                                         "name":  "cobalt",
+                                         "model":  "gpt-6.2-sol",
+                                         "sessionId":  "chat_fe44bf69-764d-4827-975c-7bef2b17cad1",
+                                         "busy":  false,
+                                         "activeRuns":  0
+                                     }
+                                 ]
+                 }
+}

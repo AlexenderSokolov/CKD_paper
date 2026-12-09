@@ -1,0 +1,33 @@
+{
+  "reviewer_id": "chat_aec7cec1-1625-9e6b-8d47-866d5fe21bc6",
+  "review_role": "equation_audit",
+  "verdict": "PASS",
+  "review_scope": "endpoint_subclaim_only",
+  "independence_confirmed": true,
+  "answers_original_contract": false,
+  "covered_questions": {
+    "A2.3-pointwise": "fa1073d2ca156be9e07e292b894ed8f7beadd2b3958d2000bfb0c5ff63e04282",
+    "A2.3-uniform": "563354662c2ab2ef6f52156bea4ab6c1fc4e04468e76149bea497265b521af68",
+    "A-L2.3": "545349d87ac7d7d684c7562995c7007311256c317bdc3f04c5cce6ce44787fd5"
+  },
+  "reviewed_artifacts": {
+    "outputs/theory/A_LOCAL_HARDY_ENDPOINT.md": "5f96ce40dfb92a4fd7ed091212b4665a0f7eb575830247c027c8866844cb5536",
+    "outputs/theory/A_LOCAL_HARDY_PHYSICAL_LOWER.md": "6dd3172c20604f59642ddf78a5fe5631e33c61805ee89c17aaf99b04c612aab1",
+    "outputs/theory/A2.md": "a52ab25d3ee433f29f558b6feff305ff60a0a3f56b8daf4b86ba5ea3816fcd20",
+    "outputs/theory/A_L2_SHARPNESS.md": "b52b5e9b41c6aa575d182622773f0230475def8ead7050829c7b458f9ca301d5",
+    "outputs/baseline/SMALL_DIVISOR_ERRATUM.md": "4e0d49f07e8b7f422ea3598544a88f73b33c396df342dc05b0e75ad2b4084ddb",
+    "outputs/baseline/L1_CANONICAL_ERRATUM.md": "eae462c9d3ef2fccfeefd0a35bda00ed7d4797e9c90b3665819db389d4dd2645"
+  },
+  "review_note_path": "outputs/reviews/eighth_equation_audit_A_Hardy_endpoint.md",
+  "review_note_sha256": "5eabe4dde6c87874a0d501c69c3cd96352cf31c4238e130d056dd6603a5fd84b",
+  "unresolved_findings": [],
+  "verified_worktree_head": "da55a1387b638aecd6501b41c5520513ee90014c",
+  "frozen_inputs": {
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "inputs/round2/results/A_L1_L2/A1_two_frequency_rate.md": "f5da3977bd6b8bf19ed3c46c5dc60a613b39b4aa26e8fb7624b0ed4b21b89b8a",
+    "inputs/round2/inputs/source_snapshot/versions/0cd97c2/C-L2-RATE.md": "475f4f5126cf0bcc735f214014c093dc0ccbba4f7d4fd5cf7870cac0b53a15c2"
+  },
+  "author_id": "chat_2cb37310-a5a6-49fd-b3a9-de6b086abaab",
+  "certified_subclaim": "At both fixed physical trajectories, a strictly increasing subsequence has squared error at least c*(log N/log log N)^2/N. This excludes a pure all-integer O(1/N) at each fixed example and for the specified containing classes.",
+  "remaining_parent_work": "Exact matching logarithmic scales for the fixed and uniform contracts remain open."
+}

@@ -1,0 +1,35 @@
+{
+  "reviewer_id": "chat_aec7cec1-1625-9e6b-8d47-866d5fe21bc6",
+  "review_role": "adversarial_audit",
+  "verdict": "PASS",
+  "review_scope": "radial_spectrum_and_upper_envelope_subclaims",
+  "independence_confirmed": true,
+  "answers_original_contract": false,
+  "covered_questions": {
+    "C2.6": "b5f47a730eef68e82f7a82bbee2c91f60d01cbc10732f4002ab4a332ff3bffa2"
+  },
+  "reviewed_artifacts": {
+    "outputs/theory/C2_pointwise_radial_envelope.md": "ce1cb428ac0da83130b69a04778eecec57315cea644b61c5dcf02534bfb24d60",
+    "outputs/theory/C2_sharpness.md": "ba6e0376150e07f877a06605045bfee6b60b4a7366620930159955b4e193f184",
+    "outputs/theory/C2_logarithmic_sharpness_bounds.md": "dd6a15e17711836f4fd9216709f038aeab74f72fe92ef0d8230c70de8251b3ee",
+    "outputs/baseline/REVIEW_AND_STATUS_ALIGNMENT.md": "32487c5b031c2d8e92e6f705cf4d33537e4a03c9286b75b4cd7010af977dedbb"
+  },
+  "review_note_path": "outputs/reviews/ninth_adversarial_audit_C2_pointwise.md",
+  "review_note_sha256": "1b35fa6fc3bbd201507b7ab14c129a7fd51f127e4ccae60d839a19cb2aad07b1",
+  "unresolved_findings": [],
+  "parent_status": "PARTIAL",
+  "verified_worktree_head": "da55a1387b638aecd6501b41c5520513ee90014c",
+  "frozen_inputs": {
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/C_L3_L4_ALL_REMAINING.md": "e70f97b9acc382eb4eba251929034e64096ea85e1578568a6f4a8c94fa83feb3",
+    "inputs/round2/results/C_L3_L4/C0_RESTART_THEOREMS.md": "57a22b98853324e9ffe06f857c97ba2b8005aff5438b030e50f6707d275081df"
+  },
+  "author_id": "chat_c3b3d7f3-0f3a-4ed4-9039-55477d1586c6",
+  "verified_subclaims": [
+    "Direction reduction for all fixed p=2d, R>0 and nonzero physical first-degree targets.",
+    "Bounded inverse radial change of basis, factorial eigenvalue scale and true target weights comparable to lambda_j*j^(p+1).",
+    "Positive measure domination of the signed two-moment recursion and all-large-N upper bound O(M_N^(p+1)/N).",
+    "Matching upper-envelope subsequence, gap subsequence with zero normalized limit and all-large-N lower bound c*M_N^(p-1)/N."
+  ],
+  "remaining_parent_work": "A matching lower envelope in the spectral gaps, including the all-angular true two-moment injection and its attainable subsequences."
+}

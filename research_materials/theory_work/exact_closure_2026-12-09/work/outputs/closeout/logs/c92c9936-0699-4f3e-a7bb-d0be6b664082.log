@@ -1,0 +1,31 @@
+::orx:: {"plan": [{"phase": "kernel-enclosures", "of": 14, "unit": "cases"}]}
+::orx:: {"phase": "kernel-enclosures", "step": 0, "of": 14, "unit": "cases"}
+::orx:: {"step": 1, "of": 14, "unit": "cases", "m": {"verified_cases": 1, "worst_squared_ratio": 0.30632956223307434}}
+{"k": 2, "step": "1/4", "squared_error_over_derivative_bound_upper": "0.3063295623"}
+::orx:: {"step": 2, "of": 14, "unit": "cases", "m": {"verified_cases": 2, "worst_squared_ratio": 0.34561425909384846}}
+{"k": 2, "step": "1/8", "squared_error_over_derivative_bound_upper": "0.3456142591"}
+::orx:: {"step": 3, "of": 14, "unit": "cases", "m": {"verified_cases": 3, "worst_squared_ratio": 0.34561425909384846}}
+{"k": 3, "step": "1/6", "squared_error_over_derivative_bound_upper": "0.0867580480"}
+::orx:: {"step": 4, "of": 14, "unit": "cases", "m": {"verified_cases": 4, "worst_squared_ratio": 0.34561425909384846}}
+{"k": 3, "step": "1/12", "squared_error_over_derivative_bound_upper": "0.0978222371"}
+::orx:: {"step": 5, "of": 14, "unit": "cases", "m": {"verified_cases": 5, "worst_squared_ratio": 0.34561425909384846}}
+{"k": 4, "step": "1/8", "squared_error_over_derivative_bound_upper": "0.0220624403"}
+::orx:: {"step": 6, "of": 14, "unit": "cases", "m": {"verified_cases": 6, "worst_squared_ratio": 0.34561425909384846}}
+{"k": 4, "step": "1/16", "squared_error_over_derivative_bound_upper": "0.0248823781"}
+::orx:: {"step": 7, "of": 14, "unit": "cases", "m": {"verified_cases": 7, "worst_squared_ratio": 0.34561425909384846}}
+{"k": 5, "step": "1/10", "squared_error_over_derivative_bound_upper": "0.0052823018"}
+::orx:: {"step": 8, "of": 14, "unit": "cases", "m": {"verified_cases": 8, "worst_squared_ratio": 0.34561425909384846}}
+{"k": 5, "step": "1/20", "squared_error_over_derivative_bound_upper": "0.0059598342"}
+::orx:: {"step": 9, "of": 14, "unit": "cases", "m": {"verified_cases": 9, "worst_squared_ratio": 0.34561425909384846}}
+{"k": 6, "step": "1/12", "squared_error_over_derivative_bound_upper": "0.0012168464"}
+::orx:: {"step": 10, "of": 14, "unit": "cases", "m": {"verified_cases": 10, "worst_squared_ratio": 0.34561425909384846}}
+{"k": 6, "step": "1/24", "squared_error_over_derivative_bound_upper": "0.0013734562"}
+::orx:: {"step": 11, "of": 14, "unit": "cases", "m": {"verified_cases": 11, "worst_squared_ratio": 0.34561425909384846}}
+{"k": 7, "step": "1/14", "squared_error_over_derivative_bound_upper": "0.0002728914"}
+::orx:: {"step": 12, "of": 14, "unit": "cases", "m": {"verified_cases": 12, "worst_squared_ratio": 0.34561425909384846}}
+{"k": 7, "step": "1/28", "squared_error_over_derivative_bound_upper": "0.0003081188"}
+::orx:: {"step": 13, "of": 14, "unit": "cases", "m": {"verified_cases": 13, "worst_squared_ratio": 0.34561425909384846}}
+{"k": 8, "step": "1/16", "squared_error_over_derivative_bound_upper": "0.0000600012"}
+::orx:: {"step": 14, "of": 14, "unit": "cases", "m": {"verified_cases": 14, "worst_squared_ratio": 0.34561425909384846}}
+{"k": 8, "step": "1/32", "squared_error_over_derivative_bound_upper": "0.0000677669"}
+{"verified_cases": 14, "minimum_cauchy_over_candidate_norm_constant_floor": 15, "worst_squared_ratio_upper": "0.3456142591", "source_sha256": "f3ea0a3947a3b07be80cfc0248f5c62c463e6aa914a9fbab8ab38f6e0322158d"}

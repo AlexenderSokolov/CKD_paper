@@ -1,0 +1,24 @@
+{
+  "certificate_sha256": "dd496dab8c660aa9daf328967a753ec060055c56db994d9070da667636385e3b",
+  "method": "exact rational power comparisons and monotone integer margins",
+  "certified_rate_branches": 56,
+  "first_integers_for_the_given_envelope": {
+    "mean_squared_hs": {
+      "first_N_for_envelope": "349290431",
+      "rate": "gamma=5/18",
+      "start": 2
+    },
+    "rms_hs": {
+      "first_N_for_envelope": "5629989288",
+      "rate": "gamma=2/7",
+      "start": 2
+    }
+  },
+  "run": {
+    "started_utc": "2026-12-07T08:18:10.4279444+00:00",
+    "elapsed_seconds": 0.697,
+    "exit_code": 0,
+    "command_from_package_root": "python -B results/checks/check_c1_certificate_independent.py",
+    "script_sha256": "5903960c9b16be5d3036a09d748d9314f43111994e96247b8f4139bf2b5f2f82"
+  }
+}

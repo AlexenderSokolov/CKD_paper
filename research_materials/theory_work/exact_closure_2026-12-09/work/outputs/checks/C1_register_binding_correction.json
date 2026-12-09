@@ -1,0 +1,9 @@
+{
+  "evidence_path": "outputs/checks/C1_true_first_hit.json",
+  "evidence_sha256": "6973e2c6317f430f5b087593a05a7f0c7b11996e802a6df49ea0159e396eebdf",
+  "metadata_key": "question_register_sha256",
+  "historical_value": "54d35b6443b0c81f8de6fbd8cdba61fe84b7d58fd18ee23fe426df2b7aa740",
+  "authoritative_register": "plan/04_QUESTION_REGISTER.json",
+  "authoritative_sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+  "arithmetic_payload_changed": false
+}

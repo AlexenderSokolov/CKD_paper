@@ -1,0 +1,38 @@
+::orx:: {"phase": "quotient-masses", "step": 0, "of": 18, "unit": "masses"}
+{"j": -4, "parity": 0, "raw_display": 0.7081378538267945, "closed_display": 0.7081378538267945, "width_display": 2.3209021023784104e-24}
+::orx:: {"step": 1, "m": {"checked_masses": 1, "maximum_interval_width": 2.3209021023784104e-24}}
+{"j": -4, "parity": 1, "raw_display": 0.7081378538267945, "closed_display": 0.7081378538267945, "width_display": 2.3209021023784104e-24}
+::orx:: {"step": 2, "m": {"checked_masses": 2, "maximum_interval_width": 2.3209021023784104e-24}}
+{"j": -3, "parity": 0, "raw_display": 1.668637889210172, "closed_display": 1.668637889210172, "width_display": 2.3209021023784104e-24}
+::orx:: {"step": 3, "m": {"checked_masses": 3, "maximum_interval_width": 2.3209021023784104e-24}}
+{"j": -3, "parity": 1, "raw_display": 1.668637889210172, "closed_display": 1.668637889210172, "width_display": 2.3209021023784104e-24}
+::orx:: {"step": 4, "m": {"checked_masses": 4, "maximum_interval_width": 2.3209021023784104e-24}}
+{"j": -2, "parity": 0, "raw_display": 3.2110946876420527, "closed_display": 3.2110946876420527, "width_display": 2.3209021023784104e-24}
+::orx:: {"step": 5, "m": {"checked_masses": 5, "maximum_interval_width": 2.3209021023784104e-24}}
+{"j": -2, "parity": 1, "raw_display": 3.2110946876420527, "closed_display": 3.2110946876420527, "width_display": 2.3209021023784104e-24}
+::orx:: {"step": 6, "m": {"checked_masses": 6, "maximum_interval_width": 2.3209021023784104e-24}}
+{"j": -1, "parity": 0, "raw_display": 4.879732576852225, "closed_display": 4.879732576852225, "width_display": 2.3209021023784104e-24}
+::orx:: {"step": 7, "m": {"checked_masses": 7, "maximum_interval_width": 2.3209021023784104e-24}}
+{"j": -1, "parity": 1, "raw_display": 4.879732576852225, "closed_display": 4.879732576852225, "width_display": 2.3209021023784104e-24}
+::orx:: {"step": 8, "m": {"checked_masses": 8, "maximum_interval_width": 2.3209021023784104e-24}}
+{"j": 0, "parity": 0, "raw_display": 6.150960976068165, "closed_display": 6.150960976068165, "width_display": 2.3209021023784104e-24}
+::orx:: {"step": 9, "m": {"checked_masses": 9, "maximum_interval_width": 2.3209021023784104e-24}}
+{"j": 0, "parity": 1, "raw_display": 5.150960976068165, "closed_display": 5.150960976068165, "width_display": 2.3209021023784104e-24}
+::orx:: {"step": 10, "m": {"checked_masses": 10, "maximum_interval_width": 2.3209021023784104e-24}}
+{"j": 1, "parity": 0, "raw_display": 4.879732576852225, "closed_display": 4.879732576852225, "width_display": 2.3209021023784104e-24}
+::orx:: {"step": 11, "m": {"checked_masses": 11, "maximum_interval_width": 2.3209021023784104e-24}}
+{"j": 1, "parity": 1, "raw_display": 4.879732576852225, "closed_display": 4.879732576852225, "width_display": 2.3209021023784104e-24}
+::orx:: {"step": 12, "m": {"checked_masses": 12, "maximum_interval_width": 2.3209021023784104e-24}}
+{"j": 2, "parity": 0, "raw_display": 3.2110946876420527, "closed_display": 3.2110946876420527, "width_display": 2.3209021023784104e-24}
+::orx:: {"step": 13, "m": {"checked_masses": 13, "maximum_interval_width": 2.3209021023784104e-24}}
+{"j": 2, "parity": 1, "raw_display": 3.2110946876420527, "closed_display": 3.2110946876420527, "width_display": 2.3209021023784104e-24}
+::orx:: {"step": 14, "m": {"checked_masses": 14, "maximum_interval_width": 2.3209021023784104e-24}}
+{"j": 3, "parity": 0, "raw_display": 1.668637889210172, "closed_display": 1.668637889210172, "width_display": 2.3209021023784104e-24}
+::orx:: {"step": 15, "m": {"checked_masses": 15, "maximum_interval_width": 2.3209021023784104e-24}}
+{"j": 3, "parity": 1, "raw_display": 1.668637889210172, "closed_display": 1.668637889210172, "width_display": 2.3209021023784104e-24}
+::orx:: {"step": 16, "m": {"checked_masses": 16, "maximum_interval_width": 2.3209021023784104e-24}}
+{"j": 4, "parity": 0, "raw_display": 0.7081378538267945, "closed_display": 0.7081378538267945, "width_display": 2.3209021023784104e-24}
+::orx:: {"step": 17, "m": {"checked_masses": 17, "maximum_interval_width": 2.3209021023784104e-24}}
+{"j": 4, "parity": 1, "raw_display": 0.7081378538267945, "closed_display": 0.7081378538267945, "width_display": 2.3209021023784104e-24}
+::orx:: {"step": 18, "m": {"checked_masses": 18, "maximum_interval_width": 2.3209021023784104e-24}}
+{"checked_masses": 18, "omitted_common_factor": "exp(-4)", "zero_class_parity_split_contains_one": true, "width_less_than": "1e-18"}

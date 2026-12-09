@@ -1,0 +1,8 @@
+{
+  "snapshot_path": "outputs/baseline/INITIAL_RUNTIME_CONFIGURATION.json",
+  "snapshot_sha256": "f3997a349319cf4d1aaea236819d369d8f1fce14964f93704c0be976c0c1fd76",
+  "field": "register_sha256",
+  "initial_transcription": "54d35b6443b0c81f8de6fbd8cdba61fe84b7d58fd18ee23fe426df2b7aa740",
+  "verified_replacement": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+  "verified_source": "plan/04_QUESTION_REGISTER.json"
+}

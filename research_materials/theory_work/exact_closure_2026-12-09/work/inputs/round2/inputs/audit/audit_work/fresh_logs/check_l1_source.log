@@ -1,0 +1,228 @@
+{
+  "checks": [
+    {
+      "name": "(a1) online v_t equals the strictly causal fixed point (all t)",
+      "pass": true,
+      "detail": "[([[Fraction(0, 1)], [Fraction(0, 1)]], [[Fraction(0, 1)], [Fraction(0, 1)]]), ([[Fraction(2, 1)], [Fraction(4, 5)]], [[Fraction(2, 1)], [Fraction(4, 5)]]), ([[Fraction(1, 5)], [Fraction(32, 25)]], [[Fraction(1, 5)], [Fraction(32, 25)]]), ([[Fraction(-5, 2)], [Fraction(3, 2)]], [[Fraction(-5, 2)], [Fraction(3, 2)]]), ([[Fraction(69, 28)], [Fraction(43, 28)]], [[Fraction(69, 28)], [Fraction(43, 28)]])]"
+    },
+    {
+      "name": "(a2) A_tt = K_tt/kappa_t = 1 for every t",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "(a3) the non-causal reading s <= t gives y_1/2, not v_1 = 0",
+      "pass": true,
+      "detail": "[[Fraction(5, 2)], [Fraction(1, 1)]]"
+    },
+    {
+      "name": "(b1) E_t = E_(t-1) P_t, t=1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "(b2) Pythagorean: dE^2 = ||r_t||^2/kappa_t, t=1",
+      "pass": true,
+      "detail": "29/5 vs 29/5"
+    },
+    {
+      "name": "(b1) E_t = E_(t-1) P_t, t=2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "(b2) Pythagorean: dE^2 = ||r_t||^2/kappa_t, t=2",
+      "pass": true,
+      "detail": "221/125 vs 221/125"
+    },
+    {
+      "name": "(b1) E_t = E_(t-1) P_t, t=3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "(b2) Pythagorean: dE^2 = ||r_t||^2/kappa_t, t=3",
+      "pass": true,
+      "detail": "37/625 vs 37/625"
+    },
+    {
+      "name": "(b1) E_t = E_(t-1) P_t, t=4",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "(b2) Pythagorean: dE^2 = ||r_t||^2/kappa_t, t=4",
+      "pass": true,
+      "detail": "1/28 vs 1/28"
+    },
+    {
+      "name": "(b1) E_t = E_(t-1) P_t, t=5",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "(b2) Pythagorean: dE^2 = ||r_t||^2/kappa_t, t=5",
+      "pass": true,
+      "detail": "225/784 vs 225/784"
+    },
+    {
+      "name": "(c1) telescope: sum = ||E_0||^2 - ||E_N||^2",
+      "pass": true,
+      "detail": "3895453/490000"
+    },
+    {
+      "name": "(c2) tier-1 budget: sum <= ||W_g||^2",
+      "pass": true,
+      "detail": "3895453/490000 <= 8"
+    },
+    {
+      "name": "(d1) raw: sum ||r_t||^2 <= C_pred = kappa_max ||W_g||^2",
+      "pass": true,
+      "detail": "9562933/245000 <= 112"
+    },
+    {
+      "name": "(d2) prefix average: (1/N) sum ||r_t||^2 <= C_pred/N",
+      "pass": true,
+      "detail": "9562933/1225000 <= 112/5"
+    },
+    {
+      "name": "(e1) exact realizability: prefix least-squares minimum is 0",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "(e2) but the online residual sum is strictly positive",
+      "pass": true,
+      "detail": "9562933/245000"
+    },
+    {
+      "name": "(f1) v_t^* = 0 for every t (new feature orthogonal to the past)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "(f2) r_t = 1 for every t, so the raw prediction error never improves",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "(f3) weighted budget saturates exactly: sum = ||W_g||^2 = H_6^(2)",
+      "pass": true,
+      "detail": "5369/3600, 5369/3600, 5369/3600"
+    },
+    {
+      "name": "(f4) the last weighted term is 1/36 while ||r_6||^2 = 1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "(g1) residuals [0,0,0,1]",
+      "pass": true,
+      "detail": "[Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(1, 1)]"
+    },
+    {
+      "name": "(g2) C_pred = 1 and the raw sum saturates it",
+      "pass": true,
+      "detail": "1, 1"
+    },
+    {
+      "name": "(g3) last residual^2 = 1 = N * (C_pred/N) > C_pred/N",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "(h1) v_t^* = 0 and r_t = y_t = 2^-t",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "(h2) ||r_t||/||y_t|| = 1 for every t although r_t -> 0",
+      "pass": true,
+      "detail": "[Fraction(1, 1), Fraction(1, 1), Fraction(1, 1), Fraction(1, 1), Fraction(1, 1)]"
+    },
+    {
+      "name": "(h3) weighted budget saturates: sum ||r_t||^2 = ||W_g||^2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "(i1) ||W_g||_F^2 = sum_j ||A_j||_F^2",
+      "pass": true,
+      "detail": "2569/3600"
+    },
+    {
+      "name": "(i2) 1 <= kappa_t = 1 + ||zeta_t||^2 <= 1 + R_0^2",
+      "pass": true,
+      "detail": "[Fraction(2, 1), Fraction(2, 1), Fraction(3, 1), Fraction(6, 1), Fraction(3, 1), Fraction(5, 1)]"
+    },
+    {
+      "name": "(i3) affine exact realizability: W_g phi(zeta) = B zeta",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "(i4) AR(p) budget: sum ||r_t||^2 <= (1 + R_0^2) sum_j ||A_j||_F^2",
+      "pass": true,
+      "detail": "2215559/2332800"
+    },
+    {
+      "name": "(j1) r_t = E_(t-1) Pi_S phi_t (phi_t lies in S)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "(j2) ||r_t||^2 <= kappa_t ||E_(t-1) Pi_S||_HS^2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "(k1) L3 sign E'_t = W_t - W_g = -E_t",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "(k2) both signs give the same squared norms and the same budget",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "(l1) r_t = 0 from step 1 (perfect prediction) although W_g e_2 = 1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "(l2) the operator never moves: ||W_N - W_g||_F^2 = 1 for every N",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "(m1) Delta = ||E_N||^2 (telescope, non-orthogonal features)",
+      "pass": true,
+      "detail": "1/2"
+    },
+    {
+      "name": "(m2) but ||W_g Pi_S^perp||^2 = 0 here (S = R^2), while Delta = 1/2",
+      "pass": true,
+      "detail": "1/2"
+    },
+    {
+      "name": "(m3) orthogonal features: Delta = ||W_g||^2 and E_N = 0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "(n1) budget from W_0: sum = ||W_g - W_0||^2 - ||E_N||^2",
+      "pass": true,
+      "detail": "8970097/490000"
+    },
+    {
+      "name": "(n2) ||W_g - W_0||^2 <= 2(||W_g||^2 + ||W_0||^2)",
+      "pass": true,
+      "detail": "22"
+    }
+  ],
+  "all_pass": true,
+  "environment": "Python exact fractions, no numpy",
+  "n_checks": 44
+}
+ALL PASS

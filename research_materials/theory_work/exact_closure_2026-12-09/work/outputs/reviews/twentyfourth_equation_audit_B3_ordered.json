@@ -1,0 +1,43 @@
+{
+  "reviewer_id": "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d",
+  "reviewer_model": "openai/gpt-6.2-sol",
+  "review_role": "equation_audit",
+  "question_id": "B3.6",
+  "proof_path": "outputs/theory/B3_nonconformal_ordered_readout.md",
+  "proof_sha256": "5a66c5c58e416bad7c4edf152406bf11d44a8f81e98a451d093abec09107c790",
+  "verdict": "NEEDS_REVISION",
+  "verdict_scope": "frozen_parent_contract",
+  "subtheorem_verdict": "PASS",
+  "independence_confirmed": true,
+  "answers_original_contract": false,
+  "covered_questions": {
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "reviewed_artifacts": {
+    "outputs/theory/B3_nonconformal_ordered_readout.md": "5a66c5c58e416bad7c4edf152406bf11d44a8f81e98a451d093abec09107c790",
+    "outputs/theory/B3_nonconformal_linear_depth.md": "f0ecfe2218a83c797f72af4ec6d0c9c5a735a04834830625e7141dd0d8f9816c",
+    "outputs/theory/B3_nonconformal_normal_rate.md": "c07eebc95e87df960aaabe7d7c354a274d3227d6b41693ac3fe664e91232c1f0",
+    "outputs/theory/B3_matchedrow_general_metric_forcing.md": "9c500ed74c3003530221df244bd90d98528c7541b91af312d45d18e686750f3f",
+    "outputs/theory/B3_fixed_nonconformal_high_frequency_compact.md": "ad3cadb0f8bb95a7d3fd4a515d660e9808a53c7b83ca8d918d81923902f3d62a"
+  },
+  "review_note_path": "outputs/reviews/twentyfourth_equation_audit_B3_ordered.md",
+  "review_note_sha256": "6980651396ae2eb04d1be379e7e26327ee5827f9662014a3c1de8e06a2757e03",
+  "original_B3_6_status": "OPEN",
+  "checks": {
+    "terminal_adjoint_conjugation_and_actual_test_slot": "PASS",
+    "ordered_summation_by_parts_and_updated_same_slot_pairing": "PASS",
+    "adjoint_energy_and_phase_mass_bounds": "PASS",
+    "fixed_proportion_actual_main_arc_integral": "PASS",
+    "actual_transition_arc_at_linear_depth": "UNPROVEN",
+    "full_frozen_parent_contract": "UNPROVEN"
+  },
+  "unresolved_findings": [
+    {
+      "id": "B3-ORDERED-01",
+      "severity": "BLOCKING_FOR_PARENT",
+      "location": "outputs/theory/B3_nonconformal_ordered_readout.md:116-118",
+      "note": "式 (4) 与 Haar 均值逼近仍含 T/|p| 损失。未控制小模长界与固定比例主弧之间的过渡弧。"
+    }
+  ],
+  "summary": "实际终端伴随与固定比例主弧子结论通过；过渡弧和完整 B3.6 保持开放。"
+}

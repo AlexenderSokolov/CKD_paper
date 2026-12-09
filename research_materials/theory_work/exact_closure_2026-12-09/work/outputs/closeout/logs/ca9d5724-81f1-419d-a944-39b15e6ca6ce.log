@@ -1,0 +1,81 @@
+::orx:: {"plan": [{"phase": "radial-certificates", "of": 39, "unit": "bands"}]}
+::orx:: {"phase": "radial-certificates", "step": 0, "of": 39, "unit": "bands"}
+{"exponent": 8, "R": ["15.987872466721", "15.987872466722"], "increment": ["6.206159703650", "6.206159703651"], "scaled_increment_over_R": ["3.105433679968", "3.105433679969"]}
+::orx:: {"step": 1, "of": 39, "unit": "bands", "m": {"verified_bands": 1, "scaled_increment_over_R": 3.105433679968777}}
+{"exponent": 12, "R": ["43.973076086446", "43.973076086447"], "increment": ["5.194788269298", "5.194788269299"], "scaled_increment_over_R": ["1.417627893691", "1.417627893692"]}
+::orx:: {"step": 2, "of": 39, "unit": "bands", "m": {"verified_bands": 2, "scaled_increment_over_R": 1.4176278936918218}}
+{"exponent": 16, "R": ["70.178904261646", "70.178904261647"], "increment": ["15.101548612743", "15.101548612744"], "scaled_increment_over_R": ["3.442983049479", "3.442983049480"]}
+::orx:: {"step": 3, "of": 39, "unit": "bands", "m": {"verified_bands": 3, "scaled_increment_over_R": 3.4429830494794813}}
+{"exponent": 20, "R": ["151.143541174441", "151.143541174442"], "increment": ["16.416320369983", "16.416320369984"], "scaled_increment_over_R": ["2.172282089254", "2.172282089255"]}
+::orx:: {"step": 4, "of": 39, "unit": "bands", "m": {"verified_bands": 4, "scaled_increment_over_R": 2.172282089254108}}
+{"exponent": 24, "R": ["199.560791959112", "199.560791959113"], "increment": ["16.048323052113", "16.048323052114"], "scaled_increment_over_R": ["1.930037205553", "1.930037205554"]}
+::orx:: {"step": 5, "of": 39, "unit": "bands", "m": {"verified_bands": 5, "scaled_increment_over_R": 1.930037205553055}}
+{"exponent": 28, "R": ["330.566525681408", "330.566525681409"], "increment": ["52.062327171309", "52.062327171310"], "scaled_increment_over_R": ["4.409839011351", "4.409839011352"]}
+::orx:: {"step": 6, "of": 39, "unit": "bands", "m": {"verified_bands": 6, "scaled_increment_over_R": 4.409839011351108}}
+{"exponent": 32, "R": ["477.502786500521", "477.502786500522"], "increment": ["15.788003809160", "15.788003809161"], "scaled_increment_over_R": ["1.058038060040", "1.058038060041"]}
+::orx:: {"step": 7, "of": 39, "unit": "bands", "m": {"verified_bands": 7, "scaled_increment_over_R": 1.0580380600409214}}
+{"exponent": 36, "R": ["576.571874868605", "576.571874868606"], "increment": ["64.779905511761", "64.779905511762"], "scaled_increment_over_R": ["4.044728333227", "4.044728333228"]}
+::orx:: {"step": 8, "of": 39, "unit": "bands", "m": {"verified_bands": 8, "scaled_increment_over_R": 4.044728333227942}}
+{"exponent": 40, "R": ["918.226023948938", "918.226023948939"], "increment": ["65.264170827138", "65.264170827139"], "scaled_increment_over_R": ["2.843054721819", "2.843054721820"]}
+::orx:: {"step": 9, "of": 39, "unit": "bands", "m": {"verified_bands": 9, "scaled_increment_over_R": 2.8430547218194633}}
+{"exponent": 44, "R": ["1076.886938198428", "1076.886938198429"], "increment": ["27.475335415874", "27.475335415875"], "scaled_increment_over_R": ["1.122601375703", "1.122601375704"]}
+::orx:: {"step": 10, "of": 39, "unit": "bands", "m": {"verified_bands": 10, "scaled_increment_over_R": 1.1226013757032933}}
+{"exponent": 48, "R": ["1332.110079787830", "1332.110079787831"], "increment": ["152.341148170244", "152.341148170245"], "scaled_increment_over_R": ["5.489317454407", "5.489317454408"]}
+::orx:: {"step": 11, "of": 39, "unit": "bands", "m": {"verified_bands": 11, "scaled_increment_over_R": 5.489317454407678}}
+{"exponent": 52, "R": ["1904.622467341280", "1904.622467341281"], "increment": ["67.467919137489", "67.467919137490"], "scaled_increment_over_R": ["1.842009036072", "1.842009036073"]}
+::orx:: {"step": 12, "of": 39, "unit": "bands", "m": {"verified_bands": 12, "scaled_increment_over_R": 1.8420090360725583}}
+{"exponent": 56, "R": ["2082.374997233299", "2082.374997233300"], "increment": ["53.782143492105", "53.782143492106"], "scaled_increment_over_R": ["1.446329330480", "1.446329330481"]}
+::orx:: {"step": 13, "of": 39, "unit": "bands", "m": {"verified_bands": 13, "scaled_increment_over_R": 1.4463293304805653}}
+{"exponent": 60, "R": ["2591.468973679902", "2591.468973679903"], "increment": ["258.583289645243", "258.583289645244"], "scaled_increment_over_R": ["5.986950851540", "5.986950851541"]}
+::orx:: {"step": 14, "of": 39, "unit": "bands", "m": {"verified_bands": 14, "scaled_increment_over_R": 5.986950851540849}}
+{"exponent": 64, "R": ["3415.771387714919", "3415.771387714920"], "increment": ["76.932758928010", "76.932758928011"], "scaled_increment_over_R": ["1.441459633130", "1.441459633131"]}
+::orx:: {"step": 15, "of": 39, "unit": "bands", "m": {"verified_bands": 15, "scaled_increment_over_R": 1.4414596331303378}}
+{"exponent": 68, "R": ["3637.469094164682", "3637.469094164683"], "increment": ["85.924346523777", "85.924346523778"], "scaled_increment_over_R": ["1.606296964279", "1.606296964280"]}
+::orx:: {"step": 16, "of": 39, "unit": "bands", "m": {"verified_bands": 16, "scaled_increment_over_R": 1.606296964279404}}
+{"exponent": 72, "R": ["4441.882898322770", "4441.882898322771"], "increment": ["384.669996447846", "384.669996447847"], "scaled_increment_over_R": ["6.235247614182", "6.235247614183"]}
+::orx:: {"step": 17, "of": 39, "unit": "bands", "m": {"verified_bands": 17, "scaled_increment_over_R": 6.235247614182469}}
+{"exponent": 76, "R": ["5612.075758862369", "5612.075758862370"], "increment": ["101.104501849017", "101.104501849018"], "scaled_increment_over_R": ["1.369180045082", "1.369180045083"]}
+::orx:: {"step": 18, "of": 39, "unit": "bands", "m": {"verified_bands": 18, "scaled_increment_over_R": 1.3691800450824512}}
+{"exponent": 80, "R": ["5898.312868989751", "5898.312868989752"], "increment": ["108.919032448643", "108.919032448644"], "scaled_increment_over_R": ["1.477290674372", "1.477290674373"]}
+::orx:: {"step": 19, "of": 39, "unit": "bands", "m": {"verified_bands": 19, "scaled_increment_over_R": 1.477290674372772}}
+{"exponent": 84, "R": ["6954.914342977852", "6954.914342977853"], "increment": ["537.524011187317", "537.524011187318"], "scaled_increment_over_R": ["6.492102521050", "6.492102521051"]}
+::orx:: {"step": 20, "of": 39, "unit": "bands", "m": {"verified_bands": 20, "scaled_increment_over_R": 6.492102521050198}}
+{"exponent": 88, "R": ["8659.661463360726", "8659.661463360727"], "increment": ["153.943193070929", "153.943193070930"], "scaled_increment_over_R": ["1.564379975771", "1.564379975772"]}
+::orx:: {"step": 21, "of": 39, "unit": "bands", "m": {"verified_bands": 21, "scaled_increment_over_R": 1.564379975771513}}
+{"exponent": 92, "R": ["9048.574354709170", "9048.574354709171"], "increment": ["112.307555682718", "112.307555682719"], "scaled_increment_over_R": ["1.141869947439", "1.141869947440"]}
+::orx:: {"step": 22, "of": 39, "unit": "bands", "m": {"verified_bands": 22, "scaled_increment_over_R": 1.1418699474390546}}
+{"exponent": 96, "R": ["10207.398965867302", "10207.398965867303"], "increment": ["687.211977383930", "687.211977383931"], "scaled_increment_over_R": ["6.463189109141", "6.463189109142"]}
+::orx:: {"step": 23, "of": 39, "unit": "bands", "m": {"verified_bands": 23, "scaled_increment_over_R": 6.463189109141651}}
+{"exponent": 100, "R": ["12698.184725989843", "12698.184725989844"], "increment": ["271.015383113421", "271.015383113422"], "scaled_increment_over_R": ["2.134284458460", "2.134284458461"]}
+::orx:: {"step": 24, "of": 39, "unit": "bands", "m": {"verified_bands": 24, "scaled_increment_over_R": 2.134284458460619}}
+{"exponent": 104, "R": ["13307.275034354532", "13307.275034354533"], "increment": ["100.850266956724", "100.850266956725"], "scaled_increment_over_R": ["0.788172464792", "0.788172464793"]}
+::orx:: {"step": 25, "of": 39, "unit": "bands", "m": {"verified_bands": 25, "scaled_increment_over_R": 0.7881724647925322}}
+{"exponent": 108, "R": ["14351.181636296622", "14351.181636296623"], "increment": ["740.299402933129", "740.299402933130"], "scaled_increment_over_R": ["5.571132575910", "5.571132575911"]}
+::orx:: {"step": 26, "of": 39, "unit": "bands", "m": {"verified_bands": 26, "scaled_increment_over_R": 5.571132575910316}}
+{"exponent": 112, "R": ["17768.645290606129", "17768.645290606130"], "increment": ["528.540493643573", "528.540493643574"], "scaled_increment_over_R": ["3.331516517996", "3.331516517997"]}
+::orx:: {"step": 27, "of": 39, "unit": "bands", "m": {"verified_bands": 27, "scaled_increment_over_R": 3.3315165179967936}}
+{"exponent": 116, "R": ["18914.406446634445", "18914.406446634446"], "increment": ["97.305381266434", "97.305381266435"], "scaled_increment_over_R": ["0.596763332687", "0.596763332688"]}
+::orx:: {"step": 28, "of": 39, "unit": "bands", "m": {"verified_bands": 28, "scaled_increment_over_R": 0.5967633326878644}}
+{"exponent": 120, "R": ["19703.549931691452", "19703.549931691453"], "increment": ["617.101846135120", "617.101846135121"], "scaled_increment_over_R": ["3.758318769609", "3.758318769610"]}
+::orx:: {"step": 29, "of": 39, "unit": "bands", "m": {"verified_bands": 29, "scaled_increment_over_R": 3.758318769609523}}
+{"exponent": 124, "R": ["23708.211207122841", "23708.211207122842"], "increment": ["1020.931993014413", "1020.931993014414"], "scaled_increment_over_R": ["5.339735082828", "5.339735082829"]}
+::orx:: {"step": 30, "of": 39, "unit": "bands", "m": {"verified_bands": 30, "scaled_increment_over_R": 5.339735082828736}}
+{"exponent": 128, "R": ["26086.051867164759", "26086.051867164760"], "increment": ["146.198720663440", "146.198720663441"], "scaled_increment_over_R": ["0.717373266763", "0.717373266764"]}
+::orx:: {"step": 31, "of": 39, "unit": "bands", "m": {"verified_bands": 31, "scaled_increment_over_R": 0.7173732667638935}}
+{"exponent": 132, "R": ["26702.223754712954", "26702.223754712955"], "increment": ["388.647946260532", "388.647946260533"], "scaled_increment_over_R": ["1.921245562828", "1.921245562829"]}
+::orx:: {"step": 32, "of": 39, "unit": "bands", "m": {"verified_bands": 32, "scaled_increment_over_R": 1.9212455628282858}}
+{"exponent": 136, "R": ["30286.938017255722", "30286.938017255723"], "increment": ["1595.139230847023", "1595.139230847024"], "scaled_increment_over_R": ["7.162788634215", "7.162788634216"]}
+::orx:: {"step": 33, "of": 39, "unit": "bands", "m": {"verified_bands": 33, "scaled_increment_over_R": 7.162788634215715}}
+{"exponent": 140, "R": ["34896.126301721754", "34896.126301721755"], "increment": ["355.069215352219", "355.069215352220"], "scaled_increment_over_R": ["1.424504534386", "1.424504534387"]}
+::orx:: {"step": 34, "of": 39, "unit": "bands", "m": {"verified_bands": 34, "scaled_increment_over_R": 1.4245045343860447}}
+{"exponent": 144, "R": ["35738.493744906580", "35738.493744906581"], "increment": ["205.479969644786", "205.479969644787"], "scaled_increment_over_R": ["0.827934043332", "0.827934043333"]}
+::orx:: {"step": 35, "of": 39, "unit": "bands", "m": {"verified_bands": 35, "scaled_increment_over_R": 0.8279340433329323}}
+{"exponent": 148, "R": ["38008.902518234498", "38008.902518234499"], "increment": ["1581.606228130562", "1581.606228130563"], "scaled_increment_over_R": ["6.158497253400", "6.158497253401"]}
+::orx:: {"step": 36, "of": 39, "unit": "bands", "m": {"verified_bands": 36, "scaled_increment_over_R": 6.158497253400729}}
+{"exponent": 152, "R": ["44953.116533156085", "44953.116533156086"], "increment": ["995.740325753161", "995.740325753162"], "scaled_increment_over_R": ["3.366897363008", "3.366897363009"]}
+::orx:: {"step": 37, "of": 39, "unit": "bands", "m": {"verified_bands": 37, "scaled_increment_over_R": 3.366897363008133}}
+{"exponent": 156, "R": ["47068.132509116109", "47068.132509116110"], "increment": ["153.900690739876", "153.900690739877"], "scaled_increment_over_R": ["0.510079887932", "0.510079887933"]}
+::orx:: {"step": 38, "of": 39, "unit": "bands", "m": {"verified_bands": 38, "scaled_increment_over_R": 0.5100798879320467}}
+{"exponent": 160, "R": ["48208.680584944792", "48208.680584944793"], "increment": ["912.795911685910", "912.795911685911"], "scaled_increment_over_R": ["3.029482327615", "3.029482327616"]}
+::orx:: {"step": 39, "of": 39, "unit": "bands", "m": {"verified_bands": 39, "scaled_increment_over_R": 3.0294823276153955}}
+{"bands": 39, "late_low_exponent": 156, "late_low_ratio": ["0.510079887932", "0.510079887933"], "late_high_exponent": 136, "late_high_ratio": ["7.162788634215", "7.162788634216"]}

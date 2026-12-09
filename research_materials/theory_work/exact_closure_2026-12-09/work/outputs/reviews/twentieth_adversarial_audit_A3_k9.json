@@ -1,0 +1,46 @@
+{
+  "reviewer_id": "chat_69da43a7-77ec-c134-268f-cceb9eb38cea",
+  "review_role": "adversarial_audit",
+  "independence_confirmed": true,
+  "answers_original_contract": false,
+  "verdict": "NEEDS_REVISION",
+  "subtheorem_verdict": "PASS",
+  "independence": {
+    "independent": true,
+    "authored_reviewed_artifacts": false,
+    "read_other_review": false,
+    "delegated": false,
+    "ran_jobs": false
+  },
+  "covered_questions": {
+    "A3.4": "a9ca7293f60cf9ba1bac5a67a7188e75d2ae9fb68311e4875fe1dea3f51818f0"
+  },
+  "reviewed_artifacts": {
+    "outputs/theory/A3_expanding_two_scale_separation.md": "291887a358cfad692c33e89d965322c272a8e03539d2d0b795b89a134adbc167",
+    "outputs/checks/A3_k9_transition_certificate.py": "b9a596f84b0501e93a9476cf17b044ba0cea7b3287a29cf84c2519a2dd1ce895",
+    "outputs/checks/A3_k_ge_8_certificate.py": "044bdcebbe31194686def87b8684dc22a735395facf12b8724707ce5ac1ed75c",
+    "outputs/checks/A3_near_one_certificate.py": "d2a0db800b48a80c6a212bcdac36bb213976dfbbd6b87e0ecf572b8db8ede573",
+    "outputs/checks/A3_higher_lag_certificate.py": "aa606d106e39ee65391aae522b7327478825f1dca011aef23f2a4ec514582f51",
+    "outputs/theory/A3_expanding_root_isolation.md": "ba701080ca2493b2438aee45ef57e42b5c4e3a5548d57fc036c7862590b7e6d6"
+  },
+  "verification": {
+    "mode": "static_only",
+    "run_logs_reviewed": false,
+    "independently_recomputed": false,
+    "scope": "核对源码、数学上下界和五个根盒的 p 字面值；未执行任何数值证书断言。"
+  },
+  "subconclusion": {
+    "scope": "第 5 节的 k=9 半开段 [mu_9, mu_8)，含左端并列点。",
+    "checks": {
+      "root_boxes": "五个 p 与稿件逐项一致；断言链严格核单调段内含和左右端异号，足以得到每盒唯一主根。",
+      "coverage_and_endpoints": "11 个闭段无缝覆盖两个切换根盒之间的参数；两个根盒由严格有理多项式判号定位，mu_9 属严格负号段，mu_8 为半开右端。",
+      "conditional_second_trace": "在 U=0 条件下，以 V_(m-1) 为锚并严格外包无穷尾；五个目标开区间均离零，依次为正、负、正、负、正。"
+    },
+    "verdict_basis": "若按默认断言运行时全部检查通过，所列断言足以推出 k=9 全段两种真实误差趋于无穷。"
+  },
+  "frozen_parent_question": {
+    "question_id": "A3.4",
+    "status": "open",
+    "missing": "本证书不覆盖 k>=10，未解决这些参数上的真实轨道共零问题。"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schema": "CKD_A4_exact_interval_v1",
+  "author_chat_id": "chat_e20b6240-3d02-0b8e-5657-3859be1f9ad5",
+  "status": "author_draft_pending_independent_review",
+  "arithmetic": "exact rational and integer power comparisons",
+  "project_head": "da55a1387b638aecd6501b41c5520513ee90014c",
+  "frozen_inputs": {
+    "package_manifest_sha256": "e5210bcbf49cb1ec7215028072902eba50575c0acc93a85b339c6b5ae922d02d",
+    "register_sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "task_card_sha256": "a0349d35f28a6b4b387a4add98354ede3f41ebca27d7d36b8246a7cb92aeab72"
+  },
+  "question_sha256": {
+    "A4.1": "3fbdc9a7e0f8dffaee5a903126c901c4a55c524930f39c91167e14ec1ad635d6",
+    "A4.2": "b2addb1fd643136a6201a79b8a41a196a6fd26526b4258acea9d94d903cad386",
+    "A4.3": "61b01112d561a88669ca3d354385e7c45f22e69003fbbaf758689229e1722407"
+  },
+  "dependencies": {
+    "outputs/theory/A3.md": "5db9edf9ca6e1858bf9a1e21d4e53964b145744da63d91e2b6f6c7cc91218588",
+    "outputs/baseline/L1_CANONICAL_ERRATUM.md": "eae462c9d3ef2fccfeefd0a35bda00ed7d4797e9c90b3665819db389d4dd2645",
+    "inputs/round2/results/A_L1_L2/A0_errata.md": "fdd8fd1e0b64e6cf0699be4bf33a6e9c40fc39f5c249153ae0b16542f6132547",
+    "inputs/audit_round2/A_review.md": "fe0d7c800684ccb90e60f4962a6807776b0dae9e68b7a87713014359ef0bd4b0"
+  },
+  "endpoints": [
+    "199/100",
+    "201/100"
+  ],
+  "first_N": 2,
+  "anchor_at_2": {
+    "d1": "2",
+    "d2": "-1/2",
+    "s2": "1/4"
+  },
+  "certified_values": {
+    "prefix_first_exponent_right": "766145601/250000000",
+    "prefix_first_exponent_upper": "46/15",
+    "prefix_second_exponent_left": "1225194301/250000000",
+    "prefix_second_exponent_lower": "49/10",
+    "pow2_1_15_upper": "22/21",
+    "pow2_1_10_upper": "59/55",
+    "s2_lower": "352505541/1760000000",
+    "tail_initial_exponent_left": "43461348588801/2500000000000",
+    "tail_exponent_increment_left": "1913628929655118401/25000000000000000",
+    "common_tail_exponent_and_increment_lower": "17",
+    "log2_lower": "2/3",
+    "target_hs_square_upper_from_log": "196503/4000",
+    "target_hs_square_upper": "50",
+    "tail_gram_square_sum_upper": "1/131071",
+    "tail_correction_squared_upper": "50/131071",
+    "tail_correction_abs_upper": "1/50",
+    "final_margin_lower": "317305541/1760000000",
+    "c": "9/50"
+  }
+}

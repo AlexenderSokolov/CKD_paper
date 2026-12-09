@@ -1,0 +1,30 @@
+{
+  "reviewer_id": "chat_aec7cec1-1625-9e6b-8d47-866d5fe21bc6",
+  "review_role": "equation_audit",
+  "author_id": "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d",
+  "verdict": "NEEDS_REVISION",
+  "child_verdict": "PASS",
+  "independence_confirmed": true,
+  "answers_original_contract": false,
+  "covered_questions": {
+    "BP.3": "3839df321075dc40f09eb0eb2aafd155de5cdb002ec41429ec122f012269fafe"
+  },
+  "project_head": "da55a1387b638aecd6501b41c5520513ee90014c",
+  "register_sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+  "input_manifest_sha256": "e5210bcbf49cb1ec7215028072902eba50575c0acc93a85b339c6b5ae922d02d",
+  "reviewed_artifacts": {
+    "outputs/theory/B_PROPAGATION_JOINT_DETUNING_FIXED_DEPTH.md": "c95481fdfee0e3234846ba49a565a61409fe30b3ce0bd975047ce87845d2e7ca",
+    "outputs/theory/B_PROPAGATION_JOINT_DETUNING_FIRST_LAYER.md": "7d078823647343f7b04dcdccd361d7685cdc3c4d2b32157cb858bf364a26798a",
+    "outputs/theory/B_METRIC_ORBIT.md": "d13efa2d2b619f3c7cad862004bed4db825c506ffcbf1c35a7a953093a576880",
+    "outputs/theory/B_PROPAGATION_FORCING_VARIATION.md": "5877a1d557677052f45705999ee4791a1382c2d9b9f51d1298a08be0bd51032a"
+  },
+  "review_note_path": "outputs/reviews/fourteenth_equation_audit_BP3_fixed_detuning.md",
+  "review_note_sha256": "4359b9148dea37a8b73e9aa4578e37619eceae7b6102f65fa138d58f9313b84b",
+  "run_id": "99aba1d6-518f-49ac-96ac-db2b9b526ed8",
+  "run_commit": "c3f29394332d592c40a6578c2d87a2a1ebcc49ca",
+  "run_log_sha256": "99096cf247c2de92bce80d0ec00d4d7a5cad71c7d166cedc7325afe86e09cc81",
+  "unresolved_findings": [
+    "The specified metric and fixed-depth joint detuning limit pass, including the analytic second-layer imaginary lower bound.",
+    "Growth-depth uniform convergence and the frozen parent physical threshold and long-depth bridge remain outside this result."
+  ]
+}

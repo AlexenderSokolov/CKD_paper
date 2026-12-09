@@ -1,0 +1,28 @@
+{
+  "reviewer_id": "chat_ddf639ce-0557-1558-dd10-3d5870bcd20f",
+  "review_role": "equation_audit",
+  "verdict": "NEEDS_REVISION",
+  "independence_confirmed": true,
+  "answers_original_contract": false,
+  "covered_questions": {
+    "A-L2.3": "545349d87ac7d7d684c7562995c7007311256c317bdc3f04c5cce6ce44787fd5"
+  },
+  "reviewed_artifacts": {
+    "outputs/theory/A_L2_SHARPNESS.md": "b52b5e9b41c6aa575d182622773f0230475def8ead7050829c7b458f9ca301d5",
+    "outputs/theory/A_L2_two_frequency_target_tail_remainders.md": "ffa9cc65a1b60aead0f7c668b1510354ae3b6a0dddf7bbc11bd14f6952051301",
+    "outputs/theory/A2_single_frequency_endpoint_upper.md": "fd07011f57b4efe9700dd32e0cffd1c39e636ce21ee480bd875f135163a544c4",
+    "outputs/checks/A_L2_truncation_comparison.md": "153a3a0cf6640a248a56605ea83ee6c3f33f212f6dd5453f30aa8328209782e5",
+    "outputs/checks/A_L2_window_constants.md": "6b45365d1b36c8f49389eeb428b83d29e6c13fea458624f1eca298864866c806",
+    "outputs/checks/A_L2_physical_lower_bounds.md": "6731020883af4334d51341f2fbcebbe54bf9b87f647bfd39a5892191889b6f52",
+    "outputs/theory/A_LOCAL_HARDY_PHYSICAL_LOWER.md": "6dd3172c20604f59642ddf78a5fe5631e33c61805ee89c17aaf99b04c612aab1",
+    "outputs/theory/A_LOCAL_HARDY_ENDPOINT.md": "5f96ce40dfb92a4fd7ed091212b4665a0f7eb575830247c027c8866844cb5536",
+    "outputs/checks/A_L2_balanced_mass_lower_bound.md": "db192c711e5a9f4a3e7c0b47ef697ff4a87c0baf4c3dc3e594a1bca955473e0a",
+    "outputs/checks/A_L2_target_weighted_cutoff.md": "af164fef08cba28393bd2b978d106e657ce84f72bac03aaf87ffb9e1cf1469a7"
+  },
+  "review_note_path": "outputs/reviews/twelfth_equation_audit_A_L2_3_full_spectrum.md",
+  "review_note_sha256": "a3eb75e62d2409df12dea2d8b05a755d7ad485f6403a2f0c2838403d7f7f974f",
+  "unresolved_findings": [
+    "局部通过式 (1)–(16) 的全整数真实尾等价、§6 的物理 Dirichlet 峰值与纯 O(1/N) 排除。§6 末段的首个全题缺口是冻结 sigma=3 族及一般 sigma>2 类的显式同域对数匹配。现有式 (2) 上界为 M_N^(2 sigma)/N，峰值下界为 M_N^4/N。",
+    "式 (2) 的全整数正底及冻结实例更强的平衡质量下界均成立。它们仍未与真实尾低包络的匹配上侧或尖锐端点闭合。"
+  ]
+}

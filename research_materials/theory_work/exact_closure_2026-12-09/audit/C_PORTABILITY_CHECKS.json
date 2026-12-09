@@ -1,0 +1,533 @@
+{
+  "purpose": "移植有限检查；双审来自原执行端。本文件记录四个有界只读命令的实际输出以及本次独立核对的账本引用。",
+  "date_utc": "2026-12-09",
+  "python": "3.12.16",
+  "source_register": {
+    "path": "work/plan/04_QUESTION_REGISTER.json",
+    "sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740"
+  },
+  "source_ledger": {
+    "path": "work/outputs/CLOSURE_LEDGER.json",
+    "sha256": "595fd756a85956447f0fe612523737e713b2da66aa223e6f50e6360f2fcfd7e4"
+  },
+  "source_states": {
+    "PROVED": 17,
+    "INTEGRATED": 1,
+    "CLASSIFIED": 3
+  },
+  "question_count": 21,
+  "directly_bound_unique_file_count": 65,
+  "review_binding_count": 42,
+  "unique_review_record_count": 18,
+  "checks": [
+    {
+      "command_from_work": [
+        "python",
+        "-B",
+        "outputs/checks/C1_true_first_hit_real_check.py"
+      ],
+      "portable_command_from_package_root": [
+        "python",
+        "-B",
+        "work/outputs/checks/C1_true_first_hit_real_check.py"
+      ],
+      "command_sha256": "f7e337190a65aca2983071a391a150ac7c09159b15dd2058de4afb8ba03c2e75",
+      "exit_code": 0,
+      "stdout": "t=1/2: N_true=4, real-coordinate trace and telescope verified.\nt=1/4: N_true=8, real-coordinate trace and telescope verified.\nAll nine angular finite trace boxes contain the independently computed real-basis boxes.\n",
+      "stderr": ""
+    },
+    {
+      "command_from_work": [
+        "python",
+        "-B",
+        "outputs/checks/C2_finite_N_certificate.py"
+      ],
+      "portable_command_from_package_root": [
+        "python",
+        "-B",
+        "work/outputs/checks/C2_finite_N_certificate.py"
+      ],
+      "command_sha256": "e7f014a908d27312fbf144bb673c6736ad6df3377f9fccdf53e9454fbd7a400a",
+      "exit_code": 0,
+      "stdout": "{\n  \"original_gamma_domain\": \"(0,1/3)\",\n  \"old_real_threshold_uniform_lower\": \"1088256/117649\",\n  \"old_partitions\": [\n    {\n      \"gamma\": \"(0,1/6]\",\n      \"length_lower\": \"1088256/117649\"\n    },\n    {\n      \"gamma\": \"[1/6,1/3)\",\n      \"length_lower\": \"10445688/343\"\n    }\n  ],\n  \"new_anchors\": {\n    \"U4\": \"96769236097/200000000000\",\n    \"U8\": \"61818037259/250000000000\"\n  },\n  \"new_real_sufficient_lengths\": {\n    \"1/2\": 4,\n    \"1/4\": 8\n  },\n  \"true_error_certificate_sha256\": \"6973e2c6317f430f5b087593a05a7f0c7b11996e802a6df49ea0159e396eebdf\"\n}\n\n",
+      "stderr": ""
+    },
+    {
+      "command_from_work": [
+        "python",
+        "-B",
+        "outputs/checks/C3_finite_N_certificate.py"
+      ],
+      "portable_command_from_package_root": [
+        "python",
+        "-B",
+        "work/outputs/checks/C3_finite_N_certificate.py"
+      ],
+      "command_sha256": "be3a31fc50140969eca277ca35ffb4b5d8366a5032a1f81495d600837618786d",
+      "exit_code": 0,
+      "stdout": "C3 rational moments and the sufficient integer verified\n",
+      "stderr": ""
+    },
+    {
+      "command_from_work": [
+        "python",
+        "-B",
+        "outputs/checks/C4_certificates.py"
+      ],
+      "portable_command_from_package_root": [
+        "python",
+        "-B",
+        "work/outputs/checks/C4_certificates.py"
+      ],
+      "command_sha256": "6a32bea99ec2b500d1041ef8e88c3c89386c80152bbc39d626837b3a407710c9",
+      "exit_code": 0,
+      "stdout": "Verified C4_phase_partition.json\nVerified C4_gap_certificates.json\n",
+      "stderr": ""
+    }
+  ],
+  "question_index": [
+    {
+      "id": "C1.X.1",
+      "state": "PROVED",
+      "frozen_contract_sha256": "2b14e5f455db1e5363fd878af8067ec5eba3f51faac6370ddb3d99ae6d30c84f",
+      "primary": "work/outputs/theory/C1_continuous_envelope.md",
+      "required": [
+        "work/outputs/theory/C1_continuous_envelope.md",
+        "work/outputs/checks/C1_continuous_certificate.json",
+        "work/outputs/checks/check_C1_continuous.py",
+        "work/outputs/checks/check_C1_continuous_independent.py"
+      ],
+      "review_records": {
+        "equation_audit": "work/outputs/reviews/fourth_equation_audit_C1_C2_current.json",
+        "adversarial_audit": "work/outputs/reviews/third_adversarial_audit.json"
+      }
+    },
+    {
+      "id": "C1.X.2",
+      "state": "PROVED",
+      "frozen_contract_sha256": "cb2780c1c8086923921b091d500b74b8511d0faf9b0babdb8b87268646b727da",
+      "primary": "work/outputs/theory/C1_continuous_envelope.md",
+      "required": [
+        "work/outputs/theory/C1_continuous_envelope.md",
+        "work/outputs/checks/C1_continuous_certificate.json",
+        "work/outputs/checks/check_C1_continuous.py",
+        "work/outputs/checks/check_C1_continuous_independent.py"
+      ],
+      "review_records": {
+        "equation_audit": "work/outputs/reviews/fourth_equation_audit_C1_C2_current.json",
+        "adversarial_audit": "work/outputs/reviews/third_adversarial_audit.json"
+      }
+    },
+    {
+      "id": "C1.X.3",
+      "state": "PROVED",
+      "frozen_contract_sha256": "8dc9a76d5b96c8ff04d13f3af31cebac4bd33848d079f135ebe01ce4e415c6fd",
+      "primary": "work/outputs/theory/C1_true_error_bounds.md",
+      "required": [
+        "work/outputs/theory/C1_actual_error.md",
+        "work/outputs/checks/C1_true_first_hit.py",
+        "work/outputs/checks/C1_true_first_hit.json",
+        "work/outputs/checks/C1_true_first_hit_real_check.py",
+        "work/outputs/theory/C1_true_error_bounds.md"
+      ],
+      "review_records": {
+        "equation_audit": "work/outputs/reviews/first_equation_audit.json",
+        "adversarial_audit": "work/outputs/reviews/first_adversarial_audit.json"
+      }
+    },
+    {
+      "id": "C1.X.4",
+      "state": "PROVED",
+      "frozen_contract_sha256": "ccf6a02f0a8f4e08680a0cddccae38588e08dc0fb299ab2804f3ea73d61e130e",
+      "primary": "work/outputs/theory/C1_efficiency_gap.md",
+      "required": [
+        "work/outputs/theory/C1_actual_error.md",
+        "work/outputs/checks/C1_true_first_hit.py",
+        "work/outputs/checks/C1_true_first_hit.json",
+        "work/outputs/checks/C1_true_first_hit_real_check.py",
+        "work/outputs/theory/C1_continuous_envelope.md",
+        "work/outputs/theory/C2_constants_finite_N.md",
+        "work/outputs/checks/C1_continuous_certificate.json",
+        "work/outputs/checks/C2_finite_N_certificate.json",
+        "work/outputs/checks/C1_register_binding_correction.json",
+        "work/outputs/theory/C1_efficiency_gap.md"
+      ],
+      "review_records": {
+        "equation_audit": "work/outputs/reviews/fourth_equation_audit_C1_X_4.json",
+        "adversarial_audit": "work/outputs/reviews/fourth_adversarial_audit_C1.X.4.json"
+      }
+    },
+    {
+      "id": "C2.1",
+      "state": "PROVED",
+      "frozen_contract_sha256": "621be170ed7d6a8671786e964095dcefe8918cfe9c228bfc0c6ec61aa6b7d0cc",
+      "primary": "work/outputs/theory/C2_differences.md",
+      "required": [
+        "work/outputs/theory/C2_differences.md",
+        "work/outputs/checks/C2_weights_and_remainders.json",
+        "work/outputs/checks/check_C2_weights_and_remainders.py"
+      ],
+      "review_records": {
+        "equation_audit": "work/outputs/reviews/fourth_equation_audit_C2_1.json",
+        "adversarial_audit": "work/outputs/reviews/fourth_adversarial_audit.json"
+      }
+    },
+    {
+      "id": "C2.2",
+      "state": "PROVED",
+      "frozen_contract_sha256": "63bed07ad0a860cde6adcd8535356c46c309328c6518afce6b8a66c9123bc1d0",
+      "primary": "work/outputs/theory/C2_spectral_tail.md",
+      "required": [
+        "work/outputs/theory/C2_spectral_tail.md",
+        "work/outputs/theory/C2.md"
+      ],
+      "review_records": {
+        "equation_audit": "work/outputs/reviews/fifth_equation_audit_C2_new_pass.json",
+        "adversarial_audit": "work/outputs/reviews/sixth_adversarial_audit_C2_new.json"
+      }
+    },
+    {
+      "id": "C2.3-old",
+      "state": "PROVED",
+      "frozen_contract_sha256": "9aa7f3df87ec27881dfe37e1ee0beb189ae519177c3090de2e3d318d9a149c76",
+      "primary": "work/outputs/theory/C2_endpoints.md",
+      "required": [
+        "work/outputs/theory/C2_endpoints.md",
+        "work/outputs/theory/C2_spectral_tail.md",
+        "work/outputs/theory/C2.md"
+      ],
+      "review_records": {
+        "equation_audit": "work/outputs/reviews/fifth_equation_audit_C2_new_pass.json",
+        "adversarial_audit": "work/outputs/reviews/sixth_adversarial_audit_C2_new.json"
+      }
+    },
+    {
+      "id": "C2.3-finite",
+      "state": "PROVED",
+      "frozen_contract_sha256": "e08a071c860d48fdb05e97ae8db4ffc4c1b329e4215cc7337427dd840be4bc40",
+      "primary": "work/outputs/theory/C2_endpoints.md",
+      "required": [
+        "work/outputs/theory/C2_endpoints.md",
+        "work/outputs/theory/C2_spectral_tail.md",
+        "work/outputs/theory/C2.md"
+      ],
+      "review_records": {
+        "equation_audit": "work/outputs/reviews/fifth_equation_audit_C2_new_pass.json",
+        "adversarial_audit": "work/outputs/reviews/sixth_adversarial_audit_C2_new.json"
+      }
+    },
+    {
+      "id": "C2.3-limit",
+      "state": "PROVED",
+      "frozen_contract_sha256": "883f977da7af808fdfbd08a8def27bb30350808d92e7b77571fd5650fcc58212",
+      "primary": "work/outputs/theory/C2_endpoints.md",
+      "required": [
+        "work/outputs/theory/C2_endpoints.md",
+        "work/outputs/theory/C2_spectral_tail.md",
+        "work/outputs/theory/C2.md"
+      ],
+      "review_records": {
+        "equation_audit": "work/outputs/reviews/fifth_equation_audit_C2_new_pass.json",
+        "adversarial_audit": "work/outputs/reviews/sixth_adversarial_audit_C2_new.json"
+      }
+    },
+    {
+      "id": "C2.4",
+      "state": "PROVED",
+      "frozen_contract_sha256": "ba237eec880fb1e47c0ec567e5addf1cb0ee34b72d4cfc5f9fc63c6f03c51abd",
+      "primary": "work/outputs/theory/C2_constants_finite_N.md",
+      "required": [
+        "work/outputs/theory/C2_constants_finite_N.md",
+        "work/outputs/checks/C2_finite_N_certificate.py",
+        "work/outputs/checks/C2_finite_N_certificate.json",
+        "work/outputs/checks/C1_true_first_hit.json"
+      ],
+      "review_records": {
+        "equation_audit": "work/outputs/reviews/fourth_equation_audit_C1_C2_current.json",
+        "adversarial_audit": "work/outputs/reviews/third_adversarial_audit.json"
+      }
+    },
+    {
+      "id": "C2.6",
+      "state": "PROVED",
+      "frozen_contract_sha256": "b5f47a730eef68e82f7a82bbee2c91f60d01cbc10732f4002ab4a332ff3bffa2",
+      "primary": "work/outputs/theory/C2_sharpness.md",
+      "required": [
+        "work/outputs/theory/C2_sharpness.md",
+        "work/outputs/theory/C3_spectral_conditions.md",
+        "work/outputs/theory/C3.md",
+        "work/outputs/theory/C2_logarithmic_sharpness_bounds.md",
+        "work/outputs/theory/C2_cumulative_actual_error.md",
+        "work/outputs/theory/C2_discounted_second_moment.md",
+        "work/outputs/theory/C2_cumulative_leading_term.md",
+        "work/outputs/theory/C2_pointwise_radial_envelope.md",
+        "work/outputs/theory/C2_radial_gap_Jensen_lower.md",
+        "work/outputs/checks/C2_pointwise_radial_weights.py",
+        "work/outputs/checks/C2_pointwise_radial_weights_certificate.json",
+        "work/outputs/checks/C2_pointwise_radial_lower_envelope.md"
+      ],
+      "review_records": {
+        "equation_audit": "work/outputs/reviews/tenth_equation_audit_C2_6_true_envelopes.json",
+        "adversarial_audit": "work/outputs/reviews/tenth_adversarial_audit_C2_6_true_envelopes.json"
+      }
+    },
+    {
+      "id": "C3.1",
+      "state": "PROVED",
+      "frozen_contract_sha256": "4b71c420d96ba6ba2833f95b0c71bf3dde0db7f8ecb7465cfcc59f596c9bbd86",
+      "primary": "work/outputs/theory/C3_distribution_family.md",
+      "required": [
+        "work/outputs/theory/C3_distribution_family.md",
+        "work/outputs/checks/C3_parameter_schema.json",
+        "work/outputs/checks/C3_finite_N_certificate.py",
+        "work/outputs/checks/C3_finite_N_certificate.json"
+      ],
+      "review_records": {
+        "equation_audit": "work/outputs/reviews/fifth_equation_audit_C3.json",
+        "adversarial_audit": "work/outputs/reviews/fifth_adversarial_audit_C3.json"
+      }
+    },
+    {
+      "id": "C3.2",
+      "state": "PROVED",
+      "frozen_contract_sha256": "3c53bb9f55eb0835473b943521ca62119ea1abee5a9fcf8d62c48d1a736ba85a",
+      "primary": "work/outputs/theory/C3_spectral_conditions.md",
+      "required": [
+        "work/outputs/theory/C3_spectral_conditions.md",
+        "work/outputs/checks/C3_parameter_schema.json",
+        "work/outputs/checks/C3_finite_N_certificate.py",
+        "work/outputs/checks/C3_finite_N_certificate.json"
+      ],
+      "review_records": {
+        "equation_audit": "work/outputs/reviews/fifth_equation_audit_C3.json",
+        "adversarial_audit": "work/outputs/reviews/fifth_adversarial_audit_C3.json"
+      }
+    },
+    {
+      "id": "C3.3",
+      "state": "PROVED",
+      "frozen_contract_sha256": "5c45bec41a1c42e595421c4b1f4d1cfa58b8cccad7db4796a391e67a91b9cecc",
+      "primary": "work/outputs/theory/C3.md",
+      "required": [
+        "work/outputs/theory/C3.md",
+        "work/outputs/checks/C3_parameter_schema.json",
+        "work/outputs/checks/C3_finite_N_certificate.py",
+        "work/outputs/checks/C3_finite_N_certificate.json"
+      ],
+      "review_records": {
+        "equation_audit": "work/outputs/reviews/fifth_equation_audit_C3.json",
+        "adversarial_audit": "work/outputs/reviews/fifth_adversarial_audit_C3.json"
+      }
+    },
+    {
+      "id": "C3.4",
+      "state": "PROVED",
+      "frozen_contract_sha256": "820e1016df9e2b6fb4fb79b7574964e05dc79d356445456d50dbcf22f3d6702f",
+      "primary": "work/outputs/theory/C3_boundaries.md",
+      "required": [
+        "work/outputs/theory/C3_boundaries.md",
+        "work/outputs/checks/C3_parameter_schema.json",
+        "work/outputs/checks/C3_finite_N_certificate.py",
+        "work/outputs/checks/C3_finite_N_certificate.json"
+      ],
+      "review_records": {
+        "equation_audit": "work/outputs/reviews/fifth_equation_audit_C3.json",
+        "adversarial_audit": "work/outputs/reviews/fifth_adversarial_audit_C3.json"
+      }
+    },
+    {
+      "id": "C4.0",
+      "state": "INTEGRATED",
+      "frozen_contract_sha256": "f1fbfabe0092d889b30ed0c331e256b52b5cd803b9b5c14b61600aeef5097034",
+      "primary": "work/outputs/theory/C4_established_shells.md",
+      "required": [
+        "work/outputs/theory/C4_radial_interface.md",
+        "work/outputs/theory/C4_irregular_regions.md",
+        "work/outputs/theory/C4_critical.md",
+        "work/outputs/theory/C4.md",
+        "work/outputs/theory/C4_dynamic_bridge.md",
+        "work/outputs/checks/C4_certificates.py",
+        "work/outputs/checks/C4_phase_partition.json",
+        "work/outputs/checks/C4_gap_certificates.json",
+        "work/outputs/theory/C4_established_shells_addendum.md",
+        "work/outputs/theory/C4_established_shells.md"
+      ],
+      "review_records": {
+        "equation_audit": "work/outputs/reviews/third_equation_audit_C4_0.json",
+        "adversarial_audit": "work/outputs/reviews/third_adversarial_audit_C4.0.json"
+      }
+    },
+    {
+      "id": "C4.1",
+      "state": "PROVED",
+      "frozen_contract_sha256": "9da5fe8661b9d144310e4cfe8b90a3ebbef0ad9bdf0c789bdb9a184e0cef1436",
+      "primary": "work/outputs/theory/C4_radial_interface.md",
+      "required": [
+        "work/outputs/theory/C4_established_shells.md",
+        "work/outputs/theory/C4_irregular_regions.md",
+        "work/outputs/theory/C4_critical.md",
+        "work/outputs/theory/C4.md",
+        "work/outputs/theory/C4_dynamic_bridge.md",
+        "work/outputs/checks/C4_certificates.py",
+        "work/outputs/checks/C4_phase_partition.json",
+        "work/outputs/checks/C4_gap_certificates.json",
+        "work/outputs/theory/C4_radial_interface.md"
+      ],
+      "review_records": {
+        "equation_audit": "work/outputs/reviews/second_equation_audit_C4.json",
+        "adversarial_audit": "work/outputs/reviews/second_adversarial_audit_C4.json"
+      }
+    },
+    {
+      "id": "C4.2",
+      "state": "CLASSIFIED",
+      "frozen_contract_sha256": "9d07736ab67e1b1e62e49a64ea90bf025d7d03c7e251fac5d1fb0182ac0616de",
+      "primary": "work/outputs/theory/C4_irregular_regions.md",
+      "required": [
+        "work/outputs/theory/C4_established_shells.md",
+        "work/outputs/theory/C4_radial_interface.md",
+        "work/outputs/theory/C4_critical.md",
+        "work/outputs/theory/C4.md",
+        "work/outputs/theory/C4_dynamic_bridge.md",
+        "work/outputs/checks/C4_certificates.py",
+        "work/outputs/checks/C4_phase_partition.json",
+        "work/outputs/checks/C4_gap_certificates.json",
+        "work/outputs/theory/C4_irregular_regions.md"
+      ],
+      "review_records": {
+        "equation_audit": "work/outputs/reviews/second_equation_audit_C4.json",
+        "adversarial_audit": "work/outputs/reviews/second_adversarial_audit_C4.json"
+      }
+    },
+    {
+      "id": "C4.3",
+      "state": "CLASSIFIED",
+      "frozen_contract_sha256": "44082807862958c71bb52e701dd0f1c9bad9cbd823a31ea92c517e433e3e19d4",
+      "primary": "work/outputs/theory/C4_critical.md",
+      "required": [
+        "work/outputs/theory/C4_established_shells.md",
+        "work/outputs/theory/C4_radial_interface.md",
+        "work/outputs/theory/C4_irregular_regions.md",
+        "work/outputs/theory/C4.md",
+        "work/outputs/theory/C4_dynamic_bridge.md",
+        "work/outputs/checks/C4_certificates.py",
+        "work/outputs/checks/C4_phase_partition.json",
+        "work/outputs/checks/C4_gap_certificates.json",
+        "work/outputs/theory/C4_critical.md"
+      ],
+      "review_records": {
+        "equation_audit": "work/outputs/reviews/second_equation_audit_C4.json",
+        "adversarial_audit": "work/outputs/reviews/second_adversarial_audit_C4.json"
+      }
+    },
+    {
+      "id": "C4.4",
+      "state": "CLASSIFIED",
+      "frozen_contract_sha256": "2a92d396fb2213f10222e5c24e6f7c92c27c7c14ae73e51e91aaa9d96596696a",
+      "primary": "work/outputs/theory/C4.md",
+      "required": [
+        "work/outputs/theory/C4_established_shells.md",
+        "work/outputs/theory/C4_radial_interface.md",
+        "work/outputs/theory/C4_irregular_regions.md",
+        "work/outputs/theory/C4_critical.md",
+        "work/outputs/theory/C4_dynamic_bridge.md",
+        "work/outputs/checks/C4_certificates.py",
+        "work/outputs/checks/C4_phase_partition.json",
+        "work/outputs/checks/C4_gap_certificates.json",
+        "work/outputs/theory/C4.md"
+      ],
+      "review_records": {
+        "equation_audit": "work/outputs/reviews/second_equation_audit_C4.json",
+        "adversarial_audit": "work/outputs/reviews/second_adversarial_audit_C4.json"
+      }
+    },
+    {
+      "id": "C4.5",
+      "state": "PROVED",
+      "frozen_contract_sha256": "7aa8893dd2ce3770fc35c1d5f437c65a91d2f3d78267158481865bbdf6abefe3",
+      "primary": "work/outputs/theory/C4_dynamic_bridge.md",
+      "required": [
+        "work/outputs/theory/C4_established_shells.md",
+        "work/outputs/theory/C4_radial_interface.md",
+        "work/outputs/theory/C4_irregular_regions.md",
+        "work/outputs/theory/C4_critical.md",
+        "work/outputs/theory/C4.md",
+        "work/outputs/checks/C4_certificates.py",
+        "work/outputs/checks/C4_phase_partition.json",
+        "work/outputs/checks/C4_gap_certificates.json",
+        "work/outputs/theory/C4_dynamic_bridge.md"
+      ],
+      "review_records": {
+        "equation_audit": "work/outputs/reviews/second_equation_audit_C4.json",
+        "adversarial_audit": "work/outputs/reviews/second_adversarial_audit_C4.json"
+      }
+    }
+  ],
+  "directly_bound_file_sha256": {
+    "work/outputs/checks/C1_continuous_certificate.json": "29b7370d01aa6377507eabfb3e4099a8f90c7e0c866824f9930a3f4b5a4b4b83",
+    "work/outputs/checks/C1_register_binding_correction.json": "0fd9beb560e83809714de842a1e70bebbad94bdd82bfbee1761e5e257181b6a5",
+    "work/outputs/checks/C1_true_first_hit.json": "6973e2c6317f430f5b087593a05a7f0c7b11996e802a6df49ea0159e396eebdf",
+    "work/outputs/checks/C1_true_first_hit.py": "f74ff35b86f5ca9d38864b0519b8368c439949b34c3befb9e77f23c874ad39b6",
+    "work/outputs/checks/C1_true_first_hit_real_check.py": "f7e337190a65aca2983071a391a150ac7c09159b15dd2058de4afb8ba03c2e75",
+    "work/outputs/checks/C2_finite_N_certificate.json": "9f2ead134ebe4d1d6bddf97b3b3abec84ce0ae4f409bbad6b0f58c9a048e31ac",
+    "work/outputs/checks/C2_finite_N_certificate.py": "e7f014a908d27312fbf144bb673c6736ad6df3377f9fccdf53e9454fbd7a400a",
+    "work/outputs/checks/C2_pointwise_radial_lower_envelope.md": "fd7e23a2c3c0efac99611e1cf69f0da3ed3e77322232b0b664288bac1fc0b793",
+    "work/outputs/checks/C2_pointwise_radial_weights.py": "e88c96f82fc0222abdf4cca4ed62eaaa89b21e82fda346aa5390739276939188",
+    "work/outputs/checks/C2_pointwise_radial_weights_certificate.json": "9f50cda5dec65b9f7dc80ae7f377fab8cfa5a8037cbbf9d41392fedd32d4d8a3",
+    "work/outputs/checks/C2_weights_and_remainders.json": "bba463166bf6fd27b026e2f70cf50de3aeed515bb6eaccd98962425c08d34233",
+    "work/outputs/checks/C3_finite_N_certificate.json": "2cada53a85af89eab0c37f16ea7bbe6c9eb7d2d3cd9fd0497b8a3d2e1972a7a8",
+    "work/outputs/checks/C3_finite_N_certificate.py": "be3a31fc50140969eca277ca35ffb4b5d8366a5032a1f81495d600837618786d",
+    "work/outputs/checks/C3_parameter_schema.json": "1262e4abb97461f1bf8c3adfd81ab603166cc6b11491c87f305673eebc66a5c1",
+    "work/outputs/checks/C4_certificates.py": "6a32bea99ec2b500d1041ef8e88c3c89386c80152bbc39d626837b3a407710c9",
+    "work/outputs/checks/C4_gap_certificates.json": "5c8e4539b516e6b769a079616b67211ae5198471ceeb99b00d10678016d2d713",
+    "work/outputs/checks/C4_phase_partition.json": "32db06f2ec2d43a60462b0de8ce1c6e59a95af69cccde1e537a71bd454e6c163",
+    "work/outputs/checks/check_C1_continuous.py": "5bee32eabcff535a1051786e9fec90c9e346235ca46b62bc9b6d3d3e4db79cc2",
+    "work/outputs/checks/check_C1_continuous_independent.py": "e96dd16176a2307a2f6fed954e1f8fd216f3db427ec855f6b559b73ad776a48e",
+    "work/outputs/checks/check_C2_weights_and_remainders.py": "ff27ba4cff6d0d58976a0c64560daff47c7efb1c07662494adb89424753bcd2c",
+    "work/outputs/reviews/fifth_adversarial_audit_C3.json": "44faddf0d9f61992e0a886235ceb0fb896717d14410c1b6decf9b13d57efddc4",
+    "work/outputs/reviews/fifth_equation_audit_C2_new_pass.json": "95fa3f46040ad0ab300bbfa59409a487b2392fe365ac577805d11d210adac921",
+    "work/outputs/reviews/fifth_equation_audit_C3.json": "b65b2806ebc1ad1847482a8d5308c773bb8e83b08cf281e8dcd4a71b8a3e7841",
+    "work/outputs/reviews/first_adversarial_audit.json": "7f58969912e9fefe4ac3d42acf9b1b76a0e48f318890fdaea3fdaa0a628e11c2",
+    "work/outputs/reviews/first_equation_audit.json": "1b4cc9b28960ad326adb1f76dd0c5246d6de34a584599ca2ee1300144d6c5ddd",
+    "work/outputs/reviews/fourth_adversarial_audit.json": "6ce569d705df334c6de525ce430d09770efcddcc6a079a13d9c487990ba9fd3e",
+    "work/outputs/reviews/fourth_adversarial_audit_C1.X.4.json": "7a6b0625fdd63eba741f56ded9ecc5ba8f985eeed981b3ecc125983c0c7e66cf",
+    "work/outputs/reviews/fourth_equation_audit_C1_C2_current.json": "b92d711b6ab8de8a66f0a948efa3119904384366ead23efa5b40c4126958f9ab",
+    "work/outputs/reviews/fourth_equation_audit_C1_X_4.json": "53c8e0dab9bd2c7390a0d2b786595f6f3f5a3d8463bdd77b7dd359770657c7b3",
+    "work/outputs/reviews/fourth_equation_audit_C2_1.json": "ec8d70349f793f62d76ef46b29e47880e2894560461fe9f427b267f9520ec21c",
+    "work/outputs/reviews/second_adversarial_audit_C4.json": "3cb4273fd9407ed8f756a2d9291d2d4ea58597e2fe48b1a593bea05bb58564cc",
+    "work/outputs/reviews/second_equation_audit_C4.json": "30a3544386c707fe8501360ed8fc49b8badb021bc994613ddec7d16f8bce43e9",
+    "work/outputs/reviews/sixth_adversarial_audit_C2_new.json": "f2657136361c54170e4c6edaedf9f769b8667dc8600d4783ad7305d924072b8d",
+    "work/outputs/reviews/tenth_adversarial_audit_C2_6_true_envelopes.json": "14d6cab6cf66f73e674623813a344909bddaaa25ad66001ce964322ac2ca5da7",
+    "work/outputs/reviews/tenth_equation_audit_C2_6_true_envelopes.json": "fcbb946f8be055e5cac7da4069658e4011fba5a63ebc542b07684d468f9d9602",
+    "work/outputs/reviews/third_adversarial_audit.json": "6faf2d1558046bd0aa3272c4ed8930a0ec2016a95a39aa26888b4fda36e8011d",
+    "work/outputs/reviews/third_adversarial_audit_C4.0.json": "9469833d176546a8c7de1de3d25fa55102058066dfeeabcf100ee3f4fa6ebd7e",
+    "work/outputs/reviews/third_equation_audit_C4_0.json": "2eed01788376e15790045654e7f8e754a757bb187ed5a4125a7fa42aea76bf42",
+    "work/outputs/theory/C1_actual_error.md": "9c9b6a8945c02262a8168e1fc06c43bdd2374e5c450e13c40b0cc1f2d344931d",
+    "work/outputs/theory/C1_continuous_envelope.md": "3445fba62b7c823bcd731bf18fed3b539c307d02bc22783e71c0e80ccc421573",
+    "work/outputs/theory/C1_efficiency_gap.md": "99a289e33f6502cdfc561805b0187e26518045e97e13ba3d0dd2b14e782bd195",
+    "work/outputs/theory/C1_true_error_bounds.md": "cff0462c3625854da29c96f3100cfb42de12858798b1c6020af17b948e5cf7bd",
+    "work/outputs/theory/C2.md": "09fb39d0b0465e0bb2883548fcfb336411478d75d3f5b02b80a21f383f6411ed",
+    "work/outputs/theory/C2_constants_finite_N.md": "7fcabe752d5a506bc040c14934463344305d185ca70302f7220b8964a1fc9884",
+    "work/outputs/theory/C2_cumulative_actual_error.md": "0e0b26664122571df40dbd2bdb9f6c99a7df59d31f56a2d339df888e883355a5",
+    "work/outputs/theory/C2_cumulative_leading_term.md": "ea842f702771aa0227ccbcf179859717c999fd73d6c5971f5e7ab4218afdac77",
+    "work/outputs/theory/C2_differences.md": "19ae16ce9310c0bff5a2eec4da0d42b271c336309c20126aba18b5c85badfc01",
+    "work/outputs/theory/C2_discounted_second_moment.md": "3fea92119026dbd7a0a012425f62a0e05b0932c81740751053439de0afa438bc",
+    "work/outputs/theory/C2_endpoints.md": "525b246ace0339813d34a5d1df6ece735160ebb3a7dd151002f0f21891f358ad",
+    "work/outputs/theory/C2_logarithmic_sharpness_bounds.md": "dd6a15e17711836f4fd9216709f038aeab74f72fe92ef0d8230c70de8251b3ee",
+    "work/outputs/theory/C2_pointwise_radial_envelope.md": "ce1cb428ac0da83130b69a04778eecec57315cea644b61c5dcf02534bfb24d60",
+    "work/outputs/theory/C2_radial_gap_Jensen_lower.md": "a635100df02b032276e9ac2166aad423f0a42378e6bc50d26b5e582606d83d6d",
+    "work/outputs/theory/C2_sharpness.md": "ba6e0376150e07f877a06605045bfee6b60b4a7366620930159955b4e193f184",
+    "work/outputs/theory/C2_spectral_tail.md": "5431f0ae5c6ea20ac5de24d934e374f7cd2edef36cd8a8d300f6f212ae9ecba5",
+    "work/outputs/theory/C3.md": "b96e2ed03b986c872513b894eb8373f9dc2b0e9fa26744cfbfb9ab9572c21842",
+    "work/outputs/theory/C3_boundaries.md": "fc16a0a8f72ba7514c732b07e126790894f5a5987d511d954660526bdf0f212a",
+    "work/outputs/theory/C3_distribution_family.md": "a21eecab1f7e0d60f477092557ccb39c110845f017e5fd900686417aa0fcf957",
+    "work/outputs/theory/C3_spectral_conditions.md": "d39616f4e8a359b3837b8b6c9ed9ccdc016a36ecd099415ee034fe90662670f9",
+    "work/outputs/theory/C4.md": "779ef79603dfceff3d53adbbe95906943be87e00887d53ab9f9a2bb9283420a9",
+    "work/outputs/theory/C4_critical.md": "84327517763442314a87df1c38654a02e15c2bf2b39b224dcdfc0d8d9f33fe46",
+    "work/outputs/theory/C4_dynamic_bridge.md": "f21efc7b987dde6b9f7b7e48222428ca61a4edda3284159951929caebf03aa72",
+    "work/outputs/theory/C4_established_shells.md": "81f04bf2c693d18a3837880c80f0a45b17b19b4ebe464f2ddd4a4a4e78f713e6",
+    "work/outputs/theory/C4_established_shells_addendum.md": "4d7c888b1d466b2bcd790f968c5adb791dc55f23b75d1c575b2297518ec40447",
+    "work/outputs/theory/C4_irregular_regions.md": "8e2531267769128f2cdc2953ee0f0a9297fae6a1fe8c3902119031596c6f28e1",
+    "work/outputs/theory/C4_radial_interface.md": "77a40257552e2170bae76d61b740af5197621df8f51eee445d7f113246bb78d0"
+  }
+}

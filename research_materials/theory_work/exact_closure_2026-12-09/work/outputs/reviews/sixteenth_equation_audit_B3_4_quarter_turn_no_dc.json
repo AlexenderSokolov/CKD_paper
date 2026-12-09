@@ -1,0 +1,27 @@
+{
+  "reviewer_id": "chat_aec7cec1-1625-9e6b-8d47-866d5fe21bc6",
+  "review_role": "equation_audit",
+  "author_id": "chat_2cb37310-a5a6-49fd-b3a9-de6b086abaab",
+  "verdict": "NEEDS_REVISION",
+  "child_verdict": "PASS",
+  "independence_confirmed": true,
+  "answers_original_contract": false,
+  "covered_questions": {
+    "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d"
+  },
+  "project_head": "da55a1387b638aecd6501b41c5520513ee90014c",
+  "register_sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+  "input_manifest_sha256": "e5210bcbf49cb1ec7215028072902eba50575c0acc93a85b339c6b5ae922d02d",
+  "reviewed_artifacts": {
+    "outputs/theory/B3_source_quarter_turn_no_dc.md": "d50ac5061492870ce8c3b7768196fa3d8fa675323590b4708e3ae5956516d16c",
+    "outputs/theory/B3.md": "a41a264bea87cf6954be8ecaa331d607b9d7aeb365e8cd23eb1091a2635702ac",
+    "outputs/checks/B3_source_necessity.md": "76a8e9328c9a3c7ea6c909bee40ac1bcd0f7537347a1a63d0376217f27abce0e",
+    "outputs/theory/B3_source_nonconstant_depth_threshold.md": "e67385a786359d778e08286f166dfa078181e836a803ea039bc2718c2f61a5a5"
+  },
+  "review_note_path": "outputs/reviews/sixteenth_equation_audit_B3_4_quarter_turn_no_dc.md",
+  "review_note_sha256": "7f4ec22c4475e43e7c265c578f2d127c74721cf17cce03514b42bafca17b8003",
+  "unresolved_findings": [
+    "The zero-DC physical quarter-turn source subtheorem passes for fixed positive b and gamma, including all positive sublinear integer paths and the rounded critical linear path.",
+    "The full source depth classification over other rotations, multifrequency and general metrics, and the separate matched-row physical necessity, are outside this receipt."
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "reviewer_id": "chat_ddf639ce-0557-1558-dd10-3d5870bcd20f",
+  "review_role": "equation_audit",
+  "verdict": "NEEDS_REVISION",
+  "independence_confirmed": true,
+  "answers_original_contract": false,
+  "covered_questions": {
+    "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+    "B3.3-universal": "3d003ec22cbfb9d3a729f3c676b6c9029aac6f397fbe7f35bca73ed201190ae1"
+  },
+  "reviewed_artifacts": {
+    "outputs/theory/B_SOURCE_MATCHEDROW.md": "0ebb6d8f12090aa0ccb5030043d1bd55728cc732e1ea5f1530b8379ede44d44b",
+    "outputs/checks/B3_source_necessity.md": "76a8e9328c9a3c7ea6c909bee40ac1bcd0f7537347a1a63d0376217f27abce0e",
+    "outputs/reviews/second_equation_audit_check.py": "4d71a5a2a8180c98f1ae1411ddcc3cef2fcbb115fdf49be46bb8a0af71a02157"
+  },
+  "review_note_path": "outputs/reviews/second_equation_audit.md",
+  "review_note_sha256": "5ea12ef579536a9ba8c2eeb04c8e78df34bd64be3213a94d82ac5326c35b2c94",
+  "unresolved_findings": [
+    "B3.4: 常值 source 的 T-1 必要性和 matched row 的末槽慢模态通过。首缺非退化物理轨道上带符号的路径和及与 r_T^* 的相消界。",
+    "B3.3-universal: source 固定常值反例通过，首缺 matched row 在同域的任意联合路径判定。两个完整合同仍为 PARTIAL。"
+  ]
+}

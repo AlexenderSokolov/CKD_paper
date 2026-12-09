@@ -1,0 +1,28 @@
+{
+  "source_date": "2026-12-06",
+  "repository": "https://github.com/AlexenderSokolov/CKD_paper",
+  "repository_baseline_commit": "750cd0f4eb2560881828513a13d74d93779d0516",
+  "prior_theory_commit": "761c1880536f94b68d014fdf7ab9cdd5c0030eb8",
+  "preparation_parent_commit": "750cd0f4eb2560881828513a13d74d93779d0516",
+  "plan_notion_url": "https://app.notion.com/p/426b41f6f15281e68403f10131caccf0",
+  "inputs": [
+    {
+      "path": "inputs/01_CKD_Noiseless_Swarm_Plan.md",
+      "sha256": "6cf526a5692390179e5346173c35464db15b51d0107846370b4b608bf27545fd"
+    },
+    {
+      "path": "inputs/02_CKD_Current_Theory_Snapshot.md",
+      "sha256": "a379e346ecbb4bbd0a8438878cccb690bca90c32a13728bb4d8278cec23d7943"
+    }
+  ],
+  "archived_reports_at_baseline": [
+    {
+      "path": "research_materials/external_reviews/2026-12-06/01_Gemini_CKD_Theory_Convergence.docx",
+      "sha256": "9c0f6cc1630fac2c2acd0b7998d37c0974fcc01ab25bebae3004b9da82e880ab"
+    },
+    {
+      "path": "research_materials/external_reviews/2026-12-06/02_CKD_Mathematical_Review_Full.md",
+      "sha256": "78514d7bdfa76b40eef2372d707fc026b7ce4a62bd783c721db539ef490d24e0"
+    }
+  ]
+}

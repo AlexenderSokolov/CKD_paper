@@ -1,0 +1,657 @@
+{
+  "package_id": "CKD_EXACT_CLOSURE_2026-12-07",
+  "phase": "STOPPED_USER_STAGE_HANDOFF",
+  "overall_status": "INCOMPLETE",
+  "user_caps": {
+    "time_limit_minutes": null,
+    "token_limit": null,
+    "model_spend_limit_usd": null,
+    "compute_spend_limit_usd": null
+  },
+  "loaded_platform_version": "0.2.32",
+  "git_project_baseline": "da55a1387b638aecd6501b41c5520513ee90014c",
+  "artifact_root": "E:/openresearch/files/ckd-paper/CKD_EXACT_CLOSURE_2026-12-07",
+  "historical_artifact_root": "C:/Users/20600/.local/share/openresearch/files/ckd-paper/CKD_EXACT_CLOSURE_2026-12-07",
+  "closeout": {
+    "instruction_ref": "msg_10e3e6b1",
+    "scope": "本阶段本地机械归档并停止；原完整合同仍未闭合。",
+    "stop_receipts": "outputs/STOP_RECEIPTS.json",
+    "run_index": "outputs/closeout/runtime/RUN_INDEX.json",
+    "source_index": "outputs/closeout/runtime/RUN_SOURCES.json",
+    "board_history": "outputs/closeout/runtime/BOARD_HISTORY.json",
+    "handoff": "outputs/FINAL_REPORT.md",
+    "open_items": "outputs/OPEN_ITEMS.md",
+    "automatic_resume": false
+  },
+  "archive_sha256": "9647a46320667dba2dacace6caf7111c01391b5d32f037833a597231867c9654",
+  "package_manifest_sha256": "e5210bcbf49cb1ec7215028072902eba50575c0acc93a85b339c6b5ae922d02d",
+  "register_sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+  "verification": {
+    "frozen_files": 268,
+    "core_files": 20,
+    "synthetic_gate_cases": 26,
+    "synthetic_package_cases": 4
+  },
+  "compute": {
+    "project_default": "local",
+    "custom_instructions_empty": true,
+    "active_new_runs": 0
+  },
+  "native_swarm": {
+    "proposal_title": "CKD 精确理论｜62 项完整闭合",
+    "proposal_readback": {
+      "title": "CKD 精确理论｜62 项完整闭合",
+      "agents": [
+        {
+          "model": "gpt-6.2-sol",
+          "count": 3,
+          "effort": "high",
+          "role": "Tends to be good at rigorous dynamics, exact certificates, and independent audits"
+        }
+      ],
+      "backend": "local_job",
+      "max_concurrent_runs": 2,
+      "time_limit_minutes": null,
+      "model_spend_limit_usd": null,
+      "compute_spend_limit_usd": null,
+      "raw_readback": "Updated the open Swarm proposal card \"CKD 精确理论｜62 项完整闭合\" in place.\n- Roster (3 agents): 3x gpt-6.2-sol (high) via codex\n- Compute: local_job (2 max concurrent)\n- Time limit: none\n- Agent spend limit: none\n- Compute spend limit: none\n\nThe user can review/tweak it and click Start swarm, or ask you to change anything. Calling `propose_swarm` again edits this same card in place (all fields: title, goal, kickoffNotes, agents, computeBackend, maxConcurrentRuns, timeLimitMinutes, spendLimitUsd, computeSpendLimitUsd, autoPostRuns, assignReviewers)."
+    },
+    "launch": "RUNNING",
+    "actual_run_config": {
+      "id": "swarm_e18c4e43-23d8-483a-ade5-2e7885e31680",
+      "session_id": "chat_c5e138ec-915b-4626-a9dc-37a9de3e1394",
+      "title": "CKD 精确理论｜62 项完整闭合",
+      "status": "running",
+      "started_at": 1796705982432,
+      "ends_at": null,
+      "companion_session_id": "chat_2cb37310-a5a6-49fd-b3a9-de6b086abaab",
+      "checkin_interval_ms": 3600000,
+      "checkin_paused": 0,
+      "next_checkin_at": 1796709582432,
+      "last_checkin_at": null,
+      "config": {
+        "computeBackend": "local_job",
+        "maxConcurrentRuns": 2,
+        "autoPostRuns": true,
+        "assignReviewers": true,
+        "allowModelSwap": true
+      },
+      "config_field_names": [
+        "agents",
+        "allowModelSwap",
+        "assignReviewers",
+        "autoPostRuns",
+        "computeBackend",
+        "kickoffNotes",
+        "maxConcurrentRuns"
+      ],
+      "members": [
+        {
+          "session_id": "chat_0d5643c9-f354-4eee-b085-c30986c72233",
+          "name": "quartz",
+          "harness": "codex",
+          "model": "gpt-6.2-sol",
+          "reasoning_level": "high",
+          "status_line": "入场核验完成，62 项合同匹配，等待 Director 确认精确派单",
+          "last_read_post_id": 158,
+          "last_woken_post_id": 153
+        },
+        {
+          "session_id": "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d",
+          "name": "prism",
+          "harness": "codex",
+          "model": "gpt-6.2-sol",
+          "reasoning_level": "high",
+          "status_line": "本机计算可用；B2.1 四相位非圆核见证待派单确认",
+          "last_read_post_id": 158,
+          "last_woken_post_id": 153
+        },
+        {
+          "session_id": "chat_c3b3d7f3-0f3a-4ed4-9039-55477d1586c6",
+          "name": "cobalt",
+          "harness": "codex",
+          "model": "gpt-6.2-sol",
+          "reasoning_level": "high",
+          "status_line": "认领 1 次 C4.3 临界壳 p=2 的 64 项有限前缀核验；C2.1 作者派单仍待确认",
+          "last_read_post_id": 158,
+          "last_woken_post_id": 153
+        }
+      ],
+      "active_run_posts": 1,
+      "observed_utc": "2026-12-08T05:07:40.822212+00:00"
+    },
+    "known_platform_limits": [
+      "Provider context and subscription limits still apply. No swarm end time or spend caps are configured."
+    ],
+    "limits_readback_pending": false,
+    "monitoring": {
+      "first_checkin_scheduled": true,
+      "first_checkin_actual_readback_pending": false,
+      "interval_ms": 3600000,
+      "next_checkin_at": null,
+      "checkin_paused": true,
+      "resume_file": "outputs/RESUME.md",
+      "first_schedule_advanced_by_native_signals": true,
+      "coordinator_behavior": "Swarm stopped and automatic check-ins paused; the read-back has no next check-in.",
+      "actual_due_checkin_help": "Past check-ins remain in RESUME.md and the archived board. Current state is in STOP_RECEIPTS.json."
+    },
+    "latest_readback": {
+      "id": "swarm_e18c4e43-23d8-483a-ade5-2e7885e31680",
+      "status": "stopped",
+      "ends_at": null,
+      "ended_at": 1796746327559,
+      "companion_session_id": "chat_2cb37310-a5a6-49fd-b3a9-de6b086abaab",
+      "checkin_interval_ms": 3600000,
+      "checkin_paused": 1,
+      "next_checkin_at": null,
+      "last_checkin_at": 1796746138681
+    },
+    "first_automatic_director_checkin": {
+      "path": "outputs/baseline/FIRST_DIRECTOR_CHECKIN.json",
+      "sha256": "80f630cf15f741bdf11b1d6c3a778308307bf85910888be59c6f0542bd65fab0"
+    },
+    "latest_compute_observation": {
+      "observed_utc": "2026-12-08T16:16:43.184035+00:00",
+      "running": 0,
+      "concurrent_limit": 2,
+      "queued": 0,
+      "completed": 59,
+      "failed": 2,
+      "latest_read_board_post": 586
+    },
+    "second_automatic_director_checkin": {
+      "kind": "scheduled_periodic",
+      "readback": {
+        "id": "swarm_e18c4e43-23d8-483a-ade5-2e7885e31680",
+        "status": "running",
+        "ends_at": null,
+        "companion_session_id": "chat_2cb37310-a5a6-49fd-b3a9-de6b086abaab",
+        "checkin_interval_ms": 3600000,
+        "checkin_paused": 0,
+        "next_checkin_at": 1796709870927,
+        "last_checkin_at": 1796709553854
+      },
+      "elapsed_minutes_at_trigger": 59,
+      "board_posts_at_trigger": 99
+    },
+    "third_automatic_director_checkin": {
+      "kind": "structured_board_signal",
+      "elapsed_minutes_at_trigger": 75,
+      "board_posts_at_trigger": 121,
+      "readback": {
+        "id": "swarm_e18c4e43-23d8-483a-ade5-2e7885e31680",
+        "status": "running",
+        "ends_at": null,
+        "companion_session_id": "chat_2cb37310-a5a6-49fd-b3a9-de6b086abaab",
+        "checkin_interval_ms": 3600000,
+        "checkin_paused": 0,
+        "next_checkin_at": 1796710891748,
+        "last_checkin_at": 1796710506083
+      }
+    },
+    "fourth_automatic_director_checkin": {
+      "kind": "scheduled_periodic",
+      "elapsed_minutes_at_trigger": 91,
+      "board_posts_at_trigger": 148,
+      "readback": {
+        "id": "swarm_e18c4e43-23d8-483a-ade5-2e7885e31680",
+        "status": "running",
+        "ends_at": null,
+        "companion_session_id": "chat_2cb37310-a5a6-49fd-b3a9-de6b086abaab",
+        "checkin_interval_ms": 3600000,
+        "checkin_paused": 0,
+        "next_checkin_at": 1796711795587,
+        "last_checkin_at": 1796711495587
+      }
+    },
+    "fifth_automatic_director_checkin": {
+      "kind": "structured_board_signal",
+      "elapsed_minutes_at_trigger": 120,
+      "board_posts_at_trigger": 178,
+      "readback": {
+        "id": "swarm_e18c4e43-23d8-483a-ade5-2e7885e31680",
+        "status": "running",
+        "ends_at": null,
+        "companion_session_id": "chat_2cb37310-a5a6-49fd-b3a9-de6b086abaab",
+        "checkin_interval_ms": 3600000,
+        "checkin_paused": 0,
+        "next_checkin_at": 1796713484196,
+        "last_checkin_at": 1796713184196
+      }
+    },
+    "sixth_automatic_director_checkin": {
+      "kind": "scheduled_periodic",
+      "elapsed_minutes_at_trigger": 148,
+      "board_posts_at_trigger": 219,
+      "readback": {
+        "id": "swarm_e18c4e43-23d8-483a-ade5-2e7885e31680",
+        "status": "running",
+        "ends_at": null,
+        "companion_session_id": "chat_2cb37310-a5a6-49fd-b3a9-de6b086abaab",
+        "checkin_interval_ms": 3600000,
+        "checkin_paused": 0,
+        "next_checkin_at": 1796715207581,
+        "last_checkin_at": 1796714881892
+      }
+    },
+    "seventh_automatic_director_checkin": {
+      "kind": "scheduled_periodic",
+      "elapsed_minutes_at_trigger": 159,
+      "board_posts_at_trigger": 231,
+      "readback": {
+        "id": "swarm_e18c4e43-23d8-483a-ade5-2e7885e31680",
+        "status": "running",
+        "ends_at": null,
+        "companion_session_id": "chat_2cb37310-a5a6-49fd-b3a9-de6b086abaab",
+        "checkin_interval_ms": 3600000,
+        "checkin_paused": 0,
+        "next_checkin_at": 1796716058767,
+        "last_checkin_at": 1796715569354
+      }
+    },
+    "eighth_automatic_director_checkin": {
+      "kind": "structured_board_signal",
+      "elapsed_minutes_at_trigger": 172,
+      "board_posts_at_trigger": 241,
+      "readback": {
+        "id": "swarm_e18c4e43-23d8-483a-ade5-2e7885e31680",
+        "status": "running",
+        "ends_at": null,
+        "companion_session_id": "chat_2cb37310-a5a6-49fd-b3a9-de6b086abaab",
+        "checkin_interval_ms": 3600000,
+        "checkin_paused": 0,
+        "next_checkin_at": 1796716704602,
+        "last_checkin_at": 1796716321434
+      }
+    },
+    "quartz_failover": {
+      "original_chat": "chat_0d5643c9-f354-4eee-b085-c30986c72233",
+      "last_observed": "working after intermittent resumption and the #417 timeouts",
+      "board_post": 401,
+      "error": "codex app-server did not answer turn/start within 150s",
+      "replacement_chat": "chat_d1ff6751-d257-4137-912a-547c93f14977",
+      "replacement_model": "openai/gpt-6.2-sol",
+      "replacement_state": "same-tier alternate produced the validated sigma=3 peak subtheorem; separate roles remain in effect",
+      "native_model_swap": "MCP and CLI in-place switch unavailable for this Director session; alternate same-tier independent chat started",
+      "transient_chat": "chat_53db373e-1108-8ab9-ca8f-ac938fcc434a",
+      "transient_requested_model": "glm-flash",
+      "transient_model_readback": "fable",
+      "transient_state": "stopped; follow-up status interrupted",
+      "scheduling_split": "cobalt 保留冻结 sigma=3 的证书，另一提供方补任意算术类边界或独立无限构造，不重复有限样本。",
+      "latest_failure_post": 417
+    },
+    "ninth_automatic_director_checkin": {
+      "kind": "scheduled_periodic",
+      "elapsed_minutes_at_trigger": 203,
+      "board_posts_at_trigger": 259,
+      "readback": {
+        "id": "swarm_e18c4e43-23d8-483a-ade5-2e7885e31680",
+        "status": "running",
+        "ends_at": null,
+        "companion_session_id": "chat_2cb37310-a5a6-49fd-b3a9-de6b086abaab",
+        "checkin_interval_ms": 3600000,
+        "checkin_paused": 0,
+        "next_checkin_at": 1796718384155,
+        "last_checkin_at": 1796718204155
+      }
+    }
+  },
+  "workers": [
+    {
+      "id": "chat_2cb37310-a5a6-49fd-b3a9-de6b086abaab",
+      "role": "Director",
+      "model": "gpt-6.2-sol",
+      "state": "WORKING",
+      "ids": [
+        "R0.1",
+        "R0.2",
+        "R0.3",
+        "R0.4",
+        "R0.5",
+        "I0"
+      ]
+    },
+    {
+      "id": "chat_e20b6240-3d02-0b8e-5657-3859be1f9ad5",
+      "role": "A",
+      "model": "gpt-6.2-sol",
+      "state": "WORKING",
+      "ids": [
+        "A2.2"
+      ],
+      "files": [
+        "outputs/theory/A2.md",
+        "outputs/checks/A2_near_resonance_witness.md"
+      ],
+      "next": "证明全部 λ>0 的两类递推，再认证 λ=2 附近共同非退化区间及无穷尾",
+      "current_scope": "A3.1/A4.1–.3"
+    },
+    {
+      "id": "chat_fed2c9e6-39c9-7278-30f0-82eb377a6593",
+      "role": "B",
+      "model": "deepseek[1M]",
+      "route": "claude-code",
+      "state": "FAILED_IDLE_VERIFIED",
+      "ids": [
+        "B3.4"
+      ],
+      "scope": "常值子域",
+      "files": [
+        "outputs/checks/B3_source_necessity.md"
+      ],
+      "next": "从真实两种因果更新导出末槽二项式与常值 matched row 分支",
+      "evidence": "503 No available channel for deepseek; reassigned to an authorized Sol session."
+    },
+    {
+      "id": "chat_aec7cec1-1625-9e6b-8d47-866d5fe21bc6",
+      "role": "C",
+      "model": "gpt-6.2-sol",
+      "state": "IDLE_COMPLETED_INITIAL_SCOPE",
+      "ids": [
+        "C1.X.3",
+        "C1.X.4"
+      ],
+      "files": [
+        "outputs/theory/C1_actual_error.md",
+        "outputs/checks/C1_true_first_hit*"
+      ],
+      "next": "继续旧合法 γ 全连续公式的起点比较和前一整数全域排除",
+      "current_scope": "C1.X.3/.4"
+    },
+    {
+      "id": "chat_f3396b62-d2cd-491a-31d7-f96e51afd8c9",
+      "role": "原 R0.4 勘误",
+      "model": "gpt-6.2-astra",
+      "state": "INTERRUPTED_IDLE_VERIFIED",
+      "ids": [
+        "R0.4"
+      ],
+      "evidence": "2026-12-08 取消后读回 idle; latest turn interrupted，取消后未发现其专属文件。"
+    },
+    {
+      "id": "chat_ae00aa1a-5a06-3fc1-59c8-b0582c3272f5",
+      "role": "B",
+      "model": "gpt-6.2-sol",
+      "state": "IDLE_COMPLETED_INITIAL_SCOPE",
+      "ids": [
+        "B3.4"
+      ],
+      "scope": "常值子域",
+      "files": [
+        "outputs/checks/B3_source_necessity.md"
+      ],
+      "next": "固定真实非退化系统后控制有序路径和在指定前缀的带符号物理分量与固定点的相消",
+      "current_scope": "B3.4"
+    },
+    {
+      "id": "chat_ddf639ce-0557-1558-dd10-3d5870bcd20f",
+      "model": "gpt-6.2-sol",
+      "role": "equation_audit",
+      "state": "WORKING",
+      "current_scope": "R0.1–.4/A2.2/C1.X.3/.4 局部",
+      "next": "逐式独立重推并绑定问题和产物哈希"
+    },
+    {
+      "id": "chat_3139a9b3-b15e-cc03-a3e0-ecf50b175aaa",
+      "model": "gpt-6.2-sol",
+      "role": "adversarial_audit",
+      "state": "WORKING",
+      "current_scope": "R0.1–.4/A2.2/C1.X.3/.4 局部",
+      "next": "攻击物理对象、量词、尾界与相邻整数"
+    }
+  ],
+  "next_actions": [
+    "固定 σ=3 原族全整数真包络已交双审，继续原根式固定轨道显式尺度。Quartz 恢复后与同级接续的工作分工保留，避免重复有限分母样本。",
+    "B3.4 无直流四周期原 source 定稿送两审；BP.3 固定点证明及实际离散矩阵幂的全深度尾、一般真实门槛仍需后继。",
+    "A3.4 k=9 新证书送独立复核，继续 k≥10 真实共零。I0 暂保持规范工作稿，账本跟随已审结果。下一自动检查从 #432 读增量。"
+  ],
+  "checkpoint_at": "2026-12-08T08:47:26.322328+00:00",
+  "checkpoint_files": {
+    "outputs/CLOSURE_LEDGER.json": "f785b10bd8a3e58719791f29a209c9e29e164222260bdaf324640eb50930dfe8",
+    "outputs/baseline/RUNTIME_BASELINE.md": "16a88cf85a668f5326726c8228915ae697ae6af4d35f29407d50c1cd9d238a56",
+    "outputs/baseline/INITIAL_RUNTIME_CONFIGURATION.json": "f3997a349319cf4d1aaea236819d369d8f1fce14964f93704c0be976c0c1fd76",
+    "outputs/REPRODUCE.md": "520437cd009befcd74888d762ed0c079089769a11a32ec5a1738879330b85be3",
+    "outputs/theory/C4.md": "779ef79603dfceff3d53adbbe95906943be87e00887d53ab9f9a2bb9283420a9",
+    "outputs/checks/C1_true_first_hit.json": "6973e2c6317f430f5b087593a05a7f0c7b11996e802a6df49ea0159e396eebdf",
+    "outputs/CLAIMS.csv": "e327cd92a83ce33d5e0a115cff9bc1de0cfff6df2280027d9a4254dca02172ba",
+    "outputs/reviews/first_equation_audit.json": "1b4cc9b28960ad326adb1f76dd0c5246d6de34a584599ca2ee1300144d6c5ddd",
+    "outputs/reviews/first_adversarial_audit.json": "7f58969912e9fefe4ac3d42acf9b1b76a0e48f318890fdaea3fdaa0a628e11c2",
+    "outputs/baseline/STARTED_RUNTIME_CONFIGURATION.json": "bfae3592022fc600b650b1d4e135af3dc2db7a3df135bbe36e2d56135ed23876",
+    "outputs/RESUME.md": "efe102b666a1cd46bcad84928bfed51654bb9c8d7f0c1c46ca9fb673f7e744b5",
+    "outputs/theory/C4_established_shells.md": "81f04bf2c693d18a3837880c80f0a45b17b19b4ebe464f2ddd4a4a4e78f713e6",
+    "outputs/theory/C1_efficiency_gap.md": "99a289e33f6502cdfc561805b0187e26518045e97e13ba3d0dd2b14e782bd195",
+    "outputs/theory/C2_logarithmic_sharpness_bounds.md": "dd6a15e17711836f4fd9216709f038aeab74f72fe92ef0d8230c70de8251b3ee",
+    "outputs/theory/B_PROPAGATION_CONSTANT.md": "f3dfce36005690b64b17dd6524e0619a164dbd9191c6efd12e79634b6f8969db",
+    "outputs/baseline/FIRST_DIRECTOR_CHECKIN.json": "80f630cf15f741bdf11b1d6c3a778308307bf85910888be59c6f0542bd65fab0",
+    "outputs/theory/B_PROPAGATION_CONSTANT_general_G.md": "c07a8e646d575756a314695254520c0de56201f5538e8dcb9ea1048b66b10598",
+    "outputs/theory/C2_cumulative_actual_error.md": "0e0b26664122571df40dbd2bdb9f6c99a7df59d31f56a2d339df888e883355a5",
+    "outputs/theory/A_L2_RESONANCE.md": "58cb3451f1a096152dad582b30ca869aa0091e976d0ff0a931584620ea6e6e76",
+    "outputs/theory/B_PROPAGATION_LONG_DEPTH.md": "6c6a70ba8d1a63c56878e34fa697fc27e945de853d686723250fdffecb6b115a",
+    "outputs/theory/A3_growth.md": "fdc87ec0b9cbeb64ade7645900e5d9f085c9263bfa3b82fc3a460b17fcdca6d0",
+    "outputs/theory/B3_matchedrow_joint.md": "b3d8df9b168cb1acf08efd886c064847071b14e975c35bbdbe18125881c54443",
+    "outputs/reviews/fourth_equation_audit_A2_1.json": "0a4fecf2214f668eeff2a53f11d4ddfb7406433c69b0a9f282c3456faf837bc9",
+    "outputs/reviews/fourth_adversarial_audit.json": "6ce569d705df334c6de525ce430d09770efcddcc6a079a13d9c487990ba9fd3e",
+    "outputs/reviews/fourth_equation_audit_B2.json": "fd272a4dc6e74408b76c04beffe2b7e228246eb28af6c1a0f9f6ee2b38cc66bc",
+    "outputs/reviews/fourth_equation_audit_C2_1.json": "ec8d70349f793f62d76ef46b29e47880e2894560461fe9f427b267f9520ec21c",
+    "outputs/checks/A3_limit_tail.md": "c1358677eb85242c0d94bf7ecfd26dc3ea4092cf490e738dacdd15d9c298bcf8",
+    "outputs/checks/A3_coefficient_certificate.md": "ff0d3f21d29c3febaae07c51137268eb1c7d81f24489060406944adb82f9e920",
+    "outputs/checks/A3_counterexamples.md": "fd1bfdb89c8394ee0146b973012fd831985aa50f25ad824eb26db0f2b164403e",
+    "outputs/theory/B3_matchedrow_aperiodic.md": "8d089930a7aee836d114ac5f713009b11334c52c573ec8eece980e220c1c1861",
+    "outputs/theory/A3_expanding_root_isolation.md": "ba701080ca2493b2438aee45ef57e42b5c4e3a5548d57fc036c7862590b7e6d6",
+    "outputs/theory/A3_boundaries_and_contracts.md": "1bbd21018f8b6617bc4a480321ca3c4632777b4068886ea6765714a54f62d16e",
+    "outputs/reviews/fifth_equation_audit_C3.json": "b65b2806ebc1ad1847482a8d5308c773bb8e83b08cf281e8dcd4a71b8a3e7841",
+    "outputs/reviews/fifth_adversarial_audit_C3.json": "44faddf0d9f61992e0a886235ceb0fb896717d14410c1b6decf9b13d57efddc4",
+    "outputs/theory/C2_discounted_second_moment.md": "3fea92119026dbd7a0a012425f62a0e05b0932c81740751053439de0afa438bc",
+    "outputs/theory/B_CONSERVING_MULTIFREQUENCY.md": "ea430a5f667469b0bd2d392b13ddce9f209fc1d49624d5e4de594011f100221c",
+    "outputs/theory/B_RESONANT_HAAR_MERGE.md": "0b8c0c9f3523b3bb985f3152f330fd6da8354f9a89a7151bf1445630e96beae2",
+    "outputs/theory/A_L2_SHARPNESS.md": "b52b5e9b41c6aa575d182622773f0230475def8ead7050829c7b458f9ca301d5",
+    "outputs/checks/B_BP3_fixed_point_peak_all_depths.md": "e917d0f2804df700c0f6bb65155f9c04c0270acb98ae454786cd23b723f9ca01",
+    "outputs/reviews/sixth_equation_audit_R0_5.json": "8fcd19348d7c22afd575d40c8a75032c1a6d24c21d6840281628933617c48f65",
+    "outputs/reviews/sixth_adversarial_audit_R0_5.json": "72cfae2249bfa3c2d1f944e6895367ac723ed18237d93efefa823474a592ffdc",
+    "outputs/reviews/sixth_equation_audit_A3_decay_current.json": "5e17f1ed89c533028d6baee3c2c9455e24d1dff302fe8a74c483bbe121f34695",
+    "outputs/reviews/sixth_adversarial_audit_A3_decay_current.json": "0afc9df5fd483d825657b4ec85bbeb37d5e611a2337de0051eee4bc28c3949cb",
+    "outputs/reviews/sixth_equation_audit_BP_1_current.json": "5eb5cf9ec65117728faea0c49e776fbe41852232fef3df1d072d3a3dd532d03c",
+    "outputs/reviews/sixth_adversarial_audit_BP_1_current.json": "9939bf7e53b519041ff7dfeaff7903b446f9e860ff5ca47512ed52c3a1480c0a",
+    "outputs/reviews/fifth_equation_audit_C2_new_pass.json": "95fa3f46040ad0ab300bbfa59409a487b2392fe365ac577805d11d210adac921",
+    "outputs/reviews/sixth_adversarial_audit_C2_new.json": "f2657136361c54170e4c6edaedf9f769b8667dc8600d4783ad7305d924072b8d",
+    "outputs/theory/B3_matchedrow_residual_stability.md": "004f45ef46a3caa992dd04673ce3b791a1877f1d82e09f8223b2a34a0b5e9b96",
+    "outputs/theory/A_LOCAL_HARDY_PHYSICAL_LOWER.md": "6dd3172c20604f59642ddf78a5fe5631e33c61805ee89c17aaf99b04c612aab1",
+    "outputs/theory/A_LOCAL_HARDY_ENDPOINT.md": "5f96ce40dfb92a4fd7ed091212b4665a0f7eb575830247c027c8866844cb5536",
+    "outputs/checks/A2_fixed_frequency_lower_bound.md": "dfc303d7e051373d0b6c9a45ff3c57d069578bedb956e18e4edf0ddea8bb7141",
+    "outputs/checks/B_BP3_first_forcing_preimage.md": "af71cdcbee00e1dfc7d452329b642eb49d29ba294f0d30d9f77e8c537ecd938a",
+    "outputs/theory/C2_cumulative_leading_term.md": "ea842f702771aa0227ccbcf179859717c999fd73d6c5971f5e7ab4218afdac77",
+    "outputs/reviews/sixth_equation_audit_A3_boundaries.json": "c83e34cc153ef55f467cb89131de57c056f17619818f571d501bd79ef2972309",
+    "outputs/reviews/sixth_adversarial_audit_A3_boundaries.json": "9a580e91dceff7592a57955cbbd3a5e7da33751d736029d1730da036b4d2a64c",
+    "outputs/reviews/sixth_equation_audit_A_L2.json": "688afd915665012b0c967e8fcfeb095d4ea53555578630b2da588b7294f8f522",
+    "outputs/reviews/seventh_adversarial_audit_A_L2.json": "4eb2c0c1d03220f5f93f01ffc02efc8ee141d8fc28a16d2ae0a974556ddbe796",
+    "outputs/reviews/seventh_equation_audit_B2_multi_2_2.json": "a825b97e6fdde5e65ba6e24de7e43145ec659fd06786f26c546e6e0895ef7d02",
+    "outputs/reviews/seventh_adversarial_audit_B2_multi_2_2.json": "c82a75bf961e1fa2bc0fad33c53a78bcead08051bf7a272ce780ce98e75330c3",
+    "outputs/reviews/seventh_equation_audit_B2_multi_2_4.json": "ef445ea9b56e79b41ca3161eb546dd54915f918a02833c21af0656b92f799978",
+    "outputs/reviews/seventh_adversarial_audit_B2_multi_2_4.json": "8ef8009942d7108ba93dadb1c37a279f0acda78abe19c7822f2ae2f958d18944",
+    "outputs/checks/A_L2_balanced_mass_lower_bound.md": "db192c711e5a9f4a3e7c0b47ef697ff4a87c0baf4c3dc3e594a1bca955473e0a",
+    "outputs/checks/A_to_B2_interface.md": "563966b98c73649e51a4325cb6df61e9f55dd5ea12f38cbdb7be5bab0f594851",
+    "outputs/reviews/eighth_adversarial_audit_A_Hardy_endpoint.json": "33a997385eea2e4b1fe893809fd88a9557d8493ca15fcf172bb465ecb1364be2",
+    "outputs/reviews/eighth_adversarial_audit_A_L2_balanced_mass.json": "c01fdd2ff8d9d0d787a24cc57d287abc00c33cbc612a0ca0eb3861e3257f2c3a",
+    "outputs/reviews/eighth_adversarial_audit_C2_cumulative_leading.json": "c4d28f80c3ff6b390c3b400c194193d52b1efada7a6ce6662fc8029da94132a0",
+    "outputs/reviews/eighth_equation_audit_A_Hardy_endpoint.json": "6433d844b393cfcd33504d6e0c7988c6d344045a002bfa03b90f2f08927baaab",
+    "outputs/reviews/eighth_equation_audit_A_Hardy_endpoint_physical_lower.json": "03535b3d48878f0e5804a3920144c99006c9e3b6928c4fd76793edbffa0bc1c2",
+    "outputs/reviews/eighth_equation_audit_C2_leading.json": "d18866d77b251885c0e2cd02382d31c08d49b9af72eb8eb89be97bd962745d6e",
+    "outputs/reviews/second_adversarial_audit_B3.json": "638dd6ad2721b598a98449c3a2c3e6441bc203d401c5fe7d0a9159cc4b2476c0",
+    "outputs/reviews/second_equation_audit_B3.json": "886d5f8ba9aa7bc977f56adbcec6d64362ffeafbc1553146de7dbed29687e2c5",
+    "outputs/reviews/seventh_adversarial_audit_A_L2_3_sharpness.json": "7c98f4192e67adaf8c6b529d5f5c8ed1166e0656afbc53d1d889f778c671f672",
+    "outputs/reviews/seventh_equation_audit_A_L2_sharpness.json": "0186a5ccedda8816cf5f031f92d93ac3ac36f6eafa2f6db062bf32ba229445b1",
+    "outputs/reviews/seventh_equation_audit_B3_paths.json": "2e9edd8377fa82b271b22276c68f64fb1a4070d890349cba387a026eec0cf2f6",
+    "outputs/reviews/seventh_equation_audit_B3_universal.json": "eac23d9a95bb16539e4e2776621c940b364d6445705e5533841725adfd4f1c7f",
+    "outputs/theory/A2_edge_and_integer_contracts.md": "7578693aec6164a769e6f952a781ce09c4b2d253b9f2e32a4a3584edea23f980",
+    "outputs/theory/A3_expanding_higher_lag_roots.md": "a0e7f18562df99e03c5c29db75e49edbe05d6313e98e059c36c8ba960bd3458f",
+    "outputs/theory/A_L2_MULTIFREQUENCY.md": "09569bcbd411e02f63b76c7d1271a9cf73096bf330a1ce8c1037d8201b393f6f",
+    "outputs/theory/B3.md": "a41a264bea87cf6954be8ecaa331d607b9d7aeb365e8cd23eb1091a2635702ac",
+    "outputs/theory/B3_matchedrow_general_metric_forcing.md": "9c500ed74c3003530221df244bd90d98528c7541b91af312d45d18e686750f3f",
+    "outputs/theory/B_BOUNDARIES_AND_INTEGER_SCHEDULE.md": "bbd1bedf9a95b94144db42cfc748ecbe12c20dd28372bd69868cc5b7c9c09099",
+    "outputs/theory/B_PHYSICAL_FAMILY_WORST_CASE.md": "3b093e7619c908b76768ebd23d0075ab3461c9de1eda5aa373f7c2fec5da5c01",
+    "outputs/theory/B_PROPAGATION_CRITICAL_TAIL.md": "4ffcf2e7d0fde38fefc548b9f60acacf76f7693fa25b5035a95bdcbc99c835aa",
+    "outputs/theory/C2_pointwise_radial_envelope.md": "ce1cb428ac0da83130b69a04778eecec57315cea644b61c5dcf02534bfb24d60",
+    "outputs/theory/B_PROPAGATION_FORCING_VARIATION.md": "5877a1d557677052f45705999ee4791a1382c2d9b9f51d1298a08be0bd51032a",
+    "outputs/reviews/ninth_equation_audit_A_interfaces_A2_4.json": "e99baaf03427265ec2a93f4c261f60641435b6897f77248e242bc5aea9f0e8f9",
+    "outputs/reviews/ninth_equation_audit_A_interfaces_multifrequency.json": "f4cbaefac0799f79f5c40bbeb53c3234d95fdb148c439cd04e80f1bcc9375950",
+    "outputs/reviews/ninth_adversarial_audit_B2_boundaries_schedule.json": "dbc41fd496fcd37b9e9095187d087054123170207adfee8f6cd2fcda94d718f8",
+    "outputs/checks/C2_pointwise_radial_weights_certificate.json": "9f50cda5dec65b9f7dc80ae7f377fab8cfa5a8037cbbf9d41392fedd32d4d8a3",
+    "outputs/reviews/ninth_adversarial_audit_A_interfaces_multifrequency.json": "f49b0d75e691d3e3125c2de40fe9a04b3e2527af0c2611e061a30385722c3284",
+    "outputs/reviews/ninth_adversarial_audit_B2_boundaries_schedule_current.json": "bc0d00d4da0ebbeb667afde8c1ef81111583c9454a4dcc1e4ca95cdc6653d25d",
+    "outputs/reviews/ninth_equation_audit_B2_boundaries_schedule_current.json": "cdce062eb7471961b20188c396576802109fead6a46577bc31efad3f530ad0b0",
+    "outputs/theory/A3_expanding_near_one.md": "cf52f1e17c09bc1ecc1e99ee8ef13ff8e3363e6f5b6f1a776912c4a135110622",
+    "outputs/theory/B3_general_metric_resolvent_high_frequency.md": "b073434c30a6fa31bc51d573bfb19a17f68f1914e5164054ead409774fd088c3",
+    "outputs/theory/B_NEAR_RESONANCE_DEPTH_WITNESS.md": "fe13ce1122bc6ca12001c7d09b09b80477720b9b60963dc22ac9353f6c39b08e",
+    "outputs/theory/B_NEAR_RESONANCE_NO_GEOMETRIC_RATE.md": "00a539b298e96486932276eef93b7c510cae5dc9b941744c60f2d7cf091adbe7",
+    "outputs/theory/C2_radial_gap_Jensen_lower.md": "a635100df02b032276e9ac2166aad423f0a42378e6bc50d26b5e582606d83d6d",
+    "outputs/checks/C2_pointwise_radial_lower_envelope.md": "fd7e23a2c3c0efac99611e1cf69f0da3ed3e77322232b0b664288bac1fc0b793",
+    "outputs/reviews/ninth_equation_audit_B3_1_fixed_layer_current.json": "a9dab17dea934f5e6c7b848da3ac3a07a9d974cb93641f11c777271d28a5ebe6",
+    "outputs/reviews/ninth_equation_audit_B3_2_growth_layer_current.json": "5c51f46dcbec4bd0d03e92741e5bfd5af3881c6ac8f7c2da25165719304935a3",
+    "outputs/reviews/tenth_adversarial_audit_B3_1_b2_dependency_current.json": "872828f4c80d8153834d573e8573c067a225a00e9b60dc3c4d809163258be954",
+    "outputs/reviews/tenth_adversarial_audit_B3_2_b2_dependency_current.json": "c2b9b220ea44dfc11a6fe0cf495be33c6c9438fe19d2126dd5c4a7c247d84b02",
+    "outputs/reviews/tenth_adversarial_audit_B3_5_near_resonance.json": "515ee822fb82079fef0160a3e620bdc084d4247967e0095a011338f899c2ec33",
+    "outputs/reviews/tenth_equation_audit_B3_5_near_resonance.json": "3045ef5068f6ca5f4ca735f7124c73fe0a766a54ec90469a96b331e90fba9e5e",
+    "outputs/canonical/00_OBJECTS_AND_PROTOCOLS.md": "4b38e0678c640e2f5b45ded42c376ae579dca5d312ca451533aef3dc230c1c91",
+    "outputs/checks/A3_k_ge_8_certificate.py": "044bdcebbe31194686def87b8684dc22a735395facf12b8724707ce5ac1ed75c",
+    "outputs/reviews/tenth_adversarial_audit_C2_6_true_envelopes.json": "14d6cab6cf66f73e674623813a344909bddaaa25ad66001ce964322ac2ca5da7",
+    "outputs/reviews/tenth_equation_audit_C2_6_true_envelopes.json": "fcbb946f8be055e5cac7da4069658e4011fba5a63ebc542b07684d468f9d9602",
+    "outputs/theory/A2_single_frequency_endpoint_upper.md": "fd07011f57b4efe9700dd32e0cffd1c39e636ce21ee480bd875f135163a544c4",
+    "outputs/theory/A3_expanding_k_ge_8.md": "1208a16203382f93eef867a9283eef9be094f2c34855f4c86a466f34401e3b26",
+    "outputs/theory/B3_general_metric_cross_block.md": "60df4a5eedbe4f8eb36b5b0c058c573679d41484832292f23ba8017ca80d3740",
+    "outputs/canonical/01_L1_PREDICTION.md": "acf3db4627ae96537ae49c0da56f299277f0713a1c1537c8e505d0d8fdcc9318",
+    "outputs/canonical/02_L2_VISIBLE_RECOVERY.md": "ec6356e5902e8f5d3f505cfc84340e1ea17d96133755fa7b61d7e300d6ba5cd9",
+    "outputs/reviews/eleventh_adversarial_audit_A2_4_running_min.json": "9c212bdd325c3668c1e3deea9c75ef5ee404cb925fb820d9e4965b0a4862ad2c",
+    "outputs/reviews/eleventh_equation_audit_A2_4_running_min.json": "d8fe10c151acdee654ac46ba5dbfb5a42f47589b803821072638c66f0d2d72ea",
+    "outputs/theory/B3_depth_matching_map.md": "8a202d550320106e67987206612b097372aadc57f88bf9cfeeb9c6e90b70ee89",
+    "outputs/canonical/03_DEPTH_AND_LENGTH.md": "1f3d59ae03687e2f4f01d2c349b6b28601c9c3029ae9f68dff351b1f79bc3aa6",
+    "outputs/canonical/04_L3_FULL_RECOVERY.md": "a90596e428dedf3fb836835dcecd1417f38353c01058e01d6eb81d301a903def",
+    "outputs/canonical/05_L4_RATES_AND_COMPLEXITY.md": "4e4f93eaf43481dbafcc09be9d8c8e5fad2a525375e72dffeba803070673c72c",
+    "outputs/reviews/eleventh_adversarial_audit_A2_3_endpoint_pointwise.json": "6ab07cc587baed5b734fbc34482465175e421f1242412742879a0f461d9e61df",
+    "outputs/reviews/eleventh_equation_audit_A2_3_endpoint.json": "a47a7a9332748ead0f38f1d6caae0e8e230bec3e209ee575b45ddd32c109e887",
+    "outputs/theory/A2_arithmetic_adaptive_peak_envelope.md": "ddb291807d30164e13ec351d3f4dff27b4f64e83320bf82bccb84c96d02c1691",
+    "outputs/theory/A2_arithmetic_class_rate_boundaries.md": "4ffb0d344a1d8736e4a51982cea178d0a329d1d51a0f4759b047ad7a049f5009",
+    "outputs/theory/A_L2_two_frequency_target_tail_remainders.md": "ffa9cc65a1b60aead0f7c668b1510354ae3b6a0dddf7bbc11bd14f6952051301",
+    "outputs/canonical/06_THEOREM_MAP.md": "630bf7bf2919427c494bf82efa83eb48a8f90bf2a31cf7ffccbbac35c5e790e7",
+    "outputs/integration/I0_COVERAGE.md": "de01468f9489d22562834100991adc7deb00fce52ff04c966baf48c0d98d29f9",
+    "outputs/reviews/twelfth_adversarial_audit_A2_3_adaptive_uniform.json": "2e9abbaac08a123f8d54a02b68c99c34fa55c3d8134b57b5c30392278311321b",
+    "outputs/reviews/twelfth_equation_audit_A2_3_adaptive_uniform.json": "b9322410d705e9c7131b5f2530fffa4d9c10890c6227c2d4502a0cb5b10ad5d0",
+    "outputs/theory/A3_expanding_two_scale_separation.md": "291887a358cfad692c33e89d965322c272a8e03539d2d0b795b89a134adbc167",
+    "outputs/theory/B3_general_metric_nonconformal.md": "14e9f62dccdb35e33cbb28622073a833c18ce784b2b10a8bcc1bd4bcf680d44d",
+    "outputs/theory/B3_source_nonconstant_depth_threshold.md": "e67385a786359d778e08286f166dfa078181e836a803ea039bc2718c2f61a5a5",
+    "outputs/theory/B_PROPAGATION_JOINT_DETUNING_FIRST_LAYER.md": "7d078823647343f7b04dcdccd361d7685cdc3c4d2b32157cb858bf364a26798a",
+    "outputs/theory/B_PROPAGATION_PERIODIC_RAMP_LIMIT.md": "c9a129f648f80b87a7a11ea3805a030e016fe04185dfa23eef135d86d03cf2fe",
+    "outputs/theory/B_PROPAGATION_JOINT_DETUNING_FIXED_DEPTH.md": "c95481fdfee0e3234846ba49a565a61409fe30b3ce0bd975047ce87845d2e7ca",
+    "outputs/checks/A3_k9_transition_certificate.py": "b9a596f84b0501e93a9476cf17b044ba0cea7b3287a29cf84c2519a2dd1ce895",
+    "outputs/reviews/fifteenth_adversarial_audit_A_L2_3_frozen_sigma3.json": "3055f3c738c51921a3b0da7f0592e6f5c0804af631e7c86bad2a43fccdb8baa0",
+    "outputs/reviews/fifteenth_equation_audit_A_L2_3_frozen_sigma3.json": "6d3a96352f5fc6b08a8187d38d2f7223ed741546967102c5afd2a23d13e9b626",
+    "outputs/reviews/fourteenth_adversarial_audit_BP3_fixed_detuning.json": "0544eee57d97435972328d1586cdf736eb4d39888310460bc4a4dfc4d34f803e",
+    "outputs/reviews/fourteenth_equation_audit_BP3_fixed_detuning.json": "95961c7d72ac8eecd22c2369fd2a3429d22b9758f8cb56c63c241f462c12e990",
+    "outputs/reviews/thirteenth_adversarial_audit_B3_4_nonconstant_source.json": "f2e2757c49bb87adbb4b4629193e1a36ee501b56ba9ee8d763a504ec465e737f",
+    "outputs/reviews/thirteenth_adversarial_audit_BP3_four_periodic_ramp.json": "211ada2b1e00698547a71c058a452a64be734c4516bba0bdc237930d387eb6d9",
+    "outputs/reviews/thirteenth_equation_audit_B3_4_nonconstant_source.json": "706b114b1385ea99183f439d196b4316088de0674cd9f608f03fbb33f9e05f1f",
+    "outputs/reviews/thirteenth_equation_audit_BP3_four_periodic_ramp.json": "349c3fa602148629ad3a79ee70f5411daf1daa4582965303eb3e0cad88ecb5e5",
+    "outputs/reviews/twelfth_adversarial_audit_A_L2_3_full_spectrum.json": "3552ba57286c3e584a5d1c35c93d5f8cb5dafbd99c33715cddaa194898098008",
+    "outputs/reviews/twelfth_equation_audit_A_L2_3_full_spectrum.json": "9f13217e00e1046d5e0cb7fecda34914fa41abeb66ecb0c5de99ffc1741b2279",
+    "outputs/theory/A_L2_frozen_sigma3_all_integer_envelope.md": "0c4a5bfad0de04d1f44d5cd702f53d7e979f7e7d545cee31903939fdcc6d7098",
+    "outputs/theory/A_L2_sigma_gt_two_arithmetic_failover.md": "176ccfb22e4c24362ab18a51451b52afab13ff87d707eda8a3ffa341f1cf40ff",
+    "outputs/theory/B3_source_quarter_turn_no_dc.md": "d50ac5061492870ce8c3b7768196fa3d8fa675323590b4708e3ae5956516d16c",
+    "outputs/theory/B_PROPAGATION_JOINT_DETUNING_FIXED_POINT.md": "5134bc75a85e30d5ab199330e53a9c824f03346353fc6396eee2bd7634a34ced",
+    "outputs/reviews/sixteenth_adversarial_audit_B3_4_quarter_turn_no_dc.json": "b7211043bc27357a2dcd8bfb99d6f74fd7b3d4e534b4bcd02d342fc2a24ddc3e"
+  },
+  "verified_author_reproductions": {
+    "C1_unit_disk_true_first_hit": {
+      "1/2": 4,
+      "1/4": 8,
+      "review_pending": false
+    },
+    "C4_rational_gap_certificates": {
+      "region": "0<rho<=1/(2*pi)",
+      "review_pending": true
+    }
+  },
+  "native_assignments": {
+    "chat_0d5643c9-f354-4eee-b085-c30986c72233": {
+      "name": "quartz",
+      "scope": [
+        "A2.1",
+        "A2_factorial_inversion"
+      ],
+      "delivery": "directed_to_running_turn",
+      "startup_head": "da55a1387b638aecd6501b41c5520513ee90014c",
+      "startup_input_check": "268 frozen files and 62 contracts verified independently on the native board"
+    },
+    "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d": {
+      "name": "prism",
+      "scope": [
+        "B2.1",
+        "B2.3"
+      ],
+      "delivery": "directed_to_running_turn",
+      "startup_head": "da55a1387b638aecd6501b41c5520513ee90014c",
+      "startup_input_check": "268 frozen files and 62 contracts verified independently on the native board"
+    },
+    "chat_c3b3d7f3-0f3a-4ed4-9039-55477d1586c6": {
+      "name": "cobalt",
+      "scope": [
+        "C2.1",
+        "C2.2",
+        "C2.3-old",
+        "C2.3-finite"
+      ],
+      "delivery": "directed_to_running_turn",
+      "startup_head": "da55a1387b638aecd6501b41c5520513ee90014c",
+      "startup_input_check": "268 frozen files and 62 contracts verified independently on the native board"
+    }
+  },
+  "worker_current_work": {
+    "quartz": "已回到工作状态；已把独立固定代数频率的真实峰值端点路线交给原席。",
+    "prism": "实际离散尾 6 组合和 24 截面独立复核通过，继续调和权尾块收缩。",
+    "cobalt": "冻结 σ=3 原族有限证书、本轨道跨六次跳跃峰谷实例及其解析复核。",
+    "A preflight author": "k=9 的主次共零排除今已落盘，续更近一的层级。",
+    "B preflight author": "非保角有限频的真实前缀均方及同奇次数簇退化已落盘，一般实际末槽仍证",
+    "equation auditor": "含直流原 source 判据和 σ=3 固定族峰值已局部通过，接全整数族新稿。",
+    "adversarial auditor": "σ=3 峰值及有限算术和已局部通过，接全整数族新稿。",
+    "C1 author": "A2.4 修订已双审。继续任意非空算术类的端点族边界。",
+    "B boundary equation auditor": "A2.3-uniform 完整逐式通过；新 BP.3 子题作为非作者对抗复核",
+    "I0 author": "按 51/62 更新七卷和全题覆盖稿。",
+    "same-tier A fallback": "固定原族峰值和逐整数有限算术和已局部双审，保留固定轨道算术接口。"
+  },
+  "authorized_model_preferences": [
+    "gpt-6.2-sol",
+    "claude-code DeepSeek if confirmed working",
+    "claude-code GLM if confirmed correct and working"
+  ],
+  "recently_verified_question_ids": [
+    "A2.3-uniform"
+  ],
+  "first_director_checkin_handoff": "本会话从原生自动检查唤醒，已处理到看板 #245，后续仍由自动调度唤醒。",
+  "accepted_question_count": 51,
+  "review_delegations": {
+    "B2.5 B2.6 B3.1 B3.2 B3.5 equation_audit": {
+      "chat_id": "chat_11f4cc12-f664-19c6-df31-417ed645eee3",
+      "model": "gpt-6.2-sol",
+      "worktree": "own",
+      "dispatched": "2026-12-08T06:50:21.156862+00:00"
+    }
+  },
+  "latest_artifact_revision": {
+    "path": "outputs/theory/B3.md",
+    "previous_sha256": "656887b497ec096907262a9ab4058ee625be4544db163a9345881a4ace00f0e3",
+    "sha256": "a41a264bea87cf6954be8ecaa331d607b9d7aeb365e8cd23eb1091a2635702ac",
+    "reason": "B3.1 混合 DC 的 L≥1 理想项只来自实际谐波，固定层阈值按正确的幅值，历史审稿保留并重新绑定。"
+  },
+  "fifth_checkpoint_follow_through": {
+    "as_of_utc": "2026-12-08T07:24:47.975276+00:00",
+    "canonical_author_chat": "chat_219d1dee-0554-8520-36c6-4603ef7912c4",
+    "C2.6_equation_chat": "chat_ddf639ce-0557-1558-dd10-3d5870bcd20f",
+    "C2.6_adversarial_chat": "chat_3139a9b3-b15e-cc03-a3e0-ecf50b175aaa",
+    "B3.5_completed_with_review_pair": true,
+    "A2.4_fix_chat": "chat_aec7cec1-1625-9e6b-8d47-866d5fe21bc6",
+    "B3.6_companion_author": "chat_11f4cc12-f664-19c6-df31-417ed645eee3"
+  },
+  "recently_verified_subtheorems": [
+    "A-L2.3 固定 σ=3 同族峰值与有限算术全整数相对等价",
+    "B3.4 含直流非恒定原 source 近终止、次线性发散、守恒线性临界",
+    "BP.3 固定层四相位联合失谐"
+  ]
+}

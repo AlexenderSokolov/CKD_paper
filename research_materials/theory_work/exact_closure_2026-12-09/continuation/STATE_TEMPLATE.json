@@ -1,0 +1,20 @@
+{
+  "record_type": "new_platform_runtime_template_not_an_active_run",
+  "project": "ICML-transformer / CKD",
+  "source_handoff_date": "2026-12-09",
+  "platform": null,
+  "run_id": null,
+  "status": "NOT_LAUNCHED_BY_HANDOFF_PREPARATION",
+  "research_status": "INCOMPLETE",
+  "source_accepted_count": 51,
+  "remaining_original_questions": ["A3.4", "A-L2.3", "BP.2", "BP.3", "B3.3-paths", "B3.3-universal", "B3.4", "B3.6", "I0.1", "I0.2", "I0.3"],
+  "activities": [],
+  "accepted_new_subresults": [],
+  "pending_reviews": [],
+  "first_unproved_steps": [],
+  "next_actions": [],
+  "runtime_limits_observed": [],
+  "external_sync_capabilities_observed": [],
+  "checkpoint_paths": [],
+  "last_saved_at": null
+}

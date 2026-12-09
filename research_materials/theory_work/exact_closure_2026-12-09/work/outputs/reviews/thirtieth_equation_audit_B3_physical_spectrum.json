@@ -1,0 +1,48 @@
+{
+  "reviewer_id": "chat_e31cda0c-352e-291b-c711-51f4a6be7890",
+  "review_role": "equation_audit",
+  "verdict": "PASS",
+  "independence_confirmed": true,
+  "answers_original_contract": false,
+  "covered_questions": {
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "reviewed_artifacts": {
+    "outputs/checks/B3_physical_spectral_sign_bound.md": "460134f8e28d5de0ed6eb948336426e17f97fe5e67a2872625e1cab53278dba8",
+    "outputs/theory/B3_fixed_nonconformal_high_frequency_compact.md": "ad3cadb0f8bb95a7d3fd4a515d660e9808a53c7b83ca8d918d81923902f3d62a",
+    "outputs/theory/B_METRIC_ORBIT.md": "d13efa2d2b619f3c7cad862004bed4db825c506ffcbf1c35a7a953093a576880",
+    "outputs/theory/B3.md": "a41a264bea87cf6954be8ecaa331d607b9d7aeb365e8cd23eb1091a2635702ac"
+  },
+  "review_note_path": "outputs/reviews/thirtieth_equation_audit_B3_physical_spectrum.md",
+  "review_note_sha256": "cccf70f7c1c690faaac0d493df1e71c42d77ad2b3bcca27c6190ea90f8c85bf9",
+  "run_evidence": {
+    "run_id": "030e62ce-5f2e-4ab3-9ae2-51b4a1bb1b06",
+    "experiment_id": "9bd28e5f-9ee1-4948-93a1-0543eb28ef05",
+    "commit": "c5058d76fee1dc5a01b5a3850167ff37d63f938b",
+    "source": "experiments/ckd_exact_closure_20261207/b3_physical_spectral_sign.py",
+    "log_sha256": "2a9ab191716d0cea7949c6e388fc6264bb523e4d4904481fe5d99362f3773e18",
+    "log_lines": [1, 10],
+    "primary_log_line": 9,
+    "grid_per_axis": 160,
+    "depth": 24,
+    "threshold": 0.125,
+    "grid_norm_squared": 1.265857044064434e-9,
+    "grid_moment": -1.0662160197652978e-10,
+    "logged_radius": 4.9922495625165406e-11,
+    "logged_interval": [-1.565440976016952e-10, -5.6699106351364374e-11],
+    "full_grid_recomputed": false
+  },
+  "certified_bounds": {
+    "haar_J24_at_one_eighth_strict_interval": [-1.566e-10, -5.66e-11],
+    "haar_filtered_squared_norm_strict_upper": 1.64e-9,
+    "haar_J24_at_0_091_strict_upper": -8.4e-13,
+    "positive_label_spectral_mass_on": [0, 0.091],
+    "spectral_mass_interval_is_open": true,
+    "two_stage_first_output_root_rate_strict_lower": 0.909
+  },
+  "arithmetic_model": "Binary64 round-to-nearest with binary64 dot products and reductions; no reduced-precision accumulation. The formal run log does not identify the BLAS build.",
+  "unresolved_findings": [],
+  "scope": "Subresult only: actual mixed metric, first true next-state output, and the original matched-row protocol for the fixed cubic two-frequency orbit. The limit fixes L while taking the actual late-prefix limsup in T, then takes the L-th root limit.",
+  "parent_state": "PARTIAL",
+  "parent_open_remainder": "The moment does not determine whether the effective spectral endpoint is zero. No matching lower bound for a preassigned growing-depth path and no closure of the original B3.6 sufficiency/necessity contract are certified."
+}

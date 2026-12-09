@@ -1,0 +1,77 @@
+{
+  "reviewer_id": "chat_98b1ed0e-d9dd-8a10-c836-20b4e1f3f35a",
+  "reviewer_model": "openai/gpt-6.2-sol",
+  "review_role": "equation_audit",
+  "question_id": "A3.4",
+  "proof_path": "outputs/theory/A3_expanding_two_scale_separation.md",
+  "proof_sha256": "291887a358cfad692c33e89d965322c272a8e03539d2d0b795b89a134adbc167",
+  "proof_scope": "§5, including the recurrence and tail-bound interfaces it uses",
+  "independence_confirmed": true,
+  "verdict": "NEEDS_REVISION",
+  "verdict_scope": "frozen_parent_contract",
+  "subtheorem_verdict": "PARTIAL_VERIFICATION",
+  "subtheorem_equation_and_code_review": "PASS",
+  "subtheorem_full_recomputation": "INCOMPLETE_TIMEOUT",
+  "answers_original_contract": false,
+  "original_A3_4_status": "OPEN",
+  "covered_questions": {
+    "A3.4": "a9ca7293f60cf9ba1bac5a67a7188e75d2ae9fb68311e4875fe1dea3f51818f0"
+  },
+  "reviewed_artifacts": {
+    "outputs/theory/A3_expanding_two_scale_separation.md": "291887a358cfad692c33e89d965322c272a8e03539d2d0b795b89a134adbc167",
+    "outputs/checks/A3_k9_transition_certificate.py": "b9a596f84b0501e93a9476cf17b044ba0cea7b3287a29cf84c2519a2dd1ce895",
+    "outputs/checks/A3_k_ge_8_certificate.py": "044bdcebbe31194686def87b8684dc22a735395facf12b8724707ce5ac1ed75c",
+    "outputs/checks/A3_near_one_certificate.py": "d2a0db800b48a80c6a212bcdac36bb213976dfbbd6b87e0ecf572b8db8ede573",
+    "outputs/checks/A3_higher_lag_certificate.py": "aa606d106e39ee65391aae522b7327478825f1dca011aef23f2a4ec514582f51",
+    "outputs/theory/A3_expanding_root_isolation.md": "ba701080ca2493b2438aee45ef57e42b5c4e3a5548d57fc036c7862590b7e6d6",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740"
+  },
+  "review_note_path": "outputs/reviews/twentieth_equation_audit_A3_k9.md",
+  "review_note_sha256": "1197547f68cd12abf0bbd3bde3c057fb164a6438751da85c465b293551fdc7d3",
+  "checks": {
+    "lag_ties": "PASS：左端 9、10 并列；右端 8、9 并列且不含在第 9 档。两个切换根盒均已复算，左端严格主迹负号已复算。",
+    "eleven_interval_cover": "闭区间连通及全覆盖代码通过逐式核查；主迹和导数的数值符号独立复算完成 2/11 段。",
+    "five_root_boxes": "五个 p、步数、符号方向及严格内嵌关系经有理数交叉核对；本次未执行到十个端点的主迹符号求值。",
+    "conditional_secondary_traces": "U=0 条件下的余项推导和外向区间代码通过审查；五个目标开区间严格离零，实际包含断言本次未执行。",
+    "k9_error_divergence": "从覆盖与五个包围推出整档绝对及相对误差发散的推导成立；本次独立复算单独确认左端点。"
+  },
+  "recomputation": {
+    "command": "python -B outputs/checks/A3_k9_transition_certificate.py",
+    "attempts": 2,
+    "timeout_seconds": 120,
+    "exit_code": 1,
+    "completed_partition_segments": 2,
+    "total_partition_segments": 11,
+    "completed_narrow_box_endpoint_checks": 0,
+    "completed_conditional_trace_checks": 0,
+    "last_confirmed_output": [
+      "k=9 cover -1 [1.07575, 1.07595], T=66, 16 closed cells",
+      "k=9 cover +2 [1.07595, 1.07616], T=66, 8 closed cells"
+    ],
+    "attempt_history": [
+      {
+        "round": "initial",
+        "status": "INCOMPLETE_TIMEOUT",
+        "timeout_source": "shell_host",
+        "shell_exit_code": 143,
+        "completed_partition_segments": 2,
+        "complete_output_present": false
+      },
+      {
+        "round": "continuation",
+        "status": "INCOMPLETE_TIMEOUT",
+        "timeout_source": "python_subprocess_wrapper",
+        "python_version": "3.14.4",
+        "timeout_limit_seconds": 116,
+        "elapsed_seconds": 116.05,
+        "shell_exit_code": 1,
+        "completed_partition_segments": 2,
+        "complete_output_present": false
+      }
+    ]
+  },
+  "unresolved_findings": [
+    "有界独立复算超时：第 3–11 覆盖段、五根盒两端主迹与五个条件次主迹尚未完成执行验证。",
+    "冻结 A3.4 仍需同一纯特征线族全部 λ>1 的绝对和相对成功集合及严格证明；第 9 档子结论不覆盖 1<λ<μ₉。"
+  ]
+}

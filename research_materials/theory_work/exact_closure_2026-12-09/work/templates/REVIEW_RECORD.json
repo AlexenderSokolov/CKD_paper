@@ -1,0 +1,12 @@
+{
+  "reviewer_id": "",
+  "review_role": "equation_audit",
+  "verdict": "PENDING",
+  "independence_confirmed": false,
+  "answers_original_contract": false,
+  "covered_questions": {},
+  "reviewed_artifacts": {},
+  "review_note_path": "outputs/reviews/REPLACE_WITH_ACTUAL_NOTE.md",
+  "review_note_sha256": "",
+  "unresolved_findings": []
+}

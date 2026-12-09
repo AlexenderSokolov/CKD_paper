@@ -1,0 +1,63 @@
+{
+  "id": "swarm_e18c4e43-23d8-483a-ade5-2e7885e31680",
+  "session_id": "chat_c5e138ec-915b-4626-a9dc-37a9de3e1394",
+  "title": "CKD 精确理论｜62 项完整闭合",
+  "status": "running",
+  "started_at": 1796705982432,
+  "ends_at": null,
+  "companion_session_id": "chat_2cb37310-a5a6-49fd-b3a9-de6b086abaab",
+  "checkin_interval_ms": 3600000,
+  "checkin_paused": 0,
+  "next_checkin_at": 1796709582432,
+  "last_checkin_at": null,
+  "config": {
+    "computeBackend": "local_job",
+    "maxConcurrentRuns": 2,
+    "autoPostRuns": true,
+    "assignReviewers": true,
+    "allowModelSwap": true
+  },
+  "config_field_names": [
+    "agents",
+    "allowModelSwap",
+    "assignReviewers",
+    "autoPostRuns",
+    "computeBackend",
+    "kickoffNotes",
+    "maxConcurrentRuns"
+  ],
+  "members": [
+    {
+      "session_id": "chat_0d5643c9-f354-4eee-b085-c30986c72233",
+      "name": "quartz",
+      "harness": "codex",
+      "model": "gpt-6.2-sol",
+      "reasoning_level": "high",
+      "status_line": "入场核验完成，62 项合同匹配，等待 Director 确认精确派单",
+      "last_read_post_id": 158,
+      "last_woken_post_id": 153
+    },
+    {
+      "session_id": "chat_571d1e08-03b9-45c8-b927-e8bd49a2360d",
+      "name": "prism",
+      "harness": "codex",
+      "model": "gpt-6.2-sol",
+      "reasoning_level": "high",
+      "status_line": "本机计算可用；B2.1 四相位非圆核见证待派单确认",
+      "last_read_post_id": 158,
+      "last_woken_post_id": 153
+    },
+    {
+      "session_id": "chat_c3b3d7f3-0f3a-4ed4-9039-55477d1586c6",
+      "name": "cobalt",
+      "harness": "codex",
+      "model": "gpt-6.2-sol",
+      "reasoning_level": "high",
+      "status_line": "认领 1 次 C4.3 临界壳 p=2 的 64 项有限前缀核验；C2.1 作者派单仍待确认",
+      "last_read_post_id": 158,
+      "last_woken_post_id": 153
+    }
+  ],
+  "active_run_posts": 1,
+  "observed_utc": "2026-12-08T05:07:40.822212+00:00"
+}

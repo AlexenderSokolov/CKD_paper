@@ -1,0 +1,39 @@
+{
+  "reviewer_id": "chat_cde8f502-3880-e122-76a2-0f4d62cc8967",
+  "reviewer_model": "openai/gpt-6.2-sol",
+  "review_role": "equation_audit",
+  "independence_confirmed": true,
+  "covered_questions": {
+    "A3.4": "a9ca7293f60cf9ba1bac5a67a7188e75d2ae9fb68311e4875fe1dea3f51818f0"
+  },
+  "reviewed_artifacts": {
+    "outputs/theory/A3_near_one_common_zero_analytic.md": "e3fa0f099a0de95a9238d68a94303ab34dcffba6a1561d8858aa257f9e70102e",
+    "outputs/theory/A3_expanding_two_scale_separation.md": "291887a358cfad692c33e89d965322c272a8e03539d2d0b795b89a134adbc167"
+  },
+  "verdict": "NEEDS_REVISION",
+  "answers_original_contract": false,
+  "subtheorem_verdict": "PASS",
+  "target": "outputs/theory/A3_near_one_common_zero_analytic.md",
+  "expected_sha256": "e3fa0f099a0de95a9238d68a94303ab34dcffba6a1561d8858aa257f9e70102e",
+  "observed_sha256": "e3fa0f099a0de95a9238d68a94303ab34dcffba6a1561d8858aa257f9e70102e",
+  "hash_match": true,
+  "dependency": {
+    "path": "outputs/theory/A3_expanding_two_scale_separation.md",
+    "observed_sha256": "291887a358cfad692c33e89d965322c272a8e03539d2d0b795b89a134adbc167",
+    "scope": "式 (4)–(6)、(10) 及核对所需的递推、行和、源项段落"
+  },
+  "local_verdict": "necessary_conditions_verified",
+  "parent_verdict": "undetermined",
+  "checks": {
+    "third_weight_plus_one": "verified: principal exponent is zero and n-s+1=4",
+    "reverse_absolute_row_sum": "verified: all three groups match (10); backward uniqueness uses kappa_{m+1} <= 1/4 at the same cutoff",
+    "common_zero_pair_uniqueness": "verified: the deweighted fixed point is an admissible continuation from m+2 and (4) uniquely yields (5)",
+    "cutoff_at_lag_ties": "verified: one deterministic cutoff rule works pointwise also at lambda^(k+1)=1+lambda; error coefficients are small with P_m retained",
+    "signed_difference_D": "verified: forward signs, rho and the positive scale give the stated signed difference; strict (D) is sufficient"
+  },
+  "first_gap": {
+    "location": "target lines 85–90, equation (D)",
+    "status": "open",
+    "description": "仍缺对充分近一的真实 U(lambda)=0 候选统一证明 (D) 的严格带符号差分离，或实际槽越过 (A) 的中心界，或直接排除式 (5) 的精确匹配。"
+  }
+}

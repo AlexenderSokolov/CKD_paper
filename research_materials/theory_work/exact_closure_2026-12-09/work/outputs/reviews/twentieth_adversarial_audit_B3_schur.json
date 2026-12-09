@@ -1,0 +1,60 @@
+{
+  "reviewer_id": "chat_023e0761-85a1-00f4-6cdf-bac40e7a7932",
+  "reviewer_model": "openai/gpt-6.2-sol",
+  "review_role": "adversarial_audit",
+  "independence_confirmed": true,
+  "covered_questions": {
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "question_sha256": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8",
+  "question_hash_source": "冻结登记值，由父会话提供",
+  "answers_original_contract": false,
+  "verdict": "NEEDS_REVISION",
+  "subtheorem_verdict": "PASS",
+  "reviewed_artifacts": {
+    "outputs/theory/B3_fixed_nonconformal_ridge_decay.md": "3d2649f86b37f346138236c29e1fe7006b14393b3735331157f3f878bfe0b458"
+  },
+  "review_scope": [
+    {
+      "path": "outputs/theory/B3_fixed_nonconformal_ridge_decay.md",
+      "lines_read": ["1-100"],
+      "matches_requested_hash": true,
+      "scope": "低角色及远高角色界、Schur 环带及直接目标项、实际 Fock 创建源的正距离、充分条件的方向"
+    }
+  ],
+  "parent_conclusion": {
+    "question_id": "B3.6",
+    "verdict": "NEEDS_REVISION",
+    "reason": "这条路线尚缺实际 Schur 外推范数为 o(K^-2) 的证明，或另一条足以建立真实加权岭极限的估计。"
+  },
+  "subtheorem_conclusion": {
+    "verdict": "PASS",
+    "verified": "两侧指数压缩、Schur 投影恒等式、直接目标项阶乘小界及实际未投影创建源的正距离成立。",
+    "implication": "实际 Schur 外推范数为 o(K^-2) 当且仅当 (4) 的实际投影环带范数为 o(K^-2)；这两项均足以推出 W_j^4 Δ(2^-j) → 0。",
+    "scope_limit": "没有建立外推衰减或由真实加权岭极限到外推衰减的反向蕴含。"
+  },
+  "checks": [
+    {
+      "topic": "低角色与远高角色",
+      "status": "VERIFIED",
+      "finding": "实际伴随和有限角色的双对偶关系给低角色预像代价；Haar 高频投影对任意 Fock 输入给远高角色界。选择固定充分大的环带宽度常数可同时得到两侧指数小项。"
+    },
+    {
+      "topic": "Schur 环带恒等式与直接目标项",
+      "status": "VERIFIED",
+      "finding": "残量 Gram 与正规方程给精确范数恒等式；全盒 Gram 下界经最小化遗传给 Schur 补。直接目标项的角色尾压过逆平方根代价。"
+    },
+    {
+      "topic": "充分条件方向",
+      "status": "VERIFIED",
+      "finding": "反三角不等式给外推范数与投影环带范数的 o(K^-2) 等价；岭滤波只给单向上界，角色环带不是谱环带。"
+    },
+    {
+      "topic": "实际创建源的正距离",
+      "status": "VERIFIED",
+      "finding": "有限阶多项式在实际两圆上为零，与创建源的配对为严格正的平方积分，给出到闭伴随值域的正距离下界。岭滤波消去不可见分量。"
+    }
+  ],
+  "nonblocking_note": "第 100 行归因可收紧：(1) 的阶乘尾来自特征，对任意 Fock 输入成立；未调用创建向量自身的阶数尾。",
+  "blocking_gap_for_parent": "实际 Schur 外推范数 o(K^-2)，或足以推出真实加权岭增量趋零的独立估计。"
+}

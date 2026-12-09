@@ -1,0 +1,145 @@
+"""Floating-point diagnostic of the actual B3.6 ordered contour contribution."""
+
+import json
+import sys
+
+import numpy as np
+from numpy.polynomial.legendre import leggauss
+
+
+ROOT = np.cbrt(2.0)
+ALPHA = 2 * np.pi * np.array([ROOT - 1, ROOT**2 - 1])
+CROSS = np.diag([0.75, 0.25])
+METRIC = np.block([[2 * np.eye(2), CROSS], [CROSS, 2 * np.eye(2)]])
+
+
+def coordinates(angles):
+    return np.stack(
+        (np.cos(angles[:, 0]), np.sin(angles[:, 0]),
+         np.cos(angles[:, 1]), np.sin(angles[:, 1])),
+        axis=1,
+    )
+
+
+class ActualPrefix:
+    def __init__(self, size, grid_size):
+        theta = np.arange(size)[:, None] * ALPHA
+        angles = np.arange(grid_size) * (2 * np.pi / grid_size)
+        grid = np.stack(np.meshgrid(angles, angles), axis=-1).reshape(-1, 2)
+        state, sample = coordinates(theta), coordinates(grid)
+        self.labels = np.cos(theta[:, 0] + ALPHA[0])
+        grid_labels = np.cos(grid[:, 0] + ALPHA[0])
+
+        log_kernel = state @ METRIC @ state.T
+        self.xi = np.exp(-np.diag(log_kernel) / 2)
+        self.gram = np.exp(log_kernel) * self.xi[:, None] * self.xi[None, :]
+        self.q = np.tril(np.exp(log_kernel) * self.xi[None, :] ** 2)
+        self.masses = self.q.sum(axis=1)
+
+        grid_kernel = sample @ METRIC @ sample.T
+        grid_xi = np.exp(-np.diag(grid_kernel) / 2)
+        q_grid = np.exp(grid_kernel) * grid_xi[None, :] ** 2
+        balance = np.sqrt(q_grid.mean(axis=1)) * grid_xi
+        symmetric = (
+            np.exp(grid_kernel) * (grid_xi**2 / balance)[:, None]
+            * (grid_xi**2 / balance)[None, :] / len(grid)
+        )
+        spectrum, vectors = np.linalg.eigh(symmetric)
+        self.spectrum = np.clip(spectrum, 0, 1)
+        self.spectral_labels = vectors.T @ (balance * grid_labels)
+        self.read_grid = np.exp(state @ METRIC @ sample.T) * grid_xi[None, :] ** 2
+        self.average_mass = self.read_grid.mean(axis=1)
+        self.read_grid = (self.read_grid / self.read_grid.sum(axis=1)[:, None]) @ (
+            vectors / balance[:, None]
+        )
+
+    def readout(self, p):
+        a = self.read_grid @ (self.spectral_labels / (1 + p * self.spectrum))
+        f = self.labels - p * a
+        b = self.masses * a - self.q @ f
+        direct = np.empty(len(f), dtype=complex)
+        for t, mass in enumerate(self.masses):
+            direct[t] = (
+                self.xi[t] * b[t] - p * (self.gram[t, :t] @ direct[:t])
+            ) / (mass + p)
+
+        # Track coefficients of v in the actual normalized Fock features;
+        # a column of gram gives the exact change in all its test projections.
+        v_coefficients = np.zeros(len(f), dtype=complex)
+        v_coefficients[-1] = 1
+        projection = self.gram[:, -1].astype(complex)
+        haar_projection = self.xi * self.average_mass
+        mean_f = haar_projection * a
+        balance_one = self.q.sum(axis=1) * self.xi
+        history = 0j
+        ordered = np.zeros(4, dtype=complex)
+        ordered[1] = -(
+            self.gram[-1, :-1] @ (self.xi[:-1] * f[:-1]) - (len(f) - 1) * mean_f[-1]
+        )
+        for t in range(len(f) - 2, -1, -1):
+            d = p / (self.masses[t] + p)
+            weight = d * projection[t].conjugate()
+            history += weight * self.xi[t] * b[t]
+            ordered[0] += a[t] * weight * (balance_one[t] - (t + 1) * haar_projection[t])
+            change = d.conjugate() * projection[t]
+            v_coefficients[t] -= change
+            projection -= change * self.gram[:, t]
+            ordered[2] += self.xi[t] * f[t] * projection[t].conjugate()
+            ordered[3] -= np.vdot(v_coefficients, mean_f)
+        denominator = self.masses[-1] + p
+        terminal = self.xi[-1] * b[-1]
+        ordered_terminal = (terminal - ordered.sum()) / denominator
+        adjoint_terminal = (terminal - history) / denominator
+        defect = max(abs(direct[-1] - adjoint_terminal), abs(direct[-1] - ordered_terminal))
+        assert defect < 1e-9
+        return ordered_terminal, defect
+
+
+def integrate(prefix, order):
+    size = len(prefix.labels)
+    low = 2 * size**0.72
+    high = min(1.45 * low, 0.85 * size)
+    tau = 2 / size + 1 / size**2
+    nodes, weights = leggauss(order)
+    signed = absolute = defect = 0.0
+    for node, weight in zip(nodes, weights):
+        radius = low + (node + 1) * (high - low) / 2
+        real = (tau * radius**2 - 1) / 2
+        imaginary = np.sqrt(radius**2 - real**2)
+        p = real + 1j * imaginary
+        derivative = tau * radius + 1j * (radius - real * tau * radius) / imaginary
+        assert imaginary**2 >= 2 * np.max(prefix.masses)
+        value, error = prefix.readout(p)
+        integrand = value * (p / (1 + p)) ** (-size) * derivative
+        signed += weight * integrand.imag
+        absolute += weight * abs(integrand)
+        defect = max(defect, error)
+    scale = (high - low) / (2 * np.pi)
+    return {
+        "shell": [low, high], "signed": signed * scale,
+        "absolute": absolute * scale, "max_readout_defect": defect,
+    }
+
+
+def main(sizes, grids, orders):
+    total = len(sizes) * len(grids) * len(orders)
+    print('::orx:: ' + json.dumps({"plan": [{"phase": "ordered-shell", "of": total}]}), flush=True)
+    step = 0
+    for size in sizes:
+        for grid in grids:
+            prefix = ActualPrefix(size, grid)
+            for order in orders:
+                row = integrate(prefix, order)
+                print(json.dumps({"T": size, "grid": grid, "order": order, **row}), flush=True)
+                step += 1
+                print('::orx:: ' + json.dumps({
+                    "phase": "ordered-shell", "step": step, "of": total,
+                    "m": {"scans": step, "readout_defect": row["max_readout_defect"]},
+                }), flush=True)
+
+
+if __name__ == "__main__":
+    if sys.argv[1:] == ["--smoke"]:
+        main((128,), (8,), (4,))
+    else:
+        main((128, 256, 512), (16, 24), (24, 48))

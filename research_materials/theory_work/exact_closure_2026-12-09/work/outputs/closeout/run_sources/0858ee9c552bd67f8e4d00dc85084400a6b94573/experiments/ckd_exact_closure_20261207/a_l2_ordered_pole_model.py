@@ -1,0 +1,216 @@
+"""A1 witness checks for the ordered-pole model and cross-scale Hardy Gram."""
+
+from functools import cache
+from math import factorial, inf, nextafter
+import json
+import sys
+
+from mpmath import iv, mp
+
+
+BOX = 64
+WITNESSES = (
+    (20, (4, -4)), (20, (3, 5)), (20, (4, 4)), (20, (5, -3)),
+    (20, (2, 6)), (20, (6, 1)),
+    (128, (-2, 27)), (156, (-15, 21)), (160, (-17, 21)),
+)
+iv.dps = 103
+mp.dps = 92
+ANGLES = (2 * iv.pi * (iv.sqrt(2) - 1), 2 * iv.pi * (2 - iv.sqrt(3)))
+UNIT_DISK_BOX = iv.mpc(iv.mpf([-1, 1]), iv.mpf([-1, 1]))
+
+
+def report(**data):
+    print("::orx:: " + json.dumps(data), flush=True)
+
+
+def conjugate(z):
+    return iv.mpc(z.real, -z.imag)
+
+
+def midpoint(z):
+    return mp.mpc(z.real.mid, z.imag.mid)
+
+
+def box(value):
+    return [nextafter(float(value.a), -inf), nextafter(float(value.b), inf)]
+
+
+@cache
+def atom_mass(order):
+    # Use the normalized Bessel series and bound the first omitted term.
+    term = iv.mpf(1) / (2**order * factorial(order))
+    total = term
+    for k in range(1, 56):
+        term /= 4*k*(order+k)
+        total += term
+    tail = term / (4*56*(order+56))
+    return iv.exp(-1) * (total + iv.mpf([0, 2])*tail)
+
+
+def spectrum():
+    angles = []
+    for alpha in ANGLES:
+        one = iv.mpc(iv.cos(alpha), -iv.sin(alpha))
+        powers = {0: iv.mpc(1)}
+        for k in range(1, BOX+1):
+            powers[k] = powers[k-1]*one
+            powers[-k] = conjugate(powers[k])
+        angles.append(powers)
+    span = range(-BOX, BOX+1)
+    return {(a,b): (angles[0][a]*angles[1][b], atom_mass(abs(a))*atom_mass(abs(b)))
+            for a in span for b in span}
+
+
+def tie_key(index):
+    # Both radii are one. Signed permutations have the same Bessel product.
+    return tuple(sorted(map(abs, index)))
+
+
+def ordered_background(atoms, target):
+    phase, mass = atoms[target]
+    if tie_key(target) == (0, 0):
+        raise ValueError("A witness must lie outside the physical support")
+    zeta = conjugate(phase)
+    b = iv.mpc(0)
+    retained = iv.mpf(0)
+    for index, (old_phase, old_mass) in atoms.items():
+        if tie_key(index) == tie_key(target):
+            precedes = index < target
+        elif old_mass.a > mass.b:
+            precedes = True
+        else:
+            assert old_mass.b < mass.a, (index, target)
+            precedes = False
+        if precedes:
+            b += old_mass/(1-zeta*old_phase)
+            retained += old_mass
+    assert retained.a > 0
+    return zeta, b, retained, mass
+
+
+def candidate(phase, mass, ordered, active_midpoints):
+    zeta = midpoint(conjugate(phase))
+    z = zeta*(1+mp.mpf(mass.mid)/midpoint(ordered))
+    for _ in range(7):
+        value=mp.mpc(0)
+        derivative=mp.mpc(0)
+        for a,p in active_midpoints:
+            reciprocal=1/(1-z*a)
+            term=p*reciprocal
+            value+=term
+            derivative+=term*a*reciprocal
+        z-=value/derivative
+    return [mp.nstr(z.real, 87),mp.nstr(z.imag, 87)]
+
+
+def isolate(atoms, center, radius, outside):
+    gap=abs(center)-1-radius
+    assert gap.a > 0
+    value=iv.mpc(0)
+    derivative=iv.mpc(0)
+    bend=iv.mpf(0)
+    for a,p in atoms.values():
+        deficit=1-center*a
+        nearest=abs(deficit)-radius
+        assert nearest.a > 0
+        reciprocal=1/deficit
+        value+=p*reciprocal
+        derivative+=p*a*reciprocal**2
+        bend+=p/nearest**3
+    return (abs(value)+radius**2*bend+outside/gap)/(radius*abs(derivative))
+
+
+def physical_weight(z):
+    # The A1 physical numerator in partial fractions, two real output rows.
+    value=iv.mpf(0)
+    for angle in ANGLES:
+        a=iv.mpc(iv.cos(angle),iv.sin(angle))
+        b=conjugate(a)
+        component=iv.exp(-1)*(a*a/(1-z*a)-b*b/(1-z*b))/(a-b)
+        value+=abs(component)**2
+    return value
+
+
+def witness(atoms, active, outside, power, index):
+    n=2**power
+    zeta, ordered, retained, mass=ordered_background(atoms,index)
+    assert outside.b < mass.a
+    p=mass/ordered
+    model_rectangle=zeta*(1+p)
+    model_delta=mass*(retained+mass)/abs(ordered)**2
+    c=candidate(atoms[index][0],mass,ordered,active)
+    center=iv.mpc(*c)
+    radius=(abs(center)-1)/2**38
+    rouche=isolate(atoms,center,radius,outside)
+    assert rouche.b < 1, (index, rouche)
+    true_rectangle=center+radius*UNIT_DISK_BOX
+    assert abs(true_rectangle.imag).a > 0
+    true_delta=(abs(center)+radius*iv.mpf([-1,1]))**2-1
+    true_weight=physical_weight(true_rectangle)
+    assert true_weight.a > 0
+    frozen_weight=physical_weight(zeta)
+    # Ratio E^*/E from equation (15), in log coordinates for the long horizons.
+    damping=iv.exp(n*(iv.ln(1+true_delta)-iv.ln(1+model_delta)))
+    ratio=frozen_weight/true_weight * model_delta/true_delta * damping/(retained+mass)**2
+    print(json.dumps({
+        "N_exp":power,"index":index,"center":c,
+        "radius":mp.nstr(mp.mpf(radius.b),35),
+        "rouche":box(rouche),"N_delta":box(n*true_delta),
+        "model_to_true_delta":box(model_delta/true_delta),
+        "model_to_true_spectral_weight":box(ratio),
+        "scaled_true_weight":box(n*true_delta*true_weight*(1+true_delta)**(-n)),
+    },allow_nan=False),flush=True)
+    return (true_rectangle,true_delta),(model_rectangle,model_delta)
+
+
+def gram_excess(disks):
+    largest=iv.mpf(0)
+    for i,(z,di) in enumerate(disks):
+        row=iv.mpf(0)
+        for j,(w,dj) in enumerate(disks):
+            if i!=j:
+                divisor=abs(z*conjugate(w)-1)
+                assert divisor.a > 0
+                row+=iv.sqrt(di*dj)/divisor
+        largest=max(largest,row.b)
+    return box(largest)[1]
+
+
+def main(smoke=False):
+    if smoke:
+        one=iv.mpc(2)
+        two=iv.mpc(-2)
+        assert gram_excess([(one,iv.mpf(3)),(two,iv.mpf(3))])>0.6
+        assert atom_mass(4).a > atom_mass(5).b
+        return
+    report(phase="ordered-full-spectrum-poles",step=0,of=9,unit="conjugate pairs")
+    atoms=spectrum()
+    active=[(midpoint(phase),mp.mpf(p.mid)) for phase,p in atoms.values()
+            if p.b > iv.mpf(2)**(-294)]
+    # Two coordinates, both signs, and a factor two for the factorial tail.
+    outside=iv.mpf(8)/(2**(BOX+1)*factorial(BOX+1))
+    true_disks=[]
+    model_disks=[]
+    for step,(power,index) in enumerate(WITNESSES,1):
+        exact,model=witness(atoms,active,outside,power,index)
+        z,delta=exact
+        true_disks.extend([exact,(conjugate(z),delta)])
+        opposite=tuple(-coordinate for coordinate in index)
+        phase,background,total,mass=ordered_background(atoms,opposite)
+        model_disks.extend([
+            model,(phase*(1+mass/background),mass*(total+mass)/abs(background)**2),
+        ])
+        report(step=step,of=9,m={"zero_pairs":step})
+    report(phase="cross-scale-gram",step=0,of=1,unit="mixed-scale Gram bounds")
+    true_upper=gram_excess(true_disks)
+    model_upper=gram_excess(model_disks)
+    assert true_upper < 1 and model_upper < 1
+    print(json.dumps({"disks":len(true_disks),"true_gram_excess_upper":true_upper,
+                      "model_gram_excess_upper":model_upper}),flush=True)
+    report(step=1,of=1,m={"true_gram_excess_upper":true_upper,
+                         "model_gram_excess_upper":model_upper})
+
+
+if __name__=="__main__":
+    main(smoke=sys.argv[1:] == ["--smoke"])

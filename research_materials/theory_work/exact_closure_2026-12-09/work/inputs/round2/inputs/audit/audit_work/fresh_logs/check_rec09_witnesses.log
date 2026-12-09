@@ -1,0 +1,171 @@
+==============================================================================
+A  circle identity: sum_{j<N} nu_j nu_j^T = (N/2) I_2  for N > 2
+==============================================================================
+
+  N=1    Gram = [[1.000000000000, 0.000000000000], [0.000000000000, 0.000000000000]]
+       (N<=2 rank-deficient, so the N>2 hypothesis is necessary)
+  N=2    Gram = [[2.000000000000, -0.000000000000], [-0.000000000000, 0.000000000000]]
+       (N<=2 rank-deficient, so the N>2 hypothesis is necessary)
+  N=3    Gram = [[1.500000000000, 0.000000000000], [0.000000000000, 1.500000000000]]
+  N=4    Gram = [[2.000000000000, 0.000000000000], [0.000000000000, 2.000000000000]]
+  N=5    Gram = [[2.500000000000, 0.000000000000], [0.000000000000, 2.500000000000]]
+  N=6    Gram = [[3.000000000000, 0.000000000000], [0.000000000000, 3.000000000000]]
+  N=7    Gram = [[3.500000000000, 0.000000000000], [0.000000000000, 3.500000000000]]
+  N=8    Gram = [[4.000000000000, 0.000000000000], [0.000000000000, 4.000000000000]]
+  N=9    Gram = [[4.500000000000, 0.000000000000], [0.000000000000, 4.500000000000]]
+  N=10   Gram = [[5.000000000000, 0.000000000000], [0.000000000000, 5.000000000000]]
+  N=11   Gram = [[5.500000000000, 0.000000000000], [0.000000000000, 5.500000000000]]
+  N=12   Gram = [[6.000000000000, 0.000000000000], [0.000000000000, 6.000000000000]]
+
+==============================================================================
+B  PE-2 for N_k = 8^k:  liminf_T lambda_min(Gamma_T / T) >= 1/16
+==============================================================================
+
+  Within block k the cumulative Gram is (S_{k-1}/2) I_2 + H_t, where
+  H_t is the partial circle Gram of t directions out of N_k.  The
+  ratio lambda_min(Gamma_T)/T is scanned over every T in each block.
+  T=1 (a single direction) is rank-deficient and is excluded: the
+  liminf statement only concerns the tail.
+
+  k   N_k        S_{k-1}     min ratio (T>=2)  at T        block end
+  1   8          0           0.146446609       2           0.500000000
+  2   64         8           0.263220451       11          0.500000000
+  3   512        72          0.275344781       90          0.500000000
+  4   4096       584         0.276727250       722         0.500000000
+  5   32768      4680        0.276898103       5780        0.500000000
+  6   262144     37448       0.276919431       46241       0.500000000
+
+  Global minimum over the scanned tail: 0.146446609 at block 1, T=2
+  Limiting profile check with N = 2**16 (one large block, S = N/7):
+    min 0.276909242 at f = t/N = 0.17639
+
+  So the TRUE liminf is about 0.276909, not 1/2: the ratio dips to that
+  value inside each block and returns to 1/2 at block ends.  The stated
+  1/16 = 0.0625 is valid, but loose by about x4.43 at the true liminf.
+
+
+==============================================================================
+C  window degeneration: lambda_min(Gamma_{t,m}) <= m sin^2(pi(m-1)/N_k)
+==============================================================================
+
+  A window of m consecutive directions in block k spans the arc
+  2 pi (m-1)/N_k.  Take v = the normal to the arc midpoint: every
+  |v . nu_j| <= sin(pi (m-1)/N_k), so v^T Gamma v <= m sin^2(...).
+
+  m=2 k=2  N_k=64       lambda_min=4.815e-03  m sin^2=4.815e-03  ratio=1.000000  ||R||=0.995184726672
+  m=2 k=3  N_k=512      lambda_min=7.530e-05  m sin^2=7.530e-05  ratio=1.000000  ||R||=0.999924701839
+  m=2 k=4  N_k=4096     lambda_min=1.177e-06  m sin^2=1.177e-06  ratio=1.000000  ||R||=0.999998823452
+  m=2 k=5  N_k=32768    lambda_min=1.838e-08  m sin^2=1.838e-08  ratio=1.000000  ||R||=0.999999981616
+  m=2 k=6  N_k=262144   lambda_min=2.872e-10  m sin^2=2.872e-10  ratio=1.000000  ||R||=0.999999999713
+
+  m=3 k=2  N_k=64       lambda_min=1.921e-02  m sin^2=2.882e-02  ratio=0.666667  ||R||=0.990392640202
+  m=3 k=3  N_k=512      lambda_min=3.012e-04  m sin^2=4.518e-04  ratio=0.666667  ||R||=0.999849409348
+  m=3 k=4  N_k=4096     lambda_min=4.706e-06  m sin^2=7.059e-06  ratio=0.666667  ||R||=0.999997646905
+  m=3 k=5  N_k=32768    lambda_min=7.353e-08  m sin^2=1.103e-07  ratio=0.666667  ||R||=0.999999963233
+  m=3 k=6  N_k=262144   lambda_min=1.149e-09  m sin^2=1.723e-09  ratio=0.666667  ||R||=0.999999999426
+
+  m=5 k=2  N_k=64       lambda_min=9.534e-02  m sin^2=1.903e-01  ratio=0.500970  ||R||=0.980877581766
+  m=5 k=3  N_k=512      lambda_min=1.506e-03  m sin^2=3.011e-03  ratio=0.500015  ||R||=0.999698841374
+  m=5 k=4  N_k=4096     lambda_min=2.353e-05  m sin^2=4.706e-05  ratio=0.500000  ||R||=0.999995293815
+  m=5 k=5  N_k=32768    lambda_min=3.677e-07  m sin^2=7.353e-07  ratio=0.500000  ||R||=0.999999926466
+  m=5 k=6  N_k=262144   lambda_min=5.745e-09  m sin^2=1.149e-08  ratio=0.500000  ||R||=0.999999998851
+
+  lambda_min -> 0 as k grows (the bound is nearly attained: worst
+  ratio lambda_min / (m sin^2) = 1.000000), so no uniform mu > 0 exists:
+  PE-3 fails.
+  ||R_{t,m}||_2 -> 1 (min over the table of 1 - ||R|| = 2.872e-10), so PE-5 fails.
+
+
+==============================================================================
+D  non-recovery: E_0 = e_2^T, nu_1 = e_1, same 8^k circle schedule
+==============================================================================
+
+  Directions are taken on the circle mod 2 pi, so every increment inside
+  block k AND the one closing it into block k+1 is 2 pi / N_k (the
+  angle from the last direction back to 0 has the same cosine).  That is
+  what makes sum delta^2 = 4 pi^2 sum 8^-k.  ||E_t||_2 is computed by
+  propagating the 1x2 row and compared with the product of cosines.
+
+  steps propagated: 4680
+  sum_{s<=T} delta_s^2 = 5.638397045544   (4 pi^2/7 = 5.639773943480)
+  total including blocks k>=5: 5.639773943480
+  max angle increment: 0.785398163  (pi/4 = 0.785398163)
+  min of (delta^2 + log cos delta) on [0,pi/4]: 1.177e-06  (>= 0 means -log cos x <= x^2)
+  max | ||E_t|| - prod cos(delta) |: 6.294e-15
+  min_t ||E_t||_2 over the prefix: 0.043942089
+  limit of the product, exp(-sum_k N_k(-log cos(2 pi/N_k))), = 0.043911797
+  the claimed bound exp(-4 pi^2/7) = 0.003553672  (valid, loose x12.36)
+
+  => PE-2 holds (B) yet E_t does not go to 0: the label W_g = e_2^T,
+     W_0 = 0, y_t = W_g nu_t realises this initial error, so a
+     PE-2-satisfying problem with no recovery exists.
+
+==============================================================================
+E  long-dwell family: all three PE conditions fail, recovery still holds
+==============================================================================
+
+  Block k: k steps on e_1, then k steps on nu_k = ((k-1)/k,
+  sqrt(2k-1)/k)^T.  M_k = P_{e_1} P_{nu_k} is the block's multiplier.
+
+  max | ||nu_k|| - 1 | over k=2..12: 1.11e-16
+
+  inside an e_1 dwell, any window of m <= k directions:
+    k=2 m=2: Gamma=[[2,0],[0,0]] lambda_min=0.0e+00 ||R||=1.000000000000
+    k=3 m=2: Gamma=[[2,0],[0,0]] lambda_min=0.0e+00 ||R||=1.000000000000
+    k=5 m=3: Gamma=[[3,0],[0,0]] lambda_min=0.0e+00 ||R||=1.000000000000
+    k=5 m=5: Gamma=[[5,0],[0,0]] lambda_min=0.0e+00 ||R||=1.000000000000
+    k=9 m=4: Gamma=[[4,0],[0,0]] lambda_min=0.0e+00 ||R||=1.000000000000
+
+  block multiplier M_k = P_{e_1} P_{nu_k}:
+    k=2: ||M_k||=0.500000000000  (k-1)/k=0.500000000000
+    k=3: ||M_k||=0.666666666667  (k-1)/k=0.666666666667
+    k=4: ||M_k||=0.750000000000  (k-1)/k=0.750000000000
+    k=5: ||M_k||=0.800000000000  (k-1)/k=0.800000000000
+    k=6: ||M_k||=0.833333333333  (k-1)/k=0.833333333333
+  max | ||M_k|| - (k-1)/k | over k=2..12: 1.11e-16
+
+  full sequence over blocks k=2..K, starting from E_0 = I_2:
+  K    ||E||_2      1/K          lambda_min(Gamma)/T   e2^T Gamma e2   T
+  2    5.000000e-01  5.000000e-01 2.500000e-01           1.5000          4
+  3    1.666667e-01  3.333333e-01 2.014146e-01           3.1667          10
+  5    5.000000e-02  2.000000e-01 1.455661e-01           6.7167          28
+  10   1.111111e-02  1.000000e-01 8.650833e-02           16.0710         108
+  20   2.631579e-03  5.000000e-02 4.805621e-02           35.4023         418
+  40   6.410256e-04  2.500000e-02 2.556392e-02           74.7215         1638
+
+  product_{k=2}^{K}(k-1)/k = 1/K: 2.500000000000e-02 vs 1/40 = 2.500000000000e-02
+  total steps T_K = 1638 = K(K+1)-2 = 1638
+  final ||E||_2 = 6.410256e-04 <= 1/K = 2.500000e-02
+
+  e_2 direction: sum_{k=2}^{K} k (e_2 . nu_k)^2 = sum_{k=2}^{K}(2 - 1/k) <= 2K
+  exact sum to K=40: 74.721457   2K = 80   (holds: True)
+    K=3    2K/(K(K+1)-2) = 0.600000000
+    K=5    2K/(K(K+1)-2) = 0.357142857
+    K=10   2K/(K(K+1)-2) = 0.185185185
+    K=20   2K/(K(K+1)-2) = 0.095693780
+    K=40   2K/(K(K+1)-2) = 0.048840049
+  Both 1/K and 2K/(K(K+1)-2) -> 0, so lambda_min(Gamma_T/T) -> 0:
+  PE-2 fails too.  Recovery holds (||E|| -> 0) with PE-2/PE-3/PE-5 all
+  failing, so none of the three PE conditions is necessary for recovery.
+
+==============================================================================
+F  summary of the section 6.7 assertions
+==============================================================================
+
+  A  circle identity N/2 I_2 for N>2                                   PASS
+  B  PE-2 holds: liminf = 0.276909 >= 1/16 (1/16 valid, loose ~x4.43)     PASS
+  C  fixed-m windows degenerate, lambda_min -> 0 and ||R|| -> 1        PASS
+  D  same schedule leaves ||E_t|| >= exp(-4 pi^2/7) > 0 (no recovery)  PASS
+  E  long-dwell: PE-3/PE-5/PE-2 all fail, ||E|| <= 1/K -> 0 (recovery) PASS
+
+  Two wording notes for the non-author reviewer:
+   - the measured liminf in B is ~0.277, so the snapshot's 1/16 is true
+     but not sharp; that does not affect the qualitative claim.
+   - the constant of D is exact; the 4 pi^2/7 comes from the boundary
+     increment 2 pi/N_k belonging to block k, which the code honours.
+
+  Caveat kept: these are numerical checks of the displayed constants on
+  the two named families, not a proof of any new statement.  They support
+  the section 6.7 wording; they are not the non-author review.
+
+ALL PASS

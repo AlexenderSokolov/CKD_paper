@@ -1,0 +1,644 @@
+::orx:: {"plan": [{"phase": "kernel-certified", "of": 256, "unit": "rows"}, {"phase": "dense-depth", "of": 24576, "unit": "prefix-depth pairs"}]}
+::orx:: {"phase": "kernel-certified", "step": 1, "of": 256, "unit": "rows", "m": {"kernel_rows": 1}}
+::orx:: {"phase": "kernel-certified", "step": 2, "of": 256, "unit": "rows", "m": {"kernel_rows": 2}}
+::orx:: {"phase": "kernel-certified", "step": 3, "of": 256, "unit": "rows", "m": {"kernel_rows": 3}}
+::orx:: {"phase": "kernel-certified", "step": 4, "of": 256, "unit": "rows", "m": {"kernel_rows": 4}}
+::orx:: {"phase": "kernel-certified", "step": 5, "of": 256, "unit": "rows", "m": {"kernel_rows": 5}}
+::orx:: {"phase": "kernel-certified", "step": 6, "of": 256, "unit": "rows", "m": {"kernel_rows": 6}}
+::orx:: {"phase": "kernel-certified", "step": 7, "of": 256, "unit": "rows", "m": {"kernel_rows": 7}}
+::orx:: {"phase": "kernel-certified", "step": 8, "of": 256, "unit": "rows", "m": {"kernel_rows": 8}}
+::orx:: {"phase": "kernel-certified", "step": 9, "of": 256, "unit": "rows", "m": {"kernel_rows": 9}}
+::orx:: {"phase": "kernel-certified", "step": 10, "of": 256, "unit": "rows", "m": {"kernel_rows": 10}}
+::orx:: {"phase": "kernel-certified", "step": 11, "of": 256, "unit": "rows", "m": {"kernel_rows": 11}}
+::orx:: {"phase": "kernel-certified", "step": 12, "of": 256, "unit": "rows", "m": {"kernel_rows": 12}}
+::orx:: {"phase": "kernel-certified", "step": 13, "of": 256, "unit": "rows", "m": {"kernel_rows": 13}}
+::orx:: {"phase": "kernel-certified", "step": 14, "of": 256, "unit": "rows", "m": {"kernel_rows": 14}}
+::orx:: {"phase": "kernel-certified", "step": 15, "of": 256, "unit": "rows", "m": {"kernel_rows": 15}}
+::orx:: {"phase": "kernel-certified", "step": 16, "of": 256, "unit": "rows", "m": {"kernel_rows": 16}}
+::orx:: {"phase": "kernel-certified", "step": 17, "of": 256, "unit": "rows", "m": {"kernel_rows": 17}}
+::orx:: {"phase": "kernel-certified", "step": 18, "of": 256, "unit": "rows", "m": {"kernel_rows": 18}}
+::orx:: {"phase": "kernel-certified", "step": 19, "of": 256, "unit": "rows", "m": {"kernel_rows": 19}}
+::orx:: {"phase": "kernel-certified", "step": 20, "of": 256, "unit": "rows", "m": {"kernel_rows": 20}}
+::orx:: {"phase": "kernel-certified", "step": 21, "of": 256, "unit": "rows", "m": {"kernel_rows": 21}}
+::orx:: {"phase": "kernel-certified", "step": 22, "of": 256, "unit": "rows", "m": {"kernel_rows": 22}}
+::orx:: {"phase": "kernel-certified", "step": 23, "of": 256, "unit": "rows", "m": {"kernel_rows": 23}}
+::orx:: {"phase": "kernel-certified", "step": 24, "of": 256, "unit": "rows", "m": {"kernel_rows": 24}}
+::orx:: {"phase": "kernel-certified", "step": 25, "of": 256, "unit": "rows", "m": {"kernel_rows": 25}}
+::orx:: {"phase": "kernel-certified", "step": 26, "of": 256, "unit": "rows", "m": {"kernel_rows": 26}}
+::orx:: {"phase": "kernel-certified", "step": 27, "of": 256, "unit": "rows", "m": {"kernel_rows": 27}}
+::orx:: {"phase": "kernel-certified", "step": 28, "of": 256, "unit": "rows", "m": {"kernel_rows": 28}}
+::orx:: {"phase": "kernel-certified", "step": 29, "of": 256, "unit": "rows", "m": {"kernel_rows": 29}}
+::orx:: {"phase": "kernel-certified", "step": 30, "of": 256, "unit": "rows", "m": {"kernel_rows": 30}}
+::orx:: {"phase": "kernel-certified", "step": 31, "of": 256, "unit": "rows", "m": {"kernel_rows": 31}}
+::orx:: {"phase": "kernel-certified", "step": 32, "of": 256, "unit": "rows", "m": {"kernel_rows": 32}}
+::orx:: {"phase": "kernel-certified", "step": 33, "of": 256, "unit": "rows", "m": {"kernel_rows": 33}}
+::orx:: {"phase": "kernel-certified", "step": 34, "of": 256, "unit": "rows", "m": {"kernel_rows": 34}}
+::orx:: {"phase": "kernel-certified", "step": 35, "of": 256, "unit": "rows", "m": {"kernel_rows": 35}}
+::orx:: {"phase": "kernel-certified", "step": 36, "of": 256, "unit": "rows", "m": {"kernel_rows": 36}}
+::orx:: {"phase": "kernel-certified", "step": 37, "of": 256, "unit": "rows", "m": {"kernel_rows": 37}}
+::orx:: {"phase": "kernel-certified", "step": 38, "of": 256, "unit": "rows", "m": {"kernel_rows": 38}}
+::orx:: {"phase": "kernel-certified", "step": 39, "of": 256, "unit": "rows", "m": {"kernel_rows": 39}}
+::orx:: {"phase": "kernel-certified", "step": 40, "of": 256, "unit": "rows", "m": {"kernel_rows": 40}}
+::orx:: {"phase": "kernel-certified", "step": 41, "of": 256, "unit": "rows", "m": {"kernel_rows": 41}}
+::orx:: {"phase": "kernel-certified", "step": 42, "of": 256, "unit": "rows", "m": {"kernel_rows": 42}}
+::orx:: {"phase": "kernel-certified", "step": 43, "of": 256, "unit": "rows", "m": {"kernel_rows": 43}}
+::orx:: {"phase": "kernel-certified", "step": 44, "of": 256, "unit": "rows", "m": {"kernel_rows": 44}}
+::orx:: {"phase": "kernel-certified", "step": 45, "of": 256, "unit": "rows", "m": {"kernel_rows": 45}}
+::orx:: {"phase": "kernel-certified", "step": 46, "of": 256, "unit": "rows", "m": {"kernel_rows": 46}}
+::orx:: {"phase": "kernel-certified", "step": 47, "of": 256, "unit": "rows", "m": {"kernel_rows": 47}}
+::orx:: {"phase": "kernel-certified", "step": 48, "of": 256, "unit": "rows", "m": {"kernel_rows": 48}}
+::orx:: {"phase": "kernel-certified", "step": 49, "of": 256, "unit": "rows", "m": {"kernel_rows": 49}}
+::orx:: {"phase": "kernel-certified", "step": 50, "of": 256, "unit": "rows", "m": {"kernel_rows": 50}}
+::orx:: {"phase": "kernel-certified", "step": 51, "of": 256, "unit": "rows", "m": {"kernel_rows": 51}}
+::orx:: {"phase": "kernel-certified", "step": 52, "of": 256, "unit": "rows", "m": {"kernel_rows": 52}}
+::orx:: {"phase": "kernel-certified", "step": 53, "of": 256, "unit": "rows", "m": {"kernel_rows": 53}}
+::orx:: {"phase": "kernel-certified", "step": 54, "of": 256, "unit": "rows", "m": {"kernel_rows": 54}}
+::orx:: {"phase": "kernel-certified", "step": 55, "of": 256, "unit": "rows", "m": {"kernel_rows": 55}}
+::orx:: {"phase": "kernel-certified", "step": 56, "of": 256, "unit": "rows", "m": {"kernel_rows": 56}}
+::orx:: {"phase": "kernel-certified", "step": 57, "of": 256, "unit": "rows", "m": {"kernel_rows": 57}}
+::orx:: {"phase": "kernel-certified", "step": 58, "of": 256, "unit": "rows", "m": {"kernel_rows": 58}}
+::orx:: {"phase": "kernel-certified", "step": 59, "of": 256, "unit": "rows", "m": {"kernel_rows": 59}}
+::orx:: {"phase": "kernel-certified", "step": 60, "of": 256, "unit": "rows", "m": {"kernel_rows": 60}}
+::orx:: {"phase": "kernel-certified", "step": 61, "of": 256, "unit": "rows", "m": {"kernel_rows": 61}}
+::orx:: {"phase": "kernel-certified", "step": 62, "of": 256, "unit": "rows", "m": {"kernel_rows": 62}}
+::orx:: {"phase": "kernel-certified", "step": 63, "of": 256, "unit": "rows", "m": {"kernel_rows": 63}}
+::orx:: {"phase": "kernel-certified", "step": 64, "of": 256, "unit": "rows", "m": {"kernel_rows": 64}}
+::orx:: {"phase": "kernel-certified", "step": 65, "of": 256, "unit": "rows", "m": {"kernel_rows": 65}}
+::orx:: {"phase": "kernel-certified", "step": 66, "of": 256, "unit": "rows", "m": {"kernel_rows": 66}}
+::orx:: {"phase": "kernel-certified", "step": 67, "of": 256, "unit": "rows", "m": {"kernel_rows": 67}}
+::orx:: {"phase": "kernel-certified", "step": 68, "of": 256, "unit": "rows", "m": {"kernel_rows": 68}}
+::orx:: {"phase": "kernel-certified", "step": 69, "of": 256, "unit": "rows", "m": {"kernel_rows": 69}}
+::orx:: {"phase": "kernel-certified", "step": 70, "of": 256, "unit": "rows", "m": {"kernel_rows": 70}}
+::orx:: {"phase": "kernel-certified", "step": 71, "of": 256, "unit": "rows", "m": {"kernel_rows": 71}}
+::orx:: {"phase": "kernel-certified", "step": 72, "of": 256, "unit": "rows", "m": {"kernel_rows": 72}}
+::orx:: {"phase": "kernel-certified", "step": 73, "of": 256, "unit": "rows", "m": {"kernel_rows": 73}}
+::orx:: {"phase": "kernel-certified", "step": 74, "of": 256, "unit": "rows", "m": {"kernel_rows": 74}}
+::orx:: {"phase": "kernel-certified", "step": 75, "of": 256, "unit": "rows", "m": {"kernel_rows": 75}}
+::orx:: {"phase": "kernel-certified", "step": 76, "of": 256, "unit": "rows", "m": {"kernel_rows": 76}}
+::orx:: {"phase": "kernel-certified", "step": 77, "of": 256, "unit": "rows", "m": {"kernel_rows": 77}}
+::orx:: {"phase": "kernel-certified", "step": 78, "of": 256, "unit": "rows", "m": {"kernel_rows": 78}}
+::orx:: {"phase": "kernel-certified", "step": 79, "of": 256, "unit": "rows", "m": {"kernel_rows": 79}}
+::orx:: {"phase": "kernel-certified", "step": 80, "of": 256, "unit": "rows", "m": {"kernel_rows": 80}}
+::orx:: {"phase": "kernel-certified", "step": 81, "of": 256, "unit": "rows", "m": {"kernel_rows": 81}}
+::orx:: {"phase": "kernel-certified", "step": 82, "of": 256, "unit": "rows", "m": {"kernel_rows": 82}}
+::orx:: {"phase": "kernel-certified", "step": 83, "of": 256, "unit": "rows", "m": {"kernel_rows": 83}}
+::orx:: {"phase": "kernel-certified", "step": 84, "of": 256, "unit": "rows", "m": {"kernel_rows": 84}}
+::orx:: {"phase": "kernel-certified", "step": 85, "of": 256, "unit": "rows", "m": {"kernel_rows": 85}}
+::orx:: {"phase": "kernel-certified", "step": 86, "of": 256, "unit": "rows", "m": {"kernel_rows": 86}}
+::orx:: {"phase": "kernel-certified", "step": 87, "of": 256, "unit": "rows", "m": {"kernel_rows": 87}}
+::orx:: {"phase": "kernel-certified", "step": 88, "of": 256, "unit": "rows", "m": {"kernel_rows": 88}}
+::orx:: {"phase": "kernel-certified", "step": 89, "of": 256, "unit": "rows", "m": {"kernel_rows": 89}}
+::orx:: {"phase": "kernel-certified", "step": 90, "of": 256, "unit": "rows", "m": {"kernel_rows": 90}}
+::orx:: {"phase": "kernel-certified", "step": 91, "of": 256, "unit": "rows", "m": {"kernel_rows": 91}}
+::orx:: {"phase": "kernel-certified", "step": 92, "of": 256, "unit": "rows", "m": {"kernel_rows": 92}}
+::orx:: {"phase": "kernel-certified", "step": 93, "of": 256, "unit": "rows", "m": {"kernel_rows": 93}}
+::orx:: {"phase": "kernel-certified", "step": 94, "of": 256, "unit": "rows", "m": {"kernel_rows": 94}}
+::orx:: {"phase": "kernel-certified", "step": 95, "of": 256, "unit": "rows", "m": {"kernel_rows": 95}}
+::orx:: {"phase": "kernel-certified", "step": 96, "of": 256, "unit": "rows", "m": {"kernel_rows": 96}}
+::orx:: {"phase": "kernel-certified", "step": 97, "of": 256, "unit": "rows", "m": {"kernel_rows": 97}}
+::orx:: {"phase": "kernel-certified", "step": 98, "of": 256, "unit": "rows", "m": {"kernel_rows": 98}}
+::orx:: {"phase": "kernel-certified", "step": 99, "of": 256, "unit": "rows", "m": {"kernel_rows": 99}}
+::orx:: {"phase": "kernel-certified", "step": 100, "of": 256, "unit": "rows", "m": {"kernel_rows": 100}}
+::orx:: {"phase": "kernel-certified", "step": 101, "of": 256, "unit": "rows", "m": {"kernel_rows": 101}}
+::orx:: {"phase": "kernel-certified", "step": 102, "of": 256, "unit": "rows", "m": {"kernel_rows": 102}}
+::orx:: {"phase": "kernel-certified", "step": 103, "of": 256, "unit": "rows", "m": {"kernel_rows": 103}}
+::orx:: {"phase": "kernel-certified", "step": 104, "of": 256, "unit": "rows", "m": {"kernel_rows": 104}}
+::orx:: {"phase": "kernel-certified", "step": 105, "of": 256, "unit": "rows", "m": {"kernel_rows": 105}}
+::orx:: {"phase": "kernel-certified", "step": 106, "of": 256, "unit": "rows", "m": {"kernel_rows": 106}}
+::orx:: {"phase": "kernel-certified", "step": 107, "of": 256, "unit": "rows", "m": {"kernel_rows": 107}}
+::orx:: {"phase": "kernel-certified", "step": 108, "of": 256, "unit": "rows", "m": {"kernel_rows": 108}}
+::orx:: {"phase": "kernel-certified", "step": 109, "of": 256, "unit": "rows", "m": {"kernel_rows": 109}}
+::orx:: {"phase": "kernel-certified", "step": 110, "of": 256, "unit": "rows", "m": {"kernel_rows": 110}}
+::orx:: {"phase": "kernel-certified", "step": 111, "of": 256, "unit": "rows", "m": {"kernel_rows": 111}}
+::orx:: {"phase": "kernel-certified", "step": 112, "of": 256, "unit": "rows", "m": {"kernel_rows": 112}}
+::orx:: {"phase": "kernel-certified", "step": 113, "of": 256, "unit": "rows", "m": {"kernel_rows": 113}}
+::orx:: {"phase": "kernel-certified", "step": 114, "of": 256, "unit": "rows", "m": {"kernel_rows": 114}}
+::orx:: {"phase": "kernel-certified", "step": 115, "of": 256, "unit": "rows", "m": {"kernel_rows": 115}}
+::orx:: {"phase": "kernel-certified", "step": 116, "of": 256, "unit": "rows", "m": {"kernel_rows": 116}}
+::orx:: {"phase": "kernel-certified", "step": 117, "of": 256, "unit": "rows", "m": {"kernel_rows": 117}}
+::orx:: {"phase": "kernel-certified", "step": 118, "of": 256, "unit": "rows", "m": {"kernel_rows": 118}}
+::orx:: {"phase": "kernel-certified", "step": 119, "of": 256, "unit": "rows", "m": {"kernel_rows": 119}}
+::orx:: {"phase": "kernel-certified", "step": 120, "of": 256, "unit": "rows", "m": {"kernel_rows": 120}}
+::orx:: {"phase": "kernel-certified", "step": 121, "of": 256, "unit": "rows", "m": {"kernel_rows": 121}}
+::orx:: {"phase": "kernel-certified", "step": 122, "of": 256, "unit": "rows", "m": {"kernel_rows": 122}}
+::orx:: {"phase": "kernel-certified", "step": 123, "of": 256, "unit": "rows", "m": {"kernel_rows": 123}}
+::orx:: {"phase": "kernel-certified", "step": 124, "of": 256, "unit": "rows", "m": {"kernel_rows": 124}}
+::orx:: {"phase": "kernel-certified", "step": 125, "of": 256, "unit": "rows", "m": {"kernel_rows": 125}}
+::orx:: {"phase": "kernel-certified", "step": 126, "of": 256, "unit": "rows", "m": {"kernel_rows": 126}}
+::orx:: {"phase": "kernel-certified", "step": 127, "of": 256, "unit": "rows", "m": {"kernel_rows": 127}}
+::orx:: {"phase": "kernel-certified", "step": 128, "of": 256, "unit": "rows", "m": {"kernel_rows": 128}}
+::orx:: {"phase": "kernel-certified", "step": 129, "of": 256, "unit": "rows", "m": {"kernel_rows": 129}}
+::orx:: {"phase": "kernel-certified", "step": 130, "of": 256, "unit": "rows", "m": {"kernel_rows": 130}}
+::orx:: {"phase": "kernel-certified", "step": 131, "of": 256, "unit": "rows", "m": {"kernel_rows": 131}}
+::orx:: {"phase": "kernel-certified", "step": 132, "of": 256, "unit": "rows", "m": {"kernel_rows": 132}}
+::orx:: {"phase": "kernel-certified", "step": 133, "of": 256, "unit": "rows", "m": {"kernel_rows": 133}}
+::orx:: {"phase": "kernel-certified", "step": 134, "of": 256, "unit": "rows", "m": {"kernel_rows": 134}}
+::orx:: {"phase": "kernel-certified", "step": 135, "of": 256, "unit": "rows", "m": {"kernel_rows": 135}}
+::orx:: {"phase": "kernel-certified", "step": 136, "of": 256, "unit": "rows", "m": {"kernel_rows": 136}}
+::orx:: {"phase": "kernel-certified", "step": 137, "of": 256, "unit": "rows", "m": {"kernel_rows": 137}}
+::orx:: {"phase": "kernel-certified", "step": 138, "of": 256, "unit": "rows", "m": {"kernel_rows": 138}}
+::orx:: {"phase": "kernel-certified", "step": 139, "of": 256, "unit": "rows", "m": {"kernel_rows": 139}}
+::orx:: {"phase": "kernel-certified", "step": 140, "of": 256, "unit": "rows", "m": {"kernel_rows": 140}}
+::orx:: {"phase": "kernel-certified", "step": 141, "of": 256, "unit": "rows", "m": {"kernel_rows": 141}}
+::orx:: {"phase": "kernel-certified", "step": 142, "of": 256, "unit": "rows", "m": {"kernel_rows": 142}}
+::orx:: {"phase": "kernel-certified", "step": 143, "of": 256, "unit": "rows", "m": {"kernel_rows": 143}}
+::orx:: {"phase": "kernel-certified", "step": 144, "of": 256, "unit": "rows", "m": {"kernel_rows": 144}}
+::orx:: {"phase": "kernel-certified", "step": 145, "of": 256, "unit": "rows", "m": {"kernel_rows": 145}}
+::orx:: {"phase": "kernel-certified", "step": 146, "of": 256, "unit": "rows", "m": {"kernel_rows": 146}}
+::orx:: {"phase": "kernel-certified", "step": 147, "of": 256, "unit": "rows", "m": {"kernel_rows": 147}}
+::orx:: {"phase": "kernel-certified", "step": 148, "of": 256, "unit": "rows", "m": {"kernel_rows": 148}}
+::orx:: {"phase": "kernel-certified", "step": 149, "of": 256, "unit": "rows", "m": {"kernel_rows": 149}}
+::orx:: {"phase": "kernel-certified", "step": 150, "of": 256, "unit": "rows", "m": {"kernel_rows": 150}}
+::orx:: {"phase": "kernel-certified", "step": 151, "of": 256, "unit": "rows", "m": {"kernel_rows": 151}}
+::orx:: {"phase": "kernel-certified", "step": 152, "of": 256, "unit": "rows", "m": {"kernel_rows": 152}}
+::orx:: {"phase": "kernel-certified", "step": 153, "of": 256, "unit": "rows", "m": {"kernel_rows": 153}}
+::orx:: {"phase": "kernel-certified", "step": 154, "of": 256, "unit": "rows", "m": {"kernel_rows": 154}}
+::orx:: {"phase": "kernel-certified", "step": 155, "of": 256, "unit": "rows", "m": {"kernel_rows": 155}}
+::orx:: {"phase": "kernel-certified", "step": 156, "of": 256, "unit": "rows", "m": {"kernel_rows": 156}}
+::orx:: {"phase": "kernel-certified", "step": 157, "of": 256, "unit": "rows", "m": {"kernel_rows": 157}}
+::orx:: {"phase": "kernel-certified", "step": 158, "of": 256, "unit": "rows", "m": {"kernel_rows": 158}}
+::orx:: {"phase": "kernel-certified", "step": 159, "of": 256, "unit": "rows", "m": {"kernel_rows": 159}}
+::orx:: {"phase": "kernel-certified", "step": 160, "of": 256, "unit": "rows", "m": {"kernel_rows": 160}}
+::orx:: {"phase": "kernel-certified", "step": 161, "of": 256, "unit": "rows", "m": {"kernel_rows": 161}}
+::orx:: {"phase": "kernel-certified", "step": 162, "of": 256, "unit": "rows", "m": {"kernel_rows": 162}}
+::orx:: {"phase": "kernel-certified", "step": 163, "of": 256, "unit": "rows", "m": {"kernel_rows": 163}}
+::orx:: {"phase": "kernel-certified", "step": 164, "of": 256, "unit": "rows", "m": {"kernel_rows": 164}}
+::orx:: {"phase": "kernel-certified", "step": 165, "of": 256, "unit": "rows", "m": {"kernel_rows": 165}}
+::orx:: {"phase": "kernel-certified", "step": 166, "of": 256, "unit": "rows", "m": {"kernel_rows": 166}}
+::orx:: {"phase": "kernel-certified", "step": 167, "of": 256, "unit": "rows", "m": {"kernel_rows": 167}}
+::orx:: {"phase": "kernel-certified", "step": 168, "of": 256, "unit": "rows", "m": {"kernel_rows": 168}}
+::orx:: {"phase": "kernel-certified", "step": 169, "of": 256, "unit": "rows", "m": {"kernel_rows": 169}}
+::orx:: {"phase": "kernel-certified", "step": 170, "of": 256, "unit": "rows", "m": {"kernel_rows": 170}}
+::orx:: {"phase": "kernel-certified", "step": 171, "of": 256, "unit": "rows", "m": {"kernel_rows": 171}}
+::orx:: {"phase": "kernel-certified", "step": 172, "of": 256, "unit": "rows", "m": {"kernel_rows": 172}}
+::orx:: {"phase": "kernel-certified", "step": 173, "of": 256, "unit": "rows", "m": {"kernel_rows": 173}}
+::orx:: {"phase": "kernel-certified", "step": 174, "of": 256, "unit": "rows", "m": {"kernel_rows": 174}}
+::orx:: {"phase": "kernel-certified", "step": 175, "of": 256, "unit": "rows", "m": {"kernel_rows": 175}}
+::orx:: {"phase": "kernel-certified", "step": 176, "of": 256, "unit": "rows", "m": {"kernel_rows": 176}}
+::orx:: {"phase": "kernel-certified", "step": 177, "of": 256, "unit": "rows", "m": {"kernel_rows": 177}}
+::orx:: {"phase": "kernel-certified", "step": 178, "of": 256, "unit": "rows", "m": {"kernel_rows": 178}}
+::orx:: {"phase": "kernel-certified", "step": 179, "of": 256, "unit": "rows", "m": {"kernel_rows": 179}}
+::orx:: {"phase": "kernel-certified", "step": 180, "of": 256, "unit": "rows", "m": {"kernel_rows": 180}}
+::orx:: {"phase": "kernel-certified", "step": 181, "of": 256, "unit": "rows", "m": {"kernel_rows": 181}}
+::orx:: {"phase": "kernel-certified", "step": 182, "of": 256, "unit": "rows", "m": {"kernel_rows": 182}}
+::orx:: {"phase": "kernel-certified", "step": 183, "of": 256, "unit": "rows", "m": {"kernel_rows": 183}}
+::orx:: {"phase": "kernel-certified", "step": 184, "of": 256, "unit": "rows", "m": {"kernel_rows": 184}}
+::orx:: {"phase": "kernel-certified", "step": 185, "of": 256, "unit": "rows", "m": {"kernel_rows": 185}}
+::orx:: {"phase": "kernel-certified", "step": 186, "of": 256, "unit": "rows", "m": {"kernel_rows": 186}}
+::orx:: {"phase": "kernel-certified", "step": 187, "of": 256, "unit": "rows", "m": {"kernel_rows": 187}}
+::orx:: {"phase": "kernel-certified", "step": 188, "of": 256, "unit": "rows", "m": {"kernel_rows": 188}}
+::orx:: {"phase": "kernel-certified", "step": 189, "of": 256, "unit": "rows", "m": {"kernel_rows": 189}}
+::orx:: {"phase": "kernel-certified", "step": 190, "of": 256, "unit": "rows", "m": {"kernel_rows": 190}}
+::orx:: {"phase": "kernel-certified", "step": 191, "of": 256, "unit": "rows", "m": {"kernel_rows": 191}}
+::orx:: {"phase": "kernel-certified", "step": 192, "of": 256, "unit": "rows", "m": {"kernel_rows": 192}}
+::orx:: {"phase": "kernel-certified", "step": 193, "of": 256, "unit": "rows", "m": {"kernel_rows": 193}}
+::orx:: {"phase": "kernel-certified", "step": 194, "of": 256, "unit": "rows", "m": {"kernel_rows": 194}}
+::orx:: {"phase": "kernel-certified", "step": 195, "of": 256, "unit": "rows", "m": {"kernel_rows": 195}}
+::orx:: {"phase": "kernel-certified", "step": 196, "of": 256, "unit": "rows", "m": {"kernel_rows": 196}}
+::orx:: {"phase": "kernel-certified", "step": 197, "of": 256, "unit": "rows", "m": {"kernel_rows": 197}}
+::orx:: {"phase": "kernel-certified", "step": 198, "of": 256, "unit": "rows", "m": {"kernel_rows": 198}}
+::orx:: {"phase": "kernel-certified", "step": 199, "of": 256, "unit": "rows", "m": {"kernel_rows": 199}}
+::orx:: {"phase": "kernel-certified", "step": 200, "of": 256, "unit": "rows", "m": {"kernel_rows": 200}}
+::orx:: {"phase": "kernel-certified", "step": 201, "of": 256, "unit": "rows", "m": {"kernel_rows": 201}}
+::orx:: {"phase": "kernel-certified", "step": 202, "of": 256, "unit": "rows", "m": {"kernel_rows": 202}}
+::orx:: {"phase": "kernel-certified", "step": 203, "of": 256, "unit": "rows", "m": {"kernel_rows": 203}}
+::orx:: {"phase": "kernel-certified", "step": 204, "of": 256, "unit": "rows", "m": {"kernel_rows": 204}}
+::orx:: {"phase": "kernel-certified", "step": 205, "of": 256, "unit": "rows", "m": {"kernel_rows": 205}}
+::orx:: {"phase": "kernel-certified", "step": 206, "of": 256, "unit": "rows", "m": {"kernel_rows": 206}}
+::orx:: {"phase": "kernel-certified", "step": 207, "of": 256, "unit": "rows", "m": {"kernel_rows": 207}}
+::orx:: {"phase": "kernel-certified", "step": 208, "of": 256, "unit": "rows", "m": {"kernel_rows": 208}}
+::orx:: {"phase": "kernel-certified", "step": 209, "of": 256, "unit": "rows", "m": {"kernel_rows": 209}}
+::orx:: {"phase": "kernel-certified", "step": 210, "of": 256, "unit": "rows", "m": {"kernel_rows": 210}}
+::orx:: {"phase": "kernel-certified", "step": 211, "of": 256, "unit": "rows", "m": {"kernel_rows": 211}}
+::orx:: {"phase": "kernel-certified", "step": 212, "of": 256, "unit": "rows", "m": {"kernel_rows": 212}}
+::orx:: {"phase": "kernel-certified", "step": 213, "of": 256, "unit": "rows", "m": {"kernel_rows": 213}}
+::orx:: {"phase": "kernel-certified", "step": 214, "of": 256, "unit": "rows", "m": {"kernel_rows": 214}}
+::orx:: {"phase": "kernel-certified", "step": 215, "of": 256, "unit": "rows", "m": {"kernel_rows": 215}}
+::orx:: {"phase": "kernel-certified", "step": 216, "of": 256, "unit": "rows", "m": {"kernel_rows": 216}}
+::orx:: {"phase": "kernel-certified", "step": 217, "of": 256, "unit": "rows", "m": {"kernel_rows": 217}}
+::orx:: {"phase": "kernel-certified", "step": 218, "of": 256, "unit": "rows", "m": {"kernel_rows": 218}}
+::orx:: {"phase": "kernel-certified", "step": 219, "of": 256, "unit": "rows", "m": {"kernel_rows": 219}}
+::orx:: {"phase": "kernel-certified", "step": 220, "of": 256, "unit": "rows", "m": {"kernel_rows": 220}}
+::orx:: {"phase": "kernel-certified", "step": 221, "of": 256, "unit": "rows", "m": {"kernel_rows": 221}}
+::orx:: {"phase": "kernel-certified", "step": 222, "of": 256, "unit": "rows", "m": {"kernel_rows": 222}}
+::orx:: {"phase": "kernel-certified", "step": 223, "of": 256, "unit": "rows", "m": {"kernel_rows": 223}}
+::orx:: {"phase": "kernel-certified", "step": 224, "of": 256, "unit": "rows", "m": {"kernel_rows": 224}}
+::orx:: {"phase": "kernel-certified", "step": 225, "of": 256, "unit": "rows", "m": {"kernel_rows": 225}}
+::orx:: {"phase": "kernel-certified", "step": 226, "of": 256, "unit": "rows", "m": {"kernel_rows": 226}}
+::orx:: {"phase": "kernel-certified", "step": 227, "of": 256, "unit": "rows", "m": {"kernel_rows": 227}}
+::orx:: {"phase": "kernel-certified", "step": 228, "of": 256, "unit": "rows", "m": {"kernel_rows": 228}}
+::orx:: {"phase": "kernel-certified", "step": 229, "of": 256, "unit": "rows", "m": {"kernel_rows": 229}}
+::orx:: {"phase": "kernel-certified", "step": 230, "of": 256, "unit": "rows", "m": {"kernel_rows": 230}}
+::orx:: {"phase": "kernel-certified", "step": 231, "of": 256, "unit": "rows", "m": {"kernel_rows": 231}}
+::orx:: {"phase": "kernel-certified", "step": 232, "of": 256, "unit": "rows", "m": {"kernel_rows": 232}}
+::orx:: {"phase": "kernel-certified", "step": 233, "of": 256, "unit": "rows", "m": {"kernel_rows": 233}}
+::orx:: {"phase": "kernel-certified", "step": 234, "of": 256, "unit": "rows", "m": {"kernel_rows": 234}}
+::orx:: {"phase": "kernel-certified", "step": 235, "of": 256, "unit": "rows", "m": {"kernel_rows": 235}}
+::orx:: {"phase": "kernel-certified", "step": 236, "of": 256, "unit": "rows", "m": {"kernel_rows": 236}}
+::orx:: {"phase": "kernel-certified", "step": 237, "of": 256, "unit": "rows", "m": {"kernel_rows": 237}}
+::orx:: {"phase": "kernel-certified", "step": 238, "of": 256, "unit": "rows", "m": {"kernel_rows": 238}}
+::orx:: {"phase": "kernel-certified", "step": 239, "of": 256, "unit": "rows", "m": {"kernel_rows": 239}}
+::orx:: {"phase": "kernel-certified", "step": 240, "of": 256, "unit": "rows", "m": {"kernel_rows": 240}}
+::orx:: {"phase": "kernel-certified", "step": 241, "of": 256, "unit": "rows", "m": {"kernel_rows": 241}}
+::orx:: {"phase": "kernel-certified", "step": 242, "of": 256, "unit": "rows", "m": {"kernel_rows": 242}}
+::orx:: {"phase": "kernel-certified", "step": 243, "of": 256, "unit": "rows", "m": {"kernel_rows": 243}}
+::orx:: {"phase": "kernel-certified", "step": 244, "of": 256, "unit": "rows", "m": {"kernel_rows": 244}}
+::orx:: {"phase": "kernel-certified", "step": 245, "of": 256, "unit": "rows", "m": {"kernel_rows": 245}}
+::orx:: {"phase": "kernel-certified", "step": 246, "of": 256, "unit": "rows", "m": {"kernel_rows": 246}}
+::orx:: {"phase": "kernel-certified", "step": 247, "of": 256, "unit": "rows", "m": {"kernel_rows": 247}}
+::orx:: {"phase": "kernel-certified", "step": 248, "of": 256, "unit": "rows", "m": {"kernel_rows": 248}}
+::orx:: {"phase": "kernel-certified", "step": 249, "of": 256, "unit": "rows", "m": {"kernel_rows": 249}}
+::orx:: {"phase": "kernel-certified", "step": 250, "of": 256, "unit": "rows", "m": {"kernel_rows": 250}}
+::orx:: {"phase": "kernel-certified", "step": 251, "of": 256, "unit": "rows", "m": {"kernel_rows": 251}}
+::orx:: {"phase": "kernel-certified", "step": 252, "of": 256, "unit": "rows", "m": {"kernel_rows": 252}}
+::orx:: {"phase": "kernel-certified", "step": 253, "of": 256, "unit": "rows", "m": {"kernel_rows": 253}}
+::orx:: {"phase": "kernel-certified", "step": 254, "of": 256, "unit": "rows", "m": {"kernel_rows": 254}}
+::orx:: {"phase": "kernel-certified", "step": 255, "of": 256, "unit": "rows", "m": {"kernel_rows": 255}}
+::orx:: {"phase": "kernel-certified", "step": 256, "of": 256, "unit": "rows", "m": {"kernel_rows": 256}}
+::orx:: {"phase": "dense-depth", "step": 64, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 128, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 192, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 256, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 320, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 384, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 448, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 512, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 576, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 640, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 704, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 768, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 832, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 896, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 960, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 1024, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 1088, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 1152, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 1216, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 1280, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 1344, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 1408, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 1472, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 1536, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 1600, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 1664, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 1728, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 1792, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 1856, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 1920, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 1984, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 2048, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 2112, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 2176, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 2240, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 2304, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 2368, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 2432, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 2496, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 2560, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 2624, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 2688, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 2752, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 2816, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 2880, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 2944, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 3008, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 3072, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 3136, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 3200, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 3264, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 3328, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 3392, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 3456, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 3520, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 3584, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 3648, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 3712, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 3776, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 3840, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 3904, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 3968, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 4032, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 4096, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 4160, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 4224, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 4288, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 4352, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 4416, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 4480, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 4544, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 4608, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 4672, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 4736, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 4800, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 4864, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 4928, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 4992, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 5056, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 5120, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 5184, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 5248, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 5312, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 5376, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 5440, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 5504, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 5568, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 5632, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 5696, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 5760, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 5824, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 5888, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 5952, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 6016, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 6080, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 6144, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 6208, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 6272, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 6336, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 6400, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 6464, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 6528, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 6592, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 6656, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 6720, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 6784, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 6848, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 6912, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 6976, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 7040, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 7104, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 7168, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 7232, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 7296, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 7360, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 7424, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 7488, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 7552, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 7616, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 7680, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 7744, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 7808, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 7872, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 7936, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 8000, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 8064, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 8128, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 0}}
+::orx:: {"phase": "dense-depth", "step": 8192, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+{"T": 64, "last_depth": 8192, "modes_through": 128, "block_norm_upper": "0.000000000000923706", "change_from_block_upper": "0.000000174634743971", "weighted": [{"decay": "63/64", "dense_peak": ["1.572683688342246766", "1.572685365422630220"], "peak_lower_at": [86, 12], "dyadic_band_upper": "1.499016043107338238", "omitted_band_upper": "0.605337794273540247", "later_depth_upper": "1.485089757286347310", "all_depth_frequency_upper": "1.572685365422630220"}, {"decay": "31/32", "dense_peak": ["1.303835722750252932", "1.303837498479411623"], "peak_lower_at": [677, 5], "dyadic_band_upper": "1.303837481152298878", "omitted_band_upper": "0.076841326905271810", "later_depth_upper": "1.303837655772347449", "all_depth_frequency_upper": "1.303837655772347449"}, {"decay": "15/16", "dense_peak": ["1.106676480306074960", "1.106677987518725318"], "peak_lower_at": [677, 5], "dyadic_band_upper": "1.106677972811728253", "omitted_band_upper": "0.001118351204720506", "later_depth_upper": "1.106678147433998987", "all_depth_frequency_upper": "1.106678147433998987"}, {"decay": "7/8", "dense_peak": ["0.783798744156884885", "0.783799811633607803"], "peak_lower_at": [677, 5], "dyadic_band_upper": "0.783799801217441891", "omitted_band_upper": "0.000000152518453938", "later_depth_upper": "0.783799975843351747", "all_depth_frequency_upper": "0.783799975843351747"}]}
+::orx:: {"phase": "dense-depth", "step": 8256, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 8320, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 8384, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 8448, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 8512, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 8576, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 8640, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 8704, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 8768, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 8832, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 8896, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 8960, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 9024, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 9088, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 9152, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 9216, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 9280, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 9344, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 9408, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 9472, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 9536, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 9600, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 9664, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 9728, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 9792, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 9856, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 9920, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 9984, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 10048, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 10112, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 10176, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 10240, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 10304, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 10368, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 10432, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 10496, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 10560, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 10624, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 10688, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 10752, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 10816, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 10880, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 10944, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 11008, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 11072, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 11136, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 11200, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 11264, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 11328, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 11392, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 11456, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 11520, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 11584, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 11648, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 11712, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 11776, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 11840, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 11904, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 11968, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 12032, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 12096, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 12160, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 12224, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 12288, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 12352, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 12416, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 12480, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 12544, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 12608, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 12672, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 12736, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 12800, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 12864, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 12928, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 12992, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 13056, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 13120, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 13184, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 13248, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 13312, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 13376, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 13440, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 13504, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 13568, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 13632, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 13696, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 13760, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 13824, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 13888, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 13952, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 14016, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 14080, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 14144, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 14208, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 14272, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 14336, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 14400, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 14464, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 14528, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 14592, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 14656, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 14720, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 14784, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 14848, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 14912, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 14976, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 15040, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 15104, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 15168, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 15232, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 15296, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 15360, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 15424, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 15488, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 15552, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 15616, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 15680, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 15744, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 15808, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 15872, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 15936, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 16000, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 16064, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 16128, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 16192, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 16256, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 16320, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 1}}
+::orx:: {"phase": "dense-depth", "step": 16384, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+{"T": 128, "last_depth": 8192, "modes_through": 128, "block_norm_upper": "0.000000000001833201", "change_from_block_upper": "0.000005687036245269", "weighted": [{"decay": "63/64", "dense_peak": ["2.308634351776025143", "2.308738653931094256"], "peak_lower_at": [2712, 31], "dyadic_band_upper": "2.308738653931085535", "omitted_band_upper": "1.001360078020103807", "later_depth_upper": "2.308744340967330804", "all_depth_frequency_upper": "2.308744340967330804"}, {"decay": "31/32", "dense_peak": ["1.707681324794041924", "1.707821795490394336"], "peak_lower_at": [1815, 6], "dyadic_band_upper": "1.707821795194582734", "omitted_band_upper": "0.127112230283544745", "later_depth_upper": "1.707827482136989102", "all_depth_frequency_upper": "1.707827482136989102"}, {"decay": "15/16", "dense_peak": ["1.402698053457263985", "1.402813436795759578"], "peak_lower_at": [1815, 6], "dyadic_band_upper": "1.402813436552778436", "omitted_band_upper": "0.001849995589581104", "later_depth_upper": "1.402819123511943959", "all_depth_frequency_upper": "1.402819123511943959"}, {"decay": "7/8", "dense_peak": ["0.981618696627872454", "0.981705864352056936"], "peak_lower_at": [1640, 5], "dyadic_band_upper": "0.981705863635305476", "omitted_band_upper": "0.000000252298621331", "later_depth_upper": "0.981711550644873464", "all_depth_frequency_upper": "0.981711550644873464"}]}
+::orx:: {"phase": "dense-depth", "step": 16448, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 16512, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 16576, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 16640, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 16704, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 16768, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 16832, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 16896, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 16960, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 17024, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 17088, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 17152, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 17216, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 17280, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 17344, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 17408, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 17472, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 17536, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 17600, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 17664, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 17728, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 17792, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 17856, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 17920, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 17984, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 18048, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 18112, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 18176, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 18240, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 18304, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 18368, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 18432, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 18496, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 18560, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 18624, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 18688, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 18752, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 18816, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 18880, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 18944, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 19008, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 19072, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 19136, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 19200, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 19264, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 19328, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 19392, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 19456, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 19520, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 19584, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 19648, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 19712, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 19776, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 19840, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 19904, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 19968, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 20032, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 20096, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 20160, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 20224, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 20288, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 20352, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 20416, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 20480, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 20544, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 20608, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 20672, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 20736, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 20800, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 20864, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 20928, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 20992, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 21056, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 21120, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 21184, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 21248, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 21312, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 21376, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 21440, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 21504, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 21568, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 21632, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 21696, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 21760, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 21824, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 21888, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 21952, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 22016, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 22080, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 22144, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 22208, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 22272, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 22336, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 22400, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 22464, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 22528, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 22592, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 22656, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 22720, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 22784, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 22848, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 22912, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 22976, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 23040, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 23104, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 23168, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 23232, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 23296, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 23360, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 23424, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 23488, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 23552, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 23616, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 23680, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 23744, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 23808, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 23872, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 23936, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 24000, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 24064, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 24128, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 24192, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 24256, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 24320, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 24384, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 24448, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 24512, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 2}}
+::orx:: {"phase": "dense-depth", "step": 24576, "of": 24576, "unit": "prefix-depth pairs", "m": {"prefixes_enclosed": 3}}
+{"T": 256, "last_depth": 8192, "modes_through": 128, "block_norm_upper": "0.000000000005499601", "change_from_block_upper": "0.000337709676198407", "weighted": [{"decay": "63/64", "dense_peak": ["3.465948069649423579", "3.484881172333629514"], "peak_lower_at": [1450, 10], "dyadic_band_upper": "3.484015884788382991", "omitted_band_upper": "1.961376802767193766", "later_depth_upper": "3.484279220219758045", "all_depth_frequency_upper": "3.484881172333629514"}, {"decay": "31/32", "dense_peak": ["2.953476038828631134", "2.969609709615031680"], "peak_lower_at": [1450, 10], "dyadic_band_upper": "2.968872362724591701", "omitted_band_upper": "0.248976352561501741", "later_depth_upper": "2.969146695066341479", "all_depth_frequency_upper": "2.969609709615031680"}, {"decay": "15/16", "dense_peak": ["2.127791456041792109", "2.139414738710274259"], "peak_lower_at": [1450, 10], "dyadic_band_upper": "2.138883527218123669", "omitted_band_upper": "0.003623610042254097", "later_depth_upper": "2.139175577559702934", "all_depth_frequency_upper": "2.139414738710274259"}, {"decay": "7/8", "dense_peak": ["1.333223790883040144", "1.342950382124216407"], "peak_lower_at": [742, 6], "dyadic_band_upper": "1.339521296229486172", "omitted_band_upper": "0.000000494180539158", "later_depth_upper": "1.338483412576778250", "all_depth_frequency_upper": "1.342950382124216407"}]}

@@ -1,0 +1,46 @@
+{
+  "created_date_beijing": "2026-12-07",
+  "status": "PLAN_PUBLISHED_RESEARCH_NOT_STARTED",
+  "pages": {
+    "main": {
+      "id": "42fb41f6-f152-8176-9e6e-f2fb95f772f7",
+      "url": "https://app.notion.com/p/42fb41f6f15281769e6ef2fb95f772f7",
+      "title": "🎯 2026-12-07｜CKD 全剩余精确理论攻关计划（一次启动）"
+    },
+    "runtime": {
+      "id": "42fb41f6-f152-8123-bd6c-e667962d70cd",
+      "url": "https://app.notion.com/p/42fb41f6f1528123bd6ce667962d70cd",
+      "title": "⚙️ 持续执行、独立审稿与结项规则"
+    },
+    "integration": {
+      "id": "42fb41f6-f152-8172-8fe7-c4a940a5d511",
+      "url": "https://app.notion.com/p/42fb41f6f15281728fe7c4a940a5d511",
+      "title": "🧾 R0 修订与 I0 最终交付"
+    },
+    "A": {
+      "id": "42fb41f6-f152-8126-9625-ddd95d8b390d",
+      "url": "https://app.notion.com/p/42fb41f6f15281269625ddd95d8b390d",
+      "title": "🅰️ A 线全文｜L1、L2、算术、紧性与扩张"
+    },
+    "B": {
+      "id": "42fb41f6-f152-81b5-96f7-d9430604eccf",
+      "url": "https://app.notion.com/p/42fb41f6f15281b596f7d9430604eccf",
+      "title": "🅱️ B 线全文｜一般度量、真实传播与必要深度"
+    },
+    "C": {
+      "id": "42fb41f6-f152-8188-9f31-d6ab573f2cdf",
+      "url": "https://app.notion.com/p/42fb41f6f15281889f31d6ab573f2cdf",
+      "title": "🅲 C 线全文｜真实样本数、L4 端点、分布与球壳"
+    },
+    "prompt": {
+      "id": "42fb41f6-f152-8192-ac69-cb972ae2ebb8",
+      "url": "https://app.notion.com/p/42fb41f6f1528192ac69cb972ae2ebb8",
+      "title": "▶ CKD 全剩余任务｜一次启动提示词"
+    },
+    "register": {
+      "id": "42fb41f6-f152-81aa-990d-f0bb237174c4",
+      "url": "https://app.notion.com/p/42fb41f6f15281aa990df0bb237174c4",
+      "title": "✅ 62 项冻结问题与验收合同"
+    }
+  }
+}

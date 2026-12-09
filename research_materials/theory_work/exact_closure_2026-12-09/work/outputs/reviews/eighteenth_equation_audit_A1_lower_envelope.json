@@ -1,0 +1,63 @@
+{
+  "reviewer_id": "chat_b98e5de2-7b8a-0fd6-8186-9d60e0f48fc7",
+  "review_role": "equation_audit",
+  "question_id": "A-L2.3",
+  "proof_path": "outputs/theory/A_L2_A1_fixed_orbit_lower_envelope_failover.md",
+  "proof_sha256": "164e245411911bdfab09f0d8710ec340f9d8209d158f680f9d08e02caaf7b86a",
+  "verdict": "NEEDS_REVISION",
+  "verdict_scope": "frozen_parent_contract",
+  "subtheorem_verdict": "PASS",
+  "independence_confirmed": true,
+  "answers_original_contract": false,
+  "covered_questions": {
+    "A-L2.3": "545349d87ac7d7d684c7562995c7007311256c317bdc3f04c5cce6ce44787fd5"
+  },
+  "reviewed_artifacts": {
+    "outputs/theory/A_L2_A1_fixed_orbit_lower_envelope_failover.md": "164e245411911bdfab09f0d8710ec340f9d8209d158f680f9d08e02caaf7b86a",
+    "outputs/theory/A_L2_two_frequency_target_tail_remainders.md": "ffa9cc65a1b60aead0f7c668b1510354ae3b6a0dddf7bbc11bd14f6952051301",
+    "outputs/theory/A_L2_fixed_orbit_log_time_valleys.md": "67fb3506c9dc58f07ba62d59450d8f26e7eb31ff6a28d152836b9dc1120b07f4",
+    "outputs/theory/A_L2_A1_algebraic_endpoint.md": "fe8a2560febeaabc06be238cfc7955f852eb21db692205cb6e3cc7e51aa60487",
+    "outputs/theory/A_L2_MULTIFREQUENCY.md": "09569bcbd411e02f63b76c7d1271a9cf73096bf330a1ce8c1037d8201b393f6f",
+    "inputs/round2/results/A_L1_L2/A1_two_frequency_rate.md": "f5da3977bd6b8bf19ed3c46c5dc60a613b39b4aa26e8fb7624b0ed4b21b89b8a",
+    "tasks/A_L1_L2_ALL_REMAINING.md": "a0349d35f28a6b4b387a4add98354ede3f41ebca27d7d36b8246a7cb92aeab72"
+  },
+  "review_note_path": "outputs/reviews/eighteenth_equation_audit_A1_lower_envelope.md",
+  "review_note_sha256": "e34d39fa65b6c331813594b84dc9fbfd34c41c9d11e604b19dfb64667b77299d",
+  "equation_checks": [
+    {
+      "item": "同极点径向展开",
+      "location": "§1，式 (3)–(4)；§3 原实际读出",
+      "verdict": "PASS",
+      "basis": "盒内背景相对余量为 O(t_k(log K)^sigma)，远项由阶乘尾控制。零点位移为 o(t_k)，主物理分式压过其余分式的 O(V) 和。完整外盘零点可用全谱式 (7) 同时求和。"
+    },
+    {
+      "item": "跨壳质量窗",
+      "location": "§2，式 (5)–(7)",
+      "verdict": "PASS",
+      "basis": "尾端壳界包含 m_* 后一步；跨过阈值及随后 q 个网格候选的总对数质量变化有共同上界。跨壳索引互异，每个大整数 N 的 Dirichlet 网格满足径向控制。"
+    },
+    {
+      "item": "连分数倍增与质量带叠加",
+      "location": "§3，式 (8)",
+      "verdict": "PASS",
+      "basis": "二维子空间定理给每个 rho>0 的分母增长上界和闭区间内分母数发散；两步倍增允许固定指标间隔。分离质量带可一次求和；发散结论不含有效速度。"
+    },
+    {
+      "item": "时间窗与可计算子序列",
+      "location": "§4，式 (2) 的可达上侧及峰值衔接",
+      "verdict": "PASS",
+      "basis": "角秩权重、整数几何级数和删窗权重支持半块调和权上界。实际前缀能量的有理区间给同一严格递增子序列，块最优性误差至多 1，无需算术定理常数。"
+    }
+  ],
+  "scope_note": "只判定四个指定证明接口；§3 的另一合法轨道构造不在本轮范围。",
+  "unresolved_findings": [
+    {
+      "scope": "parent_contract",
+      "finding": "原 A1 的匹配低包络和精确下对数指数仍未确定；当前下对数指数为区间 [1,2]，缺少质量、角秩和径向中心的联合控制。"
+    },
+    {
+      "scope": "parent_contract",
+      "finding": "临界 O(M_N^4/N) 仍等价于未判定的正盒距常数。点态低谷界不能完成冻结族最坏率的匹配验收。"
+    }
+  ]
+}

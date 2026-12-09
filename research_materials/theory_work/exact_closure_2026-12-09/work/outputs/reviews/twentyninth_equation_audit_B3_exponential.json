@@ -1,0 +1,49 @@
+{
+  "question_id": "B3.6",
+  "proof_path": "outputs/theory/B3_mixed_metric_exponential_divisors.md",
+  "proof_sha256": "e4305846050b45e0fe509a9e7664c81bd2c4a081e18091d44a23548eebfa89f9",
+  "reviewer_id": "chat_c16a3f6a-82a8-122d-b1b5-ed8e9add55eb",
+  "review_role": "equation_audit",
+  "independence_confirmed": true,
+  "author_participation": false,
+  "verdict": "PASS",
+  "scope": "仅签署冻结 2γ<b 子命题：固定真实有限频系统、实际交叉度量和原 matched-row 协议下，任意整数路径 T,L→∞ 的物理末槽残差趋零。",
+  "answers_original_contract": false,
+  "parent_status": "PARTIAL",
+  "covered_questions": {
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "open_parent_items": [
+    "同一系统域、算法、目标和量词的匹配必要率",
+    "强小除数域"
+  ],
+  "out_of_scope": [
+    "更宽的 γ<b 子域"
+  ],
+  "reviewed_artifacts": {
+    "outputs/theory/B3_mixed_metric_exponential_divisors.md": "e4305846050b45e0fe509a9e7664c81bd2c4a081e18091d44a23548eebfa89f9",
+    "outputs/theory/B3_mixed_metric_polynomial_divisors.md": "882a3af4de2f98132d0d49b3b3aa43bff373fdcc0d93228db86343bdbc47d94a",
+    "outputs/theory/B3_nonconformal_variable_contour.md": "6b4945e1cb44ebeafec126ffa0e7d8642e7b53f10a9591199cd3c32db1bd9efc",
+    "outputs/theory/B3_nonconformal_weak_source_rate.md": "b36000277e702308df7d9a3a7cbc9de275ac11b30db4685393e1bca72ea94e5e",
+    "outputs/theory/B3_nonconformal_ordered_readout.md": "5a66c5c58e416bad7c4edf152406bf11d44a8f81e98a451d093abec09107c790",
+    "outputs/theory/B_PROPAGATION_CRITICAL_TAIL.md": "4ffcf2e7d0fde38fefc548b9f60acacf76f7693fa25b5035a95bdcbc99c835aa",
+    "outputs/theory/B3_nonconformal_transition_dyadic.md": "7c8ece8ec826bab065b4e56072aa846fbd708abf5665c1261e5755ba1c384e54",
+    "outputs/theory/B3_matchedrow_general_metric_forcing.md": "9c500ed74c3003530221df244bd90d98528c7541b91af312d45d18e686750f3f",
+    "outputs/theory/B_PROPAGATION_LONG_DEPTH.md": "6c6a70ba8d1a63c56878e34fa697fc27e945de853d686723250fdffecb6b115a",
+    "outputs/theory/B3_nonconformal_normal_rate.md": "c07eebc95e87df960aaabe7d7c354a274d3227d6b41693ac3fe664e91232c1f0",
+    "outputs/theory/B3_fixed_nonconformal_high_frequency_compact.md": "ad3cadb0f8bb95a7d3fd4a515d660e9808a53c7b83ca8d918d81923902f3d62a",
+    "outputs/theory/B3_matchedrow_residual_stability.md": "004f45ef46a3caa992dd04673ce3b791a1877f1d82e09f8223b2a34a0b5e9b96",
+    "outputs/theory/B_METRIC_ORBIT.md": "d13efa2d2b619f3c7cad862004bed4db825c506ffcbf1c35a7a953093a576880"
+  },
+  "review_note_path": "outputs/reviews/twentyninth_equation_audit_B3_exponential.md",
+  "review_note_sha256": "eaf2151f6fa60b3d60a347672fbc3b4414222f8c6c1757cc5240c402a74fa09b",
+  "checks": [
+    {"lines": "5–14", "item": "商角色及两次加权共轭", "result": "b'→b'−γ'→b'−2γ'；算子乘序与去均值方程逐阶一致。"},
+    {"lines": "16–20", "item": "移位盒分离与 Fock 高尾", "result": "圆弧逆距平方和经 Cauchy–Schwarz 只付一份盒分离常数；高尾截 d_GF_p，保留阶乘衰减。"},
+    {"lines": "14–33", "item": "共同正条带", "result": "取 s*=(b'−2γ')/4。端点几何插值从 b' 出发，除一次后仍有超出 s* 的余量；行和、固定读出和临界传播亦适用。"},
+    {"lines": "24–26", "item": "实际槽采样及小模长长弧", "result": "Gram 非对角行和 T^{o(1)}；T^{9/10} 接缝下小模长长弧为 O(T^{-11/400})。"},
+    {"lines": "26–31", "item": "过渡壳和冻结窗口", "result": "冻结耗散符号正确，累计窗口误差为 o(h^{1/64})；壳主项和至多 Cκ^{1/64}。"},
+    {"lines": "33", "item": "外壳、临界权与实际深尾", "result": "固定 κ 的外壳一致趋零；临界传播对深度一致，实际深尾在同一 K*T log T 接上。"}
+  ],
+  "unresolved_findings": []
+}

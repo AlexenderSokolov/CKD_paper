@@ -1,0 +1,16 @@
+::orx:: {"plan": [{"phase": "physical-control", "of": 1, "unit": "coefficient sequence"}, {"phase": "mass-cutoffs", "of": 5, "unit": "cutoffs"}]}
+::orx:: {"phase": "physical-control", "step": 0, "of": 1, "unit": "coefficient sequence"}
+::orx:: {"step": 1, "m": {"full_energy": 3.360032025905375}}
+{"prefix": 4096, "full_remaining_energy": 0.002868597263557149, "raw_box_omission_bound": 7.466484475475793e-26}
+::orx:: {"phase": "mass-cutoffs", "step": 0, "of": 5, "unit": "cutoffs"}
+{"threshold_exponent": 7, "retained_atoms": 21, "omitted_mass": 0.04671573553010566, "spacing_mod_1": 0.02457954745282187, "defect_prefix_energy": 0.16702976496346622, "defect_energy_lower_display": 0.16702976496346622, "defect_energy_upper_display": 0.16989836222702337, "spacing_envelope": 4267.253562176159, "envelope_over_energy_upper_display": 25116.507930041873}
+::orx:: {"step": 1, "m": {"verified_cutoffs": 1, "envelope_over_energy_upper_display": 25116.507930041873}}
+{"threshold_exponent": 9, "retained_atoms": 29, "omitted_mass": 0.02154655798705607, "spacing_mod_1": 0.02457954745282187, "defect_prefix_energy": 0.07443222912888259, "defect_energy_lower_display": 0.07443222912888259, "defect_energy_upper_display": 0.07730085767135578, "spacing_envelope": 1968.1725071768817, "envelope_over_energy_upper_display": 25461.198833582905}
+::orx:: {"step": 2, "m": {"verified_cutoffs": 2, "envelope_over_energy_upper_display": 25461.198833582905}}
+{"threshold_exponent": 11, "retained_atoms": 37, "omitted_mass": 0.00798197057625194, "spacing_mod_1": 0.021179759100816486, "defect_prefix_energy": 0.016489394887326446, "defect_energy_lower_display": 0.016489394887326446, "defect_energy_upper_display": 0.019607258699048564, "spacing_envelope": 971.4322812102895, "envelope_over_energy_upper_display": 49544.52308304719}
+::orx:: {"step": 3, "m": {"verified_cutoffs": 3, "envelope_over_energy_upper_display": 49544.52308304719}}
+{"threshold_exponent": 13, "retained_atoms": 57, "omitted_mass": 0.0011730817429119744, "spacing_mod_1": 0.0007289578590154999, "defect_prefix_energy": 0.0005657700116107637, "defect_energy_lower_display": 0.0005657700116107637, "defect_energy_upper_display": 0.008863353903865234, "spacing_envelope": 112983.59155709355, "envelope_over_energy_upper_display": 12747272.96038832}
+::orx:: {"step": 4, "m": {"verified_cutoffs": 4, "envelope_over_energy_upper_display": 12747272.96038832}}
+{"threshold_exponent": 15, "retained_atoms": 73, "omitted_mass": 0.0003187129764131713, "spacing_mod_1": 0.0007289578590154999, "defect_prefix_energy": 7.111984812461972e-05, "defect_energy_lower_display": 7.111984812461972e-05, "defect_energy_upper_display": 0.010086702950209763, "spacing_envelope": 30696.35766525897, "envelope_over_energy_upper_display": 3043249.8921385016}
+::orx:: {"step": 5, "m": {"verified_cutoffs": 5, "envelope_over_energy_upper_display": 3043249.8921385016}}
+{"checked_cutoffs": 5, "arithmetic": "floating"}

@@ -1,0 +1,19 @@
+{
+  "reviewer_id": "chat_03888c7e-cd5b-78ba-50f5-7db2a86c873e",
+  "review_role": "adversarial_audit",
+  "verdict": "NEEDS_REVISION",
+  "subtheorem_verdict": "PASS",
+  "independence_confirmed": true,
+  "answers_original_contract": false,
+  "covered_questions": {
+    "A3.4": "a9ca7293f60cf9ba1bac5a67a7188e75d2ae9fb68311e4875fe1dea3f51818f0"
+  },
+  "reviewed_artifacts": {
+    "outputs/theory/A3_beyond_k9_signed_gap.md": "c39d48d9dd074c2a68cda914ab9522176f1030b0c99b080a9abe953b3c2a4747"
+  },
+  "review_note_path": "outputs/reviews/twentyfifth_adversarial_audit_A3_k10_interval.md",
+  "review_note_sha256": "d79de345555cb7f3963c161e0c1f396bbdaac31dac9ed7f82c19e61e1049bbf6",
+  "unresolved_findings": [
+    "指定闭区间的子定理通过；本稿未给出冻结 A3.4 要求的全部 λ>1 上的原单位与相对成功集合，也未为区间外的真实 U=0 候选给出新的 |X_m|>R_m 下界。"
+  ]
+}

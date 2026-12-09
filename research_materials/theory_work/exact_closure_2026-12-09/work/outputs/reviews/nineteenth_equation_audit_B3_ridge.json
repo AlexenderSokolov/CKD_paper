@@ -1,0 +1,46 @@
+{
+  "reviewer_id": "chat_907062f5-2356-d998-0c1e-7585d92d47e5",
+  "reviewer_model": "gpt-6.2-sol",
+  "review_role": "equation_audit",
+  "question_id": "B3.6",
+  "proof_path": "outputs/theory/B3_fixed_nonconformal_high_frequency_compact.md",
+  "proof_sha256": "ad3cadb0f8bb95a7d3fd4a515d660e9808a53c7b83ca8d918d81923902f3d62a",
+  "verdict": "NEEDS_REVISION",
+  "verdict_scope": "frozen_parent_contract",
+  "subtheorem_verdict": "PASS",
+  "independence_confirmed": true,
+  "answers_original_contract": false,
+  "covered_questions": {
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "original_B3_6_status": "OPEN",
+  "target_sha256_matches_requested": true,
+  "reviewed_artifacts": {
+    "outputs/theory/B3_fixed_nonconformal_high_frequency_compact.md": "ad3cadb0f8bb95a7d3fd4a515d660e9808a53c7b83ca8d918d81923902f3d62a",
+    "outputs/theory/B3_matchedrow_general_metric_forcing.md": "9c500ed74c3003530221df244bd90d98528c7541b91af312d45d18e686750f3f"
+  },
+  "reference_equations": ["3", "10", "11"],
+  "checks": {
+    "actual_fock_creation_half_order_source": "PASS",
+    "shifted_box_angular_ordering_K_sigma_loss": "PASS",
+    "dyadic_shell_convolution_and_weighted_ridge_increment": "PASS",
+    "denominator_weighted_high_frequency_uniform_in_L": "PASS",
+    "sufficient_conditions_not_claimed_for_actual_system": "PASS"
+  },
+  "actual_system": {
+    "small_divisor_exponent_verified": 2,
+    "half_order_source_and_finite_spectral_measure": "PROVED",
+    "weighted_shell_summability": "UNPROVEN",
+    "weighted_shell_decay_equivalently_weighted_ridge_increment_decay": "UNPROVEN",
+    "arbitrary_joint_path_convergence": "UNPROVEN"
+  },
+  "findings": [
+    {
+      "id": "B3-RIDGE-01",
+      "severity": "MINOR",
+      "location": "B3_fixed_nonconformal_high_frequency_compact.md:5-8,105-111",
+      "note": "开头引用 (6) 时宜说明：一般指数用 W_j^{2σ}；(6) 的 W_j^4 专用于 σ=2 的实例。"
+    }
+  ],
+  "summary": "两条加权谱条件的充分性及第二条与实际岭增量消失的等价性均成立；稿件尚未证明真实系统满足这些条件，原 B3.6 仍开放。"
+}

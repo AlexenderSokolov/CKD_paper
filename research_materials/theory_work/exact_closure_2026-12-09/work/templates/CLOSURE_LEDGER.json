@@ -1,0 +1,1062 @@
+{
+  "package_id": "CKD_EXACT_CLOSURE_2026-12-07",
+  "register_sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+  "overall_status": "NOT_STARTED",
+  "blocking_issues": [],
+  "questions": [
+    {
+      "id": "R0.1",
+      "state": "NOT_STARTED",
+      "question_sha256": "188a95a044b649651b827fdef9f66427dac672a488f195e6eb90429117e37ea4",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/baseline/PROPAGATION_NORM_ERRATUM.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "R0.2",
+      "state": "NOT_STARTED",
+      "question_sha256": "be920722726e9ac07dbe7907919dda81c5baff87e3284277c5bdcfccd4d21f98",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/baseline/SMALL_DIVISOR_ERRATUM.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "R0.3",
+      "state": "NOT_STARTED",
+      "question_sha256": "b1dda9645c5b8c796ea8242cdbae509d600e9da37542ad85c331ddb444d0fe4b",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/baseline/L1_CANONICAL_ERRATUM.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "R0.4",
+      "state": "NOT_STARTED",
+      "question_sha256": "42bd4f4f143e1c8f16c715a6c24234652ee6018125cf7cebff9de3587ea7d6ca",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/baseline/REVIEW_AND_STATUS_ALIGNMENT.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "R0.5",
+      "state": "NOT_STARTED",
+      "question_sha256": "599a89ef2d9d92119aac3d56346708a438290e2efb5bfaba975bd1de0c5f8a45",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/baseline/RUNTIME_BASELINE.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "A2.1",
+      "state": "NOT_STARTED",
+      "question_sha256": "7062f1ed3fd2d0d560fa58ca131964d51a793198010d309815a420af46bac4f8",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/A2.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "A2.2",
+      "state": "NOT_STARTED",
+      "question_sha256": "dae498efeb08fc6d1e17f4e5db5596de7c00afe4d35941653a08b7bafa80c771",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/A2.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "A2.3-pointwise",
+      "state": "NOT_STARTED",
+      "question_sha256": "fa1073d2ca156be9e07e292b894ed8f7beadd2b3958d2000bfb0c5ff63e04282",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/A2.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "A2.3-uniform",
+      "state": "NOT_STARTED",
+      "question_sha256": "563354662c2ab2ef6f52156bea4ab6c1fc4e04468e76149bea497265b521af68",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/A2.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "A2.4",
+      "state": "NOT_STARTED",
+      "question_sha256": "775e54f7b084e521665f5f85798b3526bbcff627dadfd281b119af82464943b1",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/A2.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "A3.1",
+      "state": "NOT_STARTED",
+      "question_sha256": "cc112be7f7711504ab851f079d7343ae46cdebba7d7ed007a1e4682481371942",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/A3.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "A3.2",
+      "state": "NOT_STARTED",
+      "question_sha256": "b4a569695f5064dc69ce0372582b34e6b6b0d0bb021145e7367b4e05a32e1709",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/A3.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "A3.3",
+      "state": "NOT_STARTED",
+      "question_sha256": "68521c8d9190d3db098997ad645dcf7834c288c437c293e42b1a123852c1ab39",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/A3.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "A3.4",
+      "state": "NOT_STARTED",
+      "question_sha256": "a9ca7293f60cf9ba1bac5a67a7188e75d2ae9fb68311e4875fe1dea3f51818f0",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/A3.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "A3.5",
+      "state": "NOT_STARTED",
+      "question_sha256": "54b42cf99a10604893e181abff7074f22177c57e7594248e50fded8c03d01cb6",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/A3.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "A4.1",
+      "state": "NOT_STARTED",
+      "question_sha256": "3fbdc9a7e0f8dffaee5a903126c901c4a55c524930f39c91167e14ec1ad635d6",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/A4.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "A4.2",
+      "state": "NOT_STARTED",
+      "question_sha256": "b2addb1fd643136a6201a79b8a41a196a6fd26526b4258acea9d94d903cad386",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/A4.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "A4.3",
+      "state": "NOT_STARTED",
+      "question_sha256": "61b01112d561a88669ca3d354385e7c45f22e69003fbbaf758689229e1722407",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/A4.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "A-L2.1",
+      "state": "NOT_STARTED",
+      "question_sha256": "b664908aedef9af81ba9d2a111d9b70ffa6cc3caabfba2b7ec79b29be465c3e5",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/A_L2_ARITHMETIC.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "A-L2.2",
+      "state": "NOT_STARTED",
+      "question_sha256": "89e41bb90183ccd9509bc87d8f24f80613952a2390a36eb31001c78792e158e0",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/A_L2_RESONANCE.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "A-L2.3",
+      "state": "NOT_STARTED",
+      "question_sha256": "545349d87ac7d7d684c7562995c7007311256c317bdc3f04c5cce6ce44787fd5",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/A_L2_SHARPNESS.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "A-L2.4",
+      "state": "NOT_STARTED",
+      "question_sha256": "660267368e1b5c6a7d2c2944fb7052fb4927cdd9ef924155b068161fa5b62147",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/A_L2_MULTIFREQUENCY.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "B2.1",
+      "state": "NOT_STARTED",
+      "question_sha256": "442454049da3411624566dc7ba5633c04d5a6733897f306fd8b35db9ef66b771",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/B2.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "B2.2",
+      "state": "NOT_STARTED",
+      "question_sha256": "fc8a615eadcea7d7bdb8761cd7b7401299c3c69fdedb6a62ab98f00b8f058509",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/B2.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "B2.3",
+      "state": "NOT_STARTED",
+      "question_sha256": "5c717cad57c3deeda703465de156841a9abd4ede8c14f3c45ccc609e591f9822",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/B2.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "B2.4",
+      "state": "NOT_STARTED",
+      "question_sha256": "812f9b0f9f9fb114f0a27332e8c6c84aa25caf28866e87ba1a855deba4d7a923",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/B2.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "B2.5",
+      "state": "NOT_STARTED",
+      "question_sha256": "4cee8fcfc4bc22a282263256fe0e20ec12156a6b306df1ada37b027c945dfb75",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/B2.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "B2.6",
+      "state": "NOT_STARTED",
+      "question_sha256": "d76e3bfaadea711ba70436572cf285faedc8de5210e6ba70e2d203346b328b39",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/B2.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "BP.1",
+      "state": "NOT_STARTED",
+      "question_sha256": "5328a50615fa6d61da95a3025c29edb3b0c5f4db544d6b4f7dc052525f713847",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/B_PROPAGATION_CONSTANT.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "BP.2",
+      "state": "NOT_STARTED",
+      "question_sha256": "222df52f488cfc78d13573773f54067fa42a01a7887342b1318b242fbf27f734",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/B_PROPAGATION_FORCING.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "BP.3",
+      "state": "NOT_STARTED",
+      "question_sha256": "3839df321075dc40f09eb0eb2aafd155de5cdb002ec41429ec122f012269fafe",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/B_SOURCE_MATCHEDROW.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "B3.1",
+      "state": "NOT_STARTED",
+      "question_sha256": "dd685ad3a456599650e79e528cc8cadae724ae276ab8623be4ac32487b95b912",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/B3.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "B3.2",
+      "state": "NOT_STARTED",
+      "question_sha256": "f315a7e47d942d6a695a0d4f36790910dbed31e7ca9458390f4a3b27b69951b0",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/B3.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "B3.3-paths",
+      "state": "NOT_STARTED",
+      "question_sha256": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/B3.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "B3.3-universal",
+      "state": "NOT_STARTED",
+      "question_sha256": "3d003ec22cbfb9d3a729f3c676b6c9029aac6f397fbe7f35bca73ed201190ae1",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/B3.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "B3.4",
+      "state": "NOT_STARTED",
+      "question_sha256": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/B_SOURCE_MATCHEDROW.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "B3.5",
+      "state": "NOT_STARTED",
+      "question_sha256": "f734fa316f2c3a4af5ba746beabeabb97c2249e38b2585dfc17f54153de65494",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/B3.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "B3.6",
+      "state": "NOT_STARTED",
+      "question_sha256": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/B3.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "C1.X.1",
+      "state": "NOT_STARTED",
+      "question_sha256": "2b14e5f455db1e5363fd878af8067ec5eba3f51faac6370ddb3d99ae6d30c84f",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/C1_continuous_envelope.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "C1.X.2",
+      "state": "NOT_STARTED",
+      "question_sha256": "cb2780c1c8086923921b091d500b74b8511d0faf9b0babdb8b87268646b727da",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/C1_continuous_envelope.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "C1.X.3",
+      "state": "NOT_STARTED",
+      "question_sha256": "8dc9a76d5b96c8ff04d13f3af31cebac4bd33848d079f135ebe01ce4e415c6fd",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/C1_true_error_bounds.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "C1.X.4",
+      "state": "NOT_STARTED",
+      "question_sha256": "ccf6a02f0a8f4e08680a0cddccae38588e08dc0fb299ab2804f3ea73d61e130e",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/C1_efficiency_gap.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "C2.1",
+      "state": "NOT_STARTED",
+      "question_sha256": "621be170ed7d6a8671786e964095dcefe8918cfe9c228bfc0c6ec61aa6b7d0cc",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/C2_differences.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "C2.2",
+      "state": "NOT_STARTED",
+      "question_sha256": "63bed07ad0a860cde6adcd8535356c46c309328c6518afce6b8a66c9123bc1d0",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/C2_spectral_tail.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "C2.3-old",
+      "state": "NOT_STARTED",
+      "question_sha256": "9aa7f3df87ec27881dfe37e1ee0beb189ae519177c3090de2e3d318d9a149c76",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/C2_endpoints.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "C2.3-finite",
+      "state": "NOT_STARTED",
+      "question_sha256": "e08a071c860d48fdb05e97ae8db4ffc4c1b329e4215cc7337427dd840be4bc40",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/C2_endpoints.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "C2.3-limit",
+      "state": "NOT_STARTED",
+      "question_sha256": "883f977da7af808fdfbd08a8def27bb30350808d92e7b77571fd5650fcc58212",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/C2_endpoints.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "C2.4",
+      "state": "NOT_STARTED",
+      "question_sha256": "ba237eec880fb1e47c0ec567e5addf1cb0ee34b72d4cfc5f9fc63c6f03c51abd",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/C2_constants_finite_N.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "C2.6",
+      "state": "NOT_STARTED",
+      "question_sha256": "b5f47a730eef68e82f7a82bbee2c91f60d01cbc10732f4002ab4a332ff3bffa2",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/C2_sharpness.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "C3.1",
+      "state": "NOT_STARTED",
+      "question_sha256": "4b71c420d96ba6ba2833f95b0c71bf3dde0db7f8ecb7465cfcc59f596c9bbd86",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/C3_distribution_family.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "C3.2",
+      "state": "NOT_STARTED",
+      "question_sha256": "3c53bb9f55eb0835473b943521ca62119ea1abee5a9fcf8d62c48d1a736ba85a",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/C3_spectral_conditions.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "C3.3",
+      "state": "NOT_STARTED",
+      "question_sha256": "5c45bec41a1c42e595421c4b1f4d1cfa58b8cccad7db4796a391e67a91b9cecc",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/C3.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "C3.4",
+      "state": "NOT_STARTED",
+      "question_sha256": "820e1016df9e2b6fb4fb79b7574964e05dc79d356445456d50dbcf22f3d6702f",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/C3_boundaries.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "C4.0",
+      "state": "NOT_STARTED",
+      "question_sha256": "f1fbfabe0092d889b30ed0c331e256b52b5cd803b9b5c14b61600aeef5097034",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/C4_established_shells.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "C4.1",
+      "state": "NOT_STARTED",
+      "question_sha256": "9da5fe8661b9d144310e4cfe8b90a3ebbef0ad9bdf0c789bdb9a184e0cef1436",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/C4_radial_interface.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "C4.2",
+      "state": "NOT_STARTED",
+      "question_sha256": "9d07736ab67e1b1e62e49a64ea90bf025d7d03c7e251fac5d1fb0182ac0616de",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/C4_irregular_regions.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "C4.3",
+      "state": "NOT_STARTED",
+      "question_sha256": "44082807862958c71bb52e701dd0f1c9bad9cbd823a31ea92c517e433e3e19d4",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/C4_critical.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "C4.4",
+      "state": "NOT_STARTED",
+      "question_sha256": "2a92d396fb2213f10222e5c24e6f7c92c27c7c14ae73e51e91aaa9d96596696a",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/C4.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "C4.5",
+      "state": "NOT_STARTED",
+      "question_sha256": "7aa8893dd2ce3770fc35c1d5f437c65a91d2f3d78267158481865bbdf6abefe3",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/theory/C4_dynamic_bridge.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "I0.1",
+      "state": "NOT_STARTED",
+      "question_sha256": "dbc2c2a7b2d3845a85b849bfc01e0910f199cf31fc78f9520c9075fafdf825dd",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/integration/I0_COVERAGE.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "I0.2",
+      "state": "NOT_STARTED",
+      "question_sha256": "dff367f95ced6a59e6fbd69ecd25d8a3e73790821af9b19ef79e858413762eee",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/integration/I0_SYNC_RECEIPTS.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    },
+    {
+      "id": "I0.3",
+      "state": "NOT_STARTED",
+      "question_sha256": "4ae53a0352e461fdcd6cc37b194dc1acf53f24095bee5e68c64421b6d836ad7e",
+      "answers_original_question": false,
+      "scope_changed": false,
+      "answer_summary": "",
+      "author_ids": [],
+      "primary_artifact": {
+        "path": "outputs/integration/I0_RUN_AND_ARCHIVE_READY.md",
+        "sha256": ""
+      },
+      "required_artifacts": {},
+      "review_records": [],
+      "blocking_issues": [],
+      "next_action": "读取冻结问题合同、任务卡和依赖后派工。"
+    }
+  ]
+}
