@@ -1,0 +1,48 @@
+{
+  "reviewer": "/root/eq07",
+  "role": "equation",
+  "authors": [
+    "/root"
+  ],
+  "non_author": true,
+  "question_id": [
+    "B3.3-paths",
+    "B3.4",
+    "B3.6"
+  ],
+  "question_sha256": {
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+    "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "proof_path": "outputs/continuation_20261209/run07/powers/sector_saddle_v01.md",
+  "proof_sha256": "2f15b49266b2b0e5a3171f1713666efe8dabd20845b09921b04d0e0bdf703001",
+  "manifest_path": "outputs/continuation_20261209/run07/powers/manifest.json",
+  "manifest_sha256": "95ea072d2b28a37ed25dd7fb7dfa321b2dbbab3cb93c0c76795d51726812339e",
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/run07/powers/sector_saddle_v01.md": "2f15b49266b2b0e5a3171f1713666efe8dabd20845b09921b04d0e0bdf703001",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "outputs/continuation_20261209/Bsource_run06/perron_mean_arithmetic_free_v01.md": "05ba9b2ab5cf9d1b6aaa08b9ce264fd431a03297669da1a43a474b89c77f2d9b",
+    "outputs/continuation_20261209/Bsource_general/signed_entrance_v01.md": "3ad519b090237db269bc2f40bbc15caec6abac4f0689c632b8a83eae47fba95c",
+    "outputs/continuation_20261209/Bsource_completion/generic_phase_all_powers_v01.md": "21e198a52e09bf7607e2e1e8caefbdbd9f18e0175d14241ac287f728c8285fd1",
+    "outputs/continuation_20261209/Bsource_completion/all_powers_weak_metric_v01.md": "b889233f5a9b6eb3fb9a0065878a9ce582573dcf4731c31d8066746222c075df",
+    "outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v04.md": "190935b62ede62447aeda847add7e20209c16dbf9bfa8f64d5433ebae23c5cc7"
+  },
+  "review_note": {
+    "path": "outputs/continuation_20261209/run07/reviews/powers_equation.md",
+    "sha256": "d5709fca2b2debab98cab52271f211c199f544b2b0f8f69135c76d6aca6b8fda"
+  },
+  "verdict": "ACCEPT",
+  "scope": "在同一指定初相、任意实际正定度量和任意算术下，非零物理标签的原 source 在每个固定 c>0、2/3<β<1 的取整幂次路径上式 (1) 成立。接受最高对数尺度的 limsup 与零目标分支，不含临界等号及全槽断言。",
+  "checks": [
+    "从原严格过去更新重建物理标记、乘序、空集与交错低幂。",
+    "核查四篇依赖可独立使用的窄扇区、锚定归一化和计数估计，排除强假设迁移。",
+    "验证非平凡性、正谱隙、算子平均、归一化向量分解及宽扇区局部一致解析极限。",
+    "独立重推切圆积分、Jensen 零点计数、Blaschke 因子和实点倒距和。",
+    "验证改变末槽查询时的均值振幅、相邻整数倾斜网格与向下穿越。",
+    "复核全圆衰减、Gaussian 标度、带相位相对误差、支配收敛和归一化。",
+    "核对幂指数严格范围、同起点和标签协议、同物理指标上下界。"
+  ],
+  "parent_closed": false
+}

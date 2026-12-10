@@ -1,0 +1,6 @@
+{
+  "boundary_checks": 270,
+  "filter_degree_checks": 35,
+  "scope": "finite algebra only",
+  "snapped_relations": 4
+}

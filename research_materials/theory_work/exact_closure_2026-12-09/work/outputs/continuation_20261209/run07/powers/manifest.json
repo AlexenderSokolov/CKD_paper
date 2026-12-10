@@ -1,0 +1,49 @@
+{
+  "authors": [
+    "/root"
+  ],
+  "parents": [
+    "B3.3-paths",
+    "B3.4",
+    "B3.6"
+  ],
+  "proof": "outputs/continuation_20261209/run07/powers/sector_saddle_v01.md",
+  "scope": "Source maximal limsup logarithmic scale for every fixed initial phase, arbitrary actual SPD metric and arbitrary arithmetic on prescribed powers 2/3 < beta < 1.",
+  "status": "AUTHOR_SUBMISSION_PENDING_INDEPENDENT_REVIEWS",
+  "files": [
+    {
+      "path": "outputs/continuation_20261209/run07/powers/sector_saddle_v01.md",
+      "sha256": "2f15b49266b2b0e5a3171f1713666efe8dabd20845b09921b04d0e0bdf703001"
+    }
+  ],
+  "dependencies": [
+    {
+      "path": "plan/04_QUESTION_REGISTER.json",
+      "sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740"
+    },
+    {
+      "path": "tasks/B_DEPTH_ALL_REMAINING.md",
+      "sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_run06/perron_mean_arithmetic_free_v01.md",
+      "sha256": "05ba9b2ab5cf9d1b6aaa08b9ce264fd431a03297669da1a43a474b89c77f2d9b"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_general/signed_entrance_v01.md",
+      "sha256": "3ad519b090237db269bc2f40bbc15caec6abac4f0689c632b8a83eae47fba95c"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_completion/generic_phase_all_powers_v01.md",
+      "sha256": "21e198a52e09bf7607e2e1e8caefbdbd9f18e0175d14241ac287f728c8285fd1"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_completion/all_powers_weak_metric_v01.md",
+      "sha256": "b889233f5a9b6eb3fb9a0065878a9ce582573dcf4731c31d8066746222c075df"
+    },
+    {
+      "path": "outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v04.md",
+      "sha256": "190935b62ede62447aeda847add7e20209c16dbf9bfa8f64d5433ebae23c5cc7"
+    }
+  ]
+}

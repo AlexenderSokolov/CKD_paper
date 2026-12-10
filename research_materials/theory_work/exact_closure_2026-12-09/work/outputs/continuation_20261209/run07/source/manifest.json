@@ -1,0 +1,53 @@
+{
+  "authors": [
+    "/root/source07"
+  ],
+  "parents": [
+    "B3.3-paths",
+    "B3.4",
+    "B3.6"
+  ],
+  "proof": "outputs/continuation_20261209/run07/source/source_log_all_phases.md",
+  "files": [
+    {
+      "path": "outputs/continuation_20261209/run07/source/check_log.json",
+      "sha256": "9d7f1574c8776c27e716c6a3a231fb4407f6469901120715efbf7180098c90c7"
+    },
+    {
+      "path": "outputs/continuation_20261209/run07/source/check_log.py",
+      "sha256": "22545edc4e0b16dcc264ece66c4e66785017b6c75c5ea0e3157ca85080c93eaf"
+    },
+    {
+      "path": "outputs/continuation_20261209/run07/source/source_log_all_phases.md",
+      "sha256": "325e7e35268c8c69ac7df3e9b579f7261f92ad76c4bfe1a0bc487db50d9df423"
+    }
+  ],
+  "dependencies": [
+    {
+      "path": "plan/04_QUESTION_REGISTER.json",
+      "sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740"
+    },
+    {
+      "path": "tasks/B_DEPTH_ALL_REMAINING.md",
+      "sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6"
+    },
+    {
+      "path": "outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v04.md",
+      "sha256": "190935b62ede62447aeda847add7e20209c16dbf9bfa8f64d5433ebae23c5cc7"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_completion/sparse_divisors_v01.md",
+      "sha256": "68af57c7c8cbf2ee97a264959fd5590ab39723ad34b96a8e1deb64e9a822ba3c"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_general/signed_sublinear_powers_v01.md",
+      "sha256": "8f95c96298bdd6c6af5bbebf75a33ab66916a7954b782021899faabf80c79e16"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_general/all_log_signed_v01.md",
+      "sha256": "765f2a0e77550d800ac3c8d4210dd9bb01359c1478fcf0940d38f9105e9d95e8"
+    }
+  ],
+  "status": "AUTHOR_SUBMISSION_PENDING_INDEPENDENT_REVIEWS",
+  "scope": "Source maximal limsup scale at every specified phase, arbitrary arithmetic and actual SPD G, any nondecreasing diverging schedule of at most polylogarithmic growth. No general power-schedule claim."
+}

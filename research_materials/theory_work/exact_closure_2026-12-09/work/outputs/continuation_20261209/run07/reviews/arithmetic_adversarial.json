@@ -1,0 +1,46 @@
+{
+  "reviewer": "/root/adv07",
+  "role": "adversarial",
+  "authors": [
+    "/root/arith07"
+  ],
+  "non_author": true,
+  "question_id": [
+    "A-L2.3"
+  ],
+  "question_sha256": {
+    "A-L2.3": "545349d87ac7d7d684c7562995c7007311256c317bdc3f04c5cce6ce44787fd5"
+  },
+  "proof_path": "outputs/continuation_20261209/run07/arithmetic/primitive_shell_v01.md",
+  "proof_sha256": "22c7b9d6368f73b36c88b620d4eeefa5e53c0a8fa9835482ad3a283de4013019",
+  "manifest_path": "outputs/continuation_20261209/run07/arithmetic/manifest.json",
+  "manifest_sha256": "339c1e4923fc9a1655417eadd777f464052fadc5e8c2761fc3d1ae382d07556b",
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/run07/arithmetic/primitive_shell_v01.md": "22c7b9d6368f73b36c88b620d4eeefa5e53c0a8fa9835482ad3a283de4013019",
+    "tasks/A_L1_L2_ALL_REMAINING.md": "a0349d35f28a6b4b387a4add98354ede3f41ebca27d7d36b8246a7cb92aeab72",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "inputs/round2/results/A_L1_L2/A1_two_frequency_rate.md": "f5da3977bd6b8bf19ed3c46c5dc60a613b39b4aa26e8fb7624b0ed4b21b89b8a",
+    "outputs/theory/A_L2_two_frequency_target_tail_remainders.md": "ffa9cc65a1b60aead0f7c668b1510354ae3b6a0dddf7bbc11bd14f6952051301",
+    "outputs/reviews/twelfth_equation_audit_A_L2_3_full_spectrum.md": "a3eb75e62d2409df12dea2d8b05a755d7ad485f6403a2f0c2838403d7f7f974f",
+    "outputs/reviews/twelfth_adversarial_audit_A_L2_3_full_spectrum.md": "7cfdab73d7b4b4950d83a4a1203d38305393e19e15ffdf1006e953c4123caea4",
+    "outputs/continuation_20261209/Afamily/general_sigma_v02.md": "89cbbc01bbe6c0b6ca96f597ebe9deda22903cc10fc43df089e8d9cafb08aa76",
+    "outputs/continuation_20261209/Asharp_completion/sigma2_frozen_family_v02.md": "b2dd18afb12bf02d0cfe89ae45601629a97e922de91f12c30946b2e11127c203",
+    "outputs/continuation_20261209/integration/REMAINING_ATOMS_v04.json": "79a59664b757989cb944b0a27aa15b7c3f7b410d5f4c8aa735052bc83428a3af"
+  },
+  "verdict": "ACCEPT",
+  "scope": "固定 σ>2 且几何可实现频率内点有严格算术裕量的 A-L2.3 参数组，含固定半径，族上确界的全大整数匹配阶。",
+  "checks": [
+    "检验正测度和严格裕量等价、纪录高度及整叉积",
+    "核对局部条带计数、先后选取常数及二进制求和",
+    "检验条件圆原始方向、平行倍数与弱收敛的适用范围",
+    "核对奇偶两种阶乘跳跃、本原偏移、容斥误差与 Bessel 尾",
+    "独立推导实际读出范数、可见系数及绝对和相对误差转换",
+    "核对 FS 全谱外零点、单点 Hardy 真尾取值及上界的同族一致性",
+    "检查显式域、历史证据和原题未覆盖分支"
+  ],
+  "parent_closed": false,
+  "review_note": {
+    "path": "outputs/continuation_20261209/run07/reviews/arithmetic_adversarial.md",
+    "sha256": "6c2fe63266171c1aaa5535474dcf5a4167f7e09c91a2fba7de4b025a66e91cbc"
+  }
+}

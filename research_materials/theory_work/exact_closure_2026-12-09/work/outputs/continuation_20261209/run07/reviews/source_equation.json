@@ -1,0 +1,49 @@
+{
+  "reviewer": "/root/eq07",
+  "role": "equation",
+  "authors": [
+    "/root/source07"
+  ],
+  "non_author": true,
+  "question_id": [
+    "B3.3-paths",
+    "B3.4",
+    "B3.6"
+  ],
+  "question_sha256": {
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+    "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "proof_path": "outputs/continuation_20261209/run07/source/source_log_all_phases.md",
+  "proof_sha256": "325e7e35268c8c69ac7df3e9b579f7261f92ad76c4bfe1a0bc487db50d9df423",
+  "manifest_path": "outputs/continuation_20261209/run07/source/manifest.json",
+  "manifest_sha256": "1c6539a471edfc71c9e06a5bd6eb88646b6d70798de770daf5ee7580543a1813",
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/run07/source/check_log.json": "9d7f1574c8776c27e716c6a3a231fb4407f6469901120715efbf7180098c90c7",
+    "outputs/continuation_20261209/run07/source/check_log.py": "22545edc4e0b16dcc264ece66c4e66785017b6c75c5ea0e3157ca85080c93eaf",
+    "outputs/continuation_20261209/run07/source/source_log_all_phases.md": "325e7e35268c8c69ac7df3e9b579f7261f92ad76c4bfe1a0bc487db50d9df423",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v04.md": "190935b62ede62447aeda847add7e20209c16dbf9bfa8f64d5433ebae23c5cc7",
+    "outputs/continuation_20261209/Bsource_completion/sparse_divisors_v01.md": "68af57c7c8cbf2ee97a264959fd5590ab39723ad34b96a8e1deb64e9a822ba3c",
+    "outputs/continuation_20261209/Bsource_general/signed_sublinear_powers_v01.md": "8f95c96298bdd6c6af5bbebf75a33ab66916a7954b782021899faabf80c79e16",
+    "outputs/continuation_20261209/Bsource_general/all_log_signed_v01.md": "765f2a0e77550d800ac3c8d4210dd9bb01359c1478fcf0940d38f9105e9d95e8"
+  },
+  "review_note": {
+    "path": "outputs/continuation_20261209/run07/reviews/source_equation.md",
+    "sha256": "73a3304891f4c502cdc59492734521287a22221748d54b6d3ab8445186488216"
+  },
+  "verdict": "ACCEPT",
+  "scope": "固定真实保守有限频 AR(2)、任意固定实际正定 G 和指定初相，非零物理目标，单调发散且至多多对数增长的整数深度。接受式 (2) 的精确 limsup 系数及零目标分支。三个父题均保留开放。",
+  "checks": [
+    "原任务卡 §2、§7 和上轮合同缺口对照，核对 source 的源分母、首槽和标签数。",
+    "(3)–(5) 由整数依赖和有理余差重推有限频隙，含零秩、纯扭及端点。",
+    "(6) 核对陪集 Haar 均值、真实一次读出、带权正谱矩及常数一致性。",
+    "(7)–(8) 核对每次离散求和的边界、总逆子次数、路径数、实轨道尾项。",
+    "(9)–(11) 验证平台支撑、差分阶数、单项式非负性和非单位乘子抑制。",
+    "(12)–(13) 逐链回传同一原轨道，配对同指标的全槽上界。",
+    "复跑有限证书，并独立以多项式导数、整除性和增广矩阵消元复核。"
+  ],
+  "parent_closed": false
+}

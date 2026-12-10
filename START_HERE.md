@@ -4,9 +4,11 @@
 
 ## 当前实际续研入口
 
-用户已委托当前 agent 直接执行。最新证明、区间证书、独立审查和研究检查点见 **[2026-12-10 检查点六](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/README_CHECKPOINT06.md)**。新结果在 `research/continuation-20261210` 分支保存，原题仍按冻结合同验收。本分支已有合法增量，核验使用 `python3 -B tools/verify_handoff.py --phase resume`；`intake` 仅针对原始交接基线。
+**[检查点七](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run07/README.md) · [本轮中文报告](docs/CKD_Research_Progress_2026-12-10_Run07.md) · [独立覆盖审计](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run07/integration/scope_audit.md) · [未解项](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run07/integration/remaining.json)**
 
-第六检查点包含八份限定范围的数学结果，原题仍53/62。先读[本轮进展报告](docs/CKD_Research_Progress_2026-12-10_Run06.md)和[当前未解题与已排除路线](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v04.md)，再进入原任务卡。本轮直接证明了具体非等距标量族中同一固定系统的 source 真实大误差与任意准确返回；也排除了通用有限幂入口下界、全驱动矩阵因子化两条方法。保留指定例外初相的其余范围与一般 matched-row 全联合问题。旧 q*、source 混合正压力例外、A3.4 与 BP.3 保持已关闭。
+本轮五篇稿件均经两份同版非作者数学复核。source 的所有正对数斜率已在每个指定初相上判定。幂调度对全部初相覆盖 2/3 < β < 1；在连通闭包或通过周期和检验的分量上，全部次线性幂共用维数至多 r−1 的例外集。matched row 扩大了联合收敛充分域，A 线补齐一类固定半径参数族。原题仍为 **53/62**。有限结果不得外推到全部原题。
+
+已有合法增量请用 `python3 -B tools/verify_handoff.py --phase resume`。历史[检查点六](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/README_CHECKPOINT06.md)及所有已审版本保留。
 
 ## 先建立整体理解
 
@@ -28,7 +30,7 @@
 | C：L3/L4 等 | 21/21 | 复用已审结果并做最终整编 |
 | I0：统一交付 | 0/3 | I0.1、I0.2、I0.3 |
 
-当前 **53/62** 是冻结原题的证据结构验收数。研究状态仍为 **INCOMPLETE**。既有续研已完整关闭 A3.4 和 BP.3，其余新结果按子定理登记；余下 6 项数学和 3 项整合。依据为 [当前账本](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/CLOSURE_LEDGER.json) 与 [新检查记录](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/runtime/CHECKPOINT_06_GATE.json)。原交接的 51/62 基线保留作历史。
+当前 **53/62** 是冻结原题的证据结构验收数。研究状态仍为 **INCOMPLETE**。既有续研已完整关闭 A3.4 和 BP.3，其余新结果按子定理登记；余下 6 项数学和 3 项整合。依据为 [当前账本](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/CLOSURE_LEDGER.json) 与 [新检查记录](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run07/integration/accepted_results.json)。原交接的 51/62 基线保留作历史。
 
 ## 克隆与首次检查
 
@@ -54,10 +56,10 @@ git sparse-checkout set docs research_materials/theory_work/exact_closure_2026-1
 ```bash
 cd research_materials/theory_work/exact_closure_2026-12-09
 python3 -B tools/verify_handoff.py --phase resume
-python3 -B work/outputs/continuation_20261209/integration/verify_checkpoint06.py
+python3 -B work/outputs/continuation_20261209/run07/integration/verify_checkpoint07.py
 ```
 
-Python 3.10+，上述命令仅需标准库。当前预期 `integrity_valid=true`、53 项结构通过、9 项待办、无错误，退出码 **2**。退出 1 表示文件或证据结构有误。当前分支使用 `--phase resume`；`intake` 只用于原始交接提交。第二条检查点命令预期退出 0，验证8个接受包、16份最终数学回执及全部列示哈希。检查脚本验证合同、文件和签署结构，数学判断由正文及独立审查承担。另有使用 SymPy 的有限精确证书复算程序，见第六检查点入口。
+Python 3.10+，上述命令仅需标准库。当前预期 `integrity_valid=true`、53 项结构通过、9 项待办、无错误，退出码 **2**。退出 1 表示文件或证据结构有误。当前分支使用 `--phase resume`；`intake` 只用于原始交接提交。第二条检查点命令预期退出 0，验证第七轮 5 个接受包、10 份同版数学回执、列示哈希及有限代数复算。检查脚本验证合同、文件和签署结构，数学判断由正文及独立审查承担。另有使用 SymPy 的有限精确证书复算程序，见第六检查点入口。
 
 ## 正确接续的位置
 

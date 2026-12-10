@@ -1,0 +1,205 @@
+{
+  "checkpoint": 7,
+  "baseline_commit": "8a8da670d07115e15a94ae857badbd47ce64d41b",
+  "project_status": "INCOMPLETE",
+  "original_contracts": 62,
+  "accepted_original": 53,
+  "pending": [
+    "A-L2.3",
+    "B3.3-paths",
+    "B3.3-universal",
+    "B3.4",
+    "B3.6",
+    "BP.2",
+    "I0.1",
+    "I0.2",
+    "I0.3"
+  ],
+  "new_parent_closures": 0,
+  "accepted_scoped_packets": 5,
+  "independent_receipts_checked": 10,
+  "unique_bound_files_checked": 62,
+  "independent_scope_audit": {
+    "path": "outputs/continuation_20261209/run07/integration/scope_audit.md",
+    "sha256": "12692169c04289d59367c3c0172d38e44619aacb0a9e42eed5d02997abaf059c"
+  },
+  "remaining": {
+    "path": "outputs/continuation_20261209/run07/integration/remaining.json",
+    "sha256": "c523c42447a62f01ddc77e1222cb784565101b5c3e95a96ba64a4dfc9bee85cb"
+  },
+  "packets": {
+    "source": {
+      "authors": [
+        "/root/source07"
+      ],
+      "question_sha256": {
+        "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+        "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+        "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+      },
+      "manifest": {
+        "path": "outputs/continuation_20261209/run07/source/manifest.json",
+        "sha256": "1c6539a471edfc71c9e06a5bd6eb88646b6d70798de770daf5ee7580543a1813"
+      },
+      "proof": {
+        "path": "outputs/continuation_20261209/run07/source/source_log_all_phases.md",
+        "sha256": "325e7e35268c8c69ac7df3e9b579f7261f92ad76c4bfe1a0bc487db50d9df423"
+      },
+      "review_records": [
+        {
+          "path": "outputs/continuation_20261209/run07/reviews/source_equation.json",
+          "sha256": "36e13a7994e76416ad7589b7b2371fc32b1107a4a5ea078d975bd88a19c365da",
+          "role": "equation",
+          "reviewer": "/root/eq07",
+          "scope": "固定真实保守有限频 AR(2)、任意固定实际正定 G 和指定初相，非零物理目标，单调发散且至多多对数增长的整数深度。接受式 (2) 的精确 limsup 系数及零目标分支。三个父题均保留开放。"
+        },
+        {
+          "path": "outputs/continuation_20261209/run07/reviews/source_adversarial.json",
+          "sha256": "752a6b21aceb84eb23ef8f474c64f404fcd6052e7a032c335d62bcccad6fc1ed",
+          "role": "adversarial",
+          "reviewer": "/root/adv07",
+          "scope": "仅固定系统指定初相的 source 非降发散至多多对数调度，物理末槽对数上极限的匹配尺度。"
+        }
+      ],
+      "parent_closed": false
+    },
+    "powers": {
+      "authors": [
+        "/root"
+      ],
+      "question_sha256": {
+        "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+        "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+        "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+      },
+      "manifest": {
+        "path": "outputs/continuation_20261209/run07/powers/manifest.json",
+        "sha256": "95ea072d2b28a37ed25dd7fb7dfa321b2dbbab3cb93c0c76795d51726812339e"
+      },
+      "proof": {
+        "path": "outputs/continuation_20261209/run07/powers/sector_saddle_v01.md",
+        "sha256": "2f15b49266b2b0e5a3171f1713666efe8dabd20845b09921b04d0e0bdf703001"
+      },
+      "review_records": [
+        {
+          "path": "outputs/continuation_20261209/run07/reviews/powers_equation.json",
+          "sha256": "55e437ef3e54aeee0949a63cfd9bd4c4620977e3e7c81b0a831230ce3b7e75f3",
+          "role": "equation",
+          "reviewer": "/root/eq07",
+          "scope": "在同一指定初相、任意实际正定度量和任意算术下，非零物理标签的原 source 在每个固定 c>0、2/3<β<1 的取整幂次路径上式 (1) 成立。接受最高对数尺度的 limsup 与零目标分支，不含临界等号及全槽断言。"
+        },
+        {
+          "path": "outputs/continuation_20261209/run07/reviews/powers_adversarial.json",
+          "sha256": "dbf4248eb8958142e26dc64edca4c7518dc71747d112b94b993d79685be91a6d",
+          "role": "adversarial",
+          "reviewer": "/root/adv07",
+          "scope": "固定真实 source 系统和初相、任意算术、固定正定度量、c>0、2/3<β<1 的规定幂调度，物理末槽对数上极限及恒零分支。"
+        }
+      ],
+      "parent_closed": false
+    },
+    "phase": {
+      "authors": [
+        "/root"
+      ],
+      "question_sha256": {
+        "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+        "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+        "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+      },
+      "manifest": {
+        "path": "outputs/continuation_20261209/run07/phase/manifest.json",
+        "sha256": "ed687a9970b63e2aae313aeb90b6ff9ffba884b1eee2baae4f7b1bbd5d5a5f88"
+      },
+      "proof": {
+        "path": "outputs/continuation_20261209/run07/phase/common_exception_v01.md",
+        "sha256": "471beadf300a377c6e1cca260c6422ae7e973899e352dcebb86bdc65260a5a6a"
+      },
+      "review_records": [
+        {
+          "path": "outputs/continuation_20261209/run07/reviews/phase_equation.json",
+          "sha256": "79c3860da791010f816860e817f77b95a4cca617e052801a547c91ff1176f6c9",
+          "role": "equation",
+          "reviewer": "/root/eq07",
+          "scope": "r≥1 的连通真实闭包或通过周期和检验的有限分量。存在独立于 c、β 的单一 Hausdorff 维数至多 r−1 的例外集，集外每个固定相位对每个 c>0、0<β<1 的原取整幂次调度均有最高对数尺度的 source 坏子序列。"
+        },
+        {
+          "path": "outputs/continuation_20261209/run07/reviews/phase_adversarial.json",
+          "sha256": "234e276390e0035f22e57ae4d0487292e25cdda539270db561f445f1e8d9b671",
+          "role": "adversarial",
+          "reviewer": "/root/adv07",
+          "scope": "连通实际闭包或通过循环检验的指定分量，r≥1，固定实际正定度量任意算术的真实 source，全体 c>0、0<β<1 规定幂共享维数至多 r−1 的例外集。"
+        }
+      ],
+      "parent_closed": false
+    },
+    "joint": {
+      "authors": [
+        "/root/joint07"
+      ],
+      "question_sha256": {
+        "B3.3-universal": "3d003ec22cbfb9d3a729f3c676b6c9029aac6f397fbe7f35bca73ed201190ae1",
+        "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+        "BP.2": "222df52f488cfc78d13573773f54067fa42a01a7887342b1318b242fbf27f734"
+      },
+      "manifest": {
+        "path": "outputs/continuation_20261209/run07/joint/manifest.json",
+        "sha256": "6da25078e441b3e5ae6fe0185b79be2579b982f3f601b13740d7b04723a05b28"
+      },
+      "proof": {
+        "path": "outputs/continuation_20261209/run07/joint/truncated_discrepancy_v01.md",
+        "sha256": "27f8ce564bdf2ac1094c78291f4978021508d7a239bf8270c0f5974c4b9ae498"
+      },
+      "review_records": [
+        {
+          "path": "outputs/continuation_20261209/run07/reviews/joint_equation.json",
+          "sha256": "1d744d801bdb3045d138b48906aa695e5d7c93093c8a165d68775521271624b8",
+          "role": "equation",
+          "reviewer": "/root/eq07",
+          "scope": "按 §1 的可用宽度 0<σ<b，固定系统上的 matched row 末槽充分判据 (1)、中弧实际强迫上界与严格算术推论。无任意算术全联合断言或最优性结论。"
+        },
+        {
+          "path": "outputs/continuation_20261209/run07/reviews/joint_adversarial.json",
+          "sha256": "25274fd99a317aa0f13e0d0a04441babea8d6309953952133cbfe25493dbba67",
+          "role": "adversarial",
+          "reviewer": "/root/adv07",
+          "scope": "固定真实 matched row，0<σ<b，条件 (1) 下中间积分控制、物理终端收敛及所列充分算术子域。"
+        }
+      ],
+      "parent_closed": false
+    },
+    "arithmetic": {
+      "authors": [
+        "/root/arith07"
+      ],
+      "question_sha256": {
+        "A-L2.3": "545349d87ac7d7d684c7562995c7007311256c317bdc3f04c5cce6ce44787fd5"
+      },
+      "manifest": {
+        "path": "outputs/continuation_20261209/run07/arithmetic/manifest.json",
+        "sha256": "339c1e4923fc9a1655417eadd777f464052fadc5e8c2761fc3d1ae382d07556b"
+      },
+      "proof": {
+        "path": "outputs/continuation_20261209/run07/arithmetic/primitive_shell_v01.md",
+        "sha256": "22c7b9d6368f73b36c88b620d4eeefa5e53c0a8fa9835482ad3a283de4013019"
+      },
+      "review_records": [
+        {
+          "path": "outputs/continuation_20261209/run07/reviews/arithmetic_equation.json",
+          "sha256": "4aa97b71b8e98306acc72acc29dbe3a000b904f6cfab2f96d9d23a42a8e42f17",
+          "role": "equation",
+          "reviewer": "/root/eq07",
+          "scope": "A-L2.3.PRIMITIVE-SHELL。σ>2 且可实现频率内域含严格算术见证时，每个充分大整数上，同一冻结族的归一化和绝对可见平方 HS 上确界均为 M_N^{2σ}/N 阶。接受该子定理。"
+        },
+        {
+          "path": "outputs/continuation_20261209/run07/reviews/arithmetic_adversarial.json",
+          "sha256": "d8ae1b082314330257082a35968402996226f19a59cbd858bac133d3709a9c31",
+          "role": "adversarial",
+          "reviewer": "/root/adv07",
+          "scope": "固定 σ>2 且几何可实现频率内点有严格算术裕量的 A-L2.3 参数组，含固定半径，族上确界的全大整数匹配阶。"
+        }
+      ],
+      "parent_closed": false
+    }
+  }
+}
