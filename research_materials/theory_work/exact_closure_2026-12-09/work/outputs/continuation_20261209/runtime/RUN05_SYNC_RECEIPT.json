@@ -1,0 +1,225 @@
+{
+  "checkpoint": 5,
+  "recorded_at": "2026-12-10T11:49:28.992343+08:00",
+  "repository": "https://github.com/AlexenderSokolov/CKD_paper",
+  "content_commit": "e6985920124916860eb455d127cd59a4a6039ff0",
+  "content_tree": "938935686c625ed5bc1e772c7cacb252b3b8bc9c",
+  "baseline_commit": "4fbdd1612c167fb5c61ad5c8ab0eb047e6192c07",
+  "publication_method": "GitHub tree/commit/ref API, followed by independent git transport fetch and ls-remote",
+  "content_refs_observed": {
+    "refs/heads/main": "e6985920124916860eb455d127cd59a4a6039ff0",
+    "refs/heads/research/continuation-20261210": "e6985920124916860eb455d127cd59a4a6039ff0"
+  },
+  "main_update": "non-forced fast-forward with expected old SHA 4fbdd1612c167fb5c61ad5c8ab0eb047e6192c07",
+  "reviewed_tree_equal_to_remote_tree": true,
+  "fresh_extraction": {
+    "status": "REMOTE_CONTENT_FRESH_EXTRACTION_VERIFIED",
+    "checked_at": "2026-12-10T11:47:55.678122+08:00",
+    "commit": "e6985920124916860eb455d127cd59a4a6039ff0",
+    "tree": "938935686c625ed5bc1e772c7cacb252b3b8bc9c",
+    "archive_bytes": 22016000,
+    "archive_sha256": "60bbfe9c61966d63283f1b8ba336a35900c883d50d062014a797d71589e157f9",
+    "original_resume_exit_code": 2,
+    "original_resume_result": {
+      "status": "HANDOFF_VALID_RESEARCH_INCOMPLETE",
+      "phase": "resume",
+      "integrity_valid": true,
+      "checked_file_count": 994,
+      "original_uploaded_file_count": 969,
+      "gate_exit_code": 2,
+      "gate": {
+        "evidence_structure_complete": false,
+        "schema_valid": true,
+        "registered_questions": 62,
+        "structurally_accepted": [
+          "R0.1",
+          "R0.2",
+          "R0.3",
+          "R0.4",
+          "R0.5",
+          "A2.1",
+          "A2.2",
+          "A2.3-pointwise",
+          "A2.3-uniform",
+          "A2.4",
+          "A3.1",
+          "A3.2",
+          "A3.3",
+          "A3.4",
+          "A3.5",
+          "A4.1",
+          "A4.2",
+          "A4.3",
+          "A-L2.1",
+          "A-L2.2",
+          "A-L2.4",
+          "B2.1",
+          "B2.2",
+          "B2.3",
+          "B2.4",
+          "B2.5",
+          "B2.6",
+          "BP.1",
+          "BP.3",
+          "B3.1",
+          "B3.2",
+          "B3.5",
+          "C1.X.1",
+          "C1.X.2",
+          "C1.X.3",
+          "C1.X.4",
+          "C2.1",
+          "C2.2",
+          "C2.3-old",
+          "C2.3-finite",
+          "C2.3-limit",
+          "C2.4",
+          "C2.6",
+          "C3.1",
+          "C3.2",
+          "C3.3",
+          "C3.4",
+          "C4.0",
+          "C4.1",
+          "C4.2",
+          "C4.3",
+          "C4.4",
+          "C4.5"
+        ],
+        "pending": [
+          {
+            "id": "A-L2.3",
+            "state": "PARTIAL"
+          },
+          {
+            "id": "BP.2",
+            "state": "PARTIAL"
+          },
+          {
+            "id": "B3.3-paths",
+            "state": "PARTIAL"
+          },
+          {
+            "id": "B3.3-universal",
+            "state": "PARTIAL"
+          },
+          {
+            "id": "B3.4",
+            "state": "PARTIAL"
+          },
+          {
+            "id": "B3.6",
+            "state": "PARTIAL"
+          },
+          {
+            "id": "I0.1",
+            "state": "PARTIAL"
+          },
+          {
+            "id": "I0.2",
+            "state": "PARTIAL"
+          },
+          {
+            "id": "I0.3",
+            "state": "PARTIAL"
+          }
+        ],
+        "errors": [],
+        "notice": "This checks contracts, files, hashes and review attestations. It does not establish mathematical truth."
+      },
+      "reopened_imported_questions": [],
+      "errors": [],
+      "notices": [],
+      "notice": "Transport and evidence-structure checks only. This does not prove mathematics, authorize publication, or certify final runtime/sync completion."
+    },
+    "new_gate_exit_code": 0,
+    "new_gate_result": {
+      "status": "CHECKPOINT05_EVIDENCE_STRUCTURE_PASS",
+      "registered_parents": 62,
+      "accepted_parents": 53,
+      "new_parent_closures": 0,
+      "research_complete": false,
+      "accepted_scoped_packets": 7,
+      "independent_receipts_checked": 14,
+      "unique_bound_files_checked": 106,
+      "packets": [
+        {
+          "id": "AFAMILY_SIGMA2",
+          "reviewers": [
+            "/root/review05_adversarial",
+            "/root/review05_equations"
+          ],
+          "status": "SAME_VERSION_DUAL_NONAUTHOR_ACCEPTED"
+        },
+        {
+          "id": "BMATCHED_FIRST_HIT",
+          "reviewers": [
+            "/root/review05_adversarial",
+            "/root/review05_equations"
+          ],
+          "status": "SAME_VERSION_DUAL_NONAUTHOR_ACCEPTED"
+        },
+        {
+          "id": "BSOURCE_ISOMETRIC_ALL_PHASES",
+          "reviewers": [
+            "/root/review05_adversarial",
+            "/root/review05_equations"
+          ],
+          "status": "SAME_VERSION_DUAL_NONAUTHOR_ACCEPTED"
+        },
+        {
+          "id": "BJOINT_LAYER_MODULUS",
+          "reviewers": [
+            "/root/review05_adversarial",
+            "/root/review05_equations"
+          ],
+          "status": "SAME_VERSION_DUAL_NONAUTHOR_ACCEPTED"
+        },
+        {
+          "id": "BSOURCE_FINITE_ALL_METRICS",
+          "reviewers": [
+            "/root/review05_adversarial",
+            "/root/review05_equations"
+          ],
+          "status": "SAME_VERSION_DUAL_NONAUTHOR_ACCEPTED"
+        },
+        {
+          "id": "BJOINT_CONTINUOUS_DEPTH",
+          "reviewers": [
+            "/root/review05_adversarial",
+            "/root/review05_equations"
+          ],
+          "status": "SAME_VERSION_DUAL_NONAUTHOR_ACCEPTED"
+        },
+        {
+          "id": "BJOINT_UNIT_LOEWNER_OBSTRUCTION",
+          "reviewers": [
+            "/root/review05_adversarial",
+            "/root/review05_equations"
+          ],
+          "status": "SAME_VERSION_DUAL_NONAUTHOR_ACCEPTED"
+        }
+      ],
+      "notice": "Byte integrity and independent receipt structure only. Mathematical conclusions have precisely the reviewed scopes; finite tests and hashes do not prove infinite theorems."
+    },
+    "contract_inspected_files_exact": 122,
+    "checkout_source": "git archive of fetched remote commit, not working-tree copying",
+    "scope_notice": "Clean extraction confirms this stage only; original project remains incomplete."
+  },
+  "contract_audit": {
+    "path": "outputs/continuation_20261209/integration_review/contract_audit05_v01.json",
+    "sha256": "157a40898e90ee5b23c26e4885f7cc846b25ba127ebf53bae553986e9509c0d0"
+  },
+  "original_project_status": "INCOMPLETE",
+  "accepted_original_questions": 53,
+  "original_question_count": 62,
+  "new_parent_closures": 0,
+  "accepted_scoped_results": 7,
+  "affirmative_scoped_results": 6,
+  "refuted_optional_routes": 1,
+  "final_nonauthor_math_receipts": 14,
+  "all_subordinate_author_reviewer_tasks_completed": true,
+  "persistent_background_execution_claimed": false,
+  "final_I0_closure_claimed": false,
+  "acyclic_record_notice": "This receipt records the already published and fetched content commit. It is saved in a later commit, whose own SHA is intentionally not embedded here."
+}

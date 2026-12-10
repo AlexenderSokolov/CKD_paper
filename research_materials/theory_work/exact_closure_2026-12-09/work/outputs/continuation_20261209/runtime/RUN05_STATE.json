@@ -12,18 +12,12 @@
     "branch": "research/continuation-20261210",
     "available_concurrent_agents": 4,
     "models": "inherited session model; no model override",
-    "persistence": "reviewed checkpoint in git worktree; actual remote synchronization next",
+    "persistence": "GitHub content commit e6985920124916860eb455d127cd59a4a6039ff0 on main and research/continuation-20261210, fetched and verified",
     "github_read": "verified via clone and ls-remote",
-    "background_after_turn": "none promised; all subordinate author/reviewer tasks finished",
+    "background_after_turn": "No persistent background execution is claimed or scheduled",
     "network": "restricted environment; authorized GitHub transport observed"
   },
-  "active_agents": [
-    {
-      "id": "/root",
-      "role": "publication controller",
-      "scope": "verified repository synchronization and remote readback"
-    }
-  ],
+  "active_agents": [],
   "completed_agents": [
     {
       "id": "/root/current_repo_state",
@@ -63,7 +57,14 @@
     "Original 51/62 Library package is older than current repository; it is not the current baseline.",
     "A3.4 and BP.3 remain closed; no reviewed historical bytes changed."
   ],
-  "last_updated_at": "2026-12-10T11:44:25.785092+08:00",
+  "last_updated_at": "2026-12-10T11:49:28.992343+08:00",
   "current_review_candidates": [],
-  "checkpoint_phase": "REVIEWED_AND_FROZEN_READY_TO_PUBLISH"
+  "checkpoint_phase": "CONTENT_PUBLISHED_AND_VERIFIED; DELIVERY_RECORD_FINALIZATION",
+  "active_controller_at_snapshot": {
+    "id": "/root",
+    "scope": "final delivery-record publication and reference readback",
+    "snapshot_only": true
+  },
+  "content_commit": "e6985920124916860eb455d127cd59a4a6039ff0",
+  "content_tree": "938935686c625ed5bc1e772c7cacb252b3b8bc9c"
 }
