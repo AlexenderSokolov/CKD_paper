@@ -1,0 +1,64 @@
+{
+  "status": "PASS_EXACT_FINITE_WITNESSES",
+  "author": "/root@ckd-20261210-run06",
+  "arithmetic": "Python fractions.Fraction only",
+  "assertions": 612,
+  "three_cycle_depths": [
+    0,
+    80
+  ],
+  "metrics": 3,
+  "equality_eventual_sign_certificates": [
+    {
+      "integer_start": 6,
+      "sign": 1
+    },
+    {
+      "integer_start": 2,
+      "sign": -1
+    },
+    {
+      "integer_start": 5,
+      "sign": 1
+    }
+  ],
+  "constant_system_visible_top_coefficients": [
+    {
+      "T": 2,
+      "mu": "1/2",
+      "actual_terminal_coefficient": "1"
+    },
+    {
+      "T": 3,
+      "mu": "2/3",
+      "actual_terminal_coefficient": "-1"
+    },
+    {
+      "T": 4,
+      "mu": "3/4",
+      "actual_terminal_coefficient": "1"
+    },
+    {
+      "T": 5,
+      "mu": "4/5",
+      "actual_terminal_coefficient": "-1"
+    },
+    {
+      "T": 6,
+      "mu": "5/6",
+      "actual_terminal_coefficient": "1"
+    },
+    {
+      "T": 7,
+      "mu": "6/7",
+      "actual_terminal_coefficient": "-1"
+    },
+    {
+      "T": 8,
+      "mu": "7/8",
+      "actual_terminal_coefficient": "1"
+    }
+  ],
+  "scope": "Finite checks and rational sign certificates; infinite theorem is analytic in the accompanying manuscript.",
+  "checker_sha256": "48e6108b8e9e226905d160e561faf4fd218502c57d7d29448a355ef2bde919a1"
+}

@@ -1,0 +1,50 @@
+{
+  "reviewer": "/root/review06_adversarial",
+  "packet": "joint_lyapunov",
+  "status": "PASS_INDEPENDENT_SYMBOLIC_AND_INTEGRITY_CHECKS",
+  "proof_sha256": "b9cddfccf478291a2efa54aa777f2c3636b81cab16b78e06bd056859891f098e",
+  "author_manifest_sha256": "85240827ffaafcaed678fa4c40b8efb1a55f5370e015e99bf39279a2e73a1c9a",
+  "checker_sha256": "7b6137fc7d99c41e74e2e3071924b1dc1a5e57be193b279602f85dabd75be754",
+  "path_base": "work",
+  "all_manifest_artifact_dependency_hashes_match": true,
+  "author_and_dependency_bytes_preserved": true,
+  "bound_author_and_dependency_files": {
+    "outputs/continuation_20261209/Bjoint_run06/lyapunov_factorization_v01.md": "b9cddfccf478291a2efa54aa777f2c3636b81cab16b78e06bd056859891f098e",
+    "outputs/continuation_20261209/Bjoint_run06/check_lyapunov_factorization_v01.py": "a3dc10dab2975bd7250c3d5d21a718c2e0f2b3bbc5b0d3f5aa4d04f6679dd2bd",
+    "outputs/continuation_20261209/Bjoint_run06/lyapunov_factorization_checks_v01.json": "122719c2f57c57049ce9d68b8b5b3676cae3c077b15dba3ff4fd8158e66ecebe",
+    "outputs/continuation_20261209/Bjoint_run06/lyapunov_factorization_dependencies_v01.sha256": "d73cf3320e4ab886e1cb8b66b57bca70472c3e428c3ec10c28cd4beb2fadff7e",
+    "../../../../AGENTS.md": "00df165bd88a959d35168c0adc5ad4ccb444a754cff5550acf0b8078ee8c5ab0",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v03.md": "7bd39e6013c822804621c3ebe93a383bc58c3fce6758f98aadef2c96d3f4d010",
+    "outputs/continuation_20261209/Bjoint_completion/continuation_note_v01.md": "09c15df23e5955fce16736de770fd88f7c7288a586afd96761e7bce537d83978",
+    "outputs/continuation_20261209/Bjoint_completion/layer_modulus_v02.md": "0463893b38cfa9f333cf5ef45d41a167cabbaba5e505fe4ee26321816264575d",
+    "outputs/continuation_20261209/Bjoint_completion/continuous_depth_interface_v02.md": "d943bb9418d292b146b0cd277fb41906107c85fae240350f58b8b708af673c18",
+    "outputs/continuation_20261209/Bjoint_completion/covariance_obstruction_v01.md": "05802242b57bc62de8d8cb46daa09c651911b128c5d6afe24d821ac92fe15106",
+    "outputs/theory/B3_metric_prefix_to_terminal.md": "6e0b0105dfed16a085addc8bc1ac4b26f6c6b5c211af03dcb74d30a550bf99b0",
+    "outputs/continuation_20261209/Bjoint_stability/imaginary_axis_drive_v01.md": "a3454fac251428430378f8e0daa902398ebbf3ca6cc3128ac53b2cf7deda30d3",
+    "outputs/continuation_20261209/Bjoint_stability/terminal_layer_means_v01.md": "2cb02f49dd063a7ad27d0cd08b946a1e1ce84095c1e60f578139b63e7b74f61a",
+    "outputs/continuation_20261209/Bjoint_run06/lyapunov_factorization_author_manifest_v01.json": "85240827ffaafcaed678fa4c40b8efb1a55f5370e015e99bf39279a2e73a1c9a"
+  },
+  "independent_check": {
+    "route": "Formal four-slot Gram/denominator identity and increment factorization; exact Laplace terminal filter on a different legal six-cycle; exact Riemann normalization",
+    "formal_Gram_parameters": 6,
+    "formal_positive_denominators": 4,
+    "legal_filter_prefix_length": 4,
+    "legal_filter_system": "scalar alpha=pi/3 circle, radial energy 2 log 2",
+    "riemann_limit": "1/3",
+    "not_computationally_proved": [
+      "uniform irrational suffix convergence",
+      "all-n full-matrix obstruction",
+      "original terminal covariance or physical joint convergence"
+    ]
+  },
+  "author_replay": {
+    "applicable": true,
+    "returncode": 0,
+    "certificate_byte_match": true,
+    "temporary_copy_only": true,
+    "stdout_sha256": "122719c2f57c57049ce9d68b8b5b3676cae3c077b15dba3ff4fd8158e66ecebe"
+  },
+  "scope_notice": "Computations have only the stated exact finite/symbolic scope. Analytic reviews separately assess every infinite quantifier. No original endpoint or parent is decided by a scan."
+}

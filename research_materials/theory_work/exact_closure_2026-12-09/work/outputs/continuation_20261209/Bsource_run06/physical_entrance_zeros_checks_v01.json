@@ -1,0 +1,69 @@
+{
+  "author": "/root/source06",
+  "certificate_scope": "Finite companion/actual metric algebra and six highest-Fourier-order identities only",
+  "body_sha256": "b27d191b98dc529475d58d056053cd760a400567396e937f253ee1c75f4880ec",
+  "script_sha256": "7c854ce3ae682fa7fb39f74cad20aabc89f228a8a725bebe19bca8a3ccfc8b7d",
+  "checks": {
+    "physical_companion_conjugacy": true,
+    "actual_metric_pullback": true,
+    "actual_metric_determinant": "2*g**2/s**2",
+    "actual_nonisometry_defect": "Matrix([[-s**2, -c*s], [-c*s, s**2]])",
+    "finite_Fourier_orders": [
+      {
+        "n": 1,
+        "q": 3,
+        "highest_Fourier_coefficient": "-1/4",
+        "marked_plus_q": "-a/8",
+        "marked_minus_q": "-1/(8*a)",
+        "odd_period": true
+      },
+      {
+        "n": 2,
+        "q": 5,
+        "highest_Fourier_coefficient": "1/32",
+        "marked_plus_q": "a/64",
+        "marked_minus_q": "1/(64*a)",
+        "odd_period": true
+      },
+      {
+        "n": 3,
+        "q": 7,
+        "highest_Fourier_coefficient": "-1/384",
+        "marked_plus_q": "-a/768",
+        "marked_minus_q": "-1/(768*a)",
+        "odd_period": true
+      },
+      {
+        "n": 4,
+        "q": 9,
+        "highest_Fourier_coefficient": "1/6144",
+        "marked_plus_q": "a/12288",
+        "marked_minus_q": "1/(12288*a)",
+        "odd_period": true
+      },
+      {
+        "n": 5,
+        "q": 11,
+        "highest_Fourier_coefficient": "-1/122880",
+        "marked_plus_q": "-a/245760",
+        "marked_minus_q": "-1/(245760*a)",
+        "odd_period": true
+      },
+      {
+        "n": 6,
+        "q": 13,
+        "highest_Fourier_coefficient": "1/2949120",
+        "marked_plus_q": "a/5898240",
+        "marked_minus_q": "1/(5898240*a)",
+        "odd_period": true
+      }
+    ]
+  },
+  "not_certified_by_computation": [
+    "all-order Perron Taylor recursion and grid/circle agreement",
+    "positive-activity normalized entrance continuity",
+    "the infinite nested metric/frequency/phase construction",
+    "infinitely many positive entrance zeros",
+    "any prescribed physical residual path outcome"
+  ]
+}

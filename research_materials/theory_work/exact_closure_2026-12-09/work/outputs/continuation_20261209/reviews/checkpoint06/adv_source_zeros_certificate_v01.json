@@ -1,0 +1,88 @@
+{
+  "reviewer": "/root/review06_adversarial",
+  "packet": "source_zeros",
+  "status": "PASS_INDEPENDENT_SYMBOLIC_AND_INTEGRITY_CHECKS",
+  "proof_sha256": "b27d191b98dc529475d58d056053cd760a400567396e937f253ee1c75f4880ec",
+  "author_manifest_sha256": "144b22bb6d682b9ea2966294152eddbdffb0367527d1487aa4e9f910bf0350c6",
+  "checker_sha256": "7b6137fc7d99c41e74e2e3071924b1dc1a5e57be193b279602f85dabd75be754",
+  "path_base": "work",
+  "all_manifest_artifact_dependency_hashes_match": true,
+  "author_and_dependency_bytes_preserved": true,
+  "bound_author_and_dependency_files": {
+    "outputs/continuation_20261209/Bsource_run06/physical_entrance_zeros_v01.md": "b27d191b98dc529475d58d056053cd760a400567396e937f253ee1c75f4880ec",
+    "outputs/continuation_20261209/Bsource_run06/check_physical_entrance_zeros_v01.py": "7c854ce3ae682fa7fb39f74cad20aabc89f228a8a725bebe19bca8a3ccfc8b7d",
+    "outputs/continuation_20261209/Bsource_run06/physical_entrance_zeros_checks_v01.json": "05d8943da8ed336e9c66949332da654aa971b3eaeb7b3ed6009f99d23684eb64",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v03.md": "7bd39e6013c822804621c3ebe93a383bc58c3fce6758f98aadef2c96d3f4d010",
+    "outputs/continuation_20261209/Bsource_completion/generic_phase_all_powers_v01.md": "21e198a52e09bf7607e2e1e8caefbdbd9f18e0175d14241ac287f728c8285fd1",
+    "outputs/continuation_20261209/Bsource_completion/all_powers_weak_metric_v01.md": "b889233f5a9b6eb3fb9a0065878a9ce582573dcf4731c31d8066746222c075df",
+    "outputs/continuation_20261209/Bsource_run06/physical_entrance_zeros_manifest_v01.json": "144b22bb6d682b9ea2966294152eddbdffb0367527d1487aa4e9f910bf0350c6",
+    "outputs/continuation_20261209/Bsource_run06/authorship_addendum_v01.md": "8bcfe05ce16cdd4ede7c8c22458cdb1fd6ca641db68fbb4dfaba1148eeb2af44"
+  },
+  "independent_check": {
+    "route": "Full rational bivariate Fourier recursion for the normalized Perron eigenpair, followed by the actual Gaussian gauge and odd-grid averaging; independent of the author's highest-term-only script",
+    "orders": [
+      0,
+      5
+    ],
+    "source_degrees": [
+      2,
+      4,
+      6,
+      8,
+      10
+    ],
+    "eigenvalue_coefficients": [
+      "1",
+      "-3/2",
+      "29/16",
+      "-57/32",
+      "1567/1024",
+      "-12093/10240"
+    ],
+    "odd_grid_leading_terms": [
+      {
+        "q": 3,
+        "order": 1,
+        "positive_q_coefficient_without_exp_i_alpha": "-1/8"
+      },
+      {
+        "q": 5,
+        "order": 2,
+        "positive_q_coefficient_without_exp_i_alpha": "1/64"
+      },
+      {
+        "q": 7,
+        "order": 3,
+        "positive_q_coefficient_without_exp_i_alpha": "-1/768"
+      },
+      {
+        "q": 9,
+        "order": 4,
+        "positive_q_coefficient_without_exp_i_alpha": "1/12288"
+      },
+      {
+        "q": 11,
+        "order": 5,
+        "positive_q_coefficient_without_exp_i_alpha": "-1/245760"
+      }
+    ],
+    "physical_metric_determinant": "2*g**2/s**2",
+    "not_computationally_proved": [
+      "all-order degree induction",
+      "countable metric selection",
+      "nested fixed Liouville system and fixed phase",
+      "infinitely many entrance zeros",
+      "any actual residual path outcome"
+    ]
+  },
+  "author_replay": {
+    "applicable": true,
+    "returncode": 0,
+    "certificate_byte_match": true,
+    "temporary_copy_only": true,
+    "stdout_sha256": "05d8943da8ed336e9c66949332da654aa971b3eaeb7b3ed6009f99d23684eb64"
+  },
+  "scope_notice": "Computations have only the stated exact finite/symbolic scope. Analytic reviews separately assess every infinite quantifier. No original endpoint or parent is decided by a scan."
+}

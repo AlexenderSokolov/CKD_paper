@@ -1,0 +1,74 @@
+{
+  "id": "B_SOURCE_PHYSICAL_ENTRANCE_ZEROS",
+  "date": "2026-12-10",
+  "timezone": "Asia/Shanghai",
+  "status": "SAME_VERSION_DUAL_NONAUTHOR_ACCEPTED",
+  "authors": [
+    "/root/source06",
+    "/root@ckd-20261210-run06"
+  ],
+  "reviewers": [
+    "/root/review06_equations",
+    "/root/review06_adversarial"
+  ],
+  "author_manifest": {
+    "path": "outputs/continuation_20261209/Bsource_run06/physical_entrance_zeros_manifest_v01.json",
+    "sha256": "144b22bb6d682b9ea2966294152eddbdffb0367527d1487aa4e9f910bf0350c6"
+  },
+  "authorship_addenda": [
+    {
+      "path": "outputs/continuation_20261209/Bsource_run06/authorship_addendum_v01.md",
+      "sha256": "8bcfe05ce16cdd4ede7c8c22458cdb1fd6ca641db68fbb4dfaba1148eeb2af44"
+    }
+  ],
+  "review_records": [
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint06/eq_source_zeros_v01.json",
+      "sha256": "692b7e30ce11249c21b5ae6dde60c1449ec126e0c942f025b7fdaba27b36c0ca"
+    },
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint06/adv_source_zeros_v01.json",
+      "sha256": "647233b55cd0f9211e21903341344aab59cdaec0df4bbbd33ea7c51ab86be7f3"
+    }
+  ],
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/Bsource_run06/physical_entrance_zeros_v01.md": "b27d191b98dc529475d58d056053cd760a400567396e937f253ee1c75f4880ec",
+    "outputs/continuation_20261209/Bsource_run06/check_physical_entrance_zeros_v01.py": "7c854ce3ae682fa7fb39f74cad20aabc89f228a8a725bebe19bca8a3ccfc8b7d",
+    "outputs/continuation_20261209/Bsource_run06/physical_entrance_zeros_checks_v01.json": "05d8943da8ed336e9c66949332da654aa971b3eaeb7b3ed6009f99d23684eb64",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v03.md": "7bd39e6013c822804621c3ebe93a383bc58c3fce6758f98aadef2c96d3f4d010",
+    "outputs/continuation_20261209/Bsource_completion/generic_phase_all_powers_v01.md": "21e198a52e09bf7607e2e1e8caefbdbd9f18e0175d14241ac287f728c8285fd1",
+    "outputs/continuation_20261209/Bsource_completion/all_powers_weak_metric_v01.md": "b889233f5a9b6eb3fb9a0065878a9ce582573dcf4731c31d8066746222c075df",
+    "outputs/continuation_20261209/Bsource_run06/physical_entrance_zeros_manifest_v01.json": "144b22bb6d682b9ea2966294152eddbdffb0367527d1487aa4e9f910bf0350c6",
+    "outputs/continuation_20261209/Bsource_run06/authorship_addendum_v01.md": "8bcfe05ce16cdd4ede7c8c22458cdb1fd6ca641db68fbb4dfaba1148eeb2af44",
+    "plan/03_REVIEW_AND_CLOSURE.md": "d172afbb700ff39225106165d7922f42ba3e2f483cc7f6888c9ea12ce267454a",
+    "inputs/round2/plan/TASK_B_EXACT_DEPTH.md": "4fb0c1d66ba2172f7ab2f762a96944a3073746af33712f342f27ec7b750279df",
+    "outputs/continuation_20261209/Bsource_completion_review/root_generic_phase_equation_v01.md": "0018a3edc1cd32e662f1f94d1cd218ac75949c86cc5100fc057bd86796d9d827",
+    "outputs/continuation_20261209/Bsource_completion_review/root_generic_phase_equation_v01.json": "ff85ec0ac5e0f5cfb1b71d0457c2164cf1717520f0da6bc3bbc4fd777fddfc74",
+    "outputs/continuation_20261209/Bsource_completion_review/qedge_generic_phase_adversarial_v01.md": "eb00a944fd15a38f25e1e00fcf0cf88bda8e442d23cf2862951f24a1e8956821",
+    "outputs/continuation_20261209/Bsource_completion_review/qedge_generic_phase_adversarial_v01.json": "84d3d01b005f1f230a507bb012a7d0abbb6abd73496c0798e2470b16d7454105",
+    "outputs/continuation_20261209/Bsource_completion_review/root_weak_metric_equation_v01.md": "a07112dea0eabff0eb0ab9ddfe6b1f22211a08808f9c9a3db13a46d930f46e34",
+    "outputs/continuation_20261209/Bsource_completion_review/root_weak_metric_equation_v01.json": "f48120c84d954aa59051a177763b2f382caa53cb6a2999cf73ffad901a7ecdad",
+    "outputs/continuation_20261209/Bsource_completion_review/qedge_weak_metric_adversarial_v01.md": "f70e1a6dd5a90a1484edbe6f08d0d9349b99d8021d19c71a6925f1c2db33d2eb",
+    "outputs/continuation_20261209/Bsource_completion_review/qedge_weak_metric_adversarial_v01.json": "1f02b5b006f7af9ff48bf1fd9382e55f9961d76547bbfa109b3792a8414f8839",
+    "outputs/continuation_20261209/reviews/checkpoint06/eq_source_zeros_v01.md": "b99d86f10d40b0cc9137109c1022b1cde80dea64df6702cea13b447cd63666cc",
+    "outputs/continuation_20261209/reviews/checkpoint06/eq_source_zeros_checker_v01.py": "d9d74396a0994240247df160d24c5f07d64bb87384c8b5b1deb6d2fa91ad30de",
+    "outputs/continuation_20261209/reviews/checkpoint06/eq_source_zeros_certificate_v01.json": "6017e5aff63d78b5587fcb67348eadb32e62c49634fbdd6f9f975ce3573f66a5",
+    "outputs/continuation_20261209/reviews/checkpoint06/adv_source_zeros_v01.md": "ea4fa75317b8dca5e21ca7f7b37d335694aea7c261700aa9f903983e41d66817",
+    "outputs/continuation_20261209/reviews/checkpoint06/adv_review_checks_v01.py": "7b6137fc7d99c41e74e2e3071924b1dc1a5e57be193b279602f85dabd75be754",
+    "outputs/continuation_20261209/reviews/checkpoint06/adv_source_zeros_certificate_v01.json": "6083920f7bf8e8fcace1ebda0f2f575b4288e5a2f73d753e6f217bfc379bf4e8"
+  },
+  "covered_questions": {
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+    "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "scope": "Existence of one fixed legal scalar conservative AR(2), one fixed nonisometric actual SPD metric, one fixed Liouville frequency and phase whose true scalar positive-activity entrance has infinitely many zeros accumulating at zero. Refutes only the universal finite-power entrance bound; not an actual source-path counterexample.",
+  "result_kind": "REFUTED_OPTIONAL_ENTRANCE_ROUTE",
+  "parent_status": "PARTIAL",
+  "answers_original_contract": false,
+  "scope_changed": false,
+  "research_complete": false,
+  "evidence_notice": "The two independent mathematical reviews support only the stated scope. Byte binding and finite exact checks do not prove infinite theorems or close original parents."
+}

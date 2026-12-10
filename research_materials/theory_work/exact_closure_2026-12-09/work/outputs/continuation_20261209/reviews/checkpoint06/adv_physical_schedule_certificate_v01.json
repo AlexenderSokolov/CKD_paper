@@ -1,0 +1,82 @@
+{
+  "reviewer": "/root/review06_adversarial",
+  "packet": "physical_schedule",
+  "status": "PASS_INDEPENDENT_RATIONAL_ALGEBRAIC_INTERVAL_AND_INTEGRITY_CHECKS",
+  "proof_sha256": "d10032580d3555a3f2f5525a351bed01f91823c3f91379973e359ad322b64dfc",
+  "author_manifest_sha256": "6bf63036bb892f988b99752cbe9a001edd20b4a2f991b5a39d1001b16c734037",
+  "checker_sha256": "18dfa69a9fb6761791bfe8ee15b1ac8f73279452b48a11376090357e7f6f05d7",
+  "path_base": "work",
+  "all_manifest_artifact_dependency_hashes_match": true,
+  "author_and_dependency_bytes_preserved": true,
+  "bound_author_and_dependency_files": {
+    "outputs/continuation_20261209/Bsource_run06/physical_schedule_oscillation_manifest_v01.json": "6bf63036bb892f988b99752cbe9a001edd20b4a2f991b5a39d1001b16c734037",
+    "outputs/continuation_20261209/Bsource_run06/physical_schedule_oscillation_v01.md": "d10032580d3555a3f2f5525a351bed01f91823c3f91379973e359ad322b64dfc",
+    "outputs/continuation_20261209/Bsource_run06/check_physical_schedule_oscillation_v01.py": "846be268c9d8e96c345f4846be10ea6435e02504b717189b034fea6d17072afa",
+    "outputs/continuation_20261209/Bsource_run06/physical_schedule_oscillation_checks_v01.json": "3656ae101786b06446ea4e4ae2721e012899341ea20da6024cd54f9775c3e4df",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v03.md": "7bd39e6013c822804621c3ebe93a383bc58c3fce6758f98aadef2c96d3f4d010",
+    "outputs/continuation_20261209/Bsource_run06/perron_mean_arithmetic_free_v01.md": "05ba9b2ab5cf9d1b6aaa08b9ce264fd431a03297669da1a43a474b89c77f2d9b",
+    "outputs/continuation_20261209/Bsource_run06/perron_mean_manifest_v01.json": "7d78294749aba3c96179c9817e0418e1b003751257ff0dfa5e8c6c576dd2da95",
+    "outputs/continuation_20261209/Bsource_run06/physical_entrance_zeros_v01.md": "b27d191b98dc529475d58d056053cd760a400567396e937f253ee1c75f4880ec",
+    "outputs/continuation_20261209/Bsource_run06/physical_entrance_zeros_manifest_v01.json": "144b22bb6d682b9ea2966294152eddbdffb0367527d1487aa4e9f910bf0350c6",
+    "outputs/continuation_20261209/Bsource_run06/authorship_addendum_v01.md": "8bcfe05ce16cdd4ede7c8c22458cdb1fd6ca641db68fbb4dfaba1148eeb2af44"
+  },
+  "independent_check": {
+    "route": "Exact polynomial root isolation for cos(pi/44), Chebyshev recurrence for all phases, signed ordered-chain expansion with one combined exponential per chain",
+    "T": 12,
+    "L": 3,
+    "revealed_labels": 11,
+    "tau": "1/11",
+    "g": "1/64",
+    "phase_turns": [
+      "0",
+      "7/88"
+    ],
+    "chain_counts_by_degree": [
+      1,
+      11,
+      55,
+      165
+    ],
+    "angle_isolation_polynomial": "T_22",
+    "fixed_scale": "1000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "cos_pi_over_44_bounds": [
+      "997452114610253541362305756837126704654972118778986979289018287899983723089/1000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "99745211461025354136230575683712670465497211877898697928901828789998372309/100000000000000000000000000000000000000000000000000000000000000000000000000"
+    ],
+    "left_physical_residual_bounds": [
+      "-9727947298580786196470946993223621027684981643417865203013740662479310975973/1000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "-9727947298580786196470946993223621027684981643417865202963878202238692397957/1000000000000000000000000000000000000000000000000000000000000000000000000000"
+    ],
+    "right_physical_residual_bounds": [
+      "2435936167891674878618486540006594891849216390517705782112163516692278531053/100000000000000000000000000000000000000000000000000000000000000000000000000",
+      "24359361678916748786184865400065948918492163905177057821165715184476859055017/1000000000000000000000000000000000000000000000000000000000000000000000000000"
+    ],
+    "independent_intervals_inside_author_intervals": true,
+    "strict_brackets": [
+      [
+        -10,
+        -9
+      ],
+      [
+        24,
+        25
+      ]
+    ],
+    "not_computationally_proved": [
+      "generic-scale condition at this particular g",
+      "periodic signed asymptotic",
+      "Baire intersection",
+      "any asymptotic physical conclusion"
+    ]
+  },
+  "author_replay": {
+    "applicable": true,
+    "returncode": 0,
+    "certificate_byte_match": true,
+    "temporary_copy_only": true,
+    "stdout_sha256": "3656ae101786b06446ea4e4ae2721e012899341ea20da6024cd54f9775c3e4df"
+  },
+  "scope_notice": "Finite interpolation illustration only. No claim that this rational example belongs to the theorem's final irrational set or that this particular g avoids the countable exception."
+}

@@ -1,0 +1,80 @@
+{
+  "author": "/root/joint06",
+  "frozen_at_utc": "2026-12-10T05:13:16.433272+00:00",
+  "base_commit": "e0de3a3e6f90db714c519230a4eaff630f1c5704",
+  "status": "AUTHORED_CANDIDATE_REQUIRES_TWO_NONAUTHOR_REVIEWS",
+  "files": [
+    {
+      "path": "work/outputs/continuation_20261209/Bjoint_run06/lyapunov_factorization_v01.md",
+      "sha256": "b9cddfccf478291a2efa54aa777f2c3636b81cab16b78e06bd056859891f098e"
+    },
+    {
+      "path": "work/outputs/continuation_20261209/Bjoint_run06/check_lyapunov_factorization_v01.py",
+      "sha256": "a3dc10dab2975bd7250c3d5d21a718c2e0f2b3bbc5b0d3f5aa4d04f6679dd2bd"
+    },
+    {
+      "path": "work/outputs/continuation_20261209/Bjoint_run06/lyapunov_factorization_checks_v01.json",
+      "sha256": "122719c2f57c57049ce9d68b8b5b3676cae3c077b15dba3ff4fd8158e66ecebe"
+    },
+    {
+      "path": "work/outputs/continuation_20261209/Bjoint_run06/lyapunov_factorization_dependencies_v01.sha256",
+      "sha256": "d73cf3320e4ab886e1cb8b66b57bca70472c3e428c3ec10c28cd4beb2fadff7e"
+    }
+  ],
+  "dependencies": [
+    {
+      "path": "../../../AGENTS.md",
+      "sha256": "00df165bd88a959d35168c0adc5ad4ccb444a754cff5550acf0b8078ee8c5ab0"
+    },
+    {
+      "path": "work/tasks/B_DEPTH_ALL_REMAINING.md",
+      "sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6"
+    },
+    {
+      "path": "work/plan/04_QUESTION_REGISTER.json",
+      "sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740"
+    },
+    {
+      "path": "work/outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v03.md",
+      "sha256": "7bd39e6013c822804621c3ebe93a383bc58c3fce6758f98aadef2c96d3f4d010"
+    },
+    {
+      "path": "work/outputs/continuation_20261209/Bjoint_completion/continuation_note_v01.md",
+      "sha256": "09c15df23e5955fce16736de770fd88f7c7288a586afd96761e7bce537d83978"
+    },
+    {
+      "path": "work/outputs/continuation_20261209/Bjoint_completion/layer_modulus_v02.md",
+      "sha256": "0463893b38cfa9f333cf5ef45d41a167cabbaba5e505fe4ee26321816264575d"
+    },
+    {
+      "path": "work/outputs/continuation_20261209/Bjoint_completion/continuous_depth_interface_v02.md",
+      "sha256": "d943bb9418d292b146b0cd277fb41906107c85fae240350f58b8b708af673c18"
+    },
+    {
+      "path": "work/outputs/continuation_20261209/Bjoint_completion/covariance_obstruction_v01.md",
+      "sha256": "05802242b57bc62de8d8cb46daa09c651911b128c5d6afe24d821ac92fe15106"
+    },
+    {
+      "path": "work/outputs/theory/B3_metric_prefix_to_terminal.md",
+      "sha256": "6e0b0105dfed16a085addc8bc1ac4b26f6c6b5c211af03dcb74d30a550bf99b0"
+    },
+    {
+      "path": "work/outputs/continuation_20261209/Bjoint_stability/imaginary_axis_drive_v01.md",
+      "sha256": "a3454fac251428430378f8e0daa902398ebbf3ca6cc3128ac53b2cf7deda30d3"
+    },
+    {
+      "path": "work/outputs/continuation_20261209/Bjoint_stability/terminal_layer_means_v01.md",
+      "sha256": "2cb02f49dd063a7ad27d0cd08b946a1e1ce84095c1e60f578139b63e7b74f61a"
+    }
+  ],
+  "claims": [
+    "exact nondecreasing diagonal Lyapunov family",
+    "uniform continuous semigroup Euclidean bound",
+    "one-sided squared-generator bound",
+    "conditional full-matrix factorization implication and exact all-drive equivalence",
+    "one fixed legal irrational-circle obstruction to that optional factorization",
+    "exact terminal high-pass recursion"
+  ],
+  "parent_status": "B3.3-universal and remaining matched-row B3.3-paths unresolved",
+  "first_gap": "Pointwise terminal covariance C/T, or a weaker genuine-physical-drive bound; no original bad path."
+}

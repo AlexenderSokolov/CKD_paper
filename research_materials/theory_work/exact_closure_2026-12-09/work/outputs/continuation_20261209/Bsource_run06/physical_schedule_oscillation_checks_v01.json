@@ -1,0 +1,40 @@
+{
+  "status": "FINITE_RATIONAL_INTERVAL_BRACKET_PASS",
+  "author": "/root@ckd-20261210-run06",
+  "proof_sha256": "d10032580d3555a3f2f5525a351bed01f91823c3f91379973e359ad322b64dfc",
+  "checker_sha256": "846be268c9d8e96c345f4846be10ea6435e02504b717189b034fea6d17072afa",
+  "T": 12,
+  "revealed_labels": 11,
+  "L": 3,
+  "tau": "1/11",
+  "g": "1/64",
+  "phase_turns": [
+    "0",
+    "7/88"
+  ],
+  "scale": "100000000000000000000000000000000000000",
+  "pi_bounds": [
+    "78539816339744830961566084581987572101/25000000000000000000000000000000000000",
+    "39269908169872415480783042290993786053/12500000000000000000000000000000000000"
+  ],
+  "left_physical_residual_bounds": [
+    "-486397364929039419401518702649288758367/50000000000000000000000000000000000000",
+    "-243198682464519626456900299431747530907/25000000000000000000000000000000000000"
+  ],
+  "right_physical_residual_bounds": [
+    "152246010493229651229018826236866852967/6250000000000000000000000000000000000",
+    "487187233578335022415287013110629204023/20000000000000000000000000000000000000"
+  ],
+  "strict_brackets": [
+    [
+      -10,
+      -9
+    ],
+    [
+      24,
+      25
+    ]
+  ],
+  "conclusion": "One fixed rational frequency and actual metric, two phases and identical T,L; continuity gives a true finite physical zero between them.",
+  "limitations": "Illustrative finite bracket only. This g need not be the generic g of the theorem. No infinite intersection, coefficient asymptotic or path limit is certified by this script."
+}

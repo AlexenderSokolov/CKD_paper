@@ -1,0 +1,74 @@
+{
+  "authors": [
+    "/root@ckd-20261210-run06"
+  ],
+  "proof": "outputs/continuation_20261209/Bpropagation_run06/fixed_prefix_depth_classification_v01.md",
+  "proof_sha256": "0228b3596f0b4cfd84b9a9264e4d5e2535661bffe069c49b72e9ee48f7f07e3d",
+  "parents": [
+    "B3.4",
+    "B3.6"
+  ],
+  "original_question_sha256": {
+    "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "status": "FROZEN_AUTHOR_RESULT_PENDING_TWO_NONAUTHOR_REVIEWS",
+  "answers_original_contract": false,
+  "dependencies": [
+    {
+      "path": "tasks/B_DEPTH_ALL_REMAINING.md",
+      "sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6"
+    },
+    {
+      "path": "plan/04_QUESTION_REGISTER.json",
+      "sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740"
+    },
+    {
+      "path": "outputs/theory/B2.md",
+      "sha256": "9b650aec30ae6fb5eee3b127277ef17c7ca2b2af3a5cc4ca3a8dcc3bbe76819c"
+    },
+    {
+      "path": "outputs/theory/B_SOURCE_MATCHEDROW.md",
+      "sha256": "0ebb6d8f12090aa0ccb5030043d1bd55728cc732e1ea5f1530b8379ede44d44b"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bdepth_firsthit/physical_first_hit_v02.md",
+      "sha256": "af4d186f23244e5c3299ec9688e5054a03820d3c44c434ff9910cc24008e57f2"
+    }
+  ],
+  "required_artifacts": [
+    {
+      "path": "outputs/continuation_20261209/Bpropagation_run06/fixed_prefix_depth_classification_v01.md",
+      "sha256": "0228b3596f0b4cfd84b9a9264e4d5e2535661bffe069c49b72e9ee48f7f07e3d"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bpropagation_run06/check_fixed_prefix_depth_v01.py",
+      "sha256": "48e6108b8e9e226905d160e561faf4fd218502c57d7d29448a355ef2bde919a1"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bpropagation_run06/fixed_prefix_depth_certificate_v01.json",
+      "sha256": "5636e2e82f9ba001e25b0a51f7a218b218a0265182e80af9dab185ed50c35711"
+    },
+    {
+      "path": "tasks/B_DEPTH_ALL_REMAINING.md",
+      "sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6"
+    },
+    {
+      "path": "plan/04_QUESTION_REGISTER.json",
+      "sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740"
+    },
+    {
+      "path": "outputs/theory/B2.md",
+      "sha256": "9b650aec30ae6fb5eee3b127277ef17c7ca2b2af3a5cc4ca3a8dcc3bbe76819c"
+    },
+    {
+      "path": "outputs/theory/B_SOURCE_MATCHEDROW.md",
+      "sha256": "0ebb6d8f12090aa0ccb5030043d1bd55728cc732e1ea5f1530b8379ede44d44b"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bdepth_firsthit/physical_first_hit_v02.md",
+      "sha256": "af4d186f23244e5c3299ec9688e5054a03820d3c44c434ff9910cc24008e57f2"
+    }
+  ],
+  "scope": "All original fixed physical systems and every fixed finite prefix; exact threshold classification and visible spectral asymptotics, no T-uniform joint claim."
+}

@@ -1,0 +1,28 @@
+{
+  "author": "/root/joint06",
+  "body_sha256": "f5cbfc95fba546e6b03ccc1da9241c41dfd6ce14d33fd5d30be1e278d8504e51",
+  "status": "FINITE_RATIONAL_PHYSICAL_IDENTITY_CHECKS_PASS",
+  "reports": [
+    {
+      "p": "0",
+      "slots": 7,
+      "exact_checks": "P2,P3,P4 in actual quarter-turn kernel evaluation coordinates"
+    },
+    {
+      "p": "1/3",
+      "slots": 7,
+      "exact_checks": "P2,P3,P4 in actual quarter-turn kernel evaluation coordinates"
+    },
+    {
+      "p": "3/2",
+      "slots": 7,
+      "exact_checks": "P2,P3,P4 in actual quarter-turn kernel evaluation coordinates"
+    },
+    {
+      "p": "-1/2",
+      "slots": 7,
+      "exact_checks": "P2,P3,P4 in actual quarter-turn kernel evaluation coordinates"
+    }
+  ],
+  "scope": "Finite identity checks only, not a convergence or counterexample certificate."
+}

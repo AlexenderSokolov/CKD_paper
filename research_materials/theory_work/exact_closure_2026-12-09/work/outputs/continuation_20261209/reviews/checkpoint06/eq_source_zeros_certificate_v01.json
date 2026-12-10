@@ -1,0 +1,69 @@
+{
+  "reviewer": "/root/review06_equations",
+  "author_packet": "physical_entrance_zeros_v01.md",
+  "author_proof_sha256": "b27d191b98dc529475d58d056053cd760a400567396e937f253ee1c75f4880ec",
+  "checker_sha256": "d9d74396a0994240247df160d24c5f07d64bb87384c8b5b1deb6d2fa91ad30de",
+  "result": "PASS",
+  "exact_assertions": 4655,
+  "arithmetic": "Python stdlib Fraction only",
+  "independent_route": "Full normalized Perron eigenfunction recursion and direct grid alias selection, followed by exact companion-metric matrix algebra",
+  "finite_orders": [
+    {
+      "q": 3,
+      "order": 1,
+      "cosine_leading_coefficient": "-1/4",
+      "full_normalized_perron_recursion_checked": true,
+      "no_prior_grid_alias": true
+    },
+    {
+      "q": 5,
+      "order": 2,
+      "cosine_leading_coefficient": "1/32",
+      "full_normalized_perron_recursion_checked": true,
+      "no_prior_grid_alias": true
+    },
+    {
+      "q": 7,
+      "order": 3,
+      "cosine_leading_coefficient": "-1/384",
+      "full_normalized_perron_recursion_checked": true,
+      "no_prior_grid_alias": true
+    },
+    {
+      "q": 9,
+      "order": 4,
+      "cosine_leading_coefficient": "1/6144",
+      "full_normalized_perron_recursion_checked": true,
+      "no_prior_grid_alias": true
+    },
+    {
+      "q": 11,
+      "order": 5,
+      "cosine_leading_coefficient": "-1/122880",
+      "full_normalized_perron_recursion_checked": true,
+      "no_prior_grid_alias": true
+    },
+    {
+      "q": 13,
+      "order": 6,
+      "cosine_leading_coefficient": "1/2949120",
+      "full_normalized_perron_recursion_checked": true,
+      "no_prior_grid_alias": true
+    }
+  ],
+  "sample_family_metric": [
+    [
+      "17/360",
+      "-1/36"
+    ],
+    [
+      "-1/36",
+      "5/144"
+    ]
+  ],
+  "limitations": [
+    "Orders one through six only; all-order degree induction reviewed analytically.",
+    "No certificate of the infinite g selection, Liouville nesting or exact entrance zeros.",
+    "No claim about finite physical residual coefficients or parent closure."
+  ]
+}

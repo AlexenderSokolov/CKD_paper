@@ -1,0 +1,72 @@
+{
+  "id": "B_SOURCE_PHYSICAL_SCHEDULE_OSCILLATION",
+  "date": "2026-12-10",
+  "timezone": "Asia/Shanghai",
+  "status": "SAME_VERSION_DUAL_NONAUTHOR_ACCEPTED",
+  "authors": [
+    "/root@ckd-20261210-run06"
+  ],
+  "reviewers": [
+    "/root/review06_equations",
+    "/root/review06_adversarial"
+  ],
+  "author_manifest": {
+    "path": "outputs/continuation_20261209/Bsource_run06/physical_schedule_oscillation_manifest_v01.json",
+    "sha256": "6bf63036bb892f988b99752cbe9a001edd20b4a2f991b5a39d1001b16c734037"
+  },
+  "authorship_addenda": [],
+  "review_records": [
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint06/eq_physical_schedule_v01.json",
+      "sha256": "a39638afc2292cb8b7a5c74277e59cd648ff58fe00beec56bc17ce361cc0c8af"
+    },
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint06/adv_physical_schedule_v01.json",
+      "sha256": "cfa83ab6424fd5314c95f1e2f0cd014c6bfcf52ff3fb2d0b8370e18ff7d7139b"
+    }
+  ],
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/Bsource_run06/physical_schedule_oscillation_v01.md": "d10032580d3555a3f2f5525a351bed01f91823c3f91379973e359ad322b64dfc",
+    "outputs/continuation_20261209/Bsource_run06/check_physical_schedule_oscillation_v01.py": "846be268c9d8e96c345f4846be10ea6435e02504b717189b034fea6d17072afa",
+    "outputs/continuation_20261209/Bsource_run06/physical_schedule_oscillation_checks_v01.json": "3656ae101786b06446ea4e4ae2721e012899341ea20da6024cd54f9775c3e4df",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v03.md": "7bd39e6013c822804621c3ebe93a383bc58c3fce6758f98aadef2c96d3f4d010",
+    "outputs/continuation_20261209/Bsource_run06/perron_mean_arithmetic_free_v01.md": "05ba9b2ab5cf9d1b6aaa08b9ce264fd431a03297669da1a43a474b89c77f2d9b",
+    "outputs/continuation_20261209/Bsource_run06/perron_mean_manifest_v01.json": "7d78294749aba3c96179c9817e0418e1b003751257ff0dfa5e8c6c576dd2da95",
+    "outputs/continuation_20261209/Bsource_run06/physical_entrance_zeros_v01.md": "b27d191b98dc529475d58d056053cd760a400567396e937f253ee1c75f4880ec",
+    "outputs/continuation_20261209/Bsource_run06/physical_entrance_zeros_manifest_v01.json": "144b22bb6d682b9ea2966294152eddbdffb0367527d1487aa4e9f910bf0350c6",
+    "outputs/continuation_20261209/Bsource_run06/authorship_addendum_v01.md": "8bcfe05ce16cdd4ede7c8c22458cdb1fd6ca641db68fbb4dfaba1148eeb2af44",
+    "outputs/continuation_20261209/Bsource_run06/physical_schedule_oscillation_manifest_v01.json": "6bf63036bb892f988b99752cbe9a001edd20b4a2f991b5a39d1001b16c734037",
+    "plan/03_REVIEW_AND_CLOSURE.md": "d172afbb700ff39225106165d7922f42ba3e2f483cc7f6888c9ea12ce267454a",
+    "inputs/round2/plan/TASK_B_EXACT_DEPTH.md": "4fb0c1d66ba2172f7ab2f762a96944a3073746af33712f342f27ec7b750279df",
+    "outputs/continuation_20261209/reviews/checkpoint06/eq_source_mean_v01.md": "add778c5abe4a27dd367374e9a4d5ec1e38e83592438e51e86c1e3df268c3708",
+    "outputs/continuation_20261209/reviews/checkpoint06/eq_source_mean_v01.json": "0880d4e1be89f6a9855388c6c0ac9d86691b33d884ba59ffae640ea01c5e5dae",
+    "outputs/continuation_20261209/reviews/checkpoint06/eq_source_zeros_v01.md": "b99d86f10d40b0cc9137109c1022b1cde80dea64df6702cea13b447cd63666cc",
+    "outputs/continuation_20261209/reviews/checkpoint06/eq_source_zeros_v01.json": "692b7e30ce11249c21b5ae6dde60c1449ec126e0c942f025b7fdaba27b36c0ca",
+    "outputs/continuation_20261209/reviews/checkpoint06/eq_physical_schedule_v01.md": "7c4e4f3ac9454355ca16b257d30f6905abaadc2ebd2d872b230fff587b40ac02",
+    "outputs/continuation_20261209/reviews/checkpoint06/eq_physical_schedule_checker_v01.py": "5d5c74cff454e6352f046fa7f4efba012774f61f3780b9afa53318e1e38e36be",
+    "outputs/continuation_20261209/reviews/checkpoint06/eq_physical_schedule_certificate_v01.json": "8530bd4a9f2ef7954217c7ce8c2382cd798a531507f68f633fe79b0d772b4f86",
+    "outputs/continuation_20261209/Bsource_run06/check_perron_mean_v01.py": "74c7d4fc47ce96183883e8ee1b6c139aacd75e98e0c92d191567795ea237e8e3",
+    "outputs/continuation_20261209/Bsource_run06/perron_mean_checks_v01.json": "d2b65f67346d7e6dbe98c10359da8324da483b7befcf359cdba78c3b0cadff7f",
+    "outputs/continuation_20261209/Bsource_completion/generic_phase_all_powers_v01.md": "21e198a52e09bf7607e2e1e8caefbdbd9f18e0175d14241ac287f728c8285fd1",
+    "outputs/continuation_20261209/Bsource_completion/all_powers_weak_metric_v01.md": "b889233f5a9b6eb3fb9a0065878a9ce582573dcf4731c31d8066746222c075df",
+    "outputs/continuation_20261209/Bsource_run06/check_physical_entrance_zeros_v01.py": "7c854ce3ae682fa7fb39f74cad20aabc89f228a8a725bebe19bca8a3ccfc8b7d",
+    "outputs/continuation_20261209/Bsource_run06/physical_entrance_zeros_checks_v01.json": "05d8943da8ed336e9c66949332da654aa971b3eaeb7b3ed6009f99d23684eb64",
+    "outputs/continuation_20261209/reviews/checkpoint06/adv_physical_schedule_v01.md": "bbc6b447a5063904fb172463549321fbac05fa027f23a39fbf7ebc520c43b28f",
+    "outputs/continuation_20261209/reviews/checkpoint06/adv_physical_schedule_checker_v01.py": "18dfa69a9fb6761791bfe8ee15b1ac8f73279452b48a11376090357e7f6f05d7",
+    "outputs/continuation_20261209/reviews/checkpoint06/adv_physical_schedule_certificate_v01.json": "dfe2a3a7a23fb5d80f84b39ee027685d9e22075402caf837b03e7e57cac4fbc0"
+  },
+  "covered_questions": {
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+    "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "scope": "At each stated fixed scale outside a countable exception, a dense G-delta set of fixed irrational Liouville frequency/phase pairs in the specified nonisometric scalar AR(2) family has common physical bad slots for every schedule eventually in the layer band, including all positive logarithmic slopes and sublinear powers. For any preselected countable list of divergent sublinear schedules the same fixed system has individual visits to preselected countably many positive-radius target tubes satisfying (4), log limsup one and log liminf minus infinity. No measure-one or every-system claim.",
+  "result_kind": "PHYSICAL_BAD_SLOTS_AND_RETURNS",
+  "parent_status": "PARTIAL",
+  "answers_original_contract": false,
+  "scope_changed": false,
+  "research_complete": false,
+  "evidence_notice": "The two independent mathematical reviews support only the stated scope. Byte binding and finite exact checks do not prove infinite theorems or close original parents."
+}

@@ -1,0 +1,79 @@
+{
+  "author": "/root/joint06",
+  "status": "FINITE_EXACT_CHECKS_PASS",
+  "body_sha256": "b9cddfccf478291a2efa54aa777f2c3636b81cab16b78e06bd056859891f098e",
+  "prefix_length": 7,
+  "system": "actual quarter-turn scalar AR(2), G=log(2) I",
+  "checks": [
+    {
+      "name": "p=0",
+      "identity_exact": true,
+      "C_a_psd_pivots": [
+        "1",
+        "1/3",
+        "12/49",
+        "1/9",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "name": "p=1",
+      "identity_exact": true,
+      "C_a_psd_pivots": [
+        "1",
+        "7/9",
+        "40/49",
+        "346/567",
+        "45424/146185",
+        "151216/638775",
+        "126769/604864"
+      ]
+    },
+    {
+      "name": "p=2",
+      "identity_exact": true,
+      "C_a_psd_pivots": [
+        "1",
+        "5/3",
+        "128/49",
+        "1088/405",
+        "87153/45968",
+        "12414616/6536475",
+        "103841671/49658464"
+      ]
+    },
+    {
+      "name": "nondecreasing_step_weights",
+      "identity_exact": true,
+      "C_a_psd_pivots": [
+        "1",
+        "1/3",
+        "4/7",
+        "53/81",
+        "14208/62699",
+        "4238/8325",
+        "52285/135616"
+      ]
+    },
+    {
+      "name": "A H A* <= 4 C",
+      "difference_psd_pivots": [
+        "3",
+        "68/27",
+        "928/343",
+        "25852/12393",
+        "447651364/411777119",
+        "34419130784/41967315375",
+        "98385413481/137676523136"
+      ]
+    },
+    {
+      "name": "exact drift recursion Qx=B0G",
+      "identity_exact": true,
+      "slots": 7
+    }
+  ],
+  "scope": "Finite rational matrix identities only. The irrational-circle limit obstruction is proved analytically in the body. No original parent acceptance or bad-path claim."
+}

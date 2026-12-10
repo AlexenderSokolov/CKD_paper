@@ -1,0 +1,43 @@
+{
+  "reviewer": "/root/review06_adversarial",
+  "packet": "source_mean",
+  "status": "PASS_INDEPENDENT_SYMBOLIC_AND_INTEGRITY_CHECKS",
+  "proof_sha256": "05ba9b2ab5cf9d1b6aaa08b9ce264fd431a03297669da1a43a474b89c77f2d9b",
+  "author_manifest_sha256": "7d78294749aba3c96179c9817e0418e1b003751257ff0dfa5e8c6c576dd2da95",
+  "checker_sha256": "7b6137fc7d99c41e74e2e3071924b1dc1a5e57be193b279602f85dabd75be754",
+  "path_base": "work",
+  "all_manifest_artifact_dependency_hashes_match": true,
+  "author_and_dependency_bytes_preserved": true,
+  "bound_author_and_dependency_files": {
+    "outputs/continuation_20261209/Bsource_run06/perron_mean_arithmetic_free_v01.md": "05ba9b2ab5cf9d1b6aaa08b9ce264fd431a03297669da1a43a474b89c77f2d9b",
+    "outputs/continuation_20261209/Bsource_run06/check_perron_mean_v01.py": "74c7d4fc47ce96183883e8ee1b6c139aacd75e98e0c92d191567795ea237e8e3",
+    "outputs/continuation_20261209/Bsource_run06/perron_mean_checks_v01.json": "d2b65f67346d7e6dbe98c10359da8324da483b7befcf359cdba78c3b0cadff7f",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v03.md": "7bd39e6013c822804621c3ebe93a383bc58c3fce6758f98aadef2c96d3f4d010",
+    "outputs/continuation_20261209/Bsource_completion/generic_phase_all_powers_v01.md": "21e198a52e09bf7607e2e1e8caefbdbd9f18e0175d14241ac287f728c8285fd1",
+    "outputs/continuation_20261209/Bsource_completion/all_powers_weak_metric_v01.md": "b889233f5a9b6eb3fb9a0065878a9ce582573dcf4731c31d8066746222c075df",
+    "outputs/continuation_20261209/Bsource_run06/perron_mean_manifest_v01.json": "7d78294749aba3c96179c9817e0418e1b003751257ff0dfa5e8c6c576dd2da95"
+  },
+  "independent_check": {
+    "route": "Exact eight-node trigonometric quadrature reconstructs the first eigenfunction perturbation and physical mark derivative, plus independent rational first-step balances",
+    "quadrature_nodes": 8,
+    "integrands_maximum_degree": 6,
+    "finite_balance_tests": 3,
+    "physical_mean_derivative": "-(cos(2 alpha)+cos(4 alpha))/4",
+    "negative_margin_at_g_max": "1387/8192",
+    "not_computationally_proved": [
+      "arithmetic-free compactness and limit uniqueness",
+      "uniform infinite coefficient extraction",
+      "the zero-mean exceptional-phase class"
+    ]
+  },
+  "author_replay": {
+    "applicable": true,
+    "returncode": 0,
+    "certificate_byte_match": true,
+    "temporary_copy_only": true,
+    "stdout_sha256": "d2b65f67346d7e6dbe98c10359da8324da483b7befcf359cdba78c3b0cadff7f"
+  },
+  "scope_notice": "Computations have only the stated exact finite/symbolic scope. Analytic reviews separately assess every infinite quantifier. No original endpoint or parent is decided by a scan."
+}

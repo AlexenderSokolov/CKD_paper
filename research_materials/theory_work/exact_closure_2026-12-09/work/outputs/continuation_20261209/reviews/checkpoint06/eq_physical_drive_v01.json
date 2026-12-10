@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root/review06_equations",
+  "reviewer_id": "/root/review06_equations",
+  "role": "equation_review",
+  "review_type": "independent equation review",
+  "date": "2026-12-10",
+  "verdict": "ACCEPT",
+  "decision": "ACCEPT",
+  "authors": [
+    "/root/joint06"
+  ],
+  "authors_excluded": [
+    "/root/joint06"
+  ],
+  "author_participation_exclusion": {
+    "reviewer_distinct_from_all_authors": true,
+    "reviewer_participated_in_derivation": false,
+    "reviewer_edited_author_files": false,
+    "statement": "Independent review only. Reviewer did not derive or edit manuscript, author checker or certificate."
+  },
+  "question_id": [
+    "B3.3-universal",
+    "B3.3-paths"
+  ],
+  "question_ids": [
+    "B3.3-universal",
+    "B3.3-paths"
+  ],
+  "original_question_sha256": {
+    "B3.3-universal": "3d003ec22cbfb9d3a729f3c676b6c9029aac6f397fbe7f35bca73ed201190ae1",
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4"
+  },
+  "proof_path": "outputs/continuation_20261209/Bjoint_run06/physical_drive_checkpoint_v01.md",
+  "proof_sha256": "f5cbfc95fba546e6b03ccc1da9241c41dfd6ce14d33fd5d30be1e278d8504e51",
+  "author_manifest_path": "outputs/continuation_20261209/Bjoint_run06/physical_drive_author_manifest_v01.json",
+  "author_manifest_sha256": "9cdc125b0677c54715021fc2c1b3c72da2c5f32ce5d392591ac9f575f5fe0b18",
+  "review_body_path": "outputs/continuation_20261209/reviews/checkpoint06/eq_physical_drive_v01.md",
+  "review_body_sha256": "824029aab6d610d035b807d48e9c79750f815ab15b1f6f6440d8e371c2e0bec9",
+  "review_note_path": "outputs/continuation_20261209/reviews/checkpoint06/eq_physical_drive_v01.md",
+  "review_note_sha256": "824029aab6d610d035b807d48e9c79750f815ab15b1f6f6440d8e371c2e0bec9",
+  "path_base": "work",
+  "scope": "Exact physical coherent-state identities P1-P5: tangent norm and orthogonality, constant auxiliary label with true denominators, creation commutator and tangent forcing, ordered homogeneous physical scalar resolvent, and finite feature-evaluation identity. No new amplitude or joint limit bound.",
+  "first_invalid_equation": null,
+  "verified_author_artifacts": {
+    "outputs/continuation_20261209/Bjoint_run06/physical_drive_checkpoint_v01.md": "f5cbfc95fba546e6b03ccc1da9241c41dfd6ce14d33fd5d30be1e278d8504e51",
+    "outputs/continuation_20261209/Bjoint_run06/check_physical_drive_checkpoint_v01.py": "7a5b32b7e07bb7d1d20a36c95e10e5016c5063bd70d27adf56b16e69df9afe0d",
+    "outputs/continuation_20261209/Bjoint_run06/physical_drive_checkpoint_checks_v01.json": "cc8ad1e4482c316ddc5f8b9ddafb6f91ef26070420a14bc06a2df9d98d442f0c",
+    "outputs/continuation_20261209/Bjoint_run06/physical_drive_dependencies_v01.sha256": "948b396644036bd3cd6f58664977a1c951c4fb44c12cfe9af0e3bb851218ca92",
+    "outputs/continuation_20261209/Bjoint_run06/physical_drive_author_manifest_v01.json": "9cdc125b0677c54715021fc2c1b3c72da2c5f32ce5d392591ac9f575f5fe0b18"
+  },
+  "verified_dependencies": {
+    "../../../../AGENTS.md": "00df165bd88a959d35168c0adc5ad4ccb444a754cff5550acf0b8078ee8c5ab0",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "outputs/theory/B3_metric_prefix_to_terminal.md": "6e0b0105dfed16a085addc8bc1ac4b26f6c6b5c211af03dcb74d30a550bf99b0",
+    "outputs/continuation_20261209/Bjoint_completion/continuous_depth_interface_v02.md": "d943bb9418d292b146b0cd277fb41906107c85fae240350f58b8b708af673c18",
+    "outputs/continuation_20261209/Bjoint_completion/layer_modulus_v02.md": "0463893b38cfa9f333cf5ef45d41a167cabbaba5e505fe4ee26321816264575d",
+    "plan/03_REVIEW_AND_CLOSURE.md": "d172afbb700ff39225106165d7922f42ba3e2f483cc7f6888c9ea12ce267454a",
+    "inputs/round2/plan/TASK_B_EXACT_DEPTH.md": "4fb0c1d66ba2172f7ab2f762a96944a3073746af33712f342f27ec7b750279df",
+    "outputs/continuation_20261209/Bjoint_run06/lyapunov_factorization_v01.md": "b9cddfccf478291a2efa54aa777f2c3636b81cab16b78e06bd056859891f098e"
+  },
+  "review_artifacts": {
+    "outputs/continuation_20261209/reviews/checkpoint06/eq_physical_drive_v01.md": "824029aab6d610d035b807d48e9c79750f815ab15b1f6f6440d8e371c2e0bec9",
+    "outputs/continuation_20261209/reviews/checkpoint06/eq_physical_drive_checker_v01.py": "e442ff0c0158f6d0032106bb26ecd081a0d460a689b478f87a9d5930a212d220",
+    "outputs/continuation_20261209/reviews/checkpoint06/eq_physical_drive_certificate_v01.json": "67d0fda12103a246882671c30531dfd38905d722cf2a5f64a2c418e440dc6ef8"
+  },
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/Bjoint_run06/physical_drive_checkpoint_v01.md": "f5cbfc95fba546e6b03ccc1da9241c41dfd6ce14d33fd5d30be1e278d8504e51",
+    "outputs/continuation_20261209/Bjoint_run06/check_physical_drive_checkpoint_v01.py": "7a5b32b7e07bb7d1d20a36c95e10e5016c5063bd70d27adf56b16e69df9afe0d",
+    "outputs/continuation_20261209/Bjoint_run06/physical_drive_checkpoint_checks_v01.json": "cc8ad1e4482c316ddc5f8b9ddafb6f91ef26070420a14bc06a2df9d98d442f0c",
+    "outputs/continuation_20261209/Bjoint_run06/physical_drive_dependencies_v01.sha256": "948b396644036bd3cd6f58664977a1c951c4fb44c12cfe9af0e3bb851218ca92",
+    "outputs/continuation_20261209/Bjoint_run06/physical_drive_author_manifest_v01.json": "9cdc125b0677c54715021fc2c1b3c72da2c5f32ce5d392591ac9f575f5fe0b18",
+    "../../../../AGENTS.md": "00df165bd88a959d35168c0adc5ad4ccb444a754cff5550acf0b8078ee8c5ab0",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "outputs/theory/B3_metric_prefix_to_terminal.md": "6e0b0105dfed16a085addc8bc1ac4b26f6c6b5c211af03dcb74d30a550bf99b0",
+    "outputs/continuation_20261209/Bjoint_completion/continuous_depth_interface_v02.md": "d943bb9418d292b146b0cd277fb41906107c85fae240350f58b8b708af673c18",
+    "outputs/continuation_20261209/Bjoint_completion/layer_modulus_v02.md": "0463893b38cfa9f333cf5ef45d41a167cabbaba5e505fe4ee26321816264575d",
+    "plan/03_REVIEW_AND_CLOSURE.md": "d172afbb700ff39225106165d7922f42ba3e2f483cc7f6888c9ea12ce267454a",
+    "inputs/round2/plan/TASK_B_EXACT_DEPTH.md": "4fb0c1d66ba2172f7ab2f762a96944a3073746af33712f342f27ec7b750279df",
+    "outputs/continuation_20261209/Bjoint_run06/lyapunov_factorization_v01.md": "b9cddfccf478291a2efa54aa777f2c3636b81cab16b78e06bd056859891f098e",
+    "outputs/continuation_20261209/reviews/checkpoint06/eq_physical_drive_v01.md": "824029aab6d610d035b807d48e9c79750f815ab15b1f6f6440d8e371c2e0bec9",
+    "outputs/continuation_20261209/reviews/checkpoint06/eq_physical_drive_checker_v01.py": "e442ff0c0158f6d0032106bb26ecd081a0d460a689b478f87a9d5930a212d220",
+    "outputs/continuation_20261209/reviews/checkpoint06/eq_physical_drive_certificate_v01.json": "67d0fda12103a246882671c30531dfd38905d722cf2a5f64a2c418e440dc6ef8"
+  },
+  "required_artifacts": [
+    {
+      "path": "outputs/continuation_20261209/Bjoint_run06/physical_drive_checkpoint_v01.md",
+      "sha256": "f5cbfc95fba546e6b03ccc1da9241c41dfd6ce14d33fd5d30be1e278d8504e51"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bjoint_run06/check_physical_drive_checkpoint_v01.py",
+      "sha256": "7a5b32b7e07bb7d1d20a36c95e10e5016c5063bd70d27adf56b16e69df9afe0d"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bjoint_run06/physical_drive_checkpoint_checks_v01.json",
+      "sha256": "cc8ad1e4482c316ddc5f8b9ddafb6f91ef26070420a14bc06a2df9d98d442f0c"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bjoint_run06/physical_drive_dependencies_v01.sha256",
+      "sha256": "948b396644036bd3cd6f58664977a1c951c4fb44c12cfe9af0e3bb851218ca92"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bjoint_run06/physical_drive_author_manifest_v01.json",
+      "sha256": "9cdc125b0677c54715021fc2c1b3c72da2c5f32ce5d392591ac9f575f5fe0b18"
+    },
+    {
+      "path": "../../../../AGENTS.md",
+      "sha256": "00df165bd88a959d35168c0adc5ad4ccb444a754cff5550acf0b8078ee8c5ab0"
+    },
+    {
+      "path": "tasks/B_DEPTH_ALL_REMAINING.md",
+      "sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6"
+    },
+    {
+      "path": "plan/04_QUESTION_REGISTER.json",
+      "sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740"
+    },
+    {
+      "path": "outputs/theory/B3_metric_prefix_to_terminal.md",
+      "sha256": "6e0b0105dfed16a085addc8bc1ac4b26f6c6b5c211af03dcb74d30a550bf99b0"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bjoint_completion/continuous_depth_interface_v02.md",
+      "sha256": "d943bb9418d292b146b0cd277fb41906107c85fae240350f58b8b708af673c18"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bjoint_completion/layer_modulus_v02.md",
+      "sha256": "0463893b38cfa9f333cf5ef45d41a167cabbaba5e505fe4ee26321816264575d"
+    },
+    {
+      "path": "plan/03_REVIEW_AND_CLOSURE.md",
+      "sha256": "d172afbb700ff39225106165d7922f42ba3e2f483cc7f6888c9ea12ce267454a"
+    },
+    {
+      "path": "inputs/round2/plan/TASK_B_EXACT_DEPTH.md",
+      "sha256": "4fb0c1d66ba2172f7ab2f762a96944a3073746af33712f342f27ec7b750279df"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bjoint_run06/lyapunov_factorization_v01.md",
+      "sha256": "b9cddfccf478291a2efa54aa777f2c3636b81cab16b78e06bd056859891f098e"
+    },
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint06/eq_physical_drive_v01.md",
+      "sha256": "824029aab6d610d035b807d48e9c79750f815ab15b1f6f6440d8e371c2e0bec9"
+    },
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint06/eq_physical_drive_checker_v01.py",
+      "sha256": "e442ff0c0158f6d0032106bb26ecd081a0d460a689b478f87a9d5930a212d220"
+    },
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint06/eq_physical_drive_certificate_v01.json",
+      "sha256": "67d0fda12103a246882671c30531dfd38905d722cf2a5f64a2c418e440dc6ef8"
+    }
+  ],
+  "all_listed_artifact_dependency_hashes_match": true,
+  "checks": [
+    {
+      "type": "analytic",
+      "checks": [
+        "Coherent tensor polynomial-moment domains for unbounded creation and annihilation products",
+        "P1 normalization, adjointness, commutator, tangent norm and orthogonality, including zero cases",
+        "P2 actual denominator and constant-label driven state, base and singularity exclusions",
+        "P3 true derivative drive and creation commutator sign/order",
+        "P4 normalized homogeneous resolvent, empty product endpoint and chronological noncommuting factors",
+        "P5 physical label-difference sign and independent normalized Gaussian mixed derivative",
+        "No inference from local orthogonality to a later terminal amplitude or joint limit"
+      ]
+    },
+    {
+      "type": "independent_exact",
+      "route": "Varying-gauge nonisometric actual system; normalized-Gaussian mixed derivatives and unnormalized physical matrix inverse compared with the ordered tangent product",
+      "assertions": 142,
+      "certificate_path": "outputs/continuation_20261209/reviews/checkpoint06/eq_physical_drive_certificate_v01.json"
+    },
+    {
+      "type": "author_replay",
+      "returncode": 0,
+      "temporary_directory_only": true,
+      "certificate_byte_match": true,
+      "author_files_preserved": true
+    }
+  ],
+  "nonblocking_findings": [],
+  "limitations": [
+    "The identities refine the true homogeneous resolvent; they do not eliminate the separate affine fixed-point correction.",
+    "Tangent orthogonality is local to the emitting slot and is not a pointwise terminal estimate.",
+    "Exploratory Schur or random tests were not used as theorem evidence.",
+    "No uniform terminal amplitude, new joint domain, original convergence assertion, or fixed-system bad path."
+  ],
+  "answers_original_contract": false,
+  "parent_closed": false,
+  "parent_status": "PARTIAL",
+  "closure_count_changed": false,
+  "finite_evidence_notice": "Finite exact checks support identities only. Infinite Fock-domain issues were separately checked analytically.",
+  "preservation": "All frozen author files, inherited proofs, dependencies, contracts, earlier receipts and ledger remain unchanged. Author replay wrote only inside a temporary directory."
+}

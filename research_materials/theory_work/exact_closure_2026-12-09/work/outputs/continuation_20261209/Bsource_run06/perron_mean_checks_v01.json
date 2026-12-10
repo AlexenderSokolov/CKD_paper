@@ -1,0 +1,27 @@
+{
+  "author": "/root/source06",
+  "certificate_scope": "Finite exact algebra and rational constant bookkeeping only; not acceptance of the infinite theorem",
+  "body_sha256": "05ba9b2ab5cf9d1b6aaa08b9ce264fd431a03297669da1a43a474b89c77f2d9b",
+  "script_sha256": "74c7d4fc47ce96183883e8ee1b6c139aacd75e98e0c92d191567795ea237e8e3",
+  "checks": {
+    "physical_AR2_recurrence_exact": true,
+    "both_physical_output_means_zero": true,
+    "mean_U": "2",
+    "cubic_moment_Laurent_polynomial": "a**4/8 + a**2/8 + 1/(8*a**2) + 1/(8*a**4)",
+    "cubic_moment_formula_exact": true,
+    "nonzero_second_harmonic_formula": "(a**2 + 1)/(4*a**2)",
+    "phi_uniform_remainder_constant": 656,
+    "product_remainder_before_rounding": "21121/32",
+    "product_remainder_rounded": 661,
+    "metric_g_upper": "1/8192",
+    "negative_first_order_margin": "1387/8192",
+    "margin_exceeds_one_eighth": true
+  },
+  "not_certified_by_computation": [
+    "normalized transfer convergence and analyticity",
+    "arithmetic-free uniform Perron limit",
+    "Gaussian local coefficient extraction",
+    "all-slot infinite source divergence",
+    "zero-Perron-mean exceptional phase classification"
+  ]
+}

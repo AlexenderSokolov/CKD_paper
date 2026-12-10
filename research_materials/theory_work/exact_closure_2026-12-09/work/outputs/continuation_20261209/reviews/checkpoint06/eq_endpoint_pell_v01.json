@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root/review06_equations",
+  "reviewer_id": "/root/review06_equations",
+  "role": "equation_review",
+  "review_type": "independent equation review",
+  "date": "2026-12-10",
+  "verdict": "ACCEPT",
+  "decision": "ACCEPT",
+  "authors": [
+    "/root/arithmetic06"
+  ],
+  "authors_excluded": [
+    "/root/arithmetic06"
+  ],
+  "author_participation_exclusion": {
+    "reviewer_distinct_from_all_authors": true,
+    "reviewer_participated_in_derivation": false,
+    "reviewer_edited_author_files": false,
+    "statement": "Independent review only. No author/repair participation in reviewed mathematical packets. Independent checker is reviewer-authored."
+  },
+  "question_id": "A-L2.3",
+  "question_ids": [
+    "A-L2.3"
+  ],
+  "original_question_sha256": {
+    "A-L2.3": "545349d87ac7d7d684c7562995c7007311256c317bdc3f04c5cce6ce44787fd5"
+  },
+  "proof_path": "outputs/continuation_20261209/Aarithmetic_run06/endpoint_pell_reduction_v01.md",
+  "proof_sha256": "2902823e75e6fa442c04596d271f716021a0f5872f6f219d0c4197d2063c1043",
+  "author_manifest_path": "outputs/continuation_20261209/Aarithmetic_run06/endpoint_manifest_v01.json",
+  "author_manifest_sha256": "4df7e6d1e174ece360eabbdd458c8027d5990f650b95b7ba4ed38bd8b62d004b",
+  "review_body_path": "outputs/continuation_20261209/reviews/checkpoint06/eq_endpoint_pell_v01.md",
+  "review_body_sha256": "9fa2008f2e23df9e8cd78db8928982d5028f90fe3b60980683dcdab1a43ec1be",
+  "review_note_path": "outputs/continuation_20261209/reviews/checkpoint06/eq_endpoint_pell_v01.md",
+  "review_note_sha256": "9fa2008f2e23df9e8cd78db8928982d5028f90fe3b60980683dcdab1a43ec1be",
+  "path_base": "work",
+  "scope": "Quantitative ordinary transference, exact simultaneous Pell-remainder equivalence, original physical critical amplification comparisons, one-way Littlewood implication, limited primary-source audit, and a sufficient unproved valley target.",
+  "first_invalid_equation": null,
+  "verified_author_artifacts": {
+    "outputs/continuation_20261209/Aarithmetic_run06/endpoint_pell_reduction_v01.md": "2902823e75e6fa442c04596d271f716021a0f5872f6f219d0c4197d2063c1043",
+    "outputs/continuation_20261209/Aarithmetic_run06/source_verification_v01.md": "149663ff1e4e4053b0bcc43498cdae38234dd2f9a582fe13d82d1164a8ce6e66",
+    "outputs/continuation_20261209/Aarithmetic_run06/endpoint_manifest_v01.json": "4df7e6d1e174ece360eabbdd458c8027d5990f650b95b7ba4ed38bd8b62d004b"
+  },
+  "verified_dependencies": {
+    "tasks/A_L1_L2_ALL_REMAINING.md": "a0349d35f28a6b4b387a4add98354ede3f41ebca27d7d36b8246a7cb92aeab72",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "inputs/round2/results/A_L1_L2/A1_two_frequency_rate.md": "f5da3977bd6b8bf19ed3c46c5dc60a613b39b4aa26e8fb7624b0ed4b21b89b8a",
+    "outputs/theory/A_L2_two_frequency_target_tail_remainders.md": "ffa9cc65a1b60aead0f7c668b1510354ae3b6a0dddf7bbc11bd14f6952051301",
+    "outputs/reviews/twelfth_equation_audit_A_L2_3_full_spectrum.md": "a3eb75e62d2409df12dea2d8b05a755d7ad485f6403a2f0c2838403d7f7f974f",
+    "outputs/reviews/twelfth_adversarial_audit_A_L2_3_full_spectrum.md": "7cfdab73d7b4b4950d83a4a1203d38305393e19e15ffdf1006e953c4123caea4",
+    "outputs/theory/A_L2_A1_fixed_orbit_lower_envelope_failover.md": "164e245411911bdfab09f0d8710ec340f9d8209d158f680f9d08e02caaf7b86a",
+    "outputs/theory/A_L2_A1_algebraic_endpoint.md": "fe8a2560febeaabc06be238cfc7955f852eb21db692205cb6e3cc7e51aa60487",
+    "outputs/theory/A_L2_fixed_orbit_log_time_valleys.md": "67fb3506c9dc58f07ba62d59450d8f26e7eb31ff6a28d152836b9dc1120b07f4",
+    "outputs/continuation_20261209/Asharp/radical_endpoint.md": "7ef8c5d47fe9f47ebb86a97e586dfa39b3443fe5e7292856e65e34fc78b13ff1",
+    "outputs/continuation_20261209/Asharp_review/endpoint_adversarial_review.json": "236a4df2057e186800506842b8e8a88923fa4695100c41ce8e0f35fed288f151",
+    "outputs/continuation_20261209/Asharp_review/endpoint_root_equation_review.json": "70c3793c01a14df03020b17990b33a5cb921ec343df21b76f4d0e725cd2403f7",
+    "outputs/continuation_20261209/Aarithmetic_run06/cone_valley_lower_v01.md": "aa1b92f7adf1525aed9dfb77a8e3b348a98dfd8ec5ebd8b3c751297cedf8829e",
+    "inputs/round2/plan/TASK_A_L1_L2_BOUNDARIES.md": "bf9956b9507d64a92dc2969aaabaf9f5cab29f734567dcb4db7a060d7e82234a",
+    "plan/03_REVIEW_AND_CLOSURE.md": "d172afbb700ff39225106165d7922f42ba3e2f483cc7f6888c9ea12ce267454a"
+  },
+  "review_artifacts": {
+    "outputs/continuation_20261209/reviews/checkpoint06/eq_endpoint_pell_v01.md": "9fa2008f2e23df9e8cd78db8928982d5028f90fe3b60980683dcdab1a43ec1be"
+  },
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/Aarithmetic_run06/endpoint_pell_reduction_v01.md": "2902823e75e6fa442c04596d271f716021a0f5872f6f219d0c4197d2063c1043",
+    "outputs/continuation_20261209/Aarithmetic_run06/source_verification_v01.md": "149663ff1e4e4053b0bcc43498cdae38234dd2f9a582fe13d82d1164a8ce6e66",
+    "outputs/continuation_20261209/Aarithmetic_run06/endpoint_manifest_v01.json": "4df7e6d1e174ece360eabbdd458c8027d5990f650b95b7ba4ed38bd8b62d004b",
+    "tasks/A_L1_L2_ALL_REMAINING.md": "a0349d35f28a6b4b387a4add98354ede3f41ebca27d7d36b8246a7cb92aeab72",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "inputs/round2/results/A_L1_L2/A1_two_frequency_rate.md": "f5da3977bd6b8bf19ed3c46c5dc60a613b39b4aa26e8fb7624b0ed4b21b89b8a",
+    "outputs/theory/A_L2_two_frequency_target_tail_remainders.md": "ffa9cc65a1b60aead0f7c668b1510354ae3b6a0dddf7bbc11bd14f6952051301",
+    "outputs/reviews/twelfth_equation_audit_A_L2_3_full_spectrum.md": "a3eb75e62d2409df12dea2d8b05a755d7ad485f6403a2f0c2838403d7f7f974f",
+    "outputs/reviews/twelfth_adversarial_audit_A_L2_3_full_spectrum.md": "7cfdab73d7b4b4950d83a4a1203d38305393e19e15ffdf1006e953c4123caea4",
+    "outputs/theory/A_L2_A1_fixed_orbit_lower_envelope_failover.md": "164e245411911bdfab09f0d8710ec340f9d8209d158f680f9d08e02caaf7b86a",
+    "outputs/theory/A_L2_A1_algebraic_endpoint.md": "fe8a2560febeaabc06be238cfc7955f852eb21db692205cb6e3cc7e51aa60487",
+    "outputs/theory/A_L2_fixed_orbit_log_time_valleys.md": "67fb3506c9dc58f07ba62d59450d8f26e7eb31ff6a28d152836b9dc1120b07f4",
+    "outputs/continuation_20261209/Asharp/radical_endpoint.md": "7ef8c5d47fe9f47ebb86a97e586dfa39b3443fe5e7292856e65e34fc78b13ff1",
+    "outputs/continuation_20261209/Asharp_review/endpoint_adversarial_review.json": "236a4df2057e186800506842b8e8a88923fa4695100c41ce8e0f35fed288f151",
+    "outputs/continuation_20261209/Asharp_review/endpoint_root_equation_review.json": "70c3793c01a14df03020b17990b33a5cb921ec343df21b76f4d0e725cd2403f7",
+    "outputs/continuation_20261209/Aarithmetic_run06/cone_valley_lower_v01.md": "aa1b92f7adf1525aed9dfb77a8e3b348a98dfd8ec5ebd8b3c751297cedf8829e",
+    "inputs/round2/plan/TASK_A_L1_L2_BOUNDARIES.md": "bf9956b9507d64a92dc2969aaabaf9f5cab29f734567dcb4db7a060d7e82234a",
+    "plan/03_REVIEW_AND_CLOSURE.md": "d172afbb700ff39225106165d7922f42ba3e2f483cc7f6888c9ea12ce267454a",
+    "outputs/continuation_20261209/reviews/checkpoint06/eq_endpoint_pell_v01.md": "9fa2008f2e23df9e8cd78db8928982d5028f90fe3b60980683dcdab1a43ec1be"
+  },
+  "required_artifacts": [
+    {
+      "path": "outputs/continuation_20261209/Aarithmetic_run06/endpoint_pell_reduction_v01.md",
+      "sha256": "2902823e75e6fa442c04596d271f716021a0f5872f6f219d0c4197d2063c1043"
+    },
+    {
+      "path": "outputs/continuation_20261209/Aarithmetic_run06/source_verification_v01.md",
+      "sha256": "149663ff1e4e4053b0bcc43498cdae38234dd2f9a582fe13d82d1164a8ce6e66"
+    },
+    {
+      "path": "outputs/continuation_20261209/Aarithmetic_run06/endpoint_manifest_v01.json",
+      "sha256": "4df7e6d1e174ece360eabbdd458c8027d5990f650b95b7ba4ed38bd8b62d004b"
+    },
+    {
+      "path": "tasks/A_L1_L2_ALL_REMAINING.md",
+      "sha256": "a0349d35f28a6b4b387a4add98354ede3f41ebca27d7d36b8246a7cb92aeab72"
+    },
+    {
+      "path": "plan/04_QUESTION_REGISTER.json",
+      "sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740"
+    },
+    {
+      "path": "inputs/round2/results/A_L1_L2/A1_two_frequency_rate.md",
+      "sha256": "f5da3977bd6b8bf19ed3c46c5dc60a613b39b4aa26e8fb7624b0ed4b21b89b8a"
+    },
+    {
+      "path": "outputs/theory/A_L2_two_frequency_target_tail_remainders.md",
+      "sha256": "ffa9cc65a1b60aead0f7c668b1510354ae3b6a0dddf7bbc11bd14f6952051301"
+    },
+    {
+      "path": "outputs/reviews/twelfth_equation_audit_A_L2_3_full_spectrum.md",
+      "sha256": "a3eb75e62d2409df12dea2d8b05a755d7ad485f6403a2f0c2838403d7f7f974f"
+    },
+    {
+      "path": "outputs/reviews/twelfth_adversarial_audit_A_L2_3_full_spectrum.md",
+      "sha256": "7cfdab73d7b4b4950d83a4a1203d38305393e19e15ffdf1006e953c4123caea4"
+    },
+    {
+      "path": "outputs/theory/A_L2_A1_fixed_orbit_lower_envelope_failover.md",
+      "sha256": "164e245411911bdfab09f0d8710ec340f9d8209d158f680f9d08e02caaf7b86a"
+    },
+    {
+      "path": "outputs/theory/A_L2_A1_algebraic_endpoint.md",
+      "sha256": "fe8a2560febeaabc06be238cfc7955f852eb21db692205cb6e3cc7e51aa60487"
+    },
+    {
+      "path": "outputs/theory/A_L2_fixed_orbit_log_time_valleys.md",
+      "sha256": "67fb3506c9dc58f07ba62d59450d8f26e7eb31ff6a28d152836b9dc1120b07f4"
+    },
+    {
+      "path": "outputs/continuation_20261209/Asharp/radical_endpoint.md",
+      "sha256": "7ef8c5d47fe9f47ebb86a97e586dfa39b3443fe5e7292856e65e34fc78b13ff1"
+    },
+    {
+      "path": "outputs/continuation_20261209/Asharp_review/endpoint_adversarial_review.json",
+      "sha256": "236a4df2057e186800506842b8e8a88923fa4695100c41ce8e0f35fed288f151"
+    },
+    {
+      "path": "outputs/continuation_20261209/Asharp_review/endpoint_root_equation_review.json",
+      "sha256": "70c3793c01a14df03020b17990b33a5cb921ec343df21b76f4d0e725cd2403f7"
+    },
+    {
+      "path": "outputs/continuation_20261209/Aarithmetic_run06/cone_valley_lower_v01.md",
+      "sha256": "aa1b92f7adf1525aed9dfb77a8e3b348a98dfd8ec5ebd8b3c751297cedf8829e"
+    },
+    {
+      "path": "inputs/round2/plan/TASK_A_L1_L2_BOUNDARIES.md",
+      "sha256": "bf9956b9507d64a92dc2969aaabaf9f5cab29f734567dcb4db7a060d7e82234a"
+    },
+    {
+      "path": "plan/03_REVIEW_AND_CLOSURE.md",
+      "sha256": "d172afbb700ff39225106165d7922f42ba3e2f483cc7f6888c9ea12ce267454a"
+    },
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint06/eq_endpoint_pell_v01.md",
+      "sha256": "9fa2008f2e23df9e8cd78db8928982d5028f90fe3b60980683dcdab1a43ec1be"
+    }
+  ],
+  "all_listed_artifact_dependency_hashes_match": true,
+  "checks": [
+    {
+      "type": "analytic",
+      "checks": [
+        "Both liminf definitions and unbounded output subsequences",
+        "Primitive-plane covolume and explicit transference constants",
+        "Nearest-integer Pell factorization and all five equivalences",
+        "Original physical amplification and correct product implication direction",
+        "Field norm and multiplier ring computations",
+        "Primary PDF and indexed-abstract attribution with explicit full-text limits"
+      ]
+    }
+  ],
+  "nonblocking_findings": [],
+  "limitations": [
+    "No sign decision for lambda_d, lambda_s or mu.",
+    "No reverse Littlewood implication is proved.",
+    "The 2026 papers were checked only through primary indexed abstracts; no full-text proof is certified.",
+    "No universal negative literature claim and no parent closure."
+  ],
+  "answers_original_contract": false,
+  "parent_closed": false,
+  "parent_status": "PARTIAL",
+  "closure_count_changed": false,
+  "finite_evidence_notice": "Finite evidence validates only its stated finite/symbolic scope; infinite conclusions rest on the separate detailed analytic review.",
+  "preservation": "No author proof, author manifest, inherited dependency, original contract or ledger was edited. Author checker replay, where applicable, ran only in a temporary directory.",
+  "sources_independently_verified": [
+    {
+      "url": "https://wrap.warwick.ac.uk/id/eprint/181527/1/WRAP-effective-equidistribution-multiplicative-Diophantine-approximation-lines-Chow-2023.pdf",
+      "retrieval": "primary author-accepted PDF text",
+      "location": "PDF pages 2-3, introduction (1.1), Theorem 1.2",
+      "ref": "turn876899518view0",
+      "local_pdf_sha256": null
+    },
+    {
+      "url": "https://personal.math.ubc.ca/~bennett/B-Binom.pdf",
+      "retrieval": "primary author PDF text",
+      "location": "PDF pages 1-2, abstract and introduction",
+      "ref": "turn876899518view1",
+      "local_pdf_sha256": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.20028",
+      "retrieval": "primary indexed abstract only; direct page unavailable",
+      "ref": "turn252113358academia2",
+      "full_text_checked": false,
+      "local_pdf_sha256": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.29469",
+      "retrieval": "primary indexed abstract only; direct page unavailable",
+      "ref": "turn252113358academia1",
+      "full_text_checked": false,
+      "local_pdf_sha256": null
+    }
+  ]
+}

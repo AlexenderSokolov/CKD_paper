@@ -1,0 +1,68 @@
+{
+  "id": "B_SOURCE_PERRON_MEAN",
+  "date": "2026-12-10",
+  "timezone": "Asia/Shanghai",
+  "status": "SAME_VERSION_DUAL_NONAUTHOR_ACCEPTED",
+  "authors": [
+    "/root/source06"
+  ],
+  "reviewers": [
+    "/root/review06_equations",
+    "/root/review06_adversarial"
+  ],
+  "author_manifest": {
+    "path": "outputs/continuation_20261209/Bsource_run06/perron_mean_manifest_v01.json",
+    "sha256": "7d78294749aba3c96179c9817e0418e1b003751257ff0dfa5e8c6c576dd2da95"
+  },
+  "authorship_addenda": [],
+  "review_records": [
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint06/eq_source_mean_v01.json",
+      "sha256": "0880d4e1be89f6a9855388c6c0ac9d86691b33d884ba59ffae640ea01c5e5dae"
+    },
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint06/adv_source_mean_v01.json",
+      "sha256": "25b5c9e94c0374e5a259dc46c9252aa354bcdfb3e41b8e34f1a6d0e79361295a"
+    }
+  ],
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/Bsource_run06/perron_mean_arithmetic_free_v01.md": "05ba9b2ab5cf9d1b6aaa08b9ce264fd431a03297669da1a43a474b89c77f2d9b",
+    "outputs/continuation_20261209/Bsource_run06/check_perron_mean_v01.py": "74c7d4fc47ce96183883e8ee1b6c139aacd75e98e0c92d191567795ea237e8e3",
+    "outputs/continuation_20261209/Bsource_run06/perron_mean_checks_v01.json": "d2b65f67346d7e6dbe98c10359da8324da483b7befcf359cdba78c3b0cadff7f",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v03.md": "7bd39e6013c822804621c3ebe93a383bc58c3fce6758f98aadef2c96d3f4d010",
+    "outputs/continuation_20261209/Bsource_completion/generic_phase_all_powers_v01.md": "21e198a52e09bf7607e2e1e8caefbdbd9f18e0175d14241ac287f728c8285fd1",
+    "outputs/continuation_20261209/Bsource_completion/all_powers_weak_metric_v01.md": "b889233f5a9b6eb3fb9a0065878a9ce582573dcf4731c31d8066746222c075df",
+    "outputs/continuation_20261209/Bsource_run06/perron_mean_manifest_v01.json": "7d78294749aba3c96179c9817e0418e1b003751257ff0dfa5e8c6c576dd2da95",
+    "plan/03_REVIEW_AND_CLOSURE.md": "d172afbb700ff39225106165d7922f42ba3e2f483cc7f6888c9ea12ce267454a",
+    "inputs/round2/plan/TASK_B_EXACT_DEPTH.md": "4fb0c1d66ba2172f7ab2f762a96944a3073746af33712f342f27ec7b750279df",
+    "outputs/continuation_20261209/Bsource_completion_review/root_generic_phase_equation_v01.md": "0018a3edc1cd32e662f1f94d1cd218ac75949c86cc5100fc057bd86796d9d827",
+    "outputs/continuation_20261209/Bsource_completion_review/root_generic_phase_equation_v01.json": "ff85ec0ac5e0f5cfb1b71d0457c2164cf1717520f0da6bc3bbc4fd777fddfc74",
+    "outputs/continuation_20261209/Bsource_completion_review/qedge_generic_phase_adversarial_v01.md": "eb00a944fd15a38f25e1e00fcf0cf88bda8e442d23cf2862951f24a1e8956821",
+    "outputs/continuation_20261209/Bsource_completion_review/qedge_generic_phase_adversarial_v01.json": "84d3d01b005f1f230a507bb012a7d0abbb6abd73496c0798e2470b16d7454105",
+    "outputs/continuation_20261209/Bsource_completion_review/root_weak_metric_equation_v01.md": "a07112dea0eabff0eb0ab9ddfe6b1f22211a08808f9c9a3db13a46d930f46e34",
+    "outputs/continuation_20261209/Bsource_completion_review/root_weak_metric_equation_v01.json": "f48120c84d954aa59051a177763b2f382caa53cb6a2999cf73ffad901a7ecdad",
+    "outputs/continuation_20261209/Bsource_completion_review/qedge_weak_metric_adversarial_v01.md": "f70e1a6dd5a90a1484edbe6f08d0d9349b99d8021d19c71a6925f1c2db33d2eb",
+    "outputs/continuation_20261209/Bsource_completion_review/qedge_weak_metric_adversarial_v01.json": "1f02b5b006f7af9ff48bf1fd9382e55f9961d76547bbfa109b3792a8414f8839",
+    "outputs/continuation_20261209/reviews/checkpoint06/eq_source_mean_v01.md": "add778c5abe4a27dd367374e9a4d5ec1e38e83592438e51e86c1e3df268c3708",
+    "outputs/continuation_20261209/reviews/checkpoint06/eq_source_mean_checker_v01.py": "f62d1dda36e756fab4bb4daac244f594fa411fd261a0348f30202e5bcd32649c",
+    "outputs/continuation_20261209/reviews/checkpoint06/eq_source_mean_certificate_v01.json": "8ac54a0978ef5aaa5afd78f206b3d03e7f602b92a1d45149537ef09c4a4759c9",
+    "outputs/continuation_20261209/Bsource_run06/authorship_addendum_v01.md": "8bcfe05ce16cdd4ede7c8c22458cdb1fd6ca641db68fbb4dfaba1148eeb2af44",
+    "outputs/continuation_20261209/reviews/checkpoint06/adv_source_mean_v01.md": "18c1ec2ba92e6061073ba7f28ce7a7d158f41434641acc1d47bdded82313c908",
+    "outputs/continuation_20261209/reviews/checkpoint06/adv_review_checks_v01.py": "7b6137fc7d99c41e74e2e3071924b1dc1a5e57be193b279602f85dabd75be754",
+    "outputs/continuation_20261209/reviews/checkpoint06/adv_source_mean_certificate_v01.json": "344b686ee4870a7a3717e04c7b7e911128c2e69da354782c6d21655385d179b3"
+  },
+  "covered_questions": {
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+    "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "scope": "Every fixed original compact finite-frequency system and actual SPD G with nonzero true Gaussian Haar Perron mean, arbitrary arithmetic and all phases/components: original source all-slot log residual rate one for every L tending to infinity with L/T tending to zero, including all positive logarithmic slopes.",
+  "result_kind": "SCOPED_POSITIVE_RESULT",
+  "parent_status": "PARTIAL",
+  "answers_original_contract": false,
+  "scope_changed": false,
+  "research_complete": false,
+  "evidence_notice": "The two independent mathematical reviews support only the stated scope. Byte binding and finite exact checks do not prove infinite theorems or close original parents."
+}

@@ -1,0 +1,65 @@
+{
+  "id": "B_JOINT_LYAPUNOV_FACTORIZATION",
+  "date": "2026-12-10",
+  "timezone": "Asia/Shanghai",
+  "status": "SAME_VERSION_DUAL_NONAUTHOR_ACCEPTED",
+  "authors": [
+    "/root/joint06"
+  ],
+  "reviewers": [
+    "/root/review06_equations",
+    "/root/review06_adversarial"
+  ],
+  "author_manifest": {
+    "path": "outputs/continuation_20261209/Bjoint_run06/lyapunov_factorization_author_manifest_v01.json",
+    "sha256": "85240827ffaafcaed678fa4c40b8efb1a55f5370e015e99bf39279a2e73a1c9a"
+  },
+  "authorship_addenda": [],
+  "review_records": [
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint06/eq_joint_lyapunov_v01.json",
+      "sha256": "a9e51d67303d06195e743238c5493104c29c4f975b3af201b81fee1115076b22"
+    },
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint06/adv_joint_lyapunov_v01.json",
+      "sha256": "93647f53e667c15c0c41c1ad13d77f341eeb53d7380858c8697a097b0f43aad8"
+    }
+  ],
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/Bjoint_run06/lyapunov_factorization_v01.md": "b9cddfccf478291a2efa54aa777f2c3636b81cab16b78e06bd056859891f098e",
+    "outputs/continuation_20261209/Bjoint_run06/check_lyapunov_factorization_v01.py": "a3dc10dab2975bd7250c3d5d21a718c2e0f2b3bbc5b0d3f5aa4d04f6679dd2bd",
+    "outputs/continuation_20261209/Bjoint_run06/lyapunov_factorization_checks_v01.json": "122719c2f57c57049ce9d68b8b5b3676cae3c077b15dba3ff4fd8158e66ecebe",
+    "outputs/continuation_20261209/Bjoint_run06/lyapunov_factorization_dependencies_v01.sha256": "d73cf3320e4ab886e1cb8b66b57bca70472c3e428c3ec10c28cd4beb2fadff7e",
+    "../../../../AGENTS.md": "00df165bd88a959d35168c0adc5ad4ccb444a754cff5550acf0b8078ee8c5ab0",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v03.md": "7bd39e6013c822804621c3ebe93a383bc58c3fce6758f98aadef2c96d3f4d010",
+    "outputs/continuation_20261209/Bjoint_completion/continuation_note_v01.md": "09c15df23e5955fce16736de770fd88f7c7288a586afd96761e7bce537d83978",
+    "outputs/continuation_20261209/Bjoint_completion/layer_modulus_v02.md": "0463893b38cfa9f333cf5ef45d41a167cabbaba5e505fe4ee26321816264575d",
+    "outputs/continuation_20261209/Bjoint_completion/continuous_depth_interface_v02.md": "d943bb9418d292b146b0cd277fb41906107c85fae240350f58b8b708af673c18",
+    "outputs/continuation_20261209/Bjoint_completion/covariance_obstruction_v01.md": "05802242b57bc62de8d8cb46daa09c651911b128c5d6afe24d821ac92fe15106",
+    "outputs/theory/B3_metric_prefix_to_terminal.md": "6e0b0105dfed16a085addc8bc1ac4b26f6c6b5c211af03dcb74d30a550bf99b0",
+    "outputs/continuation_20261209/Bjoint_stability/imaginary_axis_drive_v01.md": "a3454fac251428430378f8e0daa902398ebbf3ca6cc3128ac53b2cf7deda30d3",
+    "outputs/continuation_20261209/Bjoint_stability/terminal_layer_means_v01.md": "2cb02f49dd063a7ad27d0cd08b946a1e1ce84095c1e60f578139b63e7b74f61a",
+    "outputs/continuation_20261209/Bjoint_run06/lyapunov_factorization_author_manifest_v01.json": "85240827ffaafcaed678fa4c40b8efb1a55f5370e015e99bf39279a2e73a1c9a",
+    "plan/03_REVIEW_AND_CLOSURE.md": "d172afbb700ff39225106165d7922f42ba3e2f483cc7f6888c9ea12ce267454a",
+    "inputs/round2/plan/TASK_B_EXACT_DEPTH.md": "4fb0c1d66ba2172f7ab2f762a96944a3073746af33712f342f27ec7b750279df",
+    "outputs/continuation_20261209/reviews/checkpoint06/eq_joint_lyapunov_v01.md": "bff5dab02d668f0ed6cef50742625314cd973f0527bf12feaefed7ade7d8552a",
+    "outputs/continuation_20261209/reviews/checkpoint06/eq_joint_lyapunov_checker_v01.py": "461fa7e50a1099d19fef66600a187ef11b2c75430e95d8c1706138af9878e49e",
+    "outputs/continuation_20261209/reviews/checkpoint06/eq_joint_lyapunov_certificate_v01.json": "dfe1580fbf8baff10cf4d73c28423952111df0994f50e083f43d1d992375dffe",
+    "outputs/continuation_20261209/reviews/checkpoint06/adv_joint_lyapunov_v01.md": "37a165be59a19bb74c4bb0703a92753a5b80e97a773b1a8e80c162e9bfeeea0b",
+    "outputs/continuation_20261209/reviews/checkpoint06/adv_review_checks_v01.py": "7b6137fc7d99c41e74e2e3071924b1dc1a5e57be193b279602f85dabd75be754",
+    "outputs/continuation_20261209/reviews/checkpoint06/adv_joint_lyapunov_certificate_v01.json": "4fb7e3cfa8ccabcd2c4ee3be1966ecdbf7c7efcfac4de2abaa0b062a7468165f"
+  },
+  "covered_questions": {
+    "B3.3-universal": "3d003ec22cbfb9d3a729f3c676b6c9029aac6f397fbe7f35bca73ed201190ae1",
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4"
+  },
+  "scope": "Exact nondecreasing diagonal Lyapunov metrics, uniform continuous semigroup l2 bound, squared-generator comparison, all-drive gain equivalence and terminal filter recursion. One fixed true irrational circle refutes uniform full-matrix C<=K AHA* for every finite K, while original terminal C/T and physical joint convergence remain unresolved.",
+  "result_kind": "EXACT_IDENTITIES_AND_REFUTED_OPTIONAL_FACTORIZATION",
+  "parent_status": "PARTIAL",
+  "answers_original_contract": false,
+  "scope_changed": false,
+  "research_complete": false,
+  "evidence_notice": "The two independent mathematical reviews support only the stated scope. Byte binding and finite exact checks do not prove infinite theorems or close original parents."
+}

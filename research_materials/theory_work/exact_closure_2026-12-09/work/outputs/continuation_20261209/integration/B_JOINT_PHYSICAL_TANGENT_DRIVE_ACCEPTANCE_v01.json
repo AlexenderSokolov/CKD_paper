@@ -1,0 +1,61 @@
+{
+  "id": "B_JOINT_PHYSICAL_TANGENT_DRIVE",
+  "date": "2026-12-10",
+  "timezone": "Asia/Shanghai",
+  "status": "SAME_VERSION_DUAL_NONAUTHOR_ACCEPTED",
+  "authors": [
+    "/root/joint06"
+  ],
+  "reviewers": [
+    "/root/review06_equations",
+    "/root/review06_adversarial"
+  ],
+  "author_manifest": {
+    "path": "outputs/continuation_20261209/Bjoint_run06/physical_drive_author_manifest_v01.json",
+    "sha256": "9cdc125b0677c54715021fc2c1b3c72da2c5f32ce5d392591ac9f575f5fe0b18"
+  },
+  "authorship_addenda": [],
+  "review_records": [
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint06/eq_physical_drive_v01.json",
+      "sha256": "d3ecb125eeea2984127925806b2c8a299737dbaadfc33d009be34bc350c2e4b1"
+    },
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint06/adv_physical_drive_v01.json",
+      "sha256": "979867256a575c9dfe5c5c9a5ff6a756adf59c364a54631be67e6692837bded0"
+    }
+  ],
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/Bjoint_run06/physical_drive_checkpoint_v01.md": "f5cbfc95fba546e6b03ccc1da9241c41dfd6ce14d33fd5d30be1e278d8504e51",
+    "outputs/continuation_20261209/Bjoint_run06/check_physical_drive_checkpoint_v01.py": "7a5b32b7e07bb7d1d20a36c95e10e5016c5063bd70d27adf56b16e69df9afe0d",
+    "outputs/continuation_20261209/Bjoint_run06/physical_drive_checkpoint_checks_v01.json": "cc8ad1e4482c316ddc5f8b9ddafb6f91ef26070420a14bc06a2df9d98d442f0c",
+    "outputs/continuation_20261209/Bjoint_run06/physical_drive_dependencies_v01.sha256": "948b396644036bd3cd6f58664977a1c951c4fb44c12cfe9af0e3bb851218ca92",
+    "../../../../AGENTS.md": "00df165bd88a959d35168c0adc5ad4ccb444a754cff5550acf0b8078ee8c5ab0",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "outputs/theory/B3_metric_prefix_to_terminal.md": "6e0b0105dfed16a085addc8bc1ac4b26f6c6b5c211af03dcb74d30a550bf99b0",
+    "outputs/continuation_20261209/Bjoint_completion/continuous_depth_interface_v02.md": "d943bb9418d292b146b0cd277fb41906107c85fae240350f58b8b708af673c18",
+    "outputs/continuation_20261209/Bjoint_completion/layer_modulus_v02.md": "0463893b38cfa9f333cf5ef45d41a167cabbaba5e505fe4ee26321816264575d",
+    "outputs/continuation_20261209/Bjoint_run06/physical_drive_author_manifest_v01.json": "9cdc125b0677c54715021fc2c1b3c72da2c5f32ce5d392591ac9f575f5fe0b18",
+    "plan/03_REVIEW_AND_CLOSURE.md": "d172afbb700ff39225106165d7922f42ba3e2f483cc7f6888c9ea12ce267454a",
+    "inputs/round2/plan/TASK_B_EXACT_DEPTH.md": "4fb0c1d66ba2172f7ab2f762a96944a3073746af33712f342f27ec7b750279df",
+    "outputs/continuation_20261209/Bjoint_run06/lyapunov_factorization_v01.md": "b9cddfccf478291a2efa54aa777f2c3636b81cab16b78e06bd056859891f098e",
+    "outputs/continuation_20261209/reviews/checkpoint06/eq_physical_drive_v01.md": "824029aab6d610d035b807d48e9c79750f815ab15b1f6f6440d8e371c2e0bec9",
+    "outputs/continuation_20261209/reviews/checkpoint06/eq_physical_drive_checker_v01.py": "e442ff0c0158f6d0032106bb26ecd081a0d460a689b478f87a9d5930a212d220",
+    "outputs/continuation_20261209/reviews/checkpoint06/eq_physical_drive_certificate_v01.json": "67d0fda12103a246882671c30531dfd38905d722cf2a5f64a2c418e440dc6ef8",
+    "outputs/continuation_20261209/reviews/checkpoint06/adv_physical_drive_v01.md": "e3f600ab0f3292d19f68dbb0b66582e9d0c490f6c1ea1227ca7b84129294997f",
+    "outputs/continuation_20261209/reviews/checkpoint06/adv_review_checks_v01.py": "7b6137fc7d99c41e74e2e3071924b1dc1a5e57be193b279602f85dabd75be754",
+    "outputs/continuation_20261209/reviews/checkpoint06/adv_physical_drive_certificate_v01.json": "93d6afb5d942e49e09568ffb744d8b8a0c90bdfb783b6fdda2258ddb3ac830e2"
+  },
+  "covered_questions": {
+    "B3.3-universal": "3d003ec22cbfb9d3a729f3c676b6c9029aac6f397fbe7f35bca73ed201190ae1",
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4"
+  },
+  "scope": "Exact P1-P5 identities for the original physical first-Fock-block target: coherent tangent norm/orthogonality, constant-label resolvent state with actual row sums, creation commutator and ordered homogeneous tangent-drive representation. No uniform terminal amplitude bound or new joint convergence domain.",
+  "result_kind": "EXACT_PHYSICAL_IDENTITIES_ONLY",
+  "parent_status": "PARTIAL",
+  "answers_original_contract": false,
+  "scope_changed": false,
+  "research_complete": false,
+  "evidence_notice": "The two independent mathematical reviews support only the stated scope. Byte binding and finite exact checks do not prove infinite theorems or close original parents."
+}

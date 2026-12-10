@@ -1,0 +1,66 @@
+{
+  "authors": [
+    "/root/joint06"
+  ],
+  "frozen_at_utc": "2026-12-10T05:22:18.730395+00:00",
+  "base_commit": "e0de3a3e6f90db714c519230a4eaff630f1c5704",
+  "status": "AUTHORED_IDENTITY_CANDIDATE_NOT_INDEPENDENTLY_ACCEPTED",
+  "files": [
+    {
+      "path": "work/outputs/continuation_20261209/Bjoint_run06/physical_drive_checkpoint_v01.md",
+      "sha256": "f5cbfc95fba546e6b03ccc1da9241c41dfd6ce14d33fd5d30be1e278d8504e51"
+    },
+    {
+      "path": "work/outputs/continuation_20261209/Bjoint_run06/check_physical_drive_checkpoint_v01.py",
+      "sha256": "7a5b32b7e07bb7d1d20a36c95e10e5016c5063bd70d27adf56b16e69df9afe0d"
+    },
+    {
+      "path": "work/outputs/continuation_20261209/Bjoint_run06/physical_drive_checkpoint_checks_v01.json",
+      "sha256": "cc8ad1e4482c316ddc5f8b9ddafb6f91ef26070420a14bc06a2df9d98d442f0c"
+    },
+    {
+      "path": "work/outputs/continuation_20261209/Bjoint_run06/physical_drive_dependencies_v01.sha256",
+      "sha256": "948b396644036bd3cd6f58664977a1c951c4fb44c12cfe9af0e3bb851218ca92"
+    }
+  ],
+  "dependencies": [
+    {
+      "path": "../../../AGENTS.md",
+      "sha256": "00df165bd88a959d35168c0adc5ad4ccb444a754cff5550acf0b8078ee8c5ab0"
+    },
+    {
+      "path": "work/tasks/B_DEPTH_ALL_REMAINING.md",
+      "sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6"
+    },
+    {
+      "path": "work/plan/04_QUESTION_REGISTER.json",
+      "sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740"
+    },
+    {
+      "path": "work/outputs/theory/B3_metric_prefix_to_terminal.md",
+      "sha256": "6e0b0105dfed16a085addc8bc1ac4b26f6c6b5c211af03dcb74d30a550bf99b0"
+    },
+    {
+      "path": "work/outputs/continuation_20261209/Bjoint_completion/continuous_depth_interface_v02.md",
+      "sha256": "d943bb9418d292b146b0cd277fb41906107c85fae240350f58b8b708af673c18"
+    },
+    {
+      "path": "work/outputs/continuation_20261209/Bjoint_completion/layer_modulus_v02.md",
+      "sha256": "0463893b38cfa9f333cf5ef45d41a167cabbaba5e505fe4ee26321816264575d"
+    }
+  ],
+  "claims_for_review": [
+    "P1 actual coherent tangent norm and orthogonality",
+    "P2 exact constant-label resolvent state with actual Z",
+    "P3 creation commutator and tangent-drive recurrence",
+    "P4 ordered physical scalar resolvent identity",
+    "P5 exact finite feature-evaluation identity"
+  ],
+  "not_claimed": [
+    "uniform terminal amplitude bound",
+    "new original joint domain",
+    "original universal closure",
+    "fixed-system bad path"
+  ],
+  "numerical_scope": "4 exact rational resolvent parameters, 7 slots, one actual quarter-turn system. Exploratory Schur calculations are not theorem evidence."
+}

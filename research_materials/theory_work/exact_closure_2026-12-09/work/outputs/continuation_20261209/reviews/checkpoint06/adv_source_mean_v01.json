@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root/review06_adversarial",
+  "reviewer_id": "/root/review06_adversarial",
+  "role": "adversarial_review",
+  "review_type": "independent adversarial review",
+  "date": "2026-12-10",
+  "verdict": "ACCEPT",
+  "decision": "ACCEPT",
+  "authors": [
+    "/root/source06"
+  ],
+  "authors_excluded": [
+    "/root/source06"
+  ],
+  "author_participation_exclusion": {
+    "reviewer_distinct_from_all_authors": true,
+    "reviewer_participated_in_derivation": false,
+    "reviewer_edited_author_files": false,
+    "statement": "Independent review only. No derivation, proof repair, or author-file editing. The reviewer checker is independent of the author implementation."
+  },
+  "question_id": [
+    "B3.3-paths",
+    "B3.4",
+    "B3.6"
+  ],
+  "question_ids": [
+    "B3.3-paths",
+    "B3.4",
+    "B3.6"
+  ],
+  "original_question_sha256": {
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+    "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "proof_path": "outputs/continuation_20261209/Bsource_run06/perron_mean_arithmetic_free_v01.md",
+  "proof_sha256": "05ba9b2ab5cf9d1b6aaa08b9ce264fd431a03297669da1a43a474b89c77f2d9b",
+  "author_manifest_path": "outputs/continuation_20261209/Bsource_run06/perron_mean_manifest_v01.json",
+  "author_manifest_sha256": "7d78294749aba3c96179c9817e0418e1b003751257ff0dfa5e8c6c576dd2da95",
+  "review_body_path": "outputs/continuation_20261209/reviews/checkpoint06/adv_source_mean_v01.md",
+  "review_body_sha256": "18c1ec2ba92e6061073ba7f28ce7a7d158f41434641acc1d47bdded82313c908",
+  "review_note_path": "outputs/continuation_20261209/reviews/checkpoint06/adv_source_mean_v01.md",
+  "review_note_sha256": "18c1ec2ba92e6061073ba7f28ce7a7d158f41434641acc1d47bdded82313c908",
+  "review_checker_path": "outputs/continuation_20261209/reviews/checkpoint06/adv_review_checks_v01.py",
+  "review_checker_sha256": "7b6137fc7d99c41e74e2e3071924b1dc1a5e57be193b279602f85dabd75be754",
+  "review_certificate_path": "outputs/continuation_20261209/reviews/checkpoint06/adv_source_mean_certificate_v01.json",
+  "review_certificate_sha256": "344b686ee4870a7a3717e04c7b7e911128c2e69da354782c6d21655385d179b3",
+  "path_base": "work",
+  "scope": "Every fixed actual compact finite-frequency physical system with nonzero normalized Gaussian Haar Perron mean, arbitrary arithmetic and actual SPD metric, all starting phases/components, L->infinity and L/T->0: signed equivalent (17) and physical logarithmic rate one.",
+  "first_invalid_equation": null,
+  "verified_author_artifacts": {
+    "outputs/continuation_20261209/Bsource_run06/perron_mean_arithmetic_free_v01.md": "05ba9b2ab5cf9d1b6aaa08b9ce264fd431a03297669da1a43a474b89c77f2d9b",
+    "outputs/continuation_20261209/Bsource_run06/check_perron_mean_v01.py": "74c7d4fc47ce96183883e8ee1b6c139aacd75e98e0c92d191567795ea237e8e3",
+    "outputs/continuation_20261209/Bsource_run06/perron_mean_checks_v01.json": "d2b65f67346d7e6dbe98c10359da8324da483b7befcf359cdba78c3b0cadff7f",
+    "outputs/continuation_20261209/Bsource_run06/perron_mean_manifest_v01.json": "7d78294749aba3c96179c9817e0418e1b003751257ff0dfa5e8c6c576dd2da95"
+  },
+  "verified_dependencies": {
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v03.md": "7bd39e6013c822804621c3ebe93a383bc58c3fce6758f98aadef2c96d3f4d010",
+    "outputs/continuation_20261209/Bsource_completion/generic_phase_all_powers_v01.md": "21e198a52e09bf7607e2e1e8caefbdbd9f18e0175d14241ac287f728c8285fd1",
+    "outputs/continuation_20261209/Bsource_completion/all_powers_weak_metric_v01.md": "b889233f5a9b6eb3fb9a0065878a9ce582573dcf4731c31d8066746222c075df",
+    "plan/03_REVIEW_AND_CLOSURE.md": "d172afbb700ff39225106165d7922f42ba3e2f483cc7f6888c9ea12ce267454a",
+    "outputs/continuation_20261209/Bsource_run06/authorship_addendum_v01.md": "8bcfe05ce16cdd4ede7c8c22458cdb1fd6ca641db68fbb4dfaba1148eeb2af44"
+  },
+  "review_artifacts": {
+    "outputs/continuation_20261209/reviews/checkpoint06/adv_source_mean_v01.md": "18c1ec2ba92e6061073ba7f28ce7a7d158f41434641acc1d47bdded82313c908",
+    "outputs/continuation_20261209/reviews/checkpoint06/adv_review_checks_v01.py": "7b6137fc7d99c41e74e2e3071924b1dc1a5e57be193b279602f85dabd75be754",
+    "outputs/continuation_20261209/reviews/checkpoint06/adv_source_mean_certificate_v01.json": "344b686ee4870a7a3717e04c7b7e911128c2e69da354782c6d21655385d179b3"
+  },
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/Bsource_run06/perron_mean_arithmetic_free_v01.md": "05ba9b2ab5cf9d1b6aaa08b9ce264fd431a03297669da1a43a474b89c77f2d9b",
+    "outputs/continuation_20261209/Bsource_run06/check_perron_mean_v01.py": "74c7d4fc47ce96183883e8ee1b6c139aacd75e98e0c92d191567795ea237e8e3",
+    "outputs/continuation_20261209/Bsource_run06/perron_mean_checks_v01.json": "d2b65f67346d7e6dbe98c10359da8324da483b7befcf359cdba78c3b0cadff7f",
+    "outputs/continuation_20261209/Bsource_run06/perron_mean_manifest_v01.json": "7d78294749aba3c96179c9817e0418e1b003751257ff0dfa5e8c6c576dd2da95",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v03.md": "7bd39e6013c822804621c3ebe93a383bc58c3fce6758f98aadef2c96d3f4d010",
+    "outputs/continuation_20261209/Bsource_completion/generic_phase_all_powers_v01.md": "21e198a52e09bf7607e2e1e8caefbdbd9f18e0175d14241ac287f728c8285fd1",
+    "outputs/continuation_20261209/Bsource_completion/all_powers_weak_metric_v01.md": "b889233f5a9b6eb3fb9a0065878a9ce582573dcf4731c31d8066746222c075df",
+    "plan/03_REVIEW_AND_CLOSURE.md": "d172afbb700ff39225106165d7922f42ba3e2f483cc7f6888c9ea12ce267454a",
+    "outputs/continuation_20261209/Bsource_run06/authorship_addendum_v01.md": "8bcfe05ce16cdd4ede7c8c22458cdb1fd6ca641db68fbb4dfaba1148eeb2af44",
+    "outputs/continuation_20261209/reviews/checkpoint06/adv_source_mean_v01.md": "18c1ec2ba92e6061073ba7f28ce7a7d158f41434641acc1d47bdded82313c908",
+    "outputs/continuation_20261209/reviews/checkpoint06/adv_review_checks_v01.py": "7b6137fc7d99c41e74e2e3071924b1dc1a5e57be193b279602f85dabd75be754",
+    "outputs/continuation_20261209/reviews/checkpoint06/adv_source_mean_certificate_v01.json": "344b686ee4870a7a3717e04c7b7e911128c2e69da354782c6d21655385d179b3"
+  },
+  "required_artifacts": [
+    {
+      "path": "outputs/continuation_20261209/Bsource_run06/perron_mean_arithmetic_free_v01.md",
+      "sha256": "05ba9b2ab5cf9d1b6aaa08b9ce264fd431a03297669da1a43a474b89c77f2d9b"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_run06/check_perron_mean_v01.py",
+      "sha256": "74c7d4fc47ce96183883e8ee1b6c139aacd75e98e0c92d191567795ea237e8e3"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_run06/perron_mean_checks_v01.json",
+      "sha256": "d2b65f67346d7e6dbe98c10359da8324da483b7befcf359cdba78c3b0cadff7f"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_run06/perron_mean_manifest_v01.json",
+      "sha256": "7d78294749aba3c96179c9817e0418e1b003751257ff0dfa5e8c6c576dd2da95"
+    },
+    {
+      "path": "plan/04_QUESTION_REGISTER.json",
+      "sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740"
+    },
+    {
+      "path": "tasks/B_DEPTH_ALL_REMAINING.md",
+      "sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6"
+    },
+    {
+      "path": "outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v03.md",
+      "sha256": "7bd39e6013c822804621c3ebe93a383bc58c3fce6758f98aadef2c96d3f4d010"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_completion/generic_phase_all_powers_v01.md",
+      "sha256": "21e198a52e09bf7607e2e1e8caefbdbd9f18e0175d14241ac287f728c8285fd1"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_completion/all_powers_weak_metric_v01.md",
+      "sha256": "b889233f5a9b6eb3fb9a0065878a9ce582573dcf4731c31d8066746222c075df"
+    },
+    {
+      "path": "plan/03_REVIEW_AND_CLOSURE.md",
+      "sha256": "d172afbb700ff39225106165d7922f42ba3e2f483cc7f6888c9ea12ce267454a"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_run06/authorship_addendum_v01.md",
+      "sha256": "8bcfe05ce16cdd4ede7c8c22458cdb1fd6ca641db68fbb4dfaba1148eeb2af44"
+    },
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint06/adv_source_mean_v01.md",
+      "sha256": "18c1ec2ba92e6061073ba7f28ce7a7d158f41434641acc1d47bdded82313c908"
+    },
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint06/adv_review_checks_v01.py",
+      "sha256": "7b6137fc7d99c41e74e2e3071924b1dc1a5e57be193b279602f85dabd75be754"
+    },
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint06/adv_source_mean_certificate_v01.json",
+      "sha256": "344b686ee4870a7a3717e04c7b7e911128c2e69da354782c6d21655385d179b3"
+    }
+  ],
+  "all_listed_artifact_dependency_hashes_match": true,
+  "checks": [
+    {
+      "type": "analytic",
+      "checks": [
+        "Chronological true-mark source subset expansion including all signs",
+        "Arbitrary-positive-kernel contraction and guarding-block hypotheses",
+        "Compact-test diagonal subsequence, exact Haar balance and Perron uniqueness",
+        "Uniform Gaussian rescaling including arbitrarily slow divergent depths",
+        "True two-coordinate zero-DC example and perturbation constants"
+      ]
+    },
+    {
+      "type": "independent_exact",
+      "route": "Exact eight-node trigonometric quadrature reconstructs the first eigenfunction perturbation and physical mark derivative, plus independent rational first-step balances",
+      "certificate_path": "outputs/continuation_20261209/reviews/checkpoint06/adv_source_mean_certificate_v01.json"
+    },
+    {
+      "type": "author_replay",
+      "applicable": true,
+      "returncode": 0,
+      "certificate_byte_match": true,
+      "temporary_copy_only": true,
+      "stdout_sha256": "d2b65f67346d7e6dbe98c10359da8324da483b7befcf359cdba78c3b0cadff7f"
+    }
+  ],
+  "nonblocking_findings": [],
+  "limitations": [
+    "Zero-Perron-mean exceptional phases are outside this theorem.",
+    "Uniformity is over the fixed closure, not arbitrary varying systems.",
+    "No linear-depth or matched-row classification."
+  ],
+  "answers_original_contract": false,
+  "parent_closed": false,
+  "parent_status": "PARTIAL",
+  "closure_count_changed": false,
+  "finite_evidence_notice": "Computations validate only the stated finite or symbolic claims. Infinite conclusions were assessed in the independent analytic review, not inferred from finite scans.",
+  "preservation": "No author, inherited dependency, contract or ledger bytes were edited. Every author replay was run exclusively on a temporary copy.",
+  "authorship_addendum_path": "outputs/continuation_20261209/Bsource_run06/authorship_addendum_v01.md",
+  "authorship_addendum_sha256": "8bcfe05ce16cdd4ede7c8c22458cdb1fd6ca641db68fbb4dfaba1148eeb2af44"
+}

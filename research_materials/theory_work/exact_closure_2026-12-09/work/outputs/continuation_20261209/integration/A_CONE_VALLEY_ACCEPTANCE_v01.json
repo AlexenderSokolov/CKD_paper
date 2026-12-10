@@ -1,0 +1,60 @@
+{
+  "id": "A_CONE_VALLEY",
+  "date": "2026-12-10",
+  "timezone": "Asia/Shanghai",
+  "status": "SAME_VERSION_DUAL_NONAUTHOR_ACCEPTED",
+  "authors": [
+    "/root/arithmetic06"
+  ],
+  "reviewers": [
+    "/root/review06_equations",
+    "/root/review06_adversarial"
+  ],
+  "author_manifest": {
+    "path": "outputs/continuation_20261209/Aarithmetic_run06/cone_manifest_v01.json",
+    "sha256": "381c5a3964c8e5261bc1c0b5f605d5bfdfe5e1da39eb09e0004bf6dcd83997e5"
+  },
+  "authorship_addenda": [],
+  "review_records": [
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint06/eq_cone_valley_v01.json",
+      "sha256": "0e09f7638976281ee28263ae869005f808404f32d1d77389b0d2ec86c84f98c4"
+    },
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint06/adv_cone_valley_v01.json",
+      "sha256": "4dcfac6e805a87fa1daca25a3b8c79dd789d687c99bebcc2828c4e49d5edd038"
+    }
+  ],
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/Aarithmetic_run06/cone_valley_lower_v01.md": "aa1b92f7adf1525aed9dfb77a8e3b348a98dfd8ec5ebd8b3c751297cedf8829e",
+    "tasks/A_L1_L2_ALL_REMAINING.md": "a0349d35f28a6b4b387a4add98354ede3f41ebca27d7d36b8246a7cb92aeab72",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "inputs/round2/results/A_L1_L2/A1_two_frequency_rate.md": "f5da3977bd6b8bf19ed3c46c5dc60a613b39b4aa26e8fb7624b0ed4b21b89b8a",
+    "outputs/theory/A_L2_two_frequency_target_tail_remainders.md": "ffa9cc65a1b60aead0f7c668b1510354ae3b6a0dddf7bbc11bd14f6952051301",
+    "outputs/reviews/twelfth_equation_audit_A_L2_3_full_spectrum.md": "a3eb75e62d2409df12dea2d8b05a755d7ad485f6403a2f0c2838403d7f7f974f",
+    "outputs/reviews/twelfth_adversarial_audit_A_L2_3_full_spectrum.md": "7cfdab73d7b4b4950d83a4a1203d38305393e19e15ffdf1006e953c4123caea4",
+    "outputs/theory/A_L2_A1_fixed_orbit_lower_envelope_failover.md": "164e245411911bdfab09f0d8710ec340f9d8209d158f680f9d08e02caaf7b86a",
+    "outputs/theory/A_L2_A1_algebraic_endpoint.md": "fe8a2560febeaabc06be238cfc7955f852eb21db692205cb6e3cc7e51aa60487",
+    "outputs/theory/A_L2_fixed_orbit_log_time_valleys.md": "67fb3506c9dc58f07ba62d59450d8f26e7eb31ff6a28d152836b9dc1120b07f4",
+    "outputs/continuation_20261209/Asharp/curved_mass_band.md": "f3a60e9f214c8ba5b9a5e40ec95e6562579f65adfb4cbea90224260f5ec26ca6",
+    "outputs/continuation_20261209/Asharp_review/curved_mass_adversarial_review.json": "ec49223ea773ddf3c2e3caf4f6f8dc00d9007c39ed7e31deb887ca795c707e5c",
+    "outputs/continuation_20261209/Asharp_review/curved_mass_root_equation_review.json": "5896fa794282c0743f796f753eef1c71d28010d424131827d0a94021d6723d14",
+    "outputs/continuation_20261209/Aarithmetic_run06/cone_manifest_v01.json": "381c5a3964c8e5261bc1c0b5f605d5bfdfe5e1da39eb09e0004bf6dcd83997e5",
+    "inputs/round2/plan/TASK_A_L1_L2_BOUNDARIES.md": "bf9956b9507d64a92dc2969aaabaf9f5cab29f734567dcb4db7a060d7e82234a",
+    "plan/03_REVIEW_AND_CLOSURE.md": "d172afbb700ff39225106165d7922f42ba3e2f483cc7f6888c9ea12ce267454a",
+    "outputs/continuation_20261209/reviews/checkpoint06/eq_cone_valley_v01.md": "6fd3b77ff6867598a17466274c8505414aea7d079e58f0014fe9e4b631ae01ac",
+    "outputs/continuation_20261209/reviews/checkpoint06/adv_cone_valley_v01.md": "ba937e1bdf9c4ea5ab58745ff8de2ad8e4f5404ade95c670d251c4c94455f565",
+    "outputs/continuation_20261209/reviews/checkpoint06/adv_review_checks_v01.py": "7b6137fc7d99c41e74e2e3071924b1dc1a5e57be193b279602f85dabd75be754",
+    "outputs/continuation_20261209/reviews/checkpoint06/adv_cone_valley_certificate_v01.json": "cac72550daaac8aa31cbe90a2344f07dd052863c096b2d42d478b6c7d2539e25"
+  },
+  "covered_questions": {
+    "A-L2.3": "545349d87ac7d7d684c7562995c7007311256c317bdc3f04c5cce6ce44787fd5"
+  },
+  "scope": "Every member with V>0 of each original frozen nonempty two-frequency class, every sufficiently large integer N, with constants depending only on the frozen parameters: cone-localized mass-band lower bound with the displayed sigma-dependent logarithmic factors; original radical denominator improves from log(M)^3 to log(M)^2. Exact valley exponent remains unresolved.",
+  "result_kind": "SCOPED_POSITIVE_RESULT",
+  "parent_status": "PARTIAL",
+  "answers_original_contract": false,
+  "scope_changed": false,
+  "research_complete": false,
+  "evidence_notice": "The two independent mathematical reviews support only the stated scope. Byte binding and finite exact checks do not prove infinite theorems or close original parents."
+}

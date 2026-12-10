@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root/review06_equations",
+  "reviewer_id": "/root/review06_equations",
+  "role": "equation_review",
+  "review_type": "independent equation review",
+  "date": "2026-12-10",
+  "verdict": "ACCEPT",
+  "decision": "ACCEPT",
+  "authors": [
+    "/root@ckd-20261210-run06"
+  ],
+  "authors_excluded": [
+    "/root@ckd-20261210-run06"
+  ],
+  "author_participation_exclusion": {
+    "reviewer_distinct_from_all_authors": true,
+    "reviewer_participated_in_derivation": false,
+    "reviewer_edited_author_files": false,
+    "statement": "Independent review only. No author/repair participation in reviewed mathematical packets. Independent checker is reviewer-authored."
+  },
+  "question_id": [
+    "B3.4",
+    "B3.6"
+  ],
+  "question_ids": [
+    "B3.4",
+    "B3.6"
+  ],
+  "original_question_sha256": {
+    "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "proof_path": "outputs/continuation_20261209/Bpropagation_run06/fixed_prefix_depth_classification_v01.md",
+  "proof_sha256": "0228b3596f0b4cfd84b9a9264e4d5e2535661bffe069c49b72e9ee48f7f07e3d",
+  "author_manifest_path": "outputs/continuation_20261209/Bpropagation_run06/fixed_prefix_manifest_v01.json",
+  "author_manifest_sha256": "561257ba7fa26e27e30c78b2fc19a2773fe6d37af3f4e89c9fd41643cb1af65d",
+  "review_body_path": "outputs/continuation_20261209/reviews/checkpoint06/eq_fixed_prefix_v01.md",
+  "review_body_sha256": "4164cc246b49792c0e666ae749eeeeb78017ff8d733d240af5e7afc8b789c7fd",
+  "review_note_path": "outputs/continuation_20261209/reviews/checkpoint06/eq_fixed_prefix_v01.md",
+  "review_note_sha256": "4164cc246b49792c0e666ae749eeeeb78017ff8d733d240af5e7afc8b789c7fd",
+  "path_base": "work",
+  "scope": "Every fixed finite prefix of every fixed original physical system, matched row(source), epsilon>=0: threshold classification, visible spectral asymptotics, exact early-hit separation, and legal Jordan/cancellation witnesses. No T-uniform joint conclusion.",
+  "first_invalid_equation": null,
+  "verified_author_artifacts": {
+    "outputs/continuation_20261209/Bpropagation_run06/fixed_prefix_depth_classification_v01.md": "0228b3596f0b4cfd84b9a9264e4d5e2535661bffe069c49b72e9ee48f7f07e3d",
+    "outputs/continuation_20261209/Bpropagation_run06/check_fixed_prefix_depth_v01.py": "48e6108b8e9e226905d160e561faf4fd218502c57d7d29448a355ef2bde919a1",
+    "outputs/continuation_20261209/Bpropagation_run06/fixed_prefix_depth_certificate_v01.json": "5636e2e82f9ba001e25b0a51f7a218b218a0265182e80af9dab185ed50c35711",
+    "outputs/continuation_20261209/Bpropagation_run06/fixed_prefix_manifest_v01.json": "561257ba7fa26e27e30c78b2fc19a2773fe6d37af3f4e89c9fd41643cb1af65d"
+  },
+  "verified_dependencies": {
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "outputs/theory/B2.md": "9b650aec30ae6fb5eee3b127277ef17c7ca2b2af3a5cc4ca3a8dcc3bbe76819c",
+    "outputs/theory/B_SOURCE_MATCHEDROW.md": "0ebb6d8f12090aa0ccb5030043d1bd55728cc732e1ea5f1530b8379ede44d44b",
+    "outputs/continuation_20261209/Bdepth_firsthit/physical_first_hit_v02.md": "af4d186f23244e5c3299ec9688e5054a03820d3c44c434ff9910cc24008e57f2",
+    "inputs/round2/plan/TASK_B_EXACT_DEPTH.md": "4fb0c1d66ba2172f7ab2f762a96944a3073746af33712f342f27ec7b750279df",
+    "plan/03_REVIEW_AND_CLOSURE.md": "d172afbb700ff39225106165d7922f42ba3e2f483cc7f6888c9ea12ce267454a"
+  },
+  "review_artifacts": {
+    "outputs/continuation_20261209/reviews/checkpoint06/eq_fixed_prefix_v01.md": "4164cc246b49792c0e666ae749eeeeb78017ff8d733d240af5e7afc8b789c7fd",
+    "outputs/continuation_20261209/reviews/checkpoint06/eq_fixed_prefix_checker_v01.py": "2811fe9e4910cc9075ca6e8aa144b2953b871fa3d2dbbd4a20fc4c6bc403028b",
+    "outputs/continuation_20261209/reviews/checkpoint06/eq_fixed_prefix_certificate_v01.json": "19c6fc84fbceb2fc95c0838affd9f98333e245ea9f31fa11fce2c57cfc32c877"
+  },
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/Bpropagation_run06/fixed_prefix_depth_classification_v01.md": "0228b3596f0b4cfd84b9a9264e4d5e2535661bffe069c49b72e9ee48f7f07e3d",
+    "outputs/continuation_20261209/Bpropagation_run06/check_fixed_prefix_depth_v01.py": "48e6108b8e9e226905d160e561faf4fd218502c57d7d29448a355ef2bde919a1",
+    "outputs/continuation_20261209/Bpropagation_run06/fixed_prefix_depth_certificate_v01.json": "5636e2e82f9ba001e25b0a51f7a218b218a0265182e80af9dab185ed50c35711",
+    "outputs/continuation_20261209/Bpropagation_run06/fixed_prefix_manifest_v01.json": "561257ba7fa26e27e30c78b2fc19a2773fe6d37af3f4e89c9fd41643cb1af65d",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "outputs/theory/B2.md": "9b650aec30ae6fb5eee3b127277ef17c7ca2b2af3a5cc4ca3a8dcc3bbe76819c",
+    "outputs/theory/B_SOURCE_MATCHEDROW.md": "0ebb6d8f12090aa0ccb5030043d1bd55728cc732e1ea5f1530b8379ede44d44b",
+    "outputs/continuation_20261209/Bdepth_firsthit/physical_first_hit_v02.md": "af4d186f23244e5c3299ec9688e5054a03820d3c44c434ff9910cc24008e57f2",
+    "inputs/round2/plan/TASK_B_EXACT_DEPTH.md": "4fb0c1d66ba2172f7ab2f762a96944a3073746af33712f342f27ec7b750279df",
+    "plan/03_REVIEW_AND_CLOSURE.md": "d172afbb700ff39225106165d7922f42ba3e2f483cc7f6888c9ea12ce267454a",
+    "outputs/continuation_20261209/reviews/checkpoint06/eq_fixed_prefix_v01.md": "4164cc246b49792c0e666ae749eeeeb78017ff8d733d240af5e7afc8b789c7fd",
+    "outputs/continuation_20261209/reviews/checkpoint06/eq_fixed_prefix_checker_v01.py": "2811fe9e4910cc9075ca6e8aa144b2953b871fa3d2dbbd4a20fc4c6bc403028b",
+    "outputs/continuation_20261209/reviews/checkpoint06/eq_fixed_prefix_certificate_v01.json": "19c6fc84fbceb2fc95c0838affd9f98333e245ea9f31fa11fce2c57cfc32c877"
+  },
+  "required_artifacts": [
+    {
+      "path": "outputs/continuation_20261209/Bpropagation_run06/fixed_prefix_depth_classification_v01.md",
+      "sha256": "0228b3596f0b4cfd84b9a9264e4d5e2535661bffe069c49b72e9ee48f7f07e3d"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bpropagation_run06/check_fixed_prefix_depth_v01.py",
+      "sha256": "48e6108b8e9e226905d160e561faf4fd218502c57d7d29448a355ef2bde919a1"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bpropagation_run06/fixed_prefix_depth_certificate_v01.json",
+      "sha256": "5636e2e82f9ba001e25b0a51f7a218b218a0265182e80af9dab185ed50c35711"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bpropagation_run06/fixed_prefix_manifest_v01.json",
+      "sha256": "561257ba7fa26e27e30c78b2fc19a2773fe6d37af3f4e89c9fd41643cb1af65d"
+    },
+    {
+      "path": "tasks/B_DEPTH_ALL_REMAINING.md",
+      "sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6"
+    },
+    {
+      "path": "plan/04_QUESTION_REGISTER.json",
+      "sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740"
+    },
+    {
+      "path": "outputs/theory/B2.md",
+      "sha256": "9b650aec30ae6fb5eee3b127277ef17c7ca2b2af3a5cc4ca3a8dcc3bbe76819c"
+    },
+    {
+      "path": "outputs/theory/B_SOURCE_MATCHEDROW.md",
+      "sha256": "0ebb6d8f12090aa0ccb5030043d1bd55728cc732e1ea5f1530b8379ede44d44b"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bdepth_firsthit/physical_first_hit_v02.md",
+      "sha256": "af4d186f23244e5c3299ec9688e5054a03820d3c44c434ff9910cc24008e57f2"
+    },
+    {
+      "path": "inputs/round2/plan/TASK_B_EXACT_DEPTH.md",
+      "sha256": "4fb0c1d66ba2172f7ab2f762a96944a3073746af33712f342f27ec7b750279df"
+    },
+    {
+      "path": "plan/03_REVIEW_AND_CLOSURE.md",
+      "sha256": "d172afbb700ff39225106165d7922f42ba3e2f483cc7f6888c9ea12ce267454a"
+    },
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint06/eq_fixed_prefix_v01.md",
+      "sha256": "4164cc246b49792c0e666ae749eeeeb78017ff8d733d240af5e7afc8b789c7fd"
+    },
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint06/eq_fixed_prefix_checker_v01.py",
+      "sha256": "2811fe9e4910cc9075ca6e8aa144b2953b871fa3d2dbbd4a20fc4c6bc403028b"
+    },
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint06/eq_fixed_prefix_certificate_v01.json",
+      "sha256": "19c6fc84fbceb2fc95c0838affd9f98333e245ea9f31fa11fce2c57cfc32c877"
+    }
+  ],
+  "all_listed_artifact_dependency_hashes_match": true,
+  "checks": [
+    {
+      "type": "analytic",
+      "checks": [
+        "Actual source-normalized two-head recurrence and fixed point",
+        "Jordan projectors and physical terminal coefficients",
+        "Merged threshold bases and finite real zero count",
+        "Explicit eventual-sign cutoff and exhaustive finite integer search",
+        "Matching active-mode asymptotics and first-hit/tail distinction",
+        "Exact physical nonisometric three-cycle and transformed metrics"
+      ]
+    },
+    {
+      "type": "independent_exact",
+      "route": "Exact physical six-dimensional kernel; formal resolvent generating function; polynomial coefficient extraction and residues. No author routine imported and no depth recurrence iterated.",
+      "assertions": 152,
+      "finite_depths": [
+        0,
+        24
+      ],
+      "certificate_path": "outputs/continuation_20261209/reviews/checkpoint06/eq_fixed_prefix_certificate_v01.json"
+    },
+    {
+      "type": "author_replay",
+      "returncode": 0,
+      "certificate_byte_match": true,
+      "temporary_directory_only": true,
+      "author_files_preserved": true,
+      "author_assertions": 612
+    }
+  ],
+  "nonblocking_findings": [],
+  "limitations": [
+    "Constants and cutoff lengths may depend on fixed T.",
+    "Exact-real coefficient equality is a mathematical condition, not a general computable-real decision procedure.",
+    "No arbitrary T,L joint convergence or original parent closure."
+  ],
+  "answers_original_contract": false,
+  "parent_closed": false,
+  "parent_status": "PARTIAL",
+  "closure_count_changed": false,
+  "finite_evidence_notice": "Finite evidence validates only its stated finite/symbolic scope; infinite conclusions rest on the separate detailed analytic review.",
+  "preservation": "No author proof, author manifest, inherited dependency, original contract or ledger was edited. Author checker replay, where applicable, ran only in a temporary directory."
+}

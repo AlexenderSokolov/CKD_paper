@@ -1,0 +1,142 @@
+{
+  "baseline_commit": "e0de3a3e6f90db714c519230a4eaff630f1c5704",
+  "checkpoint": 6,
+  "registered_parents": 62,
+  "accepted_parents": 53,
+  "new_parent_closures": 0,
+  "research_complete": false,
+  "accepted_packets": [
+    {
+      "id": "A_CONE_VALLEY",
+      "parents": [
+        "A-L2.3"
+      ],
+      "scope": "Every member with V>0 of each original frozen nonempty two-frequency class, every sufficiently large integer N, with constants depending only on the frozen parameters: cone-localized mass-band lower bound with the displayed sigma-dependent logarithmic factors; original radical denominator improves from log(M)^3 to log(M)^2. Exact valley exponent remains unresolved.",
+      "result_kind": "SCOPED_POSITIVE_RESULT",
+      "acceptance": {
+        "path": "outputs/continuation_20261209/integration/A_CONE_VALLEY_ACCEPTANCE_v01.json",
+        "sha256": "fe741ca65a15ce8fe441528233187abe14dc24e66f27626c81cac4f7da9614b6"
+      },
+      "manuscripts": [
+        "outputs/continuation_20261209/Aarithmetic_run06/cone_valley_lower_v01.md"
+      ]
+    },
+    {
+      "id": "A_ENDPOINT_PELL",
+      "parents": [
+        "A-L2.3"
+      ],
+      "scope": "Quantitative ordinary dual/simultaneous transference for the fixed radical pair, exact Pell-remainder liminf identity and zero-endpoint equivalence, and one-way implication to the exact-pair Littlewood conclusion. Neither endpoint sign is determined.",
+      "result_kind": "SCOPED_POSITIVE_RESULT",
+      "acceptance": {
+        "path": "outputs/continuation_20261209/integration/A_ENDPOINT_PELL_ACCEPTANCE_v01.json",
+        "sha256": "259271a54c8cfecf9e02460246e213b1814673db7abc1c45aa5fac8919e65be4"
+      },
+      "manuscripts": [
+        "outputs/continuation_20261209/Aarithmetic_run06/endpoint_pell_reduction_v01.md"
+      ]
+    },
+    {
+      "id": "B_MATCHED_FIXED_PREFIX",
+      "parents": [
+        "B3.4",
+        "B3.6"
+      ],
+      "scope": "Every fixed finite prefix of every original physical compact finite-frequency system: exact true threshold classification, equality boundary, first-hit/tail separation, visible Jordan asymptotics and legal nonisometric witnesses. Constants may depend on fixed T; no joint conclusion or general exact-real decision algorithm.",
+      "result_kind": "SCOPED_POSITIVE_RESULT",
+      "acceptance": {
+        "path": "outputs/continuation_20261209/integration/B_MATCHED_FIXED_PREFIX_ACCEPTANCE_v01.json",
+        "sha256": "1605127fdc3b77b773565cd962f1c88f60739feca81a4b125262764104b7b65e"
+      },
+      "manuscripts": [
+        "outputs/continuation_20261209/Bpropagation_run06/fixed_prefix_depth_classification_v01.md"
+      ]
+    },
+    {
+      "id": "B_SOURCE_PERRON_MEAN",
+      "parents": [
+        "B3.3-paths",
+        "B3.4",
+        "B3.6"
+      ],
+      "scope": "Every fixed original compact finite-frequency system and actual SPD G with nonzero true Gaussian Haar Perron mean, arbitrary arithmetic and all phases/components: original source all-slot log residual rate one for every L tending to infinity with L/T tending to zero, including all positive logarithmic slopes.",
+      "result_kind": "SCOPED_POSITIVE_RESULT",
+      "acceptance": {
+        "path": "outputs/continuation_20261209/integration/B_SOURCE_PERRON_MEAN_ACCEPTANCE_v01.json",
+        "sha256": "47187197771f437a309f478be171654bcb02a94393e08e6832721d7c6807c294"
+      },
+      "manuscripts": [
+        "outputs/continuation_20261209/Bsource_run06/perron_mean_arithmetic_free_v01.md"
+      ]
+    },
+    {
+      "id": "B_SOURCE_PHYSICAL_ENTRANCE_ZEROS",
+      "parents": [
+        "B3.3-paths",
+        "B3.4",
+        "B3.6"
+      ],
+      "scope": "Existence of one fixed legal scalar conservative AR(2), one fixed nonisometric actual SPD metric, one fixed Liouville frequency and phase whose true scalar positive-activity entrance has infinitely many zeros accumulating at zero. Refutes only the universal finite-power entrance bound; not an actual source-path counterexample.",
+      "result_kind": "REFUTED_OPTIONAL_ENTRANCE_ROUTE",
+      "acceptance": {
+        "path": "outputs/continuation_20261209/integration/B_SOURCE_PHYSICAL_ENTRANCE_ZEROS_ACCEPTANCE_v01.json",
+        "sha256": "8f68d5d942ce37e8c503430728a65481d157cb27ee6ae4a590f24775990a46bf"
+      },
+      "manuscripts": [
+        "outputs/continuation_20261209/Bsource_run06/physical_entrance_zeros_v01.md"
+      ]
+    },
+    {
+      "id": "B_JOINT_LYAPUNOV_FACTORIZATION",
+      "parents": [
+        "B3.3-universal",
+        "B3.3-paths"
+      ],
+      "scope": "Exact nondecreasing diagonal Lyapunov metrics, uniform continuous semigroup l2 bound, squared-generator comparison, all-drive gain equivalence and terminal filter recursion. One fixed true irrational circle refutes uniform full-matrix C<=K AHA* for every finite K, while original terminal C/T and physical joint convergence remain unresolved.",
+      "result_kind": "EXACT_IDENTITIES_AND_REFUTED_OPTIONAL_FACTORIZATION",
+      "acceptance": {
+        "path": "outputs/continuation_20261209/integration/B_JOINT_LYAPUNOV_FACTORIZATION_ACCEPTANCE_v01.json",
+        "sha256": "f687a21a470f2b7d50eb95549b21a70a42aa5dd5c8ee3d60d1930a733a497966"
+      },
+      "manuscripts": [
+        "outputs/continuation_20261209/Bjoint_run06/lyapunov_factorization_v01.md"
+      ]
+    },
+    {
+      "id": "B_JOINT_PHYSICAL_TANGENT_DRIVE",
+      "parents": [
+        "B3.3-universal",
+        "B3.3-paths"
+      ],
+      "scope": "Exact P1-P5 identities for the original physical first-Fock-block target: coherent tangent norm/orthogonality, constant-label resolvent state with actual row sums, creation commutator and ordered homogeneous tangent-drive representation. No uniform terminal amplitude bound or new joint convergence domain.",
+      "result_kind": "EXACT_PHYSICAL_IDENTITIES_ONLY",
+      "acceptance": {
+        "path": "outputs/continuation_20261209/integration/B_JOINT_PHYSICAL_TANGENT_DRIVE_ACCEPTANCE_v01.json",
+        "sha256": "8477dc2d590fb59ace4baf05296a93c8ec1278f3f017cd9dedad93efebeff9cb"
+      },
+      "manuscripts": [
+        "outputs/continuation_20261209/Bjoint_run06/physical_drive_checkpoint_v01.md"
+      ]
+    },
+    {
+      "id": "B_SOURCE_PHYSICAL_SCHEDULE_OSCILLATION",
+      "parents": [
+        "B3.3-paths",
+        "B3.4",
+        "B3.6"
+      ],
+      "scope": "At each stated fixed scale outside a countable exception, a dense G-delta set of fixed irrational Liouville frequency/phase pairs in the specified nonisometric scalar AR(2) family has common physical bad slots for every schedule eventually in the layer band, including all positive logarithmic slopes and sublinear powers. For any preselected countable list of divergent sublinear schedules the same fixed system has individual visits to preselected countably many positive-radius target tubes satisfying (4), log limsup one and log liminf minus infinity. No measure-one or every-system claim.",
+      "result_kind": "PHYSICAL_BAD_SLOTS_AND_RETURNS",
+      "acceptance": {
+        "path": "outputs/continuation_20261209/integration/B_SOURCE_PHYSICAL_SCHEDULE_OSCILLATION_ACCEPTANCE_v01.json",
+        "sha256": "b8d769ebe42b99193801a8cc854afd08ffd51fd78a9a54c80b99c5e09a140917"
+      },
+      "manuscripts": [
+        "outputs/continuation_20261209/Bsource_run06/physical_schedule_oscillation_v01.md"
+      ]
+    }
+  ],
+  "refuted_optional_routes": 2,
+  "additional_candidates_under_review": [],
+  "infinite_claim_notice": "All eight packets retain their scoped conclusions; original completion criteria and earlier accepted proofs are unchanged."
+}

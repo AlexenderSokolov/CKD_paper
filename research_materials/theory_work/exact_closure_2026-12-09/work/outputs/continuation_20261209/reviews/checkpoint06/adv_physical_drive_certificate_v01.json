@@ -1,0 +1,51 @@
+{
+  "reviewer": "/root/review06_adversarial",
+  "packet": "physical_drive",
+  "status": "PASS_INDEPENDENT_SYMBOLIC_AND_INTEGRITY_CHECKS",
+  "proof_sha256": "f5cbfc95fba546e6b03ccc1da9241c41dfd6ce14d33fd5d30be1e278d8504e51",
+  "author_manifest_sha256": "9cdc125b0677c54715021fc2c1b3c72da2c5f32ce5d392591ac9f575f5fe0b18",
+  "checker_sha256": "7b6137fc7d99c41e74e2e3071924b1dc1a5e57be193b279602f85dabd75be754",
+  "path_base": "work",
+  "all_manifest_artifact_dependency_hashes_match": true,
+  "author_and_dependency_bytes_preserved": true,
+  "bound_author_and_dependency_files": {
+    "outputs/continuation_20261209/Bjoint_run06/physical_drive_checkpoint_v01.md": "f5cbfc95fba546e6b03ccc1da9241c41dfd6ce14d33fd5d30be1e278d8504e51",
+    "outputs/continuation_20261209/Bjoint_run06/check_physical_drive_checkpoint_v01.py": "7a5b32b7e07bb7d1d20a36c95e10e5016c5063bd70d27adf56b16e69df9afe0d",
+    "outputs/continuation_20261209/Bjoint_run06/physical_drive_checkpoint_checks_v01.json": "cc8ad1e4482c316ddc5f8b9ddafb6f91ef26070420a14bc06a2df9d98d442f0c",
+    "outputs/continuation_20261209/Bjoint_run06/physical_drive_dependencies_v01.sha256": "948b396644036bd3cd6f58664977a1c951c4fb44c12cfe9af0e3bb851218ca92",
+    "../../../../AGENTS.md": "00df165bd88a959d35168c0adc5ad4ccb444a754cff5550acf0b8078ee8c5ab0",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "outputs/theory/B3_metric_prefix_to_terminal.md": "6e0b0105dfed16a085addc8bc1ac4b26f6c6b5c211af03dcb74d30a550bf99b0",
+    "outputs/continuation_20261209/Bjoint_completion/continuous_depth_interface_v02.md": "d943bb9418d292b146b0cd277fb41906107c85fae240350f58b8b708af673c18",
+    "outputs/continuation_20261209/Bjoint_completion/layer_modulus_v02.md": "0463893b38cfa9f333cf5ef45d41a167cabbaba5e505fe4ee26321816264575d",
+    "outputs/continuation_20261209/Bjoint_run06/physical_drive_author_manifest_v01.json": "9cdc125b0677c54715021fc2c1b3c72da2c5f32ce5d392591ac9f575f5fe0b18"
+  },
+  "independent_check": {
+    "route": "Exact Gaussian kernel directional derivatives for P1/P5; direct symbolic triangular resolvent versus ordered P4 tangent products on a legal nonisometric unequal-gauge system",
+    "symbolic_parameter": "p, every value off the declared poles",
+    "physical_prefix_length": 5,
+    "actual_gauges": [
+      "1/4",
+      "1/8",
+      "1/16",
+      "1/4",
+      "1/8"
+    ],
+    "physical_output": "true second coordinate of the three-cycle next state",
+    "norm_identity": "||a||^2",
+    "not_computationally_proved": [
+      "uniform all-depth terminal bound",
+      "original matched-row joint convergence",
+      "a physical bad joint path"
+    ]
+  },
+  "author_replay": {
+    "applicable": true,
+    "returncode": 0,
+    "certificate_byte_match": true,
+    "temporary_copy_only": true,
+    "stdout_sha256": "cc8ad1e4482c316ddc5f8b9ddafb6f91ef26070420a14bc06a2df9d98d442f0c"
+  },
+  "scope_notice": "Computations have only the stated exact finite/symbolic scope. Analytic reviews separately assess every infinite quantifier. No original endpoint or parent is decided by a scan."
+}

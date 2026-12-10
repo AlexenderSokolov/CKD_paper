@@ -1,0 +1,66 @@
+{
+  "status": "PASS",
+  "reviewer": "/root/review06_equations",
+  "route": "Exact rational Cartesian circle moments for an explicit legal irrational frequency; no author Laurent implementation imported.",
+  "scope": "Finite algebra of the physical AR(2), conservative witness, nonisometric actual metric, zero DC, first-order Perron mark and explicit second-order margin.",
+  "arithmetic": "Python fractions.Fraction for independent calculations",
+  "assertions": 23,
+  "checks": [
+    "rational unit-circle angle",
+    "positive alpha and tan(alpha)<1/4",
+    "1/4<tan(pi/12) via sqrt(3)<7/4",
+    "irrational angle certificate: rational 2cos(alpha) is not an integer",
+    "true coordinate AR(2) recurrence 0",
+    "true coordinate AR(2) recurrence 1",
+    "mean squared state norm is two",
+    "both original physical labels have zero DC",
+    "Cartesian exact physical cubic moment",
+    "physical cubic moment strictly above uniform lower bound",
+    "nonzero second energy harmonic",
+    "normalized Perron derivative has zero mean",
+    "independent full mark derivative",
+    "true conservative companion",
+    "positive definite conserving witness",
+    "actual gI metric is not conserving",
+    "centered eigen-equation error constant",
+    "Perron eigenfunction second-order error constant",
+    "full physical-gauge second-order error below 661",
+    "uniform negative Perron mark bound",
+    "explicit legal zero-DC instance has negative actual Perron mark",
+    "author replay certificate matches exact frozen bytes",
+    "all three author files unchanged"
+  ],
+  "rotation": {
+    "cos_alpha": "99/101",
+    "sin_alpha": "20/101",
+    "irrational_frequency_reason": "If alpha/(2pi) were rational, 2cos(alpha) would be an algebraic integer. Its rational noninteger value 198/101 rules this out.",
+    "range_reason": "0<tan(alpha)=20/99<1/4<2-sqrt(3)=tan(pi/12)."
+  },
+  "actual_g": "1/8192",
+  "conserving_metric_minors": [
+    "1",
+    "1",
+    "400/10201",
+    "6272640000/1061520150601"
+  ],
+  "exact_cubic_moment": "84298401/208120802",
+  "physical_perron_mark_upper_bound": "-276502325435/6983375298494464",
+  "uniform_negative_margin_per_g": "1387/8192",
+  "product_error_coefficient_before_rounding": "21121/32",
+  "author_replay": {
+    "temporary_directory_only": true,
+    "certificate_byte_match": true,
+    "certificate_sha256": "d2b65f67346d7e6dbe98c10359da8324da483b7befcf359cdba78c3b0cadff7f",
+    "author_files": {
+      "perron_mean_arithmetic_free_v01.md": "05ba9b2ab5cf9d1b6aaa08b9ce264fd431a03297669da1a43a474b89c77f2d9b",
+      "check_perron_mean_v01.py": "74c7d4fc47ce96183883e8ee1b6c139aacd75e98e0c92d191567795ea237e8e3",
+      "perron_mean_checks_v01.json": "d2b65f67346d7e6dbe98c10359da8324da483b7befcf359cdba78c3b0cadff7f"
+    },
+    "author_files_unchanged": true
+  },
+  "checker_sha256": "f62d1dda36e756fab4bb4daac244f594fa411fd261a0348f30202e5bcd32649c",
+  "limitations": [
+    "No finite computation proves the compactness, uniform entrance or infinite coefficient theorem.",
+    "The chosen irrational rotation is one exact witness; the all-frequency statement is analytic."
+  ]
+}

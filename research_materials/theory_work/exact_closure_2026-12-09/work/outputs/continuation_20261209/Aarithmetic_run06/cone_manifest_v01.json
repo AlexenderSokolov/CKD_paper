@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "packet_id": "A-L2.3.CONE-VALLEY.v01",
+  "author": "/root/arithmetic06",
+  "created_date_utc": "2026-12-10",
+  "status": "AUTHOR_PROVED_PENDING_TWO_NONAUTHOR_REVIEWS",
+  "original_parent": "A-L2.3",
+  "parent_closed": false,
+  "path_base": "exact_closure_2026-12-09",
+  "statement": "Every member of each frozen nonempty class and every sufficiently large integer N obey the bounds in cone_valley_lower_v01.md (2).",
+  "artifacts": [
+    {
+      "path": "work/outputs/continuation_20261209/Aarithmetic_run06/cone_valley_lower_v01.md",
+      "sha256": "aa1b92f7adf1525aed9dfb77a8e3b348a98dfd8ec5ebd8b3c751297cedf8829e",
+      "role": "author mathematical body"
+    }
+  ],
+  "dependencies": [
+    {
+      "path": "work/tasks/A_L1_L2_ALL_REMAINING.md",
+      "sha256": "a0349d35f28a6b4b387a4add98354ede3f41ebca27d7d36b8246a7cb92aeab72",
+      "role": "frozen task contract"
+    },
+    {
+      "path": "work/plan/04_QUESTION_REGISTER.json",
+      "sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+      "role": "frozen question register"
+    },
+    {
+      "path": "work/inputs/round2/results/A_L1_L2/A1_two_frequency_rate.md",
+      "sha256": "f5da3977bd6b8bf19ed3c46c5dc60a613b39b4aa26e8fb7624b0ed4b21b89b8a",
+      "role": "original real model and radical orbit"
+    },
+    {
+      "path": "work/outputs/theory/A_L2_two_frequency_target_tail_remainders.md",
+      "sha256": "ffa9cc65a1b60aead0f7c668b1510354ae3b6a0dddf7bbc11bd14f6952051301",
+      "role": "full-spectrum true physical lower interface"
+    },
+    {
+      "path": "work/outputs/reviews/twelfth_equation_audit_A_L2_3_full_spectrum.md",
+      "sha256": "a3eb75e62d2409df12dea2d8b05a755d7ad485f6403a2f0c2838403d7f7f974f",
+      "role": "inherited full-spectrum independent equation review"
+    },
+    {
+      "path": "work/outputs/reviews/twelfth_adversarial_audit_A_L2_3_full_spectrum.md",
+      "sha256": "7cfdab73d7b4b4950d83a4a1203d38305393e19e15ffdf1006e953c4123caea4",
+      "role": "inherited full-spectrum independent adversarial review"
+    },
+    {
+      "path": "work/outputs/theory/A_L2_A1_fixed_orbit_lower_envelope_failover.md",
+      "sha256": "164e245411911bdfab09f0d8710ec340f9d8209d158f680f9d08e02caaf7b86a",
+      "role": "near-physical-pole mass lower interface"
+    },
+    {
+      "path": "work/outputs/theory/A_L2_A1_algebraic_endpoint.md",
+      "sha256": "fe8a2560febeaabc06be238cfc7955f852eb21db692205cb6e3cc7e51aa60487",
+      "role": "fixed radical critical endpoint equivalence and Schmidt bound"
+    },
+    {
+      "path": "work/outputs/theory/A_L2_fixed_orbit_log_time_valleys.md",
+      "sha256": "67fb3506c9dc58f07ba62d59450d8f26e7eb31ff6a28d152836b9dc1120b07f4",
+      "role": "accepted attainable valley upper side"
+    },
+    {
+      "path": "work/outputs/continuation_20261209/Asharp/curved_mass_band.md",
+      "sha256": "f3a60e9f214c8ba5b9a5e40ec95e6562579f65adfb4cbea90224260f5ec26ca6",
+      "role": "previous curved-strip proof improved here"
+    },
+    {
+      "path": "work/outputs/continuation_20261209/Asharp_review/curved_mass_adversarial_review.json",
+      "sha256": "ec49223ea773ddf3c2e3caf4f6f8dc00d9007c39ed7e31deb887ca795c707e5c",
+      "role": "inherited curved-strip adversarial review"
+    },
+    {
+      "path": "work/outputs/continuation_20261209/Asharp_review/curved_mass_root_equation_review.json",
+      "sha256": "5896fa794282c0743f796f753eef1c71d28010d424131827d0a94021d6723d14",
+      "role": "inherited curved-strip equation review"
+    }
+  ],
+  "review_requirements": [
+    "same-version independent equation review",
+    "same-version independent adversarial review"
+  ],
+  "limitations": [
+    "Does not decide the radical ordinary critical constant.",
+    "Does not identify the exact radical lower logarithmic exponent.",
+    "Does not close remaining family parameter domains or A-L2.3."
+  ]
+}

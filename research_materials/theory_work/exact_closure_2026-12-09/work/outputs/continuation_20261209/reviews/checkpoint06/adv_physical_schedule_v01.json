@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root/review06_adversarial",
+  "reviewer_id": "/root/review06_adversarial",
+  "role": "adversarial_review",
+  "review_type": "independent adversarial review",
+  "date": "2026-12-10",
+  "verdict": "ACCEPT",
+  "decision": "ACCEPT",
+  "authors": [
+    "/root@ckd-20261210-run06"
+  ],
+  "authors_excluded": [
+    "/root@ckd-20261210-run06"
+  ],
+  "author_participation_exclusion": {
+    "reviewer_distinct_from_all_authors": true,
+    "reviewer_participated_in_derivation": false,
+    "reviewer_edited_author_files": false,
+    "statement": "Independent review only. No derivation, proof repair, or author-file editing. The reviewer checker is independent of the author implementation."
+  },
+  "question_id": [
+    "B3.3-paths",
+    "B3.4",
+    "B3.6"
+  ],
+  "question_ids": [
+    "B3.3-paths",
+    "B3.4",
+    "B3.6"
+  ],
+  "original_question_sha256": {
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+    "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "proof_path": "outputs/continuation_20261209/Bsource_run06/physical_schedule_oscillation_v01.md",
+  "proof_sha256": "d10032580d3555a3f2f5525a351bed01f91823c3f91379973e359ad322b64dfc",
+  "author_manifest_path": "outputs/continuation_20261209/Bsource_run06/physical_schedule_oscillation_manifest_v01.json",
+  "author_manifest_sha256": "6bf63036bb892f988b99752cbe9a001edd20b4a2f991b5a39d1001b16c734037",
+  "review_body_path": "outputs/continuation_20261209/reviews/checkpoint06/adv_physical_schedule_v01.md",
+  "review_body_sha256": "bbc6b447a5063904fb172463549321fbac05fa027f23a39fbf7ebc520c43b28f",
+  "review_note_path": "outputs/continuation_20261209/reviews/checkpoint06/adv_physical_schedule_v01.md",
+  "review_note_sha256": "bbc6b447a5063904fb172463549321fbac05fa027f23a39fbf7ebc520c43b28f",
+  "review_checker_path": "outputs/continuation_20261209/reviews/checkpoint06/adv_physical_schedule_checker_v01.py",
+  "review_checker_sha256": "18dfa69a9fb6761791bfe8ee15b1ac8f73279452b48a11376090357e7f6f05d7",
+  "review_certificate_path": "outputs/continuation_20261209/reviews/checkpoint06/adv_physical_schedule_certificate_v01.json",
+  "review_certificate_sha256": "dfe2a3a7a23fb5d80f84b39ee027685d9e22075402caf837b03e7e57cac4fbc0",
+  "path_base": "work",
+  "scope": "For every admissible fixed g outside the stated countable set, a dense G-delta family of fixed nonisometric Liouville physical systems: common bad slots on the full moving band for all eventual in-band schedules, and arbitrarily narrow target returns for each preselected countable list of divergent sublinear schedules.",
+  "first_invalid_equation": null,
+  "verified_author_artifacts": {
+    "outputs/continuation_20261209/Bsource_run06/physical_schedule_oscillation_manifest_v01.json": "6bf63036bb892f988b99752cbe9a001edd20b4a2f991b5a39d1001b16c734037",
+    "outputs/continuation_20261209/Bsource_run06/physical_schedule_oscillation_v01.md": "d10032580d3555a3f2f5525a351bed01f91823c3f91379973e359ad322b64dfc",
+    "outputs/continuation_20261209/Bsource_run06/check_physical_schedule_oscillation_v01.py": "846be268c9d8e96c345f4846be10ea6435e02504b717189b034fea6d17072afa",
+    "outputs/continuation_20261209/Bsource_run06/physical_schedule_oscillation_checks_v01.json": "3656ae101786b06446ea4e4ae2721e012899341ea20da6024cd54f9775c3e4df"
+  },
+  "verified_dependencies": {
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v03.md": "7bd39e6013c822804621c3ebe93a383bc58c3fce6758f98aadef2c96d3f4d010",
+    "outputs/continuation_20261209/Bsource_run06/perron_mean_arithmetic_free_v01.md": "05ba9b2ab5cf9d1b6aaa08b9ce264fd431a03297669da1a43a474b89c77f2d9b",
+    "outputs/continuation_20261209/Bsource_run06/perron_mean_manifest_v01.json": "7d78294749aba3c96179c9817e0418e1b003751257ff0dfa5e8c6c576dd2da95",
+    "outputs/continuation_20261209/Bsource_run06/physical_entrance_zeros_v01.md": "b27d191b98dc529475d58d056053cd760a400567396e937f253ee1c75f4880ec",
+    "outputs/continuation_20261209/Bsource_run06/physical_entrance_zeros_manifest_v01.json": "144b22bb6d682b9ea2966294152eddbdffb0367527d1487aa4e9f910bf0350c6",
+    "outputs/continuation_20261209/Bsource_run06/authorship_addendum_v01.md": "8bcfe05ce16cdd4ede7c8c22458cdb1fd6ca641db68fbb4dfaba1148eeb2af44",
+    "plan/03_REVIEW_AND_CLOSURE.md": "d172afbb700ff39225106165d7922f42ba3e2f483cc7f6888c9ea12ce267454a",
+    "outputs/continuation_20261209/Bsource_run06/check_perron_mean_v01.py": "74c7d4fc47ce96183883e8ee1b6c139aacd75e98e0c92d191567795ea237e8e3",
+    "outputs/continuation_20261209/Bsource_run06/perron_mean_checks_v01.json": "d2b65f67346d7e6dbe98c10359da8324da483b7befcf359cdba78c3b0cadff7f",
+    "outputs/continuation_20261209/Bsource_completion/generic_phase_all_powers_v01.md": "21e198a52e09bf7607e2e1e8caefbdbd9f18e0175d14241ac287f728c8285fd1",
+    "outputs/continuation_20261209/Bsource_completion/all_powers_weak_metric_v01.md": "b889233f5a9b6eb3fb9a0065878a9ce582573dcf4731c31d8066746222c075df",
+    "outputs/continuation_20261209/Bsource_run06/check_physical_entrance_zeros_v01.py": "7c854ce3ae682fa7fb39f74cad20aabc89f228a8a725bebe19bca8a3ccfc8b7d",
+    "outputs/continuation_20261209/Bsource_run06/physical_entrance_zeros_checks_v01.json": "05d8943da8ed336e9c66949332da654aa971b3eaeb7b3ed6009f99d23684eb64"
+  },
+  "review_artifacts": {
+    "outputs/continuation_20261209/reviews/checkpoint06/adv_physical_schedule_v01.md": "bbc6b447a5063904fb172463549321fbac05fa027f23a39fbf7ebc520c43b28f",
+    "outputs/continuation_20261209/reviews/checkpoint06/adv_physical_schedule_checker_v01.py": "18dfa69a9fb6761791bfe8ee15b1ac8f73279452b48a11376090357e7f6f05d7",
+    "outputs/continuation_20261209/reviews/checkpoint06/adv_physical_schedule_certificate_v01.json": "dfe2a3a7a23fb5d80f84b39ee027685d9e22075402caf837b03e7e57cac4fbc0"
+  },
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/Bsource_run06/physical_schedule_oscillation_manifest_v01.json": "6bf63036bb892f988b99752cbe9a001edd20b4a2f991b5a39d1001b16c734037",
+    "outputs/continuation_20261209/Bsource_run06/physical_schedule_oscillation_v01.md": "d10032580d3555a3f2f5525a351bed01f91823c3f91379973e359ad322b64dfc",
+    "outputs/continuation_20261209/Bsource_run06/check_physical_schedule_oscillation_v01.py": "846be268c9d8e96c345f4846be10ea6435e02504b717189b034fea6d17072afa",
+    "outputs/continuation_20261209/Bsource_run06/physical_schedule_oscillation_checks_v01.json": "3656ae101786b06446ea4e4ae2721e012899341ea20da6024cd54f9775c3e4df",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v03.md": "7bd39e6013c822804621c3ebe93a383bc58c3fce6758f98aadef2c96d3f4d010",
+    "outputs/continuation_20261209/Bsource_run06/perron_mean_arithmetic_free_v01.md": "05ba9b2ab5cf9d1b6aaa08b9ce264fd431a03297669da1a43a474b89c77f2d9b",
+    "outputs/continuation_20261209/Bsource_run06/perron_mean_manifest_v01.json": "7d78294749aba3c96179c9817e0418e1b003751257ff0dfa5e8c6c576dd2da95",
+    "outputs/continuation_20261209/Bsource_run06/physical_entrance_zeros_v01.md": "b27d191b98dc529475d58d056053cd760a400567396e937f253ee1c75f4880ec",
+    "outputs/continuation_20261209/Bsource_run06/physical_entrance_zeros_manifest_v01.json": "144b22bb6d682b9ea2966294152eddbdffb0367527d1487aa4e9f910bf0350c6",
+    "outputs/continuation_20261209/Bsource_run06/authorship_addendum_v01.md": "8bcfe05ce16cdd4ede7c8c22458cdb1fd6ca641db68fbb4dfaba1148eeb2af44",
+    "plan/03_REVIEW_AND_CLOSURE.md": "d172afbb700ff39225106165d7922f42ba3e2f483cc7f6888c9ea12ce267454a",
+    "outputs/continuation_20261209/Bsource_run06/check_perron_mean_v01.py": "74c7d4fc47ce96183883e8ee1b6c139aacd75e98e0c92d191567795ea237e8e3",
+    "outputs/continuation_20261209/Bsource_run06/perron_mean_checks_v01.json": "d2b65f67346d7e6dbe98c10359da8324da483b7befcf359cdba78c3b0cadff7f",
+    "outputs/continuation_20261209/Bsource_completion/generic_phase_all_powers_v01.md": "21e198a52e09bf7607e2e1e8caefbdbd9f18e0175d14241ac287f728c8285fd1",
+    "outputs/continuation_20261209/Bsource_completion/all_powers_weak_metric_v01.md": "b889233f5a9b6eb3fb9a0065878a9ce582573dcf4731c31d8066746222c075df",
+    "outputs/continuation_20261209/Bsource_run06/check_physical_entrance_zeros_v01.py": "7c854ce3ae682fa7fb39f74cad20aabc89f228a8a725bebe19bca8a3ccfc8b7d",
+    "outputs/continuation_20261209/Bsource_run06/physical_entrance_zeros_checks_v01.json": "05d8943da8ed336e9c66949332da654aa971b3eaeb7b3ed6009f99d23684eb64",
+    "outputs/continuation_20261209/reviews/checkpoint06/adv_physical_schedule_v01.md": "bbc6b447a5063904fb172463549321fbac05fa027f23a39fbf7ebc520c43b28f",
+    "outputs/continuation_20261209/reviews/checkpoint06/adv_physical_schedule_checker_v01.py": "18dfa69a9fb6761791bfe8ee15b1ac8f73279452b48a11376090357e7f6f05d7",
+    "outputs/continuation_20261209/reviews/checkpoint06/adv_physical_schedule_certificate_v01.json": "dfe2a3a7a23fb5d80f84b39ee027685d9e22075402caf837b03e7e57cac4fbc0"
+  },
+  "required_artifacts": [
+    {
+      "path": "outputs/continuation_20261209/Bsource_run06/physical_schedule_oscillation_manifest_v01.json",
+      "sha256": "6bf63036bb892f988b99752cbe9a001edd20b4a2f991b5a39d1001b16c734037"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_run06/physical_schedule_oscillation_v01.md",
+      "sha256": "d10032580d3555a3f2f5525a351bed01f91823c3f91379973e359ad322b64dfc"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_run06/check_physical_schedule_oscillation_v01.py",
+      "sha256": "846be268c9d8e96c345f4846be10ea6435e02504b717189b034fea6d17072afa"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_run06/physical_schedule_oscillation_checks_v01.json",
+      "sha256": "3656ae101786b06446ea4e4ae2721e012899341ea20da6024cd54f9775c3e4df"
+    },
+    {
+      "path": "plan/04_QUESTION_REGISTER.json",
+      "sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740"
+    },
+    {
+      "path": "tasks/B_DEPTH_ALL_REMAINING.md",
+      "sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6"
+    },
+    {
+      "path": "outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v03.md",
+      "sha256": "7bd39e6013c822804621c3ebe93a383bc58c3fce6758f98aadef2c96d3f4d010"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_run06/perron_mean_arithmetic_free_v01.md",
+      "sha256": "05ba9b2ab5cf9d1b6aaa08b9ce264fd431a03297669da1a43a474b89c77f2d9b"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_run06/perron_mean_manifest_v01.json",
+      "sha256": "7d78294749aba3c96179c9817e0418e1b003751257ff0dfa5e8c6c576dd2da95"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_run06/physical_entrance_zeros_v01.md",
+      "sha256": "b27d191b98dc529475d58d056053cd760a400567396e937f253ee1c75f4880ec"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_run06/physical_entrance_zeros_manifest_v01.json",
+      "sha256": "144b22bb6d682b9ea2966294152eddbdffb0367527d1487aa4e9f910bf0350c6"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_run06/authorship_addendum_v01.md",
+      "sha256": "8bcfe05ce16cdd4ede7c8c22458cdb1fd6ca641db68fbb4dfaba1148eeb2af44"
+    },
+    {
+      "path": "plan/03_REVIEW_AND_CLOSURE.md",
+      "sha256": "d172afbb700ff39225106165d7922f42ba3e2f483cc7f6888c9ea12ce267454a"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_run06/check_perron_mean_v01.py",
+      "sha256": "74c7d4fc47ce96183883e8ee1b6c139aacd75e98e0c92d191567795ea237e8e3"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_run06/perron_mean_checks_v01.json",
+      "sha256": "d2b65f67346d7e6dbe98c10359da8324da483b7befcf359cdba78c3b0cadff7f"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_completion/generic_phase_all_powers_v01.md",
+      "sha256": "21e198a52e09bf7607e2e1e8caefbdbd9f18e0175d14241ac287f728c8285fd1"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_completion/all_powers_weak_metric_v01.md",
+      "sha256": "b889233f5a9b6eb3fb9a0065878a9ce582573dcf4731c31d8066746222c075df"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_run06/check_physical_entrance_zeros_v01.py",
+      "sha256": "7c854ce3ae682fa7fb39f74cad20aabc89f228a8a725bebe19bca8a3ccfc8b7d"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_run06/physical_entrance_zeros_checks_v01.json",
+      "sha256": "05d8943da8ed336e9c66949332da654aa971b3eaeb7b3ed6009f99d23684eb64"
+    },
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint06/adv_physical_schedule_v01.md",
+      "sha256": "bbc6b447a5063904fb172463549321fbac05fa027f23a39fbf7ebc520c43b28f"
+    },
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint06/adv_physical_schedule_checker_v01.py",
+      "sha256": "18dfa69a9fb6761791bfe8ee15b1ac8f73279452b48a11376090357e7f6f05d7"
+    },
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint06/adv_physical_schedule_certificate_v01.json",
+      "sha256": "dfe2a3a7a23fb5d80f84b39ee027685d9e22075402caf837b03e7e57cac4fbc0"
+    }
+  ],
+  "all_listed_artifact_dependency_hashes_match": true,
+  "checks": [
+    {
+      "type": "analytic",
+      "checks": [
+        "True signed finite source residual, genuine adjacent states and actual metric",
+        "Two fixed odd-grid Perron signs at common T,L and band sequential criterion",
+        "Finite open inequalities, all-slope consequence and logarithmic chain upper bound",
+        "Intermediate value theorem before opening arbitrarily narrow target tubes",
+        "Countable augmentation, both-sign excursions and all real subsequential limits",
+        "Baire/Liouville intersection, null-measure distinction and optional entrance-zero conjunction"
+      ]
+    },
+    {
+      "type": "independent_exact",
+      "route": "Exact polynomial root isolation for cos(pi/44), Chebyshev recurrence for all phases, signed ordered-chain expansion with one combined exponential per chain",
+      "certificate_path": "outputs/continuation_20261209/reviews/checkpoint06/adv_physical_schedule_certificate_v01.json"
+    },
+    {
+      "type": "author_replay",
+      "applicable": true,
+      "returncode": 0,
+      "certificate_byte_match": true,
+      "temporary_copy_only": true,
+      "stdout_sha256": "3656ae101786b06446ea4e4ae2721e012899341ea20da6024cd54f9775c3e4df"
+    }
+  ],
+  "nonblocking_findings": [],
+  "limitations": [
+    "Returns do not extend simultaneously to all uncountably many schedules.",
+    "No classification of every exceptional phase, no linear-depth or matched-row assertion.",
+    "No claim of a measure-one parameter domain."
+  ],
+  "answers_original_contract": false,
+  "parent_closed": false,
+  "parent_status": "PARTIAL",
+  "closure_count_changed": false,
+  "finite_evidence_notice": "Computations validate only the stated finite or symbolic claims. Infinite conclusions were assessed in the independent analytic review, not inferred from finite scans.",
+  "preservation": "No author, inherited dependency, contract or ledger bytes were edited. Every author replay was run exclusively on a temporary copy.",
+  "authorship_addendum_path": "outputs/continuation_20261209/Bsource_run06/authorship_addendum_v01.md",
+  "authorship_addendum_sha256": "8bcfe05ce16cdd4ede7c8c22458cdb1fd6ca641db68fbb4dfaba1148eeb2af44"
+}

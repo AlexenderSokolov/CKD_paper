@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "packet_id": "A-L2.3.RADICAL-CONSTANT-TRANSFER.v01",
+  "author": "/root/arithmetic06",
+  "created_date_utc": "2026-12-10",
+  "status": "AUTHOR_PROVED_PENDING_TWO_NONAUTHOR_REVIEWS",
+  "original_parent": "A-L2.3",
+  "parent_closed": false,
+  "path_base": "exact_closure_2026-12-09",
+  "artifacts": [
+    {
+      "path": "work/outputs/continuation_20261209/Aarithmetic_run06/endpoint_pell_reduction_v01.md",
+      "sha256": "2902823e75e6fa442c04596d271f716021a0f5872f6f219d0c4197d2063c1043",
+      "role": "author mathematical and scope body"
+    },
+    {
+      "path": "work/outputs/continuation_20261209/Aarithmetic_run06/source_verification_v01.md",
+      "sha256": "149663ff1e4e4053b0bcc43498cdae38234dd2f9a582fe13d82d1164a8ce6e66",
+      "role": "dated primary-source verification record"
+    }
+  ],
+  "dependencies": [
+    {
+      "path": "work/tasks/A_L1_L2_ALL_REMAINING.md",
+      "sha256": "a0349d35f28a6b4b387a4add98354ede3f41ebca27d7d36b8246a7cb92aeab72",
+      "role": "frozen task contract"
+    },
+    {
+      "path": "work/plan/04_QUESTION_REGISTER.json",
+      "sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+      "role": "frozen question register"
+    },
+    {
+      "path": "work/inputs/round2/results/A_L1_L2/A1_two_frequency_rate.md",
+      "sha256": "f5da3977bd6b8bf19ed3c46c5dc60a613b39b4aa26e8fb7624b0ed4b21b89b8a",
+      "role": "original real model and radical orbit"
+    },
+    {
+      "path": "work/outputs/theory/A_L2_two_frequency_target_tail_remainders.md",
+      "sha256": "ffa9cc65a1b60aead0f7c668b1510354ae3b6a0dddf7bbc11bd14f6952051301",
+      "role": "full-spectrum true physical lower interface"
+    },
+    {
+      "path": "work/outputs/reviews/twelfth_equation_audit_A_L2_3_full_spectrum.md",
+      "sha256": "a3eb75e62d2409df12dea2d8b05a755d7ad485f6403a2f0c2838403d7f7f974f",
+      "role": "inherited full-spectrum independent equation review"
+    },
+    {
+      "path": "work/outputs/reviews/twelfth_adversarial_audit_A_L2_3_full_spectrum.md",
+      "sha256": "7cfdab73d7b4b4950d83a4a1203d38305393e19e15ffdf1006e953c4123caea4",
+      "role": "inherited full-spectrum independent adversarial review"
+    },
+    {
+      "path": "work/outputs/theory/A_L2_A1_fixed_orbit_lower_envelope_failover.md",
+      "sha256": "164e245411911bdfab09f0d8710ec340f9d8209d158f680f9d08e02caaf7b86a",
+      "role": "near-physical-pole mass lower interface"
+    },
+    {
+      "path": "work/outputs/theory/A_L2_A1_algebraic_endpoint.md",
+      "sha256": "fe8a2560febeaabc06be238cfc7955f852eb21db692205cb6e3cc7e51aa60487",
+      "role": "fixed radical critical endpoint equivalence and Schmidt bound"
+    },
+    {
+      "path": "work/outputs/theory/A_L2_fixed_orbit_log_time_valleys.md",
+      "sha256": "67fb3506c9dc58f07ba62d59450d8f26e7eb31ff6a28d152836b9dc1120b07f4",
+      "role": "accepted attainable valley upper side"
+    },
+    {
+      "path": "work/outputs/continuation_20261209/Asharp/radical_endpoint.md",
+      "sha256": "7ef8c5d47fe9f47ebb86a97e586dfa39b3443fe5e7292856e65e34fc78b13ff1",
+      "role": "previous exact endpoint, transference and field-route scope"
+    },
+    {
+      "path": "work/outputs/continuation_20261209/Asharp_review/endpoint_adversarial_review.json",
+      "sha256": "236a4df2057e186800506842b8e8a88923fa4695100c41ce8e0f35fed288f151",
+      "role": "inherited endpoint adversarial review"
+    },
+    {
+      "path": "work/outputs/continuation_20261209/Asharp_review/endpoint_root_equation_review.json",
+      "sha256": "70c3793c01a14df03020b17990b33a5cb921ec343df21b76f4d0e725cd2403f7",
+      "role": "inherited endpoint equation review"
+    },
+    {
+      "path": "work/outputs/continuation_20261209/Aarithmetic_run06/cone_valley_lower_v01.md",
+      "sha256": "aa1b92f7adf1525aed9dfb77a8e3b348a98dfd8ec5ebd8b3c751297cedf8829e",
+      "role": "companion new bound; cited only for reported progress and elementary transfer"
+    }
+  ],
+  "external_sources": [
+    {
+      "url": "https://wrap.warwick.ac.uk/id/eprint/181527/1/WRAP-effective-equidistribution-multiplicative-Diophantine-approximation-lines-Chow-2023.pdf",
+      "verification": "opened author-accepted PDF text, PDF pages 2-3",
+      "local_pdf_sha256": null
+    },
+    {
+      "url": "https://personal.math.ubc.ca/~bennett/B-Binom.pdf",
+      "verification": "opened author PDF text, PDF pages 1-2",
+      "local_pdf_sha256": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.20028",
+      "verification": "primary indexed abstract only; direct full-text retrieval inaccessible",
+      "local_pdf_sha256": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.29469",
+      "verification": "primary indexed abstract only; direct full-text retrieval inaccessible",
+      "local_pdf_sha256": null
+    }
+  ],
+  "limitations": [
+    "Neither endpoint sign is proved.",
+    "Only failure of the CKD critical bound is proved to imply the exact-pair Littlewood conclusion.",
+    "The moving-level shrinking-target criterion is sufficient, not asserted necessary or proved.",
+    "No universal negative literature claim is made."
+  ]
+}

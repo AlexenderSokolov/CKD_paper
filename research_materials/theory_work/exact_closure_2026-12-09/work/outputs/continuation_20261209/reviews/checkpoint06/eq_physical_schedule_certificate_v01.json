@@ -1,0 +1,46 @@
+{
+  "reviewer": "/root/review06_equations",
+  "proof_sha256": "d10032580d3555a3f2f5525a351bed01f91823c3f91379973e359ad322b64dfc",
+  "checker_sha256": "5d5c74cff454e6352f046fa7f4efba012774f61f3780b9afa53318e1e38e36be",
+  "result": "PASS",
+  "exact_assertions": 1383,
+  "arithmetic": "stdlib integer and Fraction only",
+  "independent_route": "U_43 root isolation; rational binomial exponential bounds; direct signed subset sum with one combined exponent per strict chain",
+  "T": 12,
+  "L": 3,
+  "revealed_labels": 11,
+  "tau": "1/11",
+  "g": "1/64",
+  "phase_turns": [
+    "0",
+    "7/88"
+  ],
+  "chain_counts_by_length": [
+    1,
+    11,
+    55,
+    165
+  ],
+  "left_physical_residual_bounds": [
+    "-44867797026554361615/4611686018427387904",
+    "-5607084878246124441/576460752303423488"
+  ],
+  "right_physical_residual_bounds": [
+    "7020860993675467219/288230376151711744",
+    "28085419880742557709/1152921504606846976"
+  ],
+  "strict_brackets": [
+    [
+      -10,
+      -9
+    ],
+    [
+      24,
+      25
+    ]
+  ],
+  "limitations": [
+    "One finite rational example only, not a claim about generic g.",
+    "No certification of the infinite Baire intersection, asymptotic equivalents or path conclusions."
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "reviewer": "/root/review06_equations",
+  "proof_sha256": "f5cbfc95fba546e6b03ccc1da9241c41dfd6ce14d33fd5d30be1e278d8504e51",
+  "checker_sha256": "e442ff0c0158f6d0032106bb26ecd081a0d460a689b478f87a9d5930a212d220",
+  "result": "PASS",
+  "exact_assertions": 142,
+  "sympy_version": "1.14.0",
+  "actual_sample": "scalar conservative quarter turn, x0=1, x1=0, actual G=diag(log 4, log 16)",
+  "prefix": 7,
+  "gauge": [
+    "1/4",
+    "1/2",
+    "1/4",
+    "1/2",
+    "1/4",
+    "1/2",
+    "1/4"
+  ],
+  "actual_Z": [
+    "1",
+    "17/16",
+    "321/256",
+    "19/16",
+    "641/256",
+    "9/4",
+    "353/128"
+  ],
+  "resolvent_parameters_p": [
+    "0",
+    "2/3",
+    "-1/2 + I/3"
+  ],
+  "independent_route": "Mixed normalized-kernel derivatives and direct unnormalized physical matrix resolvent compared with ordered tangent product",
+  "limitations": [
+    "Finite P1-P5 checks only; coherent operator domain reviewed analytically.",
+    "No terminal amplitude, joint-convergence or bad-path assertion."
+  ]
+}

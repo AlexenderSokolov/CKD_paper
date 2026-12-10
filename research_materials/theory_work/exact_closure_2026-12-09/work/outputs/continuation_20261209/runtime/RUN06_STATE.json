@@ -1,0 +1,79 @@
+{
+  "checkpoint": 6,
+  "baseline_commit": "e0de3a3e6f90db714c519230a4eaff630f1c5704",
+  "date": "2026-12-10",
+  "timezone": "Asia/Shanghai",
+  "original_count": 62,
+  "original_accepted": 53,
+  "remaining": [
+    {
+      "id": "A-L2.3",
+      "state": "PARTIAL"
+    },
+    {
+      "id": "BP.2",
+      "state": "PARTIAL"
+    },
+    {
+      "id": "B3.3-paths",
+      "state": "PARTIAL"
+    },
+    {
+      "id": "B3.3-universal",
+      "state": "PARTIAL"
+    },
+    {
+      "id": "B3.4",
+      "state": "PARTIAL"
+    },
+    {
+      "id": "B3.6",
+      "state": "PARTIAL"
+    },
+    {
+      "id": "I0.1",
+      "state": "PARTIAL"
+    },
+    {
+      "id": "I0.2",
+      "state": "PARTIAL"
+    },
+    {
+      "id": "I0.3",
+      "state": "PARTIAL"
+    }
+  ],
+  "new_parent_closures": 0,
+  "scoped_acceptances": 8,
+  "independent_mathematical_receipts": 16,
+  "unique_bound_files_checked": 135,
+  "refuted_optional_routes": 2,
+  "finite_replay_scripts": 14,
+  "finite_certificates_recreated": 20,
+  "research_complete": false,
+  "final_I0_closure_claimed": false,
+  "persistent_background_execution_claimed": false,
+  "root_author_exclusions": [
+    "B_MATCHED_FIXED_PREFIX",
+    "B_SOURCE_PHYSICAL_ENTRANCE_ZEROS",
+    "B_SOURCE_PHYSICAL_SCHEDULE_OSCILLATION"
+  ],
+  "mathematical_reviewers": [
+    "/root/review06_equations",
+    "/root/review06_adversarial"
+  ],
+  "integration_auditor": "/root/audit06_scope",
+  "last_proved": "Physical source common bad slots on the moving band and individual arbitrary returns for any preselected countable schedule list in a dense G-delta subdomain. Exact physical tangent resolvent, but no pointwise joint bound.",
+  "first_gaps": [
+    "Fixed radical ordinary endpoint sign and exact valley; remaining legitimate frozen parameter groups.",
+    "Actual-trajectory ordered propagation in uncovered growth domains.",
+    "Remaining source specified exceptions outside covered domains.",
+    "General matched-row prescribed paths and arbitrary joint terminal limit, or a fixed physical counterexample.",
+    "Remaining same-quantifier necessary/sufficient depth and matching bounds."
+  ],
+  "excluded_routes": [
+    "Universal finite-power positive-activity entrance lower bound.",
+    "Uniform full-matrix C<=K AHA* even for arbitrary finite fixed-system K."
+  ],
+  "notice": "The original completion checker and prior accepted proof bytes remain unchanged. The two disproved optional routes are not original parent closures."
+}
