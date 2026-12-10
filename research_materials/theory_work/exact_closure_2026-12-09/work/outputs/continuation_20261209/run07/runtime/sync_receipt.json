@@ -1,0 +1,82 @@
+{
+  "checkpoint": 7,
+  "recorded_at": "2026-12-10T14:14:51.286565+08:00",
+  "repository": "https://github.com/AlexenderSokolov/CKD_paper",
+  "baseline_commit": "8a8da670d07115e15a94ae857badbd47ce64d41b",
+  "content_commit": "a224f7d0f4ea9995f435358e4fe105e8ce75954d",
+  "content_tree": "f09aa7c78fdde848fa6ad409bdfc0523f5497c38",
+  "remote_refs_at_content_readback": {
+    "main": "a224f7d0f4ea9995f435358e4fe105e8ce75954d",
+    "research/continuation-20261210": "a224f7d0f4ea9995f435358e4fe105e8ce75954d"
+  },
+  "publication": "Non-forced expected-head fast-forwards to the existing public destination, with independent Git fetch, ls-remote and tree comparison. Repository visibility unchanged.",
+  "clean_remote_export_sha256": "118c6f27425497f88810ac3eb6a7a626db10d158f97bb11fc7ef748ed5a81764",
+  "clean_replay": {
+    "path": "outputs/continuation_20261209/run07/runtime/clean_replay.json",
+    "sha256": "95330fd7361715cd203f097c5be7fcfcaa8e4328e5adeeb1551dbe84bafad471"
+  },
+  "accepted_results": {
+    "path": "outputs/continuation_20261209/run07/integration/accepted_results.json",
+    "sha256": "e8a46ec1a591c519fe0b39c4a601c56fd6bdde7a7040968931c82c6442dab6db"
+  },
+  "scoped_packets": 5,
+  "independent_mathematical_receipts": 10,
+  "bound_files": 62,
+  "finite_checks": {
+    "boundary_checks": 270,
+    "filter_degree_checks": 35,
+    "scope": "finite algebra only",
+    "snapped_relations": 4
+  },
+  "prior_replay": {
+    "scripts": 14,
+    "certificates": 20
+  },
+  "notion": {
+    "url": "https://app.notion.com/p/431b41f6f15281658890d79fc5cca788",
+    "title": "📐 2026-12-10｜CKD 续研检查点 7（对数深度全初相、幂次与例外集，原题 53/62）",
+    "section": {
+      "path": "outputs/continuation_20261209/run07/runtime/notion_section.md",
+      "sha256": "13b3ed8df7b1ca09d9071b5e19760d57a0bcfa73bb8db908c006704bd47acb97"
+    },
+    "content_update_acknowledged": true,
+    "title_update_acknowledged": true,
+    "warnings_returned": false,
+    "historical_results_retained": true
+  },
+  "resolved_scope": [
+    "S-LOG-FIXED"
+  ],
+  "accepted_original": 53,
+  "total_original": 62,
+  "project_status": "INCOMPLETE",
+  "pending": [
+    "A-L2.3",
+    "B3.3-paths",
+    "B3.3-universal",
+    "B3.4",
+    "B3.6",
+    "BP.2",
+    "I0.1",
+    "I0.2",
+    "I0.3"
+  ],
+  "new_parent_closures": 0,
+  "final_I0_claimed": false,
+  "background_execution_claimed": false,
+  "execution": {
+    "authors": [
+      "/root",
+      "/root/joint07",
+      "/root/arith07",
+      "/root/source07"
+    ],
+    "reviewers": [
+      "/root/eq07",
+      "/root/adv07"
+    ],
+    "scope_auditor": "/root/scope07",
+    "maximum_concurrent_slots": 4
+  },
+  "notice": "This record is about the content commit only. It does not contain its own later enclosing commit hash. Reviewed bytes, including Markdown line breaks, are preserved."
+}
