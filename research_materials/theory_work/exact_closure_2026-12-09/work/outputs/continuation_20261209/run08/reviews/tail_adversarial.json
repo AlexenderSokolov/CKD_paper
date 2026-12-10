@@ -1,0 +1,46 @@
+{
+  "reviewer": "/root/adv08",
+  "role": "adversarial",
+  "authors": [
+    "/root"
+  ],
+  "non_author": true,
+  "question_id": [
+    "B3.4",
+    "B3.6"
+  ],
+  "question_sha256": {
+    "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "proof_path": "outputs/continuation_20261209/run08/tail/finite_depth_v01.md",
+  "proof_sha256": "d67bb3cb88535bf7cc9e185dcac65c6982c55cb8667835dcb3c1e2e50abefbff",
+  "manifest_path": "outputs/continuation_20261209/run08/tail/manifest.json",
+  "manifest_sha256": "d6758acdd4738fe5432c3e1b04f78f7d1c0a1e3f1a863e4cf6fa759997999d11",
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/run08/tail/finite_depth_v01.md": "d67bb3cb88535bf7cc9e185dcac65c6982c55cb8667835dcb3c1e2e50abefbff",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "outputs/continuation_20261209/Bsource_completion/critical_saddle_v01.md": "ddb25a57e85c9135e7e935d5240b4e063af0aa6c6492eff2a3ff4997a5b840e1",
+    "outputs/continuation_20261209/Bsource_general/signed_entrance_v01.md": "3ad519b090237db269bc2f40bbc15caec6abac4f0689c632b8a83eae47fba95c",
+    "outputs/continuation_20261209/Bsource_general/signed_zero_slopes_v01.md": "d990864be24f0e5e53f97eab6ff45af5704e67cb8586c029a9a93ca320a1726b",
+    "outputs/continuation_20261209/Bsource_general/nonconvolution_pressure_v01.md": "ac7862820568c00bc1e382bee41d8cca0870640f22badc37651736e7a29e9d6e",
+    "outputs/continuation_20261209/run07/integration/remaining.json": "c523c42447a62f01ddc77e1222cb784565101b5c3e95a96ba64a4dfc9bee85cb"
+  },
+  "verdict": "ACCEPT",
+  "scope": "固定非恒定轨道、非零真标签、任意实际 SPD 与算术的 source，同前缀相邻两层及全深层暂态量级，满足稿内门槛时全尾最小层数的 O(1) 定位，双偏差有界时固定容差的奇偶修正。",
+  "checks": [
+    "核验严格过去、固定点扣除、首槽、首个实际非零标记和正压交叉",
+    "复核大标准化偏移的有符号积分、一致方差和局部倾角范围",
+    "重推同一前缀相邻层共轮廓差分的改进余项、Hermite 根及零阶",
+    "检查稍大带、带外正上界、幂零端点和全尾比较",
+    "核验非单调层的门槛反演、变容差和固定容差奇偶对数位移",
+    "检查共同解析盘、相位、导数的可和误差与次指数除数",
+    "独立精确复算两个真实周期系统的 800 个暂态恒等式及低阶 Hermite 代数"
+  ],
+  "parent_closed": false,
+  "review_note": {
+    "path": "outputs/continuation_20261209/run08/reviews/tail_adversarial.md",
+    "sha256": "b3027dc5d47d616e71eff2f70810836d83874e21bcce9ea758d6b0b74f0b718f"
+  }
+}

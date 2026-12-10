@@ -1,0 +1,47 @@
+{
+  "reviewer": "/root/adv08",
+  "role": "adversarial",
+  "authors": [
+    "/root/source08"
+  ],
+  "non_author": true,
+  "question_id": [
+    "B3.3-paths",
+    "B3.4",
+    "B3.6"
+  ],
+  "question_sha256": {
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+    "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "proof_path": "outputs/continuation_20261209/run08/source/clustered_plateaus_v01.md",
+  "proof_sha256": "12db80bdef32bf2441c76ffd9100022de485e7f41e55fe1f9662ce029a8bd753",
+  "manifest_path": "outputs/continuation_20261209/run08/source/manifest.json",
+  "manifest_sha256": "29c2649e7ca7a1f1d0c3a6cd35378e97418ffa935185fd5cd230d34240572327",
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/run08/source/clustered_plateaus_v01.md": "12db80bdef32bf2441c76ffd9100022de485e7f41e55fe1f9662ce029a8bd753",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "outputs/continuation_20261209/run07/integration/scope_audit.md": "12692169c04289d59367c3c0172d38e44619aacb0a9e42eed5d02997abaf059c",
+    "outputs/continuation_20261209/run07/source/source_log_all_phases.md": "325e7e35268c8c69ac7df3e9b579f7261f92ad76c4bfe1a0bc487db50d9df423",
+    "outputs/continuation_20261209/run07/powers/sector_saddle_v01.md": "2f15b49266b2b0e5a3171f1713666efe8dabd20845b09921b04d0e0bdf703001",
+    "outputs/continuation_20261209/run07/phase/common_exception_v01.md": "471beadf300a377c6e1cca260c6422ae7e973899e352dcebb86bdc65260a5a6a",
+    "outputs/continuation_20261209/Bsource_completion/sparse_divisors_v01.md": "68af57c7c8cbf2ee97a264959fd5590ab39723ad34b96a8e1deb64e9a822ba3c"
+  },
+  "verdict": "ACCEPT",
+  "scope": "固定真实 source、实际正定度量和每个指定初相，连续秩 r、任意算术且 0<β<1/(1+(r+1)(r+2)/2)，或满足式 (3) 且 0<β<1/2 时，非零标签的归一化对数上极限在 [(1−2β)/(1−β),1]。",
+  "checks": [
+    "核对物理标记、真实前缀、非交换块平均和谱切割对符号相消的处理",
+    "校验两端次数尾及中间带，区分自由深度与规定幂调度",
+    "检查有重极点的时间和、差频跨分量、双区间 Taylor 余项与全频尾",
+    "检验真平台内采样、解调干扰、复插值和平均算子的有限逆",
+    "重推秩零、零行、有限阶分量和指数严格边界的行列式反证",
+    "核验双频例、原合同范围和不能外推的结论"
+  ],
+  "parent_closed": false,
+  "review_note": {
+    "path": "outputs/continuation_20261209/run08/reviews/source_adversarial.md",
+    "sha256": "33fc339dbac13c134dcf9983ab52a01ab9318ff1ce66277149264398e85096b6"
+  }
+}

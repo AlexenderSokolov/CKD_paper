@@ -1,0 +1,49 @@
+{
+  "reviewer": "/root/adv08",
+  "role": "adversarial",
+  "authors": [
+    "/root"
+  ],
+  "non_author": true,
+  "question_id": [
+    "B3.3-paths",
+    "B3.4",
+    "B3.6"
+  ],
+  "question_sha256": {
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+    "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "proof_path": "outputs/continuation_20261209/run08/crossing/last_crossing_v01.md",
+  "proof_sha256": "e2980e7de7d033626dce1ef8c25fd7593e6440e06c3b97c730baebab6e3e7dda",
+  "manifest_path": "outputs/continuation_20261209/run08/crossing/manifest.json",
+  "manifest_sha256": "3b36f4b5f3b6597bbaa2590cf581799262ee6888e51524249f5ffa8cad56523c",
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/run08/crossing/last_crossing_v01.md": "e2980e7de7d033626dce1ef8c25fd7593e6440e06c3b97c730baebab6e3e7dda",
+    "outputs/continuation_20261209/run08/crossing/check_crossing.py": "8f162a8f572d993221853a99ce0bfcd5358f0359fce941690320a0a9d0a66c4c",
+    "outputs/continuation_20261209/run08/crossing/check_crossing.json": "30bcfff14df1dedc70036a37e99a03814155a4ce0248d084b57b8d452c1ea040",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "outputs/continuation_20261209/run07/powers/sector_saddle_v01.md": "2f15b49266b2b0e5a3171f1713666efe8dabd20845b09921b04d0e0bdf703001",
+    "outputs/continuation_20261209/Bsource_run06/perron_mean_arithmetic_free_v01.md": "05ba9b2ab5cf9d1b6aaa08b9ce264fd431a03297669da1a43a474b89c77f2d9b",
+    "outputs/continuation_20261209/Bsource_completion/generic_phase_all_powers_v01.md": "21e198a52e09bf7607e2e1e8caefbdbd9f18e0175d14241ac287f728c8285fd1",
+    "outputs/continuation_20261209/Bsource_general/signed_entrance_v01.md": "3ad519b090237db269bc2f40bbc15caec6abac4f0689c632b8a83eae47fba95c",
+    "outputs/continuation_20261209/run07/integration/remaining.json": "c523c42447a62f01ddc77e1222cb784565101b5c3e95a96ba64a4dfc9bee85cb"
+  },
+  "verdict": "ACCEPT",
+  "scope": "固定真实 source、实际正定度量、任意算术和每个指定初相，对非恒零标签，固定 c>0 与 1/2<β<1 的规定幂调度具有归一化对数上极限 1。对任意 0<β<1，上极限小于 1 则每个标量入口满足式 (2)。",
+  "checks": [
+    "核对真实相邻状态、首槽、端点因子、过去标签数和有符号系数",
+    "检验末次越界所在类、前缀无约束重组、空前缀和末槽跳变",
+    "核验插入几率、条件迭代、几何尾和固定 x 先送 N 趋于无穷",
+    "检验完整前缀质量、无限和收敛及指数平坦性单向推论",
+    "对照宽扇区与实轴好点依赖，检查入口零点和半幂端点",
+    "复算作者 350 个恒等式和 840 个后缀界，另作真实二周期 168 个分解与 336 项逐位置精确核验"
+  ],
+  "parent_closed": false,
+  "review_note": {
+    "path": "outputs/continuation_20261209/run08/reviews/crossing_adversarial.md",
+    "sha256": "af13903e9d9cfe2f09346cd70bd775d032afc538c5c1ebdac4fafa2e536a3486"
+  }
+}

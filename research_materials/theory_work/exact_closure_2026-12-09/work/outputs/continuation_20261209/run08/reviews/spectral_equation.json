@@ -1,0 +1,47 @@
+{
+  "reviewer": "/root/eq08",
+  "role": "equation",
+  "authors": [
+    "/root"
+  ],
+  "non_author": true,
+  "question_id": [
+    "B3.6"
+  ],
+  "question_sha256": {
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "proof_path": "outputs/continuation_20261209/run08/spectral/log_envelope_v01.md",
+  "proof_sha256": "b4ea3380e3e201cc8bccc13feed79857ffb306c8ba5642179a4e937fe731f3d9",
+  "manifest_path": "outputs/continuation_20261209/run08/spectral/manifest.json",
+  "manifest_sha256": "5556d5bdc777a7315c788034ede4c83a14e6e0232a11a29a0fbe6f766462bbf9",
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/run08/spectral/log_envelope_v01.md": "b4ea3380e3e201cc8bccc13feed79857ffb306c8ba5642179a4e937fe731f3d9",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "outputs/continuation_20261209/Bspectral_edge/physical_spectral_edge_v01.md": "8da24c7593ef85b6eb18da1a3bbbe50e7e4402f624528e48698268d836fe8b0b",
+    "outputs/continuation_20261209/Bspectral_edge/tube_certificate_v01.json": "009150e3f48424d5943e66f97c2d8415b607ea263fc93a54b98deca139f6cd32",
+    "outputs/continuation_20261209/Bspectral_edge/certify_tube_v01.py": "7b8963c4b6ed61bf8692fdd970e78eb783ab20d5b77bca31e6b6124bf13e5144",
+    "outputs/continuation_20261209/Bwindow/short_log_half_window_v01.md": "bb215dc399e424091df58115199c3e7611615ef501554afe9d0eb318d0db8b35",
+    "outputs/continuation_20261209/run08/frame/complex_orbit_v01.md": "19b6612bd15dd5f17d2d4028541a2408006c7719611aa40899da8a84f710f6e7",
+    "outputs/continuation_20261209/run08/frame/manifest.json": "26ac4245bfe3088a22a9b021e6f1f83bd9c992db02074337e9a330cf1e6c7cd4",
+    "outputs/continuation_20261209/run08/joint/finite_drive_v01.md": "4923c1b96a6d141e2948855b8e7a645be3199bf3de1eefc519ed794e97e71437",
+    "outputs/continuation_20261209/run08/joint/manifest.json": "997afb73698a2c5406b7e8bf662ca17d8ce90003ab112483b8f1ba62c1b306d9",
+    "outputs/continuation_20261209/run07/integration/remaining.json": "c523c42447a62f01ddc77e1222cb784565101b5c3e95a96ba64a4dfc9bee85cb"
+  },
+  "review_note": {
+    "path": "outputs/continuation_20261209/run08/reviews/spectral_equation.md",
+    "sha256": "89106405578959f5db487b61fd8e99979b120f3ea190399cd8445a89786b60e0"
+  },
+  "verdict": "ACCEPT",
+  "scope": "B3.6 的固定立方双频第一坐标及 Euclidean 物理窗口。接收 (1) 全晚期整数上界、(2) 各 a>u∞ 的子列障碍和 (3) 第一坐标全部 ε>0 的逆矩发散。不含匹配指数和端点。",
+  "checks": [
+    "核对固定轨道、读出、实际度量与对角分母，验证 frame 和 joint 接口。",
+    "重推谱演算、短词截断、L² 至一致范数界以及实际前缀比较。",
+    "复跑精确分母证书，独立变更截断、格尺度和来源总误差复算全相关管。",
+    "检查半开谱带逆像、二次局部逆成本、条带截尾和严格参数顺序。",
+    "复核相关源同步移径、核集中、解析矛盾及逆矩等价。",
+    "验证整数层平台、采样与物理误差、全窗和子列的精确量词。"
+  ],
+  "parent_closed": false
+}

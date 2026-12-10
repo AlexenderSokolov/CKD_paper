@@ -1,0 +1,47 @@
+{
+  "reviewer": "/root/adv08",
+  "role": "adversarial",
+  "authors": [
+    "/root"
+  ],
+  "non_author": true,
+  "question_id": [
+    "B3.3-universal",
+    "B3.3-paths",
+    "BP.2"
+  ],
+  "question_sha256": {
+    "B3.3-universal": "3d003ec22cbfb9d3a729f3c676b6c9029aac6f397fbe7f35bca73ed201190ae1",
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+    "BP.2": "222df52f488cfc78d13573773f54067fa42a01a7887342b1318b242fbf27f734"
+  },
+  "proof_path": "outputs/continuation_20261209/run08/frame/complex_orbit_v01.md",
+  "proof_sha256": "19b6612bd15dd5f17d2d4028541a2408006c7719611aa40899da8a84f710f6e7",
+  "manifest_path": "outputs/continuation_20261209/run08/frame/manifest.json",
+  "manifest_sha256": "26ac4245bfe3088a22a9b021e6f1f83bd9c992db02074337e9a330cf1e6c7cd4",
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/run08/frame/complex_orbit_v01.md": "19b6612bd15dd5f17d2d4028541a2408006c7719611aa40899da8a84f710f6e7",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "outputs/continuation_20261209/run08/joint/manifest.json": "997afb73698a2c5406b7e8bf662ca17d8ce90003ab112483b8f1ba62c1b306d9",
+    "outputs/continuation_20261209/run08/joint/finite_drive_v01.md": "4923c1b96a6d141e2948855b8e7a645be3199bf3de1eefc519ed794e97e71437",
+    "outputs/continuation_20261209/run07/joint/truncated_discrepancy_v01.md": "27f8ce564bdf2ac1094c78291f4978021508d7a239bf8270c0f5974c4b9ae498",
+    "outputs/continuation_20261209/run07/integration/remaining.json": "c523c42447a62f01ddc77e1222cb784565101b5c3e95a96ba64a4dfc9bee85cb"
+  },
+  "verdict": "ACCEPT",
+  "scope": "满独立环面、可选独立符号和静态项的真实匹配行系统，任意固定实际正定度量。接受 η_K≤C exp(−b√K) 及相应的双重对数联合尾和三重对数多对数路径充分条件。",
+  "checks": [
+    "检验真实物理目标、闭包假设、正负频独立性、共轭与零秩分支",
+    "审查全局统一图、距离比较、局部测度和加权限制上界",
+    "重算平滑奇异权的复 Hessian、图上延拓、公共规范和横截可积性",
+    "核对 Demailly 原文第 1 页的 Hörmander 估计、权重极限与校正消失",
+    "核对特征子空间下界、截断指数共轭、逆谱轮廓和一致定位",
+    "检验真 Haar 有限合成的复共轭、词长、积分及阶乘尾预算",
+    "只接 joint §§2–3 的一般度量估计并核对深度、算术量词和物理校正"
+  ],
+  "parent_closed": false,
+  "review_note": {
+    "path": "outputs/continuation_20261209/run08/reviews/frame_adversarial.md",
+    "sha256": "e9c1b12db83dcd5095ee4987e4aaf2cc099f0b03de74fbf2eecac1f7e2128aff"
+  }
+}

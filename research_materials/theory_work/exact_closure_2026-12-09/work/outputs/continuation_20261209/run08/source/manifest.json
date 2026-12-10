@@ -1,0 +1,49 @@
+{
+  "authors": [
+    "/root/source08"
+  ],
+  "parents": [
+    "B3.3-paths",
+    "B3.4",
+    "B3.6"
+  ],
+  "proof": "outputs/continuation_20261209/run08/source/clustered_plateaus_v01.md",
+  "files": [
+    {
+      "path": "outputs/continuation_20261209/run08/source/clustered_plateaus_v01.md",
+      "sha256": "12db80bdef32bf2441c76ffd9100022de485e7f41e55fe1f9662ce029a8bd753"
+    }
+  ],
+  "dependencies": [
+    {
+      "path": "plan/04_QUESTION_REGISTER.json",
+      "sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740"
+    },
+    {
+      "path": "tasks/B_DEPTH_ALL_REMAINING.md",
+      "sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6"
+    },
+    {
+      "path": "outputs/continuation_20261209/run07/integration/scope_audit.md",
+      "sha256": "12692169c04289d59367c3c0172d38e44619aacb0a9e42eed5d02997abaf059c"
+    },
+    {
+      "path": "outputs/continuation_20261209/run07/source/source_log_all_phases.md",
+      "sha256": "325e7e35268c8c69ac7df3e9b579f7261f92ad76c4bfe1a0bc487db50d9df423"
+    },
+    {
+      "path": "outputs/continuation_20261209/run07/powers/sector_saddle_v01.md",
+      "sha256": "2f15b49266b2b0e5a3171f1713666efe8dabd20845b09921b04d0e0bdf703001"
+    },
+    {
+      "path": "outputs/continuation_20261209/run07/phase/common_exception_v01.md",
+      "sha256": "471beadf300a377c6e1cca260c6422ae7e973899e352dcebb86bdc65260a5a6a"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_completion/sparse_divisors_v01.md",
+      "sha256": "68af57c7c8cbf2ee97a264959fd5590ab39723ad34b96a8e1deb64e9a822ba3c"
+    }
+  ],
+  "status": "AUTHOR_SUBMISSION_PENDING_INDEPENDENT_REVIEWS",
+  "scope": "Source physical positive logarithmic limsup lower bound (1-2 beta)/(1-beta) for every phase, component and actual SPD metric, arbitrary arithmetic when 0<beta<1/[1+(r+1)(r+2)/2], or 0<beta<1/2 with the explicit temporal gap (3). No all-slot, maximal-limsup or parent-closure claim."
+}

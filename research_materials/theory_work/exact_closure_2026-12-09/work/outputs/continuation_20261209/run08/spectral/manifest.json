@@ -1,0 +1,63 @@
+{
+  "authors": [
+    "/root"
+  ],
+  "parents": [
+    "B3.6"
+  ],
+  "proof": "outputs/continuation_20261209/run08/spectral/log_envelope_v01.md",
+  "scope": "Fixed cubic first-coordinate logarithmic windows. All-window upper bound and subsequential lower obstruction. No matching exponent or endpoint claim.",
+  "status": "AUTHOR_SUBMISSION_PENDING_INDEPENDENT_REVIEWS",
+  "files": [
+    {
+      "path": "outputs/continuation_20261209/run08/spectral/log_envelope_v01.md",
+      "sha256": "b4ea3380e3e201cc8bccc13feed79857ffb306c8ba5642179a4e937fe731f3d9"
+    }
+  ],
+  "dependencies": [
+    {
+      "path": "plan/04_QUESTION_REGISTER.json",
+      "sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740"
+    },
+    {
+      "path": "tasks/B_DEPTH_ALL_REMAINING.md",
+      "sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bspectral_edge/physical_spectral_edge_v01.md",
+      "sha256": "8da24c7593ef85b6eb18da1a3bbbe50e7e4402f624528e48698268d836fe8b0b"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bspectral_edge/tube_certificate_v01.json",
+      "sha256": "009150e3f48424d5943e66f97c2d8415b607ea263fc93a54b98deca139f6cd32"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bspectral_edge/certify_tube_v01.py",
+      "sha256": "7b8963c4b6ed61bf8692fdd970e78eb783ab20d5b77bca31e6b6124bf13e5144"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bwindow/short_log_half_window_v01.md",
+      "sha256": "bb215dc399e424091df58115199c3e7611615ef501554afe9d0eb318d0db8b35"
+    },
+    {
+      "path": "outputs/continuation_20261209/run08/frame/complex_orbit_v01.md",
+      "sha256": "19b6612bd15dd5f17d2d4028541a2408006c7719611aa40899da8a84f710f6e7"
+    },
+    {
+      "path": "outputs/continuation_20261209/run08/frame/manifest.json",
+      "sha256": "26ac4245bfe3088a22a9b021e6f1f83bd9c992db02074337e9a330cf1e6c7cd4"
+    },
+    {
+      "path": "outputs/continuation_20261209/run08/joint/finite_drive_v01.md",
+      "sha256": "4923c1b96a6d141e2948855b8e7a645be3199bf3de1eefc519ed794e97e71437"
+    },
+    {
+      "path": "outputs/continuation_20261209/run08/joint/manifest.json",
+      "sha256": "997afb73698a2c5406b7e8bf662ca17d8ce90003ab112483b8f1ba62c1b306d9"
+    },
+    {
+      "path": "outputs/continuation_20261209/run07/integration/remaining.json",
+      "sha256": "c523c42447a62f01ddc77e1222cb784565101b5c3e95a96ba64a4dfc9bee85cb"
+    }
+  ]
+}

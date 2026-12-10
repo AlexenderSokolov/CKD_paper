@@ -1,0 +1,46 @@
+{
+  "reviewer": "/root/eq08",
+  "role": "equation",
+  "authors": [
+    "/root"
+  ],
+  "non_author": true,
+  "question_id": [
+    "B3.3-universal",
+    "B3.3-paths",
+    "BP.2"
+  ],
+  "question_sha256": {
+    "B3.3-universal": "3d003ec22cbfb9d3a729f3c676b6c9029aac6f397fbe7f35bca73ed201190ae1",
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+    "BP.2": "222df52f488cfc78d13573773f54067fa42a01a7887342b1318b242fbf27f734"
+  },
+  "proof_path": "outputs/continuation_20261209/run08/frame/complex_orbit_v01.md",
+  "proof_sha256": "19b6612bd15dd5f17d2d4028541a2408006c7719611aa40899da8a84f710f6e7",
+  "manifest_path": "outputs/continuation_20261209/run08/frame/manifest.json",
+  "manifest_sha256": "26ac4245bfe3088a22a9b021e6f1f83bd9c992db02074337e9a330cf1e6c7cd4",
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/run08/frame/complex_orbit_v01.md": "19b6612bd15dd5f17d2d4028541a2408006c7719611aa40899da8a84f710f6e7",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "outputs/continuation_20261209/run08/joint/manifest.json": "997afb73698a2c5406b7e8bf662ca17d8ce90003ab112483b8f1ba62c1b306d9",
+    "outputs/continuation_20261209/run08/joint/finite_drive_v01.md": "4923c1b96a6d141e2948855b8e7a645be3199bf3de1eefc519ed794e97e71437",
+    "outputs/continuation_20261209/run07/joint/truncated_discrepancy_v01.md": "27f8ce564bdf2ac1094c78291f4978021508d7a239bf8270c0f5974c4b9ae498",
+    "outputs/continuation_20261209/run07/integration/remaining.json": "c523c42447a62f01ddc77e1222cb784565101b5c3e95a96ba64a4dfc9bee85cb"
+  },
+  "review_note": {
+    "path": "outputs/continuation_20261209/run08/reviews/frame_equation.md",
+    "sha256": "ca9ce3a89a9071283c2db4adc76fd9e62896c4e56cca1bee76d035f7d4211651"
+  },
+  "verdict": "ACCEPT",
+  "scope": "实际满乘积相位环面可含独立符号、静态分量及任意 SPD 混合度量。η_K≤C exp(−b√K)，在 (2) 下 matched row 全联合收敛，在文中三重对数条件下所有发散的至多多对数层数收敛。",
+  "checks": [
+    "验证真实循环轨道、复基、实切片唯一性、局部图像几何及限制有界性。",
+    "重算平滑奇异权的 Hessian 与导数，核查公共全纯规范和横向积分。",
+    "独立核对 Demailly 所述 Hörmander 估计的定义域、闭形式、正性及取弱极限条件。",
+    "验证谱隙、截断权 Schur 扰动及围道伪逆的一致性。",
+    "核对共轭核、绝对合成、Laurent 尾部、频率长度和实输出恢复。",
+    "仅依同版 joint §§2–3，复核算术增长量词、双尾和未覆盖边界。"
+  ],
+  "parent_closed": false
+}

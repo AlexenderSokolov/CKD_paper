@@ -1,0 +1,47 @@
+{
+  "reviewer": "/root/eq08",
+  "role": "equation",
+  "authors": [
+    "/root/geometry08"
+  ],
+  "non_author": true,
+  "question_id": [
+    "B3.3-universal",
+    "B3.3-paths",
+    "BP.2"
+  ],
+  "question_sha256": {
+    "B3.3-universal": "3d003ec22cbfb9d3a729f3c676b6c9029aac6f397fbe7f35bca73ed201190ae1",
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+    "BP.2": "222df52f488cfc78d13573773f54067fa42a01a7887342b1318b242fbf27f734"
+  },
+  "proof_path": "outputs/continuation_20261209/run08/resonant/ideal_localization_v01.md",
+  "proof_sha256": "e409e7f032d32dfe322f373beec7b6d60c4a1d7b04ecde41f90a77733a243382",
+  "manifest_path": "outputs/continuation_20261209/run08/resonant/manifest.json",
+  "manifest_sha256": "a7b52639605e8a3d5e802bfc71a955eac4d5d5d1a4112cf428c8ce56124a9957",
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/run08/resonant/ideal_localization_v01.md": "e409e7f032d32dfe322f373beec7b6d60c4a1d7b04ecde41f90a77733a243382",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "templates/CLOSURE_LEDGER.json": "d4f8dd4f02c17b976bea561f0e9bbedd9562677a12aca637ad3f88ebe63505ce",
+    "outputs/continuation_20261209/run08/joint/manifest.json": "997afb73698a2c5406b7e8bf662ca17d8ce90003ab112483b8f1ba62c1b306d9",
+    "outputs/continuation_20261209/run08/joint/finite_drive_v01.md": "4923c1b96a6d141e2948855b8e7a645be3199bf3de1eefc519ed794e97e71437",
+    "outputs/continuation_20261209/run07/integration/remaining.json": "c523c42447a62f01ddc77e1222cb784565101b5c3e95a96ba64a4dfc9bee85cb"
+  },
+  "review_note": {
+    "path": "outputs/continuation_20261209/run08/reviews/resonant_equation.md",
+    "sha256": "b6e266ade799893643c9bccb873862e5fe7b56dcafaf52587fcaaad73ce447b6"
+  },
+  "verdict": "ACCEPT",
+  "scope": "全部固定紧致有限频闭包与实际 SPD 度量下 η_K≤C exp(−b√K)。由同版 joint 一般估计，双重对数小于 √k 的小 o 条件给全联合收敛，三重对数相应条件给发散的至多多对数路径收敛。",
+  "checks": [
+    "核对 Oka、Cartan B、Demailly 加权估计及实际使用条件。",
+    "重推分次模有限生成次数、关系提升、初项分割与两次有界逆。",
+    "核查解析核的 Artin–Rees 截断、平移中心的多项式代价和局部成员资格稳定性。",
+    "核查覆盖余链、加权下降及多项式 Fock 闭包。",
+    "逐式复核边界轨道的平移对称、横向切片和有界同时解为零。",
+    "验证 Fourier 短词正交、共振合并、归一平移极限与真实导数配对。",
+    "重算系数预算、算术截断与真实 matched row 联合量词。"
+  ],
+  "parent_closed": false
+}

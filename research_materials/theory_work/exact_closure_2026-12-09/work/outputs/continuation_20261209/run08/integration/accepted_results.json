@@ -1,0 +1,315 @@
+{
+  "checkpoint": 8,
+  "baseline_commit": "60547ff67f63c340f4be9db13cbd7e22ab9515b2",
+  "project_status": "INCOMPLETE",
+  "original_contracts": 62,
+  "accepted_original": 53,
+  "pending": [
+    "A-L2.3",
+    "B3.3-paths",
+    "B3.3-universal",
+    "B3.4",
+    "B3.6",
+    "BP.2",
+    "I0.1",
+    "I0.2",
+    "I0.3"
+  ],
+  "new_parent_closures": 0,
+  "accepted_scoped_packets": 8,
+  "independent_receipts_checked": 16,
+  "unique_bound_files_checked": 125,
+  "independent_scope_audit": {
+    "path": "outputs/continuation_20261209/run08/integration/scope_audit.md",
+    "sha256": "8146e90ffcc61ad4df0487f78bd8c0abc5670e0aa8118f672026e65a99e0ffd2"
+  },
+  "remaining": {
+    "path": "outputs/continuation_20261209/run08/integration/remaining.json",
+    "sha256": "b0cdbba25716a3aa97fbb850636b62dce2f97f025de37f41ac5b99b620477288"
+  },
+  "corrections": {
+    "path": "outputs/continuation_20261209/run08/integration/erratum.md",
+    "sha256": "e1253d47b5458ff6bf12300970369322fa3e4c72791a79aaa78d0c2b17401832"
+  },
+  "supplemental_test": {
+    "path": "outputs/continuation_20261209/run08/integration/check_tail.py",
+    "sha256": "2f1fc560a90947c71ddfbcf2a152bbd3fcb70266b91cfdcefa1dd886ba081288"
+  },
+  "packets": {
+    "crossing": {
+      "authors": [
+        "/root"
+      ],
+      "question_sha256": {
+        "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+        "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+        "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+      },
+      "manifest": {
+        "path": "outputs/continuation_20261209/run08/crossing/manifest.json",
+        "sha256": "3b36f4b5f3b6597bbaa2590cf581799262ee6888e51524249f5ffa8cad56523c"
+      },
+      "proof": {
+        "path": "outputs/continuation_20261209/run08/crossing/last_crossing_v01.md",
+        "sha256": "e2980e7de7d033626dce1ef8c25fd7593e6440e06c3b97c730baebab6e3e7dda"
+      },
+      "review_records": [
+        {
+          "path": "outputs/continuation_20261209/run08/reviews/crossing_equation.json",
+          "sha256": "8a46a55c4dd5a88da9c0c259eb1871360bd1ce91bab97765c934cc1a28857912",
+          "role": "equation",
+          "reviewer": "/root/eq08",
+          "scope": "固定真实非零物理标签、任意实际 SPD 度量与算术、每个指定初相和分量，固定 c>0、1/2<β<1 的 source 取整幂路径有最大对数上极限 1。0<β<1 若上极限较小则各标量入口满足 (2)。保留零标签分支及未判域。"
+        },
+        {
+          "path": "outputs/continuation_20261209/run08/reviews/crossing_adversarial.json",
+          "sha256": "46c0f91ab0c2e2391ca7fc6d76b979535f06c4830968df0ace80e6c0e7fc5380",
+          "role": "adversarial",
+          "reviewer": "/root/adv08",
+          "scope": "固定真实 source、实际正定度量、任意算术和每个指定初相，对非恒零标签，固定 c>0 与 1/2<β<1 的规定幂调度具有归一化对数上极限 1。对任意 0<β<1，上极限小于 1 则每个标量入口满足式 (2)。"
+        }
+      ],
+      "parent_closed": false
+    },
+    "source": {
+      "authors": [
+        "/root/source08"
+      ],
+      "question_sha256": {
+        "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+        "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+        "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+      },
+      "manifest": {
+        "path": "outputs/continuation_20261209/run08/source/manifest.json",
+        "sha256": "29c2649e7ca7a1f1d0c3a6cd35378e97418ffa935185fd5cd230d34240572327"
+      },
+      "proof": {
+        "path": "outputs/continuation_20261209/run08/source/clustered_plateaus_v01.md",
+        "sha256": "12db80bdef32bf2441c76ffd9100022de485e7f41e55fe1f9662ce029a8bd753"
+      },
+      "review_records": [
+        {
+          "path": "outputs/continuation_20261209/run08/reviews/source_equation.json",
+          "sha256": "8da1e5c8418f44004ea05d82ee51272ceb0172ac5af139553b3a021c508bcae0",
+          "role": "equation",
+          "reviewer": "/root/eq08",
+          "scope": "任意实际正定 G、每个指定相位与分量的真实非零 source，在 0<β<1/[1+(r+1)(r+2)/2] 无算术限制，或在 0<β<1/2 且 (3) 成立时，对数上极限介于 (1−2β)/(1−β) 与 1 之间。"
+        },
+        {
+          "path": "outputs/continuation_20261209/run08/reviews/source_adversarial.json",
+          "sha256": "fbe8d23ace0abda6ff12d7aa597f65911c0bb702c042a482c3ff0c9cc0d9fb20",
+          "role": "adversarial",
+          "reviewer": "/root/adv08",
+          "scope": "固定真实 source、实际正定度量和每个指定初相，连续秩 r、任意算术且 0<β<1/(1+(r+1)(r+2)/2)，或满足式 (3) 且 0<β<1/2 时，非零标签的归一化对数上极限在 [(1−2β)/(1−β),1]。"
+        }
+      ],
+      "parent_closed": false
+    },
+    "joint": {
+      "authors": [
+        "/root/joint08"
+      ],
+      "question_sha256": {
+        "B3.3-universal": "3d003ec22cbfb9d3a729f3c676b6c9029aac6f397fbe7f35bca73ed201190ae1",
+        "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+        "BP.2": "222df52f488cfc78d13573773f54067fa42a01a7887342b1318b242fbf27f734"
+      },
+      "manifest": {
+        "path": "outputs/continuation_20261209/run08/joint/manifest.json",
+        "sha256": "997afb73698a2c5406b7e8bf662ca17d8ce90003ab112483b8f1ba62c1b306d9"
+      },
+      "proof": {
+        "path": "outputs/continuation_20261209/run08/joint/finite_drive_v01.md",
+        "sha256": "4923c1b96a6d141e2948855b8e7a645be3199bf3de1eefc519ed794e97e71437"
+      },
+      "review_records": [
+        {
+          "path": "outputs/continuation_20261209/run08/reviews/joint_equation.json",
+          "sha256": "712cb60a0f9c9097c49e3d214eaf81c64e310c8ef7a3a919c42ca335bfd6347e",
+          "role": "equation",
+          "reviewer": "/root/eq08",
+          "scope": "任意实际 G 的有限合成比较 (6)、中段估计 (9)。分离椭圆、规定耦合圆在 (1) 下 matched row 全联合收敛，(2) 下发散的至多多对数层数收敛。"
+        },
+        {
+          "path": "outputs/continuation_20261209/run08/reviews/joint_adversarial.json",
+          "sha256": "6ef4d1e92c9b228ab6f807d7877260fe92ee3dbf4f23a1be5dfe06699675309d",
+          "role": "adversarial",
+          "reviewer": "/root/adv08",
+          "scope": "实际 matched row 的中频段比较式 (6)、(9) 适用于任意固定实际正定度量。分离椭圆及指定满二环面耦合圆两类满足 (1) 时有任意联合尾，满足 (2) 时有发散多对数深度路径。"
+        }
+      ],
+      "parent_closed": false
+    },
+    "frame": {
+      "authors": [
+        "/root"
+      ],
+      "question_sha256": {
+        "B3.3-universal": "3d003ec22cbfb9d3a729f3c676b6c9029aac6f397fbe7f35bca73ed201190ae1",
+        "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+        "BP.2": "222df52f488cfc78d13573773f54067fa42a01a7887342b1318b242fbf27f734"
+      },
+      "manifest": {
+        "path": "outputs/continuation_20261209/run08/frame/manifest.json",
+        "sha256": "26ac4245bfe3088a22a9b021e6f1f83bd9c992db02074337e9a330cf1e6c7cd4"
+      },
+      "proof": {
+        "path": "outputs/continuation_20261209/run08/frame/complex_orbit_v01.md",
+        "sha256": "19b6612bd15dd5f17d2d4028541a2408006c7719611aa40899da8a84f710f6e7"
+      },
+      "review_records": [
+        {
+          "path": "outputs/continuation_20261209/run08/reviews/frame_equation.json",
+          "sha256": "553350676c4813dcde355cc0c45a2c7fe49f1a8ec0adcedd26e9ab965b996abc",
+          "role": "equation",
+          "reviewer": "/root/eq08",
+          "scope": "实际满乘积相位环面可含独立符号、静态分量及任意 SPD 混合度量。η_K≤C exp(−b√K)，在 (2) 下 matched row 全联合收敛，在文中三重对数条件下所有发散的至多多对数层数收敛。"
+        },
+        {
+          "path": "outputs/continuation_20261209/run08/reviews/frame_adversarial.json",
+          "sha256": "3bace57706d5874e284a8bb068f6ac9b99d89bd6809c329e415f5d3d2e98695c",
+          "role": "adversarial",
+          "reviewer": "/root/adv08",
+          "scope": "满独立环面、可选独立符号和静态项的真实匹配行系统，任意固定实际正定度量。接受 η_K≤C exp(−b√K) 及相应的双重对数联合尾和三重对数多对数路径充分条件。"
+        }
+      ],
+      "parent_closed": false
+    },
+    "resonant": {
+      "authors": [
+        "/root/geometry08"
+      ],
+      "question_sha256": {
+        "B3.3-universal": "3d003ec22cbfb9d3a729f3c676b6c9029aac6f397fbe7f35bca73ed201190ae1",
+        "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+        "BP.2": "222df52f488cfc78d13573773f54067fa42a01a7887342b1318b242fbf27f734"
+      },
+      "manifest": {
+        "path": "outputs/continuation_20261209/run08/resonant/manifest.json",
+        "sha256": "a7b52639605e8a3d5e802bfc71a955eac4d5d5d1a4112cf428c8ce56124a9957"
+      },
+      "proof": {
+        "path": "outputs/continuation_20261209/run08/resonant/ideal_localization_v01.md",
+        "sha256": "e409e7f032d32dfe322f373beec7b6d60c4a1d7b04ecde41f90a77733a243382"
+      },
+      "review_records": [
+        {
+          "path": "outputs/continuation_20261209/run08/reviews/resonant_equation.json",
+          "sha256": "1853182e5039e95675956219e7c656227b419f72c432a12fd8ce36a2fd3082c9",
+          "role": "equation",
+          "reviewer": "/root/eq08",
+          "scope": "全部固定紧致有限频闭包与实际 SPD 度量下 η_K≤C exp(−b√K)。由同版 joint 一般估计，双重对数小于 √k 的小 o 条件给全联合收敛，三重对数相应条件给发散的至多多对数路径收敛。"
+        },
+        {
+          "path": "outputs/continuation_20261209/run08/reviews/resonant_adversarial.json",
+          "sha256": "32444d96eb180b08b7e371f0b45aba4d4aa2f590d7659a231916ca69f33ba803",
+          "role": "adversarial",
+          "reviewer": "/root/adv08",
+          "scope": "固定真实紧致有限频 AR(2) 的全部角色关系和任意实际正定度量，有限合成 η_K≤C exp(−b√K)。合用 joint §§1–3 时，双重对数条件保证全联合尾，三重对数条件保证发散多对数路径。"
+        }
+      ],
+      "parent_closed": false
+    },
+    "arithmetic": {
+      "authors": [
+        "/root/arith08"
+      ],
+      "question_sha256": {
+        "A-L2.3": "545349d87ac7d7d684c7562995c7007311256c317bdc3f04c5cce6ce44787fd5"
+      },
+      "manifest": {
+        "path": "outputs/continuation_20261209/run08/arithmetic/manifest.json",
+        "sha256": "f2e1ace9dc9e812566e023b65b7d55964fc056160eb8a5cf83ebb3ceb6729861"
+      },
+      "proof": {
+        "path": "outputs/continuation_20261209/run08/arithmetic/critical_primitive_v01.md",
+        "sha256": "340849125c8f388bc1e3a41e4436c967a81f7e00f055be6a044884f2991db43e"
+      },
+      "review_records": [
+        {
+          "path": "outputs/continuation_20261209/run08/reviews/arithmetic_equation.json",
+          "sha256": "93a0229747254bb0767af28bc6d70101205f23ddc5f7fad681b52c6b7853c76f",
+          "role": "equation",
+          "reviewer": "/root/eq08",
+          "scope": "A-L2.3.CRITICAL-PRIMITIVE 的算术前几何充要条件和指数 2 局部本原逼近。满足 (1) 的冻结族含单点半径，全部大整数上归一化及绝对可见平方 HS 上确界同为 M_N^4/N 阶。"
+        },
+        {
+          "path": "outputs/continuation_20261209/run08/reviews/arithmetic_adversarial.json",
+          "sha256": "627644707add7738312593c509b876656d94e7589a9dfe8bdc7d159e51ffd750",
+          "role": "adversarial",
+          "reviewer": "/root/adv08",
+          "scope": "A-L2.3.CRITICAL-PRIMITIVE。接受式 (15) 无算术常数前的几何充要判据、方形内式 (3) 与 0<κ≤2^(−6E−34) 的 σ=2 冻结族全大整数匹配阶，含单点半径。"
+        }
+      ],
+      "parent_closed": false
+    },
+    "tail": {
+      "authors": [
+        "/root"
+      ],
+      "question_sha256": {
+        "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+        "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+      },
+      "manifest": {
+        "path": "outputs/continuation_20261209/run08/tail/manifest.json",
+        "sha256": "d6758acdd4738fe5432c3e1b04f78f7d1c0a1e3f1a863e4cf6fa759997999d11"
+      },
+      "proof": {
+        "path": "outputs/continuation_20261209/run08/tail/finite_depth_v01.md",
+        "sha256": "d67bb3cb88535bf7cc9e185dcac65c6982c55cb8667835dcb3c1e2e50abefbff"
+      },
+      "review_records": [
+        {
+          "path": "outputs/continuation_20261209/run08/reviews/tail_equation.json",
+          "sha256": "690de60cb6873618209258abbb0e2a9556dd8a14ec273678a4310122c5e74fa2",
+          "role": "equation",
+          "reviewer": "/root/eq08",
+          "scope": "固定非恒定真实轨道、任意实际 G 与算术的 source 临界密度带，同前缀相邻两层与全深度尾可比。满足所列容差条件时最小全尾层数误差 O(1)，在双有界偏差下接受奇偶阶固定容差修正。"
+        },
+        {
+          "path": "outputs/continuation_20261209/run08/reviews/tail_adversarial.json",
+          "sha256": "d4ac522e024b8cbd22f1d5135a5c2683843778b5e2232b439d6c9b3d22333aca",
+          "role": "adversarial",
+          "reviewer": "/root/adv08",
+          "scope": "固定非恒定轨道、非零真标签、任意实际 SPD 与算术的 source，同前缀相邻两层及全深层暂态量级，满足稿内门槛时全尾最小层数的 O(1) 定位，双偏差有界时固定容差的奇偶修正。"
+        }
+      ],
+      "parent_closed": false
+    },
+    "spectral": {
+      "authors": [
+        "/root"
+      ],
+      "question_sha256": {
+        "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+      },
+      "manifest": {
+        "path": "outputs/continuation_20261209/run08/spectral/manifest.json",
+        "sha256": "5556d5bdc777a7315c788034ede4c83a14e6e0232a11a29a0fbe6f766462bbf9"
+      },
+      "proof": {
+        "path": "outputs/continuation_20261209/run08/spectral/log_envelope_v01.md",
+        "sha256": "b4ea3380e3e201cc8bccc13feed79857ffb306c8ba5642179a4e937fe731f3d9"
+      },
+      "review_records": [
+        {
+          "path": "outputs/continuation_20261209/run08/reviews/spectral_equation.json",
+          "sha256": "74d8cedc1c5cac13df6cebf50b43470f8fe4ed3e08ccdb9e2861624a07bb55f4",
+          "role": "equation",
+          "reviewer": "/root/eq08",
+          "scope": "B3.6 的固定立方双频第一坐标及 Euclidean 物理窗口。接收 (1) 全晚期整数上界、(2) 各 a>u∞ 的子列障碍和 (3) 第一坐标全部 ε>0 的逆矩发散。不含匹配指数和端点。"
+        },
+        {
+          "path": "outputs/continuation_20261209/run08/reviews/spectral_adversarial.json",
+          "sha256": "d6e14d47acb57fc07151036ec15d304cfe53d338f5433ae9c3b226f08d323562",
+          "role": "adversarial",
+          "reviewer": "/root/adv08",
+          "scope": "B3.6 固定立方双频系统的实际 matched row 对数深度半窗。接受全充分大整数上界、每个 a>½ log(9/2) 的子列下侧障碍、第一坐标所有大于二阶的逆谱矩发散。"
+        }
+      ],
+      "parent_closed": false
+    }
+  }
+}

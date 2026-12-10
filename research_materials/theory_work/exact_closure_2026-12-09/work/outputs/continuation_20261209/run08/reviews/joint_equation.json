@@ -1,0 +1,52 @@
+{
+  "reviewer": "/root/eq08",
+  "role": "equation",
+  "authors": [
+    "/root/joint08"
+  ],
+  "non_author": true,
+  "question_id": [
+    "B3.3-universal",
+    "B3.3-paths",
+    "BP.2"
+  ],
+  "question_sha256": {
+    "B3.3-universal": "3d003ec22cbfb9d3a729f3c676b6c9029aac6f397fbe7f35bca73ed201190ae1",
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+    "BP.2": "222df52f488cfc78d13573773f54067fa42a01a7887342b1318b242fbf27f734"
+  },
+  "proof_path": "outputs/continuation_20261209/run08/joint/finite_drive_v01.md",
+  "proof_sha256": "4923c1b96a6d141e2948855b8e7a645be3199bf3de1eefc519ed794e97e71437",
+  "manifest_path": "outputs/continuation_20261209/run08/joint/manifest.json",
+  "manifest_sha256": "997afb73698a2c5406b7e8bf662ca17d8ce90003ab112483b8f1ba62c1b306d9",
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/run08/joint/finite_drive_v01.md": "4923c1b96a6d141e2948855b8e7a645be3199bf3de1eefc519ed794e97e71437",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "templates/CLOSURE_LEDGER.json": "d4f8dd4f02c17b976bea561f0e9bbedd9562677a12aca637ad3f88ebe63505ce",
+    "outputs/theory/B3_metric_prefix_to_terminal.md": "6e0b0105dfed16a085addc8bc1ac4b26f6c6b5c211af03dcb74d30a550bf99b0",
+    "outputs/theory/B3_matchedrow_residual_stability.md": "004f45ef46a3caa992dd04673ce3b791a1877f1d82e09f8223b2a34a0b5e9b96",
+    "outputs/continuation_20261209/Buniform/outer_shell_v01.md": "63149ff28c31834c1267dfa8938e5580833756d7c3b3e3764223cc3a922e324b",
+    "outputs/continuation_20261209/Buniform/deep_loglog_v01.md": "7fa726068ab65ff8005902d41f78ddab693dd8ee113437a6180f85bf08f21716",
+    "outputs/continuation_20261209/Buniversal_finish/signed_linear_tail_v01.md": "2a6eb6238601ff4f05ce4e1b2ae0dee2cf25aa8d067b8b5150e5282a4b0a2718",
+    "outputs/continuation_20261209/Bjoint_stability/imaginary_axis_drive_v01.md": "a3454fac251428430378f8e0daa902398ebbf3ca6cc3128ac53b2cf7deda30d3",
+    "outputs/continuation_20261209/run07/joint/truncated_discrepancy_v01.md": "27f8ce564bdf2ac1094c78291f4978021508d7a239bf8270c0f5974c4b9ae498",
+    "outputs/theory/B3_general_metric_resolvent_high_frequency.md": "b073434c30a6fa31bc51d573bfb19a17f68f1914e5164054ead409774fd088c3",
+    "outputs/theory/B3_general_metric_cross_block.md": "60df4a5eedbe4f8eb36b5b0c058c573679d41484832292f23ba8017ca80d3740"
+  },
+  "review_note": {
+    "path": "outputs/continuation_20261209/run08/reviews/joint_equation.md",
+    "sha256": "94dd5c52f6badb2d6b879e84a4c4ab36f0a24d7f8f0cbf44fd3fa743c5da4eb3"
+  },
+  "verdict": "ACCEPT",
+  "scope": "任意实际 G 的有限合成比较 (6)、中段估计 (9)。分离椭圆、规定耦合圆在 (1) 下 matched row 全联合收敛，(2) 下发散的至多多对数层数收敛。",
+  "checks": [
+    "核对实际查询、两头共用分母、驱动导数及有序递推。",
+    "重推 Fourier 截尾和特征空间有限合成，检查静态、符号与商词长。",
+    "重算比较状态、真实分母差和有序积 Abel 变差。",
+    "逐一核对外段、深层、中心段、连接段及真实固定点修正的旧结果。",
+    "验证两类未加权 Gram 的带权逆及传至实际特征空间的误差，纠正旧依赖一个冗余等号。",
+    "检查双重与三重对数充分条件、任意联合尾及未覆盖域。"
+  ],
+  "parent_closed": false
+}
