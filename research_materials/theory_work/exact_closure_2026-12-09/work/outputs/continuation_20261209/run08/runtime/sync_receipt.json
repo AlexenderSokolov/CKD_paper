@@ -1,0 +1,88 @@
+{
+  "checkpoint": 8,
+  "recorded_at": "2026-12-10T15:34:39.858068+08:00",
+  "repository": "https://github.com/AlexenderSokolov/CKD_paper",
+  "baseline_commit": "60547ff67f63c340f4be9db13cbd7e22ab9515b2",
+  "content_commit": "1f7ef3a262bcf864183a1f2879a49db5c077633a",
+  "content_tree": "0ec5f2eb2abad5a9fd11952d66a420fa7fc16004",
+  "remote_refs_at_content_readback": {
+    "main": "1f7ef3a262bcf864183a1f2879a49db5c077633a",
+    "research/continuation-20261210": "1f7ef3a262bcf864183a1f2879a49db5c077633a"
+  },
+  "publication": "Non-forced expected-head fast-forwards to the existing public destination, with independent Git fetch, ls-remote and tree comparison. Repository visibility unchanged.",
+  "clean_remote_export_sha256": "bc533c4ad65bafa6daaec0fc7fc258f95e85f5d1b3b4228e4be42cd7312a8f5e",
+  "clean_replay": {
+    "path": "outputs/continuation_20261209/run08/runtime/clean_replay.json",
+    "sha256": "e9bbe578fbd9613f9e4f632d984be4ed56c47bf40c6929dcae32f57c2236dd58"
+  },
+  "accepted_results": {
+    "path": "outputs/continuation_20261209/run08/integration/accepted_results.json",
+    "sha256": "ef67f127633236082f46d05d38d5e09fbdea24a0cb1f622403ce400ae35d6589"
+  },
+  "scoped_packets": 8,
+  "independent_mathematical_receipts": 16,
+  "bound_files": 125,
+  "finite_checks": {
+    "identities": 350,
+    "scope": "finite positive-edge combinatorics only",
+    "suffix_bounds": 840,
+    "tail": {
+      "hermite_degrees": 17,
+      "periodic_identities": 800,
+      "scope": "finite algebra only"
+    },
+    "tube_sha256": "009150e3f48424d5943e66f97c2d8415b607ea263fc93a54b98deca139f6cd32"
+  },
+  "prior_replay": {
+    "scripts": 14,
+    "certificates": 20
+  },
+  "notion": {
+    "url": "https://app.notion.com/p/431b41f6f15281658890d79fc5cca788",
+    "title": "📐 2026-12-10｜CKD 续研检查点 8（全尾深度、联合收敛与谱包络，原题 53/62）",
+    "section": {
+      "path": "outputs/continuation_20261209/run08/runtime/notion_section.md",
+      "sha256": "c71129f7556c84a098b1775a7e69499db786ed48a91adb8c0ae936bb72cb3552"
+    },
+    "content_update_acknowledged": true,
+    "title_update_acknowledged": true,
+    "warnings_returned": false,
+    "historical_results_retained": true
+  },
+  "resolved_scope": [
+    "S-TAIL-FIXED"
+  ],
+  "accepted_original": 53,
+  "total_original": 62,
+  "project_status": "INCOMPLETE",
+  "pending": [
+    "A-L2.3",
+    "B3.3-paths",
+    "B3.3-universal",
+    "B3.4",
+    "B3.6",
+    "BP.2",
+    "I0.1",
+    "I0.2",
+    "I0.3"
+  ],
+  "new_parent_closures": 0,
+  "final_I0_claimed": false,
+  "background_execution_claimed": false,
+  "execution": {
+    "authors": [
+      "/root",
+      "/root/arith08",
+      "/root/geometry08",
+      "/root/joint08",
+      "/root/source08"
+    ],
+    "reviewers": [
+      "/root/eq08",
+      "/root/adv08"
+    ],
+    "scope_auditor": "/root/scope08",
+    "maximum_concurrent_slots": 4
+  },
+  "notice": "This record is about the content commit only. It does not contain its own later enclosing commit hash. Reviewed bytes, including Markdown line breaks, are preserved."
+}
