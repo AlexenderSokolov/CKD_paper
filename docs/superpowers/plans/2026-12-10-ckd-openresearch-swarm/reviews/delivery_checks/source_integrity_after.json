@@ -1,0 +1,56 @@
+{
+  "source_math_files": 1792,
+  "source_math_bytes": 21406644,
+  "source_math_changes_during_review": [],
+  "math_files_compared_to_baseline_commit": 1792,
+  "baseline_git_blob_mismatches": [],
+  "manifest_source_changes_since_candidate_export": [],
+  "math_git_diff": "",
+  "source_git_status": " M .gitattributes\n M AGENTS.md\n M START_HERE.md\n M docs/CKD_GitHub_Start_Prompt_2026-12-10.md\n?? OPENRESEARCH_START_HERE.md\n?? docs/superpowers/\n",
+  "tool_sha256": {
+    "build_manifest.py": "908c97c9e8765492a967f289befed96b990327a8007f2d8f62690f82a3bf4daa",
+    "build_metadata.py": "abde954c51d51143bb285b5a267773ab9dc076ce5cecde9429c0072933753eb8",
+    "export_handoff.py": "3bccad1bac98c2c2e80bd9e94f6331a7fca7729f91f36d7e1e63c736af83978c",
+    "verify_handoff.py": "5dfebae5454078a7bf5aa27f60c77e08b3e32ca24e879267bc95ed607806c67f"
+  },
+  "python_310_ast_parse": "PASS",
+  "top_level_imports": {
+    "build_manifest.py": [
+      "__future__",
+      "hashlib",
+      "json",
+      "pathlib",
+      "subprocess"
+    ],
+    "build_metadata.py": [
+      "__future__",
+      "hashlib",
+      "json",
+      "pathlib",
+      "re"
+    ],
+    "export_handoff.py": [
+      "__future__",
+      "argparse",
+      "hashlib",
+      "json",
+      "os",
+      "pathlib",
+      "subprocess",
+      "sys",
+      "zipfile"
+    ],
+    "verify_handoff.py": [
+      "__future__",
+      "argparse",
+      "hashlib",
+      "json",
+      "os",
+      "pathlib",
+      "subprocess",
+      "sys"
+    ]
+  },
+  "longest_relative_path_characters": 212,
+  "longest_archive_member_characters": 246
+}

@@ -1,0 +1,9 @@
+{
+  "python": "Python 3.12.16",
+  "source_math_files": 1792,
+  "source_math_bytes": 21406644,
+  "manifest_files": 1847,
+  "manifest_bytes": 22967282,
+  "README_in_manifest": false,
+  "git_status": " M .gitattributes\n M AGENTS.md\n M START_HERE.md\n M docs/CKD_GitHub_Start_Prompt_2026-12-10.md\n?? OPENRESEARCH_START_HERE.md\n?? docs/superpowers/\n"
+}

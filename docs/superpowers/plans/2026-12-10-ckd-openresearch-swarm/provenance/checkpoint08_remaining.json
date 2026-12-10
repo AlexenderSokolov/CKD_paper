@@ -1,0 +1,334 @@
+{
+  "as_of": "2026-12-10",
+  "timezone": "Asia/Shanghai",
+  "original_parent_count": 62,
+  "accepted_parent_count": 53,
+  "new_scoped_packets_this_checkpoint": 8,
+  "new_parent_closures_this_checkpoint": 0,
+  "research_complete": false,
+  "no_new_contract_obligations": true,
+  "do_not_reopen": [
+    "A3.4",
+    "BP.3",
+    "Q-EDGE",
+    "S-LINE-POS",
+    "S-LOG-FIXED"
+  ],
+  "atomic_items": [
+    {
+      "id": "A-ENDPOINT",
+      "parents": [
+        "A-L2.3"
+      ],
+      "status": "OPEN",
+      "exact_remaining_or_accepted_scope": "固定根式普通端点常数正负未决。已建立 lambda_s^2/16<=lambda_d<=2sqrt(lambda_s) 与同时 Pell 余量 liminf 精确判据；零端点可推出该具体对的 Littlewood 结论，但未证反向等价，也未决定常数。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/ASHARP_ENDPOINT_ACCEPTANCE.json",
+        "outputs/continuation_20261209/integration/A_ENDPOINT_PELL_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "A-VALLEY",
+      "parents": [
+        "A-L2.3"
+      ],
+      "status": "OPEN",
+      "exact_remaining_or_accepted_scope": "同一个固定根式的准确下对数指数仍在[3/2,2]；全充分大整数下界已改善到 M_N^(3/2)/(log M_N)^2。一般固定非空族的 sigma 分段下界另有精确正文。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/ASHARP_CURVED_MASS_ACCEPTANCE.json",
+        "outputs/continuation_20261209/integration/A_CONE_VALLEY_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "A-FAMILY",
+      "parents": [
+        "A-L2.3"
+      ],
+      "status": "PARTIAL",
+      "exact_remaining_or_accepted_scope": "σ>2 沿用第七轮内域严格见证。第八轮给出算术约束前容纳独立对的几何充要条件。σ=2、容许内域方块半径 2^(1−m)、m≥4、0<κ≤2^(−6(52+4m)−34) 时，允许单点半径，充分大整数 N 的平方误差族最坏率 M_N^4/N。未覆盖的共同常数及极值边界仍开放。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/AFAMILY_GENERAL_SIGMA_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/AFAMILY_SIGMA2_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/run07/integration/accepted_results.json",
+        "outputs/continuation_20261209/run08/integration/accepted_results.json"
+      ]
+    },
+    {
+      "id": "M-ALL",
+      "parents": [
+        "B3.3-universal"
+      ],
+      "status": "OPEN",
+      "exact_remaining_or_accepted_scope": "全部固定实际正定度量和共振关系，log log(e+D(k))=o(√k) 已充分，两类特殊度量可用 o(k)。保留旧充分域。尚缺其外任意算术的一致尾或一个合法固定系统与明确的无界违例路径。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/BJOINT_BOUNDARY_RESPONSE_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/BJOINT_TERMINAL_LAYER_MEANS_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/BJOINT_LAYER_MODULUS_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/BJOINT_CONTINUOUS_DEPTH_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/B_JOINT_LYAPUNOV_FACTORIZATION_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/B_JOINT_PHYSICAL_TANGENT_DRIVE_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/run07/integration/accepted_results.json",
+        "outputs/continuation_20261209/run08/integration/accepted_results.json"
+      ]
+    },
+    {
+      "id": "M-PATHS",
+      "parents": [
+        "B3.3-paths"
+      ],
+      "status": "PARTIAL",
+      "exact_remaining_or_accepted_scope": "任意固定 G 和共振关系，log log log(e^e+D(k))=o(√k) 覆盖全部发散且至多多对数深度。两类特殊度量可用 o(k)。M-ALL 新充分域同时含所有幂路径。原取整对数及幂路径在新旧域外和未判等号仍开放。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/BJOINT_TERMINAL_LAYER_MEANS_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/BJOINT_LAYER_MODULUS_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/BJOINT_CONTINUOUS_DEPTH_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/B_JOINT_LYAPUNOV_FACTORIZATION_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/B_JOINT_PHYSICAL_TANGENT_DRIVE_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/run07/integration/accepted_results.json",
+        "outputs/continuation_20261209/run08/integration/accepted_results.json"
+      ]
+    },
+    {
+      "id": "M-CONTINUOUS-COVARIANCE",
+      "parents": [
+        "B3.3-universal"
+      ],
+      "status": "UNPROVED_OPTIONAL_ROUTE",
+      "exact_remaining_or_accepted_scope": "指定连续深度末槽 C/T 为未证充分路线，必要性未证。旧12周期排除常数1的C全矩阵收缩；本轮一个固定无理圆进一步排除 C<=K AHA* 对任何有限K的全矩阵因子化。两者均未排除末槽C/T本身。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/BJOINT_CONTINUOUS_DEPTH_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/BJOINT_UNIT_LOEWNER_OBSTRUCTION_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/B_JOINT_LYAPUNOV_FACTORIZATION_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "M-J",
+      "parents": [
+        "B3.3-universal"
+      ],
+      "status": "UNPROVED_OPTIONAL_ROUTE",
+      "exact_remaining_or_accepted_scope": "夹层J有限为未证充分条件；不额外作为原合同必答项。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/BUNIVERSAL_CONDITIONAL_ACCEPTANCE.json"
+      ]
+    },
+    {
+      "id": "BP-DUHAMEL",
+      "parents": [
+        "BP.2"
+      ],
+      "status": "PARTIAL",
+      "exact_remaining_or_accepted_scope": "joint 式 (9) 给同轨道物理有序传播的中段积分定量界，resonant 给一般度量的有限合成误差 Ce^(−b√K)，特殊度量有 Ce^(−bK)。未覆盖域的完整强迫差比较与宣称紧性时的下界仍缺。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/BWINDOW_ACCEPTANCE.json",
+        "outputs/continuation_20261209/run07/integration/accepted_results.json",
+        "outputs/continuation_20261209/run08/integration/accepted_results.json"
+      ]
+    },
+    {
+      "id": "S-LOG-FIXED",
+      "parents": [
+        "B3.3-paths",
+        "B3.4",
+        "B3.6"
+      ],
+      "status": "RESOLVED_SCOPED",
+      "exact_remaining_or_accepted_scope": "任意实际 G、算术、指定初相和分量，真实标签非零时，任意非降发散且至多多对数调度有真实末槽 log 范数与 L log(T/L) 比的上极限 1。所有正对数斜率均不能最终满足固定容差。零标签恒零。旧逐槽发散子域保留。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/BSOURCE_SPARSE_DIVISORS_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/BSOURCE_ARBITRARY_ARITHMETIC_GENERIC_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/BSOURCE_ISOMETRIC_ALL_PHASES_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/B_SOURCE_PERRON_MEAN_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/B_SOURCE_PHYSICAL_SCHEDULE_OSCILLATION_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/run07/integration/accepted_results.json"
+      ]
+    },
+    {
+      "id": "S-POWER-FIXED",
+      "parents": [
+        "B3.3-paths",
+        "B3.4",
+        "B3.6"
+      ],
+      "status": "PARTIAL",
+      "exact_remaining_or_accepted_scope": "每个指定初相和分量，1/2<β<1 的真实对数比上极限为 1。β_r=1/[1+(r+1)(r+2)/2]，0<β<β_r 或符合 source 式 (3) 的 0<β<1/2 有下界 (1−2β)/(1−β)>0。任一标量入口违反 crossing 式 (2) 则上极限为 1。保留第七轮例外集及等距、有限闭包、非零 Perron 均值、稀疏除数、振荡等全部已判域。扣除以上后，β_r≤β≤1/2 未覆盖指定初相与分量的失败判定仍缺。秩一旧判定保留 β<1/3。仅有正下界的域不声称精确指数。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/BSOURCE_ALL_SUBLINEAR_WEAK_METRIC_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/BSOURCE_GENERIC_PHASE_ALL_POWERS_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/BSOURCE_ARBITRARY_ARITHMETIC_GENERIC_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/BSOURCE_ISOMETRIC_ALL_PHASES_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/BSOURCE_FINITE_ALL_METRICS_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/B_SOURCE_PERRON_MEAN_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/B_SOURCE_PHYSICAL_SCHEDULE_OSCILLATION_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/run07/integration/accepted_results.json",
+        "outputs/continuation_20261209/run08/integration/accepted_results.json"
+      ]
+    },
+    {
+      "id": "S-LINE-POS",
+      "parents": [
+        "B3.3-paths",
+        "B3.4",
+        "B3.6"
+      ],
+      "status": "RESOLVED_SCOPED",
+      "exact_remaining_or_accepted_scope": "所有正压力线性斜率包括混合闭包入口零点，已有有界间隔全指数坏槽。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/BSOURCE_LINEAR_RENEWAL_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "S-LINE-CRITICAL",
+      "parents": [
+        "B3.3-paths",
+        "B3.4",
+        "B3.6"
+      ],
+      "status": "CRITERION_AND_COUNTEREXAMPLES_PROVED",
+      "exact_remaining_or_accepted_scope": "全部入口阶数有一般充要测试；次指数逆除数每槽成功，秩一有成功子列，固定DC/零DC Liouville例有零liminf和无限limsup；更具体个体判定不冒充已得。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/BSOURCE_CRITICAL_SADDLE_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/BSOURCE_CRITICAL_LIOUVILLE_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/BSOURCE_CRITICAL_ZERO_DC_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "Q-EDGE",
+      "parents": [
+        "B3.6"
+      ],
+      "status": "RESOLVED_SCOPED",
+      "exact_remaining_or_accepted_scope": "原固定立方实际系统第一物理输出q*=1及逆三阶谱矩发散。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/BSPECTRAL_EDGE_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "Q-FINE-RATE",
+      "parents": [
+        "B3.6"
+      ],
+      "status": "PARTIAL",
+      "exact_remaining_or_accepted_scope": "固定立方系统每个对数深度半窗口，H=log log T / log log log T，现有上界 C(log T)^(-1/2) exp(−b√H)。每个 a>log(9/2)/2，(log T)exp(aH) E_c(T) 上极限无穷。下极限指数在 [1/2,1]，精确值与匹配双边率未定。第一输出不在 ran A^(1+ε) 对所有 ε>0 成立，ran A 端点未定。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/BSPECTRAL_EDGE_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/run08/integration/accepted_results.json"
+      ]
+    },
+    {
+      "id": "NECESSITY-GROWTH",
+      "parents": [
+        "B3.4",
+        "B3.6"
+      ],
+      "status": "PARTIAL",
+      "exact_remaining_or_accepted_scope": "保留旧固定前缀、matched row 固定正容差首达和精确终止分类。新增 source 非恒定轨道的全尾最小层数，见 S-TAIL-FIXED。未覆盖的首达、临界单层、贴近固定点误差的容差及两算法完整同精度必要和充分配对仍缺。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/BNECESSARY_MAIN_ACCEPTANCE.json",
+        "outputs/continuation_20261209/integration/BMATCHED_FIRST_HIT_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/BSOURCE_ISOMETRIC_ALL_PHASES_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/BSOURCE_FINITE_ALL_METRICS_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/B_MATCHED_FIXED_PREFIX_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/B_SOURCE_PERRON_MEAN_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/B_SOURCE_PHYSICAL_SCHEDULE_OSCILLATION_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/run07/integration/accepted_results.json",
+        "outputs/continuation_20261209/run08/integration/accepted_results.json"
+      ]
+    },
+    {
+      "id": "I-FINAL-COVERAGE",
+      "parents": [
+        "I0.1"
+      ],
+      "status": "OPEN",
+      "exact_remaining_or_accepted_scope": "六个数学父题完成后再作全量七卷终审。",
+      "evidence": []
+    },
+    {
+      "id": "I-FINAL-SYNC",
+      "parents": [
+        "I0.2"
+      ],
+      "status": "OPEN",
+      "exact_remaining_or_accepted_scope": "最终冻结内容的真实同步；阶段回执只证明阶段。",
+      "evidence": []
+    },
+    {
+      "id": "I-FINAL-RUNTIME",
+      "parents": [
+        "I0.3"
+      ],
+      "status": "OPEN",
+      "exact_remaining_or_accepted_scope": "最终研究活动/归档/干净复算/包外回执；本检查点不代替。",
+      "evidence": []
+    },
+    {
+      "id": "S-FINITE-POWER-ENTRANCE",
+      "parents": [
+        "B3.3-paths",
+        "B3.4",
+        "B3.6"
+      ],
+      "status": "REFUTED_OPTIONAL_ROUTE",
+      "exact_remaining_or_accepted_scope": "一个固定真实标量AR(2)、固定实际非等距G、固定Liouville频率和初相的真实入口有无穷正零点趋零。因此一般有限幂入口下界为假；不推出规定physical source路径成功或失败。不是新增原合同义务。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/B_SOURCE_PHYSICAL_ENTRANCE_ZEROS_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "M-FULL-FACTORIZATION",
+      "parents": [
+        "B3.3-universal",
+        "B3.3-paths"
+      ],
+      "status": "REFUTED_OPTIONAL_ROUTE",
+      "exact_remaining_or_accepted_scope": "同一个真实无理圆轨道否定对全部前缀的C<=K AHA*，即使K可依赖固定系统。仅否定该全驱动因子化，不关闭原joint真伪。不是新增原合同义务。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/B_JOINT_LYAPUNOV_FACTORIZATION_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "M-PHYSICAL-TANGENT-INTERFACE",
+      "parents": [
+        "B3.3-universal",
+        "B3.3-paths"
+      ],
+      "status": "EXACT_INTERFACE_POINTWISE_BOUND_OPEN",
+      "exact_remaining_or_accepted_scope": "P1-P5实际一次Fock目标与有序切向驱动身份已得；其一致时域末槽界尚未得。直接使用该路线是可选方法，不是额外合同义务。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/B_JOINT_PHYSICAL_TANGENT_DRIVE_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "S-PHYSICAL-OSCILLATION",
+      "parents": [
+        "B3.3-paths",
+        "B3.4",
+        "B3.6"
+      ],
+      "status": "RESOLVED_SCOPED",
+      "exact_remaining_or_accepted_scope": "指定标量非等距AR(2)族中，任意固定g∈(1/100,1/50)排除可数例外；频率/初相稠密Gδ子域的每个最终单系统在全部原log及次线性幂路径共有坏槽。预选可数条L→∞、L=o(T)调度各有任意准确返回与log limsup=1、liminf=-∞。非测度一、非每个系统、非不可数调度共有成功槽。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/B_SOURCE_PHYSICAL_SCHEDULE_OSCILLATION_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "S-TAIL-FIXED",
+      "parents": [
+        "B3.4",
+        "B3.6"
+      ],
+      "status": "RESOLVED_SCOPED",
+      "exact_remaining_or_accepted_scope": "非恒定轨道非零输出，任意固定 G 与算术，|log ε_T|=o(T) 且固定点误差=o(ε_T)，含任意固定正容差。同前缀全尾最少层数由正鞍点测试定位到 O(1)，首阶 c_*T。固定正容差且两项偏差有界时得到奇偶阶对数修正，含次指数逆除数。",
+      "evidence": [
+        "outputs/continuation_20261209/run08/integration/accepted_results.json"
+      ]
+    }
+  ],
+  "common_physical_scope": "All source divergence statements require true physical y(v)=Bz(v) not identically zero. Zero-output systems have exactly zero residual. The checkpoint05 actual-isometric theorem covers finite, connected, and finitely disconnected closures at every specified fixed phase without arithmetic assumptions; the checkpoint05 finite-orbit corollary permits arbitrary actual SPD metrics. Other older statements retain their own closure/arithmetic assumptions. No metric replacement or changing fixed system between bad slots is allowed. Run06的非零Perron均值域保留实际 Gaussian Haar 权重；零DC不等于零Perron均值。入口零点和因子化反例仅否定所指可选命题。",
+  "checkpoint": 8,
+  "previous_checkpoint_scoped_packets": 5,
+  "refuted_optional_routes": 2,
+  "review_registration_status": "SAME_VERSION_DUAL_NONAUTHOR_ACCEPTED_SCOPED_ONLY",
+  "independent_mathematical_receipts": 16
+}

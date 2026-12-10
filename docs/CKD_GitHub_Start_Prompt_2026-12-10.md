@@ -1,5 +1,7 @@
 # 从检查点五继续：在线研究执行入口
 
+> 历史启动词。当前已到检查点八，最新入口为根 `OPENRESEARCH_START_HERE.md`，请使用 [OpenResearch Swarm 启动提示词](superpowers/plans/2026-12-10-ckd-openresearch-swarm/05_START_PROMPT.md)。本页旧范围保留追溯，不作为本次任务分配依据。
+
 用户已经授权在 CKD_paper / ICML-transformer 中持续推进原精确无噪理论任务。本页继承原合同，不新增研究范围或审批步骤。
 
 ## 启动与核验

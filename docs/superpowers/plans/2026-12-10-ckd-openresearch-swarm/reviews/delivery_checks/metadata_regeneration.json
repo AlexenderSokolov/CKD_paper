@@ -1,0 +1,12 @@
+{
+  "exit_code": 0,
+  "stdout": "{\"pending_parents\": 9, \"tasks\": 8, \"math_streams\": 7, \"atoms\": 23}\n",
+  "stderr": "",
+  "all_regenerated_metadata_byte_identical": true,
+  "hashes": {
+    "TASKS.json": "e22e7c3b78d18cfb07d87321ecb5c30e3b7754f2c7b65884b1e257416ec13d74",
+    "original_pending_questions.json": "2e1c2676181e4d86bdba150588bb5444fb8056ac7d9d123dcf26ddb7378a3d67",
+    "checkpoint08_remaining.json": "b0cdbba25716a3aa97fbb850636b62dce2f97f025de37f41ac5b99b620477288",
+    "baseline.json": "b85ee9d39a59fd8c91fd7a005c48a146c7fabd864a34c42697e79bb1ad019de5"
+  }
+}

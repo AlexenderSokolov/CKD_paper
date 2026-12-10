@@ -1,0 +1,853 @@
+{
+  "schema_version": 1,
+  "math_baseline_commit": "25800133932bd1dd3bc45f2a898d972c6c9c2828",
+  "handoff_status": "PREPARED_NOT_STARTED",
+  "research_status": "INCOMPLETE",
+  "original_parent_count": 62,
+  "accepted_parent_count": 53,
+  "pending_parent_ids": [
+    "A-L2.3",
+    "BP.2",
+    "B3.3-paths",
+    "B3.3-universal",
+    "B3.4",
+    "B3.6",
+    "I0.1",
+    "I0.2",
+    "I0.3"
+  ],
+  "question_hashes": {
+    "A-L2.3": "545349d87ac7d7d684c7562995c7007311256c317bdc3f04c5cce6ce44787fd5",
+    "BP.2": "222df52f488cfc78d13573773f54067fa42a01a7887342b1318b242fbf27f734",
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+    "B3.3-universal": "3d003ec22cbfb9d3a729f3c676b6c9029aac6f397fbe7f35bca73ed201190ae1",
+    "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8",
+    "I0.1": "dbc2c2a7b2d3845a85b849bfc01e0910f199cf31fc78f9520c9075fafdf825dd",
+    "I0.2": "dff367f95ced6a59e6fbd69ecd25d8a3e73790821af9b19ef79e858413762eee",
+    "I0.3": "4ae53a0352e461fdcd6cc37b194dc1acf53f24095bee5e68c64421b6d836ad7e"
+  },
+  "tasks": [
+    {
+      "id": "S1",
+      "title": "source 规定幂深度余域",
+      "kind": "mathematical_research",
+      "task_card": "docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/tasks/S1_SOURCE_POWER.md",
+      "parents": [
+        "B3.3-paths",
+        "B3.4",
+        "B3.6"
+      ],
+      "original_question_hashes": {
+        "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+        "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+        "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+      },
+      "strict_atoms": [
+        "S-POWER-FIXED"
+      ],
+      "baseline_status": "NOT_STARTED_IN_NEW_SWARM",
+      "assigned_member_ids": [],
+      "optional_split": [],
+      "input_repo_paths": [
+        "docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/tasks/00_COMMON.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bsource_completion/sparse_divisors_v01.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_ALL_SUBLINEAR_WEAK_METRIC_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_ARBITRARY_ARITHMETIC_GENERIC_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_CRITICAL_LIOUVILLE_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_CRITICAL_SADDLE_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_CRITICAL_ZERO_DC_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_FINITE_ALL_METRICS_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_GENERIC_PHASE_ALL_POWERS_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_ISOMETRIC_ALL_PHASES_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_LINEAR_RENEWAL_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_SPARSE_DIVISORS_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/B_SOURCE_PERRON_MEAN_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/B_SOURCE_PHYSICAL_ENTRANCE_ZEROS_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/B_SOURCE_PHYSICAL_SCHEDULE_OSCILLATION_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run07/integration/accepted_results.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run07/phase/common_exception_v01.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/crossing/last_crossing_v01.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/integration/accepted_results.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/integration/remaining.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/source/clustered_plateaus_v01.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/plan/04_QUESTION_REGISTER.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/tasks/B_DEPTH_ALL_REMAINING.md"
+      ],
+      "output_repo_pattern": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/{run_id}/S1/",
+      "required_delivery": [
+        "gap_analysis.md",
+        "proof_vNN.md or integration evidence",
+        "manifest_vNN.json",
+        "progress.md"
+      ],
+      "review_roles": [
+        "equation_audit",
+        "adversarial_audit"
+      ],
+      "new_proof_reviewers_must_be_distinct_nonauthors": true,
+      "parent_closure_requires_entire_original_contract": true
+    },
+    {
+      "id": "M1",
+      "title": "matched row 全联合与规定路径",
+      "kind": "mathematical_research",
+      "task_card": "docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/tasks/M1_MATCHED_JOINT.md",
+      "parents": [
+        "B3.3-universal",
+        "B3.3-paths"
+      ],
+      "original_question_hashes": {
+        "B3.3-universal": "3d003ec22cbfb9d3a729f3c676b6c9029aac6f397fbe7f35bca73ed201190ae1",
+        "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4"
+      },
+      "strict_atoms": [
+        "M-ALL",
+        "M-PATHS"
+      ],
+      "baseline_status": "NOT_STARTED_IN_NEW_SWARM",
+      "assigned_member_ids": [],
+      "optional_split": [],
+      "input_repo_paths": [
+        "docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/tasks/00_COMMON.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BJOINT_BOUNDARY_RESPONSE_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BJOINT_CONTINUOUS_DEPTH_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BJOINT_LAYER_MODULUS_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BJOINT_TERMINAL_LAYER_MEANS_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BJOINT_UNIT_LOEWNER_OBSTRUCTION_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BUNIVERSAL_CONDITIONAL_ACCEPTANCE.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/B_JOINT_LYAPUNOV_FACTORIZATION_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/B_JOINT_PHYSICAL_TANGENT_DRIVE_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run07/integration/accepted_results.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run07/joint/truncated_discrepancy_v01.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/frame/complex_orbit_v01.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/integration/accepted_results.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/integration/erratum.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/integration/remaining.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/joint/finite_drive_v01.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/resonant/ideal_localization_v01.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/plan/04_QUESTION_REGISTER.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/tasks/B_DEPTH_ALL_REMAINING.md"
+      ],
+      "output_repo_pattern": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/{run_id}/M1/",
+      "required_delivery": [
+        "gap_analysis.md",
+        "proof_vNN.md or integration evidence",
+        "manifest_vNN.json",
+        "progress.md"
+      ],
+      "review_roles": [
+        "equation_audit",
+        "adversarial_audit"
+      ],
+      "new_proof_reviewers_must_be_distinct_nonauthors": true,
+      "parent_closure_requires_entire_original_contract": true
+    },
+    {
+      "id": "P1",
+      "title": "实际有序强迫差",
+      "kind": "mathematical_research",
+      "task_card": "docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/tasks/P1_PHYSICAL_PROPAGATION.md",
+      "parents": [
+        "BP.2"
+      ],
+      "original_question_hashes": {
+        "BP.2": "222df52f488cfc78d13573773f54067fa42a01a7887342b1318b242fbf27f734"
+      },
+      "strict_atoms": [
+        "BP-DUHAMEL"
+      ],
+      "baseline_status": "NOT_STARTED_IN_NEW_SWARM",
+      "assigned_member_ids": [],
+      "optional_split": [],
+      "input_repo_paths": [
+        "docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/tasks/00_COMMON.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bwindow/short_log_half_window_v01.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BWINDOW_ACCEPTANCE.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/B_JOINT_PHYSICAL_TANGENT_DRIVE_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run07/integration/accepted_results.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/integration/accepted_results.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/integration/erratum.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/integration/remaining.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/joint/finite_drive_v01.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/resonant/ideal_localization_v01.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/B_PROPAGATION_FORCING.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/plan/04_QUESTION_REGISTER.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/tasks/B_DEPTH_ALL_REMAINING.md"
+      ],
+      "output_repo_pattern": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/{run_id}/P1/",
+      "required_delivery": [
+        "gap_analysis.md",
+        "proof_vNN.md or integration evidence",
+        "manifest_vNN.json",
+        "progress.md"
+      ],
+      "review_roles": [
+        "equation_audit",
+        "adversarial_audit"
+      ],
+      "new_proof_reviewers_must_be_distinct_nonauthors": true,
+      "parent_closure_requires_entire_original_contract": true
+    },
+    {
+      "id": "Q1",
+      "title": "固定立方物理窗口率",
+      "kind": "mathematical_research",
+      "task_card": "docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/tasks/Q1_SPECTRAL_RATE.md",
+      "parents": [
+        "B3.6"
+      ],
+      "original_question_hashes": {
+        "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+      },
+      "strict_atoms": [
+        "Q-FINE-RATE"
+      ],
+      "baseline_status": "NOT_STARTED_IN_NEW_SWARM",
+      "assigned_member_ids": [],
+      "optional_split": [],
+      "input_repo_paths": [
+        "docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/tasks/00_COMMON.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bspectral_edge/physical_spectral_edge_v01.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bwindow/short_log_half_window_v01.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSPECTRAL_EDGE_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/frame/complex_orbit_v01.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/integration/accepted_results.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/integration/erratum.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/integration/remaining.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/spectral/log_envelope_v01.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/plan/04_QUESTION_REGISTER.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/tasks/B_DEPTH_ALL_REMAINING.md"
+      ],
+      "output_repo_pattern": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/{run_id}/Q1/",
+      "required_delivery": [
+        "gap_analysis.md",
+        "proof_vNN.md or integration evidence",
+        "manifest_vNN.json",
+        "progress.md"
+      ],
+      "review_roles": [
+        "equation_audit",
+        "adversarial_audit"
+      ],
+      "new_proof_reviewers_must_be_distinct_nonauthors": true,
+      "parent_closure_requires_entire_original_contract": true
+    },
+    {
+      "id": "D1",
+      "title": "必要深度与精度边界",
+      "kind": "mathematical_research",
+      "task_card": "docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/tasks/D1_DEPTH_NECESSITY.md",
+      "parents": [
+        "B3.4",
+        "B3.6"
+      ],
+      "original_question_hashes": {
+        "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+        "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+      },
+      "strict_atoms": [
+        "NECESSITY-GROWTH"
+      ],
+      "baseline_status": "NOT_STARTED_IN_NEW_SWARM",
+      "assigned_member_ids": [],
+      "optional_split": [],
+      "input_repo_paths": [
+        "docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/tasks/00_COMMON.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bdepth_firsthit/physical_first_hit_v02.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bnecessary/physical_termination_v01.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bpropagation_run06/fixed_prefix_depth_classification_v01.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BMATCHED_FIRST_HIT_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BNECESSARY_MAIN_ACCEPTANCE.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_ALL_SUBLINEAR_WEAK_METRIC_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_ARBITRARY_ARITHMETIC_GENERIC_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_CRITICAL_LIOUVILLE_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_CRITICAL_SADDLE_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_CRITICAL_ZERO_DC_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_FINITE_ALL_METRICS_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_GENERIC_PHASE_ALL_POWERS_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_ISOMETRIC_ALL_PHASES_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_LINEAR_RENEWAL_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_SPARSE_DIVISORS_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/B_MATCHED_FIXED_PREFIX_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/B_SOURCE_PERRON_MEAN_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/B_SOURCE_PHYSICAL_SCHEDULE_OSCILLATION_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run07/integration/accepted_results.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/integration/accepted_results.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/integration/remaining.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/tail/finite_depth_v01.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/plan/04_QUESTION_REGISTER.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/tasks/B_DEPTH_ALL_REMAINING.md"
+      ],
+      "output_repo_pattern": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/{run_id}/D1/",
+      "required_delivery": [
+        "gap_analysis.md",
+        "proof_vNN.md or integration evidence",
+        "manifest_vNN.json",
+        "progress.md"
+      ],
+      "review_roles": [
+        "equation_audit",
+        "adversarial_audit"
+      ],
+      "new_proof_reviewers_must_be_distinct_nonauthors": true,
+      "parent_closure_requires_entire_original_contract": true
+    },
+    {
+      "id": "A1",
+      "title": "固定根式端点与谷底",
+      "kind": "mathematical_research",
+      "task_card": "docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/tasks/A1_FIXED_RADICAL.md",
+      "parents": [
+        "A-L2.3"
+      ],
+      "original_question_hashes": {
+        "A-L2.3": "545349d87ac7d7d684c7562995c7007311256c317bdc3f04c5cce6ce44787fd5"
+      },
+      "strict_atoms": [
+        "A-ENDPOINT",
+        "A-VALLEY"
+      ],
+      "baseline_status": "NOT_STARTED_IN_NEW_SWARM",
+      "assigned_member_ids": [],
+      "optional_split": [
+        "A1a:A-ENDPOINT",
+        "A1b:A-VALLEY"
+      ],
+      "input_repo_paths": [
+        "docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/tasks/00_COMMON.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Aarithmetic_run06/cone_valley_lower_v01.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Aarithmetic_run06/endpoint_pell_reduction_v01.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Asharp/curved_mass_band.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Asharp/radical_endpoint.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/ASHARP_CURVED_MASS_ACCEPTANCE.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/ASHARP_ENDPOINT_ACCEPTANCE.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/A_CONE_VALLEY_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/A_ENDPOINT_PELL_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/integration/remaining.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/A_L2_A1_algebraic_endpoint.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/A_L2_fixed_orbit_log_time_valleys.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/A_L2_two_frequency_target_tail_remainders.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/plan/04_QUESTION_REGISTER.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/tasks/A_L1_L2_ALL_REMAINING.md"
+      ],
+      "output_repo_pattern": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/{run_id}/A1/",
+      "required_delivery": [
+        "gap_analysis.md",
+        "proof_vNN.md or integration evidence",
+        "manifest_vNN.json",
+        "progress.md"
+      ],
+      "review_roles": [
+        "equation_audit",
+        "adversarial_audit"
+      ],
+      "new_proof_reviewers_must_be_distinct_nonauthors": true,
+      "parent_closure_requires_entire_original_contract": true
+    },
+    {
+      "id": "A2",
+      "title": "冻结算术参数族余域",
+      "kind": "mathematical_research",
+      "task_card": "docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/tasks/A2_ARITHMETIC_FAMILY.md",
+      "parents": [
+        "A-L2.3"
+      ],
+      "original_question_hashes": {
+        "A-L2.3": "545349d87ac7d7d684c7562995c7007311256c317bdc3f04c5cce6ce44787fd5"
+      },
+      "strict_atoms": [
+        "A-FAMILY"
+      ],
+      "baseline_status": "NOT_STARTED_IN_NEW_SWARM",
+      "assigned_member_ids": [],
+      "optional_split": [],
+      "input_repo_paths": [
+        "docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/tasks/00_COMMON.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/AFAMILY_GENERAL_SIGMA_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/AFAMILY_SIGMA2_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run07/arithmetic/primitive_shell_v01.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run07/integration/accepted_results.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/arithmetic/critical_primitive_v01.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/integration/accepted_results.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/integration/remaining.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/plan/04_QUESTION_REGISTER.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/tasks/A_L1_L2_ALL_REMAINING.md"
+      ],
+      "output_repo_pattern": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/{run_id}/A2/",
+      "required_delivery": [
+        "gap_analysis.md",
+        "proof_vNN.md or integration evidence",
+        "manifest_vNN.json",
+        "progress.md"
+      ],
+      "review_roles": [
+        "equation_audit",
+        "adversarial_audit"
+      ],
+      "new_proof_reviewers_must_be_distinct_nonauthors": true,
+      "parent_closure_requires_entire_original_contract": true
+    },
+    {
+      "id": "I1",
+      "title": "七卷整编和最终交付",
+      "kind": "director_integration",
+      "task_card": "docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/tasks/I1_INTEGRATION.md",
+      "parents": [
+        "I0.1",
+        "I0.2",
+        "I0.3"
+      ],
+      "original_question_hashes": {
+        "I0.1": "dbc2c2a7b2d3845a85b849bfc01e0910f199cf31fc78f9520c9075fafdf825dd",
+        "I0.2": "dff367f95ced6a59e6fbd69ecd25d8a3e73790821af9b19ef79e858413762eee",
+        "I0.3": "4ae53a0352e461fdcd6cc37b194dc1acf53f24095bee5e68c64421b6d836ad7e"
+      },
+      "strict_atoms": [
+        "I-FINAL-COVERAGE",
+        "I-FINAL-SYNC",
+        "I-FINAL-RUNTIME"
+      ],
+      "baseline_status": "NOT_STARTED_IN_NEW_SWARM",
+      "assigned_member_ids": [],
+      "optional_split": [],
+      "input_repo_paths": [
+        "docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/tasks/00_COMMON.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/canonical/00_OBJECTS_AND_PROTOCOLS.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/canonical/01_L1_PREDICTION.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/canonical/02_L2_VISIBLE_RECOVERY.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/canonical/03_DEPTH_AND_LENGTH.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/canonical/04_L3_FULL_RECOVERY.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/canonical/05_L4_RATES_AND_COMPLEXITY.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/canonical/06_THEOREM_MAP.md",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/integration/remaining.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/plan/04_QUESTION_REGISTER.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/tasks/99_INTEGRATION.md"
+      ],
+      "output_repo_pattern": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/{run_id}/I1/",
+      "required_delivery": [
+        "gap_analysis.md",
+        "proof_vNN.md or integration evidence",
+        "manifest_vNN.json",
+        "progress.md"
+      ],
+      "review_roles": [
+        "equation_audit",
+        "adversarial_audit"
+      ],
+      "new_proof_reviewers_must_be_distinct_nonauthors": true,
+      "parent_closure_requires_entire_original_contract": true
+    }
+  ],
+  "atomic_coverage": [
+    {
+      "id": "A-ENDPOINT",
+      "parents": [
+        "A-L2.3"
+      ],
+      "baseline_status": "OPEN",
+      "owners": [
+        "A1"
+      ],
+      "disposition": "required_remaining_target",
+      "source_scope": "固定根式普通端点常数正负未决。已建立 lambda_s^2/16<=lambda_d<=2sqrt(lambda_s) 与同时 Pell 余量 liminf 精确判据；零端点可推出该具体对的 Littlewood 结论，但未证反向等价，也未决定常数。",
+      "evidence_repo_paths": [
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/ASHARP_ENDPOINT_ACCEPTANCE.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/A_ENDPOINT_PELL_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "A-VALLEY",
+      "parents": [
+        "A-L2.3"
+      ],
+      "baseline_status": "OPEN",
+      "owners": [
+        "A1"
+      ],
+      "disposition": "required_remaining_target",
+      "source_scope": "同一个固定根式的准确下对数指数仍在[3/2,2]；全充分大整数下界已改善到 M_N^(3/2)/(log M_N)^2。一般固定非空族的 sigma 分段下界另有精确正文。",
+      "evidence_repo_paths": [
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/ASHARP_CURVED_MASS_ACCEPTANCE.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/A_CONE_VALLEY_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "A-FAMILY",
+      "parents": [
+        "A-L2.3"
+      ],
+      "baseline_status": "PARTIAL",
+      "owners": [
+        "A2"
+      ],
+      "disposition": "required_remaining_target",
+      "source_scope": "σ>2 沿用第七轮内域严格见证。第八轮给出算术约束前容纳独立对的几何充要条件。σ=2、容许内域方块半径 2^(1−m)、m≥4、0<κ≤2^(−6(52+4m)−34) 时，允许单点半径，充分大整数 N 的平方误差族最坏率 M_N^4/N。未覆盖的共同常数及极值边界仍开放。",
+      "evidence_repo_paths": [
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/AFAMILY_GENERAL_SIGMA_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/AFAMILY_SIGMA2_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run07/integration/accepted_results.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/integration/accepted_results.json"
+      ]
+    },
+    {
+      "id": "M-ALL",
+      "parents": [
+        "B3.3-universal"
+      ],
+      "baseline_status": "OPEN",
+      "owners": [
+        "M1"
+      ],
+      "disposition": "required_remaining_target",
+      "source_scope": "全部固定实际正定度量和共振关系，log log(e+D(k))=o(√k) 已充分，两类特殊度量可用 o(k)。保留旧充分域。尚缺其外任意算术的一致尾或一个合法固定系统与明确的无界违例路径。",
+      "evidence_repo_paths": [
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BJOINT_BOUNDARY_RESPONSE_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BJOINT_TERMINAL_LAYER_MEANS_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BJOINT_LAYER_MODULUS_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BJOINT_CONTINUOUS_DEPTH_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/B_JOINT_LYAPUNOV_FACTORIZATION_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/B_JOINT_PHYSICAL_TANGENT_DRIVE_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run07/integration/accepted_results.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/integration/accepted_results.json"
+      ]
+    },
+    {
+      "id": "M-PATHS",
+      "parents": [
+        "B3.3-paths"
+      ],
+      "baseline_status": "PARTIAL",
+      "owners": [
+        "M1"
+      ],
+      "disposition": "required_remaining_target",
+      "source_scope": "任意固定 G 和共振关系，log log log(e^e+D(k))=o(√k) 覆盖全部发散且至多多对数深度。两类特殊度量可用 o(k)。M-ALL 新充分域同时含所有幂路径。原取整对数及幂路径在新旧域外和未判等号仍开放。",
+      "evidence_repo_paths": [
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BJOINT_TERMINAL_LAYER_MEANS_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BJOINT_LAYER_MODULUS_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BJOINT_CONTINUOUS_DEPTH_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/B_JOINT_LYAPUNOV_FACTORIZATION_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/B_JOINT_PHYSICAL_TANGENT_DRIVE_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run07/integration/accepted_results.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/integration/accepted_results.json"
+      ]
+    },
+    {
+      "id": "M-CONTINUOUS-COVARIANCE",
+      "parents": [
+        "B3.3-universal"
+      ],
+      "baseline_status": "UNPROVED_OPTIONAL_ROUTE",
+      "owners": [
+        "M1"
+      ],
+      "disposition": "optional_method_not_new_contract",
+      "source_scope": "指定连续深度末槽 C/T 为未证充分路线，必要性未证。旧12周期排除常数1的C全矩阵收缩；本轮一个固定无理圆进一步排除 C<=K AHA* 对任何有限K的全矩阵因子化。两者均未排除末槽C/T本身。",
+      "evidence_repo_paths": [
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BJOINT_CONTINUOUS_DEPTH_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BJOINT_UNIT_LOEWNER_OBSTRUCTION_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/B_JOINT_LYAPUNOV_FACTORIZATION_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "M-J",
+      "parents": [
+        "B3.3-universal"
+      ],
+      "baseline_status": "UNPROVED_OPTIONAL_ROUTE",
+      "owners": [
+        "M1"
+      ],
+      "disposition": "optional_method_not_new_contract",
+      "source_scope": "夹层J有限为未证充分条件；不额外作为原合同必答项。",
+      "evidence_repo_paths": [
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BUNIVERSAL_CONDITIONAL_ACCEPTANCE.json"
+      ]
+    },
+    {
+      "id": "BP-DUHAMEL",
+      "parents": [
+        "BP.2"
+      ],
+      "baseline_status": "PARTIAL",
+      "owners": [
+        "P1"
+      ],
+      "disposition": "required_remaining_target",
+      "source_scope": "joint 式 (9) 给同轨道物理有序传播的中段积分定量界，resonant 给一般度量的有限合成误差 Ce^(−b√K)，特殊度量有 Ce^(−bK)。未覆盖域的完整强迫差比较与宣称紧性时的下界仍缺。",
+      "evidence_repo_paths": [
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BWINDOW_ACCEPTANCE.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run07/integration/accepted_results.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/integration/accepted_results.json"
+      ]
+    },
+    {
+      "id": "S-LOG-FIXED",
+      "parents": [
+        "B3.3-paths",
+        "B3.4",
+        "B3.6"
+      ],
+      "baseline_status": "RESOLVED_SCOPED",
+      "owners": [
+        "S1",
+        "D1"
+      ],
+      "disposition": "preserve_accepted_scope",
+      "source_scope": "任意实际 G、算术、指定初相和分量，真实标签非零时，任意非降发散且至多多对数调度有真实末槽 log 范数与 L log(T/L) 比的上极限 1。所有正对数斜率均不能最终满足固定容差。零标签恒零。旧逐槽发散子域保留。",
+      "evidence_repo_paths": [
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_SPARSE_DIVISORS_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_ARBITRARY_ARITHMETIC_GENERIC_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_ISOMETRIC_ALL_PHASES_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/B_SOURCE_PERRON_MEAN_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/B_SOURCE_PHYSICAL_SCHEDULE_OSCILLATION_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run07/integration/accepted_results.json"
+      ]
+    },
+    {
+      "id": "S-POWER-FIXED",
+      "parents": [
+        "B3.3-paths",
+        "B3.4",
+        "B3.6"
+      ],
+      "baseline_status": "PARTIAL",
+      "owners": [
+        "S1",
+        "D1"
+      ],
+      "disposition": "required_remaining_target",
+      "source_scope": "每个指定初相和分量，1/2<β<1 的真实对数比上极限为 1。β_r=1/[1+(r+1)(r+2)/2]，0<β<β_r 或符合 source 式 (3) 的 0<β<1/2 有下界 (1−2β)/(1−β)>0。任一标量入口违反 crossing 式 (2) 则上极限为 1。保留第七轮例外集及等距、有限闭包、非零 Perron 均值、稀疏除数、振荡等全部已判域。扣除以上后，β_r≤β≤1/2 未覆盖指定初相与分量的失败判定仍缺。秩一旧判定保留 β<1/3。仅有正下界的域不声称精确指数。",
+      "evidence_repo_paths": [
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_ALL_SUBLINEAR_WEAK_METRIC_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_GENERIC_PHASE_ALL_POWERS_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_ARBITRARY_ARITHMETIC_GENERIC_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_ISOMETRIC_ALL_PHASES_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_FINITE_ALL_METRICS_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/B_SOURCE_PERRON_MEAN_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/B_SOURCE_PHYSICAL_SCHEDULE_OSCILLATION_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run07/integration/accepted_results.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/integration/accepted_results.json"
+      ]
+    },
+    {
+      "id": "S-LINE-POS",
+      "parents": [
+        "B3.3-paths",
+        "B3.4",
+        "B3.6"
+      ],
+      "baseline_status": "RESOLVED_SCOPED",
+      "owners": [
+        "S1",
+        "D1"
+      ],
+      "disposition": "preserve_accepted_scope",
+      "source_scope": "所有正压力线性斜率包括混合闭包入口零点，已有有界间隔全指数坏槽。",
+      "evidence_repo_paths": [
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_LINEAR_RENEWAL_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "S-LINE-CRITICAL",
+      "parents": [
+        "B3.3-paths",
+        "B3.4",
+        "B3.6"
+      ],
+      "baseline_status": "CRITERION_AND_COUNTEREXAMPLES_PROVED",
+      "owners": [
+        "S1",
+        "D1"
+      ],
+      "disposition": "preserve_accepted_scope",
+      "source_scope": "全部入口阶数有一般充要测试；次指数逆除数每槽成功，秩一有成功子列，固定DC/零DC Liouville例有零liminf和无限limsup；更具体个体判定不冒充已得。",
+      "evidence_repo_paths": [
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_CRITICAL_SADDLE_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_CRITICAL_LIOUVILLE_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_CRITICAL_ZERO_DC_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "Q-EDGE",
+      "parents": [
+        "B3.6"
+      ],
+      "baseline_status": "RESOLVED_SCOPED",
+      "owners": [
+        "Q1"
+      ],
+      "disposition": "preserve_accepted_scope",
+      "source_scope": "原固定立方实际系统第一物理输出q*=1及逆三阶谱矩发散。",
+      "evidence_repo_paths": [
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSPECTRAL_EDGE_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "Q-FINE-RATE",
+      "parents": [
+        "B3.6"
+      ],
+      "baseline_status": "PARTIAL",
+      "owners": [
+        "Q1"
+      ],
+      "disposition": "required_remaining_target",
+      "source_scope": "固定立方系统每个对数深度半窗口，H=log log T / log log log T，现有上界 C(log T)^(-1/2) exp(−b√H)。每个 a>log(9/2)/2，(log T)exp(aH) E_c(T) 上极限无穷。下极限指数在 [1/2,1]，精确值与匹配双边率未定。第一输出不在 ran A^(1+ε) 对所有 ε>0 成立，ran A 端点未定。",
+      "evidence_repo_paths": [
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSPECTRAL_EDGE_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/integration/accepted_results.json"
+      ]
+    },
+    {
+      "id": "NECESSITY-GROWTH",
+      "parents": [
+        "B3.4",
+        "B3.6"
+      ],
+      "baseline_status": "PARTIAL",
+      "owners": [
+        "D1"
+      ],
+      "disposition": "required_remaining_target",
+      "source_scope": "保留旧固定前缀、matched row 固定正容差首达和精确终止分类。新增 source 非恒定轨道的全尾最小层数，见 S-TAIL-FIXED。未覆盖的首达、临界单层、贴近固定点误差的容差及两算法完整同精度必要和充分配对仍缺。",
+      "evidence_repo_paths": [
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BNECESSARY_MAIN_ACCEPTANCE.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BMATCHED_FIRST_HIT_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_ISOMETRIC_ALL_PHASES_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_FINITE_ALL_METRICS_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/B_MATCHED_FIXED_PREFIX_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/B_SOURCE_PERRON_MEAN_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/B_SOURCE_PHYSICAL_SCHEDULE_OSCILLATION_ACCEPTANCE_v01.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run07/integration/accepted_results.json",
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/integration/accepted_results.json"
+      ]
+    },
+    {
+      "id": "I-FINAL-COVERAGE",
+      "parents": [
+        "I0.1"
+      ],
+      "baseline_status": "OPEN",
+      "owners": [
+        "I1"
+      ],
+      "disposition": "required_remaining_target",
+      "source_scope": "六个数学父题完成后再作全量七卷终审。",
+      "evidence_repo_paths": []
+    },
+    {
+      "id": "I-FINAL-SYNC",
+      "parents": [
+        "I0.2"
+      ],
+      "baseline_status": "OPEN",
+      "owners": [
+        "I1"
+      ],
+      "disposition": "required_remaining_target",
+      "source_scope": "最终冻结内容的真实同步；阶段回执只证明阶段。",
+      "evidence_repo_paths": []
+    },
+    {
+      "id": "I-FINAL-RUNTIME",
+      "parents": [
+        "I0.3"
+      ],
+      "baseline_status": "OPEN",
+      "owners": [
+        "I1"
+      ],
+      "disposition": "required_remaining_target",
+      "source_scope": "最终研究活动/归档/干净复算/包外回执；本检查点不代替。",
+      "evidence_repo_paths": []
+    },
+    {
+      "id": "S-FINITE-POWER-ENTRANCE",
+      "parents": [
+        "B3.3-paths",
+        "B3.4",
+        "B3.6"
+      ],
+      "baseline_status": "REFUTED_OPTIONAL_ROUTE",
+      "owners": [
+        "S1"
+      ],
+      "disposition": "preserve_refuted_method",
+      "source_scope": "一个固定真实标量AR(2)、固定实际非等距G、固定Liouville频率和初相的真实入口有无穷正零点趋零。因此一般有限幂入口下界为假；不推出规定physical source路径成功或失败。不是新增原合同义务。",
+      "evidence_repo_paths": [
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/B_SOURCE_PHYSICAL_ENTRANCE_ZEROS_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "M-FULL-FACTORIZATION",
+      "parents": [
+        "B3.3-universal",
+        "B3.3-paths"
+      ],
+      "baseline_status": "REFUTED_OPTIONAL_ROUTE",
+      "owners": [
+        "M1"
+      ],
+      "disposition": "preserve_refuted_method",
+      "source_scope": "同一个真实无理圆轨道否定对全部前缀的C<=K AHA*，即使K可依赖固定系统。仅否定该全驱动因子化，不关闭原joint真伪。不是新增原合同义务。",
+      "evidence_repo_paths": [
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/B_JOINT_LYAPUNOV_FACTORIZATION_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "M-PHYSICAL-TANGENT-INTERFACE",
+      "parents": [
+        "B3.3-universal",
+        "B3.3-paths"
+      ],
+      "baseline_status": "EXACT_INTERFACE_POINTWISE_BOUND_OPEN",
+      "owners": [
+        "M1",
+        "P1"
+      ],
+      "disposition": "optional_method_not_new_contract",
+      "source_scope": "P1-P5实际一次Fock目标与有序切向驱动身份已得；其一致时域末槽界尚未得。直接使用该路线是可选方法，不是额外合同义务。",
+      "evidence_repo_paths": [
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/B_JOINT_PHYSICAL_TANGENT_DRIVE_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "S-PHYSICAL-OSCILLATION",
+      "parents": [
+        "B3.3-paths",
+        "B3.4",
+        "B3.6"
+      ],
+      "baseline_status": "RESOLVED_SCOPED",
+      "owners": [
+        "S1",
+        "D1"
+      ],
+      "disposition": "preserve_accepted_scope",
+      "source_scope": "指定标量非等距AR(2)族中，任意固定g∈(1/100,1/50)排除可数例外；频率/初相稠密Gδ子域的每个最终单系统在全部原log及次线性幂路径共有坏槽。预选可数条L→∞、L=o(T)调度各有任意准确返回与log limsup=1、liminf=-∞。非测度一、非每个系统、非不可数调度共有成功槽。",
+      "evidence_repo_paths": [
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/B_SOURCE_PHYSICAL_SCHEDULE_OSCILLATION_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "S-TAIL-FIXED",
+      "parents": [
+        "B3.4",
+        "B3.6"
+      ],
+      "baseline_status": "RESOLVED_SCOPED",
+      "owners": [
+        "D1"
+      ],
+      "disposition": "preserve_accepted_scope",
+      "source_scope": "非恒定轨道非零输出，任意固定 G 与算术，|log ε_T|=o(T) 且固定点误差=o(ε_T)，含任意固定正容差。同前缀全尾最少层数由正鞍点测试定位到 O(1)，首阶 c_*T。固定正容差且两项偏差有界时得到奇偶阶对数修正，含次指数逆除数。",
+      "evidence_repo_paths": [
+        "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/integration/accepted_results.json"
+      ]
+    }
+  ],
+  "no_new_contract_obligations": true,
+  "note": "TASKS is an execution map, not a replacement closure ledger. Optional methods and accepted scopes keep their original status."
+}

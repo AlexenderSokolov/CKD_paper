@@ -1,5 +1,7 @@
 # 新 agent 从这里接手 CKD
 
+**最新交接：[OpenResearch Swarm 根入口](OPENRESEARCH_START_HERE.md) · [成果与剩余任务](docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/README.md) · [可直接粘贴的启动词](docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/05_START_PROMPT.md)。** 数学基线为检查点八，53/62。本次迁移包同时支持本地仓库和完整文件快照；以下保留仓库背景与历史导航。
+
 **当前任务：在精确无噪条件下，接续完成 L1–L4 与长度/深度收敛的剩余研究。** 用户已于 2026-12-09 授权把当前材料整理到现有 GitHub 仓库，并由在线 agent 从仓库接手。直接克隆本仓库即可，不需要上传 ZIP 或恢复旧电脑。
 
 ## 当前实际续研入口
@@ -18,7 +20,7 @@
 | 2 | **[完整仓库导航](docs/CKD_Repository_Guide_2026-12-09.md)** | 原论文、历史轮次、训练模型、外部审查及最新成果分别在哪里，引用哪一版 |
 | 3 | [当前接续包入口](research_materials/theory_work/exact_closure_2026-12-09/00_START_HERE.md) | 51/62、8 项数学与 3 项整合是原交接基线；当前 53/62、6 项数学与 3 项整合见上方实际续研入口 |
 | 4 | [详细接续计划](research_materials/theory_work/exact_closure_2026-12-09/03_REMAINING_PLAN.md) | 优先审稿、五条研究方向、依赖、验收与持续推进要求 |
-| 5 | **[仓库版启动提示词](docs/CKD_GitHub_Start_Prompt_2026-12-10.md)** | 按本平台实际能力直接执行的完整指令 |
+| 5 | **[Swarm 启动提示词](docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/05_START_PROMPT.md)** | 从当前检查点启动；旧检查点五提示词保留为历史 |
 
 ## 当前状态
 
@@ -65,7 +67,7 @@ Python 3.10+，上述命令仅需标准库。当前预期 `integrity_valid=true`
 
 - 完整接续目录含 **1,015 个原包文件**，其中 `work/` 是用户回传的 **969 个原件**；两层原目录和清单保持原字节。
 - 原题范围来自 `work/plan/04_QUESTION_REGISTER.json` 和 `work/tasks/`。正式原题状态仍在 `work/outputs/CLOSURE_LEDGER.json`。
-- 新证明、计算、审稿和运行记录放入 `work/outputs/continuation_20261209/` 的版本化目录。总账里的证据路径仍相对 `work/`，以 `outputs/` 开头。
+- 本次 Swarm 的新证明、计算、审稿和运行记录放入 `work/outputs/swarm_continuation/{实际运行ID}/` 的版本化目录。历史 `continuation_20261209/` 原件保留。总账里的证据路径仍相对 `work/`，以 `outputs/` 开头。
 - 对已审主稿和回执保留字节。新工作通过增量稿和可变规范卷连接，避免破坏既有完成项的哈希绑定。
 - 包内旧首次启动词、Windows 盘符、Swarm 会话与历史“正在运行”信息用于追溯。当前按本页和仓库版提示词启动，继承当前 53/62 的现状。
 

@@ -1,0 +1,50 @@
+{
+  "checkpoint": 8,
+  "baseline_commit": "60547ff67f63c340f4be9db13cbd7e22ab9515b2",
+  "project_status": "INCOMPLETE",
+  "original_contracts": 62,
+  "accepted_original": 53,
+  "pending": [
+    "A-L2.3",
+    "B3.3-paths",
+    "B3.3-universal",
+    "B3.4",
+    "B3.6",
+    "BP.2",
+    "I0.1",
+    "I0.2",
+    "I0.3"
+  ],
+  "new_parent_closures": 0,
+  "accepted_scoped_packets": 8,
+  "independent_receipts_checked": 16,
+  "unique_bound_files_checked": 125,
+  "independent_scope_audit": {
+    "path": "outputs/continuation_20261209/run08/integration/scope_audit.md",
+    "sha256": "8146e90ffcc61ad4df0487f78bd8c0abc5670e0aa8118f672026e65a99e0ffd2"
+  },
+  "remaining": {
+    "path": "outputs/continuation_20261209/run08/integration/remaining.json",
+    "sha256": "b0cdbba25716a3aa97fbb850636b62dce2f97f025de37f41ac5b99b620477288"
+  },
+  "corrections": {
+    "path": "outputs/continuation_20261209/run08/integration/erratum.md",
+    "sha256": "e1253d47b5458ff6bf12300970369322fa3e4c72791a79aaa78d0c2b17401832"
+  },
+  "supplemental_test": {
+    "path": "outputs/continuation_20261209/run08/integration/check_tail.py",
+    "sha256": "2f1fc560a90947c71ddfbcf2a152bbd3fcb70266b91cfdcefa1dd886ba081288"
+  },
+  "exact_replay": {
+    "identities": 350,
+    "scope": "finite positive-edge combinatorics only",
+    "suffix_bounds": 840
+  },
+  "tail_replay": {
+    "hermite_degrees": 17,
+    "periodic_identities": 800,
+    "scope": "finite algebra only"
+  },
+  "spectral_tube_replay_sha256": "009150e3f48424d5943e66f97c2d8415b607ea263fc93a54b98deca139f6cd32",
+  "notice": "Checks binding, scope, independent receipts and finite identities only."
+}

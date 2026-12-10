@@ -1,0 +1,9 @@
+{
+  "sha256": "7e3ef5497c6f22915bf219f30e12686b9afd75328218099ca0f4392b30966e6e",
+  "receipt_sha256_matches": true,
+  "archive_entries": 1849,
+  "manifest_files": 1848,
+  "receipt_verified_files": 1848,
+  "archive_integrity_errors": [],
+  "extraction_root": "/workspace/scratch/4c6ad966382e/handoff_delivery_review_work/clean_extraction/CKD_OpenResearch_Swarm_2026-12-10"
+}

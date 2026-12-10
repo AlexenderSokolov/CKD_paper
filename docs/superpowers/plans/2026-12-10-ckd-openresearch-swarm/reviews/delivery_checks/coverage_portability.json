@@ -1,0 +1,153 @@
+{
+  "tasks": [
+    {
+      "id": "S1",
+      "parents": [
+        "B3.3-paths",
+        "B3.4",
+        "B3.6"
+      ],
+      "strict_atoms": [
+        "S-POWER-FIXED"
+      ],
+      "inputs": 23
+    },
+    {
+      "id": "M1",
+      "parents": [
+        "B3.3-universal",
+        "B3.3-paths"
+      ],
+      "strict_atoms": [
+        "M-ALL",
+        "M-PATHS"
+      ],
+      "inputs": 19
+    },
+    {
+      "id": "P1",
+      "parents": [
+        "BP.2"
+      ],
+      "strict_atoms": [
+        "BP-DUHAMEL"
+      ],
+      "inputs": 13
+    },
+    {
+      "id": "Q1",
+      "parents": [
+        "B3.6"
+      ],
+      "strict_atoms": [
+        "Q-FINE-RATE"
+      ],
+      "inputs": 11
+    },
+    {
+      "id": "D1",
+      "parents": [
+        "B3.4",
+        "B3.6"
+      ],
+      "strict_atoms": [
+        "NECESSITY-GROWTH"
+      ],
+      "inputs": 25
+    },
+    {
+      "id": "A1",
+      "parents": [
+        "A-L2.3"
+      ],
+      "strict_atoms": [
+        "A-ENDPOINT",
+        "A-VALLEY"
+      ],
+      "inputs": 15
+    },
+    {
+      "id": "A2",
+      "parents": [
+        "A-L2.3"
+      ],
+      "strict_atoms": [
+        "A-FAMILY"
+      ],
+      "inputs": 10
+    },
+    {
+      "id": "I1",
+      "parents": [
+        "I0.1",
+        "I0.2",
+        "I0.3"
+      ],
+      "strict_atoms": [
+        "I-FINAL-COVERAGE",
+        "I-FINAL-SYNC",
+        "I-FINAL-RUNTIME"
+      ],
+      "inputs": 11
+    }
+  ],
+  "parent_coverage": {
+    "B3.3-paths": [
+      "S1",
+      "M1"
+    ],
+    "B3.4": [
+      "S1",
+      "D1"
+    ],
+    "B3.6": [
+      "S1",
+      "Q1",
+      "D1"
+    ],
+    "B3.3-universal": [
+      "M1"
+    ],
+    "BP.2": [
+      "P1"
+    ],
+    "A-L2.3": [
+      "A1",
+      "A2"
+    ],
+    "I0.1": [
+      "I1"
+    ],
+    "I0.2": [
+      "I1"
+    ],
+    "I0.3": [
+      "I1"
+    ]
+  },
+  "atom_dispositions": {
+    "required_remaining_target": 12,
+    "optional_method_not_new_contract": 3,
+    "preserve_accepted_scope": 6,
+    "preserve_refuted_method": 2
+  },
+  "atom_statuses": {
+    "OPEN": 6,
+    "PARTIAL": 6,
+    "UNPROVED_OPTIONAL_ROUTE": 2,
+    "RESOLVED_SCOPED": 5,
+    "CRITERION_AND_COUNTEREXAMPLES_PROVED": 1,
+    "REFUTED_OPTIONAL_ROUTE": 2,
+    "EXACT_INTERFACE_POINTWISE_BOUND_OPEN": 1
+  },
+  "casefold_collisions": [],
+  "windows_invalid_paths": [],
+  "paths_exceeding_220_characters": 0,
+  "longest_paths": [
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/closeout/run_sources/745f49be0b722e3803677dc33e92a532041fbb41/research_materials/theory_work/noiseless_swarm/checks/check_c4_critical_prefix.py",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/closeout/run_sources/0957571dba976c7560043454e5361584807addd2/experiments/ckd_exact_closure_20261207/a_l2_combined_exterior_zero_bounds.py",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/closeout/run_sources/a17c0ede4e0a885d823f8f9542251cf26275d60d/experiments/ckd_exact_closure_20261207/a_l2_combined_exterior_zero_bounds.py",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/closeout/run_sources/b96e675665f7e8fd8606450d24af19c57cc32d13/experiments/ckd_exact_closure_20261207/a_l2_combined_exterior_zero_bounds.py",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/closeout/run_sources/c5a7135e089c9ac7801e58ba834d8aa631a0f217/experiments/ckd_exact_closure_20261207/a_l2_combined_exterior_zero_bounds.py"
+  ]
+}

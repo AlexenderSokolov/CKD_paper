@@ -1,2 +1,9 @@
 # Preserve reviewed evidence bytes, including original CRLF files.
 /research_materials/theory_work/exact_closure_2026-12-09/** -text
+# Preserve the portable handoff inventory when checking out on Windows.
+/docs/** -text
+/AGENTS.md -text
+/START_HERE.md -text
+/README.md -text
+/OPENRESEARCH_START_HERE.md -text
+/.gitattributes -text

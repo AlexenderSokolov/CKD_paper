@@ -1,0 +1,35 @@
+{
+  "status": "READY_FOR_SWARM",
+  "math_baseline_commit": "25800133932bd1dd3bc45f2a898d972c6c9c2828",
+  "research_status": "INCOMPLETE",
+  "accepted_original": 53,
+  "registered_questions": 62,
+  "verified_files_excluding_manifest": 1848,
+  "pending_parents": 9,
+  "math_streams": 7,
+  "integration_streams": 1,
+  "atomic_items": 23,
+  "original_resume_gate": {
+    "exit_code": 2,
+    "integrity_valid": true,
+    "accepted": 53,
+    "pending": 9,
+    "errors": []
+  },
+  "checkpoint08": {
+    "accepted_scoped_packets": 8,
+    "independent_receipts_checked": 16,
+    "unique_bound_files_checked": 125,
+    "exact_replay": {
+      "identities": 350,
+      "scope": "finite positive-edge combinatorics only",
+      "suffix_bounds": 840
+    },
+    "tail_replay": {
+      "hermite_degrees": 17,
+      "periodic_identities": 800,
+      "scope": "finite algebra only"
+    }
+  },
+  "notice": "Initial file, contract and finite replay checks only. This does not prove mathematics, start a Swarm, or close remaining research."
+}

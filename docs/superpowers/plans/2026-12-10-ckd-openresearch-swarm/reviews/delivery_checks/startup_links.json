@@ -1,0 +1,6 @@
+{
+  "files_scanned": 18,
+  "local_markdown_links_checked": 41,
+  "unresolved": [],
+  "gitattributes": "# Preserve reviewed evidence bytes, including original CRLF files.\n/research_materials/theory_work/exact_closure_2026-12-09/** -text\n# Preserve the portable handoff inventory when checking out on Windows.\n/docs/** -text\n/AGENTS.md -text\n/START_HERE.md -text\n/OPENRESEARCH_START_HERE.md -text\n/.gitattributes -text\n"
+}
