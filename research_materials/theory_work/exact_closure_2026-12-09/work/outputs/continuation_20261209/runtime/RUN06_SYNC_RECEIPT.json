@@ -1,0 +1,32 @@
+{
+  "checkpoint": 6,
+  "recorded_at": "2026-12-10T13:40:31.906437+08:00",
+  "repository": "https://github.com/AlexenderSokolov/CKD_paper",
+  "baseline_commit": "e0de3a3e6f90db714c519230a4eaff630f1c5704",
+  "content_commit": "c6404e6cb98b2191c5c3fb05b784e6b7289cdbf3",
+  "content_tree": "ecec7870c7872e906bef4967105b1855e2c6231a",
+  "content_refs_observed": {
+    "main": "c6404e6cb98b2191c5c3fb05b784e6b7289cdbf3",
+    "research/continuation-20261210": "c6404e6cb98b2191c5c3fb05b784e6b7289cdbf3"
+  },
+  "publication_method": "GitHub tree/commit/ref APIs; non-forced fast-forwards with expected prior SHA, followed by independent git fetch and ls-remote readback",
+  "staged_tree_equal_to_remote_tree": true,
+  "clean_export_sha256": "bbe8b4889b4cd55c03eb9778bb8a86ec834779ed55a05f77ed7d19a63a5f13c3",
+  "clean_replay": {
+    "path": "outputs/continuation_20261209/runtime/RUN06_CLEAN_REPLAY.json",
+    "sha256": "89598a47fe2a1889b99d502e31776c296e79f10f84db0b9e97497dceef49d55b"
+  },
+  "integration_scope_audit_sha256": "342cac19e0fbb046f006da9435dd475ff70a86999b85bc18726cbbfd9067a8b1",
+  "reviewed_scoped_packets": 8,
+  "final_mathematical_review_receipts": 16,
+  "unique_files_checked_by_scoped_validator": 135,
+  "finite_check_scripts_replayed": 14,
+  "finite_certificates_recreated_byte_identical": 20,
+  "accepted_original_questions": 53,
+  "original_question_count": 62,
+  "new_parent_closures": 0,
+  "original_project_status": "INCOMPLETE",
+  "final_I0_closure_claimed": false,
+  "persistent_background_execution_claimed": false,
+  "acyclic_record_notice": "This metadata records the already published and independently fetched content commit. Its own later commit is deliberately not a self-reference."
+}

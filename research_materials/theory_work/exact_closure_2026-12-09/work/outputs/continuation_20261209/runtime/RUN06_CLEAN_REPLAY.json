@@ -1,0 +1,411 @@
+{
+  "status": "REMOTE_CONTENT_CLEAN_EXPORT_AND_FINITE_REPLAY_PASS",
+  "checked_at": "2026-12-10T13:40:14.751181+08:00",
+  "source": "git archive of the independently fetched GitHub content commit; all checks ran on this temporary extraction",
+  "commit": "c6404e6cb98b2191c5c3fb05b784e6b7289cdbf3",
+  "tree": "ecec7870c7872e906bef4967105b1855e2c6231a",
+  "archive_bytes": 22241280,
+  "archive_sha256": "bbe8b4889b4cd55c03eb9778bb8a86ec834779ed55a05f77ed7d19a63a5f13c3",
+  "original_resume": {
+    "code": 2,
+    "result": {
+      "status": "HANDOFF_VALID_RESEARCH_INCOMPLETE",
+      "phase": "resume",
+      "integrity_valid": true,
+      "checked_file_count": 994,
+      "original_uploaded_file_count": 969,
+      "gate_exit_code": 2,
+      "gate": {
+        "evidence_structure_complete": false,
+        "schema_valid": true,
+        "registered_questions": 62,
+        "structurally_accepted": [
+          "R0.1",
+          "R0.2",
+          "R0.3",
+          "R0.4",
+          "R0.5",
+          "A2.1",
+          "A2.2",
+          "A2.3-pointwise",
+          "A2.3-uniform",
+          "A2.4",
+          "A3.1",
+          "A3.2",
+          "A3.3",
+          "A3.4",
+          "A3.5",
+          "A4.1",
+          "A4.2",
+          "A4.3",
+          "A-L2.1",
+          "A-L2.2",
+          "A-L2.4",
+          "B2.1",
+          "B2.2",
+          "B2.3",
+          "B2.4",
+          "B2.5",
+          "B2.6",
+          "BP.1",
+          "BP.3",
+          "B3.1",
+          "B3.2",
+          "B3.5",
+          "C1.X.1",
+          "C1.X.2",
+          "C1.X.3",
+          "C1.X.4",
+          "C2.1",
+          "C2.2",
+          "C2.3-old",
+          "C2.3-finite",
+          "C2.3-limit",
+          "C2.4",
+          "C2.6",
+          "C3.1",
+          "C3.2",
+          "C3.3",
+          "C3.4",
+          "C4.0",
+          "C4.1",
+          "C4.2",
+          "C4.3",
+          "C4.4",
+          "C4.5"
+        ],
+        "pending": [
+          {
+            "id": "A-L2.3",
+            "state": "PARTIAL"
+          },
+          {
+            "id": "BP.2",
+            "state": "PARTIAL"
+          },
+          {
+            "id": "B3.3-paths",
+            "state": "PARTIAL"
+          },
+          {
+            "id": "B3.3-universal",
+            "state": "PARTIAL"
+          },
+          {
+            "id": "B3.4",
+            "state": "PARTIAL"
+          },
+          {
+            "id": "B3.6",
+            "state": "PARTIAL"
+          },
+          {
+            "id": "I0.1",
+            "state": "PARTIAL"
+          },
+          {
+            "id": "I0.2",
+            "state": "PARTIAL"
+          },
+          {
+            "id": "I0.3",
+            "state": "PARTIAL"
+          }
+        ],
+        "errors": [],
+        "notice": "This checks contracts, files, hashes and review attestations. It does not establish mathematical truth."
+      },
+      "reopened_imported_questions": [],
+      "errors": [],
+      "notices": [],
+      "notice": "Transport and evidence-structure checks only. This does not prove mathematics, authorize publication, or certify final runtime/sync completion."
+    }
+  },
+  "checkpoint05_preservation": {
+    "code": 0,
+    "result": {
+      "status": "CHECKPOINT05_EVIDENCE_STRUCTURE_PASS",
+      "registered_parents": 62,
+      "accepted_parents": 53,
+      "new_parent_closures": 0,
+      "research_complete": false,
+      "accepted_scoped_packets": 7,
+      "independent_receipts_checked": 14,
+      "unique_bound_files_checked": 106,
+      "packets": [
+        {
+          "id": "AFAMILY_SIGMA2",
+          "reviewers": [
+            "/root/review05_adversarial",
+            "/root/review05_equations"
+          ],
+          "status": "SAME_VERSION_DUAL_NONAUTHOR_ACCEPTED"
+        },
+        {
+          "id": "BMATCHED_FIRST_HIT",
+          "reviewers": [
+            "/root/review05_adversarial",
+            "/root/review05_equations"
+          ],
+          "status": "SAME_VERSION_DUAL_NONAUTHOR_ACCEPTED"
+        },
+        {
+          "id": "BSOURCE_ISOMETRIC_ALL_PHASES",
+          "reviewers": [
+            "/root/review05_adversarial",
+            "/root/review05_equations"
+          ],
+          "status": "SAME_VERSION_DUAL_NONAUTHOR_ACCEPTED"
+        },
+        {
+          "id": "BJOINT_LAYER_MODULUS",
+          "reviewers": [
+            "/root/review05_adversarial",
+            "/root/review05_equations"
+          ],
+          "status": "SAME_VERSION_DUAL_NONAUTHOR_ACCEPTED"
+        },
+        {
+          "id": "BSOURCE_FINITE_ALL_METRICS",
+          "reviewers": [
+            "/root/review05_adversarial",
+            "/root/review05_equations"
+          ],
+          "status": "SAME_VERSION_DUAL_NONAUTHOR_ACCEPTED"
+        },
+        {
+          "id": "BJOINT_CONTINUOUS_DEPTH",
+          "reviewers": [
+            "/root/review05_adversarial",
+            "/root/review05_equations"
+          ],
+          "status": "SAME_VERSION_DUAL_NONAUTHOR_ACCEPTED"
+        },
+        {
+          "id": "BJOINT_UNIT_LOEWNER_OBSTRUCTION",
+          "reviewers": [
+            "/root/review05_adversarial",
+            "/root/review05_equations"
+          ],
+          "status": "SAME_VERSION_DUAL_NONAUTHOR_ACCEPTED"
+        }
+      ],
+      "notice": "Byte integrity and independent receipt structure only. Mathematical conclusions have precisely the reviewed scopes; finite tests and hashes do not prove infinite theorems."
+    }
+  },
+  "checkpoint06_evidence": {
+    "code": 0,
+    "result": {
+      "status": "CHECKPOINT06_EVIDENCE_STRUCTURE_PASS",
+      "registered_parents": 62,
+      "accepted_parents": 53,
+      "new_parent_closures": 0,
+      "research_complete": false,
+      "accepted_scoped_packets": 8,
+      "independent_receipts_checked": 16,
+      "unique_bound_files_checked": 135,
+      "packets": [
+        {
+          "id": "A_CONE_VALLEY",
+          "reviewers": [
+            "/root/review06_adversarial",
+            "/root/review06_equations"
+          ],
+          "status": "SAME_VERSION_DUAL_NONAUTHOR_ACCEPTED"
+        },
+        {
+          "id": "A_ENDPOINT_PELL",
+          "reviewers": [
+            "/root/review06_adversarial",
+            "/root/review06_equations"
+          ],
+          "status": "SAME_VERSION_DUAL_NONAUTHOR_ACCEPTED"
+        },
+        {
+          "id": "B_MATCHED_FIXED_PREFIX",
+          "reviewers": [
+            "/root/review06_adversarial",
+            "/root/review06_equations"
+          ],
+          "status": "SAME_VERSION_DUAL_NONAUTHOR_ACCEPTED"
+        },
+        {
+          "id": "B_SOURCE_PERRON_MEAN",
+          "reviewers": [
+            "/root/review06_adversarial",
+            "/root/review06_equations"
+          ],
+          "status": "SAME_VERSION_DUAL_NONAUTHOR_ACCEPTED"
+        },
+        {
+          "id": "B_SOURCE_PHYSICAL_ENTRANCE_ZEROS",
+          "reviewers": [
+            "/root/review06_adversarial",
+            "/root/review06_equations"
+          ],
+          "status": "SAME_VERSION_DUAL_NONAUTHOR_ACCEPTED"
+        },
+        {
+          "id": "B_JOINT_LYAPUNOV_FACTORIZATION",
+          "reviewers": [
+            "/root/review06_adversarial",
+            "/root/review06_equations"
+          ],
+          "status": "SAME_VERSION_DUAL_NONAUTHOR_ACCEPTED"
+        },
+        {
+          "id": "B_JOINT_PHYSICAL_TANGENT_DRIVE",
+          "reviewers": [
+            "/root/review06_adversarial",
+            "/root/review06_equations"
+          ],
+          "status": "SAME_VERSION_DUAL_NONAUTHOR_ACCEPTED"
+        },
+        {
+          "id": "B_SOURCE_PHYSICAL_SCHEDULE_OSCILLATION",
+          "reviewers": [
+            "/root/review06_adversarial",
+            "/root/review06_equations"
+          ],
+          "status": "SAME_VERSION_DUAL_NONAUTHOR_ACCEPTED"
+        }
+      ],
+      "notice": "Validates byte integrity, declared scope and independent receipt structure only. Infinite mathematical claims rely on the explicitly scoped independent reviews; finite checks are not proofs of infinite claims."
+    }
+  },
+  "finite_replay": {
+    "code": 0,
+    "result": {
+      "status": "DETERMINISTIC_FINITE_REPLAY_PASS",
+      "python": "3.12.16",
+      "sympy": "1.14.0",
+      "scripts_replayed": 14,
+      "certificates_recreated": 20,
+      "checks": [
+        {
+          "script": "Bpropagation_run06/check_fixed_prefix_depth_v01.py",
+          "script_sha256": "48e6108b8e9e226905d160e561faf4fd218502c57d7d29448a355ef2bde919a1",
+          "returncode": 0,
+          "byte_identical_certificates": {
+            "Bpropagation_run06/fixed_prefix_depth_certificate_v01.json": "5636e2e82f9ba001e25b0a51f7a218b218a0265182e80af9dab185ed50c35711"
+          }
+        },
+        {
+          "script": "Bjoint_run06/check_lyapunov_factorization_v01.py",
+          "script_sha256": "a3dc10dab2975bd7250c3d5d21a718c2e0f2b3bbc5b0d3f5aa4d04f6679dd2bd",
+          "returncode": 0,
+          "byte_identical_certificates": {
+            "Bjoint_run06/lyapunov_factorization_checks_v01.json": "122719c2f57c57049ce9d68b8b5b3676cae3c077b15dba3ff4fd8158e66ecebe"
+          }
+        },
+        {
+          "script": "Bjoint_run06/check_physical_drive_checkpoint_v01.py",
+          "script_sha256": "7a5b32b7e07bb7d1d20a36c95e10e5016c5063bd70d27adf56b16e69df9afe0d",
+          "returncode": 0,
+          "byte_identical_certificates": {
+            "Bjoint_run06/physical_drive_checkpoint_checks_v01.json": "cc8ad1e4482c316ddc5f8b9ddafb6f91ef26070420a14bc06a2df9d98d442f0c"
+          }
+        },
+        {
+          "script": "Bsource_run06/check_perron_mean_v01.py",
+          "script_sha256": "74c7d4fc47ce96183883e8ee1b6c139aacd75e98e0c92d191567795ea237e8e3",
+          "returncode": 0,
+          "byte_identical_certificates": {
+            "Bsource_run06/perron_mean_checks_v01.json": "d2b65f67346d7e6dbe98c10359da8324da483b7befcf359cdba78c3b0cadff7f"
+          }
+        },
+        {
+          "script": "Bsource_run06/check_physical_entrance_zeros_v01.py",
+          "script_sha256": "7c854ce3ae682fa7fb39f74cad20aabc89f228a8a725bebe19bca8a3ccfc8b7d",
+          "returncode": 0,
+          "byte_identical_certificates": {
+            "Bsource_run06/physical_entrance_zeros_checks_v01.json": "05d8943da8ed336e9c66949332da654aa971b3eaeb7b3ed6009f99d23684eb64"
+          }
+        },
+        {
+          "script": "Bsource_run06/check_physical_schedule_oscillation_v01.py",
+          "script_sha256": "846be268c9d8e96c345f4846be10ea6435e02504b717189b034fea6d17072afa",
+          "returncode": 0,
+          "byte_identical_certificates": {
+            "Bsource_run06/physical_schedule_oscillation_checks_v01.json": "3656ae101786b06446ea4e4ae2721e012899341ea20da6024cd54f9775c3e4df"
+          }
+        },
+        {
+          "script": "reviews/checkpoint06/adv_physical_schedule_checker_v01.py",
+          "script_sha256": "18dfa69a9fb6761791bfe8ee15b1ac8f73279452b48a11376090357e7f6f05d7",
+          "returncode": 0,
+          "byte_identical_certificates": {
+            "reviews/checkpoint06/adv_physical_schedule_certificate_v01.json": "dfe2a3a7a23fb5d80f84b39ee027685d9e22075402caf837b03e7e57cac4fbc0"
+          }
+        },
+        {
+          "script": "reviews/checkpoint06/eq_fixed_prefix_checker_v01.py",
+          "script_sha256": "2811fe9e4910cc9075ca6e8aa144b2953b871fa3d2dbbd4a20fc4c6bc403028b",
+          "returncode": 0,
+          "byte_identical_certificates": {
+            "reviews/checkpoint06/eq_fixed_prefix_certificate_v01.json": "19c6fc84fbceb2fc95c0838affd9f98333e245ea9f31fa11fce2c57cfc32c877"
+          }
+        },
+        {
+          "script": "reviews/checkpoint06/eq_joint_lyapunov_checker_v01.py",
+          "script_sha256": "461fa7e50a1099d19fef66600a187ef11b2c75430e95d8c1706138af9878e49e",
+          "returncode": 0,
+          "byte_identical_certificates": {
+            "reviews/checkpoint06/eq_joint_lyapunov_certificate_v01.json": "dfe1580fbf8baff10cf4d73c28423952111df0994f50e083f43d1d992375dffe"
+          }
+        },
+        {
+          "script": "reviews/checkpoint06/eq_physical_drive_checker_v01.py",
+          "script_sha256": "e442ff0c0158f6d0032106bb26ecd081a0d460a689b478f87a9d5930a212d220",
+          "returncode": 0,
+          "byte_identical_certificates": {
+            "reviews/checkpoint06/eq_physical_drive_certificate_v01.json": "67d0fda12103a246882671c30531dfd38905d722cf2a5f64a2c418e440dc6ef8"
+          }
+        },
+        {
+          "script": "reviews/checkpoint06/eq_physical_schedule_checker_v01.py",
+          "script_sha256": "5d5c74cff454e6352f046fa7f4efba012774f61f3780b9afa53318e1e38e36be",
+          "returncode": 0,
+          "byte_identical_certificates": {
+            "reviews/checkpoint06/eq_physical_schedule_certificate_v01.json": "8530bd4a9f2ef7954217c7ce8c2382cd798a531507f68f633fe79b0d772b4f86"
+          }
+        },
+        {
+          "script": "reviews/checkpoint06/eq_source_mean_checker_v01.py",
+          "script_sha256": "f62d1dda36e756fab4bb4daac244f594fa411fd261a0348f30202e5bcd32649c",
+          "returncode": 0,
+          "byte_identical_certificates": {
+            "reviews/checkpoint06/eq_source_mean_certificate_v01.json": "8ac54a0978ef5aaa5afd78f206b3d03e7f602b92a1d45149537ef09c4a4759c9"
+          }
+        },
+        {
+          "script": "reviews/checkpoint06/eq_source_zeros_checker_v01.py",
+          "script_sha256": "d9d74396a0994240247df160d24c5f07d64bb87384c8b5b1deb6d2fa91ad30de",
+          "returncode": 0,
+          "byte_identical_certificates": {
+            "reviews/checkpoint06/eq_source_zeros_certificate_v01.json": "6017e5aff63d78b5587fcb67348eadb32e62c49634fbdd6f9f975ce3573f66a5"
+          }
+        },
+        {
+          "script": "reviews/checkpoint06/adv_review_checks_v01.py",
+          "script_sha256": "7b6137fc7d99c41e74e2e3071924b1dc1a5e57be193b279602f85dabd75be754",
+          "returncode": 0,
+          "byte_identical_certificates": {
+            "reviews/checkpoint06/adv_cone_valley_certificate_v01.json": "cac72550daaac8aa31cbe90a2344f07dd052863c096b2d42d478b6c7d2539e25",
+            "reviews/checkpoint06/adv_endpoint_pell_certificate_v01.json": "b80d53895d838505d2477fe920bcf68d9737d89392bec0c33672ede0a5bfdf8e",
+            "reviews/checkpoint06/adv_fixed_prefix_certificate_v01.json": "5998f76610faf04f2fdf54ece56f40f1d47877208b2a461674bdb4bbcb1124b5",
+            "reviews/checkpoint06/adv_joint_lyapunov_certificate_v01.json": "4fb7e3cfa8ccabcd2c4ee3be1966ecdbf7c7efcfac4de2abaa0b062a7468165f",
+            "reviews/checkpoint06/adv_physical_drive_certificate_v01.json": "93d6afb5d942e49e09568ffb744d8b8a0c90bdfb783b6fdda2258ddb3ac830e2",
+            "reviews/checkpoint06/adv_source_mean_certificate_v01.json": "344b686ee4870a7a3717e04c7b7e911128c2e69da354782c6d21655385d179b3",
+            "reviews/checkpoint06/adv_source_zeros_certificate_v01.json": "6083920f7bf8e8fcace1ebda0f2f575b4288e5a2f73d753e6f217bfc379bf4e8"
+          }
+        }
+      ],
+      "notice": "Temporary copies only. Recreated certificate bytes confirm only the declared finite checks. The analytic proofs and independent reviews address infinite claims."
+    }
+  },
+  "scope_audit_sha256": "342cac19e0fbb046f006da9435dd475ff70a86999b85bc18726cbbfd9067a8b1",
+  "original_project_status": "INCOMPLETE",
+  "new_parent_closures": 0,
+  "notice": "This verifies a scoped research checkpoint, not final I0 closure or infinite mathematics by computation."
+}
