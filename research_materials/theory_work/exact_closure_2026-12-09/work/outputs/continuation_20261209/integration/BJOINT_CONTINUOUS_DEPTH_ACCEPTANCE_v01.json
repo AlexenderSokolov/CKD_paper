@@ -1,0 +1,48 @@
+{
+  "id": "BJOINT_CONTINUOUS_DEPTH",
+  "parent_status": "PARTIAL",
+  "answers_original_contract": false,
+  "scope_changed": false,
+  "authors": [
+    "/root/matched_joint",
+    "/root@ckd-20261210-checkpoint05"
+  ],
+  "reviewers": [
+    "/root/review05_equations",
+    "/root/review05_adversarial"
+  ],
+  "covered_questions": {
+    "B3.3-universal": "3d003ec22cbfb9d3a729f3c676b6c9029aac6f397fbe7f35bca73ed201190ae1",
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4"
+  },
+  "accepted_scope": "For each fixed original physical system, uniform all-terminal comparison of the actual integer-layer residual with the exact same-matrix continuous-depth residual; exact dual-row weighted energy and integrated budget; exact covariance representation; conditional sufficiency only of the expressly unproved pointwise estimate (19).",
+  "review_records": [
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint05/eq_continuous_depth_v02.json",
+      "sha256": "16113510ba293e518e92ed3fc7e115eed8ed0a8dfa55a3474f18a4beb09c2f06"
+    },
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint05/adv_continuous_depth_v02.json",
+      "sha256": "1e301e2c51b05d6fc005fd1d1e9f208cac0da11d34054c2320009d1bdcd237b8"
+    }
+  ],
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/Bjoint_completion/continuous_depth_interface_author_manifest_v02.json": "b41ead9d938447c815dd39910e4f324738d983952d82619be600f2420725afb0",
+    "outputs/continuation_20261209/Bjoint_completion/continuous_depth_interface_candidate_v02.sha256": "99eec52788c286875743f87a214a8b6890643aa44c7afb4701d7fae88bb97aee",
+    "outputs/continuation_20261209/Bjoint_completion/continuous_depth_interface_dependencies_v02.sha256": "e6d88341847805a8cb9c65ae7ea56aac37a12c0c16ce02eb7d7dc96ff0412f18",
+    "outputs/continuation_20261209/Bjoint_completion/continuous_depth_interface_v01.md": "7b4fd37e344ed177c32be134dccb6ac164358bc2001e353dbba34da5d2e68b50",
+    "outputs/continuation_20261209/Bjoint_completion/continuous_depth_interface_v02.md": "d943bb9418d292b146b0cd277fb41906107c85fae240350f58b8b708af673c18",
+    "outputs/continuation_20261209/Bjoint_completion/layer_modulus_v02.md": "0463893b38cfa9f333cf5ef45d41a167cabbaba5e505fe4ee26321816264575d",
+    "outputs/continuation_20261209/Buniversal_finish/prefix_maximal_v01.md": "63bc6195ad62956258a739d078549c58d1ebeb3a15938d0cbc5f01bb213e24f8",
+    "outputs/continuation_20261209/Buniversal_finish/sandwich_reduction_v01.md": "f031e6d2609bc7f81d6e4c3ce5f97ccddc7f62d413cafd8de458caae224e2ef7",
+    "outputs/continuation_20261209/reviews/checkpoint05/adv_continuous_depth_v02.md": "2b3630e989af497aa74c28a6451d4ce5c6591da76f0376c00620c432d0a15286",
+    "outputs/continuation_20261209/reviews/checkpoint05/eq_continuous_depth_v02.md": "f69e63a0ddb4fd0f33061dcade79f667e29c34a1c8ba908e6c0b0726759a398d",
+    "outputs/continuation_20261209/reviews/checkpoint05/eq_layer_modulus_v02.json": "8e0e3fd2e9958912a024cc16cf472cb2abd898b564d3f4f6cf6e1fd76d7c3751",
+    "outputs/theory/B3_matchedrow_residual_stability.md": "004f45ef46a3caa992dd04673ce3b791a1877f1d82e09f8223b2a34a0b5e9b96",
+    "outputs/theory/B3_metric_prefix_to_terminal.md": "6e0b0105dfed16a085addc8bc1ac4b26f6c6b5c211af03dcb74d30a550bf99b0",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6"
+  },
+  "all_bound_hashes_verified": true,
+  "verification_notice": "Uniform comparison and exact energy identities accepted; equation19 is only an unproved sufficient route. No original parent promoted."
+}

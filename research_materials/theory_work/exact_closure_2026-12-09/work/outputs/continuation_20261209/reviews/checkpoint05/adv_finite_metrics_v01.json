@@ -1,0 +1,90 @@
+{
+  "review_id": "adv_finite_metrics_v01",
+  "question_id": "B3.3-paths",
+  "covered_question_ids": [
+    "B3.3-paths",
+    "B3.4",
+    "B3.6"
+  ],
+  "original_question_sha256": {
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+    "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "proof_path": "outputs/continuation_20261209/Bsource_exceptional/finite_closure_all_metrics_v01.md",
+  "proof_sha256": "926bbc1783fe04bd2032226648d794e040c5ac832f245d486f1b4ec9f56d921c",
+  "reviewer": "/root/review05_adversarial",
+  "review_role": "adversarial_review",
+  "role": "adversarial_review",
+  "authors": [
+    "/root@ckd-20261210-checkpoint05"
+  ],
+  "author_participation_excluded": true,
+  "independence": "Distinct actual nonauthor reviewer; no current co-reviewer verdict read before the independent decision; no author file edited.",
+  "verdict": "ACCEPT",
+  "scope": "For each fixed original nonzero finite-orbit real conservative AR(2), any actual SPD metric, and every prescribed finite-orbit initial phase, the signed physical source residual has all-terminal logarithmic growth rate one on every log(T)<<L(T)<<T integer schedule.",
+  "parent_status": "PARTIAL",
+  "answers_original_contract": false,
+  "parent_closed": false,
+  "parent_completion_count_unchanged": true,
+  "unresolved_parent_obligations": [
+    "Infinite nonisometric orbits at specified exceptional phases.",
+    "All-slot behavior on smaller positive logarithmic slopes beyond prior window-failure coverage.",
+    "Remaining original physical minimum-depth and necessary/sufficient comparisons."
+  ],
+  "checks_performed": [
+    "Original cycle indexing and strict-past source convention.",
+    "Authentic physical fixed-point geometric decay with arbitrary actual G.",
+    "Accepted weighted-cycle proof of finite signed Perron entrance order.",
+    "Uniform complementary-spectrum contour with possible Jordan blocks.",
+    "Integral scale d^(-L)/sqrt(L) and decisive relative error gamma^L d^(-h0).",
+    "Principal-arc domination including zero-order entrance and all physical rows.",
+    "Outer-arc full matrix estimate and finite-order cancellation.",
+    "Actual signed residual restoration and T versus cycle count n.",
+    "Net new all-slot/arbitrary-metric scope compared with both old periodic and new isometric results.",
+    "Independent exact SHA-256 checks of all required artifacts."
+  ],
+  "blocking_defects": [],
+  "review_note_path": "outputs/continuation_20261209/reviews/checkpoint05/adv_finite_metrics_v01.md",
+  "review_note_sha256": "131d2832b11bc732f69e651bb53ec60995006014773a44f6408aea9c9783b66c",
+  "required_artifacts": [
+    {
+      "path": "outputs/continuation_20261209/Bsource_exceptional/finite_closure_all_metrics_v01.md",
+      "sha256": "926bbc1783fe04bd2032226648d794e040c5ac832f245d486f1b4ec9f56d921c"
+    },
+    {
+      "path": "plan/04_QUESTION_REGISTER.json",
+      "sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740"
+    },
+    {
+      "path": "tasks/B_DEPTH_ALL_REMAINING.md",
+      "sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_general/periodic_signed_paths_v01.md",
+      "sha256": "85fb77770d1f298191c51f50e209f5f1d20186910a7efde3b259089f34367299"
+    },
+    {
+      "path": "outputs/continuation_20261209/integration/BSOURCE_GENERAL_ACCEPTANCE.json",
+      "sha256": "4565323a774f0c1f21fbdba776e9c7e8bac4b50716c8894b102b381ac68d2156"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_exceptional/finite_closure_all_metrics_manifest_v01.json",
+      "sha256": "feb47a5a4e3833e11093869807f289703bf816034b786f1b5f67e1f13e91ae51"
+    }
+  ],
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/Bsource_exceptional/finite_closure_all_metrics_v01.md": "926bbc1783fe04bd2032226648d794e040c5ac832f245d486f1b4ec9f56d921c",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "outputs/continuation_20261209/Bsource_general/periodic_signed_paths_v01.md": "85fb77770d1f298191c51f50e209f5f1d20186910a7efde3b259089f34367299",
+    "outputs/continuation_20261209/integration/BSOURCE_GENERAL_ACCEPTANCE.json": "4565323a774f0c1f21fbdba776e9c7e8bac4b50716c8894b102b381ac68d2156",
+    "outputs/continuation_20261209/Bsource_exceptional/finite_closure_all_metrics_manifest_v01.json": "feb47a5a4e3833e11093869807f289703bf816034b786f1b5f67e1f13e91ae51"
+  },
+  "all_required_hashes_verified": true,
+  "frozen_author_artifacts_unchanged": true,
+  "computational_status": "No new numerical checker or asymptotic certificate. Hash validation only; the p=1 indexing test is a symbolic analytic consistency check in the review note.",
+  "dependency_boundary": "Uses frozen periodic_signed_paths_v01 Sections 1-2 and its existing acceptance; does not use the new isometric_all_phases manuscript.",
+  "evidence_discipline": "Analytic corollary; byte equality is not mathematical proof. No finite scan is used to justify an infinite statement.",
+  "created_utc": "2026-12-10T03:23:59Z"
+}

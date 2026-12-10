@@ -1,0 +1,50 @@
+{
+  "status": "PASS_EXACT_RATIONAL_ROUTE_OBSTRUCTION",
+  "arithmetic": "fractions.Fraction only",
+  "period": 12,
+  "terminal_prefix_T": 12,
+  "base": "17/16",
+  "metric_vector_u": [
+    -3,
+    1,
+    3,
+    0,
+    2,
+    1,
+    4,
+    -5,
+    -4,
+    -3,
+    -4,
+    -5
+  ],
+  "physical_coordinate_test_vector": [
+    -1,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    5,
+    3,
+    2,
+    -2,
+    -7
+  ],
+  "kernel_formula": "K_ij=(17/16)^[2(delta_ij+u_i*u_j)]",
+  "actual_row_denominator": "Z_i=sum_{j<=i}K_ij/K_jj",
+  "tested_matrix": "A_phys*C_phys+C_phys*A_phys^transpose",
+  "C_phys_formula": "C_phys(i,j)=min(i,j)*K_ij/(Z_i*Z_j), one-based indices",
+  "strict_quadratic_lower": "-241/250",
+  "strict_quadratic_upper": "-963/1000",
+  "exact_negative_quadratic_verified": true,
+  "row_stochasticity_verified": true,
+  "positive_diagonal_inclusive_row_sums_verified": true,
+  "refuted_route": "Full-matrix Loewner contraction with constant one for this C_T",
+  "not_claimed": [
+    "Failure of a terminal diagonal C/T estimate with an arbitrary fixed-system constant",
+    "Failure of the optional operator sandwich condition",
+    "Failure of physical matched-row convergence or B3.3-universal"
+  ]
+}

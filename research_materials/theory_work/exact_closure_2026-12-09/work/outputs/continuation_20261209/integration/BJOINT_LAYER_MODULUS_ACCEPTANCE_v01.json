@@ -1,0 +1,51 @@
+{
+  "id": "BJOINT_LAYER_MODULUS",
+  "parent_status": "PARTIAL",
+  "answers_original_contract": false,
+  "scope_changed": false,
+  "authors": [
+    "/root/matched_joint"
+  ],
+  "reviewers": [
+    "/root/review05_equations",
+    "/root/review05_adversarial"
+  ],
+  "covered_questions": {
+    "B3.3-universal": "3d003ec22cbfb9d3a729f3c676b6c9029aac6f397fbe7f35bca73ed201190ae1",
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4"
+  },
+  "accepted_scope": "Every fixed original compact finite-frequency physical system and actual SPD G: each fixed-order unit-feature homogeneous depth difference is o(L^(-k/2)) uniformly over every terminal T; original vector residual has a same-terminal modulus on sqrt(L)g_L neighboring layers with g_L→infinity and g_L<=L^(1/4), jointly in T,L.",
+  "review_records": [
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint05/eq_layer_modulus_v02.json",
+      "sha256": "8e0e3fd2e9958912a024cc16cf472cb2abd898b564d3f4f6cf6e1fd76d7c3751"
+    },
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint05/adv_layer_modulus_v02.json",
+      "sha256": "a705fdee785e6b75883725e2b20f07d251e3d073ee9832379abc98e41f37e495"
+    }
+  ],
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/Bjoint_completion/layer_modulus_author_manifest_v02.json": "8eb3cb16d7428917e014c3f6da4987fd9f50923ca0a86490ce09c71179eb42c7",
+    "outputs/continuation_20261209/Bjoint_completion/layer_modulus_candidate_v02.sha256": "3f8b43cc3acb80e5986d3e46e5139bf5d6270f5d85d128e1ef334e5efc842de0",
+    "outputs/continuation_20261209/Bjoint_completion/layer_modulus_dependencies_v02.sha256": "3128fc38a9b3c66229edc67251c44e5f0f3a89e3267e9a038f41ad1bb17d772e",
+    "outputs/continuation_20261209/Bjoint_completion/layer_modulus_v02.md": "0463893b38cfa9f333cf5ef45d41a167cabbaba5e505fe4ee26321816264575d",
+    "outputs/continuation_20261209/Bjoint_stability/imaginary_axis_drive_v01.md": "a3454fac251428430378f8e0daa902398ebbf3ca6cc3128ac53b2cf7deda30d3",
+    "outputs/continuation_20261209/Bjoint_stability/terminal_layer_means_v01.md": "2cb02f49dd063a7ad27d0cd08b946a1e1ce84095c1e60f578139b63e7b74f61a",
+    "outputs/continuation_20261209/Buniform/deep_loglog_v01.md": "7fa726068ab65ff8005902d41f78ddab693dd8ee113437a6180f85bf08f21716",
+    "outputs/continuation_20261209/reviews/checkpoint05/adv_independent_checks_v01.json": "738a114735848b3ed37dcfa410c8f5bf8419d6bbaf03686643168afece6a5ee3",
+    "outputs/continuation_20261209/reviews/checkpoint05/adv_independent_checks_v01.py": "9a145f40df33959fdf9f539c3ac4478528fb9a32eb4bff904803dda9d40564fe",
+    "outputs/continuation_20261209/reviews/checkpoint05/adv_layer_modulus_v02.md": "7a73f418f6f88e169612660ee99229943b0c8b302aed1a46776ece12ccdca2a0",
+    "outputs/continuation_20261209/reviews/checkpoint05/eq_independent_checks_v01.json": "ad642039fd8e36a6feff80d95870133b5487ce5d17ab8f47f142d8290ad1a0be",
+    "outputs/continuation_20261209/reviews/checkpoint05/eq_independent_checks_v01.py": "4b4e8f34e47fb230f12f01ead8ee842acd15bd99696cf6d576a8cb5c8ec01398",
+    "outputs/continuation_20261209/reviews/checkpoint05/eq_layer_modulus_v01.json": "da5ca1d3a5c5ee20d76810c1a0e95c4ab03f655a44cbd2a6e0aa0fd1cac36dfd",
+    "outputs/continuation_20261209/reviews/checkpoint05/eq_layer_modulus_v01.md": "6f69fa58abcab19861186d7dfe6dad3e3cd520e5a39552d0f20eaa2d40b8fe37",
+    "outputs/continuation_20261209/reviews/checkpoint05/eq_layer_modulus_v02.md": "00fcb398a7701553c6337db7171880e25d04636447d1adc5230da2073f0a21d1",
+    "outputs/theory/B3_matchedrow_residual_stability.md": "004f45ef46a3caa992dd04673ce3b791a1877f1d82e09f8223b2a34a0b5e9b96",
+    "outputs/theory/B3_metric_prefix_to_terminal.md": "6e0b0105dfed16a085addc8bc1ac4b26f6c6b5c211af03dcb74d30a550bf99b0",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6"
+  },
+  "all_bound_hashes_verified": true,
+  "verification_notice": "Two distinct nonauthor mathematical reviews bind these exact manuscript/dependency bytes. Acceptance is scoped; no original parent is promoted. Computational checks certify only their finite algebra."
+}

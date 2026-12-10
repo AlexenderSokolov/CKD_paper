@@ -1,0 +1,242 @@
+{
+  "as_of": "2026-12-10",
+  "timezone": "Asia/Shanghai",
+  "original_parent_count": 62,
+  "accepted_parent_count": 53,
+  "new_scoped_packets_this_checkpoint": 7,
+  "new_parent_closures_this_checkpoint": 0,
+  "research_complete": false,
+  "no_new_contract_obligations": true,
+  "do_not_reopen": [
+    "A3.4",
+    "BP.3",
+    "Q-EDGE",
+    "S-LINE-POS"
+  ],
+  "atomic_items": [
+    {
+      "id": "A-ENDPOINT",
+      "parents": [
+        "A-L2.3"
+      ],
+      "status": "OPEN",
+      "exact_remaining_or_accepted_scope": "固定根式inf_Q Q²d(Q)是否正；有限扫描不能决定。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/ASHARP_ENDPOINT_ACCEPTANCE.json"
+      ]
+    },
+    {
+      "id": "A-VALLEY",
+      "parents": [
+        "A-L2.3"
+      ],
+      "status": "OPEN",
+      "exact_remaining_or_accepted_scope": "同一个固定根式成员的准确下对数指数及包络，目前[3/2,2]。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/ASHARP_CURVED_MASS_ACCEPTANCE.json"
+      ]
+    },
+    {
+      "id": "A-FAMILY",
+      "parents": [
+        "A-L2.3"
+      ],
+      "status": "PARTIAL",
+      "exact_remaining_or_accepted_scope": "已解原充分几何域的sigma>2；新增sigma=2、共同0<kappa<=2^-472的全整数M_N^4/N族最坏率。固定根式端点/低谷及其余合法组仍未全判。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/AFAMILY_GENERAL_SIGMA_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/AFAMILY_SIGMA2_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "M-ALL",
+      "parents": [
+        "B3.3-universal"
+      ],
+      "status": "OPEN",
+      "exact_remaining_or_accepted_scope": "一般实际G、任意算术的原全联合逐末槽真伪未定。新层差和去Poisson化把它等价为同实际矩阵的连续深度点值极限；新能量只给深度积分。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/BJOINT_BOUNDARY_RESPONSE_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/BJOINT_TERMINAL_LAYER_MEANS_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/BJOINT_LAYER_MODULUS_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/BJOINT_CONTINUOUS_DEPTH_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "M-PATHS",
+      "parents": [
+        "B3.3-paths"
+      ],
+      "status": "OPEN",
+      "exact_remaining_or_accepted_scope": "原规定对数/幂/线性调度的未覆盖matched-row逐末槽域仍保留；层模和连续比较不单独判定该域。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/BJOINT_TERMINAL_LAYER_MEANS_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/BJOINT_LAYER_MODULUS_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/BJOINT_CONTINUOUS_DEPTH_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "M-CONTINUOUS-COVARIANCE",
+      "parents": [
+        "B3.3-universal"
+      ],
+      "status": "UNPROVED_OPTIONAL_ROUTE",
+      "exact_remaining_or_accepted_scope": "连续深度C_T末槽O(1/T)界是明确未证充分路线，必要性未证。积分能量已证；不能替代点值。可以用真实驱动的较弱路线完成原题。 合法固定12周期系统已否定更强的常数1全矩阵Loewner收缩；这不否定该末槽C/T候选。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/BJOINT_CONTINUOUS_DEPTH_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/BJOINT_UNIT_LOEWNER_OBSTRUCTION_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "M-J",
+      "parents": [
+        "B3.3-universal"
+      ],
+      "status": "UNPROVED_OPTIONAL_ROUTE",
+      "exact_remaining_or_accepted_scope": "夹层J有限为未证充分条件；不额外作为原合同必答项。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/BUNIVERSAL_CONDITIONAL_ACCEPTANCE.json"
+      ]
+    },
+    {
+      "id": "BP-DUHAMEL",
+      "parents": [
+        "BP.2"
+      ],
+      "status": "PARTIAL",
+      "exact_remaining_or_accepted_scope": "同轨道真强迫差在未覆盖增长域的定量比较和声称紧性时的同域下界。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/BWINDOW_ACCEPTANCE.json"
+      ]
+    },
+    {
+      "id": "S-LOG-FIXED",
+      "parents": [
+        "B3.3-paths",
+        "B3.4",
+        "B3.6"
+      ],
+      "status": "PARTIAL",
+      "exact_remaining_or_accepted_scope": "保留旧全部正对数窗口/子列失败域，严格坏子列已足以判定相应原路径失败；新增实际等距任意算术全指定初相的充分大正对数斜率逐槽率1。一般非等距无限闭包的指定例外尚未全判。其他更强逐槽率仅是未覆盖加强，不新增原合同义务。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/BSOURCE_SPARSE_DIVISORS_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/BSOURCE_ARBITRARY_ARITHMETIC_GENERIC_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/BSOURCE_ISOMETRIC_ALL_PHASES_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "S-POWER-FIXED",
+      "parents": [
+        "B3.3-paths",
+        "B3.4",
+        "B3.6"
+      ],
+      "status": "PARTIAL",
+      "exact_remaining_or_accepted_scope": "新增实际G等距的任意有限频闭包、任意算术、每个指定初相/分量，所有logT<<L<<T逐槽率1；另新增有限轨道任意实际G同域逐槽率1。一般非等距无限闭包的指定例外仍未全判。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/BSOURCE_ALL_SUBLINEAR_WEAK_METRIC_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/BSOURCE_GENERIC_PHASE_ALL_POWERS_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/BSOURCE_ARBITRARY_ARITHMETIC_GENERIC_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/BSOURCE_ISOMETRIC_ALL_PHASES_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/BSOURCE_FINITE_ALL_METRICS_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "S-LINE-POS",
+      "parents": [
+        "B3.3-paths",
+        "B3.4",
+        "B3.6"
+      ],
+      "status": "RESOLVED_SCOPED",
+      "exact_remaining_or_accepted_scope": "所有正压力线性斜率包括混合闭包入口零点，已有有界间隔全指数坏槽。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/BSOURCE_LINEAR_RENEWAL_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "S-LINE-CRITICAL",
+      "parents": [
+        "B3.3-paths",
+        "B3.4",
+        "B3.6"
+      ],
+      "status": "CRITERION_AND_COUNTEREXAMPLES_PROVED",
+      "exact_remaining_or_accepted_scope": "全部入口阶数有一般充要测试；次指数逆除数每槽成功，秩一有成功子列，固定DC/零DC Liouville例有零liminf和无限limsup；更具体个体判定不冒充已得。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/BSOURCE_CRITICAL_SADDLE_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/BSOURCE_CRITICAL_LIOUVILLE_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/BSOURCE_CRITICAL_ZERO_DC_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "Q-EDGE",
+      "parents": [
+        "B3.6"
+      ],
+      "status": "RESOLVED_SCOPED",
+      "exact_remaining_or_accepted_scope": "原固定立方实际系统第一物理输出q*=1及逆三阶谱矩发散。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/BSPECTRAL_EDGE_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "Q-FINE-RATE",
+      "parents": [
+        "B3.6"
+      ],
+      "status": "PARTIAL",
+      "exact_remaining_or_accepted_scope": "已知全部固定正对数窗口趋零且次代数；精细双边对数包络未给。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/BSPECTRAL_EDGE_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "NECESSITY-GROWTH",
+      "parents": [
+        "B3.4",
+        "B3.6"
+      ],
+      "status": "PARTIAL",
+      "exact_remaining_or_accepted_scope": "matched-row全原域固定正容差首次达标深度最终有界；非等号容差有准确最终整数预算，等号保留括号，连续性容差有同轨道首达分布。source新域有同路径全槽必要排除。余下原域必要/充分配对仍未完成；不添加无限制缩容差/自适应分类。",
+      "evidence": [
+        "outputs/continuation_20261209/integration/BNECESSARY_MAIN_ACCEPTANCE.json",
+        "outputs/continuation_20261209/integration/BMATCHED_FIRST_HIT_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/BSOURCE_ISOMETRIC_ALL_PHASES_ACCEPTANCE_v01.json",
+        "outputs/continuation_20261209/integration/BSOURCE_FINITE_ALL_METRICS_ACCEPTANCE_v01.json"
+      ]
+    },
+    {
+      "id": "I-FINAL-COVERAGE",
+      "parents": [
+        "I0.1"
+      ],
+      "status": "OPEN",
+      "exact_remaining_or_accepted_scope": "六个数学父题完成后再作全量七卷终审。",
+      "evidence": []
+    },
+    {
+      "id": "I-FINAL-SYNC",
+      "parents": [
+        "I0.2"
+      ],
+      "status": "OPEN",
+      "exact_remaining_or_accepted_scope": "最终冻结内容的真实同步；阶段回执只证明阶段。",
+      "evidence": []
+    },
+    {
+      "id": "I-FINAL-RUNTIME",
+      "parents": [
+        "I0.3"
+      ],
+      "status": "OPEN",
+      "exact_remaining_or_accepted_scope": "最终研究活动/归档/干净复算/包外回执；本检查点不代替。",
+      "evidence": []
+    }
+  ],
+  "common_physical_scope": "All source divergence statements require true physical y(v)=Bz(v) not identically zero. Zero-output systems have exactly zero residual. The new actual-isometric theorem covers finite, connected, and finitely disconnected closures at every specified fixed phase without arithmetic assumptions; the new finite-orbit corollary permits arbitrary actual SPD metrics. Other older statements retain their own closure/arithmetic assumptions. No metric replacement or changing fixed system between bad slots is allowed.",
+  "checkpoint": 5,
+  "previous_checkpoint_scoped_packets": 12,
+  "affirmative_scoped_packets": 6,
+  "refuted_optional_routes": 1
+}

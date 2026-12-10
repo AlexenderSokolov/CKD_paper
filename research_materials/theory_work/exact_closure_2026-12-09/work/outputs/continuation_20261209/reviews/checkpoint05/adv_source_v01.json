@@ -1,0 +1,228 @@
+{
+  "review_id": "adv_source_v01",
+  "question_id": "B3.3-paths",
+  "covered_question_ids": [
+    "B3.3-paths",
+    "B3.4",
+    "B3.6"
+  ],
+  "original_question_sha256": {
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+    "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "proof_path": "outputs/continuation_20261209/Bsource_exceptional/isometric_all_phases_v01.md",
+  "proof_sha256": "49854d765550e72e3aaaa18f5389c5a10e4a057aed32202bee858c0d7e94cfdc",
+  "reviewer": "/root/review05_adversarial",
+  "review_role": "adversarial_review",
+  "role": "adversarial_review",
+  "authors": [
+    "/root/source_exceptional"
+  ],
+  "author_participation_excluded": true,
+  "independence": "Distinct actual nonauthor reviewer. No current co-reviewer verdict read before the independent decision. Author files were not edited by this reviewer.",
+  "verdict": "ACCEPT",
+  "scope": "For a fixed nonzero true physical output under actual G isometric on the orbit span, every fixed initial phase on every finite component has source logarithmic growth rate one on every log(T)<<L(T)<<T schedule. A common system-dependent sufficiently large logarithmic slope also suffices. No arithmetic condition is imposed.",
+  "parent_status": "PARTIAL",
+  "answers_original_contract": false,
+  "parent_closed": false,
+  "parent_completion_count_unchanged": true,
+  "unresolved_parent_obligations": [
+    "Specified phases for general nonisometric actual metrics.",
+    "All smaller positive logarithmic slopes under unrestricted arithmetic.",
+    "First-hit depths and remaining original physical necessary/sufficient pairings.",
+    "No matched-row or parent-closure conclusion."
+  ],
+  "checks_performed": [
+    "Actual orbit-span isometry, faithful phase group and genuine labels.",
+    "Arithmetic-free portions of accepted positive-transfer dependencies.",
+    "Exact signed subset identity including 1/(1+x).",
+    "Translation covariance on all finite components and scalar D(x).",
+    "Finite rational nonflat entrance after full physical-mode summation.",
+    "Relative derivative using sector bounds without Abel convergence rate.",
+    "Principal and nonprincipal arcs relative to x^m.",
+    "Common sufficient logarithmic slope and growth normalization.",
+    "Scalar order-two phase and entire order-two component.",
+    "Exact author replay plus independent symbolic derivation."
+  ],
+  "blocking_defects": [],
+  "review_note_path": "outputs/continuation_20261209/reviews/checkpoint05/adv_source_v01.md",
+  "review_note_sha256": "2d8603ff64e44908ee284b795589c90b7b455ec612ba60dc0c3f0419a98bb176",
+  "required_artifacts": [
+    {
+      "path": "outputs/continuation_20261209/Bsource_exceptional/isometric_all_phases_v01.md",
+      "sha256": "49854d765550e72e3aaaa18f5389c5a10e4a057aed32202bee858c0d7e94cfdc"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_exceptional/check_isometric_all_phases_v01.py",
+      "sha256": "3f32f976a859e8010a43dee1799d46abd3c8fb7633e78bae53a00da3ce22e8e6"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_exceptional/isometric_all_phases_checks_v01.json",
+      "sha256": "fdc32c80b81bf88bcdef8d8612f5fbf6e8c2df59e5ceab0f1439ba3b23603926"
+    },
+    {
+      "path": "plan/04_QUESTION_REGISTER.json",
+      "sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740"
+    },
+    {
+      "path": "tasks/B_DEPTH_ALL_REMAINING.md",
+      "sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_completion/generic_phase_all_powers_v01.md",
+      "sha256": "21e198a52e09bf7607e2e1e8caefbdbd9f18e0175d14241ac287f728c8285fd1"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_completion/all_powers_weak_metric_v01.md",
+      "sha256": "b889233f5a9b6eb3fb9a0065878a9ce582573dcf4731c31d8066746222c075df"
+    },
+    {
+      "path": "outputs/continuation_20261209/integration/BSOURCE_GENERIC_PHASE_ALL_POWERS_ACCEPTANCE_v01.json",
+      "sha256": "8f209522c289814f7fb5fc3e6181f4d3621aafbce41045eaaddd13a26ab83986"
+    },
+    {
+      "path": "outputs/continuation_20261209/integration/BSOURCE_ALL_SUBLINEAR_WEAK_METRIC_ACCEPTANCE_v01.json",
+      "sha256": "a10470294143e21684e13c7693cb53a2d02b7435aea6610630b6c6820a800c03"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bnecessary/aperiodic_source_paths_v01.md",
+      "sha256": "37edf5062a77006bb2fbc156a8a408290d590e1de0acb07c23794daf45122fcc"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bnecessary_review/ACCEPTED_SCOPE.md",
+      "sha256": "5a23ceb321db5c08c1c06690b15ae09738686186a0229fd85240a60ea15a1c03"
+    },
+    {
+      "path": "outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v02.md",
+      "sha256": "a12bd397299cd7fd0db424b277c3915af10c154f86137c077fe9e3ad453b3eba"
+    },
+    {
+      "path": "outputs/continuation_20261209/integration/REMAINING_ATOMS_v02.json",
+      "sha256": "c15636e3bbd92a822d2092f29b2ca0717f7e639e250c9ac6319c281e1e02eb82"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_exceptional/isometric_all_phases_manifest_v01.json",
+      "sha256": "d4b748bb688514a09afa0449158cdaaa61558d2b8e86c0d46af7495cc2f890cf"
+    },
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint05/adv_independent_checks_v01.py",
+      "sha256": "9a145f40df33959fdf9f539c3ac4478528fb9a32eb4bff904803dda9d40564fe",
+      "role": "independent_finite_algebra_only"
+    },
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint05/adv_independent_checks_v01.json",
+      "sha256": "738a114735848b3ed37dcfa410c8f5bf8419d6bbaf03686643168afece6a5ee3",
+      "role": "independent_finite_algebra_only"
+    }
+  ],
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/Bsource_exceptional/isometric_all_phases_v01.md": "49854d765550e72e3aaaa18f5389c5a10e4a057aed32202bee858c0d7e94cfdc",
+    "outputs/continuation_20261209/Bsource_exceptional/check_isometric_all_phases_v01.py": "3f32f976a859e8010a43dee1799d46abd3c8fb7633e78bae53a00da3ce22e8e6",
+    "outputs/continuation_20261209/Bsource_exceptional/isometric_all_phases_checks_v01.json": "fdc32c80b81bf88bcdef8d8612f5fbf6e8c2df59e5ceab0f1439ba3b23603926",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "outputs/continuation_20261209/Bsource_completion/generic_phase_all_powers_v01.md": "21e198a52e09bf7607e2e1e8caefbdbd9f18e0175d14241ac287f728c8285fd1",
+    "outputs/continuation_20261209/Bsource_completion/all_powers_weak_metric_v01.md": "b889233f5a9b6eb3fb9a0065878a9ce582573dcf4731c31d8066746222c075df",
+    "outputs/continuation_20261209/integration/BSOURCE_GENERIC_PHASE_ALL_POWERS_ACCEPTANCE_v01.json": "8f209522c289814f7fb5fc3e6181f4d3621aafbce41045eaaddd13a26ab83986",
+    "outputs/continuation_20261209/integration/BSOURCE_ALL_SUBLINEAR_WEAK_METRIC_ACCEPTANCE_v01.json": "a10470294143e21684e13c7693cb53a2d02b7435aea6610630b6c6820a800c03",
+    "outputs/continuation_20261209/Bnecessary/aperiodic_source_paths_v01.md": "37edf5062a77006bb2fbc156a8a408290d590e1de0acb07c23794daf45122fcc",
+    "outputs/continuation_20261209/Bnecessary_review/ACCEPTED_SCOPE.md": "5a23ceb321db5c08c1c06690b15ae09738686186a0229fd85240a60ea15a1c03",
+    "outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v02.md": "a12bd397299cd7fd0db424b277c3915af10c154f86137c077fe9e3ad453b3eba",
+    "outputs/continuation_20261209/integration/REMAINING_ATOMS_v02.json": "c15636e3bbd92a822d2092f29b2ca0717f7e639e250c9ac6319c281e1e02eb82",
+    "outputs/continuation_20261209/Bsource_exceptional/isometric_all_phases_manifest_v01.json": "d4b748bb688514a09afa0449158cdaaa61558d2b8e86c0d46af7495cc2f890cf",
+    "outputs/continuation_20261209/reviews/checkpoint05/adv_independent_checks_v01.py": "9a145f40df33959fdf9f539c3ac4478528fb9a32eb4bff904803dda9d40564fe",
+    "outputs/continuation_20261209/reviews/checkpoint05/adv_independent_checks_v01.json": "738a114735848b3ed37dcfa410c8f5bf8419d6bbaf03686643168afece6a5ee3"
+  },
+  "all_required_hashes_verified": true,
+  "frozen_author_artifacts_unchanged": true,
+  "checker_replay": {
+    "exit_code": 0,
+    "certificate_json_equal": true,
+    "stdout_sha256": "fdc32c80b81bf88bcdef8d8612f5fbf6e8c2df59e5ceab0f1439ba3b23603926",
+    "stdout_json": {
+      "certificate_version": "v01",
+      "status": "PASS_EXACT_FINITE_ALGEBRA_ONLY",
+      "arithmetic": "Python fractions.Fraction and exact bivariate polynomial dictionaries",
+      "paired_component_symbolic_identities": 4,
+      "scalar_exceptional_symbolic_identities": 1,
+      "physical_system": {
+        "A1": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "A2": [
+          [
+            0,
+            -1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "actual_G": "2*log(2)*I_4",
+        "x0": [
+          1,
+          0
+        ],
+        "x1": [
+          -1,
+          0
+        ],
+        "self_energy": "4*log(2)",
+        "finite_test_period": 8
+      },
+      "prefixes_checked": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "depths_checked_at_prefix_T": "all integers 0 through T+2",
+      "gaussian_gauge_checks": 210,
+      "convolution_checks": 210,
+      "positive_polynomial_coefficients_checked": 210,
+      "original_signed_residual_coordinate_checks": 540,
+      "scope_notice": "Finite algebra checks support the exact identities only. No asymptotic, irrational-rotation, all-phase, or infinite-tail conclusion is inferred from enumeration."
+    },
+    "frozen_files_unchanged": true
+  },
+  "independent_check": {
+    "script": {
+      "path": "outputs/continuation_20261209/reviews/checkpoint05/adv_independent_checks_v01.py",
+      "sha256": "9a145f40df33959fdf9f539c3ac4478528fb9a32eb4bff904803dda9d40564fe",
+      "role": "independent_finite_algebra_only"
+    },
+    "result": {
+      "path": "outputs/continuation_20261209/reviews/checkpoint05/adv_independent_checks_v01.json",
+      "sha256": "738a114735848b3ed37dcfa410c8f5bf8419d6bbaf03686643168afece6a5ee3",
+      "role": "independent_finite_algebra_only"
+    },
+    "scope": "Exact finite algebra only; no infinite conclusion inferred."
+  },
+  "evidence_discipline": "Mathematical verdict is based on the analytic proof and stated accepted interfaces. Finite checks certify only their exact finite algebra; hashes certify bytes, not mathematical truth.",
+  "created_utc": "2026-12-10T03:17:02Z"
+}

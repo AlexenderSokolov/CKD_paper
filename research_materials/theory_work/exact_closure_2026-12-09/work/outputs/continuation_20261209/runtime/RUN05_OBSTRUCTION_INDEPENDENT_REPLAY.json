@@ -1,0 +1,23 @@
+{
+  "executed_at": "2026-12-10T11:40:35.858276+08:00",
+  "status": "BOTH_INDEPENDENT_FINITE_COUNTEREXAMPLE_CHECKS_PASS",
+  "records": [
+    {
+      "reviewer_check": "eq",
+      "script_sha256": "16dfc45dfbf98bc88b6a00df642bbb432081e2c3e31aa651d354875d85f8031c",
+      "certificate_sha256": "5d0026258493111cb5a6a6c90473ff00399e4f81c07bfc492986abcb4bd01391",
+      "exit_code": 0,
+      "json_equal": true,
+      "certificate_unchanged": true
+    },
+    {
+      "reviewer_check": "adv",
+      "script_sha256": "b9b29f8008d93e23e7b712bffabeac386fffc6b6dc5f2a38937a86657d7bf6f0",
+      "certificate_sha256": "7ed58df1ed5f575dc3b3eef267b0b79ab7bb6d31521436d8833e7080da40d10f",
+      "exit_code": 0,
+      "json_equal": true,
+      "certificate_unchanged": true
+    }
+  ],
+  "scope": "Each independently rebuilt exact finite witness refutes only unit full-matrix Loewner contraction."
+}

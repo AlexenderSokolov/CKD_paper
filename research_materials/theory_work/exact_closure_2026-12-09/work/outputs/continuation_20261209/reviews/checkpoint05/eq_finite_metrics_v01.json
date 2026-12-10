@@ -1,0 +1,89 @@
+{
+  "reviewer": "/root/review05_equations",
+  "role": "equation_review",
+  "review_type": "independent equation review",
+  "date": "2026-12-10",
+  "verdict": "ACCEPT",
+  "decision": "ACCEPT",
+  "authors": [
+    "/root@ckd-20261210-checkpoint05"
+  ],
+  "author_participation_exclusion": {
+    "reviewer_distinct_from_all_authors": true,
+    "reviewer_participated_in_derivation": false,
+    "reviewer_edited_author_files": false,
+    "statement": "Independent review only; no author or repair participation."
+  },
+  "question_id": [
+    "B3.3-paths",
+    "B3.4",
+    "B3.6"
+  ],
+  "question_ids": [
+    "B3.3-paths",
+    "B3.4",
+    "B3.6"
+  ],
+  "original_question_sha256": {
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+    "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "proof_path": "outputs/continuation_20261209/Bsource_exceptional/finite_closure_all_metrics_v01.md",
+  "proof_sha256": "926bbc1783fe04bd2032226648d794e040c5ac832f245d486f1b4ec9f56d921c",
+  "review_body_path": "outputs/continuation_20261209/reviews/checkpoint05/eq_finite_metrics_v01.md",
+  "review_body_sha256": "8582177dcdfef4abd957f4ce3b08de602949c4705a14b179054f83fdb3e9079e",
+  "scope": "One fixed nonzero finite-orbit genuine conservative AR(2), arbitrary fixed actual SPD G and each fixed cyclic initial phase: original source last-slot log growth rate 1 at every late terminal along every log(T)<<L<<T schedule.",
+  "concrete_inspected_scope": [
+    "Original cycle generating identity (2), source chronology, fixed-point geometric decay and actual metric",
+    "Inherited signed physical nontriviality of l(z)Y from the weighted-cycle expansion and finite order h_0 at 1",
+    "Analytic Perron/complement split without a semisimplicity assumption; absolute complement integral (6)–(7)",
+    "Relative complement gamma^L d^(-h_0) and use of L/log T→infinity (9)",
+    "Near-one unfiltered row saddle with a fixed nonzero physical coordinate; h_0=0 and all finite rows",
+    "Outer arc bound, physical vector asymptotic (11), logarithmic rate (12), and fixed-point noncancellation"
+  ],
+  "verified_author_artifacts": {
+    "outputs/continuation_20261209/Bsource_exceptional/finite_closure_all_metrics_manifest_v01.json": "feb47a5a4e3833e11093869807f289703bf816034b786f1b5f67e1f13e91ae51",
+    "outputs/continuation_20261209/Bsource_exceptional/finite_closure_all_metrics_v01.md": "926bbc1783fe04bd2032226648d794e040c5ac832f245d486f1b4ec9f56d921c"
+  },
+  "verified_dependencies": {
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "outputs/continuation_20261209/Bsource_general/periodic_signed_paths_v01.md": "85fb77770d1f298191c51f50e209f5f1d20186910a7efde3b259089f34367299",
+    "outputs/continuation_20261209/integration/BSOURCE_GENERAL_ACCEPTANCE.json": "4565323a774f0c1f21fbdba776e9c7e8bac4b50716c8894b102b381ac68d2156"
+  },
+  "review_artifacts": {
+    "outputs/continuation_20261209/reviews/checkpoint05/eq_finite_metrics_v01.md": "8582177dcdfef4abd957f4ce3b08de602949c4705a14b179054f83fdb3e9079e"
+  },
+  "all_listed_artifact_dependency_hashes_match": true,
+  "checks": [
+    {
+      "type": "byte_bindings",
+      "packet_bindings_verified": 5,
+      "manifest_verified": true
+    },
+    {
+      "type": "inherited_acceptance_bindings",
+      "path": "outputs/continuation_20261209/integration/BSOURCE_GENERAL_ACCEPTANCE.json",
+      "artifact_and_review_bindings_verified": 21,
+      "mismatches": []
+    },
+    {
+      "type": "analytic_review",
+      "new_numerical_check": "None: no numerical evidence is used or required for this analytic corollary."
+    }
+  ],
+  "findings": [],
+  "limitations": [
+    "Finite state orbits only; no infinite nonisometric specified-phase conclusion.",
+    "No all-slot claim at every smaller positive logarithmic slope.",
+    "No first-hit, linear-critical, or adaptive-depth classification.",
+    "No computability of exact zero order from arbitrary black-box real data.",
+    "No parent closure or completion-count change."
+  ],
+  "answers_original_contract": false,
+  "parent_closed": false,
+  "parent_status": "PARTIAL",
+  "closure_count_changed": false,
+  "preservation": "No frozen manuscript, input, checker or certificate was modified; no git commit or push."
+}

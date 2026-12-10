@@ -1,0 +1,69 @@
+{
+  "run_id": "ckd-20261210-checkpoint05",
+  "parent_baseline_commit": "4fbdd1612c167fb5c61ad5c8ab0eb047e6192c07",
+  "started_at": "2026-12-10T10:55:36.343552+08:00",
+  "project_status": "INCOMPLETE",
+  "accepted_parent_count": 53,
+  "original_parent_count": 62,
+  "platform": {
+    "system": "Linux",
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "workspace_kind": "isolated git worktree",
+    "branch": "research/continuation-20261210",
+    "available_concurrent_agents": 4,
+    "models": "inherited session model; no model override",
+    "persistence": "reviewed checkpoint in git worktree; actual remote synchronization next",
+    "github_read": "verified via clone and ls-remote",
+    "background_after_turn": "none promised; all subordinate author/reviewer tasks finished",
+    "network": "restricted environment; authorized GitHub transport observed"
+  },
+  "active_agents": [
+    {
+      "id": "/root",
+      "role": "publication controller",
+      "scope": "verified repository synchronization and remote readback"
+    }
+  ],
+  "completed_agents": [
+    {
+      "id": "/root/current_repo_state",
+      "scope": "current baseline recovery and independent final contract/evidence audit"
+    },
+    {
+      "id": "/root/radical_arithmetic",
+      "scope": "critical sigma2 family authorship"
+    },
+    {
+      "id": "/root/source_exceptional",
+      "scope": "actual-isometry all-phase source authorship"
+    },
+    {
+      "id": "/root/matched_joint",
+      "scope": "layer modulus, continuous-depth interface, exact legal covariance obstruction; continuation recorded"
+    },
+    {
+      "id": "/root/review05_equations",
+      "scope": "seven final independent equation review receipts"
+    },
+    {
+      "id": "/root/review05_adversarial",
+      "scope": "seven final independent adversarial review receipts"
+    }
+  ],
+  "new_accepted_results": [
+    "AFAMILY_SIGMA2",
+    "BMATCHED_FIRST_HIT",
+    "BSOURCE_ISOMETRIC_ALL_PHASES",
+    "BJOINT_LAYER_MODULUS",
+    "BSOURCE_FINITE_ALL_METRICS",
+    "BJOINT_CONTINUOUS_DEPTH",
+    "BJOINT_UNIT_LOEWNER_OBSTRUCTION"
+  ],
+  "notes": [
+    "Original 51/62 Library package is older than current repository; it is not the current baseline.",
+    "A3.4 and BP.3 remain closed; no reviewed historical bytes changed."
+  ],
+  "last_updated_at": "2026-12-10T11:44:25.785092+08:00",
+  "current_review_candidates": [],
+  "checkpoint_phase": "REVIEWED_AND_FROZEN_READY_TO_PUBLISH"
+}

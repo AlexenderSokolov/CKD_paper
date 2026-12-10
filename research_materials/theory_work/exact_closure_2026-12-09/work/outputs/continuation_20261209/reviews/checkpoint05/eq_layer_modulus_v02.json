@@ -1,0 +1,99 @@
+{
+  "reviewer": "/root/review05_equations",
+  "role": "equation_review",
+  "review_type": "independent equation review",
+  "date": "2026-12-10",
+  "verdict": "ACCEPT",
+  "decision": "ACCEPT",
+  "authors": [
+    "/root/matched_joint"
+  ],
+  "author_participation_exclusion": {
+    "reviewer_distinct_from_all_authors": true,
+    "reviewer_participated_in_derivation": false,
+    "reviewer_edited_author_files": false,
+    "statement": "Review diagnostics only. The author/editor made every revision; no substantive alternate derivation was supplied."
+  },
+  "question_id": [
+    "B3.3-universal",
+    "B3.3-paths"
+  ],
+  "question_ids": [
+    "B3.3-universal",
+    "B3.3-paths"
+  ],
+  "original_question_sha256": {
+    "B3.3-universal": "3d003ec22cbfb9d3a729f3c676b6c9029aac6f397fbe7f35bca73ed201190ae1",
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4"
+  },
+  "proof_path": "outputs/continuation_20261209/Bjoint_completion/layer_modulus_v02.md",
+  "proof_sha256": "0463893b38cfa9f333cf5ef45d41a167cabbaba5e505fe4ee26321816264575d",
+  "review_body_path": "outputs/continuation_20261209/reviews/checkpoint05/eq_layer_modulus_v02.md",
+  "review_body_sha256": "00fcb398a7701553c6337db7171880e25d04636447d1adc5230da2073f0a21d1",
+  "scope": "Every fixed original compact finite-frequency physical system and actual SPD G: each fixed-order unit-feature homogeneous depth difference is o(L^(-k/2)) uniformly over every terminal T; original vector residual has a same-terminal modulus on sqrt(L)g_L neighboring layers with g_L→infinity and g_L<=L^(1/4), jointly in T,L.",
+  "concrete_inspected_scope": [
+    "True derivative-feature drive and finite-prefix resolvent; exact physical/unit-feature similarity and correction",
+    "All-start product bound and induction for every fixed v-derivative of H and u (4)–(6)",
+    "Uniform all-T high-frequency decay and Taylor interpolation for derivative-tail decay (7)–(9)",
+    "Cayley-circle Jacobian, difference coefficient, exterior absolute tail, k integrations by parts, rational coefficient orders and two-stage limits (10)–(13)",
+    "Finite physical-coordinate restoration, eta_N and g_L construction, telescoping within L/2, and endpoint-only cost 2e(T) (14)–(15)",
+    "Terminal-layer mean comparison and the unproved logarithmic-depth modulus (16)"
+  ],
+  "verified_author_artifacts": {
+    "outputs/continuation_20261209/Bjoint_completion/layer_modulus_dependencies_v02.sha256": "3128fc38a9b3c66229edc67251c44e5f0f3a89e3267e9a038f41ad1bb17d772e",
+    "outputs/continuation_20261209/Bjoint_completion/layer_modulus_candidate_v02.sha256": "3f8b43cc3acb80e5986d3e46e5139bf5d6270f5d85d128e1ef334e5efc842de0",
+    "outputs/continuation_20261209/Bjoint_completion/layer_modulus_v02.md": "0463893b38cfa9f333cf5ef45d41a167cabbaba5e505fe4ee26321816264575d",
+    "outputs/continuation_20261209/Bjoint_completion/layer_modulus_author_manifest_v02.json": "8eb3cb16d7428917e014c3f6da4987fd9f50923ca0a86490ce09c71179eb42c7"
+  },
+  "verified_dependencies": {
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "outputs/theory/B3_metric_prefix_to_terminal.md": "6e0b0105dfed16a085addc8bc1ac4b26f6c6b5c211af03dcb74d30a550bf99b0",
+    "outputs/theory/B3_matchedrow_residual_stability.md": "004f45ef46a3caa992dd04673ce3b791a1877f1d82e09f8223b2a34a0b5e9b96",
+    "outputs/continuation_20261209/Buniform/deep_loglog_v01.md": "7fa726068ab65ff8005902d41f78ddab693dd8ee113437a6180f85bf08f21716",
+    "outputs/continuation_20261209/Bjoint_stability/imaginary_axis_drive_v01.md": "a3454fac251428430378f8e0daa902398ebbf3ca6cc3128ac53b2cf7deda30d3",
+    "outputs/continuation_20261209/Bjoint_stability/terminal_layer_means_v01.md": "2cb02f49dd063a7ad27d0cd08b946a1e1ce84095c1e60f578139b63e7b74f61a"
+  },
+  "review_artifacts": {
+    "outputs/continuation_20261209/reviews/checkpoint05/eq_layer_modulus_v02.md": "00fcb398a7701553c6337db7171880e25d04636447d1adc5230da2073f0a21d1",
+    "outputs/continuation_20261209/reviews/checkpoint05/eq_independent_checks_v01.py": "4b4e8f34e47fb230f12f01ead8ee842acd15bd99696cf6d576a8cb5c8ec01398",
+    "outputs/continuation_20261209/reviews/checkpoint05/eq_independent_checks_v01.json": "ad642039fd8e36a6feff80d95870133b5487ce5d17ab8f47f142d8290ad1a0be",
+    "outputs/continuation_20261209/reviews/checkpoint05/eq_layer_modulus_v01.md": "6f69fa58abcab19861186d7dfe6dad3e3cd520e5a39552d0f20eaa2d40b8fe37",
+    "outputs/continuation_20261209/reviews/checkpoint05/eq_layer_modulus_v01.json": "da5ca1d3a5c5ee20d76810c1a0e95c4ab03f655a44cbd2a6e0aa0fd1cac36dfd"
+  },
+  "all_listed_artifact_dependency_hashes_match": true,
+  "checks": [
+    {
+      "type": "author_packet",
+      "finite_certificate": "None supplied or needed: purely analytic proof",
+      "hashes_verified": true
+    },
+    {
+      "type": "independent",
+      "artifact": "outputs/continuation_20261209/reviews/checkpoint05/eq_independent_checks_v01.json",
+      "finite_scope": "75 finite-series forward-difference identities for k<=5 and four rational boundary-Jacobian identities"
+    }
+  ],
+  "findings": [],
+  "resolved_v01_findings": [
+    {
+      "location": "§4 last paragraph; §5 normalization",
+      "finding": "v01 adds an erroneous (-1)^k to the forward-difference coefficient; normalized and physical matrices need explicit distinction.",
+      "effect": "Absolute estimates unchanged; v02 removes the sign and explicitly introduces S_T, M_phys,T and M_tilde,T with the correctly scaled r* correction."
+    }
+  ],
+  "limitations": [
+    "No numerical finite certificate for the analytic theorem is claimed.",
+    "No explicit rate for g_L or eta_N.",
+    "No uniformity across systems.",
+    "No v-weighted derivative/Dini/Besov conclusion.",
+    "Sublinear neighboring-layer width does not resolve arbitrary joint paths.",
+    "Both B3.3 parents remain PARTIAL."
+  ],
+  "answers_original_contract": false,
+  "parent_closed": false,
+  "parent_status": "PARTIAL",
+  "closure_count_changed": false,
+  "finite_evidence_notice": "All finite tests are algebra/index checks only; infinite claims rest on inspected analytic proofs.",
+  "preservation": "No frozen author manuscript, input, checker or certificate was modified. Old reviews preserved. No git commit or push."
+}

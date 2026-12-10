@@ -1,0 +1,39 @@
+{
+  "status": "PASS_INDEPENDENT_EXACT_FINITE_OBSTRUCTION",
+  "reviewer": "/root/review05_adversarial",
+  "arithmetic": "fractions.Fraction only",
+  "state_dimension": 12,
+  "companion_dimension": 24,
+  "prefix": 12,
+  "generated_states_checked": 26,
+  "companion_orthogonality": true,
+  "true_state_and_label_cycle": true,
+  "metric_exponents_reconstructed_from_states": true,
+  "physical_normalized_similarity_and_covariance_congruence": true,
+  "whole_matrix_q": [
+    -1,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    5,
+    3,
+    2,
+    -2,
+    -7
+  ],
+  "independent_evaluation": "Twice the causal Gram-factor pairing of A_phys^T*q and q; checked against the normalized pairing with S*q.",
+  "strict_quadratic_lower": "-48176869/50000000",
+  "strict_quadratic_upper": "-963537379/1000000000",
+  "exact_fraction_sha256": "224104f4f03ca50e2eccb3b68babdc51468acebdb3bdacf8583d1af6df2c6c08",
+  "exact_numerator_digits": 1701,
+  "exact_denominator_digits": 1701,
+  "scope": "Finite T=12 negative derivative form, implying failure of constant-one full-matrix covariance Loewner contraction for sufficiently small positive s.",
+  "not_proved": [
+    "Failure of existence of a fixed-system terminal C/T bound",
+    "Failure of physical matched-row convergence",
+    "Any diverging bad path"
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "review_id": "adv_covariance_obstruction_v01",
+  "question_id": "B3.3-universal",
+  "covered_question_ids": [
+    "B3.3-universal",
+    "B3.3-paths"
+  ],
+  "original_question_sha256": {
+    "B3.3-universal": "3d003ec22cbfb9d3a729f3c676b6c9029aac6f397fbe7f35bca73ed201190ae1",
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4"
+  },
+  "proof_path": "outputs/continuation_20261209/Bjoint_completion/covariance_obstruction_v01.md",
+  "proof_sha256": "05802242b57bc62de8d8cb46daa09c651911b128c5d6afe24d821ac92fe15106",
+  "reviewer": "/root/review05_adversarial",
+  "review_role": "adversarial_review",
+  "role": "adversarial_review",
+  "authors": [
+    "/root/matched_joint"
+  ],
+  "author_participation_excluded": true,
+  "independence": "Distinct actual nonauthor reviewer; no current co-reviewer verdict read before independent decision; author files not edited. Independent exact computation reconstructs the actual system and uses a causal Gram-factor pairing.",
+  "verdict": "ACCEPT",
+  "scope": "A single fixed actual conservative periodic real AR(2), fixed positive definite actual G, and prefix T=12 refute constant-one full-matrix Loewner contraction of the proposed normalized covariance for all sufficiently small positive real depths. This is only a finite exact obstruction to an optional stronger route.",
+  "parent_status": "PARTIAL",
+  "answers_original_contract": false,
+  "parent_closed": false,
+  "parent_completion_count_unchanged": true,
+  "unresolved_parent_obligations": [
+    "General matched-row arbitrary-joint-path convergence, or a genuine fixed-system physical bad path.",
+    "Original path-classification regions not closed by accepted separate theorems."
+  ],
+  "not_refuted": [
+    "Existence of a terminal diagonal C/T bound with an arbitrary fixed-system constant.",
+    "Original physical matched-row convergence or either parent question.",
+    "Optional weighted sandwich bound."
+  ],
+  "checks_performed": [
+    "Actual 12-cycle AR(2), orthogonal companion, adjacent state concatenation, and forced physical next label.",
+    "Actual fixed G positive definite by its rank-one formula; kernel exponents reconstructed from states.",
+    "Original diagonal-inclusive denominators, row stochasticity, and terminal index T=12/N=11.",
+    "Physical/unit-feature similarity, covariance congruence, rational square-root gauge, and correct transformed quadratic vector S*q.",
+    "Independent exact Gram-factor quadratic evaluation and normalized-coordinate cross-check.",
+    "Author checker replay byte-identical to frozen certificate.",
+    "Exact derivative-to-small-positive-depth violation, without numerical matrix exponential.",
+    "Full-matrix route versus terminal diagonal, physical-target, and diverging-path quantifier boundaries.",
+    "All required manuscript, dependency, manifest, checker, and certificate hashes."
+  ],
+  "blocking_defects": [],
+  "nonblocking_scope_clarification": "The limitation concerning constants greater than one is read as not disproving existence of some sufficiently large fixed-system constant; it is not a claim that every individually specified constant greater than one succeeds.",
+  "review_note_path": "outputs/continuation_20261209/reviews/checkpoint05/adv_covariance_obstruction_v01.md",
+  "review_note_sha256": "c838d38d70485db38f120a340e413a42cf9239d54969d7afe218b0377fc9fcda",
+  "required_artifacts": [
+    {
+      "path": "plan/04_QUESTION_REGISTER.json",
+      "sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740"
+    },
+    {
+      "path": "tasks/B_DEPTH_ALL_REMAINING.md",
+      "sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bjoint_completion/continuous_depth_interface_v02.md",
+      "sha256": "d943bb9418d292b146b0cd277fb41906107c85fae240350f58b8b708af673c18"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bjoint_completion/verify_covariance_obstruction_v01.py",
+      "sha256": "6ffd274fd51f5a97cdb093818c96c6b710bf9f26233065d7a19c0c350fc32f08"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bjoint_completion/covariance_obstruction_certificate_v01.json",
+      "sha256": "5f42ce1282885b839a562d9b496a04b2e509201dfe29c9d698597c276751dbc7"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bjoint_completion/covariance_obstruction_v01.md",
+      "sha256": "05802242b57bc62de8d8cb46daa09c651911b128c5d6afe24d821ac92fe15106"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bjoint_completion/covariance_obstruction_author_manifest_v01.json",
+      "sha256": "7c90bef7ebfb06dc45d71169f0afbc05c987df8f187d9c3183a5e0ec41d11759"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bjoint_completion/covariance_obstruction_dependencies_v01.sha256",
+      "sha256": "fa71d796ab3ba634f711a963ae31744494b665ac83363bb46bd451ee04de8bb5"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bjoint_completion/covariance_obstruction_candidate_v01.sha256",
+      "sha256": "2b47978823913edff3ba7ba03a45b54b20502a5faba1f05097a592367b722d6b"
+    },
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint05/adv_covariance_obstruction_checks_v01.py",
+      "sha256": "b9b29f8008d93e23e7b712bffabeac386fffc6b6dc5f2a38937a86657d7bf6f0"
+    },
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint05/adv_covariance_obstruction_checks_v01.json",
+      "sha256": "7ed58df1ed5f575dc3b3eef267b0b79ab7bb6d31521436d8833e7080da40d10f"
+    }
+  ],
+  "reviewed_artifacts": {
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "outputs/continuation_20261209/Bjoint_completion/continuous_depth_interface_v02.md": "d943bb9418d292b146b0cd277fb41906107c85fae240350f58b8b708af673c18",
+    "outputs/continuation_20261209/Bjoint_completion/verify_covariance_obstruction_v01.py": "6ffd274fd51f5a97cdb093818c96c6b710bf9f26233065d7a19c0c350fc32f08",
+    "outputs/continuation_20261209/Bjoint_completion/covariance_obstruction_certificate_v01.json": "5f42ce1282885b839a562d9b496a04b2e509201dfe29c9d698597c276751dbc7",
+    "outputs/continuation_20261209/Bjoint_completion/covariance_obstruction_v01.md": "05802242b57bc62de8d8cb46daa09c651911b128c5d6afe24d821ac92fe15106",
+    "outputs/continuation_20261209/Bjoint_completion/covariance_obstruction_author_manifest_v01.json": "7c90bef7ebfb06dc45d71169f0afbc05c987df8f187d9c3183a5e0ec41d11759",
+    "outputs/continuation_20261209/Bjoint_completion/covariance_obstruction_dependencies_v01.sha256": "fa71d796ab3ba634f711a963ae31744494b665ac83363bb46bd451ee04de8bb5",
+    "outputs/continuation_20261209/Bjoint_completion/covariance_obstruction_candidate_v01.sha256": "2b47978823913edff3ba7ba03a45b54b20502a5faba1f05097a592367b722d6b",
+    "outputs/continuation_20261209/reviews/checkpoint05/adv_covariance_obstruction_checks_v01.py": "b9b29f8008d93e23e7b712bffabeac386fffc6b6dc5f2a38937a86657d7bf6f0",
+    "outputs/continuation_20261209/reviews/checkpoint05/adv_covariance_obstruction_checks_v01.json": "7ed58df1ed5f575dc3b3eef267b0b79ab7bb6d31521436d8833e7080da40d10f"
+  },
+  "all_required_hashes_verified": true,
+  "frozen_author_artifacts_unchanged": true,
+  "previous_review_receipts_preserved": {
+    "adv_asharp_v02.json": "3fff8b2618054f914da9eeccdeabd6bface9b829c57d449866e6868c6c75f836",
+    "adv_firsthit_v02.json": "68274672da89c09ae14fc9818fa423e4ecc31e56a12c171f75f5a3a0d8d60bd7",
+    "adv_source_v01.json": "f4809ceea1a9c8842db186abd0122baef5040ee1933bf6686c4bc6ca8d0995db",
+    "adv_layer_modulus_v02.json": "a705fdee785e6b75883725e2b20f07d251e3d073ee9832379abc98e41f37e495",
+    "adv_finite_metrics_v01.json": "b33966a916fa2e635c2db88f083c57c922e0742e316a3d7ba9be817eb4b53313",
+    "adv_continuous_depth_v02.json": "1e301e2c51b05d6fc005fd1d1e9f208cac0da11d34054c2320009d1bdcd237b8"
+  },
+  "checker_replay": {
+    "command": "python3 -B verify_covariance_obstruction_v01.py",
+    "exit_code": 0,
+    "stdout_byte_identical_to_frozen_certificate": true,
+    "certificate_sha256": "5f42ce1282885b839a562d9b496a04b2e509201dfe29c9d698597c276751dbc7"
+  },
+  "independent_check": {
+    "script_path": "outputs/continuation_20261209/reviews/checkpoint05/adv_covariance_obstruction_checks_v01.py",
+    "result_path": "outputs/continuation_20261209/reviews/checkpoint05/adv_covariance_obstruction_checks_v01.json",
+    "arithmetic": "fractions.Fraction only",
+    "strict_quadratic_lower": "-963537380/1000000000",
+    "strict_quadratic_upper": "-963537379/1000000000",
+    "scope": "Exact finite realization and negative derivative form at T=12. No asymptotic conclusion inferred."
+  },
+  "evidence_discipline": "The exact finite sign suffices to disprove the stated universal finite-prefix Loewner inequality, combined with the analytic derivative argument. It does not prove physical residual failure or any unbounded path.",
+  "created_utc": "2026-12-10T03:33:22Z"
+}

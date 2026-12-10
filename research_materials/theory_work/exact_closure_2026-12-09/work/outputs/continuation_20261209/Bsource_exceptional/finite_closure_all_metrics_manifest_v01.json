@@ -1,0 +1,35 @@
+{
+  "id": "BSOURCE_FINITE_ALL_METRICS",
+  "author": "/root@ckd-20261210-checkpoint05",
+  "status": "FROZEN_AUTHOR_COROLLARY_PENDING_TWO_NONAUTHOR_REVIEWS",
+  "parents": [
+    "B3.3-paths",
+    "B3.4",
+    "B3.6"
+  ],
+  "parent_closure_claimed": false,
+  "scope": "Every actual nonzero finite-orbit physical system with arbitrary actual SPD metric has all-slot source log growth rate1 along every logT<<L<<T schedule.",
+  "required_artifacts": [
+    {
+      "path": "outputs/continuation_20261209/Bsource_exceptional/finite_closure_all_metrics_v01.md",
+      "sha256": "926bbc1783fe04bd2032226648d794e040c5ac832f245d486f1b4ec9f56d921c"
+    },
+    {
+      "path": "plan/04_QUESTION_REGISTER.json",
+      "sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740"
+    },
+    {
+      "path": "tasks/B_DEPTH_ALL_REMAINING.md",
+      "sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bsource_general/periodic_signed_paths_v01.md",
+      "sha256": "85fb77770d1f298191c51f50e209f5f1d20186910a7efde3b259089f34367299"
+    },
+    {
+      "path": "outputs/continuation_20261209/integration/BSOURCE_GENERAL_ACCEPTANCE.json",
+      "sha256": "4565323a774f0c1f21fbdba776e9c7e8bac4b50716c8894b102b381ac68d2156"
+    }
+  ],
+  "finite_evidence": "No new numerical test; analytic corollary from frozen accepted cycle identities with an explicit relative spectral-complement estimate."
+}

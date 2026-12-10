@@ -1,0 +1,109 @@
+{
+  "packet_id": "A-L2.3.SIGMA2-SLICE.v01",
+  "parent_id": "A-L2.3",
+  "remaining_atom": "A-FAMILY",
+  "author": "/root/radical_arithmetic",
+  "created_utc_date": "2026-12-10",
+  "original_question_sha256": "545349d87ac7d7d684c7562995c7007311256c317bdc3f04c5cce6ce44787fd5",
+  "mathematical_status": "PROVED_BY_AUTHOR_PENDING_REVIEW",
+  "acceptance_status": "NOT_REVIEWED",
+  "parent_closed": false,
+  "statement": "For every original fixed tuple P=(2,g-,g+,r-,r+,c+,L,kappa,2) with 0<kappa<=2^-472, 0<g-<=1/8, g+>=2, 0<r-<=1, r+>=sqrt(3), c+>=0 and L>=8, the original class is nonempty and its visible squared-error supremum is comparable to M_N^4/N at every sufficiently large integer N. All tuple entries are fixed before N; the witnessing member may depend on N.",
+  "error_metric": "D_N^2 / V^2, original visible squared Hilbert-Schmidt error",
+  "protocol": "Real conservative AR(2), actual G, physical B, one-pass chronological source, unit gain, zero initialization, true next-slot labels",
+  "new_step": "Uniform quantitative vertical slice at the critical exponent, using An 2013 Eq. (3.2) and Prop. 3.1, followed by an explicit determinant-one lattice transference.",
+  "constants": {
+    "An_simultaneous": "2^-115",
+    "pre_coordinate_dual": "2^-460/729",
+    "post_coordinate_dual": "2^-460/2916",
+    "declared_kappa": "2^-472"
+  },
+  "local_dependencies": [
+    {
+      "path": "plan/04_QUESTION_REGISTER.json",
+      "sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740"
+    },
+    {
+      "path": "tasks/A_L1_L2_ALL_REMAINING.md",
+      "sha256": "a0349d35f28a6b4b387a4add98354ede3f41ebca27d7d36b8246a7cb92aeab72"
+    },
+    {
+      "path": "outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v02.md",
+      "sha256": "a12bd397299cd7fd0db424b277c3915af10c154f86137c077fe9e3ad453b3eba"
+    },
+    {
+      "path": "outputs/continuation_20261209/integration/REMAINING_ATOMS_v02.json",
+      "sha256": "c15636e3bbd92a822d2092f29b2ca0717f7e639e250c9ac6319c281e1e02eb82"
+    },
+    {
+      "path": "outputs/continuation_20261209/Afamily/general_sigma_v02.md",
+      "sha256": "89cbbc01bbe6c0b6ca96f597ebe9deda22903cc10fc43df089e8d9cafb08aa76"
+    },
+    {
+      "path": "outputs/continuation_20261209/integration/AFAMILY_GENERAL_SIGMA_ACCEPTANCE_v01.json",
+      "sha256": "4a7ca37d4de7a9c0f6f82222ac9e0dec5cf5be4790e43d69300b187129a899c0"
+    },
+    {
+      "path": "outputs/theory/A_L2_two_frequency_target_tail_remainders.md",
+      "sha256": "ffa9cc65a1b60aead0f7c668b1510354ae3b6a0dddf7bbc11bd14f6952051301"
+    },
+    {
+      "path": "outputs/theory/A_L2_A1_fixed_orbit_lower_envelope_failover.md",
+      "sha256": "164e245411911bdfab09f0d8710ec340f9d8209d158f680f9d08e02caaf7b86a"
+    },
+    {
+      "path": "outputs/continuation_20261209/Asharp/radical_endpoint.md",
+      "sha256": "7ef8c5d47fe9f47ebb86a97e586dfa39b3443fe5e7292856e65e34fc78b13ff1"
+    },
+    {
+      "path": "outputs/continuation_20261209/Asharp/curved_mass_band.md",
+      "sha256": "f3a60e9f214c8ba5b9a5e40ec95e6562579f65adfb4cbea90224260f5ec26ca6"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "sigma2_frozen_family_v01.md",
+      "sha256": "e96a9bbcca2eb3fccd926827c8c4df232326e4bc55dc520d1c4220e750a3391a"
+    },
+    {
+      "path": "sigma2_source_audit_v01.md",
+      "sha256": "45c2370dd5e1219f9db3edb6492c9a58873021840ce58b6f3db8ac93ca12a81e"
+    },
+    {
+      "path": "check_sigma2_constants_v01.py",
+      "sha256": "c3082efbe8a1af965d6b19ad39f53c450a4097cdb3f01bb47e9b09919d9960f1"
+    },
+    {
+      "path": "sigma2_constants_v01.json",
+      "sha256": "51a7b6241d3d74770502c3c4e115629f55625a365884b346d562f97e0bfe5405"
+    }
+  ],
+  "external_primary_sources": [
+    {
+      "author": "Jinpeng An",
+      "title": "Badziahin-Pollington-Velani's theorem and Schmidt's game",
+      "published": "Bulletin of the London Mathematical Society 45 (2013), 721-733",
+      "doi": "10.1112/blms/bds124",
+      "url": "https://arxiv.org/pdf/1203.2996v1",
+      "version": "arXiv:1203.2996v1, 14 March 2012",
+      "used_locations": [
+        "PDF page 4, equation (3.2)",
+        "PDF pages 4-5, equations (3.3)-(3.7)",
+        "PDF page 5, Proposition 3.1"
+      ],
+      "downloaded_bytes": 206836,
+      "sha256": "8bfd44f692e6cfefb9c4f7261094234d9f957d8ea379f5db6b5dbfe460ce282e",
+      "retrieved_utc_date": "2026-12-10",
+      "checked_by": "Direct PDF retrieval, source text, and page 4 visual inspection",
+      "uniformity_notice": "The construction constant is extracted from the cited proof; qualitative winning alone is not used to assert a uniform constant."
+    }
+  ],
+  "unresolved_remainder": [
+    "The prescribed radical inf_Q Q^2 d(Q)>0 decision is unchanged and open.",
+    "The prescribed radical valley exponent and matching envelope remain open, with the accepted exponent interval [3/2,2].",
+    "Other original legal fixed parameter tuples, including sigma=2 with larger common kappa or incompatible geometry, are not classified here."
+  ],
+  "first_unproved_expression": "For tuples outside the stated range, Eq. (24) is not established by this construction. This is a sufficient-route gap only; not an added original contract requirement.",
+  "finite_evidence_scope": "Exact rational constants and local SHA-256 bindings only; no height scan, no numerical asymptotic inference.",
+  "review_plan": "Two distinct nonauthor reviews must bind these exact bytes before acceptance; root coordinator assigns them."
+}

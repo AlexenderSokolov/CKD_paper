@@ -1,0 +1,47 @@
+{
+  "id": "BMATCHED_FIRST_HIT",
+  "parent_status": "PARTIAL",
+  "answers_original_contract": false,
+  "scope_changed": false,
+  "authors": [
+    "/root@ckd-20261210-checkpoint05"
+  ],
+  "reviewers": [
+    "/root/review05_equations",
+    "/root/review05_adversarial"
+  ],
+  "covered_questions": {
+    "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "accepted_scope": "Every fixed compact finite-frequency physical system with arbitrary actual G: fixed-positive-tolerance first hits are eventually bounded; exact eventual budgets off equality levels, equality brackets, liminf brackets, continuity-level phase frequencies, and displayed finite-T gap certificates.",
+  "review_records": [
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint05/eq_firsthit_v02.json",
+      "sha256": "93e954fa855638147dde64fab72658b1c1d144ac072ffb9d4f93bcbca046fc65"
+    },
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint05/adv_firsthit_v02.json",
+      "sha256": "68274672da89c09ae14fc9818fa423e4ecc31e56a12c171f75f5a3a0d8d60bd7"
+    }
+  ],
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/Bdepth_firsthit/certificate_v01.json": "a7ac376030b7254caf2053a27dafbc55e8f50d9a7d1ca7a727cb3b1ba34b5182",
+    "outputs/continuation_20261209/Bdepth_firsthit/check_first_hit_v01.py": "d7ba18151a7efbcc88541a2c1eea3dccc49df39206301db3c40e087495ac7bd6",
+    "outputs/continuation_20261209/Bdepth_firsthit/manifest_v02.json": "49f3fc4cd4ac051704f8b157a01dde6f55ba3cc29a65d424c1989c853e79b37e",
+    "outputs/continuation_20261209/Bdepth_firsthit/physical_first_hit_v02.md": "af4d186f23244e5c3299ec9688e5054a03820d3c44c434ff9910cc24008e57f2",
+    "outputs/continuation_20261209/Bnecessary/physical_termination_v01.md": "e7fd6ace5581c63c9f2aeae4a5d88aa941e3ccf97e045b2fb8182c4d27356352",
+    "outputs/continuation_20261209/reviews/checkpoint05/adv_firsthit_v02.md": "a4ae93f82e23ef32c3f0f9d6fee5c72a202007eb6bd69efab3eae0412e33abbd",
+    "outputs/continuation_20261209/reviews/checkpoint05/adv_independent_checks_v01.json": "738a114735848b3ed37dcfa410c8f5bf8419d6bbaf03686643168afece6a5ee3",
+    "outputs/continuation_20261209/reviews/checkpoint05/adv_independent_checks_v01.py": "9a145f40df33959fdf9f539c3ac4478528fb9a32eb4bff904803dda9d40564fe",
+    "outputs/continuation_20261209/reviews/checkpoint05/eq_firsthit_v02.md": "eb8b4f749609dd99b746276793def87bb5c80aec0ca797c392b5e76c1be62a7d",
+    "outputs/continuation_20261209/reviews/checkpoint05/eq_independent_checks_v01.json": "ad642039fd8e36a6feff80d95870133b5487ce5d17ab8f47f142d8290ad1a0be",
+    "outputs/continuation_20261209/reviews/checkpoint05/eq_independent_checks_v01.py": "4b4e8f34e47fb230f12f01ead8ee842acd15bd99696cf6d576a8cb5c8ec01398",
+    "outputs/theory/B2.md": "9b650aec30ae6fb5eee3b127277ef17c7ca2b2af3a5cc4ca3a8dcc3bbe76819c",
+    "outputs/theory/B_METRIC_ORBIT.md": "d13efa2d2b619f3c7cad862004bed4db825c506ffcbf1c35a7a953093a576880",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6"
+  },
+  "all_bound_hashes_verified": true,
+  "verification_notice": "Two distinct nonauthor mathematical reviews bind these exact manuscript/dependency bytes. Acceptance is scoped; no original parent is promoted. Computational checks certify only their finite algebra."
+}

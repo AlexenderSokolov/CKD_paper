@@ -1,0 +1,68 @@
+{
+  "status": "PASS_FINITE_EXACT_CHECKS",
+  "checks": 388,
+  "T_max": 128,
+  "L_max": 5,
+  "arithmetic": "fractions.Fraction",
+  "system": {
+    "A1": 0,
+    "A2": 1,
+    "x0": -1,
+    "x1": 1,
+    "G": "log(2)/4 * I2",
+    "Q_same_parity": "1",
+    "Q_opposite_parity": "1/2"
+  },
+  "checks_covered": [
+    "strict-past prediction and immutable first slot",
+    "one-layer exact physical formulas for both parities",
+    "equality epsilon=2/3 fails at one layer for all tested T",
+    "adjacent one-layer epsilon=3/4 start T=15 with failure T=14"
+  ],
+  "first_hit": {
+    "2/3": {
+      "last_16_observed_depths": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "no_hit_through_Lmax_count": 3
+    },
+    "3/4": {
+      "last_16_observed_depths": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "no_hit_through_Lmax_count": 2
+    }
+  },
+  "infinite_claims": "Analytic proof in physical_first_hit_v01.md; finite tests alone are not infinite certification.",
+  "script_sha256": "d7ba18151a7efbcc88541a2c1eea3dccc49df39206301db3c40e087495ac7bd6"
+}

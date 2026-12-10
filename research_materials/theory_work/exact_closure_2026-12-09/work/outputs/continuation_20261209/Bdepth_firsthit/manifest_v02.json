@@ -1,0 +1,71 @@
+{
+  "author": "/root@ckd-20261210-checkpoint05",
+  "proof": "outputs/continuation_20261209/Bdepth_firsthit/physical_first_hit_v02.md",
+  "proof_sha256": "af4d186f23244e5c3299ec9688e5054a03820d3c44c434ff9910cc24008e57f2",
+  "dependencies": [
+    {
+      "path": "outputs/theory/B_METRIC_ORBIT.md",
+      "sha256": "d13efa2d2b619f3c7cad862004bed4db825c506ffcbf1c35a7a953093a576880"
+    },
+    {
+      "path": "outputs/theory/B2.md",
+      "sha256": "9b650aec30ae6fb5eee3b127277ef17c7ca2b2af3a5cc4ca3a8dcc3bbe76819c"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bnecessary/physical_termination_v01.md",
+      "sha256": "e7fd6ace5581c63c9f2aeae4a5d88aa941e3ccf97e045b2fb8182c4d27356352"
+    },
+    {
+      "path": "tasks/B_DEPTH_ALL_REMAINING.md",
+      "sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6"
+    },
+    {
+      "path": "plan/04_QUESTION_REGISTER.json",
+      "sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740"
+    }
+  ],
+  "status": "FROZEN_AUTHOR_COROLLARIES_PENDING_INDEPENDENT_REVIEWS",
+  "parents": [
+    "B3.4",
+    "B3.6"
+  ],
+  "answers_original_contract": false,
+  "required_artifacts": [
+    {
+      "path": "outputs/continuation_20261209/Bdepth_firsthit/physical_first_hit_v02.md",
+      "sha256": "af4d186f23244e5c3299ec9688e5054a03820d3c44c434ff9910cc24008e57f2"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bdepth_firsthit/check_first_hit_v01.py",
+      "sha256": "d7ba18151a7efbcc88541a2c1eea3dccc49df39206301db3c40e087495ac7bd6"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bdepth_firsthit/certificate_v01.json",
+      "sha256": "a7ac376030b7254caf2053a27dafbc55e8f50d9a7d1ca7a727cb3b1ba34b5182"
+    },
+    {
+      "path": "outputs/theory/B_METRIC_ORBIT.md",
+      "sha256": "d13efa2d2b619f3c7cad862004bed4db825c506ffcbf1c35a7a953093a576880"
+    },
+    {
+      "path": "outputs/theory/B2.md",
+      "sha256": "9b650aec30ae6fb5eee3b127277ef17c7ca2b2af3a5cc4ca3a8dcc3bbe76819c"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bnecessary/physical_termination_v01.md",
+      "sha256": "e7fd6ace5581c63c9f2aeae4a5d88aa941e3ccf97e045b2fb8182c4d27356352"
+    },
+    {
+      "path": "tasks/B_DEPTH_ALL_REMAINING.md",
+      "sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6"
+    },
+    {
+      "path": "plan/04_QUESTION_REGISTER.json",
+      "sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740"
+    }
+  ],
+  "revision": {
+    "previous_proof_sha256": "1be7f3a158a4fdc31be371d016fb271c19f8482173cffab9722baf2750fdb075",
+    "reason": "Clarify only existing frozen-parent obligations; no added unrestricted shrinking-tolerance or adaptive-stopping task. Equality bracket may contain several integer budgets. No formula or proof change."
+  }
+}

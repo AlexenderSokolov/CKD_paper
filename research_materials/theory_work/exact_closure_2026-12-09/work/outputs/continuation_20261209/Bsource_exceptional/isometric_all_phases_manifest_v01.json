@@ -1,0 +1,99 @@
+{
+  "author": "/root/source_exceptional",
+  "version": "isometric-all-phases-v01",
+  "status": "AUTHOR_SUBMITTED_FOR_TWO_NONAUTHOR_REVIEWS",
+  "worktree_input_commit": "4fbdd1612c167fb5c61ad5c8ab0eb047e6192c07",
+  "original_parents": [
+    "B3.3-paths",
+    "B3.4",
+    "B3.6"
+  ],
+  "original_contract_sha256": {
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+    "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "claim": "For a fixed nonzero real compact finite-frequency AR(2), if its actual SPD metric is an isometry on the orbit span, every fixed physical initial phase on every finite component has source last-slot log growth rate 1 on every log(T)<<L(T)<<T schedule, without arithmetic. A common system-dependent sufficiently large logarithmic slope region also follows. The finite rational entrance has order at most the number of non-DC physical characters.",
+  "outside_scope": "Specified phases for general nonisometric actual metrics; all smaller positive logarithmic slopes under unrestricted arithmetic; matched row; earliest finite-prefix tolerance depth; parent closure.",
+  "packet": [
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_exceptional/isometric_all_phases_v01.md",
+      "sha256": "49854d765550e72e3aaaa18f5389c5a10e4a057aed32202bee858c0d7e94cfdc"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_exceptional/check_isometric_all_phases_v01.py",
+      "sha256": "3f32f976a859e8010a43dee1799d46abd3c8fb7633e78bae53a00da3ce22e8e6"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_exceptional/isometric_all_phases_checks_v01.json",
+      "sha256": "fdc32c80b81bf88bcdef8d8612f5fbf6e8c2df59e5ceab0f1439ba3b23603926"
+    }
+  ],
+  "dependencies": [
+    {
+      "work_relative_file": "plan/04_QUESTION_REGISTER.json",
+      "sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+      "role": "Frozen original question register"
+    },
+    {
+      "work_relative_file": "tasks/B_DEPTH_ALL_REMAINING.md",
+      "sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+      "role": "Original B3.3-paths, B3.4, B3.6 scope"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_completion/generic_phase_all_powers_v01.md",
+      "sha256": "21e198a52e09bf7607e2e1e8caefbdbd9f18e0175d14241ac287f728c8285fd1",
+      "role": "Section 1 only: arithmetic-free arbitrary-kernel normalized transfer and sector bounds"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bsource_completion/all_powers_weak_metric_v01.md",
+      "sha256": "b889233f5a9b6eb3fb9a0065878a9ce582573dcf4731c31d8066746222c075df",
+      "role": "Sections 1 and 4: exact signed subset identity and arbitrary-kernel guarding-block characteristic bounds"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/integration/BSOURCE_GENERIC_PHASE_ALL_POWERS_ACCEPTANCE_v01.json",
+      "sha256": "8f209522c289814f7fb5fc3e6181f4d3621aafbce41045eaaddd13a26ab83986",
+      "role": "Accepted status and exact scope of first analytic dependency"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/integration/BSOURCE_ALL_SUBLINEAR_WEAK_METRIC_ACCEPTANCE_v01.json",
+      "sha256": "a10470294143e21684e13c7693cb53a2d02b7435aea6610630b6c6820a800c03",
+      "role": "Accepted status and exact scope of second analytic dependency"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bnecessary/aperiodic_source_paths_v01.md",
+      "sha256": "37edf5062a77006bb2fbc156a8a408290d590e1de0acb07c23794daf45122fcc",
+      "role": "Comparison only: previously accepted separate-output-plane convolution class"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/Bnecessary_review/ACCEPTED_SCOPE.md",
+      "sha256": "5a23ceb321db5c08c1c06690b15ae09738686186a0229fd85240a60ea15a1c03",
+      "role": "Comparison only: limitations of older convolution class"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v02.md",
+      "sha256": "a12bd397299cd7fd0db424b277c3915af10c154f86137c077fe9e3ad453b3eba",
+      "role": "Current remaining obligations, not an analytic premise"
+    },
+    {
+      "work_relative_file": "outputs/continuation_20261209/integration/REMAINING_ATOMS_v02.json",
+      "sha256": "c15636e3bbd92a822d2092f29b2ca0717f7e639e250c9ac6319c281e1e02eb82",
+      "role": "Current remaining atom IDs, not an analytic premise"
+    }
+  ],
+  "exact_replay": "python3 -B check_isometric_all_phases_v01.py; compare stdout with isometric_all_phases_checks_v01.json",
+  "finite_certificate_notice": "540 original signed residual coordinate equalities, 210 Gaussian gauge equalities, 210 convolution equalities, 210 positive polynomial coefficients, 5 symbolic polynomial identities; no infinite conclusion is certified by the finite enumeration.",
+  "last_proved_formula": "Manuscript (17): relative signed finite coefficient asymptotic at every specified phase, with all discarded errors o(x^m); (18)-(19): matching logarithmic growth rate 1.",
+  "first_unproved_formula": "Manuscript (24): finite power lower bound for the small-activity entrance at each specified phase under a general nonisometric actual metric.",
+  "excluded_shortcuts": [
+    "Positive-activity nontriviality and punctured-sector analyticity alone do not exclude infinite-order flatness at zero.",
+    "A nonzero analytic first coefficient somewhere on a disconnected closure does not imply it is nontrivial on every component.",
+    "No quantitative Abel convergence rate for D(x) is assumed; finite rationality and a<=D(x)<=1 suffice.",
+    "No finite scan is used to prove an infinite statement; no physical metric, labels, or starting phase varies along a path."
+  ],
+  "next_actions": [
+    "Independent equation review should rederive covariance (7), the bounded homogeneous-solution uniqueness behind (9), and every relative error in (15)-(17).",
+    "Independent adversarial review should test scalar order-two phase (21), the entire order-two component (23), finite-component Haar/group conventions, and exact physical target scope.",
+    "After review, investigate whether finite-order entrance bounds extend beyond scalar D(x), beginning with finite torsion dependence of D(v,x)."
+  ]
+}

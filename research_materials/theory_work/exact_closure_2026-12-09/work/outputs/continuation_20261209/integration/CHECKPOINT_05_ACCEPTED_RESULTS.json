@@ -1,0 +1,120 @@
+{
+  "baseline_commit": "4fbdd1612c167fb5c61ad5c8ab0eb047e6192c07",
+  "registered_parents": 62,
+  "accepted_parents": 53,
+  "new_parent_closures": 0,
+  "accepted_packets": [
+    {
+      "id": "AFAMILY_SIGMA2",
+      "parents": [
+        "A-L2.3"
+      ],
+      "scope": "Fixed original tuples with exponent sigma=2, common 0<kappa<=2^-472 and the displayed original geometry: nonemptiness and all-large-integer visible squared-error family supremum comparable to M_N^4/N; witness member may depend on N.",
+      "acceptance": {
+        "path": "outputs/continuation_20261209/integration/AFAMILY_SIGMA2_ACCEPTANCE_v01.json",
+        "sha256": "54f578ebfce6be7afbde88ccb5ad9990369ecb294d603db709888582632b5d7f"
+      },
+      "manuscripts": [
+        "outputs/continuation_20261209/Asharp_completion/sigma2_frozen_family_v02.md"
+      ]
+    },
+    {
+      "id": "BMATCHED_FIRST_HIT",
+      "parents": [
+        "B3.4",
+        "B3.6"
+      ],
+      "scope": "Every fixed compact finite-frequency physical system with arbitrary actual G: fixed-positive-tolerance first hits are eventually bounded; exact eventual budgets off equality levels, equality brackets, liminf brackets, continuity-level phase frequencies, and displayed finite-T gap certificates.",
+      "acceptance": {
+        "path": "outputs/continuation_20261209/integration/BMATCHED_FIRST_HIT_ACCEPTANCE_v01.json",
+        "sha256": "8171d8fd2245aebdf9152c1ba73ddf80d328236b18fe898eddefd5b9b663204c"
+      },
+      "manuscripts": [
+        "outputs/continuation_20261209/Bdepth_firsthit/physical_first_hit_v02.md"
+      ]
+    },
+    {
+      "id": "BSOURCE_ISOMETRIC_ALL_PHASES",
+      "parents": [
+        "B3.3-paths",
+        "B3.4",
+        "B3.6"
+      ],
+      "scope": "A fixed nonzero true compact finite-frequency AR(2) with its actual G isometric on the orbit span: every specified fixed phase on every component has original source residual log growth rate 1 for log(T)<<L<<T, and for all sufficiently large fixed logarithmic slopes. No arithmetic assumption.",
+      "acceptance": {
+        "path": "outputs/continuation_20261209/integration/BSOURCE_ISOMETRIC_ALL_PHASES_ACCEPTANCE_v01.json",
+        "sha256": "a2b43101bba687a342a005df9b6be8db7c9189de75c4153bdf26b24e85da7e14"
+      },
+      "manuscripts": [
+        "outputs/continuation_20261209/Bsource_exceptional/isometric_all_phases_v01.md"
+      ]
+    },
+    {
+      "id": "BJOINT_LAYER_MODULUS",
+      "parents": [
+        "B3.3-universal",
+        "B3.3-paths"
+      ],
+      "scope": "Every fixed original compact finite-frequency physical system and actual SPD G: each fixed-order unit-feature homogeneous depth difference is o(L^(-k/2)) uniformly over every terminal T; original vector residual has a same-terminal modulus on sqrt(L)g_L neighboring layers with g_L→infinity and g_L<=L^(1/4), jointly in T,L.",
+      "acceptance": {
+        "path": "outputs/continuation_20261209/integration/BJOINT_LAYER_MODULUS_ACCEPTANCE_v01.json",
+        "sha256": "e03c8769c9ecb204b2b995621cf95abd47534e0dc2b326b2f6682b0fa358fcf7"
+      },
+      "manuscripts": [
+        "outputs/continuation_20261209/Bjoint_completion/layer_modulus_v02.md"
+      ]
+    },
+    {
+      "id": "BSOURCE_FINITE_ALL_METRICS",
+      "parents": [
+        "B3.3-paths",
+        "B3.4",
+        "B3.6"
+      ],
+      "scope": "One fixed nonzero finite-orbit genuine conservative AR(2), arbitrary fixed actual SPD G and each fixed cyclic initial phase: original source last-slot log growth rate 1 at every late terminal along every log(T)<<L<<T schedule.",
+      "acceptance": {
+        "path": "outputs/continuation_20261209/integration/BSOURCE_FINITE_ALL_METRICS_ACCEPTANCE_v01.json",
+        "sha256": "c662dfdfaa1d90d5d29e76f58306d1d6f0bce968f6a23e10035210376ed4060e"
+      },
+      "manuscripts": [
+        "outputs/continuation_20261209/Bsource_exceptional/finite_closure_all_metrics_v01.md"
+      ]
+    },
+    {
+      "id": "BJOINT_CONTINUOUS_DEPTH",
+      "parents": [
+        "B3.3-universal",
+        "B3.3-paths"
+      ],
+      "scope": "For each fixed original physical system, uniform all-terminal comparison of the actual integer-layer residual with the exact same-matrix continuous-depth residual; exact dual-row weighted energy and integrated budget; exact covariance representation; conditional sufficiency only of the expressly unproved pointwise estimate (19).",
+      "acceptance": {
+        "path": "outputs/continuation_20261209/integration/BJOINT_CONTINUOUS_DEPTH_ACCEPTANCE_v01.json",
+        "sha256": "82f442938d523c45b3f497d0c168363cb015360b1fc1eb02d48d5763763e9c4f"
+      },
+      "manuscripts": [
+        "outputs/continuation_20261209/Bjoint_completion/continuous_depth_interface_v02.md"
+      ]
+    },
+    {
+      "id": "BJOINT_UNIT_LOEWNER_OBSTRUCTION",
+      "result_kind": "REFUTED_OPTIONAL_STRONG_ROUTE",
+      "parents": [
+        "B3.3-universal",
+        "B3.3-paths"
+      ],
+      "scope": "A single fixed actual period-12 conservative real AR(2), its specified nonisometric positive definite G, and prefix T=12 exactly refute only constant-one full-matrix Loewner contraction of the optional covariance semigroup.",
+      "acceptance": {
+        "path": "outputs/continuation_20261209/integration/BJOINT_UNIT_LOEWNER_OBSTRUCTION_ACCEPTANCE_v01.json",
+        "sha256": "84e3976dea5e1f529114a685b2cdbe242a6069844aba5b26bcd36178bc9f6862"
+      },
+      "manuscripts": [
+        "outputs/continuation_20261209/Bjoint_completion/covariance_obstruction_v01.md"
+      ]
+    }
+  ],
+  "research_complete": false,
+  "additional_candidates_under_review": [],
+  "infinite_claim_notice": "Scoped accepted results only; old accepted checkpoint04 results remain unchanged.",
+  "affirmative_scoped_results": 6,
+  "refuted_optional_routes": 1
+}

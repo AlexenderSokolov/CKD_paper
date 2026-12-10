@@ -1,0 +1,15 @@
+{
+  "reviewer": "/root/review05_equations",
+  "status": "PASS_INDEPENDENT_FINITE_IDENTITIES_ONLY",
+  "arithmetic": "fractions.Fraction; exhaustive finite subset enumeration",
+  "An_constant": "2^-115",
+  "dual_margin_ratio": "1024/729",
+  "primitive_scaling_checks": 3,
+  "first_hit_prefix_max": 160,
+  "first_hit_checks": 480,
+  "source_subset_max_prefix": 8,
+  "source_subset_coordinate_checks": 120,
+  "forward_difference_checks": 75,
+  "boundary_jacobian_checks": 4,
+  "limitations": "Finite algebra only. No finite test certifies Diophantine bounds, asymptotic rates, arbitrary phases, transfer limits, or infinite tails."
+}

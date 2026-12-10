@@ -4,9 +4,9 @@
 
 ## 当前实际续研入口
 
-用户已委托当前 agent 直接执行。最新证明、区间证书、独立审查和研究检查点见 **[2026-12-09 续研结果](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/README.md)**。新结果在 `research/continuation-20261209` 分支保存，原题仍按冻结合同验收。本分支已有合法增量，核验使用 `python3 -B tools/verify_handoff.py --phase resume`；以下 `intake` 命令仅针对原始交接基线。
+用户已委托当前 agent 直接执行。最新证明、区间证书、独立审查和研究检查点见 **[2026-12-10 检查点五](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/README_CHECKPOINT05.md)**。新结果在 `research/continuation-20261210` 分支保存，原题仍按冻结合同验收。本分支已有合法增量，核验使用 `python3 -B tools/verify_handoff.py --phase resume`；以下 `intake` 命令仅针对原始交接基线。
 
-第四检查点已新增12个同版双审子结果，原题仍53/62。先读[当前未解题与已排除待办](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v02.md)，再进入原任务卡。尤其不要继续把q*、source混合正压力例外或A3.4旧区间当作未解。
+第五检查点新增6个正向子结果与1个合法方法反例，均有同版双非作者审查；原题仍53/62。先读[本轮进展报告](docs/CKD_Research_Progress_2026-12-10.md)和[当前未解题与已排除待办](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v03.md)，再进入原任务卡。尤其不要继续把q*、source混合正压力例外或A3.4旧区间当作未解。
 
 ## 先建立整体理解
 
@@ -16,7 +16,7 @@
 | 2 | **[完整仓库导航](docs/CKD_Repository_Guide_2026-12-09.md)** | 原论文、历史轮次、训练模型、外部审查及最新成果分别在哪里，引用哪一版 |
 | 3 | [当前接续包入口](research_materials/theory_work/exact_closure_2026-12-09/00_START_HERE.md) | 51/62、8 项数学与 3 项整合是原交接基线；当前 53/62、6 项数学与 3 项整合见上方实际续研入口 |
 | 4 | [详细接续计划](research_materials/theory_work/exact_closure_2026-12-09/03_REMAINING_PLAN.md) | 优先审稿、五条研究方向、依赖、验收与持续推进要求 |
-| 5 | **[仓库版启动提示词](docs/CKD_GitHub_Start_Prompt_2026-12-09.md)** | 按本平台实际能力直接执行的完整指令 |
+| 5 | **[仓库版启动提示词](docs/CKD_GitHub_Start_Prompt_2026-12-10.md)** | 按本平台实际能力直接执行的完整指令 |
 
 ## 当前状态
 
@@ -28,21 +28,21 @@
 | C：L3/L4 等 | 21/21 | 复用已审结果并做最终整编 |
 | I0：统一交付 | 0/3 | I0.1、I0.2、I0.3 |
 
-当前 **53/62** 是冻结原题的证据结构验收数。研究状态仍为 **INCOMPLETE**。本次完整关闭 A3.4 和 BP.3，其余新结果按子定理登记；余下 6 项数学和 3 项整合。依据为 [当前账本](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/CLOSURE_LEDGER.json) 与 [新检查记录](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/runtime/CHECKPOINT_04_GATE.json)。原交接的 51/62 基线保留作历史。
+当前 **53/62** 是冻结原题的证据结构验收数。研究状态仍为 **INCOMPLETE**。既有续研已完整关闭 A3.4 和 BP.3，其余新结果按子定理登记；余下 6 项数学和 3 项整合。依据为 [当前账本](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/CLOSURE_LEDGER.json) 与 [新检查记录](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/runtime/CHECKPOINT_05_GATE.json)。原交接的 51/62 基线保留作历史。
 
 ## 克隆与首次检查
 
 完整克隆：
 
 ```bash
-git clone --branch research/continuation-20261209 https://github.com/AlexenderSokolov/CKD_paper.git
+git clone --branch research/continuation-20261210 https://github.com/AlexenderSokolov/CKD_paper.git
 cd CKD_paper
 ```
 
 如果平台空间或传输有限，只取当前理论研究需要的目录：
 
 ```bash
-git clone --branch research/continuation-20261209 --depth 1 --filter=blob:none --sparse https://github.com/AlexenderSokolov/CKD_paper.git
+git clone --branch research/continuation-20261210 --depth 1 --filter=blob:none --sparse https://github.com/AlexenderSokolov/CKD_paper.git
 cd CKD_paper
 git sparse-checkout set docs research_materials/theory_work/exact_closure_2026-12-09
 ```
@@ -54,9 +54,10 @@ git sparse-checkout set docs research_materials/theory_work/exact_closure_2026-1
 ```bash
 cd research_materials/theory_work/exact_closure_2026-12-09
 python3 -B tools/verify_handoff.py --phase resume
+python3 -B work/outputs/continuation_20261209/integration/verify_checkpoint05.py
 ```
 
-Python 3.10+，仅需标准库。当前预期 `integrity_valid=true`、53 项结构通过、9 项待办、无错误，退出码 **2**。退出 1 表示文件或证据结构有误。当前分支使用 `--phase resume`；`intake` 只用于原始交接提交。检查脚本验证合同、文件和签署结构，数学判断由正文及独立审查承担。
+Python 3.10+，仅需标准库。当前预期 `integrity_valid=true`、53 项结构通过、9 项待办、无错误，退出码 **2**。退出 1 表示文件或证据结构有误。当前分支使用 `--phase resume`；`intake` 只用于原始交接提交。第二条检查点命令预期退出 0，验证7个接受包、14份最终数学回执及全部列示哈希。检查脚本验证合同、文件和签署结构，数学判断由正文及独立审查承担。
 
 ## 正确接续的位置
 

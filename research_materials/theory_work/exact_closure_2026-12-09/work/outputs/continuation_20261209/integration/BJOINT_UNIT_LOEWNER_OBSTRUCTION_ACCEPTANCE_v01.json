@@ -1,0 +1,49 @@
+{
+  "id": "BJOINT_UNIT_LOEWNER_OBSTRUCTION",
+  "result_kind": "REFUTED_OPTIONAL_STRONG_ROUTE",
+  "parent_status": "PARTIAL",
+  "answers_original_contract": false,
+  "scope_changed": false,
+  "authors": [
+    "/root/matched_joint"
+  ],
+  "reviewers": [
+    "/root/review05_equations",
+    "/root/review05_adversarial"
+  ],
+  "covered_questions": {
+    "B3.3-universal": "3d003ec22cbfb9d3a729f3c676b6c9029aac6f397fbe7f35bca73ed201190ae1",
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4"
+  },
+  "accepted_scope": "A single fixed actual period-12 conservative real AR(2), its specified nonisometric positive definite G, and prefix T=12 exactly refute only constant-one full-matrix Loewner contraction of the optional covariance semigroup.",
+  "review_records": [
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint05/eq_covariance_obstruction_v01.json",
+      "sha256": "9810d7f93180493dc642b36c91f9d0ac3aeb391a7132d4cc7f1502979d902bb1"
+    },
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint05/adv_covariance_obstruction_v01.json",
+      "sha256": "8a72e5ae2f918c5df0535aab507a29a9c11bd56e3bf38eeea096dc1eefbd0182"
+    }
+  ],
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/Bjoint_completion/continuous_depth_interface_v02.md": "d943bb9418d292b146b0cd277fb41906107c85fae240350f58b8b708af673c18",
+    "outputs/continuation_20261209/Bjoint_completion/covariance_obstruction_author_manifest_v01.json": "7c90bef7ebfb06dc45d71169f0afbc05c987df8f187d9c3183a5e0ec41d11759",
+    "outputs/continuation_20261209/Bjoint_completion/covariance_obstruction_candidate_v01.sha256": "2b47978823913edff3ba7ba03a45b54b20502a5faba1f05097a592367b722d6b",
+    "outputs/continuation_20261209/Bjoint_completion/covariance_obstruction_certificate_v01.json": "5f42ce1282885b839a562d9b496a04b2e509201dfe29c9d698597c276751dbc7",
+    "outputs/continuation_20261209/Bjoint_completion/covariance_obstruction_dependencies_v01.sha256": "fa71d796ab3ba634f711a963ae31744494b665ac83363bb46bd451ee04de8bb5",
+    "outputs/continuation_20261209/Bjoint_completion/covariance_obstruction_v01.md": "05802242b57bc62de8d8cb46daa09c651911b128c5d6afe24d821ac92fe15106",
+    "outputs/continuation_20261209/Bjoint_completion/verify_covariance_obstruction_v01.py": "6ffd274fd51f5a97cdb093818c96c6b710bf9f26233065d7a19c0c350fc32f08",
+    "outputs/continuation_20261209/reviews/checkpoint05/adv_covariance_obstruction_checks_v01.json": "7ed58df1ed5f575dc3b3eef267b0b79ab7bb6d31521436d8833e7080da40d10f",
+    "outputs/continuation_20261209/reviews/checkpoint05/adv_covariance_obstruction_checks_v01.py": "b9b29f8008d93e23e7b712bffabeac386fffc6b6dc5f2a38937a86657d7bf6f0",
+    "outputs/continuation_20261209/reviews/checkpoint05/adv_covariance_obstruction_v01.md": "c838d38d70485db38f120a340e413a42cf9239d54969d7afe218b0377fc9fcda",
+    "outputs/continuation_20261209/reviews/checkpoint05/eq_continuous_depth_v02.json": "16113510ba293e518e92ed3fc7e115eed8ed0a8dfa55a3474f18a4beb09c2f06",
+    "outputs/continuation_20261209/reviews/checkpoint05/eq_covariance_obstruction_checks_v01.json": "5d0026258493111cb5a6a6c90473ff00399e4f81c07bfc492986abcb4bd01391",
+    "outputs/continuation_20261209/reviews/checkpoint05/eq_covariance_obstruction_checks_v01.py": "16dfc45dfbf98bc88b6a00df642bbb432081e2c3e31aa651d354875d85f8031c",
+    "outputs/continuation_20261209/reviews/checkpoint05/eq_covariance_obstruction_v01.md": "38cb39ef04911358f514e16eee736b6d4edd639a76d963a3c16c778257d6cfc5",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6"
+  },
+  "all_bound_hashes_verified": true,
+  "verification_notice": "Exact legal finite counterexample refutes the stated unit whole-matrix Loewner contraction only. No failure of a larger-constant terminal bound, physical residual convergence, or original parent claim is asserted."
+}

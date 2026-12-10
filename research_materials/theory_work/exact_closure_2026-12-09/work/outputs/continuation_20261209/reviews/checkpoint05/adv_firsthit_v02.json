@@ -1,0 +1,202 @@
+{
+  "review_id": "adv_firsthit_v02",
+  "question_id": "B3.4",
+  "covered_question_ids": [
+    "B3.4",
+    "B3.6"
+  ],
+  "original_question_sha256": {
+    "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "proof_path": "outputs/continuation_20261209/Bdepth_firsthit/physical_first_hit_v02.md",
+  "proof_sha256": "af4d186f23244e5c3299ec9688e5054a03820d3c44c434ff9910cc24008e57f2",
+  "reviewer": "/root/review05_adversarial",
+  "review_role": "adversarial_review",
+  "role": "adversarial_review",
+  "authors": [
+    "/root@ckd-20261210-checkpoint05"
+  ],
+  "author_participation_excluded": true,
+  "independence": "Distinct actual nonauthor reviewer. No current co-reviewer verdict read before the independent decision. Author files were not edited by this reviewer.",
+  "verdict": "ACCEPT",
+  "scope": "For any one fixed original compact finite-frequency physical system and actual G, each fixed positive tolerance has eventually bounded retrospective first-hit depth. Finite physical profiles give the stated limsup/liminf integer brackets, exact budgets off equality levels, boundary-qualified empirical depth frequencies and quantitative certificates.",
+  "parent_status": "PARTIAL",
+  "answers_original_contract": false,
+  "parent_closed": false,
+  "parent_completion_count_unchanged": true,
+  "unresolved_parent_obligations": [
+    "Equality values retain the explicit integer bracket; a plateau can span multiple candidate integers.",
+    "Uncovered original prescribed source/matched-row paths and general matched-row arbitrary joint convergence.",
+    "Same-orbit quantitative Duhamel comparisons and remaining original necessary/sufficient physical pairings."
+  ],
+  "checks_performed": [
+    "Actual diagonal-inclusive row and strict-past prediction semantics.",
+    "Vector difference bound from B_METRIC_ORBIT before norms.",
+    "Fixed-epsilon quantifier order and eventual finite K.",
+    "Min/max profile recurrence on finite and mixed closures.",
+    "Strict and weak tolerance boundaries and empirical-distribution boundary measure.",
+    "Authentic alternating AR(2), both parity formulas, T=1 and T=14/15 boundary.",
+    "Temporary-copy replay of writing checker preserved frozen files."
+  ],
+  "blocking_defects": [],
+  "review_note_path": "outputs/continuation_20261209/reviews/checkpoint05/adv_firsthit_v02.md",
+  "review_note_sha256": "a4ae93f82e23ef32c3f0f9d6fee5c72a202007eb6bd69efab3eae0412e33abbd",
+  "required_artifacts": [
+    {
+      "path": "outputs/continuation_20261209/Bdepth_firsthit/physical_first_hit_v02.md",
+      "sha256": "af4d186f23244e5c3299ec9688e5054a03820d3c44c434ff9910cc24008e57f2"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bdepth_firsthit/check_first_hit_v01.py",
+      "sha256": "d7ba18151a7efbcc88541a2c1eea3dccc49df39206301db3c40e087495ac7bd6"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bdepth_firsthit/certificate_v01.json",
+      "sha256": "a7ac376030b7254caf2053a27dafbc55e8f50d9a7d1ca7a727cb3b1ba34b5182"
+    },
+    {
+      "path": "outputs/theory/B_METRIC_ORBIT.md",
+      "sha256": "d13efa2d2b619f3c7cad862004bed4db825c506ffcbf1c35a7a953093a576880"
+    },
+    {
+      "path": "outputs/theory/B2.md",
+      "sha256": "9b650aec30ae6fb5eee3b127277ef17c7ca2b2af3a5cc4ca3a8dcc3bbe76819c"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bnecessary/physical_termination_v01.md",
+      "sha256": "e7fd6ace5581c63c9f2aeae4a5d88aa941e3ccf97e045b2fb8182c4d27356352"
+    },
+    {
+      "path": "tasks/B_DEPTH_ALL_REMAINING.md",
+      "sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6"
+    },
+    {
+      "path": "plan/04_QUESTION_REGISTER.json",
+      "sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740"
+    },
+    {
+      "path": "outputs/continuation_20261209/Bdepth_firsthit/manifest_v02.json",
+      "sha256": "49f3fc4cd4ac051704f8b157a01dde6f55ba3cc29a65d424c1989c853e79b37e"
+    },
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint05/adv_independent_checks_v01.py",
+      "sha256": "9a145f40df33959fdf9f539c3ac4478528fb9a32eb4bff904803dda9d40564fe",
+      "role": "independent_finite_algebra_only"
+    },
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint05/adv_independent_checks_v01.json",
+      "sha256": "738a114735848b3ed37dcfa410c8f5bf8419d6bbaf03686643168afece6a5ee3",
+      "role": "independent_finite_algebra_only"
+    }
+  ],
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/Bdepth_firsthit/physical_first_hit_v02.md": "af4d186f23244e5c3299ec9688e5054a03820d3c44c434ff9910cc24008e57f2",
+    "outputs/continuation_20261209/Bdepth_firsthit/check_first_hit_v01.py": "d7ba18151a7efbcc88541a2c1eea3dccc49df39206301db3c40e087495ac7bd6",
+    "outputs/continuation_20261209/Bdepth_firsthit/certificate_v01.json": "a7ac376030b7254caf2053a27dafbc55e8f50d9a7d1ca7a727cb3b1ba34b5182",
+    "outputs/theory/B_METRIC_ORBIT.md": "d13efa2d2b619f3c7cad862004bed4db825c506ffcbf1c35a7a953093a576880",
+    "outputs/theory/B2.md": "9b650aec30ae6fb5eee3b127277ef17c7ca2b2af3a5cc4ca3a8dcc3bbe76819c",
+    "outputs/continuation_20261209/Bnecessary/physical_termination_v01.md": "e7fd6ace5581c63c9f2aeae4a5d88aa941e3ccf97e045b2fb8182c4d27356352",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "outputs/continuation_20261209/Bdepth_firsthit/manifest_v02.json": "49f3fc4cd4ac051704f8b157a01dde6f55ba3cc29a65d424c1989c853e79b37e",
+    "outputs/continuation_20261209/reviews/checkpoint05/adv_independent_checks_v01.py": "9a145f40df33959fdf9f539c3ac4478528fb9a32eb4bff904803dda9d40564fe",
+    "outputs/continuation_20261209/reviews/checkpoint05/adv_independent_checks_v01.json": "738a114735848b3ed37dcfa410c8f5bf8419d6bbaf03686643168afece6a5ee3"
+  },
+  "all_required_hashes_verified": true,
+  "frozen_author_artifacts_unchanged": true,
+  "checker_replay": {
+    "exit_code": 0,
+    "certificate_json_equal": true,
+    "stdout_sha256": "a7ac376030b7254caf2053a27dafbc55e8f50d9a7d1ca7a727cb3b1ba34b5182",
+    "stdout_json": {
+      "status": "PASS_FINITE_EXACT_CHECKS",
+      "checks": 388,
+      "T_max": 128,
+      "L_max": 5,
+      "arithmetic": "fractions.Fraction",
+      "system": {
+        "A1": 0,
+        "A2": 1,
+        "x0": -1,
+        "x1": 1,
+        "G": "log(2)/4 * I2",
+        "Q_same_parity": "1",
+        "Q_opposite_parity": "1/2"
+      },
+      "checks_covered": [
+        "strict-past prediction and immutable first slot",
+        "one-layer exact physical formulas for both parities",
+        "equality epsilon=2/3 fails at one layer for all tested T",
+        "adjacent one-layer epsilon=3/4 start T=15 with failure T=14"
+      ],
+      "first_hit": {
+        "2/3": {
+          "last_16_observed_depths": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "no_hit_through_Lmax_count": 3
+        },
+        "3/4": {
+          "last_16_observed_depths": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "no_hit_through_Lmax_count": 2
+        }
+      },
+      "infinite_claims": "Analytic proof in physical_first_hit_v01.md; finite tests alone are not infinite certification.",
+      "script_sha256": "d7ba18151a7efbcc88541a2c1eea3dccc49df39206301db3c40e087495ac7bd6"
+    },
+    "frozen_files_unchanged": true
+  },
+  "independent_check": {
+    "script": {
+      "path": "outputs/continuation_20261209/reviews/checkpoint05/adv_independent_checks_v01.py",
+      "sha256": "9a145f40df33959fdf9f539c3ac4478528fb9a32eb4bff904803dda9d40564fe",
+      "role": "independent_finite_algebra_only"
+    },
+    "result": {
+      "path": "outputs/continuation_20261209/reviews/checkpoint05/adv_independent_checks_v01.json",
+      "sha256": "738a114735848b3ed37dcfa410c8f5bf8419d6bbaf03686643168afece6a5ee3",
+      "role": "independent_finite_algebra_only"
+    },
+    "scope": "Exact finite algebra only; no infinite conclusion inferred."
+  },
+  "evidence_discipline": "Mathematical verdict is based on the analytic proof and stated accepted interfaces. Finite checks certify only their exact finite algebra; hashes certify bytes, not mathematical truth.",
+  "created_utc": "2026-12-10T03:17:02Z",
+  "revision_review": {
+    "prior_proof_sha256": "1be7f3a158a4fdc31be371d016fb271c19f8482173cffab9722baf2750fdb075",
+    "independent_diff_checked": true,
+    "scope_clarifications": "Equality bracket may span several integers; no new unrestricted shrinking/adaptive original-contract obligation."
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "reviewer": "/root/review05_equations",
+  "role": "equation_review",
+  "review_type": "independent equation review",
+  "date": "2026-12-10",
+  "verdict": "ACCEPT",
+  "decision": "ACCEPT",
+  "authors": [
+    "/root/matched_joint",
+    "/root@ckd-20261210-checkpoint05"
+  ],
+  "author_participation_exclusion": {
+    "reviewer_distinct_from_all_authors": true,
+    "reviewer_participated_in_derivation": false,
+    "reviewer_edited_author_files": false,
+    "statement": "Reviewer did not contribute the continuous semigroup energy route or provide a substantive replacement derivation. Both named coauthors are excluded from the independent reviewer role."
+  },
+  "question_id": [
+    "B3.3-universal",
+    "B3.3-paths"
+  ],
+  "question_ids": [
+    "B3.3-universal",
+    "B3.3-paths"
+  ],
+  "original_question_sha256": {
+    "B3.3-universal": "3d003ec22cbfb9d3a729f3c676b6c9029aac6f397fbe7f35bca73ed201190ae1",
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4"
+  },
+  "proof_path": "outputs/continuation_20261209/Bjoint_completion/continuous_depth_interface_v02.md",
+  "proof_sha256": "d943bb9418d292b146b0cd277fb41906107c85fae240350f58b8b708af673c18",
+  "review_body_path": "outputs/continuation_20261209/reviews/checkpoint05/eq_continuous_depth_v02.md",
+  "review_body_sha256": "f69e63a0ddb4fd0f33061dcade79f667e29c34a1c8ba908e6c0b0726759a398d",
+  "scope": "For each fixed original physical system, uniform all-terminal comparison of the actual integer-layer residual with the exact same-matrix continuous-depth residual; exact dual-row weighted energy and integrated budget; exact covariance representation; conditional sufficiency only of the expressly unproved pointwise estimate (19).",
+  "concrete_inspected_scope": [
+    "Original physical/normalized similarity, unchanged row denominator and diagonal forcing; true r* correction",
+    "Zero-coefficient subtraction, Cayley boundary Jacobian and uniform logarithmic coefficient bound",
+    "Exact Poisson identity, all-upper-tail telescoping, explicit lower-tail exponent, uniform all-T homogeneous comparison",
+    "Propagated source bound q_T and finite-head/late-tail split including bounded terminal positions",
+    "Componentwise dual row derivative, source denominator Z_k, finite summation by parts, initial energy and fixed-prefix decay",
+    "Exact Z-weighted accretivity and ordinary-transpose covariance representation",
+    "Actual dense-class A d and e bounds, passage to Poisson averages, conditional implication from (19), explicit absence of joint closure",
+    "v01/v02 authorship-only diff and all listed artifact/dependency byte hashes"
+  ],
+  "verified_author_artifacts": {
+    "outputs/continuation_20261209/Bjoint_completion/continuous_depth_interface_v02.md": "d943bb9418d292b146b0cd277fb41906107c85fae240350f58b8b708af673c18",
+    "outputs/continuation_20261209/Bjoint_completion/continuous_depth_interface_author_manifest_v02.json": "b41ead9d938447c815dd39910e4f324738d983952d82619be600f2420725afb0",
+    "outputs/continuation_20261209/Bjoint_completion/continuous_depth_interface_dependencies_v02.sha256": "e6d88341847805a8cb9c65ae7ea56aac37a12c0c16ce02eb7d7dc96ff0412f18",
+    "outputs/continuation_20261209/Bjoint_completion/continuous_depth_interface_candidate_v02.sha256": "99eec52788c286875743f87a214a8b6890643aa44c7afb4701d7fae88bb97aee"
+  },
+  "verified_dependencies": {
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "outputs/continuation_20261209/Bjoint_completion/layer_modulus_v02.md": "0463893b38cfa9f333cf5ef45d41a167cabbaba5e505fe4ee26321816264575d",
+    "outputs/theory/B3_metric_prefix_to_terminal.md": "6e0b0105dfed16a085addc8bc1ac4b26f6c6b5c211af03dcb74d30a550bf99b0",
+    "outputs/theory/B3_matchedrow_residual_stability.md": "004f45ef46a3caa992dd04673ce3b791a1877f1d82e09f8223b2a34a0b5e9b96",
+    "outputs/continuation_20261209/Buniversal_finish/prefix_maximal_v01.md": "63bc6195ad62956258a739d078549c58d1ebeb3a15938d0cbc5f01bb213e24f8",
+    "outputs/continuation_20261209/Buniversal_finish/sandwich_reduction_v01.md": "f031e6d2609bc7f81d6e4c3ce5f97ccddc7f62d413cafd8de458caae224e2ef7"
+  },
+  "review_artifacts": {
+    "outputs/continuation_20261209/reviews/checkpoint05/eq_continuous_depth_v02.md": "f69e63a0ddb4fd0f33061dcade79f667e29c34a1c8ba908e6c0b0726759a398d",
+    "outputs/continuation_20261209/reviews/checkpoint05/eq_layer_modulus_v02.json": "8e0e3fd2e9958912a024cc16cf472cb2abd898b564d3f4f6cf6e1fd76d7c3751"
+  },
+  "all_listed_artifact_dependency_hashes_match": true,
+  "checks": [
+    {
+      "type": "byte_bindings",
+      "all_seven_dependencies_match": true,
+      "author_manifest_matches": true,
+      "candidate_checksum_matches": true,
+      "v01_to_v02_diff": "Only opening authorship/version paragraph; no mathematical change"
+    },
+    {
+      "type": "analytic_review",
+      "new_numerical_check": "None needed or claimed; exact indices, coefficient subtraction, tails, source correction, energy and covariance identities checked directly"
+    }
+  ],
+  "findings": [],
+  "limitations": [
+    "No proof of pointwise covariance bound (19), a Loewner inequality, or original arbitrary-joint-path convergence.",
+    "Integrated energy does not imply a bound at a specified depth.",
+    "No uniformity across fixed physical systems or explicit eta_N decay rate.",
+    "Continuous depth is a comparison of original outputs, not a replacement algorithm.",
+    "The optional sufficient route is not an additional original parent obligation.",
+    "Both B3.3 parents remain PARTIAL."
+  ],
+  "answers_original_contract": false,
+  "parent_closed": false,
+  "parent_status": "PARTIAL",
+  "closure_count_changed": false,
+  "finite_evidence_notice": "No finite certificate is used to establish the infinite-depth uniform comparison; it follows from inspected analytic arguments and accepted dependencies.",
+  "preservation": "No frozen author manuscript, input, checker or certificate was modified. All earlier review receipts preserved. No git commit or push."
+}

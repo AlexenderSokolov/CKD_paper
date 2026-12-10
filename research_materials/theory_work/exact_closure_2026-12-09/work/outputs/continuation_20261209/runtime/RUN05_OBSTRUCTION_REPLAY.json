@@ -1,0 +1,8 @@
+{
+  "status": "EXACT_LEGAL_LOEWNER_OBSTRUCTION_REPLAY_PASS",
+  "script_sha256": "6ffd274fd51f5a97cdb093818c96c6b710bf9f26233065d7a19c0c350fc32f08",
+  "certificate_sha256": "5f42ce1282885b839a562d9b496a04b2e509201dfe29c9d698597c276751dbc7",
+  "exit_code": 0,
+  "json_equal": true,
+  "scope": "The finite negative quadratic form on one legal physical prefix refutes only unit Loewner contraction; it is not a failure of a terminal C/T bound or of the original universal convergence claim."
+}

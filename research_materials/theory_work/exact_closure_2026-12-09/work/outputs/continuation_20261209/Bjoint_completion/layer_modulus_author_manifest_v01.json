@@ -1,0 +1,15 @@
+{
+  "author": "/root/matched_joint",
+  "status": "CANDIDATE_FOR_TWO_NONAUTHOR_REVIEWS",
+  "parents": [
+    "B3.3-universal",
+    "B3.3-paths"
+  ],
+  "parent_closure_claimed": false,
+  "body": "layer_modulus_v01.md",
+  "sha256": "d8ec11242b2dbaa1b38ef3f3ba51db93518fdc011e87d93db494cfca453cef8f",
+  "dependency_manifest": "layer_modulus_dependencies_v01.sha256",
+  "claim": "All fixed-order true homogeneous last-slot depth differences are o(L^{-k/2}) uniformly in T; actual residual has a same-terminal modulus on a block sqrt(L) g_L with g_L tending to infinity.",
+  "first_remaining_step": "Uniform logarithmic-depth modulus, or another actual physical pointwise control excluding a sublinear-width bad band.",
+  "computational_status": "No numerical evidence is used for the analytic theorem. Author exploratory finite matrices are not a proof or counterexample."
+}

@@ -1,0 +1,92 @@
+{
+  "reviewer": "/root/review05_equations",
+  "role": "equation_review",
+  "review_type": "independent equation review",
+  "date": "2026-12-10",
+  "verdict": "ACCEPT",
+  "decision": "ACCEPT",
+  "authors": [
+    "/root@ckd-20261210-checkpoint05"
+  ],
+  "author_participation_exclusion": {
+    "reviewer_distinct_from_all_authors": true,
+    "reviewer_participated_in_derivation": false,
+    "reviewer_edited_author_files": false,
+    "statement": "Independent equation review only; no substantive author/repair participation."
+  },
+  "question_id": [
+    "B3.4",
+    "B3.6"
+  ],
+  "question_ids": [
+    "B3.4",
+    "B3.6"
+  ],
+  "original_question_sha256": {
+    "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "proof_path": "outputs/continuation_20261209/Bdepth_firsthit/physical_first_hit_v02.md",
+  "proof_sha256": "af4d186f23244e5c3299ec9688e5054a03820d3c44c434ff9910cc24008e57f2",
+  "review_body_path": "outputs/continuation_20261209/reviews/checkpoint05/eq_firsthit_v02.md",
+  "review_body_sha256": "eb8b4f749609dd99b746276793def87bb5c80aec0ca797c392b5e76c1be62a7d",
+  "scope": "Every fixed compact finite-frequency physical system with arbitrary actual G: fixed-positive-tolerance first hits are eventually bounded; exact eventual budgets off equality levels, equality brackets, liminf brackets, continuity-level phase frequencies, and displayed finite-T gap certificates.",
+  "concrete_inspected_scope": [
+    "B_METRIC_ORBIT §§3–6: actual vector difference with diagonal forcing, finite T,K, nonincreasing small-divisor remainder and ideal analytic profile bound",
+    "Proof §§3–6: epsilon-first quantifiers; finite min Lipschitz estimate; max/min recurrence; weak/strict integer budgets; continuity-level Haar phase law; optional finite shrinking-tolerance certificate",
+    "Proof §7: true alternating AR(2), actual G, both parity formulas, equality at 2/3, adjacent all-late start T=15 at tolerance 3/4",
+    "v01/v02 diff: only scope/equality explanation changed; all formulas and author finite checker/certificate unchanged"
+  ],
+  "verified_author_artifacts": {
+    "outputs/continuation_20261209/Bdepth_firsthit/manifest_v02.json": "49f3fc4cd4ac051704f8b157a01dde6f55ba3cc29a65d424c1989c853e79b37e",
+    "outputs/continuation_20261209/Bdepth_firsthit/physical_first_hit_v02.md": "af4d186f23244e5c3299ec9688e5054a03820d3c44c434ff9910cc24008e57f2",
+    "outputs/continuation_20261209/Bdepth_firsthit/check_first_hit_v01.py": "d7ba18151a7efbcc88541a2c1eea3dccc49df39206301db3c40e087495ac7bd6",
+    "outputs/continuation_20261209/Bdepth_firsthit/certificate_v01.json": "a7ac376030b7254caf2053a27dafbc55e8f50d9a7d1ca7a727cb3b1ba34b5182"
+  },
+  "verified_dependencies": {
+    "outputs/theory/B_METRIC_ORBIT.md": "d13efa2d2b619f3c7cad862004bed4db825c506ffcbf1c35a7a953093a576880",
+    "outputs/theory/B2.md": "9b650aec30ae6fb5eee3b127277ef17c7ca2b2af3a5cc4ca3a8dcc3bbe76819c",
+    "outputs/continuation_20261209/Bnecessary/physical_termination_v01.md": "e7fd6ace5581c63c9f2aeae4a5d88aa941e3ccf97e045b2fb8182c4d27356352",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740"
+  },
+  "review_artifacts": {
+    "outputs/continuation_20261209/reviews/checkpoint05/eq_firsthit_v02.md": "eb8b4f749609dd99b746276793def87bb5c80aec0ca797c392b5e76c1be62a7d",
+    "outputs/continuation_20261209/reviews/checkpoint05/eq_independent_checks_v01.py": "4b4e8f34e47fb230f12f01ead8ee842acd15bd99696cf6d576a8cb5c8ec01398",
+    "outputs/continuation_20261209/reviews/checkpoint05/eq_independent_checks_v01.json": "ad642039fd8e36a6feff80d95870133b5487ce5d17ab8f47f142d8290ad1a0be"
+  },
+  "all_listed_artifact_dependency_hashes_match": true,
+  "checks": [
+    {
+      "type": "author_replay",
+      "returncode": 0,
+      "certificate_byte_match": true,
+      "method": "Exact copy of check_first_hit_v01.py run in a temporary directory, preserving the frozen certificate.",
+      "finite_scope": "388 Fraction checks, T<=128, L<=5"
+    },
+    {
+      "type": "independent",
+      "finite_scope": "480 original one-layer rational formula/threshold checks for T<=160",
+      "artifact": "outputs/continuation_20261209/reviews/checkpoint05/eq_independent_checks_v01.json"
+    }
+  ],
+  "nonblocking_findings": [
+    {
+      "severity": "locator_only",
+      "location": "§4, citation to B2 §3",
+      "observation": "The empirical Haar/full-support argument is in B2 §4; that section was directly inspected. No theorem or inequality is affected."
+    }
+  ],
+  "limitations": [
+    "No all-later guarantee from the first-hit theorem.",
+    "Equality plateaux retain a bracket; no universal exact integer at equality.",
+    "Effective certificates require the declared relation/real-input interface.",
+    "No unrestricted shrinking/adaptive classification or parent closure."
+  ],
+  "answers_original_contract": false,
+  "parent_closed": false,
+  "parent_status": "PARTIAL",
+  "closure_count_changed": false,
+  "finite_evidence_notice": "All finite tests are algebra/index checks only; infinite claims rest on the inspected analytic proofs.",
+  "preservation": "No frozen author manuscript, input, checker or certificate was modified. No git commit or push was made."
+}

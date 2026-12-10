@@ -1,0 +1,95 @@
+{
+  "reviewer": "/root/review05_equations",
+  "role": "equation_review",
+  "review_type": "independent equation review",
+  "date": "2026-12-10",
+  "verdict": "ACCEPT",
+  "decision": "ACCEPT",
+  "authors": [
+    "/root/source_exceptional"
+  ],
+  "author_participation_exclusion": {
+    "reviewer_distinct_from_all_authors": true,
+    "reviewer_participated_in_derivation": false,
+    "reviewer_edited_author_files": false,
+    "statement": "Independent equation review only; no substantive author/repair participation."
+  },
+  "question_id": [
+    "B3.3-paths",
+    "B3.4",
+    "B3.6"
+  ],
+  "question_ids": [
+    "B3.3-paths",
+    "B3.4",
+    "B3.6"
+  ],
+  "original_question_sha256": {
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+    "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "proof_path": "outputs/continuation_20261209/Bsource_exceptional/isometric_all_phases_v01.md",
+  "proof_sha256": "49854d765550e72e3aaaa18f5389c5a10e4a057aed32202bee858c0d7e94cfdc",
+  "review_body_path": "outputs/continuation_20261209/reviews/checkpoint05/eq_source_v01.md",
+  "review_body_sha256": "70f8fba4b4894e6f18b37b3e98660fb1d7ede3b068f4b5b2b77cf2fa79b669e0",
+  "scope": "A fixed nonzero true compact finite-frequency AR(2) with its actual G isometric on the orbit span: every specified fixed phase on every component has original source residual log growth rate 1 for log(T)<<L<<T, and for all sufficiently large fixed logarithmic slopes. No arithmetic assumption.",
+  "concrete_inspected_scope": [
+    "Original signed subset identity (3), covariance across every finite component (7), and scalar D(x) real/complex bounds",
+    "Bounded homogeneous uniqueness and finite rational response (9)–(13); every fixed-phase zero order <=M",
+    "Relative-log-activity Cauchy estimate (14), centered positive tilt and variance bounds, small-arc and marked nonprincipal-arc errors (15)–(17) relative to x^m",
+    "Physical logarithmic growth (18)–(19), common sufficient large logarithmic slopes, and pointwise-phase quantifiers",
+    "Both genuine AR(2) order-two cancellation examples (20)–(23); actual metric and labels",
+    "Accepted arbitrary-kernel transfer portion in generic_phase_all_powers §1 and subset/guarding-block portions in all_powers_weak_metric §§1,4"
+  ],
+  "verified_author_artifacts": {
+    "outputs/continuation_20261209/Bsource_exceptional/isometric_all_phases_manifest_v01.json": "d4b748bb688514a09afa0449158cdaaa61558d2b8e86c0d46af7495cc2f890cf",
+    "outputs/continuation_20261209/Bsource_exceptional/isometric_all_phases_v01.md": "49854d765550e72e3aaaa18f5389c5a10e4a057aed32202bee858c0d7e94cfdc",
+    "outputs/continuation_20261209/Bsource_exceptional/check_isometric_all_phases_v01.py": "3f32f976a859e8010a43dee1799d46abd3c8fb7633e78bae53a00da3ce22e8e6",
+    "outputs/continuation_20261209/Bsource_exceptional/isometric_all_phases_checks_v01.json": "fdc32c80b81bf88bcdef8d8612f5fbf6e8c2df59e5ceab0f1439ba3b23603926"
+  },
+  "verified_dependencies": {
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+    "outputs/continuation_20261209/Bsource_completion/generic_phase_all_powers_v01.md": "21e198a52e09bf7607e2e1e8caefbdbd9f18e0175d14241ac287f728c8285fd1",
+    "outputs/continuation_20261209/Bsource_completion/all_powers_weak_metric_v01.md": "b889233f5a9b6eb3fb9a0065878a9ce582573dcf4731c31d8066746222c075df",
+    "outputs/continuation_20261209/integration/BSOURCE_GENERIC_PHASE_ALL_POWERS_ACCEPTANCE_v01.json": "8f209522c289814f7fb5fc3e6181f4d3621aafbce41045eaaddd13a26ab83986",
+    "outputs/continuation_20261209/integration/BSOURCE_ALL_SUBLINEAR_WEAK_METRIC_ACCEPTANCE_v01.json": "a10470294143e21684e13c7693cb53a2d02b7435aea6610630b6c6820a800c03",
+    "outputs/continuation_20261209/Bnecessary/aperiodic_source_paths_v01.md": "37edf5062a77006bb2fbc156a8a408290d590e1de0acb07c23794daf45122fcc",
+    "outputs/continuation_20261209/Bnecessary_review/ACCEPTED_SCOPE.md": "5a23ceb321db5c08c1c06690b15ae09738686186a0229fd85240a60ea15a1c03",
+    "outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v02.md": "a12bd397299cd7fd0db424b277c3915af10c154f86137c077fe9e3ad453b3eba",
+    "outputs/continuation_20261209/integration/REMAINING_ATOMS_v02.json": "c15636e3bbd92a822d2092f29b2ca0717f7e639e250c9ac6319c281e1e02eb82"
+  },
+  "review_artifacts": {
+    "outputs/continuation_20261209/reviews/checkpoint05/eq_source_v01.md": "70f8fba4b4894e6f18b37b3e98660fb1d7ede3b068f4b5b2b77cf2fa79b669e0",
+    "outputs/continuation_20261209/reviews/checkpoint05/eq_independent_checks_v01.py": "4b4e8f34e47fb230f12f01ead8ee842acd15bd99696cf6d576a8cb5c8ec01398",
+    "outputs/continuation_20261209/reviews/checkpoint05/eq_independent_checks_v01.json": "ad642039fd8e36a6feff80d95870133b5487ce5d17ab8f47f142d8290ad1a0be"
+  },
+  "all_listed_artifact_dependency_hashes_match": true,
+  "checks": [
+    {
+      "type": "author_replay",
+      "returncode": 0,
+      "certificate_byte_match": true,
+      "finite_scope": "540 signed residual coordinates; 210 gauge, 210 convolution, 210 positive coefficient checks; five symbolic identities"
+    },
+    {
+      "type": "independent",
+      "finite_scope": "120 source residual coordinates from exhaustive chronological subsets, T<=8",
+      "artifact": "outputs/continuation_20261209/reviews/checkpoint05/eq_independent_checks_v01.json"
+    }
+  ],
+  "nonblocking_findings": [],
+  "limitations": [
+    "Pointwise in each fixed phase, not uniform in phases varying with T.",
+    "No general nonisometric specified-phase result.",
+    "No assertion covering every smaller positive logarithmic slope or linear depth.",
+    "No matched-row or earliest tolerance-depth theorem; no parent closure."
+  ],
+  "answers_original_contract": false,
+  "parent_closed": false,
+  "parent_status": "PARTIAL",
+  "closure_count_changed": false,
+  "finite_evidence_notice": "All finite tests are algebra/index checks only; infinite claims rest on the inspected analytic proofs.",
+  "preservation": "No frozen author manuscript, input, checker or certificate was modified. No git commit or push was made."
+}

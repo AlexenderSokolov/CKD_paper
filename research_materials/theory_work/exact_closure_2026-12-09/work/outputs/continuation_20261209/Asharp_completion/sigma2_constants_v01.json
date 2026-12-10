@@ -1,0 +1,15 @@
+{
+  "scope": "Exact rational substitutions and local dependency hashes only; no finite-height arithmetic scan and no validation of the infinite theorem by computation.",
+  "all_local_hashes_match": true,
+  "interval_length": "7/60",
+  "half_interval_length": "7/120",
+  "An_R": 256,
+  "An_third_exponent": -14,
+  "An_constant": "2^-115",
+  "dual_constant_after_coordinate_change": "2^-460/2916",
+  "declared_kappa_star": "2^-472",
+  "strict_constant_margin": "1024/729",
+  "coordinate_interval_check": true,
+  "metric_lower_endpoint_check": true,
+  "status": "EXACT_CONSTANTS_AND_BYTES_PASS"
+}

@@ -1,0 +1,110 @@
+{
+  "reviewer": "/root/review05_equations",
+  "role": "equation_review",
+  "review_type": "independent equation review",
+  "date": "2026-12-10",
+  "verdict": "NEEDS_REVISION",
+  "decision": "NEEDS_REVISION",
+  "authors": [
+    "/root/radical_arithmetic"
+  ],
+  "author_participation_exclusion": {
+    "reviewer_distinct_from_all_authors": true,
+    "reviewer_participated_in_derivation": false,
+    "reviewer_edited_author_files": false,
+    "statement": "Review diagnostics only. The author/editor made every revision; no substantive alternate derivation was supplied."
+  },
+  "question_id": "A-L2.3",
+  "question_ids": [
+    "A-L2.3"
+  ],
+  "original_question_sha256": {
+    "A-L2.3": "545349d87ac7d7d684c7562995c7007311256c317bdc3f04c5cce6ce44787fd5"
+  },
+  "proof_path": "outputs/continuation_20261209/Asharp_completion/sigma2_frozen_family_v01.md",
+  "proof_sha256": "e96a9bbcca2eb3fccd926827c8c4df232326e4bc55dc520d1c4220e750a3391a",
+  "review_body_path": "outputs/continuation_20261209/reviews/checkpoint05/eq_asharp_v01.md",
+  "review_body_sha256": "db33832f4bd9cf63f29618e2c9aad15135d110ebb862d31cfabc018f4184a99c",
+  "scope": "Fixed original tuples with exponent sigma=2, common 0<kappa<=2^-472 and the displayed original geometry: nonemptiness and all-large-integer visible squared-error family supremum comparable to M_N^4/N; witness member may depend on N.",
+  "concrete_inspected_scope": [
+    "Original A §10.1 frozen family, V normalization, fixed tuple before N, and exact all-integer versus fixed-member quantifiers",
+    "An arXiv:1203.2996v1 PDF pp.4–5: quantitative equation (3.2), avoidance (3.3)–(3.7), Proposition 3.1; exact version/bytes and page-4 visual inspection",
+    "Self-contained determinant-one plane-lattice transference (7)–(9), q=0 and exact-relation exclusions, coordinate height loss and all forms",
+    "All-denominator continued-fraction construction (10)–(15), exceptional steps and u=1,2, with common constants",
+    "Actual conservative AR(2), metric/readout/radius bounds (16)–(17), physical Bessel mass and coefficients (18)–(21)",
+    "Full-spectrum true Hardy tail/zero interfaces, factorial background tails, vector numerator and common damping in (22)–(23)"
+  ],
+  "verified_author_artifacts": {
+    "outputs/continuation_20261209/Asharp_completion/sigma2_frozen_family_v01.md": "e96a9bbcca2eb3fccd926827c8c4df232326e4bc55dc520d1c4220e750a3391a",
+    "outputs/continuation_20261209/Asharp_completion/sigma2_source_audit_v01.md": "45c2370dd5e1219f9db3edb6492c9a58873021840ce58b6f3db8ac93ca12a81e",
+    "outputs/continuation_20261209/Asharp_completion/check_sigma2_constants_v01.py": "c3082efbe8a1af965d6b19ad39f53c450a4097cdb3f01bb47e9b09919d9960f1",
+    "outputs/continuation_20261209/Asharp_completion/sigma2_constants_v01.json": "51a7b6241d3d74770502c3c4e115629f55625a365884b346d562f97e0bfe5405",
+    "outputs/continuation_20261209/Asharp_completion/sigma2_manifest_v01.json": "30f1745490f8d453a59ae42566bb1374b8510bc2a0859b66e751255fe0ca26e9"
+  },
+  "verified_dependencies": {
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/A_L1_L2_ALL_REMAINING.md": "a0349d35f28a6b4b387a4add98354ede3f41ebca27d7d36b8246a7cb92aeab72",
+    "outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v02.md": "a12bd397299cd7fd0db424b277c3915af10c154f86137c077fe9e3ad453b3eba",
+    "outputs/continuation_20261209/integration/REMAINING_ATOMS_v02.json": "c15636e3bbd92a822d2092f29b2ca0717f7e639e250c9ac6319c281e1e02eb82",
+    "outputs/continuation_20261209/Afamily/general_sigma_v02.md": "89cbbc01bbe6c0b6ca96f597ebe9deda22903cc10fc43df089e8d9cafb08aa76",
+    "outputs/continuation_20261209/integration/AFAMILY_GENERAL_SIGMA_ACCEPTANCE_v01.json": "4a7ca37d4de7a9c0f6f82222ac9e0dec5cf5be4790e43d69300b187129a899c0",
+    "outputs/theory/A_L2_two_frequency_target_tail_remainders.md": "ffa9cc65a1b60aead0f7c668b1510354ae3b6a0dddf7bbc11bd14f6952051301",
+    "outputs/theory/A_L2_A1_fixed_orbit_lower_envelope_failover.md": "164e245411911bdfab09f0d8710ec340f9d8209d158f680f9d08e02caaf7b86a",
+    "outputs/continuation_20261209/Asharp/radical_endpoint.md": "7ef8c5d47fe9f47ebb86a97e586dfa39b3443fe5e7292856e65e34fc78b13ff1",
+    "outputs/continuation_20261209/Asharp/curved_mass_band.md": "f3a60e9f214c8ba5b9a5e40ec95e6562579f65adfb4cbea90224260f5ec26ca6"
+  },
+  "review_artifacts": {
+    "outputs/continuation_20261209/reviews/checkpoint05/eq_asharp_v01.md": "db33832f4bd9cf63f29618e2c9aad15135d110ebb862d31cfabc018f4184a99c",
+    "outputs/continuation_20261209/reviews/checkpoint05/eq_independent_checks_v01.py": "4b4e8f34e47fb230f12f01ead8ee842acd15bd99696cf6d576a8cb5c8ec01398",
+    "outputs/continuation_20261209/reviews/checkpoint05/eq_independent_checks_v01.json": "ad642039fd8e36a6feff80d95870133b5487ce5d17ab8f47f142d8290ad1a0be"
+  },
+  "all_listed_artifact_dependency_hashes_match": true,
+  "checks": [
+    {
+      "type": "author_replay",
+      "version": "v01",
+      "returncode": 0,
+      "certificate_byte_match": true,
+      "finite_scope": "Exact rational constants and local byte bindings only"
+    },
+    {
+      "type": "independent",
+      "artifact": "outputs/continuation_20261209/reviews/checkpoint05/eq_independent_checks_v01.json",
+      "finite_scope": "An constant, margin ratio, and exact primitive/unreduced scaling"
+    }
+  ],
+  "findings": [
+    {
+      "location": "§2 immediately after (5)",
+      "finding": "v01 reverses primitive/unreduced normalized-error scaling. Unreduced errors have factors d^(1+s), d^(1+t).",
+      "effect": "Local false assertion; intended all-denominator conclusion and constants survive; v02 explicitly corrects the direction."
+    }
+  ],
+  "resolved_v01_findings": [],
+  "limitations": [
+    "Not a fixed-member all-integer lower theorem.",
+    "No result for prescribed radical endpoint or valley exponent.",
+    "No classification outside displayed kappa/geometry conditions.",
+    "External An theorem invoked as established; tree partition proof not reproduced.",
+    "Finite rational/byte checks are not infinite arithmetic evidence.",
+    "A-L2.3 remains PARTIAL."
+  ],
+  "answers_original_contract": false,
+  "parent_closed": false,
+  "parent_status": "PARTIAL",
+  "closure_count_changed": false,
+  "finite_evidence_notice": "All finite tests are algebra/index checks only; infinite claims rest on inspected analytic proofs.",
+  "preservation": "No frozen author manuscript, input, checker or certificate was modified. Old reviews preserved. No git commit or push.",
+  "primary_source_checks": [
+    {
+      "url": "https://arxiv.org/pdf/1203.2996v1",
+      "bytes": 206836,
+      "sha256": "8bfd44f692e6cfefb9c4f7261094234d9f957d8ea379f5db6b5dbfe460ce282e",
+      "independently_retrieved": true,
+      "inspected": "PDF pp.4–5, equations (3.2)–(3.7), Proposition 3.1; page 4 rendered and visually inspected"
+    }
+  ],
+  "additional_inspected_dependencies": {
+    "inputs/round2/results/A_L1_L2/A1_two_frequency_rate.md": "f5da3977bd6b8bf19ed3c46c5dc60a613b39b4aa26e8fb7624b0ed4b21b89b8a"
+  }
+}

@@ -1,0 +1,2263 @@
+{
+  "audit_id": "CHECKPOINT05_CONTRACT_EVIDENCE_AUDIT_v01",
+  "auditor": "/root/current_repo_state",
+  "role": "Independent contract/evidence coverage auditor; not a mathematical author or either mathematical reviewer",
+  "verdict": "ACCEPT_SCOPED_CHECKPOINT_EVIDENCE",
+  "parent_closure_verdict": "NO_PARENT_CLOSURE",
+  "blocking_findings": [],
+  "new_parent_closures": 0,
+  "research_complete": false,
+  "all_final_semantic_findings_resolved": true,
+  "does_not_add_original_obligations": true,
+  "no_remote_sync_attested": true,
+  "markdown": {
+    "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration_review/contract_audit05_v01.md",
+    "sha256": "43894f6fc3de3d08b3e33ade2fa9f04e7d1ec8d868ab57c8de9c8bd61d3883b0"
+  },
+  "scope_by_packet": {
+    "AFAMILY_SIGMA2": {
+      "claim": "原固定参数组中 d=2、σ=2、0<κ≤2^-472 及正文明确几何域；所有充分大整数 N 的原可见平方误差族上确界 D_N²/V² ≍ M_N⁴/N。",
+      "limits": "参数先固定，见证成员可随 N 变化。没有给同一固定根式成员的全整数下界、无限端点、准确低谷，也没有覆盖所有合法参数组。V=0 单列零误差。"
+    },
+    "BMATCHED_FIRST_HIT": {
+      "claim": "固定原紧致有限频物理系统、任意实际 SPD G、先固定 ε>0：首达深度最终有界；避开所有 U_K 等号有准确最终整数预算，等号保留括号。",
+      "limits": "m_K 的同轨道频率公式另需 Haar{m_K=ε}=0。前一整数预算的必要性仅在 K>0 时陈述。首达是回溯物理评价，不等于全以后深度安全，也不提供在线真实标签。有限 T 缩容差接口不增加无限制缩容差/自适应分类义务。"
+    },
+    "BSOURCE_ISOMETRIC_ALL_PHASES": {
+      "claim": "固定非零真实输出系统，算法实际 G 在轨道跨度上等距；任意算术、每个指定固定初相、全部有限分量，在 log T≪L≪T 每个晚期末槽的归一化对数增长率为 1；另含充分大固定正对数斜率。",
+      "limits": "不能换用动力学另一个守恒度量。每个固定初相不允许随坏槽更换系统或相位。没有闭合一般非等距无限闭包的指定例外初相，也未声称所有小正对数斜率逐槽率。"
+    },
+    "BJOINT_LAYER_MODULUS": {
+      "claim": "固定原系统中，单位特征坐标的齐次末槽 h 有每个先固定 k 的 sup_T L^(k/2)|Δ⁺^k h|→0；真实向量残差有同末槽的 √L g_L 邻层模量，g_L→∞、g_L≤L^(1/4)。",
+      "limits": "h 的高阶缩放层差不能转写为真实完整残差的同一界。坏层扩展宽于 √L 仍可能只占 o(L)，现有密度/层均值不能因此推出任意联合路径收敛。"
+    },
+    "BSOURCE_FINITE_ALL_METRICS": {
+      "claim": "同一非零真实有限轨道系统、任意固定实际 SPD G、每个固定循环初相，在 log T≪L≪T 的所有晚期末槽归一化对数增长率为 1。",
+      "limits": "有限轨道是实质范围。依赖旧周期分解而非将新等距定理套用于非等距度量。未声称一般无限非等距闭包、所有小正对数斜率逐槽率或完整线性边界分类。"
+    },
+    "BJOINT_CONTINUOUS_DEPTH": {
+      "claim": "每个固定原物理系统，原整数层残差与同一实际矩阵的连续深度表达对全部终端 T 一致渐近等价；精确对偶加权能量、积分预算和协方差表示成立。",
+      "limits": "离散与连续全联合命题等价本身不决定真伪。式 (19) 的末槽协方差界明确未证、仅为可选充分路线；积分预算不能充当点值界。普通协方差伴随与加权能量伴随不混用。"
+    },
+    "BJOINT_UNIT_LOEWNER_OBSTRUCTION": {
+      "claim": "固定合法真实 12 周期 AR(2)、实际非等距 SPD G、T=12 的严格负有理二次型，否定常数 1 的全矩阵 Loewner 半群收缩。",
+      "limits": "这是已接受的可选加强路线反驳，不是否定带某个固定系统常数的末槽 C/T 界、物理残差收敛或原全联合题。测试向量用于完整矩阵次序，不被冒充真实输出。"
+    }
+  },
+  "resolved_semantic_findings": [
+    {
+      "id": "FIRST_HIT_TWO_EXCEPTION_SETS",
+      "finding": "首达整数预算与首达频率的例外容差曾混写。",
+      "resolution": "最终进展表分别写避开全部 U_K 等号的整数预算，以及 m_K 分布连续容差处的频率公式。",
+      "status": "RESOLVED"
+    },
+    {
+      "id": "HOMOGENEOUS_VS_PHYSICAL_DIFFERENCES",
+      "finding": "高阶层差的对象曾未明确。",
+      "resolution": "最终 v03、进展表、接受索引均将高阶缩放差分限于单位特征齐次 h；真实残差只陈述邻层模量。",
+      "status": "RESOLVED"
+    },
+    {
+      "id": "ZERO_FIRST_HIT_BUDGET",
+      "finding": "前一个允许整数预算的必要性需要排除 K=0。",
+      "resolution": "最终 v03 明示预算大于零；零层预算保留零目标或大容差分支。",
+      "status": "RESOLVED"
+    },
+    {
+      "id": "AUXILIARY_ENERGY_VS_PHYSICAL_BAD_BLOCK",
+      "finding": "积分对偶能量与真实残差坏层宽度曾易被理解为同一量的正则性。",
+      "resolution": "最终进展报告分开陈述辅助能量点值尚无控制，以及真实残差坏层的邻层扩展；不把两项合成未证点值估计。",
+      "status": "RESOLVED"
+    },
+    {
+      "id": "OPTIONAL_SMALL_LOG_ALL_SLOT_STRENGTHENING",
+      "finding": "小正对数域更强逐槽率若列为待办，易新增原合同义务。",
+      "resolution": "最终 S-LOG-FIXED 与 v03 明示严格坏子列足以判定相应原路径失败，更强逐槽率只是可选加强，指定例外初相的原缺口仍保留。",
+      "status": "RESOLVED"
+    }
+  ],
+  "optional_route_controls": {
+    "continuous_covariance_pointwise_estimate": "UNPROVED_OPTIONAL_ROUTE; sufficient, necessity unproved; not an original required obligation",
+    "weighted_sandwich_J": "UNPROVED_OPTIONAL_ROUTE; not an original required obligation",
+    "unit_full_matrix_Loewner": "REFUTED_OPTIONAL_STRONG_ROUTE by one exact legal finite-system witness; not a physical joint-limit refutation",
+    "all_adaptive_or_all_shrinking_classification": "NOT_ADDED_TO_ORIGINAL_CONTRACT",
+    "stronger_all_slot_small_log_rates": "Optional strengthening; a strict physical bad subsequence already decides path nonconvergence where established"
+  },
+  "finite_evidence_boundary": {
+    "author_or_reviewer_finite_checks_not_rerun_by_auditor": true,
+    "infinite_analytic_claims_supported_by": "Final manuscripts and two distinct mathematical reviews, not this byte checker or finite scans",
+    "exact_finite_counterexample": "Valid refutation of a universal full-matrix constant-one Loewner claim at fixed actual T=12; derivative argument gives sufficiently small positive depth violation; no infinite-limit extrapolation",
+    "test_vector_not_claimed_physical_output": true,
+    "larger_constant_notice": "Absence of refutation of existence of some sufficient fixed-system constant does not mean every specified constant greater than one works"
+  },
+  "source_attestation_boundary": {
+    "source": "Jinpeng An, arXiv:1203.2996v1",
+    "pdf_sha256": "8bfd44f692e6cfefb9c4f7261094234d9f957d8ea379f5db6b5dbfe460ce282e",
+    "bytes": 206836,
+    "locations": "PDF pp. 4-5, equations (3.2)-(3.7), Proposition 3.1",
+    "auditor_did_not_retrieve_or_reprove_source": true,
+    "coverage_action": "Read source audit and both mathematics reviews; checked uniform-constant and fixed-tuple scopes"
+  },
+  "additional_evidence_beyond_checkpoint_checker": [
+    "inputs/round2/results/A_L1_L2/A1_two_frequency_rate.md"
+  ],
+  "mutation_scope": {
+    "created_only": [
+      "contract_audit05_v01.md",
+      "contract_audit05_v01.json"
+    ],
+    "no_proof_receipt_ledger_card_or_root_report_edits": true,
+    "no_commit_or_push": true
+  },
+  "audited_at_utc": "2026-12-10T03:40:38.375662+00:00",
+  "baseline_commit": "4fbdd1612c167fb5c61ad5c8ab0eb047e6192c07",
+  "registered_parents": 62,
+  "accepted_parents": 53,
+  "partial_parents": [
+    "A-L2.3",
+    "BP.2",
+    "B3.3-paths",
+    "B3.3-universal",
+    "B3.4",
+    "B3.6",
+    "I0.1",
+    "I0.2",
+    "I0.3"
+  ],
+  "affirmative_scoped_results": 6,
+  "refuted_optional_routes": 1,
+  "packets": [
+    {
+      "id": "AFAMILY_SIGMA2",
+      "result_kind": "AFFIRMATIVE_SCOPED_RESULT",
+      "parents": [
+        "A-L2.3"
+      ],
+      "authors": [
+        "/root/radical_arithmetic",
+        "/root@ckd-20261210-checkpoint05"
+      ],
+      "accepted_scope": "Fixed original tuples with exponent sigma=2, common 0<kappa<=2^-472 and the displayed original geometry: nonemptiness and all-large-integer visible squared-error family supremum comparable to M_N^4/N; witness member may depend on N.",
+      "acceptance_path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/AFAMILY_SIGMA2_ACCEPTANCE_v01.json",
+      "acceptance_sha256": "54f578ebfce6be7afbde88ccb5ad9990369ecb294d603db709888582632b5d7f",
+      "manuscripts": [
+        {
+          "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Asharp_completion/sigma2_frozen_family_v02.md",
+          "sha256": "b2dd18afb12bf02d0cfe89ae45601629a97e922de91f12c30946b2e11127c203"
+        }
+      ],
+      "reviews": [
+        {
+          "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/eq_asharp_v02.json",
+          "sha256": "4fef460650d222698c71542f6838ba0ca61c435dbfa4b0224eb79e3c12f16469",
+          "reviewer": "/root/review05_equations",
+          "role": "equation_review",
+          "proof_path": "outputs/continuation_20261209/Asharp_completion/sigma2_frozen_family_v02.md",
+          "proof_sha256": "b2dd18afb12bf02d0cfe89ae45601629a97e922de91f12c30946b2e11127c203",
+          "review_note_path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/eq_asharp_v02.md",
+          "review_note_sha256": "1c09555d119b59f2659e14b07de4bdd92cf27a6d893bf4118dc86163ed3dfec8"
+        },
+        {
+          "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/adv_asharp_v02.json",
+          "sha256": "3fff8b2618054f914da9eeccdeabd6bface9b829c57d449866e6868c6c75f836",
+          "reviewer": "/root/review05_adversarial",
+          "role": "adversarial_review",
+          "proof_path": "outputs/continuation_20261209/Asharp_completion/sigma2_frozen_family_v02.md",
+          "proof_sha256": "b2dd18afb12bf02d0cfe89ae45601629a97e922de91f12c30946b2e11127c203",
+          "review_note_path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/adv_asharp_v02.md",
+          "review_note_sha256": "adc27476e14c526646c53eecc7a19f43519efca00fd43a1383d84f155f3fde07"
+        }
+      ],
+      "parent_status": "PARTIAL",
+      "answers_original_contract": false,
+      "scope_changed": false
+    },
+    {
+      "id": "BMATCHED_FIRST_HIT",
+      "result_kind": "AFFIRMATIVE_SCOPED_RESULT",
+      "parents": [
+        "B3.4",
+        "B3.6"
+      ],
+      "authors": [
+        "/root@ckd-20261210-checkpoint05"
+      ],
+      "accepted_scope": "Every fixed compact finite-frequency physical system with arbitrary actual G: fixed-positive-tolerance first hits are eventually bounded; exact eventual budgets off equality levels, equality brackets, liminf brackets, continuity-level phase frequencies, and displayed finite-T gap certificates.",
+      "acceptance_path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BMATCHED_FIRST_HIT_ACCEPTANCE_v01.json",
+      "acceptance_sha256": "8171d8fd2245aebdf9152c1ba73ddf80d328236b18fe898eddefd5b9b663204c",
+      "manuscripts": [
+        {
+          "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bdepth_firsthit/physical_first_hit_v02.md",
+          "sha256": "af4d186f23244e5c3299ec9688e5054a03820d3c44c434ff9910cc24008e57f2"
+        }
+      ],
+      "reviews": [
+        {
+          "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/eq_firsthit_v02.json",
+          "sha256": "93e954fa855638147dde64fab72658b1c1d144ac072ffb9d4f93bcbca046fc65",
+          "reviewer": "/root/review05_equations",
+          "role": "equation_review",
+          "proof_path": "outputs/continuation_20261209/Bdepth_firsthit/physical_first_hit_v02.md",
+          "proof_sha256": "af4d186f23244e5c3299ec9688e5054a03820d3c44c434ff9910cc24008e57f2",
+          "review_note_path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/eq_firsthit_v02.md",
+          "review_note_sha256": "eb8b4f749609dd99b746276793def87bb5c80aec0ca797c392b5e76c1be62a7d"
+        },
+        {
+          "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/adv_firsthit_v02.json",
+          "sha256": "68274672da89c09ae14fc9818fa423e4ecc31e56a12c171f75f5a3a0d8d60bd7",
+          "reviewer": "/root/review05_adversarial",
+          "role": "adversarial_review",
+          "proof_path": "outputs/continuation_20261209/Bdepth_firsthit/physical_first_hit_v02.md",
+          "proof_sha256": "af4d186f23244e5c3299ec9688e5054a03820d3c44c434ff9910cc24008e57f2",
+          "review_note_path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/adv_firsthit_v02.md",
+          "review_note_sha256": "a4ae93f82e23ef32c3f0f9d6fee5c72a202007eb6bd69efab3eae0412e33abbd"
+        }
+      ],
+      "parent_status": "PARTIAL",
+      "answers_original_contract": false,
+      "scope_changed": false
+    },
+    {
+      "id": "BSOURCE_ISOMETRIC_ALL_PHASES",
+      "result_kind": "AFFIRMATIVE_SCOPED_RESULT",
+      "parents": [
+        "B3.3-paths",
+        "B3.4",
+        "B3.6"
+      ],
+      "authors": [
+        "/root/source_exceptional"
+      ],
+      "accepted_scope": "A fixed nonzero true compact finite-frequency AR(2) with its actual G isometric on the orbit span: every specified fixed phase on every component has original source residual log growth rate 1 for log(T)<<L<<T, and for all sufficiently large fixed logarithmic slopes. No arithmetic assumption.",
+      "acceptance_path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_ISOMETRIC_ALL_PHASES_ACCEPTANCE_v01.json",
+      "acceptance_sha256": "a2b43101bba687a342a005df9b6be8db7c9189de75c4153bdf26b24e85da7e14",
+      "manuscripts": [
+        {
+          "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bsource_exceptional/isometric_all_phases_v01.md",
+          "sha256": "49854d765550e72e3aaaa18f5389c5a10e4a057aed32202bee858c0d7e94cfdc"
+        }
+      ],
+      "reviews": [
+        {
+          "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/eq_source_v01.json",
+          "sha256": "c5b0e8a25ac3b95982c76d8d0958e023e3cebe3ea883a6e19579dbeee97dc899",
+          "reviewer": "/root/review05_equations",
+          "role": "equation_review",
+          "proof_path": "outputs/continuation_20261209/Bsource_exceptional/isometric_all_phases_v01.md",
+          "proof_sha256": "49854d765550e72e3aaaa18f5389c5a10e4a057aed32202bee858c0d7e94cfdc",
+          "review_note_path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/eq_source_v01.md",
+          "review_note_sha256": "70f8fba4b4894e6f18b37b3e98660fb1d7ede3b068f4b5b2b77cf2fa79b669e0"
+        },
+        {
+          "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/adv_source_v01.json",
+          "sha256": "f4809ceea1a9c8842db186abd0122baef5040ee1933bf6686c4bc6ca8d0995db",
+          "reviewer": "/root/review05_adversarial",
+          "role": "adversarial_review",
+          "proof_path": "outputs/continuation_20261209/Bsource_exceptional/isometric_all_phases_v01.md",
+          "proof_sha256": "49854d765550e72e3aaaa18f5389c5a10e4a057aed32202bee858c0d7e94cfdc",
+          "review_note_path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/adv_source_v01.md",
+          "review_note_sha256": "2d8603ff64e44908ee284b795589c90b7b455ec612ba60dc0c3f0419a98bb176"
+        }
+      ],
+      "parent_status": "PARTIAL",
+      "answers_original_contract": false,
+      "scope_changed": false
+    },
+    {
+      "id": "BJOINT_LAYER_MODULUS",
+      "result_kind": "AFFIRMATIVE_SCOPED_RESULT",
+      "parents": [
+        "B3.3-universal",
+        "B3.3-paths"
+      ],
+      "authors": [
+        "/root/matched_joint"
+      ],
+      "accepted_scope": "Every fixed original compact finite-frequency physical system and actual SPD G: each fixed-order unit-feature homogeneous depth difference is o(L^(-k/2)) uniformly over every terminal T; original vector residual has a same-terminal modulus on sqrt(L)g_L neighboring layers with g_L→infinity and g_L<=L^(1/4), jointly in T,L.",
+      "acceptance_path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BJOINT_LAYER_MODULUS_ACCEPTANCE_v01.json",
+      "acceptance_sha256": "e03c8769c9ecb204b2b995621cf95abd47534e0dc2b326b2f6682b0fa358fcf7",
+      "manuscripts": [
+        {
+          "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bjoint_completion/layer_modulus_v02.md",
+          "sha256": "0463893b38cfa9f333cf5ef45d41a167cabbaba5e505fe4ee26321816264575d"
+        }
+      ],
+      "reviews": [
+        {
+          "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/eq_layer_modulus_v02.json",
+          "sha256": "8e0e3fd2e9958912a024cc16cf472cb2abd898b564d3f4f6cf6e1fd76d7c3751",
+          "reviewer": "/root/review05_equations",
+          "role": "equation_review",
+          "proof_path": "outputs/continuation_20261209/Bjoint_completion/layer_modulus_v02.md",
+          "proof_sha256": "0463893b38cfa9f333cf5ef45d41a167cabbaba5e505fe4ee26321816264575d",
+          "review_note_path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/eq_layer_modulus_v02.md",
+          "review_note_sha256": "00fcb398a7701553c6337db7171880e25d04636447d1adc5230da2073f0a21d1"
+        },
+        {
+          "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/adv_layer_modulus_v02.json",
+          "sha256": "a705fdee785e6b75883725e2b20f07d251e3d073ee9832379abc98e41f37e495",
+          "reviewer": "/root/review05_adversarial",
+          "role": "adversarial_review",
+          "proof_path": "outputs/continuation_20261209/Bjoint_completion/layer_modulus_v02.md",
+          "proof_sha256": "0463893b38cfa9f333cf5ef45d41a167cabbaba5e505fe4ee26321816264575d",
+          "review_note_path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/adv_layer_modulus_v02.md",
+          "review_note_sha256": "7a73f418f6f88e169612660ee99229943b0c8b302aed1a46776ece12ccdca2a0"
+        }
+      ],
+      "parent_status": "PARTIAL",
+      "answers_original_contract": false,
+      "scope_changed": false
+    },
+    {
+      "id": "BSOURCE_FINITE_ALL_METRICS",
+      "result_kind": "AFFIRMATIVE_SCOPED_RESULT",
+      "parents": [
+        "B3.3-paths",
+        "B3.4",
+        "B3.6"
+      ],
+      "authors": [
+        "/root@ckd-20261210-checkpoint05"
+      ],
+      "accepted_scope": "One fixed nonzero finite-orbit genuine conservative AR(2), arbitrary fixed actual SPD G and each fixed cyclic initial phase: original source last-slot log growth rate 1 at every late terminal along every log(T)<<L<<T schedule.",
+      "acceptance_path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_FINITE_ALL_METRICS_ACCEPTANCE_v01.json",
+      "acceptance_sha256": "c662dfdfaa1d90d5d29e76f58306d1d6f0bce968f6a23e10035210376ed4060e",
+      "manuscripts": [
+        {
+          "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bsource_exceptional/finite_closure_all_metrics_v01.md",
+          "sha256": "926bbc1783fe04bd2032226648d794e040c5ac832f245d486f1b4ec9f56d921c"
+        }
+      ],
+      "reviews": [
+        {
+          "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/eq_finite_metrics_v01.json",
+          "sha256": "2132d4759144f484b09624c9266d06ae202568e17f1fd6288933e4c87e7fc039",
+          "reviewer": "/root/review05_equations",
+          "role": "equation_review",
+          "proof_path": "outputs/continuation_20261209/Bsource_exceptional/finite_closure_all_metrics_v01.md",
+          "proof_sha256": "926bbc1783fe04bd2032226648d794e040c5ac832f245d486f1b4ec9f56d921c",
+          "review_note_path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/eq_finite_metrics_v01.md",
+          "review_note_sha256": "8582177dcdfef4abd957f4ce3b08de602949c4705a14b179054f83fdb3e9079e"
+        },
+        {
+          "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/adv_finite_metrics_v01.json",
+          "sha256": "b33966a916fa2e635c2db88f083c57c922e0742e316a3d7ba9be817eb4b53313",
+          "reviewer": "/root/review05_adversarial",
+          "role": "adversarial_review",
+          "proof_path": "outputs/continuation_20261209/Bsource_exceptional/finite_closure_all_metrics_v01.md",
+          "proof_sha256": "926bbc1783fe04bd2032226648d794e040c5ac832f245d486f1b4ec9f56d921c",
+          "review_note_path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/adv_finite_metrics_v01.md",
+          "review_note_sha256": "131d2832b11bc732f69e651bb53ec60995006014773a44f6408aea9c9783b66c"
+        }
+      ],
+      "parent_status": "PARTIAL",
+      "answers_original_contract": false,
+      "scope_changed": false
+    },
+    {
+      "id": "BJOINT_CONTINUOUS_DEPTH",
+      "result_kind": "AFFIRMATIVE_SCOPED_RESULT",
+      "parents": [
+        "B3.3-universal",
+        "B3.3-paths"
+      ],
+      "authors": [
+        "/root/matched_joint",
+        "/root@ckd-20261210-checkpoint05"
+      ],
+      "accepted_scope": "For each fixed original physical system, uniform all-terminal comparison of the actual integer-layer residual with the exact same-matrix continuous-depth residual; exact dual-row weighted energy and integrated budget; exact covariance representation; conditional sufficiency only of the expressly unproved pointwise estimate (19).",
+      "acceptance_path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BJOINT_CONTINUOUS_DEPTH_ACCEPTANCE_v01.json",
+      "acceptance_sha256": "82f442938d523c45b3f497d0c168363cb015360b1fc1eb02d48d5763763e9c4f",
+      "manuscripts": [
+        {
+          "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bjoint_completion/continuous_depth_interface_v02.md",
+          "sha256": "d943bb9418d292b146b0cd277fb41906107c85fae240350f58b8b708af673c18"
+        }
+      ],
+      "reviews": [
+        {
+          "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/eq_continuous_depth_v02.json",
+          "sha256": "16113510ba293e518e92ed3fc7e115eed8ed0a8dfa55a3474f18a4beb09c2f06",
+          "reviewer": "/root/review05_equations",
+          "role": "equation_review",
+          "proof_path": "outputs/continuation_20261209/Bjoint_completion/continuous_depth_interface_v02.md",
+          "proof_sha256": "d943bb9418d292b146b0cd277fb41906107c85fae240350f58b8b708af673c18",
+          "review_note_path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/eq_continuous_depth_v02.md",
+          "review_note_sha256": "f69e63a0ddb4fd0f33061dcade79f667e29c34a1c8ba908e6c0b0726759a398d"
+        },
+        {
+          "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/adv_continuous_depth_v02.json",
+          "sha256": "1e301e2c51b05d6fc005fd1d1e9f208cac0da11d34054c2320009d1bdcd237b8",
+          "reviewer": "/root/review05_adversarial",
+          "role": "adversarial_review",
+          "proof_path": "outputs/continuation_20261209/Bjoint_completion/continuous_depth_interface_v02.md",
+          "proof_sha256": "d943bb9418d292b146b0cd277fb41906107c85fae240350f58b8b708af673c18",
+          "review_note_path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/adv_continuous_depth_v02.md",
+          "review_note_sha256": "2b3630e989af497aa74c28a6451d4ce5c6591da76f0376c00620c432d0a15286"
+        }
+      ],
+      "parent_status": "PARTIAL",
+      "answers_original_contract": false,
+      "scope_changed": false
+    },
+    {
+      "id": "BJOINT_UNIT_LOEWNER_OBSTRUCTION",
+      "result_kind": "REFUTED_OPTIONAL_STRONG_ROUTE",
+      "parents": [
+        "B3.3-universal",
+        "B3.3-paths"
+      ],
+      "authors": [
+        "/root/matched_joint"
+      ],
+      "accepted_scope": "A single fixed actual period-12 conservative real AR(2), its specified nonisometric positive definite G, and prefix T=12 exactly refute only constant-one full-matrix Loewner contraction of the optional covariance semigroup.",
+      "acceptance_path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BJOINT_UNIT_LOEWNER_OBSTRUCTION_ACCEPTANCE_v01.json",
+      "acceptance_sha256": "84e3976dea5e1f529114a685b2cdbe242a6069844aba5b26bcd36178bc9f6862",
+      "manuscripts": [
+        {
+          "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bjoint_completion/covariance_obstruction_v01.md",
+          "sha256": "05802242b57bc62de8d8cb46daa09c651911b128c5d6afe24d821ac92fe15106"
+        }
+      ],
+      "reviews": [
+        {
+          "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/eq_covariance_obstruction_v01.json",
+          "sha256": "9810d7f93180493dc642b36c91f9d0ac3aeb391a7132d4cc7f1502979d902bb1",
+          "reviewer": "/root/review05_equations",
+          "role": "equation_review",
+          "proof_path": "outputs/continuation_20261209/Bjoint_completion/covariance_obstruction_v01.md",
+          "proof_sha256": "05802242b57bc62de8d8cb46daa09c651911b128c5d6afe24d821ac92fe15106",
+          "review_note_path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/eq_covariance_obstruction_v01.md",
+          "review_note_sha256": "38cb39ef04911358f514e16eee736b6d4edd639a76d963a3c16c778257d6cfc5"
+        },
+        {
+          "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/adv_covariance_obstruction_v01.json",
+          "sha256": "8a72e5ae2f918c5df0535aab507a29a9c11bd56e3bf38eeea096dc1eefbd0182",
+          "reviewer": "/root/review05_adversarial",
+          "role": "adversarial_review",
+          "proof_path": "outputs/continuation_20261209/Bjoint_completion/covariance_obstruction_v01.md",
+          "proof_sha256": "05802242b57bc62de8d8cb46daa09c651911b128c5d6afe24d821ac92fe15106",
+          "review_note_path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/adv_covariance_obstruction_v01.md",
+          "review_note_sha256": "c838d38d70485db38f120a340e413a42cf9239d54969d7afe218b0377fc9fcda"
+        }
+      ],
+      "parent_status": "PARTIAL",
+      "answers_original_contract": false,
+      "scope_changed": false
+    }
+  ],
+  "baseline_preserved_files": [
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/plan/04_QUESTION_REGISTER.json",
+      "sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+      "equals_baseline_bytes": true
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/tasks/A_L1_L2_ALL_REMAINING.md",
+      "sha256": "a0349d35f28a6b4b387a4add98354ede3f41ebca27d7d36b8246a7cb92aeab72",
+      "equals_baseline_bytes": true
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/tasks/B_DEPTH_ALL_REMAINING.md",
+      "sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+      "equals_baseline_bytes": true
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/tasks/99_INTEGRATION.md",
+      "sha256": "a449e837254c4812161b82776b19b2e7e30eda81139ddde42d9896aae04ca82b",
+      "equals_baseline_bytes": true
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/plan/03_REVIEW_AND_CLOSURE.md",
+      "sha256": "d172afbb700ff39225106165d7922f42ba3e2f483cc7f6888c9ea12ce267454a",
+      "equals_baseline_bytes": true
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/CLOSURE_LEDGER.json",
+      "sha256": "0779abb97151ffcb0322bccf67354d90290a99986b36a58636ef3da0b2ab56d3",
+      "equals_baseline_bytes": true
+    }
+  ],
+  "bound_hash_assertions_checked": 473,
+  "unique_bound_paths_checked": 107,
+  "bound_hash_conflicts": [],
+  "inspected_files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "00df165bd88a959d35168c0adc5ad4ccb444a754cff5550acf0b8078ee8c5ab0",
+      "bytes": 2148,
+      "inspection": [
+        {
+          "kind": "project_instructions",
+          "scope": "full_read"
+        }
+      ]
+    },
+    {
+      "path": "START_HERE.md",
+      "sha256": "9eeed3559bc37b3cc52e1f87b144191d6ca28aa0b57abf923349aad3ddb7459b",
+      "bytes": 6161,
+      "inspection": [
+        {
+          "kind": "frozen_final_navigation_or_gate",
+          "scope": "full_semantic_or_code_read"
+        }
+      ]
+    },
+    {
+      "path": "docs/CKD_GitHub_Start_Prompt_2026-12-10.md",
+      "sha256": "6ee6f058db274766e19fdf6154e1eb2b1a30c79b1c6092701043de32cc0c59b4",
+      "bytes": 3440,
+      "inspection": [
+        {
+          "kind": "frozen_final_navigation_or_gate",
+          "scope": "full_semantic_or_code_read"
+        }
+      ]
+    },
+    {
+      "path": "docs/CKD_Research_Progress_2026-12-10.md",
+      "sha256": "75664fee41f463da649c62ef2353fe1b2ffe399a7debaee7a2945d7a90a99147",
+      "bytes": 5275,
+      "inspection": [
+        {
+          "kind": "frozen_final_navigation_or_gate",
+          "scope": "full_semantic_or_code_read"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/inputs/round2/results/A_L1_L2/A1_two_frequency_rate.md",
+      "sha256": "f5da3977bd6b8bf19ed3c46c5dc60a613b39b4aa26e8fb7624b0ed4b21b89b8a",
+      "bytes": 10977,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/CLOSURE_LEDGER.json",
+      "sha256": "0779abb97151ffcb0322bccf67354d90290a99986b36a58636ef3da0b2ab56d3",
+      "bytes": 236243,
+      "inspection": [
+        {
+          "kind": "baseline_contract_or_ledger",
+          "scope": "relevant_contract_sections_or_full_machine_state"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Afamily/general_sigma_v02.md",
+      "sha256": "89cbbc01bbe6c0b6ca96f597ebe9deda22903cc10fc43df089e8d9cafb08aa76",
+      "bytes": 12519,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Asharp/curved_mass_band.md",
+      "sha256": "f3a60e9f214c8ba5b9a5e40ec95e6562579f65adfb4cbea90224260f5ec26ca6",
+      "bytes": 10437,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Asharp/radical_endpoint.md",
+      "sha256": "7ef8c5d47fe9f47ebb86a97e586dfa39b3443fe5e7292856e65e34fc78b13ff1",
+      "bytes": 10153,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Asharp_completion/check_sigma2_constants_v02.py",
+      "sha256": "341976839c21cc10d7547968c303d688df81efff99eaf424a817f53e3fb1a6ad",
+      "bytes": 2819,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Asharp_completion/sigma2_constants_v02.json",
+      "sha256": "51a7b6241d3d74770502c3c4e115629f55625a365884b346d562f97e0bfe5405",
+      "bytes": 594,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Asharp_completion/sigma2_frozen_family_v02.md",
+      "sha256": "b2dd18afb12bf02d0cfe89ae45601629a97e922de91f12c30946b2e11127c203",
+      "bytes": 18865,
+      "inspection": [
+        {
+          "kind": "primary_manuscript",
+          "scope": "full_scope_read_not_third_math_review"
+        },
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Asharp_completion/sigma2_manifest_v02.json",
+      "sha256": "55f6602b1673049e366d64a3eaece7b18f2c0c165d35dcdb49a24c082d562280",
+      "bytes": 5999,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        },
+        {
+          "kind": "author_manifest",
+          "scope": "full_scope_and_author_read"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Asharp_completion/sigma2_source_audit_v01.md",
+      "sha256": "45c2370dd5e1219f9db3edb6492c9a58873021840ce58b6f3db8ac93ca12a81e",
+      "bytes": 3132,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        },
+        {
+          "kind": "external_source_audit",
+          "scope": "full_scope_read"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bdepth_firsthit/certificate_v01.json",
+      "sha256": "a7ac376030b7254caf2053a27dafbc55e8f50d9a7d1ca7a727cb3b1ba34b5182",
+      "bytes": 1334,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bdepth_firsthit/check_first_hit_v01.py",
+      "sha256": "d7ba18151a7efbcc88541a2c1eea3dccc49df39206301db3c40e087495ac7bd6",
+      "bytes": 2490,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bdepth_firsthit/manifest_v02.json",
+      "sha256": "49f3fc4cd4ac051704f8b157a01dde6f55ba3cc29a65d424c1989c853e79b37e",
+      "bytes": 2807,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bdepth_firsthit/physical_first_hit_v02.md",
+      "sha256": "af4d186f23244e5c3299ec9688e5054a03820d3c44c434ff9910cc24008e57f2",
+      "bytes": 14546,
+      "inspection": [
+        {
+          "kind": "primary_manuscript",
+          "scope": "full_scope_read_not_third_math_review"
+        },
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bjoint_completion/continuation_note_v01.md",
+      "sha256": "09c15df23e5955fce16736de770fd88f7c7288a586afd96761e7bce537d83978",
+      "bytes": 9927,
+      "inspection": [
+        {
+          "kind": "continuation_note",
+          "scope": "full_semantic_read"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bjoint_completion/continuous_depth_interface_author_manifest_v02.json",
+      "sha256": "b41ead9d938447c815dd39910e4f324738d983952d82619be600f2420725afb0",
+      "bytes": 1426,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        },
+        {
+          "kind": "author_manifest",
+          "scope": "full_scope_and_author_read"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bjoint_completion/continuous_depth_interface_candidate_v02.sha256",
+      "sha256": "99eec52788c286875743f87a214a8b6890643aa44c7afb4701d7fae88bb97aee",
+      "bytes": 100,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bjoint_completion/continuous_depth_interface_dependencies_v02.sha256",
+      "sha256": "e6d88341847805a8cb9c65ae7ea56aac37a12c0c16ce02eb7d7dc96ff0412f18",
+      "bytes": 747,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bjoint_completion/continuous_depth_interface_v01.md",
+      "sha256": "7b4fd37e344ed177c32be134dccb6ac164358bc2001e353dbba34da5d2e68b50",
+      "bytes": 10248,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bjoint_completion/continuous_depth_interface_v02.md",
+      "sha256": "d943bb9418d292b146b0cd277fb41906107c85fae240350f58b8b708af673c18",
+      "bytes": 10417,
+      "inspection": [
+        {
+          "kind": "primary_manuscript",
+          "scope": "full_scope_read_not_third_math_review"
+        },
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bjoint_completion/covariance_obstruction_author_manifest_v01.json",
+      "sha256": "7c90bef7ebfb06dc45d71169f0afbc05c987df8f187d9c3183a5e0ec41d11759",
+      "bytes": 1092,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        },
+        {
+          "kind": "author_manifest",
+          "scope": "full_scope_and_author_read"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bjoint_completion/covariance_obstruction_candidate_v01.sha256",
+      "sha256": "2b47978823913edff3ba7ba03a45b54b20502a5faba1f05097a592367b722d6b",
+      "bytes": 96,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bjoint_completion/covariance_obstruction_certificate_v01.json",
+      "sha256": "5f42ce1282885b839a562d9b496a04b2e509201dfe29c9d698597c276751dbc7",
+      "bytes": 1208,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bjoint_completion/covariance_obstruction_dependencies_v01.sha256",
+      "sha256": "fa71d796ab3ba634f711a963ae31744494b665ac83363bb46bd451ee04de8bb5",
+      "bytes": 525,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bjoint_completion/covariance_obstruction_v01.md",
+      "sha256": "05802242b57bc62de8d8cb46daa09c651911b128c5d6afe24d821ac92fe15106",
+      "bytes": 5157,
+      "inspection": [
+        {
+          "kind": "primary_manuscript",
+          "scope": "full_scope_read_not_third_math_review"
+        },
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bjoint_completion/layer_modulus_author_manifest_v02.json",
+      "sha256": "8eb3cb16d7428917e014c3f6da4987fd9f50923ca0a86490ce09c71179eb42c7",
+      "bytes": 1102,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bjoint_completion/layer_modulus_candidate_v02.sha256",
+      "sha256": "3f8b43cc3acb80e5986d3e46e5139bf5d6270f5d85d128e1ef334e5efc842de0",
+      "bytes": 87,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bjoint_completion/layer_modulus_dependencies_v02.sha256",
+      "sha256": "3128fc38a9b3c66229edc67251c44e5f0f3a89e3267e9a038f41ad1bb17d772e",
+      "bytes": 763,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bjoint_completion/layer_modulus_v02.md",
+      "sha256": "0463893b38cfa9f333cf5ef45d41a167cabbaba5e505fe4ee26321816264575d",
+      "bytes": 11295,
+      "inspection": [
+        {
+          "kind": "primary_manuscript",
+          "scope": "full_scope_read_not_third_math_review"
+        },
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bjoint_completion/verify_covariance_obstruction_v01.py",
+      "sha256": "6ffd274fd51f5a97cdb093818c96c6b710bf9f26233065d7a19c0c350fc32f08",
+      "bytes": 3011,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bjoint_stability/imaginary_axis_drive_v01.md",
+      "sha256": "a3454fac251428430378f8e0daa902398ebbf3ca6cc3128ac53b2cf7deda30d3",
+      "bytes": 9065,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bjoint_stability/terminal_layer_means_v01.md",
+      "sha256": "2cb02f49dd063a7ad27d0cd08b946a1e1ce84095c1e60f578139b63e7b74f61a",
+      "bytes": 4112,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bnecessary/aperiodic_source_paths_v01.md",
+      "sha256": "37edf5062a77006bb2fbc156a8a408290d590e1de0acb07c23794daf45122fcc",
+      "bytes": 15012,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bnecessary/physical_termination_v01.md",
+      "sha256": "e7fd6ace5581c63c9f2aeae4a5d88aa941e3ccf97e045b2fb8182c4d27356352",
+      "bytes": 10988,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bnecessary_review/ACCEPTED_SCOPE.md",
+      "sha256": "5a23ceb321db5c08c1c06690b15ae09738686186a0229fd85240a60ea15a1c03",
+      "bytes": 1399,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bsource_completion/all_powers_weak_metric_v01.md",
+      "sha256": "b889233f5a9b6eb3fb9a0065878a9ce582573dcf4731c31d8066746222c075df",
+      "bytes": 13306,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bsource_completion/generic_phase_all_powers_v01.md",
+      "sha256": "21e198a52e09bf7607e2e1e8caefbdbd9f18e0175d14241ac287f728c8285fd1",
+      "bytes": 16007,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bsource_exceptional/check_isometric_all_phases_v01.py",
+      "sha256": "3f32f976a859e8010a43dee1799d46abd3c8fb7633e78bae53a00da3ce22e8e6",
+      "bytes": 6041,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bsource_exceptional/finite_closure_all_metrics_manifest_v01.json",
+      "sha256": "feb47a5a4e3833e11093869807f289703bf816034b786f1b5f67e1f13e91ae51",
+      "bytes": 1470,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bsource_exceptional/finite_closure_all_metrics_v01.md",
+      "sha256": "926bbc1783fe04bd2032226648d794e040c5ac832f245d486f1b4ec9f56d921c",
+      "bytes": 9688,
+      "inspection": [
+        {
+          "kind": "primary_manuscript",
+          "scope": "full_scope_read_not_third_math_review"
+        },
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bsource_exceptional/isometric_all_phases_checks_v01.json",
+      "sha256": "fdc32c80b81bf88bcdef8d8612f5fbf6e8c2df59e5ceab0f1439ba3b23603926",
+      "bytes": 1232,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bsource_exceptional/isometric_all_phases_manifest_v01.json",
+      "sha256": "d4b748bb688514a09afa0449158cdaaa61558d2b8e86c0d46af7495cc2f890cf",
+      "bytes": 6499,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bsource_exceptional/isometric_all_phases_v01.md",
+      "sha256": "49854d765550e72e3aaaa18f5389c5a10e4a057aed32202bee858c0d7e94cfdc",
+      "bytes": 20241,
+      "inspection": [
+        {
+          "kind": "primary_manuscript",
+          "scope": "full_scope_read_not_third_math_review"
+        },
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bsource_general/periodic_signed_paths_v01.md",
+      "sha256": "85fb77770d1f298191c51f50e209f5f1d20186910a7efde3b259089f34367299",
+      "bytes": 17776,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Buniform/deep_loglog_v01.md",
+      "sha256": "7fa726068ab65ff8005902d41f78ddab693dd8ee113437a6180f85bf08f21716",
+      "bytes": 8981,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Buniversal_finish/prefix_maximal_v01.md",
+      "sha256": "63bc6195ad62956258a739d078549c58d1ebeb3a15938d0cbc5f01bb213e24f8",
+      "bytes": 7102,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Buniversal_finish/sandwich_reduction_v01.md",
+      "sha256": "f031e6d2609bc7f81d6e4c3ce5f97ccddc7f62d413cafd8de458caae224e2ef7",
+      "bytes": 6111,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/README_CHECKPOINT05.md",
+      "sha256": "888a0f086fa4a7c9637620206d5c9629b5d8c0d443ac2fe9e95a397a962b16db",
+      "bytes": 3101,
+      "inspection": [
+        {
+          "kind": "frozen_final_navigation_or_gate",
+          "scope": "full_semantic_or_code_read"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/AFAMILY_GENERAL_SIGMA_ACCEPTANCE_v01.json",
+      "sha256": "4a7ca37d4de7a9c0f6f82222ac9e0dec5cf5be4790e43d69300b187129a899c0",
+      "bytes": 3737,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/AFAMILY_SIGMA2_ACCEPTANCE_v01.json",
+      "sha256": "54f578ebfce6be7afbde88ccb5ad9990369ecb294d603db709888582632b5d7f",
+      "bytes": 4639,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        },
+        {
+          "kind": "acceptance",
+          "scope": "full_structure_and_scope"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BJOINT_CONTINUOUS_DEPTH_ACCEPTANCE_v01.json",
+      "sha256": "82f442938d523c45b3f497d0c168363cb015360b1fc1eb02d48d5763763e9c4f",
+      "bytes": 3697,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        },
+        {
+          "kind": "acceptance",
+          "scope": "full_structure_and_scope"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BJOINT_LAYER_MODULUS_ACCEPTANCE_v01.json",
+      "sha256": "e03c8769c9ecb204b2b995621cf95abd47534e0dc2b326b2f6682b0fa358fcf7",
+      "bytes": 4266,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        },
+        {
+          "kind": "acceptance",
+          "scope": "full_structure_and_scope"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BJOINT_UNIT_LOEWNER_OBSTRUCTION_ACCEPTANCE_v01.json",
+      "sha256": "84e3976dea5e1f529114a685b2cdbe242a6069844aba5b26bcd36178bc9f6862",
+      "bytes": 4010,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        },
+        {
+          "kind": "acceptance",
+          "scope": "full_structure_and_scope"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BMATCHED_FIRST_HIT_ACCEPTANCE_v01.json",
+      "sha256": "8171d8fd2245aebdf9152c1ba73ddf80d328236b18fe898eddefd5b9b663204c",
+      "bytes": 3520,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        },
+        {
+          "kind": "acceptance",
+          "scope": "full_structure_and_scope"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_ALL_SUBLINEAR_WEAK_METRIC_ACCEPTANCE_v01.json",
+      "sha256": "a10470294143e21684e13c7693cb53a2d02b7435aea6610630b6c6820a800c03",
+      "bytes": 4336,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_FINITE_ALL_METRICS_ACCEPTANCE_v01.json",
+      "sha256": "c662dfdfaa1d90d5d29e76f58306d1d6f0bce968f6a23e10035210376ed4060e",
+      "bytes": 2602,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        },
+        {
+          "kind": "acceptance",
+          "scope": "full_structure_and_scope"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_GENERAL_ACCEPTANCE.json",
+      "sha256": "4565323a774f0c1f21fbdba776e9c7e8bac4b50716c8894b102b381ac68d2156",
+      "bytes": 7553,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_GENERIC_PHASE_ALL_POWERS_ACCEPTANCE_v01.json",
+      "sha256": "8f209522c289814f7fb5fc3e6181f4d3621aafbce41045eaaddd13a26ab83986",
+      "bytes": 3945,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BSOURCE_ISOMETRIC_ALL_PHASES_ACCEPTANCE_v01.json",
+      "sha256": "a2b43101bba687a342a005df9b6be8db7c9189de75c4153bdf26b24e85da7e14",
+      "bytes": 4547,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        },
+        {
+          "kind": "acceptance",
+          "scope": "full_structure_and_scope"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/CHECKPOINT_05_ACCEPTED_RESULTS.json",
+      "sha256": "47c26a3693de8793d66ed1b1f020c1e35176668f658a25b8ec627666584af1a6",
+      "bytes": 5768,
+      "inspection": [
+        {
+          "kind": "acceptance_index",
+          "scope": "full_semantic_and_structure"
+        },
+        {
+          "kind": "frozen_final_navigation_or_gate",
+          "scope": "full_semantic_or_code_read"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_ATOMS_v02.json",
+      "sha256": "c15636e3bbd92a822d2092f29b2ca0717f7e639e250c9ac6319c281e1e02eb82",
+      "bytes": 7616,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_ATOMS_v03.json",
+      "sha256": "f73250d9f9383cd7bc1b4e47958b5830434185c1790b7dcb8b06fb9c3c66e185",
+      "bytes": 10375,
+      "inspection": [
+        {
+          "kind": "frozen_final_navigation_or_gate",
+          "scope": "full_semantic_or_code_read"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v02.md",
+      "sha256": "a12bd397299cd7fd0db424b277c3915af10c154f86137c077fe9e3ad453b3eba",
+      "bytes": 14076,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v03.md",
+      "sha256": "7bd39e6013c822804621c3ebe93a383bc58c3fce6758f98aadef2c96d3f4d010",
+      "bytes": 12048,
+      "inspection": [
+        {
+          "kind": "frozen_final_navigation_or_gate",
+          "scope": "full_semantic_or_code_read"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/verify_checkpoint05.py",
+      "sha256": "040036aca3e12cd491b7375db2b13a27a00ddd5384af3c48242c8dcaf97b0e4a",
+      "bytes": 4918,
+      "inspection": [
+        {
+          "kind": "frozen_final_navigation_or_gate",
+          "scope": "full_semantic_or_code_read"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/adv_asharp_v02.json",
+      "sha256": "3fff8b2618054f914da9eeccdeabd6bface9b829c57d449866e6868c6c75f836",
+      "bytes": 10441,
+      "inspection": [
+        {
+          "kind": "math_review_receipt",
+          "scope": "structure_scope_identity_and_claims"
+        },
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/adv_asharp_v02.md",
+      "sha256": "adc27476e14c526646c53eecc7a19f43519efca00fd43a1383d84f155f3fde07",
+      "bytes": 9112,
+      "inspection": [
+        {
+          "kind": "math_review_note",
+          "scope": "full_semantic_read"
+        },
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/adv_continuous_depth_v02.json",
+      "sha256": "1e301e2c51b05d6fc005fd1d1e9f208cac0da11d34054c2320009d1bdcd237b8",
+      "bytes": 8837,
+      "inspection": [
+        {
+          "kind": "math_review_receipt",
+          "scope": "structure_scope_identity_and_claims"
+        },
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/adv_continuous_depth_v02.md",
+      "sha256": "2b3630e989af497aa74c28a6451d4ce5c6591da76f0376c00620c432d0a15286",
+      "bytes": 10666,
+      "inspection": [
+        {
+          "kind": "math_review_note",
+          "scope": "full_semantic_read"
+        },
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/adv_covariance_obstruction_checks_v01.json",
+      "sha256": "7ed58df1ed5f575dc3b3eef267b0b79ab7bb6d31521436d8833e7080da40d10f",
+      "bytes": 1297,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/adv_covariance_obstruction_checks_v01.py",
+      "sha256": "b9b29f8008d93e23e7b712bffabeac386fffc6b6dc5f2a38937a86657d7bf6f0",
+      "bytes": 6015,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/adv_covariance_obstruction_v01.json",
+      "sha256": "8a72e5ae2f918c5df0535aab507a29a9c11bd56e3bf38eeea096dc1eefbd0182",
+      "bytes": 9064,
+      "inspection": [
+        {
+          "kind": "math_review_receipt",
+          "scope": "structure_scope_identity_and_claims"
+        },
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/adv_covariance_obstruction_v01.md",
+      "sha256": "c838d38d70485db38f120a340e413a42cf9239d54969d7afe218b0377fc9fcda",
+      "bytes": 7635,
+      "inspection": [
+        {
+          "kind": "math_review_note",
+          "scope": "full_semantic_read"
+        },
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/adv_finite_metrics_v01.json",
+      "sha256": "b33966a916fa2e635c2db88f083c57c922e0742e316a3d7ba9be817eb4b53313",
+      "bytes": 5336,
+      "inspection": [
+        {
+          "kind": "math_review_receipt",
+          "scope": "structure_scope_identity_and_claims"
+        },
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/adv_finite_metrics_v01.md",
+      "sha256": "131d2832b11bc732f69e651bb53ec60995006014773a44f6408aea9c9783b66c",
+      "bytes": 9077,
+      "inspection": [
+        {
+          "kind": "math_review_note",
+          "scope": "full_semantic_read"
+        },
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/adv_firsthit_v02.json",
+      "sha256": "68274672da89c09ae14fc9818fa423e4ecc31e56a12c171f75f5a3a0d8d60bd7",
+      "bytes": 9089,
+      "inspection": [
+        {
+          "kind": "math_review_receipt",
+          "scope": "structure_scope_identity_and_claims"
+        },
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/adv_firsthit_v02.md",
+      "sha256": "a4ae93f82e23ef32c3f0f9d6fee5c72a202007eb6bd69efab3eae0412e33abbd",
+      "bytes": 8413,
+      "inspection": [
+        {
+          "kind": "math_review_note",
+          "scope": "full_semantic_read"
+        },
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/adv_independent_checks_v01.json",
+      "sha256": "738a114735848b3ed37dcfa410c8f5bf8419d6bbaf03686643168afece6a5ee3",
+      "bytes": 1057,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/adv_independent_checks_v01.py",
+      "sha256": "9a145f40df33959fdf9f539c3ac4478528fb9a32eb4bff904803dda9d40564fe",
+      "bytes": 5376,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/adv_layer_modulus_v02.json",
+      "sha256": "a705fdee785e6b75883725e2b20f07d251e3d073ee9832379abc98e41f37e495",
+      "bytes": 8358,
+      "inspection": [
+        {
+          "kind": "math_review_receipt",
+          "scope": "structure_scope_identity_and_claims"
+        },
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/adv_layer_modulus_v02.md",
+      "sha256": "7a73f418f6f88e169612660ee99229943b0c8b302aed1a46776ece12ccdca2a0",
+      "bytes": 8632,
+      "inspection": [
+        {
+          "kind": "math_review_note",
+          "scope": "full_semantic_read"
+        },
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/adv_source_v01.json",
+      "sha256": "f4809ceea1a9c8842db186abd0122baef5040ee1933bf6686c4bc6ca8d0995db",
+      "bytes": 10966,
+      "inspection": [
+        {
+          "kind": "math_review_receipt",
+          "scope": "structure_scope_identity_and_claims"
+        },
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/adv_source_v01.md",
+      "sha256": "2d8603ff64e44908ee284b795589c90b7b455ec612ba60dc0c3f0419a98bb176",
+      "bytes": 10124,
+      "inspection": [
+        {
+          "kind": "math_review_note",
+          "scope": "full_semantic_read"
+        },
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/eq_asharp_v01.json",
+      "sha256": "04568438f3970843b4906c6d4838b3e46408c634d759f4cc3f352047a1ba109b",
+      "bytes": 7095,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/eq_asharp_v01.md",
+      "sha256": "db33832f4bd9cf63f29618e2c9aad15135d110ebb862d31cfabc018f4184a99c",
+      "bytes": 2102,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/eq_asharp_v02.json",
+      "sha256": "4fef460650d222698c71542f6838ba0ca61c435dbfa4b0224eb79e3c12f16469",
+      "bytes": 7406,
+      "inspection": [
+        {
+          "kind": "math_review_receipt",
+          "scope": "structure_scope_identity_and_claims"
+        },
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/eq_asharp_v02.md",
+      "sha256": "1c09555d119b59f2659e14b07de4bdd92cf27a6d893bf4118dc86163ed3dfec8",
+      "bytes": 9758,
+      "inspection": [
+        {
+          "kind": "math_review_note",
+          "scope": "full_semantic_read"
+        },
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/eq_continuous_depth_v02.json",
+      "sha256": "16113510ba293e518e92ed3fc7e115eed8ed0a8dfa55a3474f18a4beb09c2f06",
+      "bytes": 6186,
+      "inspection": [
+        {
+          "kind": "math_review_receipt",
+          "scope": "structure_scope_identity_and_claims"
+        },
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/eq_continuous_depth_v02.md",
+      "sha256": "f69e63a0ddb4fd0f33061dcade79f667e29c34a1c8ba908e6c0b0726759a398d",
+      "bytes": 9575,
+      "inspection": [
+        {
+          "kind": "math_review_note",
+          "scope": "full_semantic_read"
+        },
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/eq_covariance_obstruction_checks_v01.json",
+      "sha256": "5d0026258493111cb5a6a6c90473ff00399e4f81c07bfc492986abcb4bd01391",
+      "bytes": 4721,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/eq_covariance_obstruction_checks_v01.py",
+      "sha256": "16dfc45dfbf98bc88b6a00df642bbb432081e2c3e31aa651d354875d85f8031c",
+      "bytes": 5747,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/eq_covariance_obstruction_v01.json",
+      "sha256": "9810d7f93180493dc642b36c91f9d0ac3aeb391a7132d4cc7f1502979d902bb1",
+      "bytes": 6732,
+      "inspection": [
+        {
+          "kind": "math_review_receipt",
+          "scope": "structure_scope_identity_and_claims"
+        },
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/eq_covariance_obstruction_v01.md",
+      "sha256": "38cb39ef04911358f514e16eee736b6d4edd639a76d963a3c16c778257d6cfc5",
+      "bytes": 6091,
+      "inspection": [
+        {
+          "kind": "math_review_note",
+          "scope": "full_semantic_read"
+        },
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/eq_finite_metrics_v01.json",
+      "sha256": "2132d4759144f484b09624c9266d06ae202568e17f1fd6288933e4c87e7fc039",
+      "bytes": 4520,
+      "inspection": [
+        {
+          "kind": "math_review_receipt",
+          "scope": "structure_scope_identity_and_claims"
+        },
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/eq_finite_metrics_v01.md",
+      "sha256": "8582177dcdfef4abd957f4ce3b08de602949c4705a14b179054f83fdb3e9079e",
+      "bytes": 8562,
+      "inspection": [
+        {
+          "kind": "math_review_note",
+          "scope": "full_semantic_read"
+        },
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/eq_firsthit_v02.json",
+      "sha256": "93e954fa855638147dde64fab72658b1c1d144ac072ffb9d4f93bcbca046fc65",
+      "bytes": 5436,
+      "inspection": [
+        {
+          "kind": "math_review_receipt",
+          "scope": "structure_scope_identity_and_claims"
+        },
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/eq_firsthit_v02.md",
+      "sha256": "eb8b4f749609dd99b746276793def87bb5c80aec0ca797c392b5e76c1be62a7d",
+      "bytes": 8093,
+      "inspection": [
+        {
+          "kind": "math_review_note",
+          "scope": "full_semantic_read"
+        },
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/eq_independent_checks_v01.json",
+      "sha256": "ad642039fd8e36a6feff80d95870133b5487ce5d17ab8f47f142d8290ad1a0be",
+      "bytes": 630,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/eq_independent_checks_v01.py",
+      "sha256": "4b4e8f34e47fb230f12f01ead8ee842acd15bd99696cf6d576a8cb5c8ec01398",
+      "bytes": 4998,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/eq_layer_modulus_v01.json",
+      "sha256": "da5ca1d3a5c5ee20d76810c1a0e95c4ab03f655a44cbd2a6e0aa0fd1cac36dfd",
+      "bytes": 6126,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/eq_layer_modulus_v01.md",
+      "sha256": "6f69fa58abcab19861186d7dfe6dad3e3cd520e5a39552d0f20eaa2d40b8fe37",
+      "bytes": 1785,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/eq_layer_modulus_v02.json",
+      "sha256": "8e0e3fd2e9958912a024cc16cf472cb2abd898b564d3f4f6cf6e1fd76d7c3751",
+      "bytes": 6412,
+      "inspection": [
+        {
+          "kind": "math_review_receipt",
+          "scope": "structure_scope_identity_and_claims"
+        },
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/eq_layer_modulus_v02.md",
+      "sha256": "00fcb398a7701553c6337db7171880e25d04636447d1adc5230da2073f0a21d1",
+      "bytes": 7738,
+      "inspection": [
+        {
+          "kind": "math_review_note",
+          "scope": "full_semantic_read"
+        },
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/eq_source_v01.json",
+      "sha256": "c5b0e8a25ac3b95982c76d8d0958e023e3cebe3ea883a6e19579dbeee97dc899",
+      "bytes": 6362,
+      "inspection": [
+        {
+          "kind": "math_review_receipt",
+          "scope": "structure_scope_identity_and_claims"
+        },
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/reviews/checkpoint05/eq_source_v01.md",
+      "sha256": "70f8fba4b4894e6f18b37b3e98660fb1d7ede3b068f4b5b2b77cf2fa79b669e0",
+      "bytes": 8918,
+      "inspection": [
+        {
+          "kind": "math_review_note",
+          "scope": "full_semantic_read"
+        },
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/runtime/CHECKPOINT_05_GATE.json",
+      "sha256": "9cff740bce1cf853b7cdbb019b63043088a8189dafa07469244c3e358c8a4334",
+      "bytes": 4865,
+      "inspection": [
+        {
+          "kind": "frozen_final_navigation_or_gate",
+          "scope": "full_semantic_or_code_read"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/A_L2_A1_fixed_orbit_lower_envelope_failover.md",
+      "sha256": "164e245411911bdfab09f0d8710ec340f9d8209d158f680f9d08e02caaf7b86a",
+      "bytes": 17270,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/A_L2_two_frequency_target_tail_remainders.md",
+      "sha256": "ffa9cc65a1b60aead0f7c668b1510354ae3b6a0dddf7bbc11bd14f6952051301",
+      "bytes": 16329,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/B2.md",
+      "sha256": "9b650aec30ae6fb5eee3b127277ef17c7ca2b2af3a5cc4ca3a8dcc3bbe76819c",
+      "bytes": 10506,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/B3_matchedrow_residual_stability.md",
+      "sha256": "004f45ef46a3caa992dd04673ce3b791a1877f1d82e09f8223b2a34a0b5e9b96",
+      "bytes": 15255,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/B3_metric_prefix_to_terminal.md",
+      "sha256": "6e0b0105dfed16a085addc8bc1ac4b26f6c6b5c211af03dcb74d30a550bf99b0",
+      "bytes": 16502,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/B_METRIC_ORBIT.md",
+      "sha256": "d13efa2d2b619f3c7cad862004bed4db825c506ffcbf1c35a7a953093a576880",
+      "bytes": 13504,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/plan/03_REVIEW_AND_CLOSURE.md",
+      "sha256": "d172afbb700ff39225106165d7922f42ba3e2f483cc7f6888c9ea12ce267454a",
+      "bytes": 6086,
+      "inspection": [
+        {
+          "kind": "baseline_contract_or_ledger",
+          "scope": "relevant_contract_sections_or_full_machine_state"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/plan/04_QUESTION_REGISTER.json",
+      "sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+      "bytes": 155649,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        },
+        {
+          "kind": "baseline_contract_or_ledger",
+          "scope": "relevant_contract_sections_or_full_machine_state"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/scripts/check_completion.py",
+      "sha256": "366164a4cf5a1c265545dd5656b66b747387d7522105769712c9b161ae69ebae",
+      "bytes": 12334,
+      "inspection": [
+        {
+          "kind": "canonical_question_hash_implementation",
+          "scope": "relevant_hash_algorithm_read"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/tasks/99_INTEGRATION.md",
+      "sha256": "a449e837254c4812161b82776b19b2e7e30eda81139ddde42d9896aae04ca82b",
+      "bytes": 5793,
+      "inspection": [
+        {
+          "kind": "baseline_contract_or_ledger",
+          "scope": "relevant_contract_sections_or_full_machine_state"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/tasks/A_L1_L2_ALL_REMAINING.md",
+      "sha256": "a0349d35f28a6b4b387a4add98354ede3f41ebca27d7d36b8246a7cb92aeab72",
+      "bytes": 45137,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        },
+        {
+          "kind": "baseline_contract_or_ledger",
+          "scope": "relevant_contract_sections_or_full_machine_state"
+        }
+      ]
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/tasks/B_DEPTH_ALL_REMAINING.md",
+      "sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+      "bytes": 40511,
+      "inspection": [
+        {
+          "kind": "bound_evidence",
+          "scope": "hash_only"
+        },
+        {
+          "kind": "baseline_contract_or_ledger",
+          "scope": "relevant_contract_sections_or_full_machine_state"
+        }
+      ]
+    }
+  ],
+  "navigation_files": [
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v03.md",
+      "sha256": "7bd39e6013c822804621c3ebe93a383bc58c3fce6758f98aadef2c96d3f4d010"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_ATOMS_v03.json",
+      "sha256": "f73250d9f9383cd7bc1b4e47958b5830434185c1790b7dcb8b06fb9c3c66e185"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/CHECKPOINT_05_ACCEPTED_RESULTS.json",
+      "sha256": "47c26a3693de8793d66ed1b1f020c1e35176668f658a25b8ec627666584af1a6"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/verify_checkpoint05.py",
+      "sha256": "040036aca3e12cd491b7375db2b13a27a00ddd5384af3c48242c8dcaf97b0e4a"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/README_CHECKPOINT05.md",
+      "sha256": "888a0f086fa4a7c9637620206d5c9629b5d8c0d443ac2fe9e95a397a962b16db"
+    },
+    {
+      "path": "START_HERE.md",
+      "sha256": "9eeed3559bc37b3cc52e1f87b144191d6ca28aa0b57abf923349aad3ddb7459b"
+    },
+    {
+      "path": "docs/CKD_Research_Progress_2026-12-10.md",
+      "sha256": "75664fee41f463da649c62ef2353fe1b2ffe399a7debaee7a2945d7a90a99147"
+    },
+    {
+      "path": "docs/CKD_GitHub_Start_Prompt_2026-12-10.md",
+      "sha256": "6ee6f058db274766e19fdf6154e1eb2b1a30c79b1c6092701043de32cc0c59b4"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/runtime/CHECKPOINT_05_GATE.json",
+      "sha256": "9cff740bce1cf853b7cdbb019b63043088a8189dafa07469244c3e358c8a4334"
+    }
+  ],
+  "navigation_links": [
+    {
+      "source": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v03.md",
+      "target": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/CHECKPOINT_05_ACCEPTED_RESULTS.json",
+      "state": "exists"
+    },
+    {
+      "source": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v03.md",
+      "target": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/CLOSURE_LEDGER.json",
+      "state": "exists"
+    },
+    {
+      "source": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v03.md",
+      "target": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Asharp_completion/sigma2_frozen_family_v02.md",
+      "state": "exists"
+    },
+    {
+      "source": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v03.md",
+      "target": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bsource_exceptional/isometric_all_phases_v01.md",
+      "state": "exists"
+    },
+    {
+      "source": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v03.md",
+      "target": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bsource_exceptional/finite_closure_all_metrics_v01.md",
+      "state": "exists"
+    },
+    {
+      "source": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v03.md",
+      "target": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bdepth_firsthit/physical_first_hit_v02.md",
+      "state": "exists"
+    },
+    {
+      "source": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v03.md",
+      "target": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bjoint_completion/layer_modulus_v02.md",
+      "state": "exists"
+    },
+    {
+      "source": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v03.md",
+      "target": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bjoint_completion/continuous_depth_interface_v02.md",
+      "state": "exists"
+    },
+    {
+      "source": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v03.md",
+      "target": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bjoint_completion/covariance_obstruction_v01.md",
+      "state": "exists"
+    },
+    {
+      "source": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v03.md",
+      "target": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BJOINT_UNIT_LOEWNER_OBSTRUCTION_ACCEPTANCE_v01.json",
+      "state": "exists"
+    },
+    {
+      "source": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v03.md",
+      "target": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bjoint_completion/continuation_note_v01.md",
+      "state": "exists"
+    },
+    {
+      "source": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v03.md",
+      "target": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v02.md",
+      "state": "exists"
+    },
+    {
+      "source": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v03.md",
+      "target": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/CHECKPOINT_05_ACCEPTED_RESULTS.json",
+      "state": "exists"
+    },
+    {
+      "source": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v03.md",
+      "target": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_ATOMS_v03.json",
+      "state": "exists"
+    },
+    {
+      "source": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v03.md",
+      "target": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/verify_checkpoint05.py",
+      "state": "exists"
+    },
+    {
+      "source": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/README_CHECKPOINT05.md",
+      "target": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v03.md",
+      "state": "exists"
+    },
+    {
+      "source": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/README_CHECKPOINT05.md",
+      "target": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/CHECKPOINT_05_ACCEPTED_RESULTS.json",
+      "state": "exists"
+    },
+    {
+      "source": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/README_CHECKPOINT05.md",
+      "target": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_ATOMS_v03.json",
+      "state": "exists"
+    },
+    {
+      "source": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/README_CHECKPOINT05.md",
+      "target": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bjoint_completion/continuation_note_v01.md",
+      "state": "exists"
+    },
+    {
+      "source": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/README_CHECKPOINT05.md",
+      "target": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/verify_checkpoint05.py",
+      "state": "exists"
+    },
+    {
+      "source": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/README_CHECKPOINT05.md",
+      "target": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration_review/contract_audit05_v01.md",
+      "state": "exists_verified_after_audit_artifact_creation"
+    },
+    {
+      "source": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/README_CHECKPOINT05.md",
+      "target": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/runtime/CHECKPOINT_05_GATE.json",
+      "state": "exists"
+    },
+    {
+      "source": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/README_CHECKPOINT05.md",
+      "target": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/runtime/RUN05_CHECKER_REPLAY.json",
+      "state": "exists"
+    },
+    {
+      "source": "START_HERE.md",
+      "target": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/README_CHECKPOINT05.md",
+      "state": "exists"
+    },
+    {
+      "source": "START_HERE.md",
+      "target": "docs/CKD_Research_Progress_2026-12-10.md",
+      "state": "exists"
+    },
+    {
+      "source": "START_HERE.md",
+      "target": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v03.md",
+      "state": "exists"
+    },
+    {
+      "source": "START_HERE.md",
+      "target": "docs/CKD_Project_Overview_2026-12-09.md",
+      "state": "exists"
+    },
+    {
+      "source": "START_HERE.md",
+      "target": "docs/CKD_Repository_Guide_2026-12-09.md",
+      "state": "exists"
+    },
+    {
+      "source": "START_HERE.md",
+      "target": "research_materials/theory_work/exact_closure_2026-12-09/00_START_HERE.md",
+      "state": "exists"
+    },
+    {
+      "source": "START_HERE.md",
+      "target": "research_materials/theory_work/exact_closure_2026-12-09/03_REMAINING_PLAN.md",
+      "state": "exists"
+    },
+    {
+      "source": "START_HERE.md",
+      "target": "docs/CKD_GitHub_Start_Prompt_2026-12-10.md",
+      "state": "exists"
+    },
+    {
+      "source": "START_HERE.md",
+      "target": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/CLOSURE_LEDGER.json",
+      "state": "exists"
+    },
+    {
+      "source": "START_HERE.md",
+      "target": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/runtime/CHECKPOINT_05_GATE.json",
+      "state": "exists"
+    },
+    {
+      "source": "START_HERE.md",
+      "target": "research_materials/theory_work/exact_closure_2026-12-09/tasks/A_REMAINING.md",
+      "state": "exists"
+    },
+    {
+      "source": "START_HERE.md",
+      "target": "research_materials/theory_work/exact_closure_2026-12-09/tasks/B_REMAINING.md",
+      "state": "exists"
+    },
+    {
+      "source": "START_HERE.md",
+      "target": "docs/CKD_Repository_Import_2026-12-09.md",
+      "state": "exists"
+    },
+    {
+      "source": "docs/CKD_Research_Progress_2026-12-10.md",
+      "target": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v03.md",
+      "state": "exists"
+    },
+    {
+      "source": "docs/CKD_Research_Progress_2026-12-10.md",
+      "target": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/CHECKPOINT_05_ACCEPTED_RESULTS.json",
+      "state": "exists"
+    }
+  ],
+  "runtime_gate_notice": "Existing recorded original resume gate inspected; 994 valid files, 53/62, 9 PARTIAL, no errors. This auditor did not rerun that full original gate.",
+  "recorded_checkpoint_gate_unique_bound_files": 106,
+  "identity_observation": "Current collaboration roster has two distinct completed review agents /root/review05_equations and /root/review05_adversarial. All seven packets exclude their recorded authors; auditor /root/current_repo_state is not an author or either mathematical reviewer.",
+  "errors": []
+}
+

@@ -1,0 +1,26 @@
+{
+  "reviewer": "/root/review05_adversarial",
+  "role": "adversarial_review",
+  "status": "PASS_FINITE_EXACT_ALGEBRA_ONLY",
+  "sympy_version": "1.14.0",
+  "formal_conservation_and_readout_norm": true,
+  "critical_constant_margin": "1024/729",
+  "symbolic_firsthit_parity_formulas": true,
+  "firsthit_adjacent_all_late_start": "T=15 passes; T=14 fails at epsilon=3/4",
+  "symbolic_scalar_order_two_entrance": true,
+  "symbolic_two_component_entrances": true,
+  "nonisometric_physical_coordinate_checks": 648,
+  "forward_backward_difference_checks": 480,
+  "nonisometric_system": {
+    "A1": 0,
+    "A2": -1,
+    "x0": 1,
+    "x1": 0,
+    "actual_G": "diag(2 log(2),4 log(2))",
+    "prefixes": "1 through 12",
+    "depths": "0 through 17",
+    "difference_orders": "1 through 5"
+  },
+  "scope": "Finite exact algebra and symbolic identities only. No uniform arithmetic, infinite coefficient asymptotic, convergence rate, or parent closure is inferred from this script.",
+  "script_sha256": "9a145f40df33959fdf9f539c3ac4478528fb9a32eb4bff904803dda9d40564fe"
+}

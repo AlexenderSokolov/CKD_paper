@@ -1,0 +1,189 @@
+{
+  "review_id": "adv_asharp_v02",
+  "question_id": "A-L2.3",
+  "covered_question_ids": [
+    "A-L2.3"
+  ],
+  "original_question_sha256": {
+    "A-L2.3": "545349d87ac7d7d684c7562995c7007311256c317bdc3f04c5cce6ce44787fd5"
+  },
+  "proof_path": "outputs/continuation_20261209/Asharp_completion/sigma2_frozen_family_v02.md",
+  "proof_sha256": "b2dd18afb12bf02d0cfe89ae45601629a97e922de91f12c30946b2e11127c203",
+  "reviewer": "/root/review05_adversarial",
+  "review_role": "adversarial_review",
+  "role": "adversarial_review",
+  "authors": [
+    "/root/radical_arithmetic",
+    "/root@ckd-20261210-checkpoint05"
+  ],
+  "author_participation_excluded": true,
+  "independence": "Distinct actual nonauthor reviewer. No current co-reviewer verdict read before the independent decision. Author files were not edited by this reviewer.",
+  "verdict": "ACCEPT",
+  "scope": "For every original fixed tuple in the stated geometry, sigma=2 and 0<kappa<=2^-472, the original physical family is nonempty and its all-large-integer visible squared-error supremum is comparable to M_N^4/N. Witness members may depend on N after all tuple bounds are frozen.",
+  "parent_status": "PARTIAL",
+  "answers_original_contract": false,
+  "parent_closed": false,
+  "parent_completion_count_unchanged": true,
+  "unresolved_parent_obligations": [
+    "Other legal fixed tuples outside the displayed sufficient arithmetic/geometry range.",
+    "The prescribed radical critical arithmetic constant.",
+    "The prescribed radical exact valley exponent and envelope."
+  ],
+  "checks_performed": [
+    "Primary An v1 PDF pages 4-5 and visual exponent check.",
+    "Uniform all-denominator continued-fraction construction.",
+    "Determinant-one transference including q=0 exclusion and exact constant.",
+    "All-integer factorial/radius matching.",
+    "Actual companion, metric, physical target and normalized coefficient.",
+    "Finite-background full-spectrum interface and physical noncancellation.",
+    "Independent v02 checker replay, local SHA bindings and symbolic physical algebra."
+  ],
+  "blocking_defects": [],
+  "review_note_path": "outputs/continuation_20261209/reviews/checkpoint05/adv_asharp_v02.md",
+  "review_note_sha256": "adc27476e14c526646c53eecc7a19f43519efca00fd43a1383d84f155f3fde07",
+  "required_artifacts": [
+    {
+      "path": "plan/04_QUESTION_REGISTER.json",
+      "sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740"
+    },
+    {
+      "path": "tasks/A_L1_L2_ALL_REMAINING.md",
+      "sha256": "a0349d35f28a6b4b387a4add98354ede3f41ebca27d7d36b8246a7cb92aeab72"
+    },
+    {
+      "path": "outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v02.md",
+      "sha256": "a12bd397299cd7fd0db424b277c3915af10c154f86137c077fe9e3ad453b3eba"
+    },
+    {
+      "path": "outputs/continuation_20261209/integration/REMAINING_ATOMS_v02.json",
+      "sha256": "c15636e3bbd92a822d2092f29b2ca0717f7e639e250c9ac6319c281e1e02eb82"
+    },
+    {
+      "path": "outputs/continuation_20261209/Afamily/general_sigma_v02.md",
+      "sha256": "89cbbc01bbe6c0b6ca96f597ebe9deda22903cc10fc43df089e8d9cafb08aa76"
+    },
+    {
+      "path": "outputs/continuation_20261209/integration/AFAMILY_GENERAL_SIGMA_ACCEPTANCE_v01.json",
+      "sha256": "4a7ca37d4de7a9c0f6f82222ac9e0dec5cf5be4790e43d69300b187129a899c0"
+    },
+    {
+      "path": "outputs/theory/A_L2_two_frequency_target_tail_remainders.md",
+      "sha256": "ffa9cc65a1b60aead0f7c668b1510354ae3b6a0dddf7bbc11bd14f6952051301"
+    },
+    {
+      "path": "outputs/theory/A_L2_A1_fixed_orbit_lower_envelope_failover.md",
+      "sha256": "164e245411911bdfab09f0d8710ec340f9d8209d158f680f9d08e02caaf7b86a"
+    },
+    {
+      "path": "outputs/continuation_20261209/Asharp/radical_endpoint.md",
+      "sha256": "7ef8c5d47fe9f47ebb86a97e586dfa39b3443fe5e7292856e65e34fc78b13ff1"
+    },
+    {
+      "path": "outputs/continuation_20261209/Asharp/curved_mass_band.md",
+      "sha256": "f3a60e9f214c8ba5b9a5e40ec95e6562579f65adfb4cbea90224260f5ec26ca6"
+    },
+    {
+      "path": "outputs/continuation_20261209/Asharp_completion/sigma2_frozen_family_v02.md",
+      "sha256": "b2dd18afb12bf02d0cfe89ae45601629a97e922de91f12c30946b2e11127c203"
+    },
+    {
+      "path": "outputs/continuation_20261209/Asharp_completion/sigma2_source_audit_v01.md",
+      "sha256": "45c2370dd5e1219f9db3edb6492c9a58873021840ce58b6f3db8ac93ca12a81e"
+    },
+    {
+      "path": "outputs/continuation_20261209/Asharp_completion/check_sigma2_constants_v02.py",
+      "sha256": "341976839c21cc10d7547968c303d688df81efff99eaf424a817f53e3fb1a6ad"
+    },
+    {
+      "path": "outputs/continuation_20261209/Asharp_completion/sigma2_constants_v02.json",
+      "sha256": "51a7b6241d3d74770502c3c4e115629f55625a365884b346d562f97e0bfe5405"
+    },
+    {
+      "path": "outputs/continuation_20261209/Asharp_completion/sigma2_manifest_v02.json",
+      "sha256": "55f6602b1673049e366d64a3eaece7b18f2c0c165d35dcdb49a24c082d562280"
+    },
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint05/adv_independent_checks_v01.py",
+      "sha256": "9a145f40df33959fdf9f539c3ac4478528fb9a32eb4bff904803dda9d40564fe",
+      "role": "independent_finite_algebra_only"
+    },
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint05/adv_independent_checks_v01.json",
+      "sha256": "738a114735848b3ed37dcfa410c8f5bf8419d6bbaf03686643168afece6a5ee3",
+      "role": "independent_finite_algebra_only"
+    }
+  ],
+  "reviewed_artifacts": {
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/A_L1_L2_ALL_REMAINING.md": "a0349d35f28a6b4b387a4add98354ede3f41ebca27d7d36b8246a7cb92aeab72",
+    "outputs/continuation_20261209/integration/REMAINING_CONTRACT_AUDIT_v02.md": "a12bd397299cd7fd0db424b277c3915af10c154f86137c077fe9e3ad453b3eba",
+    "outputs/continuation_20261209/integration/REMAINING_ATOMS_v02.json": "c15636e3bbd92a822d2092f29b2ca0717f7e639e250c9ac6319c281e1e02eb82",
+    "outputs/continuation_20261209/Afamily/general_sigma_v02.md": "89cbbc01bbe6c0b6ca96f597ebe9deda22903cc10fc43df089e8d9cafb08aa76",
+    "outputs/continuation_20261209/integration/AFAMILY_GENERAL_SIGMA_ACCEPTANCE_v01.json": "4a7ca37d4de7a9c0f6f82222ac9e0dec5cf5be4790e43d69300b187129a899c0",
+    "outputs/theory/A_L2_two_frequency_target_tail_remainders.md": "ffa9cc65a1b60aead0f7c668b1510354ae3b6a0dddf7bbc11bd14f6952051301",
+    "outputs/theory/A_L2_A1_fixed_orbit_lower_envelope_failover.md": "164e245411911bdfab09f0d8710ec340f9d8209d158f680f9d08e02caaf7b86a",
+    "outputs/continuation_20261209/Asharp/radical_endpoint.md": "7ef8c5d47fe9f47ebb86a97e586dfa39b3443fe5e7292856e65e34fc78b13ff1",
+    "outputs/continuation_20261209/Asharp/curved_mass_band.md": "f3a60e9f214c8ba5b9a5e40ec95e6562579f65adfb4cbea90224260f5ec26ca6",
+    "outputs/continuation_20261209/Asharp_completion/sigma2_frozen_family_v02.md": "b2dd18afb12bf02d0cfe89ae45601629a97e922de91f12c30946b2e11127c203",
+    "outputs/continuation_20261209/Asharp_completion/sigma2_source_audit_v01.md": "45c2370dd5e1219f9db3edb6492c9a58873021840ce58b6f3db8ac93ca12a81e",
+    "outputs/continuation_20261209/Asharp_completion/check_sigma2_constants_v02.py": "341976839c21cc10d7547968c303d688df81efff99eaf424a817f53e3fb1a6ad",
+    "outputs/continuation_20261209/Asharp_completion/sigma2_constants_v02.json": "51a7b6241d3d74770502c3c4e115629f55625a365884b346d562f97e0bfe5405",
+    "outputs/continuation_20261209/Asharp_completion/sigma2_manifest_v02.json": "55f6602b1673049e366d64a3eaece7b18f2c0c165d35dcdb49a24c082d562280",
+    "outputs/continuation_20261209/reviews/checkpoint05/adv_independent_checks_v01.py": "9a145f40df33959fdf9f539c3ac4478528fb9a32eb4bff904803dda9d40564fe",
+    "outputs/continuation_20261209/reviews/checkpoint05/adv_independent_checks_v01.json": "738a114735848b3ed37dcfa410c8f5bf8419d6bbaf03686643168afece6a5ee3"
+  },
+  "all_required_hashes_verified": true,
+  "frozen_author_artifacts_unchanged": true,
+  "checker_replay": {
+    "exit_code": 0,
+    "certificate_json_equal": true,
+    "stdout_sha256": "51a7b6241d3d74770502c3c4e115629f55625a365884b346d562f97e0bfe5405",
+    "stdout_json": {
+      "scope": "Exact rational substitutions and local dependency hashes only; no finite-height arithmetic scan and no validation of the infinite theorem by computation.",
+      "all_local_hashes_match": true,
+      "interval_length": "7/60",
+      "half_interval_length": "7/120",
+      "An_R": 256,
+      "An_third_exponent": -14,
+      "An_constant": "2^-115",
+      "dual_constant_after_coordinate_change": "2^-460/2916",
+      "declared_kappa_star": "2^-472",
+      "strict_constant_margin": "1024/729",
+      "coordinate_interval_check": true,
+      "metric_lower_endpoint_check": true,
+      "status": "EXACT_CONSTANTS_AND_BYTES_PASS"
+    },
+    "frozen_files_unchanged": true
+  },
+  "independent_check": {
+    "script": {
+      "path": "outputs/continuation_20261209/reviews/checkpoint05/adv_independent_checks_v01.py",
+      "sha256": "9a145f40df33959fdf9f539c3ac4478528fb9a32eb4bff904803dda9d40564fe",
+      "role": "independent_finite_algebra_only"
+    },
+    "result": {
+      "path": "outputs/continuation_20261209/reviews/checkpoint05/adv_independent_checks_v01.json",
+      "sha256": "738a114735848b3ed37dcfa410c8f5bf8419d6bbaf03686643168afece6a5ee3",
+      "role": "independent_finite_algebra_only"
+    },
+    "scope": "Exact finite algebra only; no infinite conclusion inferred."
+  },
+  "evidence_discipline": "Mathematical verdict is based on the analytic proof and stated accepted interfaces. Finite checks certify only their exact finite algebra; hashes certify bytes, not mathematical truth.",
+  "created_utc": "2026-12-10T03:17:02Z",
+  "revision_review": {
+    "prior_proof_sha256": "e96a9bbcca2eb3fccd926827c8c4df232326e4bc55dc520d1c4220e750a3391a",
+    "independent_diff_checked": true,
+    "resolved_issue": "The unreduced normalized error scales upward by d^(1+s), d^(1+t); v02 corrects the reversed v01 wording."
+  },
+  "external_primary_source_review": {
+    "url": "https://arxiv.org/pdf/1203.2996v1",
+    "local_path": "/workspace/scratch/4c6ad966382e/inputs/An_1203_2996v1.pdf",
+    "bytes": 206836,
+    "sha256": "8bfd44f692e6cfefb9c4f7261094234d9f957d8ea379f5db6b5dbfe460ce282e",
+    "locations": [
+      "PDF page 4 equations (3.2)-(3.4)",
+      "PDF page 5 equations (3.5)-(3.7), Proposition 3.1"
+    ],
+    "independent_text_and_page4_visual_check": true
+  }
+}

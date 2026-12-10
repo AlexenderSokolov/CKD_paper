@@ -1,0 +1,68 @@
+{
+  "certificate_version": "v01",
+  "status": "PASS_EXACT_FINITE_ALGEBRA_ONLY",
+  "arithmetic": "Python fractions.Fraction and exact bivariate polynomial dictionaries",
+  "paired_component_symbolic_identities": 4,
+  "scalar_exceptional_symbolic_identities": 1,
+  "physical_system": {
+    "A1": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "A2": [
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "actual_G": "2*log(2)*I_4",
+    "x0": [
+      1,
+      0
+    ],
+    "x1": [
+      -1,
+      0
+    ],
+    "self_energy": "4*log(2)",
+    "finite_test_period": 8
+  },
+  "prefixes_checked": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "depths_checked_at_prefix_T": "all integers 0 through T+2",
+  "gaussian_gauge_checks": 210,
+  "convolution_checks": 210,
+  "positive_polynomial_coefficients_checked": 210,
+  "original_signed_residual_coordinate_checks": 540,
+  "scope_notice": "Finite algebra checks support the exact identities only. No asymptotic, irrational-rotation, all-phase, or infinite-tail conclusion is inferred from enumeration."
+}

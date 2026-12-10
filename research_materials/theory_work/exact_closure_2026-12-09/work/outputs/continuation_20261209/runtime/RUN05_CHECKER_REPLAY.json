@@ -1,0 +1,68 @@
+{
+  "run_id": "ckd-20261210-checkpoint05",
+  "executed_at": "2026-12-10T11:26:48.308823+08:00",
+  "status": "FIVE_CHECKERS_REPRODUCED",
+  "records": [
+    {
+      "name": "A_sigma2",
+      "script": "outputs/continuation_20261209/Asharp_completion/check_sigma2_constants_v02.py",
+      "script_sha256": "341976839c21cc10d7547968c303d688df81efff99eaf424a817f53e3fb1a6ad",
+      "expected_certificate": "outputs/continuation_20261209/Asharp_completion/sigma2_constants_v02.json",
+      "certificate_sha256": "51a7b6241d3d74770502c3c4e115629f55625a365884b346d562f97e0bfe5405",
+      "exit_code": 0,
+      "json_equal": true,
+      "stdout_byte_sha256": "51a7b6241d3d74770502c3c4e115629f55625a365884b346d562f97e0bfe5405",
+      "frozen_certificate_unchanged": true,
+      "execution": "direct stdout-only script"
+    },
+    {
+      "name": "source_isometric",
+      "script": "outputs/continuation_20261209/Bsource_exceptional/check_isometric_all_phases_v01.py",
+      "script_sha256": "3f32f976a859e8010a43dee1799d46abd3c8fb7633e78bae53a00da3ce22e8e6",
+      "expected_certificate": "outputs/continuation_20261209/Bsource_exceptional/isometric_all_phases_checks_v01.json",
+      "certificate_sha256": "fdc32c80b81bf88bcdef8d8612f5fbf6e8c2df59e5ceab0f1439ba3b23603926",
+      "exit_code": 0,
+      "json_equal": true,
+      "stdout_byte_sha256": "fdc32c80b81bf88bcdef8d8612f5fbf6e8c2df59e5ceab0f1439ba3b23603926",
+      "frozen_certificate_unchanged": true,
+      "execution": "direct stdout-only script"
+    },
+    {
+      "name": "first_hit",
+      "script": "outputs/continuation_20261209/Bdepth_firsthit/check_first_hit_v01.py",
+      "script_sha256": "d7ba18151a7efbcc88541a2c1eea3dccc49df39206301db3c40e087495ac7bd6",
+      "expected_certificate": "outputs/continuation_20261209/Bdepth_firsthit/certificate_v01.json",
+      "certificate_sha256": "a7ac376030b7254caf2053a27dafbc55e8f50d9a7d1ca7a727cb3b1ba34b5182",
+      "exit_code": 0,
+      "json_equal": true,
+      "stdout_byte_sha256": "a7ac376030b7254caf2053a27dafbc55e8f50d9a7d1ca7a727cb3b1ba34b5182",
+      "frozen_certificate_unchanged": true,
+      "execution": "exact temporary copy"
+    },
+    {
+      "name": "equation_independent",
+      "script": "outputs/continuation_20261209/reviews/checkpoint05/eq_independent_checks_v01.py",
+      "script_sha256": "4b4e8f34e47fb230f12f01ead8ee842acd15bd99696cf6d576a8cb5c8ec01398",
+      "expected_certificate": "outputs/continuation_20261209/reviews/checkpoint05/eq_independent_checks_v01.json",
+      "certificate_sha256": "ad642039fd8e36a6feff80d95870133b5487ce5d17ab8f47f142d8290ad1a0be",
+      "exit_code": 0,
+      "json_equal": true,
+      "stdout_byte_sha256": "ad642039fd8e36a6feff80d95870133b5487ce5d17ab8f47f142d8290ad1a0be",
+      "frozen_certificate_unchanged": true,
+      "execution": "direct stdout-only script"
+    },
+    {
+      "name": "adversarial_independent",
+      "script": "outputs/continuation_20261209/reviews/checkpoint05/adv_independent_checks_v01.py",
+      "script_sha256": "9a145f40df33959fdf9f539c3ac4478528fb9a32eb4bff904803dda9d40564fe",
+      "expected_certificate": "outputs/continuation_20261209/reviews/checkpoint05/adv_independent_checks_v01.json",
+      "certificate_sha256": "738a114735848b3ed37dcfa410c8f5bf8419d6bbaf03686643168afece6a5ee3",
+      "exit_code": 0,
+      "json_equal": true,
+      "stdout_byte_sha256": "738a114735848b3ed37dcfa410c8f5bf8419d6bbaf03686643168afece6a5ee3",
+      "frozen_certificate_unchanged": true,
+      "execution": "direct stdout-only script"
+    }
+  ],
+  "scope": "Only listed exact finite identities and byte bindings; no infinite theorem follows from finite replay."
+}

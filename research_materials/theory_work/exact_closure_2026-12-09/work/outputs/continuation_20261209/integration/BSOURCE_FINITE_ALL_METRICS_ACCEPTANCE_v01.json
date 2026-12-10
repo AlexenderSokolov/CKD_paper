@@ -1,0 +1,41 @@
+{
+  "id": "BSOURCE_FINITE_ALL_METRICS",
+  "parent_status": "PARTIAL",
+  "answers_original_contract": false,
+  "scope_changed": false,
+  "authors": [
+    "/root@ckd-20261210-checkpoint05"
+  ],
+  "reviewers": [
+    "/root/review05_equations",
+    "/root/review05_adversarial"
+  ],
+  "covered_questions": {
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+    "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "accepted_scope": "One fixed nonzero finite-orbit genuine conservative AR(2), arbitrary fixed actual SPD G and each fixed cyclic initial phase: original source last-slot log growth rate 1 at every late terminal along every log(T)<<L<<T schedule.",
+  "review_records": [
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint05/eq_finite_metrics_v01.json",
+      "sha256": "2132d4759144f484b09624c9266d06ae202568e17f1fd6288933e4c87e7fc039"
+    },
+    {
+      "path": "outputs/continuation_20261209/reviews/checkpoint05/adv_finite_metrics_v01.json",
+      "sha256": "b33966a916fa2e635c2db88f083c57c922e0742e316a3d7ba9be817eb4b53313"
+    }
+  ],
+  "reviewed_artifacts": {
+    "outputs/continuation_20261209/Bsource_exceptional/finite_closure_all_metrics_manifest_v01.json": "feb47a5a4e3833e11093869807f289703bf816034b786f1b5f67e1f13e91ae51",
+    "outputs/continuation_20261209/Bsource_exceptional/finite_closure_all_metrics_v01.md": "926bbc1783fe04bd2032226648d794e040c5ac832f245d486f1b4ec9f56d921c",
+    "outputs/continuation_20261209/Bsource_general/periodic_signed_paths_v01.md": "85fb77770d1f298191c51f50e209f5f1d20186910a7efde3b259089f34367299",
+    "outputs/continuation_20261209/integration/BSOURCE_GENERAL_ACCEPTANCE.json": "4565323a774f0c1f21fbdba776e9c7e8bac4b50716c8894b102b381ac68d2156",
+    "outputs/continuation_20261209/reviews/checkpoint05/adv_finite_metrics_v01.md": "131d2832b11bc732f69e651bb53ec60995006014773a44f6408aea9c9783b66c",
+    "outputs/continuation_20261209/reviews/checkpoint05/eq_finite_metrics_v01.md": "8582177dcdfef4abd957f4ce3b08de602949c4705a14b179054f83fdb3e9079e",
+    "plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "tasks/B_DEPTH_ALL_REMAINING.md": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6"
+  },
+  "all_bound_hashes_verified": true,
+  "verification_notice": "Independent analytic corollary review, not numerical inference; finite orbit and actual physical metric/labels retained. No original parent promoted."
+}
