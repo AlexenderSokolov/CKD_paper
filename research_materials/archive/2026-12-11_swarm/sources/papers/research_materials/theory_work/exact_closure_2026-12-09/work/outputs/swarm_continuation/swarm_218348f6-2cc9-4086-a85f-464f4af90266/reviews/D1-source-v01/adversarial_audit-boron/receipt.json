@@ -1,0 +1,154 @@
+{
+  "reviewer_id": "@boron",
+  "reviewer_member_id": "smem_2b23082d-4100-45aa-bc12-a7bf79632071",
+  "review_role": "adversarial_audit",
+  "author_id": "@prism",
+  "independence_confirmed": true,
+  "verdict": "PASS",
+  "reviewed_commit": "c855acb0a0e7462cfd7d272f30bb94d6484a65d2",
+  "baseline_commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+  "reviewed_manifest_path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/D1/prism/manifest_v01.json",
+  "reviewed_manifest_sha256": "011f5e2539094e38fcd091ccd4e77c4da001ae091416f7a0d82e21aa887a4fc2",
+  "answers_original_contract": false,
+  "parent_closed": false,
+  "covered_questions": {
+    "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "accepted_scope": "Fixed actual antipodal two-cycle physical source, arbitrary positive definite metric. Formulas (1)-(5), eventual minimal all-tail depth at the stated fixed polynomial multiples of the physical fixed-point residual including equality, below-floor first-hit witnesses, and the reciprocal-integer early-exact-zero reduction at the stated strict tolerance.",
+  "unresolved_findings": [],
+  "open_scope": "Early exact-zero classification at arbitrary depths and the remaining original domains of B3.4 and B3.6. The shallow supplemental manuscript has a separate disposition.",
+  "reviewed_artifacts": [
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/D1/prism/proof_v01.md",
+      "sha256": "6d4a95bd4f81b82930183108a80f84e55b6ad91b5992e643e4c2430dc0963e1e",
+      "commit": "c855acb0a0e7462cfd7d272f30bb94d6484a65d2"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/D1/prism/gap_analysis.md",
+      "sha256": "812c344298f35fd3591115ef41cc95312a59e540af156a03a71f896c735a1783",
+      "commit": "c855acb0a0e7462cfd7d272f30bb94d6484a65d2"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/D1/prism/progress.md",
+      "sha256": "90ccda3503cb5bc8b1782ff2e65d3a65afd88dd0a0e8d222f34b6701c36a3984",
+      "commit": "c855acb0a0e7462cfd7d272f30bb94d6484a65d2"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/tasks/00_COMMON.md",
+      "sha256": "47587490d6e19bf849717183d1383366341c0b74dd5e544fbf9da4a49681f597",
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/tasks/D1_DEPTH_NECESSITY.md",
+      "sha256": "adb30c9de6bc71ee904208e7b12e9ba7f897343860906b888cd0d35ba2b1c834",
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/provenance/original_pending_questions.json",
+      "sha256": "2e1c2676181e4d86bdba150588bb5444fb8056ac7d9d123dcf26ddb7378a3d67",
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/plan/04_QUESTION_REGISTER.json",
+      "sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/tasks/B_DEPTH_ALL_REMAINING.md",
+      "sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6",
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/integration/remaining.json",
+      "sha256": "b0cdbba25716a3aa97fbb850636b62dce2f97f025de37f41ac5b99b620477288",
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/tail/finite_depth_v01.md",
+      "sha256": "d67bb3cb88535bf7cc9e185dcac65c6982c55cb8667835dcb3c1e2e50abefbff",
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bnecessary/physical_termination_v01.md",
+      "sha256": "e7fd6ace5581c63c9f2aeae4a5d88aa941e3ccf97e045b2fb8182c4d27356352",
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bdepth_firsthit/physical_first_hit_v02.md",
+      "sha256": "af4d186f23244e5c3299ec9688e5054a03820d3c44c434ff9910cc24008e57f2",
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bpropagation_run06/fixed_prefix_depth_classification_v01.md",
+      "sha256": "0228b3596f0b4cfd84b9a9264e4d5e2535661bffe069c49b72e9ee48f7f07e3d",
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783"
+    },
+    {
+      "path": ".work/ckd-cp08-prism-source-floor/check_source_floor.py",
+      "sha256": "8b3935ae4b409ca004c642fac136ec82532952f155117d8758d0fc17e200d72f",
+      "commit": "011ef92e0a26a7b971dee55ca14b30db904d6870"
+    },
+    {
+      "path": ".work/ckd-cp08-prism-source-floor/run_d1_source_floor.sh",
+      "sha256": "6e8d638f95c5bcfb15ea54784385b5d3a92edf702bee1818e091b549defea9f5",
+      "commit": "011ef92e0a26a7b971dee55ca14b30db904d6870"
+    }
+  ],
+  "original_finite_certificate": {
+    "kind": "finite_integer_replay",
+    "run_id": "10aaf49f-f60a-481e-961b-cc9c3c8f0abc",
+    "experiment_id": "0dd1843d-cb47-476a-8b32-ee26d9c9c17d",
+    "scope": "Scalar q=1/2, 2 <= T <= 1024, 0 <= L <= T-1; 524799 prefix-layer pairs and 272 direct rational comparisons.",
+    "script": {
+      "path": ".work/ckd-cp08-prism-source-floor/check_source_floor.py",
+      "sha256": "8b3935ae4b409ca004c642fac136ec82532952f155117d8758d0fc17e200d72f",
+      "commit": "011ef92e0a26a7b971dee55ca14b30db904d6870"
+    },
+    "command_entry": {
+      "path": ".work/ckd-cp08-prism-source-floor/run_d1_source_floor.sh",
+      "sha256": "6e8d638f95c5bcfb15ea54784385b5d3a92edf702bee1818e091b549defea9f5",
+      "commit": "011ef92e0a26a7b971dee55ca14b30db904d6870"
+    },
+    "run_log_sha256": "313b7e6efc3a78f4e35421871176734eba1dbd6f1365e2773b6c521391777602"
+  },
+  "independent_certificate": {
+    "run_id": "cee90515-e2fa-4273-9643-4809c5477911",
+    "experiment_id": "b6a811f2-e95b-42e9-b409-2f307aa2565e",
+    "source_commit": "a8f23f0f338554f091566c15e568228adec17541",
+    "source_files": [
+      {
+        "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/D1-source-v01/adversarial_audit-boron/checks/check_integer_tails.py",
+        "commit": "a8f23f0f338554f091566c15e568228adec17541",
+        "sha256": "96666f41acd8b0594afd3601e1473301b594ab24b0f9460e06706d53da0f9fc7"
+      },
+      {
+        "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/D1-source-v01/adversarial_audit-boron/checks/README.md",
+        "commit": "a8f23f0f338554f091566c15e568228adec17541",
+        "sha256": "99dd4cbb85e638bbd6f38bae6ca6beaafb93c92d02fd86debd42d406d1fbf5ac"
+      },
+      {
+        "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/D1-source-v01/adversarial_audit-boron/checks/run_adversarial_tails.sh",
+        "commit": "a8f23f0f338554f091566c15e568228adec17541",
+        "sha256": "94f37accc37f326524c127252f37c1e6b6456ee3c52486f7e33e684a32270f35"
+      },
+      {
+        "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/D1-source-v01/adversarial_audit-boron/checks/view_plan.json",
+        "commit": "a8f23f0f338554f091566c15e568228adec17541",
+        "sha256": "742c105d2825eef2a33491aded415ca29efaeee43051ba438da73128336e5771"
+      }
+    ],
+    "log": {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/D1-source-v01/adversarial_audit-boron/checks/terminal_log.txt",
+      "sha256": "92eb309d2e1a9569d239566641c4ce009f2721ffe8680aea6b35f169a2098f8b"
+    },
+    "fixed_systems": 6,
+    "two_term_checks": 30,
+    "direct_holdouts": 936,
+    "signed_polynomial_comparisons": 708,
+    "certified_integer_tail_cases": 60,
+    "largest_sufficient_T": 4586
+  },
+  "review_note_path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/D1-source-v01/adversarial_audit-boron/review_note.md",
+  "review_note_sha256": "d24e66f71347a9b9c5abc47aac2556c85a39958826d929562f4eea68ecfee100"
+}

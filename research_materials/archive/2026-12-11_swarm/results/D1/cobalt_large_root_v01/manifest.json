@@ -1,0 +1,103 @@
+{
+  "version": "v01",
+  "author": "@cobalt",
+  "preparation_commit": "be1fcf35bd4236b2c1d756640f62496463edfc7b",
+  "author_and_run_commit": "c45bb618aa312b0f505a6a3cd4f3f583232be64f",
+  "git_proof_path": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/d1_large_root/README.md",
+  "git_proof_sha256": "65e7e6d2f1871d97724f248d9a664660bb37008a14be5f9635ad5acd0e3ea741",
+  "git_script_path": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/d1_large_root/check_large_root.py",
+  "archive": {
+    "path_at_preparation_commit": "research_materials/theory_work/ckd_handoff_2026-12-11/CKD_Research_Handoff_2026-12-11.zip",
+    "sha256": "ed7f81d58d4df0cf91888e045d5dfab4c3666c881c1c53821b03f87bfa5513ae"
+  },
+  "input_sha256_relative_to_handoff_root": {
+    "03_PROOF_TASKS.md": "26956b186742f855976345340ed7a3a3cf8633f1e518d244437f9a8f33d06fd5",
+    "sources/review/s1_d1_review.md": "4a57026772892b09565dbcb2ff34833a0e2e629c67f60eef624d3f1288e4e1ae",
+    "sources/papers/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/D1/prism/integer_roots_v01/proof_v01.md": "7ec5df2d155027628a1555bb4e1bc810b0c253263fc07e31cdcd41cbe276d1af"
+  },
+  "declared_original_d1_proof_commit": "0370d01d4f12ac05d00e4c38e70328dc04969dba",
+  "experiment_id": "09103c53-9c0b-4fd1-a0f5-3df67dc00d12",
+  "run_id": "f782e80f-64a5-45dd-b928-120d1d5fc0aa",
+  "replay_command_from_packet": "python -I -B check_large_root.py",
+  "finite_certificate": {
+    "coefficient_identity_depths": [
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "threshold_seed": 13,
+    "derivative_error_bound_at_seed": "1326649792/2541202633225",
+    "exact_brackets": [
+      {
+        "brackets_checked": 1,
+        "depth": 13,
+        "left_sign": -1,
+        "right_sign": 1
+      },
+      {
+        "brackets_checked": 2,
+        "depth": 14,
+        "left_sign": -1,
+        "right_sign": 1
+      },
+      {
+        "brackets_checked": 3,
+        "depth": 16,
+        "left_sign": -1,
+        "right_sign": 1
+      },
+      {
+        "brackets_checked": 4,
+        "depth": 25,
+        "left_sign": -1,
+        "right_sign": 1
+      },
+      {
+        "brackets_checked": 5,
+        "depth": 127,
+        "left_sign": -1,
+        "right_sign": 1
+      },
+      {
+        "brackets_checked": 6,
+        "depth": 128,
+        "left_sign": -1,
+        "right_sign": 1
+      },
+      {
+        "brackets_checked": 7,
+        "depth": 129,
+        "left_sign": -1,
+        "right_sign": 1
+      },
+      {
+        "brackets_checked": 8,
+        "depth": 130,
+        "left_sign": -1,
+        "right_sign": 1
+      },
+      {
+        "brackets_checked": 9,
+        "depth": 160,
+        "left_sign": -1,
+        "right_sign": 1
+      },
+      {
+        "brackets_checked": 10,
+        "depth": 192,
+        "left_sign": -1,
+        "right_sign": 1
+      }
+    ]
+  },
+  "mathematical_review": "pending independent same-version review",
+  "files": {
+    "README.md": "a5ef51e7ba7bd8d94b19f64a200f13a1b826c988df76c9bd765ba8494ffab009",
+    "proof_v01.md": "6f68877edd8897a13a1723a67f9a0fbaa67e5080e4317b4bb8d68f50e41f37df",
+    "check_large_root.py": "aca1bb09507f84073b56b38f96bc4ef53993d0c80a28a5d41b8966936c761081",
+    "terminal_log.txt": "bfc044c4b0e801aca7f666d76d646cc64e751382a32858ce8e47c5d84ff0b5e0",
+    "run_d1_large_root.sh": "b665ff89ac2d4869260a93acd2bbde835f67995260ed343f8e0efb7537e4394f"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "plan": [
+    {
+      "phase": "certify",
+      "of": 60,
+      "unit": "cases"
+    }
+  ],
+  "brief": {
+    "question": "Do independently reconstructed physical polynomials support both original integer-tail branches?",
+    "healthy": "The run certifies 60 fixed cases including all signed comparisons and strict failure at the predecessor.",
+    "worth_a_flag": "Any exact coefficient mismatch or nonpositive leading comparison coefficient is evidence to inspect."
+  }
+}

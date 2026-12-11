@@ -1,0 +1,72 @@
+{
+  "run_id": "0ebe5e29-3cd5-4df2-b2a6-c13625bfc33b",
+  "experiment_id": "5755efc8-9ca8-4ee0-8982-0eeabd45995e",
+  "run_commit": "7017c91fb7ac581386f09dc4f543ae949dfbaed1",
+  "command": "python -I -B research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/check_fock_budget.py",
+  "replay": "python -I -B check_fock_budget.py",
+  "handoff_commit": "be1fcf35bd4236b2c1d756640f62496463edfc7b",
+  "handoff_zip_sha256": "ed7f81d58d4df0cf91888e045d5dfab4c3666c881c1c53821b03f87bfa5513ae",
+  "physical_input": {
+    "path": "../cobalt_fock_budget_v01/method_v01.md",
+    "sha256": "a3fcbd78b0496c200b62110c3c59a236edd06398e21e96dd40456fdadb3cf512"
+  },
+  "workload": {
+    "degrees": [
+      7,
+      11,
+      15
+    ],
+    "reflections": [
+      "cosine",
+      "sine"
+    ],
+    "source_cutoffs": [
+      "half",
+      "full"
+    ],
+    "weight_taylor_order": 24,
+    "systems": 6,
+    "spectral_intervals": 12,
+    "actual_weight_intervals": 12
+  },
+  "files": {
+    "check_fock_budget.py": {
+      "sha256": "700c7408b3a61e2e3e69725304af2ec12a4663f70c1e6257040a5e2a5a35b33c",
+      "bytes": 12113,
+      "commit_path": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/check_fock_budget.py"
+    },
+    "check_source_gain.py": {
+      "sha256": "0172764c45fde99eb7f4cb86f7883f1532fcc147d8c33ad8700f8b2fa0ed4393",
+      "bytes": 6395,
+      "commit_path": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/check_source_gain.py"
+    },
+    "check_transfer_norm.py": {
+      "sha256": "5cf249853efa7e270615f74e24f7f8ff2b90c754344893e18756bef362039316",
+      "bytes": 7369,
+      "commit_path": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/check_transfer_norm.py"
+    },
+    "run_q1_fock_budget.sh": {
+      "sha256": "18b663c31ba248c0c08e1aafade6505e4b8c37529e86f6c77d158f1849f4aa1d",
+      "bytes": 86,
+      "commit_path": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/run_q1_fock_budget.sh"
+    },
+    "source_gain_plan.json": {
+      "sha256": "0be8be40cf60b8d96c54fdf0fe1494a7bd9974b959f72a83917b92cded96d9ab",
+      "bytes": 497,
+      "commit_path": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/source_gain_plan.json"
+    },
+    "source_gain_view.xml": {
+      "sha256": "a7e36315ca1905c97c322fd3721294793d0be09ae5b3315b81deb6ad7f689f4b",
+      "bytes": 1126,
+      "commit_path": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/source_gain_view.xml"
+    },
+    "terminal_log.txt": {
+      "sha256": "d4a2e484faa14b44294048a3e65647327f6a636bc8c9b55530942c95cd2f70c3",
+      "bytes": 10014
+    },
+    "README.md": {
+      "sha256": "efab65727bd35634491e9a014f3727232a6293514361d88090dad23e50bbbf99",
+      "bytes": 4253
+    }
+  }
+}

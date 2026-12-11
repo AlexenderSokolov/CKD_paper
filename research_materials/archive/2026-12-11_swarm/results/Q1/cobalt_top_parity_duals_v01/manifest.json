@@ -1,0 +1,78 @@
+{
+  "run_id": "12e50d2a-e328-42a3-8ba0-38e9272a3ee4",
+  "experiment_id": "c4037daf-7899-4c23-b1db-320222fcf595",
+  "run_commit": "ccec6cfb0cdc6b2fea688da472b4e597558318cb",
+  "command": "python -I -B research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/check_fock_budget.py",
+  "replay": "python -I -B check_fock_budget.py",
+  "workload": {
+    "degrees": [
+      31,
+      63,
+      127
+    ],
+    "parity_blocks": [
+      "00",
+      "01",
+      "10",
+      "11"
+    ],
+    "dual_probes": 60,
+    "corners": 12,
+    "weight_taylor_order": 96
+  },
+  "inputs_sha256": {
+    "../director_four_parity_gram_v01.md": "8c03da6f0d97588014b9e88d6387d4b0f654a5a47dedc88349d5384644ffe699",
+    "../director_four_parity_gram_v02.md": "a7f91b95b143b1b251cd1be1c29b19a6bd7603e4e36f5d278c9b23f80bb7e83a",
+    "../four_parity_gram_scope_review_v02.md": "0ad1809fc178c0d2ac41e0a59f5ade565bcc9bd44683f76dee2eaf0a5441eed0",
+    "../cobalt_fock_budget_v01/method_v01.md": "a3fcbd78b0496c200b62110c3c59a236edd06398e21e96dd40456fdadb3cf512"
+  },
+  "files": {
+    "check_fock_budget.py": {
+      "sha256": "aa61c5467cf53db2aaadb46ff478030e2b1a2bff9afcabae70e4c2ca3480fa25",
+      "bytes": 12118,
+      "commit_path": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/check_fock_budget.py"
+    },
+    "check_top_parity_duals.py": {
+      "sha256": "6a7e3b9069af2535711b9078903d22ac1e0da126fd88188aee80cd93589b9841",
+      "bytes": 7392,
+      "commit_path": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/check_top_parity_duals.py"
+    },
+    "check_transfer_norm.py": {
+      "sha256": "30647b0b2c433a0893cf50855aa9ef96c1d8520f1d17d7695bffc2abd49b99b7",
+      "bytes": 7506,
+      "commit_path": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/check_transfer_norm.py"
+    },
+    "run_q1_fock_budget.sh": {
+      "sha256": "18b663c31ba248c0c08e1aafade6505e4b8c37529e86f6c77d158f1849f4aa1d",
+      "bytes": 86,
+      "commit_path": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/run_q1_fock_budget.sh"
+    },
+    "top_parity_duals_plan.json": {
+      "sha256": "6a4c3e655a182cd9385fce40fc7dec5c12bd3c8925985f46ba2628dcd60bf014",
+      "bytes": 497,
+      "commit_path": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/top_parity_duals_plan.json"
+    },
+    "top_parity_duals_view.xml": {
+      "sha256": "70563a8054cb8d02fd9a16e65b408ba87b218aff649b21673d17aa8fdba67768",
+      "bytes": 1257,
+      "commit_path": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/top_parity_duals_view.xml"
+    },
+    "top_parity_duals.md": {
+      "sha256": "1fb9fa0d5b9e038bec2e8c6c042468fe9b06543a4f1d13919103efb3e5df9faf",
+      "bytes": 2886,
+      "commit_path": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/top_parity_duals.md"
+    },
+    "README.md": {
+      "sha256": "3bf6e9ab807cb74a5f1dcc1a40e8753d897448b97e1df43dbada5fd1c1c3da50",
+      "bytes": 2397
+    },
+    "positive_domination_v01.md": {
+      "sha256": "d4c1393185f922dbb3e46713bec55e95d5ded3845db6db13bb0325af963d8e43",
+      "bytes": 2724
+    },
+    "terminal_log.txt": {
+      "sha256": "f4b808e2cea750c028abe71c91e59e56286957ba2753984a0b2e4d40d08d3130",
+      "bytes": 60990
+    }
+  }
+}

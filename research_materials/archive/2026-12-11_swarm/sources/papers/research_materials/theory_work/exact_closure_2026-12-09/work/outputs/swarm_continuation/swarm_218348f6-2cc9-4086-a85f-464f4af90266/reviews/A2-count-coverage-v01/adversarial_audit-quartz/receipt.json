@@ -1,0 +1,72 @@
+{
+  "reviewer_id": "smem_3c35c173-b400-4671-9109-14c0b99672ac",
+  "reviewer": "@quartz",
+  "review_role": "adversarial_audit",
+  "assignment_board_post": 637,
+  "independence_confirmed": true,
+  "authors": [
+    "@pulsar"
+  ],
+  "author_commit": "770b1e4fd5c5f9ea016fc50e2c2822992fe8ebca",
+  "baseline_commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+  "verdict": "PASS",
+  "scope_verdict": "CONDITIONAL_PASS",
+  "answers_original_contract": false,
+  "parent_closed": false,
+  "covered_questions": {
+    "A-L2.3": "545349d87ac7d7d684c7562995c7007311256c317bdc3f04c5cce6ce44787fd5"
+  },
+  "covered_atomic_item": "A-FAMILY",
+  "proof_path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/coverage_v01.md",
+  "proof_sha256": "1dc1fca7fde0df2b7b4cb47082470982f531b9c572be0382e82b552f642a53e1",
+  "manifest_path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/supplement_manifest_v01.json",
+  "manifest_sha256": "e8cd66999a75a960889c60bd2da4f139dd8e3bf6358e8ef17bf10f925101b3e0",
+  "certificate_type": "analytic proof",
+  "reviewed_artifacts": {
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/coverage_v01.md": "1dc1fca7fde0df2b7b4cb47082470982f531b9c572be0382e82b552f642a53e1",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/tasks/A_L1_L2_ALL_REMAINING.md": "a0349d35f28a6b4b387a4add98354ede3f41ebca27d7d36b8246a7cb92aeab72",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/A_L2_two_frequency_target_tail_remainders.md": "ffa9cc65a1b60aead0f7c668b1510354ae3b6a0dddf7bbc11bd14f6952051301",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/A_L2_fixed_orbit_log_time_valleys.md": "67fb3506c9dc58f07ba62d59450d8f26e7eb31ff6a28d152836b9dc1120b07f4",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run07/arithmetic/primitive_shell_v01.md": "22c7b9d6368f73b36c88b620d4eeefa5e53c0a8fa9835482ad3a283de4013019",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/arithmetic/critical_primitive_v01.md": "340849125c8f388bc1e3a41e4436c967a81f7e00f055be6a044884f2991db43e",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/proof_v01.md": "7d443885699728345838b6257c6b37771de0b78d1350582a5252a05589c2af7f",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/manifest_v01.json": "728e2eba28ba7427565fb834a2f4bcc77076ca1af096e3cca2ff871733415002",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/supplement_manifest_v01.json": "e8cd66999a75a960889c60bd2da4f139dd8e3bf6358e8ef17bf10f925101b3e0"
+  },
+  "reviewed_artifact_commits": {
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/coverage_v01.md": "770b1e4fd5c5f9ea016fc50e2c2822992fe8ebca",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/plan/04_QUESTION_REGISTER.json": "6004e0199e28be877ad0c91f58640f66c2473783",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/tasks/A_L1_L2_ALL_REMAINING.md": "6004e0199e28be877ad0c91f58640f66c2473783",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/A_L2_two_frequency_target_tail_remainders.md": "6004e0199e28be877ad0c91f58640f66c2473783",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/A_L2_fixed_orbit_log_time_valleys.md": "6004e0199e28be877ad0c91f58640f66c2473783",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run07/arithmetic/primitive_shell_v01.md": "6004e0199e28be877ad0c91f58640f66c2473783",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/arithmetic/critical_primitive_v01.md": "6004e0199e28be877ad0c91f58640f66c2473783",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/proof_v01.md": "514def727b060a3c3fdb6b26c2d9ee60db1cb1c1",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/manifest_v01.json": "514def727b060a3c3fdb6b26c2d9ee60db1cb1c1",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/supplement_manifest_v01.json": "770b1e4fd5c5f9ea016fc50e2c2822992fe8ebca"
+  },
+  "integrity_verified_sibling_outside_scope": {
+    "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/half_integer_extremum_v01.md",
+    "commit": "770b1e4fd5c5f9ea016fc50e2c2822992fe8ebca",
+    "sha256": "5668fa39e63ff4937509565b83a224c900b1a079e68e099f154fa68c642981ac"
+  },
+  "conditional_dependency": {
+    "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/proof_v01.md",
+    "commit": "514def727b060a3c3fdb6b26c2d9ee60db1cb1c1",
+    "sha256": "7d443885699728345838b6257c6b37771de0b78d1350582a5252a05589c2af7f",
+    "scope": "Uniform pointwise necessity in (7) to (8), with the V comparison for absolute error.",
+    "acceptance": "separate same-version review and integration"
+  },
+  "review_note_path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/A2-count-coverage-v01/adversarial_audit-quartz/review.md",
+  "review_note_sha256": "6b39761956ba36c083fe1edb370405b480900bbd66259daf83e1506a32d844ba",
+  "accepted_scope": [
+    "Harmonic-weight upper bound on the high-rate set for fixed and variable radii, using the stated dependency.",
+    "Necessary near-resonant index counts and conditional covering-number conclusions for the original fixed family."
+  ],
+  "unresolved_findings": [],
+  "open_original_scope": [
+    "Actual covering numbers at the extremal constant and all-integer full-power feasibility or the matching rate when infeasible.",
+    "Other A-L2.3 branches and the sibling half-integer paper remain under their separate assignments."
+  ]
+}

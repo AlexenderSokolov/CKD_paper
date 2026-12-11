@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "task": "M1",
+  "scope": "M-CONTINUOUS-COVARIANCE / finite auxiliary check",
+  "authors": [
+    {
+      "handle": "@quartz",
+      "member_id": "smem_3c35c173-b400-4671-9109-14c0b99672ac"
+    }
+  ],
+  "handoff_commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+  "original_question_hashes": {
+    "B3.3-universal": "3d003ec22cbfb9d3a729f3c676b6c9029aac6f397fbe7f35bca73ed201190ae1",
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4"
+  },
+  "original_contract_completion": false,
+  "run": {
+    "id": "b7496c66-a28f-4d71-bdd1-7d92a5e62ac8",
+    "experiment_id": "649afffc-1a63-4876-8e6a-c26e2eb55c4e",
+    "source_commit": "6377b2ae1c1b61c631bf5d458f904f93630fde85",
+    "log_sha256": "c1a6ce54758522bbf270277e9e710dc10db78358b77bd642b95408109d241c06",
+    "command": "python -B .work/ckd08-quartz-terminal-covariance/check.py",
+    "certificate_extraction": "Final log JSON block with LF line endings"
+  },
+  "dependencies": [
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/provenance/original_pending_questions.json",
+      "sha256": "2e1c2676181e4d86bdba150588bb5444fb8056ac7d9d123dcf26ddb7378a3d67"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bjoint_completion/covariance_obstruction_v01.md",
+      "sha256": "05802242b57bc62de8d8cb46daa09c651911b128c5d6afe24d821ac92fe15106"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bjoint_completion/continuous_depth_interface_v02.md",
+      "sha256": "d943bb9418d292b146b0cd277fb41906107c85fae240350f58b8b708af673c18"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/integration/scope_audit.md",
+      "sha256": "8146e90ffcc61ad4df0487f78bd8c0abc5670e0aa8118f672026e65a99e0ffd2"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/joint/finite_drive_v01.md",
+      "sha256": "4923c1b96a6d141e2948855b8e7a645be3199bf3de1eefc519ed794e97e71437"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/resonant/ideal_localization_v01.md",
+      "sha256": "e409e7f032d32dfe322f373beec7b6d60c4a1d7b04ecde41f90a77733a243382"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/B_JOINT_LYAPUNOV_FACTORIZATION_ACCEPTANCE_v01.json",
+      "sha256": "f687a21a470f2b7d50eb95549b21a70a42aa5dd5c8ee3d60d1930a733a497966"
+    },
+    {
+      "commit": "6377b2ae1c1b61c631bf5d458f904f93630fde85",
+      "path": ".work/ckd08-quartz-terminal-covariance/check.py",
+      "sha256": "f721de3c9c30bb4d1d828d2aeb0bca65598a086c3d3beb53b6d388eb005e0131"
+    },
+    {
+      "commit": "6377b2ae1c1b61c631bf5d458f904f93630fde85",
+      "path": ".work/ckd08-quartz-terminal-covariance/plan.json",
+      "sha256": "17844e3f12ed9020ae853aa289c340ecc0ce90e1c025323991dd07347fdcaa63"
+    }
+  ],
+  "packet": [
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/M1/gap_analysis.md",
+      "sha256": "1b004e00a91277f214f344a4679a5c708e62e0dba6310c3bd34a16ef39001067"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/M1/progress.md",
+      "sha256": "aac3f22211f1c161217e7b686f45835a3d397a5efd2e047ab527ab7c9601f589"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/M1/checks/covariance_points_v01.json",
+      "sha256": "91edeaa146cf01fa50a66645adfa0c70bb49314b2342d9f8ee570e891171ee93"
+    }
+  ],
+  "covered_finite_prefixes": [
+    12,
+    24,
+    48
+  ],
+  "covered_continuous_depths": [
+    "0",
+    "1/4",
+    "1",
+    "4",
+    "16",
+    "32"
+  ]
+}

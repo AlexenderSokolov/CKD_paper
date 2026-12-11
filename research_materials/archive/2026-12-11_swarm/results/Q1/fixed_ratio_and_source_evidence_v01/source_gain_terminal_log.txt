@@ -1,0 +1,55 @@
+Actual Q1 source operator. Odd degrees=(7, 11, 15); Taylor order=24.
+::orx:: {"phase": "kernel-coefficients", "step": 0, "of": 15, "unit": "degrees"}
+::orx:: {"step": 1}
+::orx:: {"step": 2}
+::orx:: {"step": 3}
+::orx:: {"step": 4}
+::orx:: {"step": 5}
+::orx:: {"step": 6}
+::orx:: {"step": 7}
+::orx:: {"step": 8}
+::orx:: {"step": 9}
+::orx:: {"step": 10}
+::orx:: {"step": 11}
+::orx:: {"step": 12}
+::orx:: {"step": 13}
+::orx:: {"step": 14}
+::orx:: {"step": 15}
+::orx:: {"phase": "source-gains", "step": 0, "of": 6, "unit": "sector systems"}
+Solving the half and full source blocks for n=7, cosine.
+{"degree": 7, "source_degree": 3, "sector": "cosine", "cutoff": "half", "input_dimension": 5, "case": "cosine half", "gain_lower": "2.0151193522302E+0", "gain_upper": "2.0350008261891E+0", "quarter_ratio_upper": "2.4152214427272E-1", "physical_lower": "1.7272599919756E+0", "physical_upper": "1.7272599919757E+0", "weight_error_upper": "1.6564197182898E-20"}
+::orx:: {"row": "source", "m": {"degree": 7, "source_degree": 3, "sector": "cosine", "cutoff": "half", "input_dimension": 5, "case": "cosine half", "gain_lower": 2.01511935223023, "gain_upper": 2.035000826189036, "quarter_ratio_upper": 0.24152214427271454, "physical_lower": 1.7272599919756837, "physical_upper": 1.7272599919756837, "weight_error_upper": 1.656419718289739e-20}}
+{"degree": 7, "source_degree": 7, "sector": "cosine", "cutoff": "full", "input_dimension": 25, "case": "cosine full", "gain_lower": "3.8893715428821E+0", "gain_upper": "3.9269807038808E+0", "quarter_ratio_upper": "4.6606998282897E-1", "physical_lower": "1.9927164529917E+0", "physical_upper": "1.9927164529918E+0", "weight_error_upper": "3.1964253712039E-20"}
+::orx:: {"row": "source", "m": {"degree": 7, "source_degree": 7, "sector": "cosine", "cutoff": "full", "input_dimension": 25, "case": "cosine full", "gain_lower": 3.8893715428821913, "gain_upper": 3.926980703880743, "quarter_ratio_upper": 0.46606998282896367, "physical_lower": 1.99271645299176, "physical_upper": 1.99271645299176, "weight_error_upper": 3.1964253712038256e-20}}
+::orx:: {"step": 1}
+Solving the half and full source blocks for n=7, sine.
+{"degree": 7, "source_degree": 3, "sector": "sine", "cutoff": "half", "input_dimension": 5, "case": "sine half", "gain_lower": "1.8917426845030E+0", "gain_upper": "1.9026554175103E+0", "quarter_ratio_upper": "2.2581485488129E-1", "physical_lower": "1.3414387245236E+0", "physical_upper": "1.3414387245237E+0", "weight_error_upper": "1.5486951701031E-20"}
+::orx:: {"row": "source", "m": {"degree": 7, "source_degree": 3, "sector": "sine", "cutoff": "half", "input_dimension": 5, "case": "sine half", "gain_lower": 1.891742684503084, "gain_upper": 1.9026554175102486, "quarter_ratio_upper": 0.22581485488128497, "physical_lower": 1.341438724523693, "physical_upper": 1.341438724523693, "weight_error_upper": 1.548695170103097e-20}}
+{"degree": 7, "source_degree": 7, "sector": "sine", "cutoff": "full", "input_dimension": 25, "case": "sine full", "gain_lower": "3.7423690066536E+0", "gain_upper": "3.7883398061975E+0", "quarter_ratio_upper": "4.4961551929194E-1", "physical_lower": "1.5587306662475E+0", "physical_upper": "1.5587306662476E+0", "weight_error_upper": "3.0835765144720E-20"}
+::orx:: {"row": "source", "m": {"degree": 7, "source_degree": 7, "sector": "sine", "cutoff": "full", "input_dimension": 25, "case": "sine full", "gain_lower": 3.742369006653615, "gain_upper": 3.7883398061974995, "quarter_ratio_upper": 0.4496155192919349, "physical_lower": 1.5587306662475444, "physical_upper": 1.5587306662475444, "weight_error_upper": 3.083576514471921e-20}}
+::orx:: {"step": 2}
+Solving the half and full source blocks for n=11, cosine.
+{"degree": 11, "source_degree": 5, "sector": "cosine", "cutoff": "half", "input_dimension": 13, "case": "cosine half", "gain_lower": "7.6736676406354E+0", "gain_upper": "7.7853622036649E+0", "quarter_ratio_upper": "9.7946719040143E-2", "physical_lower": "1.9643707962423E+0", "physical_upper": "1.9643707962424E+0", "weight_error_upper": "6.3370133821165E-20"}
+::orx:: {"row": "source", "m": {"degree": 11, "source_degree": 5, "sector": "cosine", "cutoff": "half", "input_dimension": 13, "case": "cosine half", "gain_lower": 7.673667640635444, "gain_upper": 7.785362203664804, "quarter_ratio_upper": 0.09794671904014278, "physical_lower": 1.9643707962423869, "physical_upper": 1.9643707962423869, "weight_error_upper": 6.337013382116492e-20}}
+{"degree": 11, "source_degree": 11, "sector": "cosine", "cutoff": "full", "input_dimension": 61, "case": "cosine full", "gain_lower": "6.1091510152142E+0", "gain_upper": "6.2751917537839E+0", "quarter_ratio_upper": "7.8947443619459E-2", "physical_lower": "1.9944364709401E+0", "physical_upper": "1.9944364709402E+0", "weight_error_upper": "5.1077872909184E-20"}
+::orx:: {"row": "source", "m": {"degree": 11, "source_degree": 11, "sector": "cosine", "cutoff": "full", "input_dimension": 61, "case": "cosine full", "gain_lower": 6.109151015214267, "gain_upper": 6.275191753783867, "quarter_ratio_upper": 0.07894744361945837, "physical_lower": 1.99443647094019, "physical_upper": 1.99443647094019, "weight_error_upper": 5.107787290918383e-20}}
+::orx:: {"step": 3}
+Solving the half and full source blocks for n=11, sine.
+{"degree": 11, "source_degree": 5, "sector": "sine", "cutoff": "half", "input_dimension": 13, "case": "sine half", "gain_lower": "7.4684307866526E+0", "gain_upper": "7.5616500701858E+0", "quarter_ratio_upper": "9.5132223206741E-2", "physical_lower": "1.5329402525425E+0", "physical_upper": "1.5329402525426E+0", "weight_error_upper": "6.1549195056196E-20"}
+::orx:: {"row": "source", "m": {"degree": 11, "source_degree": 5, "sector": "sine", "cutoff": "half", "input_dimension": 13, "case": "sine half", "gain_lower": 7.468430786652618, "gain_upper": 7.561650070185796, "quarter_ratio_upper": 0.09513222320674086, "physical_lower": 1.532940252542589, "physical_upper": 1.532940252542589, "weight_error_upper": 6.154919505619524e-20}}
+{"degree": 11, "source_degree": 11, "sector": "sine", "cutoff": "full", "input_dimension": 61, "case": "sine full", "gain_lower": "5.8936254424185E+0", "gain_upper": "6.0437916599793E+0", "quarter_ratio_upper": "7.6036226468499E-2", "physical_lower": "1.5606539393646E+0", "physical_upper": "1.5606539393647E+0", "weight_error_upper": "4.9194356827720E-20"}
+::orx:: {"row": "source", "m": {"degree": 11, "source_degree": 11, "sector": "sine", "cutoff": "full", "input_dimension": 61, "case": "sine full", "gain_lower": 5.893625442418577, "gain_upper": 6.043791659979216, "quarter_ratio_upper": 0.07603622646849809, "physical_lower": 1.5606539393646839, "physical_upper": 1.5606539393646839, "weight_error_upper": 4.919435682771903e-20}}
+::orx:: {"step": 4}
+Solving the half and full source blocks for n=15, cosine.
+{"degree": 15, "source_degree": 7, "sector": "cosine", "cutoff": "half", "input_dimension": 25, "case": "cosine half", "gain_lower": "3.0081504717758E+1", "gain_upper": "3.0637701333289E+1", "quarter_ratio_upper": "2.8650438639435E-2", "physical_lower": "2.0188128982764E+0", "physical_upper": "2.0188128982765E+0", "weight_error_upper": "2.4938020642758E-19"}
+::orx:: {"row": "source", "m": {"degree": 15, "source_degree": 7, "sector": "cosine", "cutoff": "half", "input_dimension": 25, "case": "cosine half", "gain_lower": 30.081504717758804, "gain_upper": 30.637701333288167, "quarter_ratio_upper": 0.028650438639434898, "physical_lower": 2.018812898276466, "physical_upper": 2.018812898276466, "weight_error_upper": 2.4938020642757307e-19}}
+{"degree": 15, "source_degree": 15, "sector": "cosine", "cutoff": "full", "input_dimension": 113, "case": "cosine full", "gain_lower": "2.3390210748746E+1", "gain_upper": "2.3395935261786E+1", "quarter_ratio_upper": "2.1878397479569E-2", "physical_lower": "1.9944361698698E+0", "physical_upper": "1.9944361698699E+0", "weight_error_upper": "1.9043475558694E-19"}
+::orx:: {"row": "source", "m": {"degree": 15, "source_degree": 15, "sector": "cosine", "cutoff": "full", "input_dimension": 113, "case": "cosine full", "gain_lower": 23.390210748746853, "gain_upper": 23.395935261785368, "quarter_ratio_upper": 0.021878397479568126, "physical_lower": 1.9944361698698643, "physical_upper": 1.9944361698698643, "weight_error_upper": 1.9043475558693258e-19}}
+::orx:: {"step": 5}
+Solving the half and full source blocks for n=15, sine.
+{"degree": 15, "source_degree": 7, "sector": "sine", "cutoff": "half", "input_dimension": 25, "case": "sine half", "gain_lower": "2.9649740267992E+1", "gain_upper": "3.0177001224418E+1", "quarter_ratio_upper": "2.8219621064162E-2", "physical_lower": "1.5896719106985E+0", "physical_upper": "1.5896719106986E+0", "weight_error_upper": "2.4563026817335E-19"}
+::orx:: {"row": "source", "m": {"degree": 15, "source_degree": 7, "sector": "sine", "cutoff": "half", "input_dimension": 25, "case": "sine half", "gain_lower": 29.64974026799202, "gain_upper": 30.177001224417797, "quarter_ratio_upper": 0.02821962106416105, "physical_lower": 1.5896719106985802, "physical_upper": 1.5896719106985802, "weight_error_upper": 2.4563026817334543e-19}}
+{"degree": 15, "source_degree": 15, "sector": "sine", "cutoff": "full", "input_dimension": 113, "case": "sine full", "gain_lower": "8.5174705868539E+0", "gain_upper": "1.2380641933681E+1", "quarter_ratio_upper": "1.1577592528208E-2", "physical_lower": "1.5606703326977E+0", "physical_upper": "1.5606703326978E+0", "weight_error_upper": "1.0077410859060E-19"}
+::orx:: {"row": "source", "m": {"degree": 15, "source_degree": 15, "sector": "sine", "cutoff": "full", "input_dimension": 113, "case": "sine full", "gain_lower": 8.517470586853948, "gain_upper": 12.380641933680101, "quarter_ratio_upper": 0.011577592528207054, "physical_lower": 1.5606703326977296, "physical_upper": 1.5606703326977296, "weight_error_upper": 1.007741085905954e-19}}
+::orx:: {"step": 6}
+Verified 6 exact systems, with 12 source operator intervals and 12 actual weighted directions.

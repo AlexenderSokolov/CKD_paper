@@ -1,0 +1,10 @@
+{
+  "plan": [
+    {"phase": "subsum-maps", "of": 15, "unit": "subsets"}
+  ],
+  "brief": {
+    "question": "Can a proper conjugate subsum vanish when the deleted square-root-six coefficient is nonzero?",
+    "healthy": "The full projection and every proper subsum kernel match the exact algebraic prediction.",
+    "worth_a_flag": "Any extra degenerate subsum changes the scope of the unit-sum argument."
+  }
+}

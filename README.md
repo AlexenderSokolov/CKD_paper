@@ -1,99 +1,54 @@
 # CKD_paper — 二阶 CKD 与 Transformer
 
-**研究目标：建立二阶 CKD 的数学分析，并用它理解经过训练的 Transformer 如何利用历史预测下一步。**
+**研究目标：建立二阶 CKD 的一般分析理论，说明预测、算子恢复与有限计算分别在什么条件下获得保障。** 原论文、Attention 构造、后续理论、70 份正式训练权重和已完成的分析实验共同保存在本仓库。
 
-当前材料连接原始理论、Attention 构造、70 份正式训练权重及后续冻结模型实验。普通 Transformer 的补充实验已收尾：保留 row(source)，把稳定的部分功能对应和仍有失配的部分一起写清楚。
+## 当前入口 · 2026-12-12
 
-## 当前入口 · 2026-12-10
+**[项目接手](START_HERE.md)** · **[重要成果](research_materials/consolidation_2026-12-12/01_PROJECT_RESULTS.md)** · **[无噪保障](research_materials/consolidation_2026-12-12/02_NOISELESS_GUARANTEES.md)** · **[研究计划](research_materials/consolidation_2026-12-12/03_RESEARCH_PLAN.md)** · **[来源地图](research_materials/consolidation_2026-12-12/04_SOURCE_MAP.md)** · **[Notion 总纲](https://app.notion.com/p/425b41f6f15281afa383d702658bc28f)**
 
-**[OpenResearch Swarm 接手入口](OPENRESEARCH_START_HERE.md)** · **[完整成果和任务包](docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/README.md)** · **[可直接粘贴的启动提示词](docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/05_START_PROMPT.md)** · **[课题总览](docs/CKD_Project_Overview_2026-12-09.md)** · **[完整仓库导航](docs/CKD_Repository_Guide_2026-12-09.md)**
+## 目前的重要结论
 
-Swarm 分发 ZIP 包含当前精确理论目录、全部接手材料和导航。下文历史实验与模型权重路径属于完整 GitHub 仓库，ZIP 使用者可按导航另行读取。
-
-本地精确理论研究因电脑问题中断，当前全部已收存成果与接续说明已解压归档到 [12 月 9 日工作目录](research_materials/theory_work/exact_closure_2026-12-09/)。新 agent 可以直接克隆仓库，继承现有成果，无需上传 ZIP 或恢复旧会话。
-
-62 个冻结原题中，**53 项结构验收通过，剩余 6 项数学问题与 3 项整合工作**。A 为 16/17，B 为 11/16，C 为 21/21，R0 为 5/5，I0 为 0/3。研究状态仍为 **INCOMPLETE**；数学结论按具体正文与审查的条件引用。
-
-**[检查点八的最新结果与审查](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/README.md)**：八份子成果与十六份同版非作者审稿，涵盖 source 高低幂域与全尾深度、matched row 的一般几何接口、固定立方谱包络和临界算术族。完整条件见 [中文报告](docs/CKD_Research_Progress_2026-12-10_Run08.md) 与 [当前精确余项](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/integration/remaining.json)。A3.4、BP.3 等旧已解范围保留；本次交接整理未新增数学验收，原题仍为 53/62。
-
-[原交接基线与证据等级](research_materials/theory_work/exact_closure_2026-12-09/02_STATUS_AND_EVIDENCE.md) · [详细剩余计划](research_materials/theory_work/exact_closure_2026-12-09/03_REMAINING_PLAN.md) · [冻结原题与当前账本](research_materials/theory_work/exact_closure_2026-12-09/work/outputs/CLOSURE_LEDGER.json)。
-
-12 月 7 日的首轮审查、第二轮计划和后续返回成果均按时间保留，路径与对应关系见完整导航。新执行端按当前入口接续，保留原账本，不使用旧首次启动模板重置任务。
-
-## 从这里阅读
-
-| 入口 | 内容 |
+| 问题 | 已有一般条件性保障 |
 | --- | --- |
-| **[当前课题总览](docs/CKD_Project_Overview_2026-12-09.md)** | 研究对象、CKD 协议、L1–L4、深度、实验关系与当前 6+3 余项 |
-| [完整历史导航](docs/CKD_Repository_Guide_2026-12-09.md) | 原论文、全部历史轮次、实验权重、外部审查与最新接续证据 |
-| [此前理论与实验综述](docs/CKD_Research_Overview.md) | 截至 12 月 5 日的数据、模型、实验结果与结论范围 |
-| [完整复现说明](research_materials/REPRODUCE_20261205.md) | 代码、权重、数据、环境、核验命令与早期原始文件缺口 |
-| [整合清单](research_materials/INTEGRATION_MANIFEST_20261205.json) | 逐文件来源、字节数、SHA-256 与兼容路径 |
-| [原始实验](runs/route_a/README.md) | M1/M2/M3/R1、正式训练与评测 |
-| [理论补强](research_materials/theory_work/2026-11-30/00_overview.md) | 目标、恢复、深度、浮点与噪声 |
-| [两份完整理论研究报告](research_materials/external_reviews/2026-12-06/README.md) | Gemini 原始 Word 与逐项数学审查全文；最新取舍与计划链接 |
-| [后续诊断](research_materials/reviews/2026-12-05/CKD_Next_Results_Review_2026-11-30.md) | N0–N7 的实质结果和复核修订 |
-| [普通模型结果](research_materials/reviews/2026-12-05/CKD_Ordinary_Results_Analysis_2026-12-05.md) | 历史、当前输入与交互响应 |
-| [归一化收尾](research_materials/reviews/2026-12-05/CKD_Closeout_Report_2026-12-05.md) | 独立确认面板、有限步命题与关闭决定 |
-| [Notion 研究总纲](https://app.notion.com/p/425b41f6f15281afa383d702658bc28f) | 按八章组织的阅读版；访问权限由 Notion 单独管理 |
+| 目标与共同结构 | 有效目标和归一化机制、共享二阶几何充要系统族、统一目标范数与预测预算 |
+| **L1 预测** | source 能量恒等式；自核有界时绝对预测误差趋零及平均平方误差界 |
+| **L2 可见恢复** | 静态／动态分解；实际度量守恒的有限维轨道有可见恢复与条件定量率 |
+| **L3 完整恢复** | 独立单行重启下，目标覆盖是完整恢复的充要条件，给几乎必然与均方收敛 |
+| **L4 恢复速度** | 一般样本／目标谱条件与有界椭球混合分布族的完整均方率和标签数 |
+| 精确求解与深度 | 固定前缀步长条件、source 有限终止、一类一般紧致有限频系统的充分联合深度 |
+| 稳定性 | 在线误差与初始化稳定、逐层缺陷传播、指定实现的有限精度分析 |
 
-![研究地图](docs/figures/ckd_research_map.png)
+下一步整合上述理论进入论文，补齐统一误差传播与计算精度保障，再按过程创新、观测误差、输入表征误差和舍入误差开展含噪扩展。详细假设、公式、原证明和拟交付结果见当前文档。
 
-## 当前结论
+特定周期、固定根式频率、算术端点和低谷材料作为历史成果保存，停止继续研究。原 53/62 统计及旧计划用于追溯当时的任务。
 
-理论已经明确 CKD 的有效目标、预测预算、恢复条件与有限计算边界，并给出符合条件的 Attention 实现。普通 raw Transformer 在两批独立系统上的历史响应，与固定 CKD 参照的相对误差为 0.427、0.412，方向余弦为 0.909、0.914。当前输入与交互仍有明显偏差，完整内部算法对应保持开放。
+## 已有实验与分析
 
-最新实验只改变 CKD 的源能量校正。row(raw) 在新面板上使历史响应误差增加 25.1%，其他主要响应也变差，因此保留 row(source)。应用实验进入研究材料整理、论文写作与作者审阅；CKD 的无噪精确理论按上述新计划继续推进。
+普通 Transformer 的补充实验已收尾。两批各 32 个独立系统的历史响应与 CKD 参照相对误差为 0.4275、0.4116，方向余弦为 0.9093、0.9143。新的归一化对照支持保留 row(source)。这些结果用于分析 CKD 与训练后模型的功能对应及其条件。
 
-## 复核已保存结果
+| 材料 | 入口 |
+| --- | --- |
+| 原论文源码与导入来源 | [paper](paper/)、[导入清单](paper/SOURCE_IMPORT_MANIFEST.json) |
+| 原 M1/M2/M3/R1 与正式训练 | [原始实验](runs/route_a/README.md) |
+| 代码、70 份权重及数据来源 | [完整复现索引](research_materials/REPRODUCE_20261205.md) |
+| 已有实验章节与数值 | [实验分析文稿](research_materials/reviews/2026-12-05/CKD_Paper_Experiment_Section_2026-12-05.md) |
+| 早期四轮、11 月 30 日理论及后续证明 | [阶段来源地图](research_materials/consolidation_2026-12-12/04_SOURCE_MAP.md) |
+| 最新暂停包与原文件对应 | [归档说明](research_materials/archive/2026-12-11_swarm/README_ARCHIVE.md)、[603 项映射](research_materials/consolidation_2026-12-12/pause_source_map.csv) |
+| 外部报告及逐条审查 | [12 月 6 日报告](research_materials/external_reviews/2026-12-06/README.md)、[12 月 11 日报告](research_materials/external_reviews/2026-12-11/README.md) |
+| 历史完整仓库导航 | [2026-12-09 导航](docs/CKD_Repository_Guide_2026-12-09.md) |
 
-```bash
-OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 experiments/ckd_archive_20261205/verify_archive.py
-```
+## 如何继续
 
-这条命令核对文件、70 份冻结权重与锁定参数，重放已有端点并复算汇总。它不训练网络或增加实验样本。所需依赖、符号链接要求及原始训练大文件的保存范围见复现说明。
+接手研究读 [START_HERE](START_HERE.md)；使用 OpenResearch 读 [研究指令](OPENRESEARCH_START_HERE.md)。后续每项命题围绕一般系统或分布类，说明对象、条件、结论、证明、参数依赖和论文位置。实验在理论问题明确后用于分析。
 
-## 稿件与发布状态
+## 目录
 
-稿件尚未发表，目标为 ICML 2027。仓库当前公开；研究负责人于 2026 年 12 月 5 日授权归档当时的代码、数据和结果，并于 2026 年 12 月 9 日再次明确同意将本次完整接续材料上传到现有公开的 AlexenderSokolov/CKD_paper 仓库。此次授权覆盖当前成果整理与在线接续。研究材料中的已核验命题与论文正式采用分开管理，主要数学主张的定稿仍由作者及数学合作者审定。
+- `paper/`：原始 LaTeX、文献和论文数据，以及已单独记录的稿件修订。
+- `research_materials/consolidation_2026-12-12/`：当前成果、无噪保障、计划和来源索引。
+- `research_materials/theory/`：按主题组织的早期理论。
+- `research_materials/theory_work/`：后续完整证明和复核。
+- `research_materials/archive/`：历史轮次与最新科研原件。
+- `research_materials/reviews/`：实验、外部报告和理论分析。
+- `experiments/`、`runs/`、`research_notes/`：既有实验代码、权重、结果与原运行布局。
 
-原始稿件与历史版本保持可追溯。归档不将研究结论自动写成已被作者采纳的论文定理。
-
-## Author source
-
-- The 10 original LaTeX/Bib/CSV files were imported **byte-for-byte unchanged** from `Final_version_for_CKD （论文源码）.zip` on 2026-11-24. The import manifest and Git history preserve that baseline; the current main TeX also includes later title/PDF-metadata maintenance described in `paper/BUILD_PREFLIGHT_2026-11-25.md`.
-- `paper/SOURCE_IMPORT_MANIFEST.json` records the input archive SHA-256 and each file's hash. Git blobs were independently checked against original local `git hash-object` values.
-- The archive contains no Python script that generated the CSVs.
-- The original main `.tex` contained an extra line break after its title. The separate 2026-11-25 maintenance documented in `paper/BUILD_PREFLIGHT_2026-11-25.md` already repaired it; the original snapshot remains reachable.
-
-## Collaboration workflow
-
-1. The new Swarm opens this repository and reads `OPENRESEARCH_START_HERE.md`, the current handoff plan and its linked task cards. Historical repository guidance remains in `START_HERE.md`.
-2. It verifies the imported evidence and continues the 6 open mathematical questions plus 3 final-integration questions, using the current 53/62 ledger.
-3. New Swarm results, certificates, reviews and runtime records are versioned under `work/outputs/swarm_continuation/{run_id}/` in the exact theory package. Original reviewed evidence remains traceable.
-4. Research acceptance, coauthor approval and manuscript integration remain separate states. Substantive changes to `paper/` are reviewed separately.
-5. Results are returned through a dedicated research branch and a self-contained report. The original I0 contract also requires a reproducible complete ZIP and a delivery receipt outside that ZIP, with final synchronization and runtime closure recorded separately.
-
-The earlier offline DeepSeek ZIP workflow is preserved in [the previous workflow](docs/history/WORKFLOW_pre_continuation_20261209.md). The user's current instruction authorizes repository-based online continuation.
-
-## Directories
-
-- `paper/`: original LaTeX/Bib/CSV and adopted revisions (with distinct commits and audit trail)
-- `agent_tasks/`: internal task definitions
-- `docs/WORKFLOW.md`: operational policy
-- `docs/RESEARCH_LEDGER.md`: current task status
-- `research_materials/archive/round-XX/`: historical agent outputs and provenance
-- `research_materials/theory_work/exact_closure_2026-12-09/`: complete current continuation workspace
-- `experiments/`: completed experiment code and configuration
-- `runs/`: original experiment reports, metrics and frozen weights
-- `research_materials/`: checked theory, later experiment data, analysis and provenance
-- `research_notes/`: frozen pilot and closeout experiments with their original reproducible layout
-
-## Scope
-
-Finite-order linear recurrences; state lifting vs. CKD fixed-point semantics; source and row normalization; shared two-lag geometry; and prediction vs. operator recovery. Avoid unrelated architecture excursions and unverified performance claims.
-
-The pre-integration README is retained at [docs/history/README_pre_integration_20261205.md](docs/history/README_pre_integration_20261205.md). Historical confidentiality language there records the previous workflow; current publication scope is specified above.
-
-
-The README before this handoff is preserved at [docs/history/README_pre_continuation_20261209.md](docs/history/README_pre_continuation_20261209.md).
+本次整理前的入口及其旧研究安排保存在 [previous_entrypoints](research_materials/consolidation_2026-12-12/previous_entrypoints/)。原始源码与既有受审证明保持来源可追溯。

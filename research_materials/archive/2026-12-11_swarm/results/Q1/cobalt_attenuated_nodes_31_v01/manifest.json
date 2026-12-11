@@ -1,0 +1,83 @@
+{
+  "run_id": "d26422f5-5b8a-4e8d-9ced-ae7c6ae1adaf",
+  "experiment_id": "75540cc7-6339-4636-b725-11bda46d0b3e",
+  "run_commit": "8b144ab2271c3927fc70f641db9a78ffe166d3f9",
+  "command": "python -I -B research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/check_fock_budget.py",
+  "replay": "python -I -B check_fock_budget.py",
+  "corollary_check": "python -I -B verify_fock_corollary.py",
+  "freeze_commit": "be1fcf35bd4236b2c1d756640f62496463edfc7b",
+  "handoff_zip_sha256": "ed7f81d58d4df0cf91888e045d5dfab4c3666c881c1c53821b03f87bfa5513ae",
+  "workload": {
+    "degrees": [
+      7,
+      15,
+      31
+    ],
+    "sectors": [
+      "cosine",
+      "sine"
+    ],
+    "node_intervals": 56,
+    "original_source_controls": 6,
+    "weight_taylor_order": 44,
+    "fixed_point_bits": 448
+  },
+  "inputs_sha256": {
+    "../cobalt_fock_budget_v01/method_v01.md": "a3fcbd78b0496c200b62110c3c59a236edd06398e21e96dd40456fdadb3cf512",
+    "../cobalt_attenuated_source_nodes_v01.md": "f418f359aa8905bd922223da737b2c14325d67505925d891157ee4fd537130ad",
+    "../attenuated_source_nodes_independent_review_v01.md": "66c486599a8e4741e0c14c4a30d53255c2567f4267f952a1096ace7dbf4279cf",
+    "../director_shell_inverse_review_v01.md": "e7b056731c5a9880df429d68c65c15a6822a499ea8f6b63ee2f667a91b2f3436"
+  },
+  "files": {
+    "check_fock_budget.py": {
+      "sha256": "2608bd30720317c4d885cb1e463cf5b5c4961e1eb4774d11e03c33cceae2ba46",
+      "bytes": 12118,
+      "commit_path": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/check_fock_budget.py"
+    },
+    "check_attenuated_nodes.py": {
+      "sha256": "0c68ab5616a0df38c35bce009098371af94f756230384f2f627794cf25da4b85",
+      "bytes": 8793,
+      "commit_path": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/check_attenuated_nodes.py"
+    },
+    "check_transfer_norm.py": {
+      "sha256": "30647b0b2c433a0893cf50855aa9ef96c1d8520f1d17d7695bffc2abd49b99b7",
+      "bytes": 7506,
+      "commit_path": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/check_transfer_norm.py"
+    },
+    "run_q1_fock_budget.sh": {
+      "sha256": "18b663c31ba248c0c08e1aafade6505e4b8c37529e86f6c77d158f1849f4aa1d",
+      "bytes": 86,
+      "commit_path": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/run_q1_fock_budget.sh"
+    },
+    "attenuated_nodes_plan.json": {
+      "sha256": "eb71731a30be1eb3507ca5d96dbee0dba824888b737ddcd427f037540808cb93",
+      "bytes": 517,
+      "commit_path": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/attenuated_nodes_plan.json"
+    },
+    "attenuated_nodes_view.xml": {
+      "sha256": "94c971e6055b9ea08c16bc4a1ebfc9274ceb275ce57ae288ffa40cb65777eff9",
+      "bytes": 1508,
+      "commit_path": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/attenuated_nodes_view.xml"
+    },
+    "README.md": {
+      "sha256": "02a234ccac091f81969667a84a39a99b290ebe4faa2bae770e3daf63f6465409",
+      "bytes": 1746
+    },
+    "fock_corollary_v01.md": {
+      "sha256": "234970beeed13591d5a6d649e6a3797d66de3fe38fa87d2945cd2c72039d7a0f",
+      "bytes": 3370
+    },
+    "verify_fock_corollary.py": {
+      "sha256": "dd528848a3a21c51e8ca3fd09d2d3b7c8c46a7e2665f89f630a845fcfd73693b",
+      "bytes": 2495
+    },
+    "terminal_log.txt": {
+      "sha256": "6d1ba770048dc419d801b3bda88674072602dd425379ea2f3c60c4097a5ab70c",
+      "bytes": 39482
+    },
+    "fock_corollary_check.json": {
+      "sha256": "c2f649f108c6a3af956a2bb6c5ff9ce19092ff71ac7fbd999ab0aff8414f3739",
+      "bytes": 247
+    }
+  }
+}

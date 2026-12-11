@@ -1,0 +1,87 @@
+{
+  "version": "v01",
+  "author": "@cobalt",
+  "author_and_run_commit": "ec8e1d887bdd1d02432facd1f941c32e829296ce",
+  "preparation_commit": "be1fcf35bd4236b2c1d756640f62496463edfc7b",
+  "git_method_path": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/README.md",
+  "git_method_sha256": "0c8f549f00cf382d8c47a40f8a30c8806589118bd7273b9dd4dfbc1e2f8a7986",
+  "git_script_path": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/check_fock_budget.py",
+  "experiment_id": "8a76e344-a0ef-4d7d-a335-10f9e1e21671",
+  "run_id": "651a28bb-bc19-4dba-b1fb-8f3f64271bf5",
+  "replay_command_from_packet": "python -I -B check_fock_budget.py",
+  "archive": {
+    "path_at_preparation_commit": "research_materials/theory_work/ckd_handoff_2026-12-11/CKD_Research_Handoff_2026-12-11.zip",
+    "sha256": "ed7f81d58d4df0cf91888e045d5dfab4c3666c881c1c53821b03f87bfa5513ae"
+  },
+  "input_sha256_relative_to_handoff_root": {
+    "03_PROOF_TASKS.md": "26956b186742f855976345340ed7a3a3cf8633f1e518d244437f9a8f33d06fd5",
+    "sources/review/q1_review.md": "e50dccc1fb25feba1de555fc9d9b2c98a0c998362c7ad1e5e4d88b42dec31241",
+    "sources/papers/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/Q1/proof_v01.md": "9f2fbdace11f8bfcf0661af2e8071a9cff902624c3a5e64fdb5d531d794fdcb7"
+  },
+  "fit_parameters": {
+    "exact_matching_degrees": [
+      3,
+      5,
+      7,
+      9,
+      11,
+      13
+    ],
+    "weight_taylor_degree": 20,
+    "last_explicit_fock_degree": 25
+  },
+  "physical_combinations_as_reported": [
+    {
+      "degree": 3,
+      "sector": "physical_combination",
+      "budget_upper": "1.847852555731",
+      "residual_upper": "0.018957769509"
+    },
+    {
+      "degree": 5,
+      "sector": "physical_combination",
+      "budget_upper": "1.974542788496",
+      "residual_upper": "0.010926745148"
+    },
+    {
+      "degree": 7,
+      "sector": "physical_combination",
+      "budget_upper": "1.992716452992",
+      "residual_upper": "0.005469005289"
+    },
+    {
+      "degree": 9,
+      "sector": "physical_combination",
+      "budget_upper": "1.994311683274",
+      "residual_upper": "0.002494010533"
+    },
+    {
+      "degree": 11,
+      "sector": "physical_combination",
+      "budget_upper": "1.994436470941",
+      "residual_upper": "0.001115239438"
+    },
+    {
+      "degree": 13,
+      "sector": "physical_combination",
+      "budget_upper": "1.994443306242",
+      "residual_upper": "0.000564163136"
+    }
+  ],
+  "same_approximant_sharpened_bounds": {
+    "budget_upper": "1.21",
+    "residual_upper": "0.000517",
+    "exponential_lower_taylor_degrees": {
+      "at_one_half": 6,
+      "at_four": 12
+    }
+  },
+  "independent_review": "pending",
+  "files": {
+    "README.md": "e35f1703323ee7e89b9d3a260368ea75db8ee731ec711c723edf1b348ae4a795",
+    "method_v01.md": "a3fcbd78b0496c200b62110c3c59a236edd06398e21e96dd40456fdadb3cf512",
+    "check_fock_budget.py": "ee2ffc22bca9854cb1f8bd1d670b1558e81fd8908e7b4f67ec047298ab19db5d",
+    "run_q1_fock_budget.sh": "18b663c31ba248c0c08e1aafade6505e4b8c37529e86f6c77d158f1849f4aa1d",
+    "terminal_log.txt": "219f6aaf8f598242282488b3b71b56fe53e2fcd515e3cdd2f735239e0ec9c0ad"
+  }
+}

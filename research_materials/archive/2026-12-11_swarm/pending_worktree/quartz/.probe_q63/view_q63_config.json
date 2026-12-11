@@ -1,0 +1,19 @@
+{
+  "plan": [
+    {
+      "phase": "kernel-coefficients",
+      "of": 63,
+      "unit": "degrees"
+    },
+    {
+      "phase": "fixed-point-solves",
+      "of": 4096,
+      "unit": "completed pivots"
+    }
+  ],
+  "brief": {
+    "question": "把 Taylor 权重阶从 44 提到 48 后，第 63 阶实际 Gram 在固定半径及缩小半径的衰减源节点上给出多大密度？",
+    "healthy": "两扇区各 2048 维单一系统（阶 63），输出 64 个不同节点的范数区间，报告精确残差换算的误差；低阶 7/15/31/39/47 由既有父运行记录，本次不重算。",
+    "worth_a_flag": "定点主元非正，或 48 阶权重误差仍大到无法区分两个节点族。"
+  }
+}

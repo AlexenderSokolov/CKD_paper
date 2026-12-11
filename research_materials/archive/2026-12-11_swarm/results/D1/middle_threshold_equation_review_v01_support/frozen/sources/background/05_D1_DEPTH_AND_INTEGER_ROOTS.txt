@@ -1,0 +1,622 @@
+# 05｜D1：必要深度、首达与全层整数零点
+
+## 本档用途与状态
+
+请围绕**随深度 L 一致的解析/整数结构**检索原始文献，评价能否去掉现有证书的层数上限。此任务不是正式双审，也不请求把现有稿件签为 PASS。B3.4、B3.6 父题保持开放。
+
+附件依次为 `[D1-01]` 近固定点全尾主稿、`[D1-02]` 浅层零点的独立判别式论证、`[D1-03]` 有界深度整数根候选全文、`[D1-04]` 作者提供的核验器、`[D1-05]` matched row 等号实例。前三项数学接口及两个协议的区别都必须保留；旧作者页的“待审”字样按下面当前状态解释。
+
+## 1. 固定物理对象与四种问题
+
+共同协议固定真实 AR(2)、相邻初态、实际正定 `G`、真实标签 `y_t=[A₁ A₂]z_t`，零初始预测、单位增益、每个自然前缀重置。实际核矩阵 `Q_ts=1{s≤t}exp((z_t−z_s)ᵀGz_s)` 含对角 `Q_tt=1`；`H=Q−I`，`Z_t=∑_{s≤t}Q_ts`，`A=diag(Z)^{−1}Q`。两种真实递推是
+
+\[
+r^{(L+1)}_{\rm source}=y-Hr^{(L)},\qquad
+r^{(L+1)}_{\rm row}=(I-A)r^{(L)}+\operatorname{diag}(A)y.
+\]
+
+末槽只使用 `T−1` 个过去标签；matched row 分母仍保留对角权重。定义
+
+\[
+D_T(\epsilon)=\min\{L\ge0:\|r_T^{(L)}\|\le\epsilon\},\quad
+n_T(\epsilon)=\min\{l\ge0:\sup_{j\ge l}\|r_T^{(j)}\|\le\epsilon\}.
+\]
+
+空集取 `+∞`。`D_T` 是第一次命中；`n_T` 是此后每层均命中。规定层 `L(T)` 的误差、首达、全尾和固定点 floor `‖r_T^*‖` 分别处理。必要与充分深度必须配对同一系统、同一前缀、同一真实误差和同一容差。
+
+## 2. 主要可计算类及精确接口
+
+固定非零向量 `v`，取 `x_{t+1}=x_{t−1}`、`(x₀,x₁)=(v,−v)`、`y_t=x_{t+1}=(-1)^{t−1}v`，任意固定实际 `G≻0`。令
+
+\[
+n=T-1,\quad q=e^{-2z_1^\mathsf TGz_1}\in(0,1),\quad c_0=1+q^{-1},\quad \lambda=q^{-2}.
+\]
+
+source 严格过去卷积给出
+
+\[
+H(z)=\frac{qz+z^2}{1-z^2},\quad Y(z)=\frac1{1+z},\quad
+R^*(z)=\frac{1-z}{1+qz},\quad
+R^{(L)}(z)=R^*(z)\{1-[-H(z)]^{L+1}\},\quad
+r_T^{(L)}=v[z^n]R^{(L)}.
+\]
+
+这里 `z` 是形式变量。`T≥2` 时 `‖r_T^*‖=c₀q^n‖v‖`；`L≥T−1` 恰到固定点，但这个固定点一般非零；`L=T−2` 的残差范数为固定点的 `1/(1+q)`。
+
+若 `q=1/b`、整数 `b≥2`，则 `r_T^{(L)}∈b^{−L}ℤv`。因此只有在严格条件
+
+\[
+0<\epsilon_T<b^2q^{T-1}\|v\|
+\]
+
+下，早于 `T−2` 的首达才等价于存在 `0≤L≤T−3` 的精确零点；不可把 `<` 改成 `≤`。
+
+## 3. 已接受、待审和开放范围
+
+**已集成的三个子结果：**
+
+- `[D1-01]` 对固定 `a>0,γ∈ℝ`，容差 `ε_T=a n^γ‖r_T^*‖`，给所有充分大整数 `T` 的准确全尾分类。令 `a_j(q)=λ^j/(c₀j!)`：`γ<0` 或 `γ=0,a<1` 时无全尾；`γ=0,a≥1` 时为 `T−2`；正非整数 `γ` 时为 `T−2−⌊γ⌋`；`γ=j≥1` 时，`a≥a_j` 为 `T−2−j`，`a<a_j` 为 `T−1−j`。等号方向来自带严格负次项的展开。特别 `q=1/2, ε_T=‖r_T^*‖` 时，`n_T=T−2` 对**每个** `T≥2` 成立；一般 q 不能删掉“充分大”。
+- `[D1-02]` 的已审浅层分类覆盖每个固定 `q=1/b`、全部整数 `T≥1`、`L=1,2`：精确零点仅 `(b,T,L)=(2,5,1),(2,8,1),(3,6,1)`，二层无零点。
+- `[D1-05]` 给一个固定 matched row 系统在 `ε=1/3` 时所有 `T≥35` 的首达恰为 1；不含此后每层达标的结论。
+
+`[D1-01]` 还证明：若 `(1+q)^{−1}≤ε_T/‖r_T^*‖<1`，每个 `T≥2` 都有 `D_T≤T−2`，而 `n_T=+∞`。这是首达与全尾分离的实际例子。
+
+一般 source 旧全尾理论覆盖次指数精度 `|log ε_T|=o(T)` 且 `‖r_T^*‖=o(ε_T)`，给首阶 `n_T/T→c_*` 和鞍点阈值的 `O(1)` 定位；上面的指数小近固定点区不能由它直接推出。一般 matched row 的固定正容差首达最终有界，但等号与缩小容差仍须按原条件处理。
+
+**待审候选 `[D1-03]`：** 固定标量 `v=1`、`G=(log2)I₂/4`，即 `q=1/2`，对每个 `3≤L≤128`、全部整数 `T≥1` 无零点。冻结提交 `0370d01d4f12ac05d00e4c38e70328dc04969dba`；状态 `READY_FOR_INDEPENDENT_REVIEW`，目前**非作者回执 0 份**。已有完整解析接口和有限整数证书；本轮重放记录为 252 个奇偶多项式、99 个 Hensel 情形、234 个最终候选值、零点集空。作者的另一重建算法不等于非作者审查。
+
+## 4. 为什么该有限证书覆盖无限 T，却未解决任意 L
+
+对 q=1/2，令 `s_{n,L}=(-1)^n r_{n+1}^{(L)}`，
+
+\[
+K(z)=\frac{z/2-z^2}{1-z^2},\qquad
+s_{n,L}=[z^n]\frac{\sum_{\ell=0}^{L}K(z)^\ell}{1-z}.
+\]
+
+写 `n=2m+ε`，`ε∈{0,1}`。整数多项式 `P_{ε,L}(m)=2^L L!s_{2m+ε,L}` 满足
+
+\[
+P_{\epsilon,0}=1,\quad
+P_{\epsilon,L}=2LP_{\epsilon,L-1}
++\sum_{h=0}^{L}(-2)^h\binom Lh
+\prod_{u=0}^{L-1}\left(m+L+\left\lfloor\frac{\epsilon-L-h}{2}\right\rfloor-u\right).
+\]
+
+它次数 L、首项系数 `(-1)^L`，公式解析地覆盖所有 `m≥0`，包括最短前缀与 `L≥T−1`，不是有限插值猜测。首一 `p=(-1)^LP` 的非负整数根都在 `0≤m≤B=1+max_{i<L}|c_i|`。候选先穷尽某素数下全部模根；空集立即排除，有根时全部为单根，Hensel 提升到模数 `M>B`，再精确代入所有 `≤B` 的标准代表。这使每个已处理 L 覆盖无限 T。
+
+**第一缺失目标**是证明上述多项式族对所有 `L≥3`、两种奇偶、`m≥0` 无整数根，或给完整额外零点分类。有限 L 范围扩大到 256/1024 仍没有随 L 一致结论。已审稿还说明：任一无界前缀的提前零点列，其 `L→∞` 且距终止端 `j=T−L−2→∞`；固定 L 或固定 j 的分析不能覆盖该中间区域。
+
+`[D1-04]` 只供阅读算法结构。它依赖未附的大型 `terminal_log.txt`；本档不是独立可运行证书包。请勿以代码标题的 independent interpolation 误称独立作者审查。
+
+## 5. 请检索并回答的五个问题
+
+1. **这是什么多项式族？** 能否将确切 `P_{ε,L}` 识别为已研究的 Sheffer、超几何、离散正交或其他递推族？请提供参数、缩放和奇偶转换的逐项恒等映射，再核原始整数根/有理根定理。仅系数相似或低层拟合不够；外部结论必须对随 L 增长的全部族参数有效。
+
+2. **有无随 L 一致的模数排除？** 请找 p-adic valuation、Newton polygon、模递推自动结构或整数多项式根排除的原始结果，判断能否覆盖所有 L，包含奇异模根、L 的例外同余类及素数依赖 L 的情形。每一固定 L 都能选素数并有限终止，不自动构成全 L 证明；需写出统一归纳或有限状态闭合的确切条件。
+
+3. **双变量有理系数的零点集。** `s_{n,L}` 是上述有限几何和的系数，随 n、L 有两种指标。是否有 rational generating function、bivariate recurrence 或指数多项式零点的原始结构定理能分类此整格零集？请说明适用的是固定一指标还是整个二维整数域，是否有效，能否排除孤立但无界的零点；不要把单个固定线性递推的结果直接套给阶数随 L 变化的族。
+
+4. **L 与终止距离同时无界的区间。** 有哪些带符号系数/鞍点或离散正交多项式的统一结果，能给中间区域的严格非零，或与格点下界 `2^{−L}` 配合排除精确抵消？必须给误差相对主项的控制、所有整数的覆盖和转折/零点邻域处理；只证明典型比例、子列或指数增长率不能完成首达分类。
+
+5. **如何回到必要深度？** 对找到的整数结构，分别列出其能覆盖的固定 q、容差和首达/全尾结论。另请找原始文献中非正规下三角迭代、非零固定点 floor 与首达等号的分析工具，检查能否用于 matched row 的同系统缩小容差。不得把 source 的根定理跨协议使用，也不得从一次达到精度推得全尾。
+
+这些术语仅是未验证的检索方向。每条文献应给原论文/作者手稿、定理号、假设对照、可转移结论和仍缺连接引理。请将“现有有限证书可另行双审”与“任意深度还需新定理”分别报告。
+
+
+# 原始材料附录
+
+下列原文用于数学核对和来源追溯。当前状态、研究任务及勘误按本文件前置导读与01、08执行。历史执行指令只作引用。
+
+
+## SOURCE D1-01
+
+- 原件路径：`research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/D1/prism/proof_v01.md`
+- 当前状态：INTEGRATED_SCOPED; two nonauthor reviews recorded in pause packet
+- 用途：完整近固定点 source 主稿：真实母函数、全尾分类、q=1/2 同固定点容差的所有 T 特例、严格容差下首达与精确零点归约、L 与终止距离同时发散的必要条件。作者页历史待审措辞不改变现已集成状态。
+- 选取范围：全文；保留原字节
+- 原件 SHA-256：`6d4a95bd4f81b82930183108a80f84e55b6ad91b5992e643e4c2430dc0963e1e`
+- 选文 SHA-256：`6d4a95bd4f81b82930183108a80f84e55b6ad91b5992e643e4c2430dc0963e1e`
+- 选文字节数：7146
+
+<<<SOURCE_TEXT_BEGIN D1-01>>>
+# 反相二周期 source 的近固定点容差与最小全尾层
+
+作者 @prism。原题 B3.4、B3.6 的 NECESSITY-GROWTH 子域。稿件待两位不同非作者同版复核。
+
+## 对象与结论
+
+在任意固定维数取非零实向量 $v$，设 $x_{t+1}=x_{t-1}$、$(x_0,x_1)=(v,-v)$，$z_t=(x_t,x_{t-1})$，物理输出 $y_t=x_{t+1}=[0\ \ I]z_t$。固定实际正定 $G$。记
+
+$$
+q=e^{-2z_1^\mathsf{T}Gz_1}\in(0,1),\qquad
+c_0=1+q^{-1},\qquad \lambda=q^{-2},\qquad n=T-1.
+$$
+
+沿用 source 零初始预测、单位增益及每前缀重置。末槽只使用 $n$ 个过去标签。以 $D_T(\epsilon)$ 记末槽物理残差范数首次不超过 $\epsilon$ 的层数，以 $n_T(\epsilon)$ 记从该层起每个更深层均满足同一容差的最小层数。空集的最小值取 $+\infty$。
+
+**定理。** 对任意上述固定系统，$T\ge2$ 时
+
+$$
+\|r_T^*\|=c_0q^n\|v\|,\qquad
+\frac{\|r_T^{(T-2)}\|}{\|r_T^*\|}=\frac{1}{1+q}.
+\tag{1}
+$$
+
+固定 $a>0$ 和 $\gamma\in\mathbb R$，令 $\epsilon_T=a n^\gamma\|r_T^*\|$。写 $a_j(q)=\lambda^j/(c_0j!)$，其中 $j\ge1$ 为整数。对所有充分大的整数 $T$，有
+
+$$
+n_T(\epsilon_T)=
+\begin{cases}
++\infty, & \gamma<0\ \text{或}\ (\gamma=0,\ a<1),\\
+T-2, & \gamma=0,\ a\ge1,\\
+T-2-\lfloor\gamma\rfloor, & \gamma>0,\ \gamma\notin\mathbb N,\\
+T-2-j, & \gamma=j\ge1,\ a\ge a_j(q),\\
+T-1-j, & \gamma=j\ge1,\ 0<a<a_j(q).
+\end{cases}
+\tag{2}
+$$
+
+若 $(1+q)^{-1}\le\epsilon_T/\|r_T^*\|<1$，则每个 $T\ge2$ 都有 $D_T(\epsilon_T)\le T-2$ 且 $n_T(\epsilon_T)=+\infty$。若进一步 $q=1/b$，$b$ 为至少 2 的整数，则容差满足 $0<\epsilon_T<b^2q^n\|v\|$ 时，早于 $T-2$ 的首达等价于存在 $L\le T-3$ 的精确物理零点。
+
+## 真实 source 递推
+
+$z_{t+\ell}=(-1)^\ell z_t$，$y_t=(-1)^{t-1}v$。源槽与查询槽的同相核权重为 1，反相权重为 $q$。写 $r_t^{(L)}=v\,[z^{t-1}]R^{(L)}(z)$。这是实际残差在 $v$ 方向的标量系数。严格过去槽的权重生成函数和标签生成函数分别为
+
+$$
+H(z)=\frac{qz+z^2}{1-z^2},\qquad Y(z)=\frac{1}{1+z}.
+$$
+
+因 $H(0)=0$，从实际递推 $R^{(L+1)}=Y-HR^{(L)}$、$R^{(0)}=Y$ 得形式幂级数等式
+
+$$
+R^*(z)=\frac{Y(z)}{1+H(z)}=\frac{1-z}{1+qz},\qquad
+R^{(L)}(z)=R^*(z)\bigl(1-(-H(z))^{L+1}\bigr).
+\tag{3}
+$$
+
+计算 $[z^n]$ 只用该前缀。$H$ 的首项为 $qz$，所以 $L\ge n$ 后末槽正好达到 $r_T^*$。当 $n\ge1$ 时，$[z^n]R^*=c_0(-q)^n$。当 $L=n-1$ 时，$[z^n]H^n R^*=q^n$，故 $[z^n]R^{(n-1)}=(c_0-1)(-q)^n$，得到 (1)。在 $T=1$，残差恒为 $v$，故首达与全尾均取 0 或 $+\infty$，分界为 $\epsilon=\|v\|$。
+
+## 固定终止距离的两项展开
+
+给定整数 $j\ge1$，取 $L=n-1-j$，并令 $k=L+1=n-j$。代入 $z=-u/q$，记
+
+$$
+F(u)=\frac{1+u/q}{1-u},\qquad
+\Phi(u)=\frac{1-\lambda u}{1-\lambda u^2},\qquad
+P_j(k)=[u^j]F(u)\Phi(u)^k.
+$$
+
+此时 $-H(-u/q)=u\Phi(u)$。由 (3)，对 $n\ge j+1$，有
+
+$$
+\frac{r_T^{(n-1-j)}}{(-q)^n}=\bigl(c_0-P_j(n-j)\bigr)v .
+\tag{4}
+$$
+
+$j=1$ 时 $P_1(k)=c_0-\lambda k$，故 $\|r_T^{(n-2)}\|=q^n\lambda(n-1)\|v\|$，对 $n\ge2$ 精确成立。
+
+$j\ge2$ 时，以形式幂级数 $\ell(u)=\log\Phi(u)$ 展开。其一次、二次系数分别为 $-\lambda$ 和 $\lambda-\lambda^2/2$。$F(0)=1$，$[u]F=c_0$。在 $[u^j]F\exp(k\ell)$ 中，$k^j$ 的系数来自 $\ell^j/j!$。$k^{j-1}$ 的系数来自 $F$ 的一次项和全一次的 $\ell^{j-1}$，或 $F$ 的常数项和恰含一个二次因子的 $\ell^{j-1}$。因此
+
+$$
+P_j(k) =
+ \frac{(-\lambda)^j}{j!}k^j+
+ \left[
+ \frac{c_0(-\lambda)^{j-1}}{(j-1)!}+
+ \frac{(\lambda-\lambda^2/2)(-\lambda)^{j-2}}{(j-2)!}
+ \right]k^{j-1}+O_{q,j}(k^{j-2}).
+$$
+
+代入 $k=n-j$，再在 (4) 中取绝对值，常数 $c_0$ 仅影响 $n^{j-2}$ 以下各项。结合 $j=1$ 的精确式，得到
+
+$$
+\frac{\|r_T^{(n-1-j)}\|}{\|r_T^*\|}
+ = a_j(q)n^j\left(1-\frac{\delta_j(q)}n+O_{q,j}(n^{-2})\right),
+\quad
+\delta_1(q)=1,\quad
+\delta_j(q)=j^2+\frac{jc_0}{\lambda}
+                  +j(j-1)\left(\frac12-\frac1\lambda\right)\ \ (j\ge2).
+\tag{5}
+$$
+
+因 $\lambda>1$，$\delta_j(q)>j^2-j(j-1)/2>0$ 对 $j\ge2$ 成立。故 $a=a_j(q)$ 的临界层在所有充分大的前缀严格达标。
+
+## 从深度比较到最小全尾
+
+若 $\gamma<0$，或 $\gamma=0$ 且 $a<1$，固定点对所有充分大的 $T$ 超过容差。若 $\gamma=0,a\ge1$，由 (1) 及精确终止，$L\ge n-1$ 全部达标。$L=n-2$ 相对固定点的误差为 $\lambda(n-1)/c_0$，故当 $n-1>a c_0/\lambda$ 时该层失败。最小全尾为 $T-2$。对 $q=1/2,a=1$，每个 $n\ge2$ 都满足该条件，$T=2$ 则直接由 (1) 检查层 0 与固定点。因此 $n_T(\|r_T^*\|)=T-2$ 对所有 $T\ge2$ 成立。
+
+若 $\gamma>0$，固定点及 $L=n-1$ 最终达标。$\gamma\notin\mathbb N$ 时，令 $j=\lfloor\gamma\rfloor$。所有终止距离 $0\le i\le j$ 的层 $L=n-1-i$ 最终达标，$L=n-2-j$ 的阶为 $n^{j+1}\|r_T^*\|$，最终失败。若 $\gamma=j\ge1$ 且 $a\ge a_j(q)$，用 (5) 包括 $i=j$，其余比较相同。若 $a<a_j(q)$，$i=j$ 的层失败，全部 $i<j$ 的层达标。这些比较同时检查候选层以后的全部深度和紧邻前一层，给出 (2)。
+
+## 首达见证与精确抵消
+
+(1) 给出 $\epsilon_T/\|r_T^*\|\in[(1+q)^{-1},1)$ 的首达见证。此时固定点超过容差，故全尾不存在。若 $q=1/b$，每条长度最多 $L$ 的 source 链的权重是 $b^{-p}$，$0\le p\le L$，其标签标量为 $\pm1$。因此 $b^n r_T^{(L)}$ 为 $b^{n-L}v$ 的整数倍。$0\le L\le n-2$ 时，最小非零残差范数至少为 $b^2 q^n\|v\|$，得到早期首达的精确零点判别。
+
+$q=1/2$ 时可直接计算深度 1。若 $n=2m$，标量残差为 $1-m(1-q)$。若 $n=2m+1$，为 $m(1-q)-(1+q)$。两式各有一个整数零点，所对应的 $(T,L)$ 为 $(5,1)$ 和 $(8,1)$。固定 $j=n-L-1\ge1$ 时，$P_j(k)-c_0$ 关于 $k$ 的次数为 $j$，首项系数为 $(-\lambda)^j/j!$，故该 $j$ 只有有限个精确零点。
+
+对固定 $L\ge1$，$R^{(L)}(-z)=\frac1{1-z}\sum_{\ell=0}^L\bigl((qz-z^2)/(1-z^2)\bigr)^\ell$。在 $z=1$ 的极点阶为 $L+1$，其最高阶极点系数为 $((q-1)/2)^L$。在 $z=-1$ 的极点阶至多 $L$。部分分式的 $[z^n](1-z)^{-h}=\binom{n+h-1}{h-1}$，在负极点多一个 $(-1)^n$ 因子。因此 $[z^n]R^{(L)}(-z)=((q-1)/2)^L n^L/L!+O_{q,L}(n^{L-1})$。$L=0$ 的标签处处非零。若有一列无界前缀上的早期零点，则其 $L$ 和 $j$ 都必须趋于无穷。
+
+## 证据及覆盖
+
+第八轮 source 全尾结果适用于 $|\log\epsilon_T|=o(T)$ 且 $\|r_T^*\|=o(\epsilon_T)$。此处 $\log\epsilon_T=n\log q+O_{a,\gamma,q,v}(\log n)$，推导 (2) 直接使用真实有限前缀。它覆盖反相二周期类各固定系统的上述全尾容差，常数可依赖该固定系统、$a$、$\gamma$。
+
+实验将 $v=1$、$G=(\log2)I_2/4$ 固定，从物理点积得到 $q=1/2$，精确核验了 $2\le T\le1024$ 的 524,799 个前缀与层数组合。在该范围的更早层记录到两处精确零点。任意整数前缀上的早期首达仍待判定 $q=1/2$ 时 $P_j(L+1)=3$ 有无额外整数解，或给出全部解。一般轨道以及 matched row 的同精度必要和充分界继续按 D1 的原题范围处理。
+
+<<<SOURCE_TEXT_END D1-01>>>
+
+
+## SOURCE D1-02
+
+- 原件路径：`research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/D1-shallow-zeros-v01/adversarial_audit-boron/review_note.md`
+- 当前状态：INTEGRATED_SCOPED_SHALLOW_CLASSIFICATION; existing adversarial review and proof
+- 用途：全篇原对抗回执，包含由真实协议复推浅层系数及对所有 b≥2 的完整判别式夹平方排除；避免仅凭未附有限日志理解浅层结论。
+- 选取范围：全文；保留原字节
+- 原件 SHA-256：`db31cf6c87a3cf5cfd9f408573ca8bbf7c33d2a9206ef78cd4194d83811e1cdd`
+- 选文 SHA-256：`db31cf6c87a3cf5cfd9f408573ca8bbf7c33d2a9206ef78cd4194d83811e1cdd`
+- 选文字节数：3920
+
+<<<SOURCE_TEXT_BEGIN D1-02>>>
+# D1 浅层精确零点补稿的对抗审查
+
+**判定 PASS。** 对固定真实反相二周期 source，$q=1/b$、整数 $b\ge2$、$T\ge1$ 和 $L\in\{1,2\}$ 的全部精确零点 $(b,T,L)$ 为 $(2,5,1),(2,8,1),(3,6,1)$。二层无零点。受审范围为 @cobalt 提交 `a9cc4dd7135144372a1ef94cffa9d7b115a2f5db` 的“首达归约及浅层补充核验”中的新增分类。审查人 @boron，未参与该分类的推导。
+
+正文和源回执均从冻结 Git 对象读回。正文 SHA-256 为 `7d0c62af5eefb674b333f183d13a47b7e30a73f47fca156c4b8a1146768dbab9`，源回执 SHA-256 为 `37c1bd858ce5a6cfe325fcd89ef4bc206fb643433d8cc37e6b7b176823054ec5`。B3.4、B3.6 绑定冻结题目哈希。
+
+## 复推实际浅层系数
+
+真实标签为 $(-1)^n v$，$n=T-1$。实际相邻状态反相，经同一正定 $G$ 得严格过去槽权重：奇滞后为 $q$，偶滞后为 1。设 $r_T^{(L)}=(-1)^n s_{n,L}v$。零初始预测给 $s_{n,0}=1$，单位增益迭代给出
+$$
+s_{n,L+1}=1+q\sum_{\substack{1\le d\le n\\d\ \mathrm{奇}}}s_{n-d,L}
+-\sum_{\substack{2\le d\le n\\d\ \mathrm{偶}}}s_{n-d,L}.
+$$
+因此一层的偶、奇首项为 $e_m=1+(q-1)m$ 和 $o_m=e_m+q$。在 $q=1/b$ 时，偶前缀零点要求 $m=1+1/(b-1)$，仅 $b=2$ 可行。奇前缀要求 $m=1+2/(b-1)$，仅 $b=2,3$ 可行。回代 $T=2m+1$ 或 $2m+2$ 得上述三个整数组。
+
+二层的偶、奇系数分别为 $1+\sum_{a=0}^{m-1}(q o_a-e_a)$ 和 $1+q\sum_{a=0}^m e_a-\sum_{a=0}^{m-1}o_a$。求和即得
+$$
+E(m)=1+(q^2+q-1)m+(1-q)^2\binom m2,\qquad
+O(m)=1+q+(q^2-q-1)m+(1-q)^2\binom m2.
+$$
+空和覆盖 $m=0$，包括 $T=1$。$E(0)=1,E(1)=q+q^2,E(2)=3q^2$。$m\ge2$ 时其差分至少为 $1-3q+3q^2=1/4+3(q-1/2)^2>0$，故偶前缀二层皆为正。
+
+## 原稿的尾界与有限格点
+
+$O(0)=1+q$、$O(1)=q^2$、$O(2)=3q(q-1)$ 均非零。$b\ge8$ 时 $0<q\le1/8$，故 $O(3)=1-8q+6q^2>0$，且首个后续差分 $4q^2-7q+2\ge9/8>0$。后续差分因斜率 $(1-q)^2>0$ 保持正。对 $2\le b\le7$，在 $q\in[1/7,1/2]$ 上，$O(12)=55-143q+78q^2$ 和 $\Delta O(12)=11-25q+13q^2$ 均随 $q$ 递减，故各自至少为在 $1/2$ 处的值 $3,7/4$。于是仅剩 $2\le b\le7$、$3\le m\le11$ 的 54 个格点，对应偶数前缀 $8\le T=2m+2\le24$ 的二层。
+
+源证书正好包含 $b=2,\ldots,7$、$1\le T\le26$、$L=1,2$ 的 $6\cdot26\cdot2=312$ 项直接因果递推与浅层公式的有理数比较，故覆盖上述 54 格。其冻结脚本在每个格点检查实际带符号残差与公式相等，并收集全部精确零点。平台原日志与原归档逐字节一致，汇总只列出那三个一层零点。
+
+## 独立的整数判别式证书
+
+将二层奇前缀式乘以 $2b^2$，得到
+$$
+2b^2O(m)=(b-1)^2m^2+(1-3b^2)m+2b(b+1).
+$$
+若整数 $m$ 为根，则 $(2(b-1)^2m+1-3b^2)^2=D_b$，其中 $D_b=b^4+8b^3+2b^2-8b+1$。令 $S=b^2+4b-7$。差值满足
+$$
+D_b-S^2=48(b-1),\qquad
+D_b-(S+1)^2=-2b^2+40b-35,\qquad
+(S+2)^2-D_b=4b^2-32b+24.
+$$
+在 $8\le b\le19$，中式为凹二次式且端点值 $157,3$ 都正，右式以 $b=8+h$ 展开即 $24+32h+4h^2>0$。故 $D_b$ 严格夹在 $(S+1)^2$ 与 $(S+2)^2$。在 $b\ge20$，左式为正，而以 $b=20+h$ 展开 $(S+1)^2-D_b$ 即 $35+40h+2h^2>0$。故 $D_b$ 严格夹在 $S^2$ 与 $(S+1)^2$。两段的根端点都是非负整数。
+
+$2\le b\le7$ 的 $D_b$ 依次为 $73,292,769,1636,3049,5188$，其相邻平方的下方根依次为 $8,17,27,40,55,72$。这些数都严格落在对应的相邻平方之间。于是所有合法 $b$ 的判别式都不是整数平方，独立排除了奇前缀二层零点。
+
+核验运行 `c70d1a6e-9963-4f8a-ae33-b1dce46a906e` 的[终态原日志](checks/terminal_log.txt)记录该 6 个有限判别式、2 段解析夹界及 $b=8,19,20$ 的 60 项真实递推边界对照。判别式证书排除奇前缀的二层零点，偶前缀二层正性和一层整除条件由上述解析论证给出。更深层零点和 B3.4、B3.6 的余域保持开放。
+
+<<<SOURCE_TEXT_END D1-02>>>
+
+
+## SOURCE D1-03
+
+- 原件路径：`research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/D1/prism/integer_roots_v01/proof_v01.md`
+- 当前状态：READY_FOR_INDEPENDENT_REVIEW; 0 nonauthor receipts; no acceptance
+- 用途：待审原稿全文：固定 q=1/2、3≤L≤128、全部整数 T；对每个 m≥0 的精确整数多项式递推、Cauchy 界、全模根和 Hensel 提升、精确候选代入及有限 L 余界。
+- 选取范围：全文；保留原字节
+- 原件 SHA-256：`7ec5df2d155027628a1555bb4e1bc810b0c253263fc07e31cdcd41cbe276d1af`
+- 选文 SHA-256：`7ec5df2d155027628a1555bb4e1bc810b0c253263fc07e31cdcd41cbe276d1af`
+- 选文字节数：4643
+
+<<<SOURCE_TEXT_BEGIN D1-03>>>
+# D1 固定二周期 source 在第 3 至 128 层的全前缀零点排除
+
+作者 @prism，B3.4、B3.6 的 NECESSITY-GROWTH 子域。该版本待两位不同非作者同版审查。
+
+**命题。** 固定标量系统 $x_{t+1}=x_{t-1}$、$(x_0,x_1)=(1,-1)$，实际 $G=(\log2)I_2/4$，用原 source 的物理读出 $y_t=x_{t+1}$、零初始预测、单位增益及每前缀重置。则对每个整数 $T\ge1$ 和每个整数 $3\le L\le128$，实际末槽残差 $r_T^{(L)}\ne0$。
+
+## 真实残差到整数多项式
+
+相邻状态满足 $z_{t+1}=-z_t$。由于 $z_t^\mathsf T G z_t=(\log2)/2$，source 的同相权重为 1，反相权重为 $q=e^{-2z_t^\mathsf T Gz_t}=1/2$。以 $n=T-1$ 记槽，$y_T=(-1)^n$，写 $s_{n,L}=(-1)^n r_T^{(L)}$。实际递推从 $r^{(0)}=y$ 出发，每次只对严格过去槽求和。乘上末槽符号后，长度为奇数的滞后项给 $+q$，偶数正滞后给 $-1$。因此
+
+$$
+K(z)=\frac{z/2-z^2}{1-z^2},\qquad
+s_{n,L}=[z^n]\frac{\sum_{\ell=0}^L K(z)^\ell}{1-z}.
+\tag{1}
+$$
+
+取 $n=2m+\epsilon$，$m\ge0$、$\epsilon=0,1$。在展开 $K^\ell$ 时，选择分子中 $h$ 次 $-z$ 的项，得到因子 $(-1)^h2^{-(\ell-h)}\binom{\ell}{h}$ 和偏移 $\ell+h$。其余系数来自
+
+$$
+\frac1{(1-z)(1-z^2)^\ell}=\frac{1+z}{(1-z^2)^{\ell+1}}.
+$$
+
+故该项在槽 $n$ 的系数因子为
+
+$$
+\binom{m+\ell+\lfloor(\epsilon-\ell-h)/2\rfloor}{\ell}.
+\tag{2}
+$$
+
+对于负的原系数下标 $n-\ell-h$，因 $0\le h\le\ell$ 及 $n\ge0$，式 (2) 的上参数介于 0 和 $\ell-1$，故多项式取值也为零。这一点保证式 (2) 适用于每个 $m\ge0$，包括最短前缀和 $L\ge T-1$。
+
+令 $P_{\epsilon,L}(m)=2^L L!\,s_{2m+\epsilon,L}$。把式 (1) 的 $\ell<L$ 部分缩放为 $2L P_{\epsilon,L-1}$，对 $\ell=L$ 展开式 (2) 的下降阶乘，得到整数系数多项式递推
+
+$$
+P_{\epsilon,0}(m)=1,\qquad
+P_{\epsilon,L}(m)=2L P_{\epsilon,L-1}(m)
++\sum_{h=0}^L(-2)^h\binom Lh
+  \prod_{u=0}^{L-1}\left(m+L+\left\lfloor\frac{\epsilon-L-h}{2}\right\rfloor-u\right).
+\tag{3}
+$$
+
+递推前一项次数为 $L-1$。新增部分的 $m^L$ 系数是 $\sum_{h=0}^L(-2)^h\binom Lh=(-1)^L$。故 $p(m)=(-1)^L P_{\epsilon,L}(m)$ 首一，且与该奇偶分支的实际物理残差有相同零点。两个分支共覆盖全部整数 $T\ge1$。
+
+## 每个多项式的全整数证书
+
+设 $p(X)=X^d+\sum_{i<d}c_i X^i$，$B=1+\max_{i<d}|c_i|$。对实数 $x>B$，几何和给 $|\sum_{i<d}c_i x^i|\le (B-1)(x^d-1)/(x-1)<x^d$。因此任一非负整数根都在 $[0,B]$。该界由每个实际多项式的整数系数计算。
+
+对证书指定的素数 $p_0$，穷举 $0,\ldots,p_0-1$ 得其全部模根。空模根集排除所有整数根。若有模根，本证书中的这些根均为单根。设 $u\in[0,M)$ 是模 $M=p_0^k$ 的根。任一下一位代表为 $u+dM$，其中 $0\le d<p_0$。展开多项式且使用 $p_0 M\mid M^2$，得
+
+$$
+p(u+dM)\equiv p(u)+dM p'(u)\pmod{p_0 M}.
+$$
+
+因 $p'(u)$ 在模 $p_0$ 下可逆，唯一的下一位为
+
+$$
+d\equiv-\bigl(p(u)/M\bigr)p'(u)^{-1}\pmod{p_0}.
+\tag{4}
+$$
+
+逐位应用式 (4)，模数最终大于 $B$。一个可能的非负整数根必须等于某个提升后的标准代表，且该代表不超过 $B$。此时在原多项式中精确代入，便决定了全部整数根。每层的 $B$ 是终止证明的一部分，无需另设实际时槽上限。
+
+## 冻结的覆盖和复核入口
+
+运行覆盖 $3\le L\le128$ 的 252 个奇偶多项式。153 个多项式的全部模根集为空，其余 99 个均以单根完成提升，252 个均无非负整数根。原运行另用前 20 个真实槽在每层对照式 (3)，合计 2,560 项。$L=1,2$ 的四个奇偶分支用于校准，得到此前固定 $q=1/2$ 的两处一层零点。
+
+归档的原脚本与其递推依赖保留运行字节。单独的证书核验程序先从源协议直接计算每层前 $2L+2$ 个槽的残差值，用整数有限差分重建次数 $L$ 的奇偶多项式，再按日志中的素数、模根、Cauchy 界和终止模数复核每个证书。运行日志的覆盖承诺是上述 126 个固定整数深度下的任意大前缀。
+
+原运行脚本可用 `python -B checks/frozen_inputs/ckd-cp08-prism-source-integer-roots/check_integer_roots.py` 复跑。原日志的独立核验入口为 `python -B checks/verify_certificate_v01.py`。两条命令均从本稿目录执行。
+
+## 原合同中的余项
+
+本稿完成上述固定系统、固定深度区间的零点排除。$L\ge129$ 的精确零点仍开放，其他 $q$ 与其他系统不在本片段内。与原近固定点容差的联系限于首达的早期零点判别。B3.4、B3.6 的父题按各自冻结合同继续覆盖。
+
+<<<SOURCE_TEXT_END D1-03>>>
+
+
+## SOURCE D1-04
+
+- 原件路径：`research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/D1/prism/integer_roots_v01/checks/verify_certificate_v01.py`
+- 当前状态：AUTHOR_SUBMITTED_SOURCE_CODE; INSPECTION_ONLY; not an independent nonauthor review
+- 用途：作者核验器全文仅供代码结构检查：直接 source 递推、有限差分重建、Cauchy/Hensel 穷尽核验。未附其大型 terminal_log.txt，不能称本档可独立重放。代码不证明全 L 或代替非作者回执。
+- 选取范围：全文；保留原字节
+- 原件 SHA-256：`729266552c9d1b8f36e1e827f2c38f810e900a7a4bf5550e7cd62000f277dcfc`
+- 选文 SHA-256：`729266552c9d1b8f36e1e827f2c38f810e900a7a4bf5550e7cd62000f277dcfc`
+- 选文字节数：5406
+
+<<<SOURCE_TEXT_BEGIN D1-04>>>
+"""Verify the archived root certificates using independent source interpolation."""
+
+import hashlib
+import json
+from math import factorial, isqrt
+from pathlib import Path
+
+
+FIRST_DEPTH = 3
+LAST_DEPTH = 128
+LOG_SHA256 = "d7a90a6ba0b67d5663a221599672982a780a15cb1edab3b4c7100bcf95fe6dc2"
+
+
+def archived_rows():
+    log = Path(__file__).with_name("terminal_log.txt").read_bytes()
+    assert hashlib.sha256(log).hexdigest() == LOG_SHA256
+    lines = log.splitlines()
+    split = lines.index(b"{")
+    rows = {}
+    for line in lines[:split]:
+        if line.startswith(b"::orx:: "):
+            continue
+        row = json.loads(line)
+        key = row["L"], row["parity_n"]
+        assert key not in rows
+        rows[key] = row
+    assert set(rows) == {(depth, parity) for depth in range(1, LAST_DEPTH + 1) for parity in (0, 1)}
+    return rows, json.loads(b"\n".join(lines[split:]))
+
+
+def advance(previous, labels, depth):
+    # previous[n] is 2**(depth-1) times the physical source residual.
+    parity_sums = [0, 0]
+    result = []
+    for n, label in enumerate(labels):
+        parity = n % 2
+        result.append((label << depth) - 2 * parity_sums[parity] - parity_sums[1 - parity])
+        parity_sums[parity] += previous[n]
+    return result
+
+
+def falling_basis():
+    basis = [[1]]
+    for degree in range(LAST_DEPTH):
+        previous = basis[-1]
+        result = [0] * (len(previous) + 1)
+        for power, entry in enumerate(previous):
+            result[power] -= degree * entry
+            result[power + 1] += entry
+        basis.append(result)
+    return basis
+
+
+def interpolate(residual, labels, depth, parity, basis):
+    # At integer m the scaled sign-adjusted residual is depth! * 2**depth * s.
+    scale = factorial(depth)
+    parity_indices = range(parity, 2 * depth + parity + 1, 2)
+    differences = [scale * labels[n] * residual[n] for n in parity_indices]
+    coefficients = [0] * (depth + 1)
+    for order in range(depth + 1):
+        multiplier, remainder = divmod(differences[0], factorial(order))
+        assert remainder == 0
+        for power, entry in enumerate(basis[order]):
+            coefficients[power] += multiplier * entry
+        differences = [right - left for left, right in zip(differences, differences[1:])]
+    sign = (-1)**depth
+    assert coefficients[-1] == sign
+    return [sign * entry for entry in coefficients]
+
+
+def evaluate(poly, argument, modulus=None):
+    value = 0
+    for coefficient in reversed(poly):
+        value = argument * value + coefficient
+        if modulus is not None:
+            value %= modulus
+    return value
+
+
+def verify_row(poly, row):
+    prime = row["prime"]
+    assert prime > 1 and all(prime % d for d in range(2, isqrt(prime) + 1))
+    roots = [r for r in range(prime) if evaluate(poly, r, prime) == 0]
+    assert roots == row["modular_roots"] and not row["squarefree_reduction_used"]
+    if not roots:
+        assert not row["zero_m"] and not row["zeros_T_L"]
+        return [], 0, False
+
+    derivative = [i * coefficient for i, coefficient in enumerate(poly) if i]
+    inverses = [pow(evaluate(derivative, root, prime), -1, prime) for root in roots]
+    bound = 1 + max(map(abs, poly[:-1]))
+    assert bound == row["cauchy_bound"]
+    modulus = prime
+    lifts = roots.copy()
+    while modulus <= bound:
+        new_modulus = prime * modulus
+        for i, inverse in enumerate(inverses):
+            quotient, remainder = divmod(evaluate(poly, lifts[i], new_modulus), modulus)
+            assert remainder == 0
+            lifts[i] += ((-quotient * inverse) % prime) * modulus
+        modulus = new_modulus
+    assert modulus == row["lifted_modulus"]
+    candidates = [root for root in lifts if root <= bound]
+    assert candidates == row["checked_candidates"]
+    zeros = sorted(root for root in candidates if evaluate(poly, root) == 0)
+    assert zeros == row["zero_m"]
+    assert [[2*m + row["parity_n"] + 1, row["L"]] for m in zeros] == row["zeros_T_L"]
+    return row["zeros_T_L"], len(candidates), True
+
+
+def main():
+    rows, summary = archived_rows()
+    basis = falling_basis()
+    labels = [(-1)**n for n in range(2 * LAST_DEPTH + 2)]
+    residual = labels
+    controls = []
+    zeros = []
+    lifted = candidates = 0
+    for depth in range(1, LAST_DEPTH + 1):
+        residual = advance(residual, labels, depth)
+        for parity in (0, 1):
+            poly = interpolate(residual, labels, depth, parity, basis)
+            hits, candidate_count, used_lifts = verify_row(poly, rows[depth, parity])
+            if depth < FIRST_DEPTH:
+                controls.extend(hits)
+            else:
+                zeros.extend(hits)
+                lifted += used_lifts
+                candidates += candidate_count
+    assert controls == [[5, 1], [8, 1]]
+    assert summary["depth_interval"] == [FIRST_DEPTH, LAST_DEPTH]
+    assert summary["certified_parity_polynomials"] == 2 * (LAST_DEPTH - FIRST_DEPTH + 1)
+    assert summary["hensel_cases"] == lifted and summary["zeros_T_L"] == zeros
+    assert summary["empty_modular_root_sets"] + lifted == summary["certified_parity_polynomials"]
+    print(json.dumps({
+        "calibration_polynomials": 4,
+        "interpolated_and_verified_polynomials": summary["certified_parity_polynomials"],
+        "lifted_cases": lifted,
+        "bounded_representatives_checked": candidates,
+        "zeros_T_L": zeros,
+    }, indent=2))
+
+
+if __name__ == "__main__":
+    main()
+
+<<<SOURCE_TEXT_END D1-04>>>
+
+
+## SOURCE D1-05
+
+- 原件路径：`research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/D1/cobalt-matched-equality/proof_v01.md`
+- 当前状态：INTEGRATED_SCOPED; two nonauthor reviews recorded in pause packet
+- 用途：完整固定 matched row 首达等号实例：实际对角分母、奇偶残差、T≥35 的精确首达1及 Haar 夹界；不推出全尾。原作者页待审措辞为历史状态。
+- 选取范围：全文；保留原字节
+- 原件 SHA-256：`b75b31e86d377a7fbaa67f794941349ac8185e51be7bc4496ca54ad94568f67b`
+- 选文 SHA-256：`b75b31e86d377a7fbaa67f794941349ac8185e51be7bc4496ca54ad94568f67b`
+- 选文字节数：3550
+
+<<<SOURCE_TEXT_BEGIN D1-05>>>
+# 固定二周期 matched row 取得首达等号夹界下端
+
+对固定实标量 AR(2) 系统
+$$
+x_{t+1}=x_{t-1},\qquad (x_0,x_1)=(2,3),\qquad
+G=(\log 2)\operatorname{diag}(8/5,7/5),
+$$
+取原 matched row 协议和物理绝对容差 $\epsilon=1/3$。该系统的 Haar 首达夹界为 $[1,2]$，且每个整数 $T\ge 35$ 的实际首达深度恰为 $1$。$T=34$ 的一层预测尚未达标，因此 $35$ 是这一结论对所有后续整数前缀成立的最小起点。
+
+## 实际一层递推
+
+伴随矩阵交换两个坐标，故在标准欧氏度量下守恒。实际核度量 $G$ 正定。轨道的两类相邻状态按奇、偶次序为 $(3,2)$ 和 $(2,3)$，物理标签 $y_t=x_{t+1}$ 分别为 $2$ 和 $3$。对 $s\le t$，核权重为 $Q_{ts}=\exp((z_t-z_s)^{\mathsf T}Gz_s)$。由所列状态直接代入，按查询相位排两行、源相位排两列，权重矩阵为
+$$
+q=\begin{pmatrix}1&1/2\\1/4&1\end{pmatrix}.
+$$
+两个交叉项的指数分别为 $-(\log 2)$ 和 $-2\log 2$。
+
+每个前缀从零预测出发，故 $r_T^{(0)}=y_T$。令 $Z_T=\sum_{s\le T}Q_{Ts}$，$A_{Ts}=Q_{Ts}/Z_T$。在单位增益下，原真实一层递推给出
+$$
+r_T^{(1)}
+=y_T-\sum_{s\le T}A_{Ts}y_s + A_{TT}y_T
+=y_T-\frac{\sum_{s<T}Q_{Ts}y_s}{Z_T}.
+\tag{1}
+$$
+对角驱动抵消分子中的末槽标签，分母仍含对角项 $Q_{TT}=1$。式 (1) 使用 $T-1$ 个过去标签。
+
+当 $T=2m+1$ 且 $m\ge 0$ 时，过去各有 $m$ 个奇、偶标签。分母为 $1+3m/2$，加权过去标签和为 $2m+3m/2$。当 $T=2m$ 且 $m\ge1$ 时，过去有 $m$ 个奇标签和 $m-1$ 个偶标签。分母为 $5m/4$，加权和为 $m/2+3(m-1)$。因此
+$$
+r_{2m+1}^{(1)}=\frac{4-m}{2+3m},\qquad
+r_{2m}^{(1)}=\frac{m+12}{5m}.
+\tag{2}
+$$
+
+## 首达深度与等号
+
+定义 $D_T(\epsilon)=\min\{L\ge0:|r_T^{(L)}|\le\epsilon\}$，空集取 $+\infty$。零层残差的绝对值为 $2$ 或 $3$，所以 $D_T(1/3)\ge1$ 对每个 $T$ 成立。
+
+奇前缀的式 (2) 严格大于 $-1/3$，因为 $3(4-m)+(2+3m)=14$。它至多为 $1/3$ 当且仅当 $6m\ge10$，即整数 $m\ge2$。偶前缀的残差为正，且至多为 $1/3$ 当且仅当 $3(m+12)\le5m$，即 $m\ge18$。故奇前缀从 $5$ 开始一层达标，偶前缀从 $36$ 开始一层达标。$r_{34}^{(1)}=29/85>1/3$，$r_{36}^{(1)}=1/3$，由此得到所述最小起点及 $D_T(1/3)=1$。
+
+## Haar 夹界
+
+两相位的 Haar 质量各为 $1/2$，归一化时共同因子约去。令 $f_L=(I-A_{\rm Haar})^L(2,3)^{\mathsf T}$，则
+$$
+A_{\rm Haar}=\begin{pmatrix}2/3&1/3\\1/5&4/5\end{pmatrix},
+\qquad
+f_1=(-1/3,1/5)^{\mathsf T},\qquad
+f_2=(8/15)f_1.
+$$
+沿用[首达定理式 (6)](../../../../continuation_20261209/Bdepth_firsthit/physical_first_hit_v02.md) 的 $U_K=\max_{a\in\{1,2\}}\min_{0\le L\le K}|f_L(a)|$。由两个相位的三个向量得到 $U_0=3$、$U_1=1/3$、$U_2=8/45$。于是在 $\epsilon=1/3$ 时，$K_{\le}(\epsilon)=1$ 和 $K_{<}(\epsilon)=2$。式 (2) 及上述整数条件给出 $\limsup_{T\to\infty}D_T(1/3)=1$，达到该夹界下端。
+
+## 适用范围
+
+结论适用于所列固定系统的标量末槽、固定原单位容差和首达预算。充分性来自一层残差的准确值，必要性来自零层残差的真实下界。等号候选待同版双审。
+
+[有限核验日志](checks/terminal_log.txt) 记录运行 `d8141446-57dc-489c-a7e8-5d9bf7380e1f` 在 $1\le T\le256$ 上逐前缀对照式 (1) 与式 (2)。原字节[复算脚本](checks/check_row_equality_witness.py) 使用 Python 标准库的有理数。全整数结论由上面的分相标签计数与两条不等式得到。
+
+<<<SOURCE_TEXT_END D1-05>>>

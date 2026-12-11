@@ -1,0 +1,31 @@
+::orx:: {"phase": "polynomial-identities", "step": 0, "of": 5, "unit": "depths"}
+::orx:: {"step": 1, "m": {"identity_depths": 1}}
+::orx:: {"step": 2, "m": {"identity_depths": 2}}
+::orx:: {"step": 3, "m": {"identity_depths": 3}}
+::orx:: {"step": 4, "m": {"identity_depths": 4}}
+::orx:: {"step": 5, "m": {"identity_depths": 5}}
+::orx:: {"phase": "uniform-threshold", "step": 0, "of": 1, "unit": "bounds"}
+Threshold L0=13, exact derivative error=1326649792/2541202633225
+::orx:: {"step": 1, "m": {"first_bound_depth": 13, "remainder_constant": 33000, "derivative_lower_bound": 0.9994779441140763}}
+::orx:: {"phase": "physical-brackets", "step": 0, "of": 10, "unit": "depths"}
+L=13: exact normalized endpoint signs -,+; bracket inside the 1/12 gap.
+::orx:: {"step": 1, "row": "brackets", "m": {"brackets_checked": 1, "depth": 13, "left_sign": -1, "right_sign": 1}}
+L=14: exact normalized endpoint signs -,+; bracket inside the 1/12 gap.
+::orx:: {"step": 2, "row": "brackets", "m": {"brackets_checked": 2, "depth": 14, "left_sign": -1, "right_sign": 1}}
+L=16: exact normalized endpoint signs -,+; bracket inside the 1/12 gap.
+::orx:: {"step": 3, "row": "brackets", "m": {"brackets_checked": 3, "depth": 16, "left_sign": -1, "right_sign": 1}}
+L=25: exact normalized endpoint signs -,+; bracket inside the 1/12 gap.
+::orx:: {"step": 4, "row": "brackets", "m": {"brackets_checked": 4, "depth": 25, "left_sign": -1, "right_sign": 1}}
+L=127: exact normalized endpoint signs -,+; bracket inside the 1/12 gap.
+::orx:: {"step": 5, "row": "brackets", "m": {"brackets_checked": 5, "depth": 127, "left_sign": -1, "right_sign": 1}}
+L=128: exact normalized endpoint signs -,+; bracket inside the 1/12 gap.
+::orx:: {"step": 6, "row": "brackets", "m": {"brackets_checked": 6, "depth": 128, "left_sign": -1, "right_sign": 1}}
+L=129: exact normalized endpoint signs -,+; bracket inside the 1/12 gap.
+::orx:: {"step": 7, "row": "brackets", "m": {"brackets_checked": 7, "depth": 129, "left_sign": -1, "right_sign": 1}}
+L=130: exact normalized endpoint signs -,+; bracket inside the 1/12 gap.
+::orx:: {"step": 8, "row": "brackets", "m": {"brackets_checked": 8, "depth": 130, "left_sign": -1, "right_sign": 1}}
+L=160: exact normalized endpoint signs -,+; bracket inside the 1/12 gap.
+::orx:: {"step": 9, "row": "brackets", "m": {"brackets_checked": 9, "depth": 160, "left_sign": -1, "right_sign": 1}}
+L=192: exact normalized endpoint signs -,+; bracket inside the 1/12 gap.
+::orx:: {"step": 10, "row": "brackets", "m": {"brackets_checked": 10, "depth": 192, "left_sign": -1, "right_sign": 1}}
+Checked 10 physical odd-prefix brackets and the seed inequalities.

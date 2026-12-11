@@ -1,0 +1,20 @@
+::orx:: {"phase": "assemble", "step": 1, "of": 9, "unit": "mode pairs"}
+::orx:: {"phase": "assemble", "step": 2, "of": 9, "unit": "mode pairs"}
+::orx:: {"phase": "assemble", "step": 3, "of": 9, "unit": "mode pairs"}
+::orx:: {"phase": "assemble", "step": 4, "of": 9, "unit": "mode pairs"}
+::orx:: {"phase": "assemble", "step": 5, "of": 9, "unit": "mode pairs"}
+::orx:: {"phase": "assemble", "step": 6, "of": 9, "unit": "mode pairs"}
+::orx:: {"phase": "assemble", "step": 7, "of": 9, "unit": "mode pairs"}
+::orx:: {"phase": "assemble", "step": 8, "of": 9, "unit": "mode pairs"}
+::orx:: {"phase": "assemble", "step": 9, "of": 9, "unit": "mode pairs"}
+{"max_k": 0, "dimension": 2, "dual_optimum_squared": ["1.0349630308784595", "1.0349630308784596"], "relative_kernel_error_upper": "0.0000000000000001", "moment_error_upper": "0.0000000000000001", "inverse_norm_squared_lower_if_in_range": "0.2254149481253284"}
+::orx:: {"phase": "certify", "step": 1, "of": 5, "unit": "spaces", "m": {"subspace_dual_sq_lo": 1.0349630308784596, "subspace_dual_sq_hi": 1.0349630308784596}}
+{"max_k": 2, "dimension": 6, "dual_optimum_squared": ["2.0745344709213307", "2.0745344709213308"], "relative_kernel_error_upper": "0.0000000000000001", "moment_error_upper": "0.0000000000000001", "inverse_norm_squared_lower_if_in_range": "0.4518336077666658"}
+::orx:: {"phase": "certify", "step": 2, "of": 5, "unit": "spaces", "m": {"subspace_dual_sq_lo": 2.0745344709213307, "subspace_dual_sq_hi": 2.0745344709213307}}
+{"max_k": 4, "dimension": 10, "dual_optimum_squared": ["2.0839651708183816", "2.0839651708183817"], "relative_kernel_error_upper": "0.0000000000000001", "moment_error_upper": "0.0000000000000001", "inverse_norm_squared_lower_if_in_range": "0.4538876142042435"}
+::orx:: {"phase": "certify", "step": 3, "of": 5, "unit": "spaces", "m": {"subspace_dual_sq_lo": 2.0839651708183817, "subspace_dual_sq_hi": 2.0839651708183817}}
+{"max_k": 6, "dimension": 14, "dual_optimum_squared": ["2.0839945259461529", "2.0839945259461531"], "relative_kernel_error_upper": "0.0000000000000001", "moment_error_upper": "0.0000000000000001", "inverse_norm_squared_lower_if_in_range": "0.4538940077510721"}
+::orx:: {"phase": "certify", "step": 4, "of": 5, "unit": "spaces", "m": {"subspace_dual_sq_lo": 2.083994525946153, "subspace_dual_sq_hi": 2.083994525946153}}
+{"max_k": 8, "dimension": 18, "dual_optimum_squared": ["2.0839946741918236", "2.0839946741919722"], "relative_kernel_error_upper": "0.0000000000000041", "moment_error_upper": "0.0000000000000199", "inverse_norm_squared_lower_if_in_range": "0.4538940400389791"}
+::orx:: {"phase": "certify", "step": 5, "of": 5, "unit": "spaces", "m": {"subspace_dual_sq_lo": 2.083994674191824, "subspace_dual_sq_hi": 2.083994674191972}}
+{"checked_dimensions": [2, 6, 10, 14, 18], "two_sided_enclosures": 5, "adjacent_strict_increases": 4, "adjacent_pairs": 4}

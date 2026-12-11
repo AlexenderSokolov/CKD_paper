@@ -1,0 +1,21 @@
+<signal name="degree" label="二倍递增匹配阶" />
+<signal name="sector" label="反射扇区" />
+<signal name="node" label="有理节点" />
+<signal name="node_x" label="节点坐标" />
+<signal name="distinct_nodes" label="不同节点数" />
+<signal name="kernel_terms" label="核多项式项数" />
+<signal name="response_lower" label="节点响应下界" />
+<signal name="response_upper" label="节点响应上界" digits="8" />
+<signal name="displacement_upper" label="相对零点响应差的上界" digits="8" />
+<signal name="solve_error_upper" label="精确残差给出的求解误差上界" />
+<signal name="weight_error_upper" label="Taylor 权重误差上界" />
+<signal name="shrinking_max_upper" label="缩小半径节点最大上界" digits="8" />
+<signal name="fixed_max_upper" label="固定半径节点最大上界" digits="8" />
+<signal name="control_upper" label="未衰减源响应上界" digits="8" />
+<signal name="max_solve_error_upper" label="节点求解误差最大上界" />
+<signal name="max_weight_error_upper" label="节点权重误差最大上界" />
+<view headline="shrinking_max_upper fixed_max_upper control_upper kernel_terms">
+  <chart from="grids" x="degree" y="shrinking_max_upper" by="sector" ghost="false" />
+  <table name="grids" columns="degree sector distinct_nodes shrinking_max_upper fixed_max_upper control_upper max_solve_error_upper max_weight_error_upper" last="2" />
+  <table name="nodes" columns="degree sector node response_lower response_upper displacement_upper solve_error_upper weight_error_upper" last="64" />
+</view>

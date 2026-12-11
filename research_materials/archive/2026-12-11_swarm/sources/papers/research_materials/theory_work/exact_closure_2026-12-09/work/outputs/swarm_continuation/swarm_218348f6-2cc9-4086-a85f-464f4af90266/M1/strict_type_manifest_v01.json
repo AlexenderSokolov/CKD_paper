@@ -1,0 +1,92 @@
+{
+  "version": "01",
+  "authors": [
+    "@quartz"
+  ],
+  "author_member_id": "smem_3c35c173-b400-4671-9109-14c0b99672ac",
+  "task": "M1",
+  "baseline_commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+  "original_question_hashes": {
+    "B3.3-paths": "a6e0f0e70abc700a9cb5c6276e83400b8165a8b22d586c3911ff1de69d60d7d4",
+    "B3.3-universal": "3d003ec22cbfb9d3a729f3c676b6c9029aac6f397fbe7f35bca73ed201190ae1"
+  },
+  "certificate_type": "analytic proof",
+  "status": "SUBMITTED_FOR_REVIEW",
+  "answers_original_contract": false,
+  "parent_closed": false,
+  "scope": "Actual fixed-system matched-row terminal joint tail for d_2 sqrt(J)<b and polylogarithmic paths for d_3 sqrt(J)<b.",
+  "artifacts": [
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/M1/strict_type_v01.md",
+      "sha256": "6dcf22003cbffb255c8668bba76195b7a8c6c9b64b86fbec2a954d7d085c810f"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/M1/progress.md",
+      "sha256": "75eeca34e9c3ac5019dd01d37287cd646280b61f7a96cebc7002aef1c7a023d7"
+    }
+  ],
+  "dependencies": [
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/plan/04_QUESTION_REGISTER.json",
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/tasks/B_DEPTH_ALL_REMAINING.md",
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/B3_matchedrow_residual_stability.md",
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "sha256": "004f45ef46a3caa992dd04673ce3b791a1877f1d82e09f8223b2a34a0b5e9b96"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/joint/finite_drive_v01.md",
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "sha256": "4923c1b96a6d141e2948855b8e7a645be3199bf3de1eefc519ed794e97e71437"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/resonant/ideal_localization_v01.md",
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "sha256": "e409e7f032d32dfe322f373beec7b6d60c4a1d7b04ecde41f90a77733a243382"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/resonant/manifest.json",
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "sha256": "a7b52639605e8a3d5e802bfc71a955eac4d5d5d1a4112cf428c8ce56124a9957"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/integration/accepted_results.json",
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "sha256": "ef67f127633236082f46d05d38d5e09fbdea24a0cb1f622403ce400ae35d6589"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/reviews/resonant_equation.json",
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "sha256": "1853182e5039e95675956219e7c656227b419f72c432a12fd8ce36a2fd3082c9"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/reviews/resonant_adversarial.json",
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "sha256": "32444d96eb180b08b7e371f0b45aba4d4aa2f590d7659a231916ca69f33ba803"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Buniform/deep_loglog_v01.md",
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "sha256": "7fa726068ab65ff8005902d41f78ddab693dd8ee113437a6180f85bf08f21716"
+    }
+  ],
+  "coordination_sources": [
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/P1/basalt-audit/block1_reconciliation_v01.md",
+      "commit": "2d434908637cfd950532b059699f2953be13dbf9",
+      "sha256": "a8d7a3c4e786e67f9c7a31bf4bc56b89f29aca675b073c7e4c95d0f7dcd69575"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/P1/proof_v01.md",
+      "commit": "e2931a4722d87f4a66cd5f9cecbf888fab0e6b63",
+      "sha256": "29f3a333907ea34d443e92f28f865c726a9c821834a0ef0d3a9e7a45e0ad051e"
+    }
+  ]
+}

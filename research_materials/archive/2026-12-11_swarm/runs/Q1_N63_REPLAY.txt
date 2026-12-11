@@ -1,0 +1,45 @@
+log: E:\openresearch\worktrees\87fcd4f6-1200-4f7d-bfed-c6e59eae9c5f\chat_35081e20-aaa9-4698-8f03-a23df9519883\.work\ckd-swarm-pause-20261211-4bc290c5\CKD_Swarm_Pause_2026-12-11\results\Q1\quartz_n63_attenuation_freeze_v01\run.log
+log bytes: 54266
+log sha256: 5b00f37e4daea79dfb014effd4da0a2eca1b9ea7b3583c8f4146c1d81cf2e0cc
+log hash matches: True
+::orx:: lines: 643
+  table grids: 2 rows
+  table nodes: 64 rows
+pivot totals reported: [4096]
+planned pivots 4096 covered: True
+pivot step events: 512 from 8 to 4096, monotone=True, gaps=0, max=4096
+degrees in grids: [63]
+sectors in grids: ['cosine', 'sine']
+node rows total: 64 expected: 64
+  cosine: rows=32 distinct_x=32 x=0=True x=1=True
+  sine: rows=32 distinct_x=32 x=0=True x=1=True
+node string vs node_x mismatches: []
+worst |recomputed/logged - 1| over 64 rows: 2.220e-16
+q=(n-3)/4=15; shrinking step 1/1890, fixed step 1/30
+expected nodes per sector: 32 | union without x=1: 31
+  cosine node set == expected: True | missing: [] | extra: []
+  sine node set == expected: True | missing: [] | extra: []
+  separation cosine: 31/31
+  separation sine: 31/31
+separation total: 62 bad: []
+parent log: E:\openresearch\worktrees\87fcd4f6-1200-4f7d-bfed-c6e59eae9c5f\chat_35081e20-aaa9-4698-8f03-a23df9519883\.work\ckd-swarm-pause-20261211-4bc290c5\CKD_Swarm_Pause_2026-12-11\results\Q1\quartz_n63_attenuation_freeze_v01\parent_run.log
+parent log bytes: 109693
+parent log sha256: 73fc39c212a49269bffe89b656255e3c5f269a67118c89fbecff72237b7a660c
+parent log hash matches: True
+parent degrees: [7, 15, 31, 39, 47]
+  parent degree 47 cosine: shrinking=0.7747530623969122 fixed=1.2916171643756864 control=1.9944405880388203 max_weight=1.419505684e-15
+  parent degree 47 sine: shrinking=0.6013490255033997 fixed=0.9998924086239813 control=1.5606860754778966 max_weight=1.419505684e-15
+M63/M47 exact numerator digits: 74
+M63/M47 = 3.0326990796912287e+28
+sqrt(M63/M47) = 174146463635964.44
+ds(47, x=1) = 795.2395846229797
+ds(63, x=1) = 795.2395846229797
+ds ratio = 1.0 | |ds ratio - 1| = 0.0
+tail(48)/tail(44) = 9.955705223810154e-07
+bound(47,44,x=1) = 1.41950568365664e-15
+bound(63,48,x=1) = 2.4610691965903734e-07
+observed ratio = 173375085.7728636
+predicted ratio = 173375085.77286363
+relative gap = 2.220446049250313e-16
+order needed at n=63 to reach the parent bound: 54
+all checks passed

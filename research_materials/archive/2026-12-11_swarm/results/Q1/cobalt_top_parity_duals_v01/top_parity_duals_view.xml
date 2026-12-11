@@ -1,0 +1,16 @@
+<signal name="degree" label="匹配阶" />
+<signal name="block" label="和角差角反射块" />
+<signal name="phi_index" label="和角谐波指标" />
+<signal name="psi_index" label="差角谐波指标" />
+<signal name="direction" label="频域位置" />
+<signal name="actual_dual_lower" label="真实源对偶比下界" />
+<signal name="actual_dual_upper" label="真实源对偶比上界" />
+<signal name="fixed_node_dual_upper" label="半径 1/2 端点的对偶比上界" />
+<signal name="shrinking_node_dual_upper" label="半径 1/(2n) 端点的对偶比上界" />
+<signal name="masked_dual_lower" label="系数遮罩对偶比下界" />
+<signal name="positive_domination_lower" label="正函数支配反例下界" digits="8" />
+<signal name="mask_over_actual_lower" label="遮罩相对真实矩放大下界" digits="8" />
+<signal name="gram_image_upper" label="实际 Gram 作用范数上界" />
+<view headline="positive_domination_lower mask_over_actual_lower shrinking_node_dual_upper">
+  <table name="duals" columns="degree block phi_index psi_index direction actual_dual_lower actual_dual_upper fixed_node_dual_upper shrinking_node_dual_upper masked_dual_lower positive_domination_lower mask_over_actual_lower gram_image_upper" last="60" />
+</view>

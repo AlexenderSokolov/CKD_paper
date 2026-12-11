@@ -1,0 +1,147 @@
+{
+  "author": "@cobalt",
+  "type": "arithmetic_certificate",
+  "parent_closed": false,
+  "original_question": {
+    "id": "A-L2.3",
+    "sha256": "545349d87ac7d7d684c7562995c7007311256c317bdc3f04c5cce6ce44787fd5"
+  },
+  "baseline_commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+  "manuscript": {
+    "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/half_integer_extremum_v01.md",
+    "sha256": "5668fa39e63ff4937509565b83a224c900b1a079e68e099f154fa68c642981ac",
+    "commit": "770b1e4fd5c5f9ea016fc50e2c2822992fe8ebca"
+  },
+  "source_manifest": {
+    "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/supplement_manifest_v01.json",
+    "commit": "770b1e4fd5c5f9ea016fc50e2c2822992fe8ebca",
+    "sha256": "e8cd66999a75a960889c60bd2da4f139dd8e3bf6358e8ef17bf10f925101b3e0"
+  },
+  "frozen_inputs": [
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/coverage_v01.md",
+      "sha256": "1dc1fca7fde0df2b7b4cb47082470982f531b9c572be0382e82b552f642a53e1",
+      "commit": "770b1e4fd5c5f9ea016fc50e2c2822992fe8ebca"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/half_integer_extremum_v01.md",
+      "sha256": "5668fa39e63ff4937509565b83a224c900b1a079e68e099f154fa68c642981ac",
+      "commit": "770b1e4fd5c5f9ea016fc50e2c2822992fe8ebca"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/plan/04_QUESTION_REGISTER.json",
+      "sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/tasks/A_L1_L2_ALL_REMAINING.md",
+      "sha256": "a0349d35f28a6b4b387a4add98354ede3f41ebca27d7d36b8246a7cb92aeab72",
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/A_L2_two_frequency_target_tail_remainders.md",
+      "sha256": "ffa9cc65a1b60aead0f7c668b1510354ae3b6a0dddf7bbc11bd14f6952051301",
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/A_L2_fixed_orbit_log_time_valleys.md",
+      "sha256": "67fb3506c9dc58f07ba62d59450d8f26e7eb31ff6a28d152836b9dc1120b07f4",
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run07/arithmetic/primitive_shell_v01.md",
+      "sha256": "22c7b9d6368f73b36c88b620d4eeefa5e53c0a8fa9835482ad3a283de4013019",
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/arithmetic/critical_primitive_v01.md",
+      "sha256": "340849125c8f388bc1e3a41e4436c967a81f7e00f055be6a044884f2991db43e",
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/proof_v01.md",
+      "sha256": "7d443885699728345838b6257c6b37771de0b78d1350582a5252a05589c2af7f",
+      "commit": "514def727b060a3c3fdb6b26c2d9ee60db1cb1c1"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/manifest_v01.json",
+      "sha256": "728e2eba28ba7427565fb834a2f4bcc77076ca1af096e3cca2ff871733415002",
+      "commit": "514def727b060a3c3fdb6b26c2d9ee60db1cb1c1"
+    }
+  ],
+  "scope": "Exact low-height inequalities at the proposed alpha_star for all integers n>=60 and all h with 1<=H<=3. Six signed equality cases. Includes arithmetic constant checks used at larger heights.",
+  "run": {
+    "id": "0cbf25bd-143b-4e8d-9fe1-cdd808dacf72",
+    "experiment_id": "15bf84c8-0ac8-4257-b1e5-7c8b540d3aa3",
+    "commit": "4317f0597d50a97aee35f689a44c396c2297c812",
+    "summary": {
+      "equalities_h1_h2_p": [
+        [
+          -2,
+          1,
+          0
+        ],
+        [
+          -2,
+          3,
+          1
+        ],
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          -3,
+          -1
+        ],
+        [
+          2,
+          -1,
+          0
+        ]
+      ],
+      "height_tallies": {
+        "1": {
+          "equal": 2,
+          "strict": 38
+        },
+        "2": {
+          "equal": 2,
+          "strict": 142
+        },
+        "3": {
+          "equal": 2,
+          "strict": 310
+        }
+      },
+      "high_height_multiplier_lower_power_of_two": 6,
+      "inequalities_checked": 496,
+      "n_range": "all integers n >= 60"
+    }
+  },
+  "artifacts": [
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/A2-half-integer-v01/adversarial_audit-cobalt/arithmetic_note.md",
+      "sha256": "35f638969de654162b4d87827428a56a811e25710515a5fde91ef9143189a61e"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/A2-half-integer-v01/adversarial_audit-cobalt/checks/check_low_heights.py",
+      "sha256": "af09d267eccec57df9c632222af01989e6bbcd31336feeb2e0e14936f61d81a4"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/A2-half-integer-v01/adversarial_audit-cobalt/checks/arithmetic_plan.json",
+      "sha256": "89d0a1247beac3dcd870c5c8cadec09c78378ce6617953bde0d2024392705abe"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/A2-half-integer-v01/adversarial_audit-cobalt/checks/terminal_log.txt",
+      "sha256": "5e91261e72d58fb097ca93e12b763265f74d3994c140b6e49e6be51b1409c826"
+    }
+  ]
+}

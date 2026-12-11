@@ -1,0 +1,11 @@
+{
+  "plan": [
+    {"phase": "assemble", "of": 9, "unit": "mode pairs"},
+    {"phase": "certify", "of": 5, "unit": "spaces"}
+  ],
+  "brief": {
+    "question": "Certify the physical cosine contribution to the fixed cubic inverse-norm dual bound.",
+    "healthy": "Nine Fourier mode pairs give finite-space bounds in both exchange parities.",
+    "worth_a_flag": "Report a nonpositive Gram pivot, an unbounded upper enclosure, or a nested-space consistency failure."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "plan": [
+    {"phase": "kernel-coefficients", "of": 15, "unit": "degrees"},
+    {"phase": "source-gains", "of": 6, "unit": "sector systems"}
+  ],
+  "brief": {
+    "question": "实际混合核的半阶与完整头部源算子有多大的匹配密度增益？",
+    "healthy": "两个扇区各 3 次并列消元，给出 12 个谱区间和 12 个带真实权重误差的方向区间。",
+    "worth_a_flag": "整数回代不一致，或实际权重的上下界未覆盖 Taylor 余项。"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "record_type": "scoped_acceptance",
+  "date": "2026-12-11",
+  "scope": "Fixed real conservative finite-frequency AR(2), one-dimensional phase torus with no finite factor, bounded-type rotation, actual G and a nonzero physical output, original unit-gain source with zero start and strictly past labels for each prefix.",
+  "claim": "For every specified original phase and each separately fixed c>0 and 0<beta<1, the original norm limsup equals one for L_T=max(1,floor(c T^beta)), including beta=1/2.",
+  "proof": {
+    "path": "results/S1/director_tangent_disk_specified_phase_v01.md",
+    "sha256": "68c02677bd400d020fe6326f28fedba31b5d97b261525824ae899889d106d516"
+  },
+  "dependency_metadata_correction": {
+    "path": "results/S1/background_input_digest_correction_v01.json",
+    "sha256": "e2f7d04692f49f00ea1927442d5d9ba7ac30a2bb1d12320e26f0e38244d67be3"
+  },
+  "independent_reviews": [
+    {
+      "role": "equation_audit",
+      "chat_id": "chat_7b833bee-f709-2471-081b-c45191f5a161",
+      "verdict": "accept_scoped",
+      "path": "results/S1/tangent_disk_specified_phase_equation_review_v01.md",
+      "sha256": "67f926360345da0c7a599fd4b609f60f8ea020bb4476a475b2214a25a14d75ed"
+    },
+    {
+      "role": "adversarial_audit",
+      "chat_id": "chat_0f057da3-f0c9-a7cb-2340-18e6536a97af",
+      "verdict": "accept_scoped",
+      "path": "results/S1/tangent_disk_specified_phase_adversarial_review_v01.md",
+      "sha256": "4e1a0d731a960a0365ddbac6661be2bc33d1469802f57fa2fd7287fce6ca97cd"
+    }
+  ],
+  "author_chat_id": "chat_35081e20-aaa9-4698-8f03-a23df9519883",
+  "parent_closed": false
+}

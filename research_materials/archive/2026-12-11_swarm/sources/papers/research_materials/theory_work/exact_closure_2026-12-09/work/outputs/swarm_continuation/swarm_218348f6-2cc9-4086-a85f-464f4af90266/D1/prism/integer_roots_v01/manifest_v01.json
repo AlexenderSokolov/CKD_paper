@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "task_id": "D1",
+  "atomic_item": "NECESSITY-GROWTH",
+  "version": "integer-roots-v01",
+  "status": "AUTHOR_SUBMISSION_PENDING_INDEPENDENT_REVIEWS",
+  "source_baseline_commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+  "math_baseline_commit": "25800133932bd1dd3bc45f2a898d972c6c9c2828",
+  "authors": [
+    "@prism"
+  ],
+  "author_member_ids": [
+    "smem_564fa92c-4256-444c-aa40-b6979ebdd6e7"
+  ],
+  "parents": [
+    "B3.4",
+    "B3.6"
+  ],
+  "original_question_hashes": {
+    "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "parent_closed": false,
+  "scope": "Fixed scalar antipodal two-cycle physical source with q=1/2, no exact terminal residual zero at any integer T>=1 for depths 3<=L<=128.",
+  "open_scope": "Same-system depths L>=129 and all other frozen necessity/precision domains.",
+  "proof": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/D1/prism/integer_roots_v01/proof_v01.md",
+  "files": [
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/D1/prism/integer_roots_v01/proof_v01.md",
+      "sha256": "7ec5df2d155027628a1555bb4e1bc810b0c253263fc07e31cdcd41cbe276d1af"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/D1/prism/integer_roots_v01/progress.md",
+      "sha256": "9447b9ba4b9369445b2c7e028f3d89f7f4a48167d0a25b6da1d1ea18d210eede"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/D1/prism/integer_roots_v01/checks/verify_certificate_v01.py",
+      "sha256": "729266552c9d1b8f36e1e827f2c38f810e900a7a4bf5550e7cd62000f277dcfc"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/D1/prism/integer_roots_v01/checks/terminal_log.txt",
+      "sha256": "d7a90a6ba0b67d5663a221599672982a780a15cb1edab3b4c7100bcf95fe6dc2"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/D1/prism/integer_roots_v01/checks/frozen_inputs/ckd-cp08-prism-source-integer-roots/check_integer_roots.py",
+      "sha256": "610c4702bc5268cc8c7f8eecc847710556eee86d1f89a9c4e03d93c11c439287"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/D1/prism/integer_roots_v01/checks/frozen_inputs/ckd-cp08-prism-source-floor/check_source_floor.py",
+      "sha256": "8b3935ae4b409ca004c642fac136ec82532952f155117d8758d0fc17e200d72f"
+    }
+  ],
+  "dependencies": [
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/tasks/00_COMMON.md",
+      "sha256": "47587490d6e19bf849717183d1383366341c0b74dd5e544fbf9da4a49681f597"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/tasks/D1_DEPTH_NECESSITY.md",
+      "sha256": "adb30c9de6bc71ee904208e7b12e9ba7f897343860906b888cd0d35ba2b1c834"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/provenance/original_pending_questions.json",
+      "sha256": "2e1c2676181e4d86bdba150588bb5444fb8056ac7d9d123dcf26ddb7378a3d67"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/plan/04_QUESTION_REGISTER.json",
+      "sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/tasks/B_DEPTH_ALL_REMAINING.md",
+      "sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6"
+    },
+    {
+      "commit": "c855acb0a0e7462cfd7d272f30bb94d6484a65d2",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/D1/prism/proof_v01.md",
+      "sha256": "6d4a95bd4f81b82930183108a80f84e55b6ad91b5992e643e4c2430dc0963e1e"
+    },
+    {
+      "commit": "a9cc4dd7135144372a1ef94cffa9d7b115a2f5db",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/D1-source-v01/equation_audit-cobalt/review_note.md",
+      "sha256": "7d0c62af5eefb674b333f183d13a47b7e30a73f47fca156c4b8a1146768dbab9"
+    }
+  ],
+  "terminal_certificate": {
+    "run_id": "938d4bfb-8851-4a87-bc56-09af13770125",
+    "experiment_id": "78525cb4-fa41-4c10-b9d9-95a9dd0d0e7a",
+    "run_commit": "250c7fecf1eab12231e9e35a2c1f817012a1d424",
+    "raw_log": {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/D1/prism/integer_roots_v01/checks/terminal_log.txt",
+      "sha256": "d7a90a6ba0b67d5663a221599672982a780a15cb1edab3b4c7100bcf95fe6dc2"
+    },
+    "archived_inputs": [
+      {
+        "origin_commit": "250c7fecf1eab12231e9e35a2c1f817012a1d424",
+        "origin_path": ".work/ckd-cp08-prism-source-integer-roots/check_integer_roots.py",
+        "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/D1/prism/integer_roots_v01/checks/frozen_inputs/ckd-cp08-prism-source-integer-roots/check_integer_roots.py",
+        "sha256": "610c4702bc5268cc8c7f8eecc847710556eee86d1f89a9c4e03d93c11c439287"
+      },
+      {
+        "origin_commit": "011ef92e0a26a7b971dee55ca14b30db904d6870",
+        "origin_path": ".work/ckd-cp08-prism-source-floor/check_source_floor.py",
+        "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/D1/prism/integer_roots_v01/checks/frozen_inputs/ckd-cp08-prism-source-floor/check_source_floor.py",
+        "sha256": "8b3935ae4b409ca004c642fac136ec82532952f155117d8758d0fc17e200d72f"
+      }
+    ],
+    "run_summary": {
+      "depth_interval": [
+        3,
+        128
+      ],
+      "certified_parity_polynomials": 252,
+      "all_positive_integer_prefixes": true,
+      "empty_modular_root_sets": 153,
+      "hensel_cases": 99,
+      "squarefree_reductions": 0,
+      "physical_recurrence_calibration_pairs": 2560,
+      "zeros_T_L": []
+    },
+    "interpolation_verifier": {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/D1/prism/integer_roots_v01/checks/verify_certificate_v01.py",
+      "sha256": "729266552c9d1b8f36e1e827f2c38f810e900a7a4bf5550e7cd62000f277dcfc"
+    },
+    "interpolation_verification": {
+      "calibration_polynomials": 4,
+      "interpolated_and_verified_polynomials": 252,
+      "lifted_cases": 99,
+      "bounded_representatives_checked": 234,
+      "zeros_T_L": []
+    }
+  }
+}

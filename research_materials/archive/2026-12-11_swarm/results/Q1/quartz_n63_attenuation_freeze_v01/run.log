@@ -1,0 +1,714 @@
+Actual Q1 attenuation nodes. Degrees=(63,); Taylor=48; fixed-point bits=448.
+::orx:: {"phase": "kernel-coefficients", "step": 0, "of": 63, "unit": "degrees"}
+::orx:: {"step": 1, "m": {"kernel_terms": 12}}
+::orx:: {"step": 2, "m": {"kernel_terms": 61}}
+::orx:: {"step": 3, "m": {"kernel_terms": 196}}
+::orx:: {"step": 4, "m": {"kernel_terms": 485}}
+::orx:: {"step": 5, "m": {"kernel_terms": 1016}}
+::orx:: {"step": 6, "m": {"kernel_terms": 1897}}
+::orx:: {"step": 7, "m": {"kernel_terms": 3256}}
+::orx:: {"step": 8, "m": {"kernel_terms": 5241}}
+::orx:: {"step": 9, "m": {"kernel_terms": 8020}}
+::orx:: {"step": 10, "m": {"kernel_terms": 11781}}
+::orx:: {"step": 11, "m": {"kernel_terms": 16732}}
+::orx:: {"step": 12, "m": {"kernel_terms": 23101}}
+::orx:: {"step": 13, "m": {"kernel_terms": 31136}}
+::orx:: {"step": 14, "m": {"kernel_terms": 41105}}
+::orx:: {"step": 15, "m": {"kernel_terms": 53296}}
+::orx:: {"step": 16, "m": {"kernel_terms": 68017}}
+::orx:: {"step": 17, "m": {"kernel_terms": 85596}}
+::orx:: {"step": 18, "m": {"kernel_terms": 106381}}
+::orx:: {"step": 19, "m": {"kernel_terms": 130740}}
+::orx:: {"step": 20, "m": {"kernel_terms": 159061}}
+::orx:: {"step": 21, "m": {"kernel_terms": 191752}}
+::orx:: {"step": 22, "m": {"kernel_terms": 229241}}
+::orx:: {"step": 23, "m": {"kernel_terms": 271976}}
+::orx:: {"step": 24, "m": {"kernel_terms": 320425}}
+::orx:: {"step": 25, "m": {"kernel_terms": 375076}}
+::orx:: {"step": 26, "m": {"kernel_terms": 436437}}
+::orx:: {"step": 27, "m": {"kernel_terms": 505036}}
+::orx:: {"step": 28, "m": {"kernel_terms": 581421}}
+::orx:: {"step": 29, "m": {"kernel_terms": 666160}}
+::orx:: {"step": 30, "m": {"kernel_terms": 759841}}
+::orx:: {"step": 31, "m": {"kernel_terms": 863072}}
+::orx:: {"step": 32, "m": {"kernel_terms": 976481}}
+::orx:: {"step": 33, "m": {"kernel_terms": 1100716}}
+::orx:: {"step": 34, "m": {"kernel_terms": 1236445}}
+::orx:: {"step": 35, "m": {"kernel_terms": 1384356}}
+::orx:: {"step": 36, "m": {"kernel_terms": 1545157}}
+::orx:: {"step": 37, "m": {"kernel_terms": 1719576}}
+::orx:: {"step": 38, "m": {"kernel_terms": 1908361}}
+::orx:: {"step": 39, "m": {"kernel_terms": 2112280}}
+::orx:: {"step": 40, "m": {"kernel_terms": 2332121}}
+::orx:: {"step": 41, "m": {"kernel_terms": 2568692}}
+::orx:: {"step": 42, "m": {"kernel_terms": 2822821}}
+::orx:: {"step": 43, "m": {"kernel_terms": 3095356}}
+::orx:: {"step": 44, "m": {"kernel_terms": 3387165}}
+::orx:: {"step": 45, "m": {"kernel_terms": 3699136}}
+::orx:: {"step": 46, "m": {"kernel_terms": 4032177}}
+::orx:: {"step": 47, "m": {"kernel_terms": 4387216}}
+::orx:: {"step": 48, "m": {"kernel_terms": 4765201}}
+::orx:: {"step": 49, "m": {"kernel_terms": 5167100}}
+::orx:: {"step": 50, "m": {"kernel_terms": 5593901}}
+::orx:: {"step": 51, "m": {"kernel_terms": 6046612}}
+::orx:: {"step": 52, "m": {"kernel_terms": 6526261}}
+::orx:: {"step": 53, "m": {"kernel_terms": 7033896}}
+::orx:: {"step": 54, "m": {"kernel_terms": 7570585}}
+::orx:: {"step": 55, "m": {"kernel_terms": 8137416}}
+::orx:: {"step": 56, "m": {"kernel_terms": 8735497}}
+::orx:: {"step": 57, "m": {"kernel_terms": 9365956}}
+::orx:: {"step": 58, "m": {"kernel_terms": 10029941}}
+::orx:: {"step": 59, "m": {"kernel_terms": 10728620}}
+::orx:: {"step": 60, "m": {"kernel_terms": 11463181}}
+::orx:: {"step": 61, "m": {"kernel_terms": 12234832}}
+::orx:: {"step": 62, "m": {"kernel_terms": 13044801}}
+::orx:: {"step": 63, "m": {"kernel_terms": 13894336}}
+::orx:: {"phase": "fixed-point-solves", "step": 0, "of": 4096, "unit": "completed pivots"}
+Solving n=63, cosine, dimension=2048.
+::orx:: {"step": 8}
+::orx:: {"step": 16}
+::orx:: {"step": 24}
+::orx:: {"step": 32}
+::orx:: {"step": 40}
+::orx:: {"step": 48}
+::orx:: {"step": 56}
+::orx:: {"step": 64}
+::orx:: {"step": 72}
+::orx:: {"step": 80}
+::orx:: {"step": 88}
+::orx:: {"step": 96}
+::orx:: {"step": 104}
+::orx:: {"step": 112}
+::orx:: {"step": 120}
+::orx:: {"step": 128}
+::orx:: {"step": 136}
+::orx:: {"step": 144}
+::orx:: {"step": 152}
+::orx:: {"step": 160}
+::orx:: {"step": 168}
+::orx:: {"step": 176}
+::orx:: {"step": 184}
+::orx:: {"step": 192}
+::orx:: {"step": 200}
+::orx:: {"step": 208}
+::orx:: {"step": 216}
+::orx:: {"step": 224}
+::orx:: {"step": 232}
+::orx:: {"step": 240}
+::orx:: {"step": 248}
+::orx:: {"step": 256}
+::orx:: {"step": 264}
+::orx:: {"step": 272}
+::orx:: {"step": 280}
+::orx:: {"step": 288}
+::orx:: {"step": 296}
+::orx:: {"step": 304}
+::orx:: {"step": 312}
+::orx:: {"step": 320}
+::orx:: {"step": 328}
+::orx:: {"step": 336}
+::orx:: {"step": 344}
+::orx:: {"step": 352}
+::orx:: {"step": 360}
+::orx:: {"step": 368}
+::orx:: {"step": 376}
+::orx:: {"step": 384}
+::orx:: {"step": 392}
+::orx:: {"step": 400}
+::orx:: {"step": 408}
+::orx:: {"step": 416}
+::orx:: {"step": 424}
+::orx:: {"step": 432}
+::orx:: {"step": 440}
+::orx:: {"step": 448}
+::orx:: {"step": 456}
+::orx:: {"step": 464}
+::orx:: {"step": 472}
+::orx:: {"step": 480}
+::orx:: {"step": 488}
+::orx:: {"step": 496}
+::orx:: {"step": 504}
+::orx:: {"step": 512}
+::orx:: {"step": 520}
+::orx:: {"step": 528}
+::orx:: {"step": 536}
+::orx:: {"step": 544}
+::orx:: {"step": 552}
+::orx:: {"step": 560}
+::orx:: {"step": 568}
+::orx:: {"step": 576}
+::orx:: {"step": 584}
+::orx:: {"step": 592}
+::orx:: {"step": 600}
+::orx:: {"step": 608}
+::orx:: {"step": 616}
+::orx:: {"step": 624}
+::orx:: {"step": 632}
+::orx:: {"step": 640}
+::orx:: {"step": 648}
+::orx:: {"step": 656}
+::orx:: {"step": 664}
+::orx:: {"step": 672}
+::orx:: {"step": 680}
+::orx:: {"step": 688}
+::orx:: {"step": 696}
+::orx:: {"step": 704}
+::orx:: {"step": 712}
+::orx:: {"step": 720}
+::orx:: {"step": 728}
+::orx:: {"step": 736}
+::orx:: {"step": 744}
+::orx:: {"step": 752}
+::orx:: {"step": 760}
+::orx:: {"step": 768}
+::orx:: {"step": 776}
+::orx:: {"step": 784}
+::orx:: {"step": 792}
+::orx:: {"step": 800}
+::orx:: {"step": 808}
+::orx:: {"step": 816}
+::orx:: {"step": 824}
+::orx:: {"step": 832}
+::orx:: {"step": 840}
+::orx:: {"step": 848}
+::orx:: {"step": 856}
+::orx:: {"step": 864}
+::orx:: {"step": 872}
+::orx:: {"step": 880}
+::orx:: {"step": 888}
+::orx:: {"step": 896}
+::orx:: {"step": 904}
+::orx:: {"step": 912}
+::orx:: {"step": 920}
+::orx:: {"step": 928}
+::orx:: {"step": 936}
+::orx:: {"step": 944}
+::orx:: {"step": 952}
+::orx:: {"step": 960}
+::orx:: {"step": 968}
+::orx:: {"step": 976}
+::orx:: {"step": 984}
+::orx:: {"step": 992}
+::orx:: {"step": 1000}
+::orx:: {"step": 1008}
+::orx:: {"step": 1016}
+::orx:: {"step": 1024}
+::orx:: {"step": 1032}
+::orx:: {"step": 1040}
+::orx:: {"step": 1048}
+::orx:: {"step": 1056}
+::orx:: {"step": 1064}
+::orx:: {"step": 1072}
+::orx:: {"step": 1080}
+::orx:: {"step": 1088}
+::orx:: {"step": 1096}
+::orx:: {"step": 1104}
+::orx:: {"step": 1112}
+::orx:: {"step": 1120}
+::orx:: {"step": 1128}
+::orx:: {"step": 1136}
+::orx:: {"step": 1144}
+::orx:: {"step": 1152}
+::orx:: {"step": 1160}
+::orx:: {"step": 1168}
+::orx:: {"step": 1176}
+::orx:: {"step": 1184}
+::orx:: {"step": 1192}
+::orx:: {"step": 1200}
+::orx:: {"step": 1208}
+::orx:: {"step": 1216}
+::orx:: {"step": 1224}
+::orx:: {"step": 1232}
+::orx:: {"step": 1240}
+::orx:: {"step": 1248}
+::orx:: {"step": 1256}
+::orx:: {"step": 1264}
+::orx:: {"step": 1272}
+::orx:: {"step": 1280}
+::orx:: {"step": 1288}
+::orx:: {"step": 1296}
+::orx:: {"step": 1304}
+::orx:: {"step": 1312}
+::orx:: {"step": 1320}
+::orx:: {"step": 1328}
+::orx:: {"step": 1336}
+::orx:: {"step": 1344}
+::orx:: {"step": 1352}
+::orx:: {"step": 1360}
+::orx:: {"step": 1368}
+::orx:: {"step": 1376}
+::orx:: {"step": 1384}
+::orx:: {"step": 1392}
+::orx:: {"step": 1400}
+::orx:: {"step": 1408}
+::orx:: {"step": 1416}
+::orx:: {"step": 1424}
+::orx:: {"step": 1432}
+::orx:: {"step": 1440}
+::orx:: {"step": 1448}
+::orx:: {"step": 1456}
+::orx:: {"step": 1464}
+::orx:: {"step": 1472}
+::orx:: {"step": 1480}
+::orx:: {"step": 1488}
+::orx:: {"step": 1496}
+::orx:: {"step": 1504}
+::orx:: {"step": 1512}
+::orx:: {"step": 1520}
+::orx:: {"step": 1528}
+::orx:: {"step": 1536}
+::orx:: {"step": 1544}
+::orx:: {"step": 1552}
+::orx:: {"step": 1560}
+::orx:: {"step": 1568}
+::orx:: {"step": 1576}
+::orx:: {"step": 1584}
+::orx:: {"step": 1592}
+::orx:: {"step": 1600}
+::orx:: {"step": 1608}
+::orx:: {"step": 1616}
+::orx:: {"step": 1624}
+::orx:: {"step": 1632}
+::orx:: {"step": 1640}
+::orx:: {"step": 1648}
+::orx:: {"step": 1656}
+::orx:: {"step": 1664}
+::orx:: {"step": 1672}
+::orx:: {"step": 1680}
+::orx:: {"step": 1688}
+::orx:: {"step": 1696}
+::orx:: {"step": 1704}
+::orx:: {"step": 1712}
+::orx:: {"step": 1720}
+::orx:: {"step": 1728}
+::orx:: {"step": 1736}
+::orx:: {"step": 1744}
+::orx:: {"step": 1752}
+::orx:: {"step": 1760}
+::orx:: {"step": 1768}
+::orx:: {"step": 1776}
+::orx:: {"step": 1784}
+::orx:: {"step": 1792}
+::orx:: {"step": 1800}
+::orx:: {"step": 1808}
+::orx:: {"step": 1816}
+::orx:: {"step": 1824}
+::orx:: {"step": 1832}
+::orx:: {"step": 1840}
+::orx:: {"step": 1848}
+::orx:: {"step": 1856}
+::orx:: {"step": 1864}
+::orx:: {"step": 1872}
+::orx:: {"step": 1880}
+::orx:: {"step": 1888}
+::orx:: {"step": 1896}
+::orx:: {"step": 1904}
+::orx:: {"step": 1912}
+::orx:: {"step": 1920}
+::orx:: {"step": 1928}
+::orx:: {"step": 1936}
+::orx:: {"step": 1944}
+::orx:: {"step": 1952}
+::orx:: {"step": 1960}
+::orx:: {"step": 1968}
+::orx:: {"step": 1976}
+::orx:: {"step": 1984}
+::orx:: {"step": 1992}
+::orx:: {"step": 2000}
+::orx:: {"step": 2008}
+::orx:: {"step": 2016}
+::orx:: {"step": 2024}
+::orx:: {"step": 2032}
+::orx:: {"step": 2040}
+::orx:: {"step": 2048}
+{"degree": 63, "sector": "cosine", "node": "0", "node_x": 0.0, "response_lower": "7.6486216001965E-1", "response_upper": "7.6486217747406E-1", "solve_error_upper": "1E-24", "weight_error_upper": "8.7271980118252E-9", "displacement_upper": "1.7454396023651E-8"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "cosine", "node": "0", "node_x": 0.0, "response_lower": 0.7648621600196543, "response_upper": 0.7648621774740504, "solve_error_upper": 1e-24, "weight_error_upper": 8.727198011825164e-09, "displacement_upper": 1.7454396023650327e-08}}
+{"degree": 63, "sector": "cosine", "node": "1/1890", "node_x": 0.0005291005291005291, "response_lower": "7.6535290469690E-1", "response_upper": "7.6535292215142E-1", "solve_error_upper": "1E-24", "weight_error_upper": "8.7272534408191E-9", "displacement_upper": "5.2463015857146E-4"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "cosine", "node": "1/1890", "node_x": 0.0005291005291005291, "response_lower": 0.7653529046969045, "response_upper": 0.7653529221514114, "solve_error_upper": 1e-24, "weight_error_upper": 8.727253440819033e-09, "displacement_upper": 0.0005246301585714598}}
+{"degree": 63, "sector": "cosine", "node": "1/945", "node_x": 0.0010582010582010583, "response_lower": "7.6584377309625E-1", "response_upper": "7.6584379055110E-1", "solve_error_upper": "1E-24", "weight_error_upper": "8.7274197264708E-9", "displacement_upper": "1.0493631371507E-3"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "cosine", "node": "1/945", "node_x": 0.0010582010582010583, "response_lower": 0.7658437730962525, "response_upper": 0.765843790551092, "solve_error_upper": 1e-24, "weight_error_upper": 8.727419726470728e-09, "displacement_upper": 0.0010493631371506513}}
+{"degree": 63, "sector": "cosine", "node": "1/630", "node_x": 0.0015873015873015873, "response_lower": "7.6633476524129E-1", "response_upper": "7.6633478269669E-1", "solve_error_upper": "1E-24", "weight_error_upper": "8.7276968647908E-9", "displacement_upper": "1.5742165067284E-3"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "cosine", "node": "1/630", "node_x": 0.0015873015873015873, "response_lower": 0.7663347652412943, "response_upper": 0.7663347826966881, "solve_error_upper": 1e-24, "weight_error_upper": 8.727696864790777e-09, "displacement_upper": 0.0015742165067283494}}
+{"degree": 63, "sector": "cosine", "node": "2/945", "node_x": 0.0021164021164021165, "response_lower": "7.6682588115588E-1", "response_upper": "7.6682589861206E-1", "solve_error_upper": "1E-24", "weight_error_upper": "8.7280848491310E-9", "displacement_upper": "2.0991903836800E-3"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "cosine", "node": "2/945", "node_x": 0.0021164021164021165, "response_lower": 0.7668258811558873, "response_upper": 0.7668258986120571, "solve_error_upper": 1e-24, "weight_error_upper": 8.72808484913093e-09, "displacement_upper": 0.002099190383679959}}
+{"degree": 63, "sector": "cosine", "node": "1/378", "node_x": 0.0026455026455026454, "response_lower": "7.6731712086414E-1", "response_upper": "7.6731713832132E-1", "solve_error_upper": "1E-24", "weight_error_upper": "8.7285836701855E-9", "displacement_upper": "2.6242848841632E-3"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "cosine", "node": "1/378", "node_x": 0.0026455026455026454, "response_lower": 0.7673171208641493, "response_upper": 0.7673171383213166, "solve_error_upper": 1e-24, "weight_error_upper": 8.728583670185475e-09, "displacement_upper": 0.0026242848841631938}}
+{"degree": 63, "sector": "cosine", "node": "1/315", "node_x": 0.0031746031746031746, "response_lower": "7.6780848439045E-1", "response_upper": "7.6780850184885E-1", "solve_error_upper": "1E-24", "weight_error_upper": "8.7291933159931E-9", "displacement_upper": "3.1495001241198E-3"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "cosine", "node": "1/315", "node_x": 0.0031746031746031746, "response_lower": 0.7678084843904562, "response_upper": 0.7678085018488429, "solve_error_upper": 1e-24, "weight_error_upper": 8.729193315993083e-09, "displacement_upper": 0.0031495001241197158}}
+{"degree": 63, "sector": "cosine", "node": "1/270", "node_x": 0.003703703703703704, "response_lower": "7.6829997175944E-1", "response_upper": "7.6829998921927E-1", "solve_error_upper": "1E-24", "weight_error_upper": "8.7299137719392E-9", "displacement_upper": "3.6748362192768E-3"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "cosine", "node": "1/270", "node_x": 0.003703703703703704, "response_lower": 0.7682999717594416, "response_upper": 0.7682999892192691, "solve_error_upper": 1e-24, "weight_error_upper": 8.729913771939152e-09, "displacement_upper": 0.0036748362192767607}}
+{"degree": 63, "sector": "cosine", "node": "4/945", "node_x": 0.004232804232804233, "response_lower": "7.6879158299599E-1", "response_upper": "7.6879160045749E-1", "solve_error_upper": "1E-24", "weight_error_upper": "8.7307450207588E-9", "displacement_upper": "4.2002932851488E-3"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "cosine", "node": "4/945", "node_x": 0.004232804232804233, "response_lower": 0.7687915829959947, "response_upper": 0.7687916004574847, "solve_error_upper": 1e-24, "weight_error_upper": 8.730745020758707e-09, "displacement_upper": 0.004200293285148748}}
+{"degree": 63, "sector": "cosine", "node": "1/210", "node_x": 0.004761904761904762, "response_lower": "7.6928331812525E-1", "response_upper": "7.6928333558864E-1", "solve_error_upper": "1E-24", "weight_error_upper": "8.7316870425398E-9", "displacement_upper": "4.7258714370389E-3"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "cosine", "node": "1/210", "node_x": 0.004761904761904762, "response_lower": 0.7692833181252591, "response_upper": 0.7692833355886332, "solve_error_upper": 1e-24, "weight_error_upper": 8.73168704253979e-09, "displacement_upper": 0.00472587143703888}}
+{"degree": 63, "sector": "cosine", "node": "1/189", "node_x": 0.005291005291005291, "response_lower": "7.6977517717263E-1", "response_upper": "7.6977519463812E-1", "solve_error_upper": "1E-24", "weight_error_upper": "8.7327398147275E-9", "displacement_upper": "5.2515707900408E-3"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "cosine", "node": "1/189", "node_x": 0.005291005291005291, "response_lower": 0.7697751771726312, "response_upper": 0.7697751946381108, "solve_error_upper": 1e-24, "weight_error_upper": 8.732739814727403e-09, "displacement_upper": 0.005251570790040725}}
+{"degree": 63, "sector": "cosine", "node": "11/1890", "node_x": 0.00582010582010582, "response_lower": "7.7026716016375E-1", "response_upper": "7.7026717763157E-1", "solve_error_upper": "1E-24", "weight_error_upper": "8.7339033121280E-9", "displacement_upper": "5.7773914590398E-3"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "cosine", "node": "11/1890", "node_x": 0.00582010582010582, "response_lower": 0.7702671601637593, "response_upper": 0.7702671776315659, "solve_error_upper": 1e-24, "weight_error_upper": 8.733903312127928e-09, "displacement_upper": 0.005777391459039783}}
+{"degree": 63, "sector": "cosine", "node": "2/315", "node_x": 0.006349206349206349, "response_lower": "7.7075926712454E-1", "response_upper": "7.7075928459490E-1", "solve_error_upper": "1E-24", "weight_error_upper": "8.7351775069142E-9", "displacement_upper": "6.3033335587151E-3"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "cosine", "node": "2/315", "node_x": 0.006349206349206349, "response_lower": 0.7707592671245417, "response_upper": 0.7707592845948966, "solve_error_upper": 1e-24, "weight_error_upper": 8.735177506914114e-09, "displacement_upper": 0.006303333558715048}}
+{"degree": 63, "sector": "cosine", "node": "13/1890", "node_x": 0.0068783068783068784, "response_lower": "7.7125149808112E-1", "response_upper": "7.7125151555426E-1", "solve_error_upper": "1E-24", "weight_error_upper": "8.7365623686306E-9", "displacement_upper": "6.8293972035406E-3"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "cosine", "node": "13/1890", "node_x": 0.0068783068783068784, "response_lower": 0.7712514980811254, "response_upper": 0.7712515155542501, "solve_error_upper": 1e-24, "weight_error_upper": 8.736562368630522e-09, "displacement_upper": 0.006829397203540541}}
+{"degree": 63, "sector": "cosine", "node": "1/135", "node_x": 0.007407407407407408, "response_lower": "7.7174385305990E-1", "response_upper": "7.7174387053603E-1", "solve_error_upper": "1E-24", "weight_error_upper": "8.7380578641996E-9", "displacement_upper": "7.3555825077869E-3"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "cosine", "node": "1/135", "node_x": 0.007407407407407408, "response_lower": 0.7717438530599052, "response_upper": 0.7717438705360209, "solve_error_upper": 1e-24, "weight_error_upper": 8.738057864199538e-09, "displacement_upper": 0.007355582507786853}}
+{"degree": 63, "sector": "cosine", "node": "1/126", "node_x": 0.007936507936507936, "response_lower": "7.7223633208752E-1", "response_upper": "7.7223634956685E-1", "solve_error_upper": "1E-24", "weight_error_upper": "8.7396639579279E-9", "displacement_upper": "7.8818895855227E-3"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "cosine", "node": "1/126", "node_x": 0.007936507936507936, "response_lower": 0.7722363320875218, "response_upper": 0.7722363495668497, "solve_error_upper": 1e-24, "weight_error_upper": 8.739663957927855e-09, "displacement_upper": 0.007881889585522644}}
+{"degree": 63, "sector": "cosine", "node": "1/30", "node_x": 0.03333333333333333, "response_lower": "7.9602178723128E-1", "response_upper": "7.9602180512228E-1", "solve_error_upper": "1E-24", "weight_error_upper": "8.9454945724460E-9", "displacement_upper": "3.3290023885016E-2"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "cosine", "node": "1/30", "node_x": 0.03333333333333333, "response_lower": 0.7960217872312813, "response_upper": 0.7960218051222704, "solve_error_upper": 1e-24, "weight_error_upper": 8.945494572445921e-09, "displacement_upper": 0.033290023885015216}}
+{"degree": 63, "sector": "cosine", "node": "1/15", "node_x": 0.06666666666666667, "response_lower": "8.2768029148369E-1", "response_upper": "8.2768031064745E-1", "solve_error_upper": "1E-24", "weight_error_upper": "9.5818754466690E-9", "displacement_upper": "6.7084478726261E-2"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "cosine", "node": "1/15", "node_x": 0.06666666666666667, "response_lower": 0.8276802914836933, "response_upper": 0.8276803106474441, "solve_error_upper": 1e-24, "weight_error_upper": 9.581875446668912e-09, "displacement_upper": 0.06708447872626024}}
+{"degree": 63, "sector": "cosine", "node": "1/10", "node_x": 0.1, "response_lower": "8.5984830508002E-1", "response_upper": "8.5984832626456E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1.0592261728399E-8", "displacement_upper": "1.0140892454830E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "cosine", "node": "1/10", "node_x": 0.1, "response_lower": 0.8598483050800291, "response_upper": 0.8598483262645525, "solve_error_upper": 1e-24, "weight_error_upper": 1.0592261728398798e-08, "displacement_upper": 0.10140892454829877}}
+{"degree": 63, "sector": "cosine", "node": "2/15", "node_x": 0.13333333333333333, "response_lower": "8.9253874661779E-1", "response_upper": "8.9253877047643E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1.1929312212074E-8", "displacement_upper": "1.3628743387513E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "cosine", "node": "2/15", "node_x": 0.13333333333333333, "response_lower": 0.8925387466177991, "response_upper": 0.8925387704764235, "solve_error_upper": 1e-24, "weight_error_upper": 1.1929312212073436e-08, "displacement_upper": 0.1362874338751252}}
+{"degree": 63, "sector": "cosine", "node": "1/6", "node_x": 0.16666666666666666, "response_lower": "9.2576630574479E-1", "response_upper": "9.2576633286039E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1.3557792927924E-8", "displacement_upper": "1.7174313563833E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "cosine", "node": "1/6", "node_x": 0.16666666666666666, "response_lower": 0.9257663057447962, "response_upper": 0.9257663328603821, "solve_error_upper": 1e-24, "weight_error_upper": 1.3557792927923247e-08, "displacement_upper": 0.17174313563832772}}
+{"degree": 63, "sector": "cosine", "node": "1/5", "node_x": 0.2, "response_lower": "9.5954709220565E-1", "response_upper": "9.5954712312375E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1.5459045242353E-8", "displacement_upper": "2.0779857166789E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "cosine", "node": "1/5", "node_x": 0.2, "response_lower": 0.9595470922056578, "response_upper": 0.9595471231237483, "solve_error_upper": 1e-24, "weight_error_upper": 1.5459045242352972e-08, "displacement_upper": 0.20779857166788482}}
+{"degree": 63, "sector": "cosine", "node": "7/30", "node_x": 0.23333333333333334, "response_lower": "9.9389839308605E-1", "response_upper": "9.9389842834488E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1.7629407002932E-8", "displacement_upper": "2.4447595234594E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "cosine", "node": "7/30", "node_x": 0.23333333333333334, "response_lower": 0.993898393086057, "response_upper": 0.993898428344871, "solve_error_upper": 1e-24, "weight_error_upper": 1.7629407002931292e-08, "displacement_upper": 0.2444759523459328}}
+{"degree": 63, "sector": "cosine", "node": "4/15", "node_x": 0.26666666666666666, "response_lower": "1.0288385045759E+0", "response_upper": "1.0288385447301E+0", "solve_error_upper": "1E-24", "weight_error_upper": "2.0077066204619E-8", "displacement_upper": "2.8179735012296E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "cosine", "node": "4/15", "node_x": 0.26666666666666666, "response_lower": 1.028838504575921, "response_upper": 1.0288385447300534, "solve_error_upper": 1e-24, "weight_error_upper": 2.007706620461843e-08, "displacement_upper": 0.28179735012295964}}
+{"degree": 63, "sector": "cosine", "node": "3/10", "node_x": 0.3, "response_lower": "1.0643866169957E+0", "response_upper": "1.0643866626344E+0", "solve_error_upper": "1E-24", "weight_error_upper": "2.2819298295494E-8", "displacement_upper": "3.1978485348655E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "cosine", "node": "3/10", "node_x": 0.3, "response_lower": 1.0643866169957472, "response_upper": 1.064386662634344, "solve_error_upper": 1e-24, "weight_error_upper": 2.2819298295493158e-08, "displacement_upper": 0.31978485348654195}}
+{"degree": 63, "sector": "cosine", "node": "1/3", "node_x": 0.3333333333333333, "response_lower": "1.1005627391138E+0", "response_upper": "1.1005627908749E+0", "solve_error_upper": "1E-24", "weight_error_upper": "2.5880534452908E-8", "displacement_upper": "3.5846069514524E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "cosine", "node": "1/3", "node_x": 0.3333333333333333, "response_lower": 1.1005627391138137, "response_upper": 1.1005627908748827, "solve_error_upper": 1e-24, "weight_error_upper": 2.5880534452907265e-08, "displacement_upper": 0.3584606951452377}}
+{"degree": 63, "sector": "cosine", "node": "11/30", "node_x": 0.36666666666666664, "response_lower": "1.1373876522834E+0", "response_upper": "1.1373877108658E+0", "solve_error_upper": "1E-24", "weight_error_upper": "2.9291173751929E-8", "displacement_upper": "3.9784736320000E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "cosine", "node": "11/30", "node_x": 0.36666666666666664, "response_lower": 1.1373876522834234, "response_upper": 1.1373877108657708, "solve_error_upper": 1e-24, "weight_error_upper": 2.9291173751928547e-08, "displacement_upper": 0.39784736319999625}}
+{"degree": 63, "sector": "cosine", "node": "2/5", "node_x": 0.4, "response_lower": "1.1748828878493E+0", "response_upper": "1.1748829540233E+0", "solve_error_upper": "1E-24", "weight_error_upper": "3.3086947039522E-8", "displacement_upper": "4.3796770117765E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "cosine", "node": "2/5", "node_x": 0.4, "response_lower": 1.1748828878493915, "response_upper": 1.1748829540232857, "solve_error_upper": 1e-24, "weight_error_upper": 3.308694703952167e-08, "displacement_upper": 0.4379677011776435}}
+{"degree": 63, "sector": "cosine", "node": "13/30", "node_x": 0.43333333333333335, "response_lower": "1.2130707232543E+0", "response_upper": "1.2130707978718E+0", "solve_error_upper": "1E-24", "weight_error_upper": "3.7308666562743E-8", "displacement_upper": "4.7884500108485E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "cosine", "node": "13/30", "node_x": 0.43333333333333335, "response_lower": 1.2130707232543703, "response_upper": 1.2130707978717035, "solve_error_upper": 1e-24, "weight_error_upper": 3.7308666562742584e-08, "displacement_upper": 0.4788450010848431}}
+{"degree": 63, "sector": "cosine", "node": "7/15", "node_x": 0.4666666666666667, "response_lower": "1.2519741936795E+0", "response_upper": "1.2519742776841E+0", "solve_error_upper": "1E-24", "weight_error_upper": "4.2002243749247E-8", "displacement_upper": "5.2050309261856E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "cosine", "node": "7/15", "node_x": 0.4666666666666667, "response_lower": 1.2519741936795552, "response_upper": 1.2519742776840428, "solve_error_upper": 1e-24, "weight_error_upper": 4.2002243749246483e-08, "displacement_upper": 0.5205030926185532}}
+{"degree": 63, "sector": "cosine", "node": "1/2", "node_x": 0.5, "response_lower": "1.2916171170950E+0", "response_upper": "1.2916172115329E+0", "solve_error_upper": "1E-24", "weight_error_upper": "4.7218898137305E-8", "displacement_upper": "5.6296643107417E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "cosine", "node": "1/2", "node_x": 0.5, "response_lower": 1.2916171170950106, "response_upper": 1.2916172115328068, "solve_error_upper": 1e-24, "weight_error_upper": 4.721889813730468e-08, "displacement_upper": 0.5629664310741614}}
+{"degree": 63, "sector": "cosine", "node": "1", "node_x": 1.0, "response_lower": "1.9945475442698E+0", "response_upper": "1.9945480364838E+0", "solve_error_upper": "1E-24", "weight_error_upper": "2.4610691965904E-7", "displacement_upper": "1.3166035105586E+0"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "cosine", "node": "1", "node_x": 1.0, "response_lower": 1.9945475442698977, "response_upper": 1.994548036483737, "solve_error_upper": 1e-24, "weight_error_upper": 2.4610691965903734e-07, "displacement_upper": 1.3166035105585747}}
+{"degree": 63, "sector": "cosine", "distinct_nodes": 32, "shrinking_max_upper": "7.7223634956685E-1", "fixed_max_upper": "1.2916172115329E+0", "control_upper": "1.9945480364838E+0", "max_solve_error_upper": "1E-24", "max_weight_error_upper": "2.4610691965904E-7"}
+::orx:: {"row": "grids", "m": {"degree": 63, "sector": "cosine", "distinct_nodes": 32, "shrinking_max_upper": 0.7722363495668497, "fixed_max_upper": 1.2916172115328068, "control_upper": 1.994548036483737, "max_solve_error_upper": 1e-24, "max_weight_error_upper": 2.4610691965903734e-07}}
+Solving n=63, sine, dimension=2048.
+::orx:: {"step": 2056}
+::orx:: {"step": 2064}
+::orx:: {"step": 2072}
+::orx:: {"step": 2080}
+::orx:: {"step": 2088}
+::orx:: {"step": 2096}
+::orx:: {"step": 2104}
+::orx:: {"step": 2112}
+::orx:: {"step": 2120}
+::orx:: {"step": 2128}
+::orx:: {"step": 2136}
+::orx:: {"step": 2144}
+::orx:: {"step": 2152}
+::orx:: {"step": 2160}
+::orx:: {"step": 2168}
+::orx:: {"step": 2176}
+::orx:: {"step": 2184}
+::orx:: {"step": 2192}
+::orx:: {"step": 2200}
+::orx:: {"step": 2208}
+::orx:: {"step": 2216}
+::orx:: {"step": 2224}
+::orx:: {"step": 2232}
+::orx:: {"step": 2240}
+::orx:: {"step": 2248}
+::orx:: {"step": 2256}
+::orx:: {"step": 2264}
+::orx:: {"step": 2272}
+::orx:: {"step": 2280}
+::orx:: {"step": 2288}
+::orx:: {"step": 2296}
+::orx:: {"step": 2304}
+::orx:: {"step": 2312}
+::orx:: {"step": 2320}
+::orx:: {"step": 2328}
+::orx:: {"step": 2336}
+::orx:: {"step": 2344}
+::orx:: {"step": 2352}
+::orx:: {"step": 2360}
+::orx:: {"step": 2368}
+::orx:: {"step": 2376}
+::orx:: {"step": 2384}
+::orx:: {"step": 2392}
+::orx:: {"step": 2400}
+::orx:: {"step": 2408}
+::orx:: {"step": 2416}
+::orx:: {"step": 2424}
+::orx:: {"step": 2432}
+::orx:: {"step": 2440}
+::orx:: {"step": 2448}
+::orx:: {"step": 2456}
+::orx:: {"step": 2464}
+::orx:: {"step": 2472}
+::orx:: {"step": 2480}
+::orx:: {"step": 2488}
+::orx:: {"step": 2496}
+::orx:: {"step": 2504}
+::orx:: {"step": 2512}
+::orx:: {"step": 2520}
+::orx:: {"step": 2528}
+::orx:: {"step": 2536}
+::orx:: {"step": 2544}
+::orx:: {"step": 2552}
+::orx:: {"step": 2560}
+::orx:: {"step": 2568}
+::orx:: {"step": 2576}
+::orx:: {"step": 2584}
+::orx:: {"step": 2592}
+::orx:: {"step": 2600}
+::orx:: {"step": 2608}
+::orx:: {"step": 2616}
+::orx:: {"step": 2624}
+::orx:: {"step": 2632}
+::orx:: {"step": 2640}
+::orx:: {"step": 2648}
+::orx:: {"step": 2656}
+::orx:: {"step": 2664}
+::orx:: {"step": 2672}
+::orx:: {"step": 2680}
+::orx:: {"step": 2688}
+::orx:: {"step": 2696}
+::orx:: {"step": 2704}
+::orx:: {"step": 2712}
+::orx:: {"step": 2720}
+::orx:: {"step": 2728}
+::orx:: {"step": 2736}
+::orx:: {"step": 2744}
+::orx:: {"step": 2752}
+::orx:: {"step": 2760}
+::orx:: {"step": 2768}
+::orx:: {"step": 2776}
+::orx:: {"step": 2784}
+::orx:: {"step": 2792}
+::orx:: {"step": 2800}
+::orx:: {"step": 2808}
+::orx:: {"step": 2816}
+::orx:: {"step": 2824}
+::orx:: {"step": 2832}
+::orx:: {"step": 2840}
+::orx:: {"step": 2848}
+::orx:: {"step": 2856}
+::orx:: {"step": 2864}
+::orx:: {"step": 2872}
+::orx:: {"step": 2880}
+::orx:: {"step": 2888}
+::orx:: {"step": 2896}
+::orx:: {"step": 2904}
+::orx:: {"step": 2912}
+::orx:: {"step": 2920}
+::orx:: {"step": 2928}
+::orx:: {"step": 2936}
+::orx:: {"step": 2944}
+::orx:: {"step": 2952}
+::orx:: {"step": 2960}
+::orx:: {"step": 2968}
+::orx:: {"step": 2976}
+::orx:: {"step": 2984}
+::orx:: {"step": 2992}
+::orx:: {"step": 3000}
+::orx:: {"step": 3008}
+::orx:: {"step": 3016}
+::orx:: {"step": 3024}
+::orx:: {"step": 3032}
+::orx:: {"step": 3040}
+::orx:: {"step": 3048}
+::orx:: {"step": 3056}
+::orx:: {"step": 3064}
+::orx:: {"step": 3072}
+::orx:: {"step": 3080}
+::orx:: {"step": 3088}
+::orx:: {"step": 3096}
+::orx:: {"step": 3104}
+::orx:: {"step": 3112}
+::orx:: {"step": 3120}
+::orx:: {"step": 3128}
+::orx:: {"step": 3136}
+::orx:: {"step": 3144}
+::orx:: {"step": 3152}
+::orx:: {"step": 3160}
+::orx:: {"step": 3168}
+::orx:: {"step": 3176}
+::orx:: {"step": 3184}
+::orx:: {"step": 3192}
+::orx:: {"step": 3200}
+::orx:: {"step": 3208}
+::orx:: {"step": 3216}
+::orx:: {"step": 3224}
+::orx:: {"step": 3232}
+::orx:: {"step": 3240}
+::orx:: {"step": 3248}
+::orx:: {"step": 3256}
+::orx:: {"step": 3264}
+::orx:: {"step": 3272}
+::orx:: {"step": 3280}
+::orx:: {"step": 3288}
+::orx:: {"step": 3296}
+::orx:: {"step": 3304}
+::orx:: {"step": 3312}
+::orx:: {"step": 3320}
+::orx:: {"step": 3328}
+::orx:: {"step": 3336}
+::orx:: {"step": 3344}
+::orx:: {"step": 3352}
+::orx:: {"step": 3360}
+::orx:: {"step": 3368}
+::orx:: {"step": 3376}
+::orx:: {"step": 3384}
+::orx:: {"step": 3392}
+::orx:: {"step": 3400}
+::orx:: {"step": 3408}
+::orx:: {"step": 3416}
+::orx:: {"step": 3424}
+::orx:: {"step": 3432}
+::orx:: {"step": 3440}
+::orx:: {"step": 3448}
+::orx:: {"step": 3456}
+::orx:: {"step": 3464}
+::orx:: {"step": 3472}
+::orx:: {"step": 3480}
+::orx:: {"step": 3488}
+::orx:: {"step": 3496}
+::orx:: {"step": 3504}
+::orx:: {"step": 3512}
+::orx:: {"step": 3520}
+::orx:: {"step": 3528}
+::orx:: {"step": 3536}
+::orx:: {"step": 3544}
+::orx:: {"step": 3552}
+::orx:: {"step": 3560}
+::orx:: {"step": 3568}
+::orx:: {"step": 3576}
+::orx:: {"step": 3584}
+::orx:: {"step": 3592}
+::orx:: {"step": 3600}
+::orx:: {"step": 3608}
+::orx:: {"step": 3616}
+::orx:: {"step": 3624}
+::orx:: {"step": 3632}
+::orx:: {"step": 3640}
+::orx:: {"step": 3648}
+::orx:: {"step": 3656}
+::orx:: {"step": 3664}
+::orx:: {"step": 3672}
+::orx:: {"step": 3680}
+::orx:: {"step": 3688}
+::orx:: {"step": 3696}
+::orx:: {"step": 3704}
+::orx:: {"step": 3712}
+::orx:: {"step": 3720}
+::orx:: {"step": 3728}
+::orx:: {"step": 3736}
+::orx:: {"step": 3744}
+::orx:: {"step": 3752}
+::orx:: {"step": 3760}
+::orx:: {"step": 3768}
+::orx:: {"step": 3776}
+::orx:: {"step": 3784}
+::orx:: {"step": 3792}
+::orx:: {"step": 3800}
+::orx:: {"step": 3808}
+::orx:: {"step": 3816}
+::orx:: {"step": 3824}
+::orx:: {"step": 3832}
+::orx:: {"step": 3840}
+::orx:: {"step": 3848}
+::orx:: {"step": 3856}
+::orx:: {"step": 3864}
+::orx:: {"step": 3872}
+::orx:: {"step": 3880}
+::orx:: {"step": 3888}
+::orx:: {"step": 3896}
+::orx:: {"step": 3904}
+::orx:: {"step": 3912}
+::orx:: {"step": 3920}
+::orx:: {"step": 3928}
+::orx:: {"step": 3936}
+::orx:: {"step": 3944}
+::orx:: {"step": 3952}
+::orx:: {"step": 3960}
+::orx:: {"step": 3968}
+::orx:: {"step": 3976}
+::orx:: {"step": 3984}
+::orx:: {"step": 3992}
+::orx:: {"step": 4000}
+::orx:: {"step": 4008}
+::orx:: {"step": 4016}
+::orx:: {"step": 4024}
+::orx:: {"step": 4032}
+::orx:: {"step": 4040}
+::orx:: {"step": 4048}
+::orx:: {"step": 4056}
+::orx:: {"step": 4064}
+::orx:: {"step": 4072}
+::orx:: {"step": 4080}
+::orx:: {"step": 4088}
+::orx:: {"step": 4096}
+{"degree": 63, "sector": "sine", "node": "0", "node_x": 0.0, "response_lower": "5.9377118552273E-1", "response_upper": "5.9377120297714E-1", "solve_error_upper": "1E-24", "weight_error_upper": "8.7271980118252E-9", "displacement_upper": "1.7454396023651E-8"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "sine", "node": "0", "node_x": 0.0, "response_lower": 0.5937711855227376, "response_upper": 0.5937712029771336, "solve_error_upper": 1e-24, "weight_error_upper": 8.727198011825164e-09, "displacement_upper": 1.7454396023650327e-08}}
+{"degree": 63, "sector": "sine", "node": "1/1890", "node_x": 0.0005291005291005291, "response_lower": "5.9414713845311E-1", "response_upper": "5.9414715590763E-1", "solve_error_upper": "1E-24", "weight_error_upper": "8.7272534408191E-9", "displacement_upper": "4.1215115553598E-4"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "sine", "node": "1/1890", "node_x": 0.0005291005291005291, "response_lower": 0.5941471384531142, "response_upper": 0.594147155907621, "solve_error_upper": 1e-24, "weight_error_upper": 8.727253440819033e-09, "displacement_upper": 0.0004121511555359716}}
+{"degree": 63, "sector": "sine", "node": "1/945", "node_x": 0.0010582010582010583, "response_lower": "5.9452318905772E-1", "response_upper": "5.9452320651257E-1", "solve_error_upper": "1E-24", "weight_error_upper": "8.7274197264708E-9", "displacement_upper": "8.2437614305633E-4"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "sine", "node": "1/945", "node_x": 0.0010582010582010583, "response_lower": 0.5945231890577233, "response_upper": 0.5945232065125627, "solve_error_upper": 1e-24, "weight_error_upper": 8.727419726470728e-09, "displacement_upper": 0.0008243761430563242}}
+{"degree": 63, "sector": "sine", "node": "1/630", "node_x": 0.0015873015873015873, "response_lower": "5.9489933734985E-1", "response_upper": "5.9489935480525E-1", "solve_error_upper": "1E-24", "weight_error_upper": "8.7276968647908E-9", "displacement_upper": "1.2366925408251E-3"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "sine", "node": "1/630", "node_x": 0.0015873015873015873, "response_lower": 0.594899337349856, "response_upper": 0.5948993548052498, "solve_error_upper": 1e-24, "weight_error_upper": 8.727696864790777e-09, "displacement_upper": 0.0012366925408250123}}
+{"degree": 63, "sector": "sine", "node": "2/945", "node_x": 0.0021164021164021165, "response_lower": "5.9527558334311E-1", "response_upper": "5.9527560079929E-1", "solve_error_upper": "1E-24", "weight_error_upper": "8.7280848491310E-9", "displacement_upper": "1.6491004724559E-3"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "sine", "node": "2/945", "node_x": 0.0021164021164021165, "response_lower": 0.5952755833431127, "response_upper": 0.5952756007992824, "solve_error_upper": 1e-24, "weight_error_upper": 8.72808484913093e-09, "displacement_upper": 0.0016491004724558745}}
+{"degree": 63, "sector": "sine", "node": "1/378", "node_x": 0.0026455026455026454, "response_lower": "5.9565192705140E-1", "response_upper": "5.9565194450857E-1", "solve_error_upper": "1E-24", "weight_error_upper": "8.7285836701855E-9", "displacement_upper": "2.0616000613107E-3"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "sine", "node": "1/378", "node_x": 0.0026455026455026454, "response_lower": 0.5956519270514009, "response_upper": 0.5956519445085683, "solve_error_upper": 1e-24, "weight_error_upper": 8.728583670185475e-09, "displacement_upper": 0.0020616000613106165}}
+{"degree": 63, "sector": "sine", "node": "1/315", "node_x": 0.0031746031746031746, "response_lower": "5.9602836848893E-1", "response_upper": "5.9602838594733E-1", "solve_error_upper": "1E-24", "weight_error_upper": "8.7291933159931E-9", "displacement_upper": "2.4741914305008E-3"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "sine", "node": "1/315", "node_x": 0.0031746031746031746, "response_lower": 0.596028368488934, "response_upper": 0.5960283859473207, "solve_error_upper": 1e-24, "weight_error_upper": 8.729193315993083e-09, "displacement_upper": 0.0024741914305007563}}
+{"degree": 63, "sector": "sine", "node": "1/270", "node_x": 0.003703703703703704, "response_lower": "5.9640490767022E-1", "response_upper": "5.9640492513006E-1", "solve_error_upper": "1E-24", "weight_error_upper": "8.7299137719392E-9", "displacement_upper": "2.8868747028896E-3"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "sine", "node": "1/270", "node_x": 0.003703703703703704, "response_lower": 0.5964049076702296, "response_upper": 0.596404925130057, "solve_error_upper": 1e-24, "weight_error_upper": 8.729913771939152e-09, "displacement_upper": 0.002886874702889548}}
+{"degree": 63, "sector": "sine", "node": "4/945", "node_x": 0.004232804232804233, "response_lower": "5.9678154461010E-1", "response_upper": "5.9678156207160E-1", "solve_error_upper": "1E-24", "weight_error_upper": "8.7307450207588E-9", "displacement_upper": "3.2996500010939E-3"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "sine", "node": "4/945", "node_x": 0.004232804232804233, "response_lower": 0.5967815446101072, "response_upper": 0.5967815620715973, "solve_error_upper": 1e-24, "weight_error_upper": 8.730745020758707e-09, "displacement_upper": 0.003299650001093894}}
+{"degree": 63, "sector": "sine", "node": "1/210", "node_x": 0.004761904761904762, "response_lower": "5.9715827932368E-1", "response_upper": "5.9715829678707E-1", "solve_error_upper": "1E-24", "weight_error_upper": "8.7316870425398E-9", "displacement_upper": "3.7125174474863E-3"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "sine", "node": "1/210", "node_x": 0.004761904761904762, "response_lower": 0.5971582793236876, "response_upper": 0.5971582967870618, "solve_error_upper": 1e-24, "weight_error_upper": 8.73168704253979e-09, "displacement_upper": 0.003712517447486236}}
+{"degree": 63, "sector": "sine", "node": "1/189", "node_x": 0.005291005291005291, "response_lower": "5.9753511182639E-1", "response_upper": "5.9753512929188E-1", "solve_error_upper": "1E-24", "weight_error_upper": "8.7327398147275E-9", "displacement_upper": "4.1254771641965E-3"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "sine", "node": "1/189", "node_x": 0.005291005291005291, "response_lower": 0.5975351118263905, "response_upper": 0.5975351292918701, "solve_error_upper": 1e-24, "weight_error_upper": 8.732739814727403e-09, "displacement_upper": 0.0041254771641964305}}
+{"degree": 63, "sector": "sine", "node": "11/1890", "node_x": 0.00582010582010582, "response_lower": "5.9791204213393E-1", "response_upper": "5.9791205960174E-1", "solve_error_upper": "1E-24", "weight_error_upper": "8.7339033121280E-9", "displacement_upper": "4.5385292731137E-3"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "sine", "node": "11/1890", "node_x": 0.00582010582010582, "response_lower": 0.597912042133933, "response_upper": 0.5979120596017395, "solve_error_upper": 1e-24, "weight_error_upper": 8.733903312127928e-09, "displacement_upper": 0.00453852927311361}}
+{"degree": 63, "sector": "sine", "node": "2/315", "node_x": 0.006349206349206349, "response_lower": "5.9828907026232E-1", "response_upper": "5.9828908773269E-1", "solve_error_upper": "1E-24", "weight_error_upper": "8.7351775069142E-9", "displacement_upper": "4.9516738958881E-3"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "sine", "node": "2/315", "node_x": 0.006349206349206349, "response_lower": 0.598289070262328, "response_upper": 0.5982890877326831, "solve_error_upper": 1e-24, "weight_error_upper": 8.735177506914114e-09, "displacement_upper": 0.004951673895888025}}
+{"degree": 63, "sector": "sine", "node": "13/1890", "node_x": 0.0068783068783068784, "response_lower": "5.9866619622788E-1", "response_upper": "5.9866621370101E-1", "solve_error_upper": "1E-24", "weight_error_upper": "8.7365623686306E-9", "displacement_upper": "5.3649111539329E-3"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "sine", "node": "13/1890", "node_x": 0.0068783068783068784, "response_lower": 0.5986661962278829, "response_upper": 0.5986662137010077, "solve_error_upper": 1e-24, "weight_error_upper": 8.736562368630522e-09, "displacement_upper": 0.005364911153932872}}
+{"degree": 63, "sector": "sine", "node": "1/135", "node_x": 0.007407407407407408, "response_lower": "5.9904342004719E-1", "response_upper": "5.9904343752332E-1", "solve_error_upper": "1E-24", "weight_error_upper": "8.7380578641996E-9", "displacement_upper": "5.7782411684262E-3"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "sine", "node": "1/135", "node_x": 0.007407407407407408, "response_lower": 0.5990434200471977, "response_upper": 0.5990434375233133, "solve_error_upper": 1e-24, "weight_error_upper": 8.738057864199538e-09, "displacement_upper": 0.005778241168426104}}
+{"degree": 63, "sector": "sine", "node": "1/126", "node_x": 0.007936507936507936, "response_lower": "5.9942074173716E-1", "response_upper": "5.9942075921650E-1", "solve_error_upper": "1E-24", "weight_error_upper": "8.7396639579279E-9", "displacement_upper": "6.1916640603123E-3"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "sine", "node": "1/126", "node_x": 0.007936507936507936, "response_lower": 0.5994207417371632, "response_upper": 0.5994207592164911, "solve_error_upper": 1e-24, "weight_error_upper": 8.739663957927855e-09, "displacement_upper": 0.006191664060312226}}
+{"degree": 63, "sector": "sine", "node": "1/30", "node_x": 0.03333333333333333, "response_lower": "6.1764767871765E-1", "response_upper": "6.1764769660865E-1", "solve_error_upper": "1E-24", "weight_error_upper": "8.9454945724460E-9", "displacement_upper": "2.6147503191161E-2"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "sine", "node": "1/30", "node_x": 0.03333333333333333, "response_lower": 0.6176476787176526, "response_upper": 0.6176476966086417, "solve_error_upper": 1e-24, "weight_error_upper": 8.945494572445921e-09, "displacement_upper": 0.02614750319116019}}
+{"degree": 63, "sector": "sine", "node": "1/15", "node_x": 0.06666666666666667, "response_lower": "6.4191750018515E-1", "response_upper": "6.4191751934891E-1", "solve_error_upper": "1E-24", "weight_error_upper": "9.5818754466690E-9", "displacement_upper": "5.2685926517003E-2"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "sine", "node": "1/15", "node_x": 0.06666666666666667, "response_lower": 0.6419175001851503, "response_upper": 0.6419175193489012, "solve_error_upper": 1e-24, "weight_error_upper": 9.581875446668912e-09, "displacement_upper": 0.05268592651700286}}
+{"degree": 63, "sector": "sine", "node": "1/10", "node_x": 0.1, "response_lower": "6.6658958661805E-1", "response_upper": "6.6658960780258E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1.0592261728399E-8", "displacement_upper": "7.9642113541159E-2"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "sine", "node": "1/10", "node_x": 0.1, "response_lower": 0.6665895866180517, "response_upper": 0.6665896078025751, "solve_error_upper": 1e-24, "weight_error_upper": 1.0592261728398798e-08, "displacement_upper": 0.0796421135411587}}
+{"degree": 63, "sector": "sine", "node": "2/15", "node_x": 0.13333333333333333, "response_lower": "6.9167560871431E-1", "response_upper": "6.9167563257295E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1.1929312212074E-8", "displacement_upper": "1.0704123440371E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "sine", "node": "2/15", "node_x": 0.13333333333333333, "response_lower": 0.6916756087143191, "response_upper": 0.6916756325729435, "solve_error_upper": 1e-24, "weight_error_upper": 1.1929312212073436e-08, "displacement_upper": 0.1070412344037027}}
+{"degree": 63, "sector": "sine", "node": "1/6", "node_x": 0.16666666666666666, "response_lower": "7.1718937600083E-1", "response_upper": "7.1718940311642E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1.3557792927924E-8", "displacement_upper": "1.3490742368984E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "sine", "node": "1/6", "node_x": 0.16666666666666666, "response_lower": 0.7171893760008338, "response_upper": 0.7171894031164197, "solve_error_upper": 1e-24, "weight_error_upper": 1.3557792927923247e-08, "displacement_upper": 0.13490742368983175}}
+{"degree": 63, "sector": "sine", "node": "1/5", "node_x": 0.2, "response_lower": "7.4314643404252E-1", "response_upper": "7.4314646496062E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1.5459045242353E-8", "displacement_upper": "1.6326420043585E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "sine", "node": "1/5", "node_x": 0.2, "response_lower": 0.7431464340425282, "response_upper": 0.7431464649606188, "solve_error_upper": 1e-24, "weight_error_upper": 1.5459045242352972e-08, "displacement_upper": 0.16326420043584472}}
+{"degree": 63, "sector": "sine", "node": "7/30", "node_x": 0.23333333333333334, "response_lower": "7.6956378805846E-1", "response_upper": "7.6956382331729E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1.7629407002932E-8", "displacement_upper": "1.9213476978357E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "sine", "node": "7/30", "node_x": 0.23333333333333334, "response_lower": 0.7695637880584694, "response_upper": 0.7695638233172833, "solve_error_upper": 1e-24, "weight_error_upper": 1.7629407002931292e-08, "displacement_upper": 0.19213476978356656}}
+{"degree": 63, "sector": "sine", "node": "4/15", "node_x": 0.26666666666666666, "response_lower": "7.9645971349769E-1", "response_upper": "7.9645975365183E-1", "solve_error_upper": "1E-24", "weight_error_upper": "2.0077066204619E-8", "displacement_upper": "2.2154225204709E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "sine", "node": "4/15", "node_x": 0.26666666666666666, "response_lower": 0.7964597134976916, "response_upper": 0.796459753651824, "solve_error_upper": 1e-24, "weight_error_upper": 2.007706620461843e-08, "displacement_upper": 0.22154225204708305}}
+{"degree": 63, "sector": "sine", "node": "3/10", "node_x": 0.3, "response_lower": "8.2385362876612E-1", "response_upper": "8.2385367440473E-1", "solve_error_upper": "1E-24", "weight_error_upper": "2.2819298295494E-8", "displacement_upper": "2.5150986581551E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "sine", "node": "3/10", "node_x": 0.3, "response_lower": 0.8238536287661254, "response_upper": 0.8238536744047221, "solve_error_upper": 1e-24, "weight_error_upper": 2.2819298295493158e-08, "displacement_upper": 0.25150986581550056}}
+{"degree": 63, "sector": "sine", "node": "1/3", "node_x": 0.3333333333333333, "response_lower": "8.5176601384872E-1", "response_upper": "8.5176606560980E-1", "solve_error_upper": "1E-24", "weight_error_upper": "2.5880534452908E-8", "displacement_upper": "2.8206108126873E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "sine", "node": "1/3", "node_x": 0.3333333333333333, "response_lower": 0.8517660138487287, "response_upper": 0.8517660656097976, "solve_error_upper": 1e-24, "weight_error_upper": 2.5880534452907265e-08, "displacement_upper": 0.28206108126872326}}
+{"degree": 63, "sector": "sine", "node": "11/30", "node_x": 0.36666666666666664, "response_lower": "8.8021836384357E-1", "response_upper": "8.8021842242593E-1", "solve_error_upper": "1E-24", "weight_error_upper": "2.9291173751929E-8", "displacement_upper": "3.1321975400156E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "sine", "node": "11/30", "node_x": 0.36666666666666664, "response_lower": 0.8802183638435748, "response_upper": 0.8802184224259222, "solve_error_upper": 1e-24, "weight_error_upper": 2.9291173751928547e-08, "displacement_upper": 0.3132197540015595}}
+{"degree": 63, "sector": "sine", "node": "2/5", "node_x": 0.4, "response_lower": "9.0923316984065E-1", "response_upper": "9.0923323601455E-1", "solve_error_upper": "1E-24", "weight_error_upper": "3.3086947039522E-8", "displacement_upper": "3.4501024625078E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "sine", "node": "2/5", "node_x": 0.4, "response_lower": 0.9092331698406539, "response_upper": 0.9092332360145481, "solve_error_upper": 1e-24, "weight_error_upper": 3.308694703952167e-08, "displacement_upper": 0.3450102462507788}}
+{"degree": 63, "sector": "sine", "node": "13/30", "node_x": 0.43333333333333335, "response_lower": "9.3883392189610E-1", "response_upper": "9.3883399651344E-1", "solve_error_upper": "1E-24", "weight_error_upper": "3.7308666562743E-8", "displacement_upper": "3.7745754041603E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "sine", "node": "13/30", "node_x": 0.43333333333333335, "response_lower": 0.9388339218961045, "response_upper": 0.9388339965134376, "solve_error_upper": 1e-24, "weight_error_upper": 3.7308666562742584e-08, "displacement_upper": 0.3774575404160266}}
+{"degree": 63, "sector": "sine", "node": "7/15", "node_x": 0.4666666666666667, "response_lower": "9.6904513049790E-1", "response_upper": "9.6904521450240E-1", "solve_error_upper": "1E-24", "weight_error_upper": "4.2002243749247E-8", "displacement_upper": "4.1058734858037E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "sine", "node": "7/15", "node_x": 0.4666666666666667, "response_lower": 0.969045130497909, "response_upper": 0.9690452145023964, "solve_error_upper": 1e-24, "weight_error_upper": 4.2002243749246483e-08, "displacement_upper": 0.4105873485803669}}
+{"degree": 63, "sector": "sine", "node": "1/2", "node_x": 0.5, "response_lower": "9.9989236414364E-1", "response_upper": "9.9989245858144E-1", "solve_error_upper": "1E-24", "weight_error_upper": "4.7218898137305E-8", "displacement_upper": "4.4442622105547E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "sine", "node": "1/2", "node_x": 0.5, "response_lower": 0.9998923641436437, "response_upper": 0.9998924585814399, "solve_error_upper": 1e-24, "weight_error_upper": 4.721889813730468e-08, "displacement_upper": 0.44442622105546714}}
+{"degree": 63, "sector": "sine", "node": "1", "node_x": 1.0, "response_lower": "1.5608247009118E+0", "response_upper": "1.5608251931257E+0", "solve_error_upper": "1E-24", "weight_error_upper": "2.4610691965904E-7", "displacement_upper": "1.0596110772470E+0"}
+::orx:: {"row": "nodes", "m": {"degree": 63, "sector": "sine", "node": "1", "node_x": 1.0, "response_lower": 1.5608247009118332, "response_upper": 1.5608251931256725, "solve_error_upper": 1e-24, "weight_error_upper": 2.4610691965903734e-07, "displacement_upper": 1.0596110772469804}}
+{"degree": 63, "sector": "sine", "distinct_nodes": 32, "shrinking_max_upper": "5.9942075921650E-1", "fixed_max_upper": "9.9989245858144E-1", "control_upper": "1.5608251931257E+0", "max_solve_error_upper": "1E-24", "max_weight_error_upper": "2.4610691965904E-7"}
+::orx:: {"row": "grids", "m": {"degree": 63, "sector": "sine", "distinct_nodes": 32, "shrinking_max_upper": 0.5994207592164911, "fixed_max_upper": 0.9998924585814399, "control_upper": 1.5608251931256725, "max_solve_error_upper": 1e-24, "max_weight_error_upper": 2.4610691965903734e-07}}
+Certified 64 distinct point responses, including 2 actual-source controls.
+Trend rows skipped: a single degree (63) fixes no slope; the observed trend is recorded by the multi-degree parent runs.

@@ -1,0 +1,32 @@
+{
+  "record_type": "scoped_acceptance",
+  "date": "2026-12-11",
+  "scope": "Fixed real finite-frequency conservative AR(2), X=T×Z/p for fixed p, original step (omega,s) with bounded-type irrational omega and s generating Z/p, actual fixed SPD metric and a nonzero physical output, strict-past unit-gain source with zero start at each prefix.",
+  "claim": "For each specified original phase and each fixed nonzero physical projection there is a finite nonzero Perron coefficient; the original normalized residual norm limsup equals one for each fixed c>0 and 0<beta<1, including beta=1/2.",
+  "proof": {
+    "path": "results/S1/rank_one_finite_factor_extension_v01.md",
+    "sha256": "010119044e03c59bb2bb98b450143d2dd4dda351fbf06fc8a87859a86eace184"
+  },
+  "accepted_input_interface": {
+    "path": "results/S1/specified_phase_scoped_acceptance_v01.json",
+    "sha256": "f6e4c40f996cb86eefc26f25d32aee32f302fc340c3658913bac4a97fe68a22f"
+  },
+  "author_chat_id": "chat_324b4ac8-8c98-ff8a-ca7f-9a1e007b9f23",
+  "independent_reviews": [
+    {
+      "role": "equation_audit",
+      "chat_id": "chat_18a433b9-7978-8b69-c173-20bb5a345730",
+      "verdict": "accept_scoped",
+      "path": "results/S1/rank_one_finite_factor_equation_review_v01.md",
+      "sha256": "f9ec6f986a4680d73c13fa9f40c099164a5f377b6d628d407dd78918e647f7b0"
+    },
+    {
+      "role": "adversarial_audit",
+      "chat_id": "chat_0f057da3-f0c9-a7cb-2340-18e6536a97af",
+      "verdict": "accept_scoped",
+      "path": "results/S1/rank_one_finite_factor_adversarial_review_v01.md",
+      "sha256": "5ec34ec1176154a3a3a39ebc112d036bda230807514b692b7b13743655a33685"
+    }
+  ],
+  "parent_closed": false
+}

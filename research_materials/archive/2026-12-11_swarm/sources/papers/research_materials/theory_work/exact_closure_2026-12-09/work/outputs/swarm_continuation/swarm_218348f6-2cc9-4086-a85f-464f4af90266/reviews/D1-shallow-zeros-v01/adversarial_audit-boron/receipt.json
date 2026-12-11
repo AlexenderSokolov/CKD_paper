@@ -1,0 +1,175 @@
+{
+  "reviewer_id": "@boron",
+  "reviewer_member_id": "smem_2b23082d-4100-45aa-bc12-a7bf79632071",
+  "review_role": "adversarial_audit",
+  "author_id": "@cobalt",
+  "author_member_id": "smem_6bc4c3aa-b980-40a6-9edb-9500c297914c",
+  "independence_confirmed": true,
+  "independence_context": "The earlier source v01 audit was separate. I did not participate in the new shallow-zero derivation.",
+  "verdict": "PASS",
+  "reviewed_commit": "a9cc4dd7135144372a1ef94cffa9d7b115a2f5db",
+  "baseline_commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+  "reviewed_source_receipt": {
+    "commit": "a9cc4dd7135144372a1ef94cffa9d7b115a2f5db",
+    "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/D1-source-v01/equation_audit-cobalt/receipt.json",
+    "sha256": "37c1bd858ce5a6cfe325fcd89ef4bc206fb643433d8cc37e6b7b176823054ec5"
+  },
+  "reviewed_supplement_section": "首达归约及浅层补充核验",
+  "answers_original_contract": false,
+  "parent_closed": false,
+  "covered_questions": {
+    "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "accepted_scope": "All integer T>=1 and L in {1,2} for each fixed true antipodal two-cycle source system with q=1/b, integer b>=2. The only zeros (b,T,L) are (2,5,1), (2,8,1), and (3,6,1).",
+  "unresolved_findings": [],
+  "open_scope": "Deeper-layer zero classification and the remaining B3.4 and B3.6 domains.",
+  "reviewed_artifacts": [
+    {
+      "commit": "a9cc4dd7135144372a1ef94cffa9d7b115a2f5db",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/D1-source-v01/equation_audit-cobalt/review_note.md",
+      "sha256": "7d0c62af5eefb674b333f183d13a47b7e30a73f47fca156c4b8a1146768dbab9"
+    },
+    {
+      "commit": "a9cc4dd7135144372a1ef94cffa9d7b115a2f5db",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/D1-source-v01/equation_audit-cobalt/receipt.json",
+      "sha256": "37c1bd858ce5a6cfe325fcd89ef4bc206fb643433d8cc37e6b7b176823054ec5"
+    },
+    {
+      "commit": "b01c00591b01a235b228e09e724873f7cea5851f",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/D1-source-v01/equation_audit-cobalt/checks/check_shallow_zeros.py",
+      "sha256": "85c7dff684291ca2a7dfae1b5ff9ede2a450dcdc12c53ca90979ec29ec15c615"
+    },
+    {
+      "commit": "a9cc4dd7135144372a1ef94cffa9d7b115a2f5db",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/D1-source-v01/equation_audit-cobalt/checks/terminal_log.txt",
+      "sha256": "2abfcd75371540f6b8242387a42985f25a5771e126fe1bb30b81bdc9265f520f"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/tasks/00_COMMON.md",
+      "sha256": "47587490d6e19bf849717183d1383366341c0b74dd5e544fbf9da4a49681f597"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/tasks/D1_DEPTH_NECESSITY.md",
+      "sha256": "adb30c9de6bc71ee904208e7b12e9ba7f897343860906b888cd0d35ba2b1c834"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/provenance/original_pending_questions.json",
+      "sha256": "2e1c2676181e4d86bdba150588bb5444fb8056ac7d9d123dcf26ddb7378a3d67"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/plan/04_QUESTION_REGISTER.json",
+      "sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/tasks/B_DEPTH_ALL_REMAINING.md",
+      "sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6"
+    }
+  ],
+  "reviewed_finite_run": {
+    "run_id": "9efc005c-35db-446d-bc97-bd72333666d4",
+    "source_commit": "b01c00591b01a235b228e09e724873f7cea5851f",
+    "check": {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/D1-source-v01/equation_audit-cobalt/checks/check_shallow_zeros.py",
+      "sha256": "85c7dff684291ca2a7dfae1b5ff9ede2a450dcdc12c53ca90979ec29ec15c615"
+    },
+    "log": {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/D1-source-v01/equation_audit-cobalt/checks/terminal_log.txt",
+      "sha256": "2abfcd75371540f6b8242387a42985f25a5771e126fe1bb30b81bdc9265f520f"
+    },
+    "cases": {
+      "b_interval": [
+        2,
+        7
+      ],
+      "comparisons": 312,
+      "depth_interval": [
+        1,
+        2
+      ],
+      "prefix_interval": [
+        1,
+        26
+      ],
+      "zeros_b_T_L": [
+        [
+          2,
+          5,
+          1
+        ],
+        [
+          2,
+          8,
+          1
+        ],
+        [
+          3,
+          6,
+          1
+        ]
+      ]
+    }
+  },
+  "original_remaining_grid_points": 54,
+  "independent_certificate": {
+    "run_id": "c70d1a6e-9963-4f8a-ae33-b1dce46a906e",
+    "experiment_id": "691cac98-8acb-47af-83ee-b5257fad9165",
+    "source_commit": "5ebb0cd2f50b7362630e8fb740ef428faa20b3e0",
+    "source_files": [
+      {
+        "commit": "5ebb0cd2f50b7362630e8fb740ef428faa20b3e0",
+        "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/D1-shallow-zeros-v01/adversarial_audit-boron/checks/check_discriminants.py",
+        "sha256": "c41f6328640dee8fdff03c095081e6a0ecb51ba82914865783a25286074bdd3a"
+      },
+      {
+        "commit": "5ebb0cd2f50b7362630e8fb740ef428faa20b3e0",
+        "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/D1-shallow-zeros-v01/adversarial_audit-boron/checks/README.md",
+        "sha256": "ae525d83341fc84ecccaf206cf43354a25d9ec8bd7f9b917a4c2eba7325255e7"
+      },
+      {
+        "commit": "5ebb0cd2f50b7362630e8fb740ef428faa20b3e0",
+        "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/D1-shallow-zeros-v01/adversarial_audit-boron/checks/run_shallow_discriminants.sh",
+        "sha256": "21b0145d02fed26ae19610fc797c26606f7dc8d210fca117b845e130c0ee65c0"
+      },
+      {
+        "commit": "5ebb0cd2f50b7362630e8fb740ef428faa20b3e0",
+        "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/D1-shallow-zeros-v01/adversarial_audit-boron/checks/view_plan.json",
+        "sha256": "3d4f73113f3e6b13cde509503530e17add23d48a0dff5842977a3385bfe8c12a"
+      }
+    ],
+    "raw_log": {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/D1-shallow-zeros-v01/adversarial_audit-boron/checks/terminal_log.txt",
+      "sha256": "f55f8b2d0626f17b9f0ebeb391664491cf8c742847e2c7b928179c5239cbcc41"
+    },
+    "results": {
+      "one_layer_zeros": [
+        [
+          2,
+          5,
+          1
+        ],
+        [
+          2,
+          8,
+          1
+        ],
+        [
+          3,
+          6,
+          1
+        ]
+      ],
+      "two_layer_zeros": 0,
+      "small_discriminants": 6,
+      "symbolic_square_intervals": 2,
+      "boundary_recurrence_comparisons": 60
+    }
+  },
+  "review_note_path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/D1-shallow-zeros-v01/adversarial_audit-boron/review_note.md",
+  "review_note_sha256": "db31cf6c87a3cf5cfd9f408573ca8bbf7c33d2a9206ef78cd4194d83811e1cdd"
+}

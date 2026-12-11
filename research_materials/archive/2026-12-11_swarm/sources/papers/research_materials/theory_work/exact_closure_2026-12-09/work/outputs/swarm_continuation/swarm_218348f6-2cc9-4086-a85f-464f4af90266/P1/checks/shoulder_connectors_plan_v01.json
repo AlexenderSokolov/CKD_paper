@@ -1,0 +1,8 @@
+{
+  "plan": [{"phase": "exact_shoulder", "of": 3, "unit": "cases"}],
+  "brief": {
+    "question": "On the fixed physical constant system, can omission of the shoulder connectors reverse sign or underestimate the signed magnitude?",
+    "healthy": "The primitive evaluations give exact real paired integrals and their signed reconstruction.",
+    "worth_a_flag": "Failure of the exact reconstruction or missing interval rows."
+  }
+}

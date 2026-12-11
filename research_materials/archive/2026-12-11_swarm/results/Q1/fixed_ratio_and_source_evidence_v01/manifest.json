@@ -1,0 +1,352 @@
+{
+  "proof": "../cobalt_dyadic_transfer_v01.md",
+  "proof_sha256": "9fa6623ea08f4de6f1cd6c050e8e909564d08303ee57ee745c52c7e613583376",
+  "runs": [
+    {
+      "id": "3e981876-6976-4784-b05d-7150067a8f59",
+      "experiment": "1bcd0a5d-4960-439c-b74f-af7424e7b121",
+      "commit": "7daf870b5b4f1a8851bd2fd8314d9bce23e52933",
+      "original_log_sha256": "e3c6f89f0611ff05ec86bc6ebed12482e270e9a686d08a9399df47ab1c043583",
+      "log_file": "fixed_ratio_terminal_log.txt",
+      "git_bindings": [
+        {
+          "path": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/run_q1_fock_budget.sh",
+          "blob": "ba42505d4fb906911f663091ce18736e2442e716",
+          "sha256": "18b663c31ba248c0c08e1aafade6505e4b8c37529e86f6c77d158f1849f4aa1d"
+        },
+        {
+          "path": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/check_fock_budget.py",
+          "blob": "176f34e740a35a66723b7c64145e31f1576ab485",
+          "sha256": "7812fd6afb66a121df37690245598a3ee1af287741aa1f4965429f66afdbffd1"
+        },
+        {
+          "path": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/check_block_transfer.py",
+          "blob": "f5d5cecdec9cdc6fb84523796bb96ef1a467830c",
+          "sha256": "38478f7127f72d70660f1883effe00a41f037694f533d9a573fafa0b5498e929"
+        },
+        {
+          "path": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/check_transfer_norm.py",
+          "blob": "57fc6e70bbd30139cb0919561bec27ffc4a0e117",
+          "sha256": "5cf249853efa7e270615f74e24f7f8ff2b90c754344893e18756bef362039316"
+        },
+        {
+          "path": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/block_plan.json",
+          "blob": "345678f5a577d4aedaac160546850d6d0ddda301",
+          "sha256": "7c99e3175c43413a81ce79a8dfe6393d917807537762aa244579c80297c6edd0"
+        },
+        {
+          "path": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/block_transfer.md",
+          "blob": "165287d504e7216536eb29b690ca89be8e7fff40",
+          "sha256": "2042f194b693b645a1fd199adc292c039f34c19369079e7d336c4611c6b174c3"
+        }
+      ]
+    },
+    {
+      "id": "0ebe5e29-3cd5-4df2-b2a6-c13625bfc33b",
+      "experiment": "5755efc8-9ca8-4ee0-8982-0eeabd45995e",
+      "commit": "7017c91fb7ac581386f09dc4f543ae949dfbaed1",
+      "original_log_sha256": "d4a2e484faa14b44294048a3e65647327f6a636bc8c9b55530942c95cd2f70c3",
+      "log_file": "source_gain_terminal_log.txt",
+      "git_bindings": [
+        {
+          "path": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/run_q1_fock_budget.sh",
+          "blob": "ba42505d4fb906911f663091ce18736e2442e716",
+          "sha256": "18b663c31ba248c0c08e1aafade6505e4b8c37529e86f6c77d158f1849f4aa1d"
+        },
+        {
+          "path": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/check_fock_budget.py",
+          "blob": "0771913fe50c69f713e41d36e71f0db615095fe2",
+          "sha256": "700c7408b3a61e2e3e69725304af2ec12a4663f70c1e6257040a5e2a5a35b33c"
+        },
+        {
+          "path": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/check_source_gain.py",
+          "blob": "ac0e555ba3477211ba4cea3e89a6419fae87ed77",
+          "sha256": "0172764c45fde99eb7f4cb86f7883f1532fcc147d8c33ad8700f8b2fa0ed4393"
+        },
+        {
+          "path": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/check_transfer_norm.py",
+          "blob": "57fc6e70bbd30139cb0919561bec27ffc4a0e117",
+          "sha256": "5cf249853efa7e270615f74e24f7f8ff2b90c754344893e18756bef362039316"
+        },
+        {
+          "path": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/source_gain_plan.json",
+          "blob": "4bb1453fe45c1e2843ee0611fcaed22a9b17fbb3",
+          "sha256": "0be8be40cf60b8d96c54fdf0fe1494a7bd9974b959f72a83917b92cded96d9ab"
+        },
+        {
+          "path": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/source_gain.md",
+          "blob": "f297effa50f090e5dd56f0b7122e70aae64a58f0",
+          "sha256": "2dc48851f449c4670d9ed9463c670d2b804837c04b93bb67a34d279febb72d3b"
+        }
+      ]
+    }
+  ],
+  "fixed_ratio_outward_rows": [
+    {
+      "new_degree": 7,
+      "old_degree": 3,
+      "sector": "cosine",
+      "gain_lower": "1.2974118704633E+0",
+      "gain_upper": "1.3652531228207E+0",
+      "factorial_ratio_lower": "4.4764962404433E-2",
+      "factorial_ratio_upper": "4.7105707992157E-2",
+      "first_source_gain_lower": "6.4574647746056E-1",
+      "first_source_gain_upper": "6.4574647746057E-1",
+      "first_source_ratio_upper": "9.0959230483625E-3"
+    },
+    {
+      "new_degree": 11,
+      "old_degree": 5,
+      "sector": "cosine",
+      "gain_lower": "3.3250191818421E+0",
+      "gain_upper": "3.5600124014473E+0",
+      "factorial_ratio_lower": "5.7651009851296E-3",
+      "factorial_ratio_upper": "6.1725451434198E-3",
+      "first_source_gain_lower": "6.4641435639176E-1",
+      "first_source_gain_upper": "6.4641435639177E-1",
+      "first_source_ratio_upper": "1.0231354539749E-4"
+    },
+    {
+      "new_degree": 15,
+      "old_degree": 7,
+      "sector": "cosine",
+      "gain_lower": "9.6522581650949E+0",
+      "gain_upper": "1.0459136557066E+1",
+      "factorial_ratio_lower": "5.9923116465995E-4",
+      "factorial_ratio_upper": "6.4932376167605E-4",
+      "first_source_gain_lower": "6.4643128239239E-1",
+      "first_source_gain_upper": "6.4643128239240E-1",
+      "first_source_ratio_upper": "5.6529163542446E-7"
+    },
+    {
+      "new_degree": 17,
+      "old_degree": 7,
+      "sector": "cosine",
+      "gain_lower": "1.0551959509476E+1",
+      "gain_upper": "1.1388382641561E+1",
+      "factorial_ratio_lower": "3.9720446948730E-5",
+      "factorial_ratio_upper": "4.2868971221856E-5",
+      "first_source_gain_lower": "6.4643133781186E-1",
+      "first_source_gain_upper": "6.4643133781187E-1",
+      "first_source_ratio_upper": "3.4275842969887E-8"
+    },
+    {
+      "new_degree": 7,
+      "old_degree": 3,
+      "sector": "sine",
+      "gain_lower": "1.3593438511251E+0",
+      "gain_upper": "1.4069357111760E+0",
+      "factorial_ratio_lower": "4.6901818748264E-2",
+      "factorial_ratio_upper": "4.8543893924568E-2",
+      "first_source_gain_lower": "6.0805798411702E-1",
+      "first_source_gain_upper": "6.0805798411703E-1",
+      "first_source_ratio_upper": "8.5650465399692E-3"
+    },
+    {
+      "new_degree": 11,
+      "old_degree": 5,
+      "sector": "sine",
+      "gain_lower": "3.4764076917616E+0",
+      "gain_upper": "3.6864831282708E+0",
+      "factorial_ratio_lower": "6.0275867032392E-3",
+      "factorial_ratio_upper": "6.3918270398315E-3",
+      "first_source_gain_lower": "6.0915034419531E-1",
+      "first_source_gain_upper": "6.0915034419532E-1",
+      "first_source_ratio_upper": "9.6415450520952E-5"
+    },
+    {
+      "new_degree": 15,
+      "old_degree": 7,
+      "sector": "sine",
+      "gain_lower": "9.7850136553221E+0",
+      "gain_upper": "1.0681205084725E+1",
+      "factorial_ratio_lower": "6.0747288651024E-4",
+      "factorial_ratio_upper": "6.6311021249278E-4",
+      "first_source_gain_lower": "6.0917368519534E-1",
+      "first_source_gain_upper": "6.0917368519535E-1",
+      "first_source_ratio_upper": "5.3271058833534E-7"
+    },
+    {
+      "new_degree": 17,
+      "old_degree": 7,
+      "sector": "sine",
+      "gain_lower": "1.0718286056526E+1",
+      "gain_upper": "1.1647788062628E+1",
+      "factorial_ratio_lower": "4.0346545331911E-5",
+      "factorial_ratio_upper": "4.3845443815071E-5",
+      "first_source_gain_lower": "6.0917334887525E-1",
+      "first_source_gain_upper": "6.0917334887526E-1",
+      "first_source_ratio_upper": "3.2300306043587E-8"
+    }
+  ],
+  "source_gain_outward_rows": [
+    {
+      "degree": 7,
+      "source_degree": 3,
+      "sector": "cosine",
+      "cutoff": "half",
+      "input_dimension": 5,
+      "case": "cosine half",
+      "gain_lower": "2.0151193522302E+0",
+      "gain_upper": "2.0350008261891E+0",
+      "quarter_ratio_upper": "2.4152214427272E-1",
+      "physical_lower": "1.7272599919756E+0",
+      "physical_upper": "1.7272599919757E+0",
+      "weight_error_upper": "1.6564197182898E-20"
+    },
+    {
+      "degree": 7,
+      "source_degree": 7,
+      "sector": "cosine",
+      "cutoff": "full",
+      "input_dimension": 25,
+      "case": "cosine full",
+      "gain_lower": "3.8893715428821E+0",
+      "gain_upper": "3.9269807038808E+0",
+      "quarter_ratio_upper": "4.6606998282897E-1",
+      "physical_lower": "1.9927164529917E+0",
+      "physical_upper": "1.9927164529918E+0",
+      "weight_error_upper": "3.1964253712039E-20"
+    },
+    {
+      "degree": 7,
+      "source_degree": 3,
+      "sector": "sine",
+      "cutoff": "half",
+      "input_dimension": 5,
+      "case": "sine half",
+      "gain_lower": "1.8917426845030E+0",
+      "gain_upper": "1.9026554175103E+0",
+      "quarter_ratio_upper": "2.2581485488129E-1",
+      "physical_lower": "1.3414387245236E+0",
+      "physical_upper": "1.3414387245237E+0",
+      "weight_error_upper": "1.5486951701031E-20"
+    },
+    {
+      "degree": 7,
+      "source_degree": 7,
+      "sector": "sine",
+      "cutoff": "full",
+      "input_dimension": 25,
+      "case": "sine full",
+      "gain_lower": "3.7423690066536E+0",
+      "gain_upper": "3.7883398061975E+0",
+      "quarter_ratio_upper": "4.4961551929194E-1",
+      "physical_lower": "1.5587306662475E+0",
+      "physical_upper": "1.5587306662476E+0",
+      "weight_error_upper": "3.0835765144720E-20"
+    },
+    {
+      "degree": 11,
+      "source_degree": 5,
+      "sector": "cosine",
+      "cutoff": "half",
+      "input_dimension": 13,
+      "case": "cosine half",
+      "gain_lower": "7.6736676406354E+0",
+      "gain_upper": "7.7853622036649E+0",
+      "quarter_ratio_upper": "9.7946719040143E-2",
+      "physical_lower": "1.9643707962423E+0",
+      "physical_upper": "1.9643707962424E+0",
+      "weight_error_upper": "6.3370133821165E-20"
+    },
+    {
+      "degree": 11,
+      "source_degree": 11,
+      "sector": "cosine",
+      "cutoff": "full",
+      "input_dimension": 61,
+      "case": "cosine full",
+      "gain_lower": "6.1091510152142E+0",
+      "gain_upper": "6.2751917537839E+0",
+      "quarter_ratio_upper": "7.8947443619459E-2",
+      "physical_lower": "1.9944364709401E+0",
+      "physical_upper": "1.9944364709402E+0",
+      "weight_error_upper": "5.1077872909184E-20"
+    },
+    {
+      "degree": 11,
+      "source_degree": 5,
+      "sector": "sine",
+      "cutoff": "half",
+      "input_dimension": 13,
+      "case": "sine half",
+      "gain_lower": "7.4684307866526E+0",
+      "gain_upper": "7.5616500701858E+0",
+      "quarter_ratio_upper": "9.5132223206741E-2",
+      "physical_lower": "1.5329402525425E+0",
+      "physical_upper": "1.5329402525426E+0",
+      "weight_error_upper": "6.1549195056196E-20"
+    },
+    {
+      "degree": 11,
+      "source_degree": 11,
+      "sector": "sine",
+      "cutoff": "full",
+      "input_dimension": 61,
+      "case": "sine full",
+      "gain_lower": "5.8936254424185E+0",
+      "gain_upper": "6.0437916599793E+0",
+      "quarter_ratio_upper": "7.6036226468499E-2",
+      "physical_lower": "1.5606539393646E+0",
+      "physical_upper": "1.5606539393647E+0",
+      "weight_error_upper": "4.9194356827720E-20"
+    },
+    {
+      "degree": 15,
+      "source_degree": 7,
+      "sector": "cosine",
+      "cutoff": "half",
+      "input_dimension": 25,
+      "case": "cosine half",
+      "gain_lower": "3.0081504717758E+1",
+      "gain_upper": "3.0637701333289E+1",
+      "quarter_ratio_upper": "2.8650438639435E-2",
+      "physical_lower": "2.0188128982764E+0",
+      "physical_upper": "2.0188128982765E+0",
+      "weight_error_upper": "2.4938020642758E-19"
+    },
+    {
+      "degree": 15,
+      "source_degree": 15,
+      "sector": "cosine",
+      "cutoff": "full",
+      "input_dimension": 113,
+      "case": "cosine full",
+      "gain_lower": "2.3390210748746E+1",
+      "gain_upper": "2.3395935261786E+1",
+      "quarter_ratio_upper": "2.1878397479569E-2",
+      "physical_lower": "1.9944361698698E+0",
+      "physical_upper": "1.9944361698699E+0",
+      "weight_error_upper": "1.9043475558694E-19"
+    },
+    {
+      "degree": 15,
+      "source_degree": 7,
+      "sector": "sine",
+      "cutoff": "half",
+      "input_dimension": 25,
+      "case": "sine half",
+      "gain_lower": "2.9649740267992E+1",
+      "gain_upper": "3.0177001224418E+1",
+      "quarter_ratio_upper": "2.8219621064162E-2",
+      "physical_lower": "1.5896719106985E+0",
+      "physical_upper": "1.5896719106986E+0",
+      "weight_error_upper": "2.4563026817335E-19"
+    },
+    {
+      "degree": 15,
+      "source_degree": 15,
+      "sector": "sine",
+      "cutoff": "full",
+      "input_dimension": 113,
+      "case": "sine full",
+      "gain_lower": "8.5174705868539E+0",
+      "gain_upper": "1.2380641933681E+1",
+      "quarter_ratio_upper": "1.1577592528208E-2",
+      "physical_lower": "1.5606703326977E+0",
+      "physical_upper": "1.5606703326978E+0",
+      "weight_error_upper": "1.0077410859060E-19"
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "reviewer_id": "@pulsar",
+  "review_role": "adversarial_audit",
+  "author_id": "@quartz",
+  "independence_confirmed": true,
+  "reviewed_commit": "e898860e0fd2ed6aad312504046cf93a17be8fcf",
+  "input_commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+  "verdict": "PASS",
+  "answers_original_contract": false,
+  "parent_closed": false,
+  "covered_questions": {
+    "BP.2": "222df52f488cfc78d13573773f54067fa42a01a7887342b1318b242fbf27f734"
+  },
+  "accepted_scope": "Finite shoulder bound for the homogeneous physical terminal coefficient of a fixed compact finite-frequency real AR(2), arbitrary fixed actual SPD G, genuine diagonal-including row denominator, all finite real 1<=R<U, integer T,L>=1 and K>=2, with fixed-system synthesis budget.",
+  "reviewed_artifacts": [
+    {
+      "commit": "e898860e0fd2ed6aad312504046cf93a17be8fcf",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/P1/shoulder_bound_v01.md",
+      "sha256": "ad7cb672d2636ea8dc75177f65e4e939a28452c3ff2eaf1aec32311301f16d42"
+    },
+    {
+      "commit": "e898860e0fd2ed6aad312504046cf93a17be8fcf",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/P1/checks/check_shoulder_connectors_v01.py",
+      "sha256": "ad0d3e92beb26c97d7b8bf29bc1dccc226cc1d7442c1b65bbc595533a6e94477"
+    },
+    {
+      "commit": "e898860e0fd2ed6aad312504046cf93a17be8fcf",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/P1/checks/shoulder_connectors_plan_v01.json",
+      "sha256": "fbc6ca8a1a199f531afdb1adce520f6f3b4ce2f072c970f1f6311bc57224578a"
+    },
+    {
+      "commit": "e898860e0fd2ed6aad312504046cf93a17be8fcf",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/P1/gap_analysis.md",
+      "sha256": "53d20bb3b5d0a6012e1bc4437bf7019c88e858031d40a00509bc385bb4764073"
+    },
+    {
+      "commit": "e898860e0fd2ed6aad312504046cf93a17be8fcf",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/P1/progress.md",
+      "sha256": "dd672e70ea8f2f8e43bac09bfb652bd91ff42cc7e0bbb37a39fe846b4ff30768"
+    }
+  ],
+  "reviewed_dependencies": [
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/plan/04_QUESTION_REGISTER.json",
+      "sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/tasks/P1_PHYSICAL_PROPAGATION.md",
+      "sha256": "7b4e6e519f3e85cc1fb25cd51ff086a80459702d84b4d5fcc7cdc4a1e33c5986"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/tasks/B_DEPTH_ALL_REMAINING.md",
+      "sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/B2.md",
+      "sha256": "9b650aec30ae6fb5eee3b127277ef17c7ca2b2af3a5cc4ca3a8dcc3bbe76819c"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/B3_metric_prefix_to_terminal.md",
+      "sha256": "6e0b0105dfed16a085addc8bc1ac4b26f6c6b5c211af03dcb74d30a550bf99b0"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/B3_matchedrow_residual_stability.md",
+      "sha256": "004f45ef46a3caa992dd04673ce3b791a1877f1d82e09f8223b2a34a0b5e9b96"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/joint/finite_drive_v01.md",
+      "sha256": "4923c1b96a6d141e2948855b8e7a645be3199bf3de1eefc519ed794e97e71437"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/joint/manifest.json",
+      "sha256": "997afb73698a2c5406b7e8bf662ca17d8ce90003ab112483b8f1ba62c1b306d9"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Buniversal_finish/signed_linear_tail_v01.md",
+      "sha256": "2a6eb6238601ff4f05ce4e1b2ae0dee2cf25aa8d067b8b5150e5282a4b0a2718"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Buniform/deep_loglog_v01.md",
+      "sha256": "7fa726068ab65ff8005902d41f78ddab693dd8ee113437a6180f85bf08f21716"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Buniform/central_arc_v01.md",
+      "sha256": "60d21d63dd23ca54ef5d0fe359f53387378d25170b9c692fba0a65c9a1637db0"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bjoint_stability/imaginary_axis_drive_v01.md",
+      "sha256": "a3454fac251428430378f8e0daa902398ebbf3ca6cc3128ac53b2cf7deda30d3"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/integration/accepted_results.json",
+      "sha256": "ef67f127633236082f46d05d38d5e09fbdea24a0cb1f622403ce400ae35d6589"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BUNIVERSAL_TAIL_PREFIX_ACCEPTANCE.json",
+      "sha256": "55675f6c9de81d88fd2cf208fcb72be1a4665b09c6da49b4d8337ffc802739ef"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BJOINT_BOUNDARY_RESPONSE_ACCEPTANCE_v01.json",
+      "sha256": "06f3af6c6fb808216eef004773342c6ac0f6fa98f955edc6ea861118fa86e78e"
+    }
+  ],
+  "author_manifest_present_in_reviewed_P1_tree": false,
+  "reviewed_legacy_joint_manifest_hashes": 13,
+  "reviewed_run": {
+    "id": "cf2d5e6a-64d5-43e7-958b-4998d9487444",
+    "script": {
+      "commit": "e898860e0fd2ed6aad312504046cf93a17be8fcf",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/P1/checks/check_shoulder_connectors_v01.py",
+      "sha256": "ad0d3e92beb26c97d7b8bf29bc1dccc226cc1d7442c1b65bbc595533a6e94477"
+    },
+    "plan": {
+      "commit": "e898860e0fd2ed6aad312504046cf93a17be8fcf",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/P1/checks/shoulder_connectors_plan_v01.json",
+      "sha256": "fbc6ca8a1a199f531afdb1adce520f6f3b4ce2f072c970f1f6311bc57224578a"
+    },
+    "source_log_sha256": "20fa20a79a8c374c4da61982c44f722160a7bf4acdfeaea4bcb542f673c9901b",
+    "method_for_independent_check": "Exact binomial expansion of the analytic primitive at the endpoints",
+    "interval_scale": 1000000000,
+    "independent_endpoint_cases": [
+      {
+        "T": 16,
+        "L": 16,
+        "R": 1,
+        "U": 4,
+        "sign_reversal": false,
+        "magnitude_underestimated": true,
+        "pi_times_original": [
+          94267420,
+          94267421
+        ],
+        "pi_times_shifted": [
+          71250633,
+          71250634
+        ],
+        "pi_times_lower_connectors": [
+          47820487,
+          47820488
+        ],
+        "pi_times_upper_connectors": [
+          -24803700,
+          -24803699
+        ]
+      },
+      {
+        "T": 196,
+        "L": 196,
+        "R": 7,
+        "U": 14,
+        "sign_reversal": true,
+        "magnitude_underestimated": false,
+        "pi_times_original": [
+          -3436197,
+          -3436196
+        ],
+        "pi_times_shifted": [
+          8193351,
+          8193352
+        ],
+        "pi_times_lower_connectors": [
+          -14872306,
+          -14872305
+        ],
+        "pi_times_upper_connectors": [
+          3242757,
+          3242758
+        ]
+      },
+      {
+        "T": 400,
+        "L": 400,
+        "R": 19,
+        "U": 20,
+        "sign_reversal": false,
+        "magnitude_underestimated": true,
+        "pi_times_original": [
+          -254235,
+          -254234
+        ],
+        "pi_times_shifted": [
+          -176100,
+          -176099
+        ],
+        "pi_times_lower_connectors": [
+          -1532180,
+          -1532179
+        ],
+        "pi_times_upper_connectors": [
+          1454045,
+          1454046
+        ]
+      }
+    ]
+  },
+  "review_note_path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/P1-shoulder-v01/adversarial_audit-pulsar/review_note.md",
+  "review_note_sha256": "71fab983124321b7de541fce0a498986725c80d816c71ff461925f45221900b5",
+  "unresolved_findings": [],
+  "remaining_parent_scope": "Full ordered Duhamel bound and matching comparisons, including the remaining middle arithmetic range, outer branch, and terminal corrections."
+}

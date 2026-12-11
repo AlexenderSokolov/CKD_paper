@@ -1,0 +1,27 @@
+{"harmonic": [1, 0], "reduced_dual_ratio_squared": ["0.8541874837999662", "0.8541874837999663"], "inverse_norm_squared_lower_if_in_range": "0.1860420339716326"}
+::orx:: {"phase": "certify", "step": 1, "of": 13, "unit": "harmonics", "m": {"dual_sq_lo": 0.8541874837999662, "dual_sq_hi": 0.8541874837999662}}
+{"harmonic": [2, -1], "reduced_dual_ratio_squared": ["0.0508985188464375", "0.0508985188464376"], "inverse_norm_squared_lower_if_in_range": "0.0110856974047541"}
+::orx:: {"phase": "certify", "step": 2, "of": 13, "unit": "harmonics", "m": {"dual_sq_lo": 0.050898518846437577, "dual_sq_hi": 0.05089851884643758}}
+{"harmonic": [3, -2], "reduced_dual_ratio_squared": ["0.0072733087267648", "0.0072733087267649"], "inverse_norm_squared_lower_if_in_range": "0.0015841266406893"}
+::orx:: {"phase": "certify", "step": 3, "of": 13, "unit": "harmonics", "m": {"dual_sq_lo": 0.007273308726764862, "dual_sq_hi": 0.007273308726764863}}
+{"harmonic": [4, -3], "reduced_dual_ratio_squared": ["0.0017928407944749", "0.0017928407944750"], "inverse_norm_squared_lower_if_in_range": "0.0003904807250366"}
+::orx:: {"phase": "certify", "step": 4, "of": 13, "unit": "harmonics", "m": {"dual_sq_lo": 0.0017928407944749207, "dual_sq_hi": 0.0017928407944749784}}
+{"harmonic": [5, -4], "reduced_dual_ratio_squared": ["0.0005691297939238", "0.0005691297939239"], "inverse_norm_squared_lower_if_in_range": "0.0001239564691166"}
+::orx:: {"phase": "certify", "step": 5, "of": 13, "unit": "harmonics", "m": {"dual_sq_lo": 0.0005691297939238474, "dual_sq_hi": 0.000569129793923883}}
+{"harmonic": [6, -5], "reduced_dual_ratio_squared": ["0.0001981149272925", "0.0001981149272962"], "inverse_norm_squared_lower_if_in_range": "0.0000431494311643"}
+::orx:: {"phase": "certify", "step": 6, "of": 13, "unit": "harmonics", "m": {"dual_sq_lo": 0.0001981149272925097, "dual_sq_hi": 0.00019811492729616625}}
+{"harmonic": [7, -6], "reduced_dual_ratio_squared": ["0.0000708636917529", "0.0000708636917573"], "inverse_norm_squared_lower_if_in_range": "0.0000154341120637"}
+::orx:: {"phase": "certify", "step": 7, "of": 13, "unit": "harmonics", "m": {"dual_sq_lo": 7.086369175292191e-05, "dual_sq_hi": 7.086369175722803e-05}}
+{"harmonic": [8, -7], "reduced_dual_ratio_squared": ["0.0000254616156673", "0.0000254616164057"], "inverse_norm_squared_lower_if_in_range": "0.0000055455398923"}
+::orx:: {"phase": "certify", "step": 8, "of": 13, "unit": "harmonics", "m": {"dual_sq_lo": 2.5461615667305547e-05, "dual_sq_hi": 2.5461616405607294e-05}}
+{"harmonic": [9, -8], "reduced_dual_ratio_squared": ["0.0000091286679772", "0.0000091286693230"], "inverse_norm_squared_lower_if_in_range": "0.0000019882238854"}
+::orx:: {"phase": "certify", "step": 9, "of": 13, "unit": "harmonics", "m": {"dual_sq_lo": 9.128667977244406e-06, "dual_sq_hi": 9.128669322982414e-06}}
+{"harmonic": [10, -9], "reduced_dual_ratio_squared": ["0.0000032622200436", "0.0000032625499551"], "inverse_norm_squared_lower_if_in_range": "0.0000007105115255"}
+::orx:: {"phase": "certify", "step": 10, "of": 13, "unit": "harmonics", "m": {"dual_sq_lo": 3.2622200436374396e-06, "dual_sq_hi": 3.2625499550941407e-06}}
+{"harmonic": [11, -10], "reduced_dual_ratio_squared": ["0.0000011625935196", "0.0000011634410550"], "inverse_norm_squared_lower_if_in_range": "0.0000002532128685"}
+::orx:: {"phase": "certify", "step": 11, "of": 13, "unit": "harmonics", "m": {"dual_sq_lo": 1.1625935196003522e-06, "dual_sq_hi": 1.1634410549437135e-06}}
+{"harmonic": [12, -11], "reduced_dual_ratio_squared": ["0.0000002893644444", "0.0000005609914465"], "inverse_norm_squared_lower_if_in_range": "0.0000000630235760"}
+::orx:: {"phase": "certify", "step": 12, "of": 13, "unit": "harmonics", "m": {"dual_sq_lo": 2.893644444792015e-07, "dual_sq_hi": 5.609914464474364e-07}}
+{"harmonic": [13, -12], "reduced_dual_ratio_squared": ["0.0000000000000000", "0.0000009758956951"], "inverse_norm_squared_lower_if_in_range": "0.0000000000000000"}
+::orx:: {"phase": "certify", "step": 13, "of": 13, "unit": "harmonics", "m": {"dual_sq_lo": 0.0, "dual_sq_hi": 9.758956950448783e-07}}
+{"certified_harmonics": 13, "adjacent_strict_increases": 0, "adjacent_strict_decreases": 11, "adjacent_overlapping_intervals": 1}

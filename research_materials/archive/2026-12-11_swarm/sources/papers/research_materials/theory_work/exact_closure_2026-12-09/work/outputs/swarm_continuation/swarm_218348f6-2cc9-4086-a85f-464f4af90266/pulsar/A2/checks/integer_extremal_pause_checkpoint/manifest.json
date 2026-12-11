@@ -1,0 +1,132 @@
+{
+  "author": "@pulsar",
+  "original_question": "A-L2.3",
+  "atomic_item": "A-FAMILY",
+  "original_question_sha256": "545349d87ac7d7d684c7562995c7007311256c317bdc3f04c5cce6ce44787fd5",
+  "baseline": "6004e0199e28be877ad0c91f58640f66c2473783",
+  "stage": "preserved at user-requested exploration pause",
+  "parent_closed": false,
+  "latest_result_review_status": "Awaiting assigned nonauthor review",
+  "register": {
+    "path": "research_materials/theory_work/exact_closure_2026-12-09/work/plan/04_QUESTION_REGISTER.json",
+    "sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740"
+  },
+  "runs": [
+    {
+      "label": "first_shell",
+      "experiment_id": "217ca409-3da2-4329-ba28-ef82eb30dca7",
+      "run_id": "8719897f-1f19-420f-a3ab-e53973dbc399",
+      "commit": "bf7156e02660addcaafac6ce728e07863fd98758",
+      "raw_archive_path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/checks/integer_extremal_pause_checkpoint/first_shell_terminal_log.txt",
+      "log_sha256": "47fae782d5986d3f9a4ceb991132df111b443db783573d1bd569f513a5d91f56",
+      "source_bindings": [
+        {
+          "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/checks/integer_extremal_shell/check_shell.py",
+          "sha256": "2dc01cfa3c8873bd9695a64ad58d7cfdcbe8164fd769b6ed43160a2763ab828a"
+        },
+        {
+          "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/checks/integer_extremal_shell/README.md",
+          "sha256": "4018e2fea24f7e3264dd3c3cbcadddc5dac9029f933a8b0b9d73b82026c93783"
+        },
+        {
+          "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/checks/integer_extremal_shell/view_plan.json",
+          "sha256": "f786f89214c840fb7831235cdcd0432649a400c64ee614038608e8eea691f4ec"
+        },
+        {
+          "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/checks/integer_extremal_shell/view.xml",
+          "sha256": "4dc522f9fea6bd879f8eefd042a62df40851a02f26a9284c6bfa771b2dd8944c"
+        }
+      ],
+      "summary": {
+        "exponents": [
+          3,
+          8,
+          16,
+          32,
+          61
+        ],
+        "cutoff_maxima_certified": 5,
+        "frequency_caps_certified": 5,
+        "scope": "finite-height only"
+      }
+    },
+    {
+      "label": "second_shell",
+      "experiment_id": "510a7bb9-4a37-4c38-9629-a4cb71bd8f6d",
+      "run_id": "0c5a4211-bd0e-4b92-b9bf-137e1b6b3c7b",
+      "commit": "e0520bb562cb1aa4651879aa09ead6f699ea6f4b",
+      "raw_archive_path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/checks/integer_extremal_pause_checkpoint/second_shell_terminal_log.txt",
+      "log_sha256": "1697515bd65517a2e32e3df750396f923c76c798ce24a0d52d3b4d7c883ee9a7",
+      "source_bindings": [
+        {
+          "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/checks/integer_extremal_shell/check_shell.py",
+          "sha256": "8826d5e5c4f13887bc9fb6472b2579d44b35d728bae7360cb57122f6c7800590"
+        },
+        {
+          "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/checks/integer_extremal_shell/README_second.md",
+          "sha256": "fda4627757dd29c7c60a03677119bf1f08654f63f53f884711e0be1b50916981"
+        },
+        {
+          "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/checks/integer_extremal_shell/view_plan.json",
+          "sha256": "ae8a6475f34f5da2a29edcc1f5595439667cb50fd03805c9419261b6abe233be"
+        },
+        {
+          "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/checks/integer_extremal_shell/view.xml",
+          "sha256": "e976b9d9daefac7918767aa8ea97116079db0f4ec5ec404175b668bb06cfe7d2"
+        }
+      ],
+      "summary": {
+        "exponents": [
+          3,
+          8,
+          16,
+          32,
+          61
+        ],
+        "second_defects_certified": 4,
+        "second_maxima_certified": 4,
+        "scope": "second finite cutoff only"
+      }
+    },
+    {
+      "label": "cubic_feasible",
+      "experiment_id": "b3bbb558-e115-4882-a353-a372ad6692b4",
+      "run_id": "e69af61c-483c-4795-a7a9-563820f35148",
+      "commit": "cf5891a0300b89f6a3774fef729ddeebb09b0e06",
+      "raw_archive_path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/checks/integer_extremal_pause_checkpoint/cubic_feasible_terminal_log.txt",
+      "log_sha256": "a0810ce64ee64733b04c8a32ed4e3a2661860fefb364b37acbb61df0688966e8",
+      "source_bindings": [
+        {
+          "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/checks/integer_extremal_shell/check_shell.py",
+          "sha256": "1e81efdd65050ad75cdc95914933439bb8471d8fd6e129611647b38fa2e49ae4"
+        },
+        {
+          "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/checks/integer_extremal_shell/README_feasible.md",
+          "sha256": "cc1a867867c2ebe5610b944265f4b8d272ebd532f2499e09b3830239fc4136c5"
+        },
+        {
+          "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/checks/integer_extremal_shell/view_plan.json",
+          "sha256": "852991dfe34cb6d0f8c7b88d1fdfa9105a7b4f22b727baba76108514ae5e47fc"
+        },
+        {
+          "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/checks/integer_extremal_shell/view.xml",
+          "sha256": "d94abefc8545b7705b5db79a352c77bf5b9217a7e18f8672f1c30bb7b057fbda"
+        }
+      ],
+      "summary": {
+        "exponents": [
+          16,
+          32,
+          61
+        ],
+        "feasible_frequencies_certified": 3,
+        "actual_covers_certified": 3,
+        "scope": "all-height analytic tails, fixed exponents and one cover scale each"
+      }
+    }
+  ],
+  "readme": {
+    "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/checks/integer_extremal_pause_checkpoint/README.md",
+    "sha256": "7bb09aa2007993dbb74ad7745b854fa2fbc58b9ed53d4c401d889f22bfc9f665"
+  }
+}

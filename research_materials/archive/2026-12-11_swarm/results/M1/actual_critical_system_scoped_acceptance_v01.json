@@ -1,0 +1,32 @@
+{
+  "record_type": "scoped_acceptance",
+  "date": "2026-12-11",
+  "scope": "One constructed fixed conservative real AR(2) with active frequencies alpha and 2 alpha, fixed actual SPD metric, actual nonzero vector labels and original matched-row recurrence.",
+  "claim": "At the same preselected synthesis budget A0, proved synthesis constant b, and admissible propagation cutoff J, the limsup d2 equals b/sqrt(J)>0, a full-tail arithmetic margin k^(1/4) holds, and the genuine residual tends to zero jointly for all sufficiently large integer T,L.",
+  "proof": {
+    "path": "results/M1/director_actual_critical_system_v01.md",
+    "sha256": "94c770fcfa1eeee330ee6e4e6d27e9b2181123f5ac726d26418f6a14ba740828"
+  },
+  "accepted_window": {
+    "path": "results/M1/critical_window_v03.md",
+    "sha256": "873fa3fcbe432ffb73221634958389ddc416e7fe9087ebe9d238b2182d6585d9"
+  },
+  "author_chat_id": "chat_35081e20-aaa9-4698-8f03-a23df9519883",
+  "independent_reviews": [
+    {
+      "role": "equation_audit",
+      "chat_id": "chat_18a433b9-7978-8b69-c173-20bb5a345730",
+      "verdict": "accept_scoped",
+      "path": "results/M1/actual_critical_system_equation_review_v01.md",
+      "sha256": "c592162e3732903e18438edb46a6f9f7057ec3556a9402d17f004c71482dc5f9"
+    },
+    {
+      "role": "adversarial_audit",
+      "chat_id": "chat_0f057da3-f0c9-a7cb-2340-18e6536a97af",
+      "verdict": "accept_scoped",
+      "path": "results/M1/actual_critical_system_adversarial_review_v01.md",
+      "sha256": "6ba5fb8b6c806f4a3b888e22aa3a81e7fd622d805eeafe596776550c999a5b0a"
+    }
+  ],
+  "parent_closed": false
+}

@@ -1,0 +1,869 @@
+{
+  "files": [
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/anchor_checker_cb00922.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/anchor_checker_cb00922.py",
+      "bytes": 8383,
+      "sha256": "e04b9c22dd0506fce53cc38231a2a1f7aa12785b28074892e48d389e798d005f"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/anchored_low_xcheck.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/anchored_low_xcheck.py",
+      "bytes": 6601,
+      "sha256": "b97d971c016487db01156d787915703d9aa22814d05594a8ee950964ca62d290"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/att47_grids_check.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/att47_grids_check.py",
+      "bytes": 1676,
+      "sha256": "435221b828f685ae80cdb24c2d04c6e6c8757cfbaa430b1991a1129b8b95249f"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/att47_grids_check2.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/att47_grids_check2.py",
+      "bytes": 2290,
+      "sha256": "58c6d550ad068c35f318ffe75efbc4a236eb7f38d0fa2b1f53fa0a83a057e81c"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/att47_tally.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/att47_tally.py",
+      "bytes": 3601,
+      "sha256": "512e120671d6bbea5846c9e4a04adff9074baa12fd81483425d55ba812e78769"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/att47_trend_rows.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/att47_trend_rows.py",
+      "bytes": 896,
+      "sha256": "e8766c94c4cf74e05eed07a8ba742e2cfea61f0ffa7c4a6ce31fa8c3409a663d"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/att47_vs_parent.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/att47_vs_parent.py",
+      "bytes": 2411,
+      "sha256": "2dda75467d9305eaa018d404b49a4b0f673ac0bd9fe74a05852ea5adb1e76399"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/att_a26.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/att_a26.py",
+      "bytes": 9249,
+      "sha256": "a3a0abc2b102c1a54755da9968da5415eacd0f425b55efaa1ecd5ac1603b39fb"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/author_copy/check_bernstein_moment_signs.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/author_copy/check_bernstein_moment_signs.py",
+      "bytes": 8479,
+      "sha256": "7e946718d3bef7eebc7ab4b5e608638ffaa716cefcf1f5fca5a6979b26f3066a"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/bernstein_block_ratio.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/bernstein_block_ratio.py",
+      "bytes": 1786,
+      "sha256": "0d9f212f258aae28edf6d87dcf33a32ab46f863ba54db263d3d354276e627fa9"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/bernstein_const_c.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/bernstein_const_c.py",
+      "bytes": 752,
+      "sha256": "a0633d86e7ed40d21a159e1b0be6172aea4f2aae92b77cd85032b84b22151397"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/bernstein_const_c_exact.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/bernstein_const_c_exact.py",
+      "bytes": 1179,
+      "sha256": "39c8d837555e8e8c9f5a6524ed596b2e47f75da717a280ad07a0f3e9d6e9464b"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/bernstein_endpoint_structure.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/bernstein_endpoint_structure.py",
+      "bytes": 3655,
+      "sha256": "c9913e35ab7567fe78db8882b75a47b8c52035549f8abb3809d3a9e4c523ffa3"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/bernstein_endpoint_tally.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/bernstein_endpoint_tally.py",
+      "bytes": 1094,
+      "sha256": "4fda30e9e4ac05d9872c3ba5c20a69972ebfe7f46cc17fec0717d44416a36ed1"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/bernstein_exact_solve.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/bernstein_exact_solve.py",
+      "bytes": 6645,
+      "sha256": "018d66e7a2ebe69af5a8ca1b43378e9a30306d6ca2d7615c1df303f0e1416ebf"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/bernstein_impl_check.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/bernstein_impl_check.py",
+      "bytes": 2678,
+      "sha256": "cb3ac2e4ac7e6a401dc16035995cdf7eee0d252940bea172b2644f0d04cccf31"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/bernstein_layer0_exact.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/bernstein_layer0_exact.py",
+      "bytes": 1858,
+      "sha256": "f3131119e51424554f5f8feb03611cc9fbf4ba225e91a4440db270eca4b37d71"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/bernstein_layer_ratio.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/bernstein_layer_ratio.py",
+      "bytes": 1500,
+      "sha256": "6e359439ff5f1ac3240d85fe669230e3bdafb37701f6f40dda86acdd596025b6"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/bernstein_log_summary.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/bernstein_log_summary.py",
+      "bytes": 2028,
+      "sha256": "d07eece42159ded1f69ac0d8a2c6952b5864da8190a000b20885842bd510c7af"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/bernstein_log_tally.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/bernstein_log_tally.py",
+      "bytes": 1480,
+      "sha256": "3547d36aa677cc4da3bd52e1fe3f743731e9ee8a39960f9c32e11ac316f20520"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/bernstein_moment_check.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/bernstein_moment_check.py",
+      "bytes": 3330,
+      "sha256": "b42df7f5e0020ee0c0f3068b88b6fc9fd44d764f48a905e930288c6976029933"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/bernstein_moment_debug.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/bernstein_moment_debug.py",
+      "bytes": 1273,
+      "sha256": "da1c4ff87f4a522a37296cbb108446ef91575b6cc51c7770f64fa4c64989a761"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/bernstein_radius_exact.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/bernstein_radius_exact.py",
+      "bytes": 957,
+      "sha256": "7638fb79f779796d0edab8d83a517bbad672bc6101cac58972e891d60b667b35"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/bernstein_review_check.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/bernstein_review_check.py",
+      "bytes": 8051,
+      "sha256": "eae97d3b5500d1372bb28c1a591c06a1b135881f99e24a054cbbadf7b67337a0"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/bernstein_rhs_debug.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/bernstein_rhs_debug.py",
+      "bytes": 1671,
+      "sha256": "e46b3d64008343a75f911335314acfe8fe86d3a45c9b9e6234b030d91e41757a"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/bernstein_right_ratio.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/bernstein_right_ratio.py",
+      "bytes": 3049,
+      "sha256": "01d16303527efd1fda3863d671f70e087bdd11fecfc310e46977d4e9bd0e2ec1"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/bernstein_right_side.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/bernstein_right_side.py",
+      "bytes": 1359,
+      "sha256": "a507484a7966a43a4056f2670f4121b26991a5e94d181bb234416b5466ead51e"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/bernstein_right_sum_check.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/bernstein_right_sum_check.py",
+      "bytes": 1573,
+      "sha256": "ff058b01796fae12877c8b44683088e739fde4ea5bb68c9d3ce63d5925eb46c8"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/bjs_check.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/bjs_check.py",
+      "bytes": 5608,
+      "sha256": "b215deb1635b3070bc91066a9fd679347f223b6c33f488ec48a361738926882b"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/bjs_check2.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/bjs_check2.py",
+      "bytes": 9082,
+      "sha256": "5d3ae4124cf137a8d5ad9e6f5857434738dfa30ac1f5e038b9c90eb1bab46846"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/bjs_check3.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/bjs_check3.py",
+      "bytes": 4877,
+      "sha256": "de9142efc24ca5fc08e4eb792c18e6cb2b67a93a4092aecc915f4910fa6a4055"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/bjs_check4.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/bjs_check4.py",
+      "bytes": 4876,
+      "sha256": "cba0a7105acea3b0fa943812c83cddf13cff9f44b2e2327f3510cb5690b74d2d"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/bjs_check5.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/bjs_check5.py",
+      "bytes": 5937,
+      "sha256": "0cc90e86cdee8c433e6234f9fa44ee08157824f8c1498d5f8e3d434be7067e53"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/bjs_check6.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/bjs_check6.py",
+      "bytes": 992,
+      "sha256": "5ee2790894aa886017f5272937986b2197774c04b2b7a1a09c8ab6ad35e31d41"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/blc_lambda_check.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/blc_lambda_check.py",
+      "bytes": 10566,
+      "sha256": "4af79d51fbdc0439e2e42bb686eaf6b24dd61d365c7333159d6e30e90be35d42"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/blc_lambda_check2.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/blc_lambda_check2.py",
+      "bytes": 10911,
+      "sha256": "4363264fdd458b4a2fb37b32921812494b42bc63ed515ecc18ddea0151c99936"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/bms_cb.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/bms_cb.py",
+      "bytes": 8748,
+      "sha256": "b1753c9a32423018e828ea1f55eb20eda011690cbf13231747213a031c83c7fd"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/budget_a26.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/budget_a26.py",
+      "bytes": 12124,
+      "sha256": "5a91fb2de2d68ff4f6d62e524da328695c751bd9630a85f774f63b8f0c438966"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/calib_check.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/calib_check.py",
+      "bytes": 1246,
+      "sha256": "b933aff704e8a8b5cdda6be8d7410a94f4be7546387a129396ebbb93d2b9de88"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/cf44_check.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/cf44_check.py",
+      "bytes": 4755,
+      "sha256": "f892925ce061faec28327507d5ae4af536a538c0960dca31c69463376b067db6"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/cf44_out.txt",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/cf44_out.txt",
+      "bytes": 1816,
+      "sha256": "c35ccef981e8131d33e743e1280b727094a97dabab3e2e69ce74fe149944dad8"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/check_attenuated_nodes.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/check_attenuated_nodes.py",
+      "bytes": 8787,
+      "sha256": "1bc5220e64ad84757af8e3554a4ba80a9bedda8abd288ab1879c6093ca7efe6a"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/check_fock_budget.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/check_fock_budget.py",
+      "bytes": 12118,
+      "sha256": "2608bd30720317c4d885cb1e463cf5b5c4961e1eb4774d11e03c33cceae2ba46"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/check_transfer_norm.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/check_transfer_norm.py",
+      "bytes": 7506,
+      "sha256": "30647b0b2c433a0893cf50855aa9ef96c1d8520f1d17d7695bffc2abd49b99b7"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/cols.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/cols.py",
+      "bytes": 399,
+      "sha256": "6721a555247b984043acd2a4a76b6e1095f03616ec2984b1bda03a14734f8966"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/committed_script.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/committed_script.py",
+      "bytes": 10290,
+      "sha256": "f76f36d4616949d4eed9f597e9901e69c9aa4a8a8f9e73cdb827522b5d54bba4"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/deficit_a26.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/deficit_a26.py",
+      "bytes": 8308,
+      "sha256": "69960ee95f77f85b5067b5b9007618d2b4c3fd911cb2879ebe8a2f1c4371ca1e"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/dropout.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/dropout.py",
+      "bytes": 4963,
+      "sha256": "149cc533bef23bfdc9c3f17711f0eba1891dced1df0b30277bafe5cac8eeff71"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/dropout_run.log",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/dropout_run.log",
+      "bytes": 112981,
+      "sha256": "12a85a39caf7743d6f34bf68fc4fb9ab3f978f659e12c62bbb075a717e05bc6d"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/fix_md.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/fix_md.py",
+      "bytes": 661,
+      "sha256": "788a971f1cc46a4e537abb90b79628dc1c17449aa460b618d58d7cbecf983046"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/freeze_n63.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/freeze_n63.py",
+      "bytes": 3931,
+      "sha256": "d4cf386dcc66e7407f6c8486c4b8613ca58644dafa1813f7a39cb2a9702ba290"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/head_script.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/head_script.py",
+      "bytes": 8151,
+      "sha256": "1b4f067e8df0c3cca6bbfce75c27030812a204fcdb753b194133ccba64831f73"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/jac.md",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/jac.md",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/jacobi_reg.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/jacobi_reg.py",
+      "bytes": 7107,
+      "sha256": "a982118ae300bdfe535f0897ceb9884d34a922eaea91099cc7d03b2acb99df51"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/kernel63.out",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/kernel63.out",
+      "bytes": 793,
+      "sha256": "f4605a7321f69f610bd54920a067010c8a24b076d79960ed4b64a048fea528f8"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/kernel63.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/kernel63.py",
+      "bytes": 1013,
+      "sha256": "e367551dcbb3fb50147129cac760d1bf462ee4e2bb6e88c4e5655e6325fdd80e"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/keyerr.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/keyerr.py",
+      "bytes": 298,
+      "sha256": "475074a08e6f668804b88d455b715295c3f80aae10cdb9f16121b53d85f92738"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/md842.txt",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/md842.txt",
+      "bytes": 2831,
+      "sha256": "b0e55213f257bd9e4e60c572022ee307d2ed7aac83bbc2f930ff2b84d7fd1cc1"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/normdiff.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/normdiff.py",
+      "bytes": 9511,
+      "sha256": "8977d544c60f05490e84e045160ad0be7b1a6e795a32229852c44c2475687057"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/patch_degree47.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/patch_degree47.py",
+      "bytes": 6768,
+      "sha256": "15868912796d1784c3ccca27b344a3c2631c201f52b242c0bf63995ffd0c25a5"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/probe_cost.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/probe_cost.py",
+      "bytes": 1139,
+      "sha256": "8d393240c2f347a813aa64c027a545d99526629459c4693c13e609572fc2c3a9"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/probe_kernel.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/probe_kernel.py",
+      "bytes": 530,
+      "sha256": "075cee7645ea350bf71dd5d9afe26101d70b3348b924c39574cd87a4fdb99e83"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/prog.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/prog.py",
+      "bytes": 476,
+      "sha256": "74eaf377d0e6952fc1a6be53c45a8d55c3f583f9cc09f45147afd4c305e6668e"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/q63_stage_sizes.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/q63_stage_sizes.py",
+      "bytes": 1578,
+      "sha256": "0bbd0054579a060efc5abb3b56b1ef50bc9ae17aba6812bee45810dfa067a797"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/recs.json",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/recs.json",
+      "bytes": 84974,
+      "sha256": "e22a573959511825fee3e5dae0840d0c28c271fcdf08140651aed9c55e7e6b51"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/review842_extra.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/review842_extra.py",
+      "bytes": 1823,
+      "sha256": "468ed971668195698c3f3e73ddedd4f5acc37be78f5496fbeb9055c4a1a7a9ea"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/review842_tables.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/review842_tables.py",
+      "bytes": 3828,
+      "sha256": "9cd188ec43b4d447c292b9d4e90ad350f4742c490d7c3936d6c101653ad7725c"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/review847_check.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/review847_check.py",
+      "bytes": 8689,
+      "sha256": "381c1fdfbba2afa1e50e25f4ddfcedf02e90c4aceabd2d34256bea6289371add"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/review847_out.txt",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/review847_out.txt",
+      "bytes": 3024,
+      "sha256": "5caae6159770f2c7dc59e68483bdeffc92ab3ac7c2fb9aff76cc7ac57bc08840"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/rows.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/rows.py",
+      "bytes": 673,
+      "sha256": "bb7d366df94f42d0db5001e12a3d9b7b094c3c1f876fd83bb8db7137d07ed346"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/run_bad.err",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/run_bad.err",
+      "bytes": 111,
+      "sha256": "13bed9c0770b0589fc7bbf7614b695556d1bab4dcfdb930d637f67f4ba9f9221"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/run_bad.txt",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/run_bad.txt",
+      "bytes": 156,
+      "sha256": "af454f2d976696d0aaea1f1b867700efd8a1c4a70e04cb674afd79b356417da2"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/run_committed.txt",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/run_committed.txt",
+      "bytes": 2052,
+      "sha256": "832694408abcadb3a5432e6cf8cc196682c4c8b42a22e416fbc4ad16888a4f7d"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/run_ffadc894_consistency.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/run_ffadc894_consistency.py",
+      "bytes": 2481,
+      "sha256": "f13b6a3284a27eaff0f975abb79f38c7b27b339afd2a3cc4b5e728aba96b615f"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/run_ffadc894_margins.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/run_ffadc894_margins.py",
+      "bytes": 1832,
+      "sha256": "726219c30d44b0e60749ffa87fd12ffb3144b02f85c6241ef9781f9388f61bb5"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/run_ffadc894_scan.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/run_ffadc894_scan.py",
+      "bytes": 2658,
+      "sha256": "68f0287a9d4426666d254879cf6bb3bebbd58895fd529d36ccd5daaa54fe5425"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/run_ffadc894_zeros.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/run_ffadc894_zeros.py",
+      "bytes": 961,
+      "sha256": "4a873ccc357383b448098c127021ff0a526be32b961dc729e4f1fee3241af6e6"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/run_ok.err",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/run_ok.err",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/run_ok.txt",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/run_ok.txt",
+      "bytes": 2052,
+      "sha256": "832694408abcadb3a5432e6cf8cc196682c4c8b42a22e416fbc4ad16888a4f7d"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/smoke_trend.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/smoke_trend.py",
+      "bytes": 857,
+      "sha256": "01942d46956232d53da070bb520fb3e7976469cecc628771003f6c9cb9be3698"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/steps.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/steps.py",
+      "bytes": 342,
+      "sha256": "2715f778c9086b4b88c9b532fab5806b605d0c2db5ece1708689e579e3f61bc3"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/steps_probe.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/steps_probe.py",
+      "bytes": 775,
+      "sha256": "d56783b3f5dcb3bf9af7f64ccd156c9c56e282abbd228105c44486474d76cf67"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/tables842.out",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/tables842.out",
+      "bytes": 6335,
+      "sha256": "d5448556a20ce90cb9a30b668dcc5dde282011157591999429478fb7e523e29b"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/tampered_tail.log",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/tampered_tail.log",
+      "bytes": 54268,
+      "sha256": "adb5be636aaf15d1514b7be1a012df2bfd75079244592355ddb36d2d26cc80b2"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/transfer_norm.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/transfer_norm.py",
+      "bytes": 7699,
+      "sha256": "16ecb0917ea3a63754f82d858e0445b469da0c66855c8b594c79e68edf48cefe"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/view_q63.xml",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/view_q63.xml",
+      "bytes": 1579,
+      "sha256": "1ba6f09d1cf6ca161a518b6f458a7a12eebff1067cf8962d056ef94f801b6be2"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/view_q63_config.json",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/view_q63_config.json",
+      "bytes": 703,
+      "sha256": "58b080fb202a1f964f4e0ec5d3e71c7b0bbc1137d322b61094b4a5815ed75b0d"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/view_q63_fix.xml",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/view_q63_fix.xml",
+      "bytes": 1680,
+      "sha256": "276aa7615a551458a301cd3abdebf4a6559c3932f9b3a6340294b4fc1f22cb6b"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/weight_decomp_probe.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/weight_decomp_probe.py",
+      "bytes": 911,
+      "sha256": "33bbf8a020863c0f488d43f7a6ab938b9d727ada29b88a7ca4807acd057ce73d"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/weight_err_probe.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/weight_err_probe.py",
+      "bytes": 833,
+      "sha256": "bec2718458400d7d595934de773580c18e205e37cb651f5273afd4fa525f9aa5"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/weight_order_probe.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/weight_order_probe.py",
+      "bytes": 905,
+      "sha256": "59b01c496c5458893271b9cb1ad60cf71dcc165aafc5ea6d39bc49d3035e9daa"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/weight_scale_probe.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/weight_scale_probe.py",
+      "bytes": 1083,
+      "sha256": "d613036108a90726b0e7467b370a7711136de26f3cfa1211ba6082c9fb872284"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/weight_split_probe.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/weight_split_probe.py",
+      "bytes": 990,
+      "sha256": "9b337c390e038a46f7e8dd428d7473dbbbdb42ee4cc1be9528b4274cd9afe678"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/xcheck2.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/xcheck2.py",
+      "bytes": 2226,
+      "sha256": "5f1dd0f70c9476e1a6bbe11549908cef4c28de79b47921244b39a5c58c051bc0"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/xcheck3.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/xcheck3.py",
+      "bytes": 2366,
+      "sha256": "ea8200413a9cd988cb91559a26d631dc497ab8ebdaf5673269f40a5edb3ff349"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": ".probe_q63/xcheck_out.txt",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/.probe_q63/xcheck_out.txt",
+      "bytes": 2419,
+      "sha256": "5da6119118e080013e8be9451a586560736cf7e3a13aabbe314250f9cf89a096"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": "research_materials/theory_work/ckd_handoff_2026-12-11/reviews/quartz_equation_v01/authorman_replay/check_fock_budget.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/research_materials/theory_work/ckd_handoff_2026-12-11/reviews/quartz_equation_v01/authorman_replay/check_fock_budget.py",
+      "bytes": 11558,
+      "sha256": "ee2ffc22bca9854cb1f8bd1d670b1558e81fd8908e7b4f67ec047298ab19db5d"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": "research_materials/theory_work/ckd_handoff_2026-12-11/reviews/quartz_equation_v01/authorman_replay/replay_out.txt",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/research_materials/theory_work/ckd_handoff_2026-12-11/reviews/quartz_equation_v01/authorman_replay/replay_out.txt",
+      "bytes": 9537,
+      "sha256": "219f6aaf8f598242282488b3b71b56fe53e2fcd515e3cdd2f735239e0ec9c0ad"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": "research_materials/theory_work/ckd_handoff_2026-12-11/reviews/quartz_equation_v01/equation_check_v01.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/research_materials/theory_work/ckd_handoff_2026-12-11/reviews/quartz_equation_v01/equation_check_v01.py",
+      "bytes": 11660,
+      "sha256": "f08d6b59511fa52e184d65884ac584bf4df8dce6e2c76184625c036ae52e1016"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": "research_materials/theory_work/ckd_handoff_2026-12-11/reviews/quartz_equation_v01/evidence_table_v01.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/research_materials/theory_work/ckd_handoff_2026-12-11/reviews/quartz_equation_v01/evidence_table_v01.py",
+      "bytes": 6755,
+      "sha256": "99af49948544b0fad632d6aca6b2f99f3e0c00002d9a286db691a9af0a7a72c2"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": "research_materials/theory_work/ckd_handoff_2026-12-11/reviews/quartz_equation_v01/identity_chain_v01.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/research_materials/theory_work/ckd_handoff_2026-12-11/reviews/quartz_equation_v01/identity_chain_v01.py",
+      "bytes": 7792,
+      "sha256": "622018c1a2078d5902f1da0cbfe717bccac51792720fa989b03f312c324e1e0e"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": "research_materials/theory_work/ckd_handoff_2026-12-11/reviews/quartz_equation_v01/m1_contour_check_v01.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/research_materials/theory_work/ckd_handoff_2026-12-11/reviews/quartz_equation_v01/m1_contour_check_v01.py",
+      "bytes": 6533,
+      "sha256": "3521a1c170e543a8b9082e7e752ce4f86e11ba97cd506c79602c342cf18a3253"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": "research_materials/theory_work/ckd_handoff_2026-12-11/reviews/quartz_equation_v01/m1_contour_out_v01.json",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/research_materials/theory_work/ckd_handoff_2026-12-11/reviews/quartz_equation_v01/m1_contour_out_v01.json",
+      "bytes": 5263,
+      "sha256": "23f336a129f2c94894a899b6689c81061511fb78d88fcc6023721f81d05b46a6"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": "research_materials/theory_work/ckd_handoff_2026-12-11/reviews/quartz_equation_v01/protocol_check_v01.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/research_materials/theory_work/ckd_handoff_2026-12-11/reviews/quartz_equation_v01/protocol_check_v01.py",
+      "bytes": 5301,
+      "sha256": "f464b4d6f5ae625fdeb9030389b4317a2a10ac247a424b93596af4522e78803b"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": "research_materials/theory_work/ckd_handoff_2026-12-11/reviews/quartz_equation_v01/q1_fock_check_v01.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/research_materials/theory_work/ckd_handoff_2026-12-11/reviews/quartz_equation_v01/q1_fock_check_v01.py",
+      "bytes": 8688,
+      "sha256": "3b9408c1d0a81dff1a135ee6b08c68f5af6b315a3c2c29288ff68a516fdccda9"
+    },
+    {
+      "member": "quartz",
+      "worktree_relative_path": "research_materials/theory_work/ckd_handoff_2026-12-11/reviews/quartz_equation_v01/q1_fock_out_v01.json",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/quartz/research_materials/theory_work/ckd_handoff_2026-12-11/reviews/quartz_equation_v01/q1_fock_out_v01.json",
+      "bytes": 1976,
+      "sha256": "feed513d31b168f3738c78c454449142ab7e935eb5add0a41d46591e2031c0f7"
+    },
+    {
+      "member": "prism",
+      "worktree_relative_path": "scratch/prism_q1_calib.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/prism/scratch/prism_q1_calib.py",
+      "bytes": 5242,
+      "sha256": "c78003b1ec72d80ca6f269e2a35fb73c868061c8dbbac80e2f40db6154e0ad73"
+    },
+    {
+      "member": "prism",
+      "worktree_relative_path": "scratch/q801_check.py",
+      "archive_status": "preserved as unreviewed diagnostics",
+      "archive_path": "pending_worktree/prism/scratch/q801_check.py",
+      "bytes": 2528,
+      "sha256": "15d94f457c1f7cddf603976053c05f3202bf92806e28ac6c21b13b248cab0ef6"
+    }
+  ],
+  "scope": "Unreviewed local diagnostics, not proof acceptance."
+}

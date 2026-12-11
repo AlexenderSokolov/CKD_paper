@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "record_type": "supplemental_scoped_acceptance",
+  "registered_by": "chat_35081e20-aaa9-4698-8f03-a23df9519883",
+  "registered_on": "2026-12-11",
+  "path_base": "shared handoff root",
+  "task_id": "Q1",
+  "atomic_item": "Q-FINE-RATE",
+  "proof_version": "v01",
+  "proof": {
+    "path": "sources/papers/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/Q1/proof_v01.md",
+    "sha256": "9f2fbdace11f8bfcf0661af2e8071a9cff902624c3a5e64fdb5d531d794fdcb7"
+  },
+  "author_manifest": {
+    "path": "sources/papers/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/Q1/manifest_v01.json",
+    "sha256": "d02655353248b7d6f4bdbaed39904ed96138c7483e310b089dd8c13812910c92"
+  },
+  "author": "@boron",
+  "source_authored_commit": "e0e1654431476b78df278f8025a31f0fc837d38b",
+  "required_independent_review_roles": [
+    "equation_audit",
+    "adversarial_audit"
+  ],
+  "reviews": [
+    {
+      "role": "equation_audit",
+      "reviewer_id": "@prism",
+      "reviewer_member_id": "smem_564fa92c-4256-444c-aa40-b6979ebdd6e7",
+      "verdict": "PASS",
+      "independent": true,
+      "receipt": {
+        "path": "sources/papers/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/Q1-spectral-threshold-v01/equation-prism/receipt.json",
+        "sha256": "fce53f5d4e116f2c531a6fd3212b62cd817b33c3971de8a8fe47f808f84f3472"
+      },
+      "review_note": {
+        "path": "sources/papers/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/Q1-spectral-threshold-v01/equation-prism/review_note.md",
+        "sha256": "1604bdaf8c0e349c19206b7bcbedb8daf4e0b50f11454dcebd770bc0fa34ad9c"
+      },
+      "reviewed_proof_sha256": "9f2fbdace11f8bfcf0661af2e8071a9cff902624c3a5e64fdb5d531d794fdcb7",
+      "reviewed_manifest_sha256": "d02655353248b7d6f4bdbaed39904ed96138c7483e310b089dd8c13812910c92"
+    },
+    {
+      "role": "adversarial_audit",
+      "reviewer_chat_id": "chat_7b833bee-f709-2471-081b-c45191f5a161",
+      "verdict": "PASS",
+      "independent": true,
+      "review_note": {
+        "path": "results/Q1/spectral_window_adversarial_review_v01.md",
+        "sha256": "78bba522a417242cd16ae09ca776806e27904707d92f540c894dc7a36402d1f2"
+      },
+      "reviewed_proof_sha256": "9f2fbdace11f8bfcf0661af2e8071a9cff902624c3a5e64fdb5d531d794fdcb7",
+      "reviewed_manifest_sha256": "d02655353248b7d6f4bdbaed39904ed96138c7483e310b089dd8c13812910c92"
+    }
+  ],
+  "acceptance": "PASS_DECLARED_SCOPE",
+  "accepted_scope": [
+    "Fixed actual cubic mixed-metric matched row, true adjacent states and physical readout, unit gain and per-prefix zero initialization.",
+    "For every fixed c>0 and all integer T tending to infinity, the first-coordinate and Euclidean-vector liminf exponents on the original log-depth half-window equal the common inverse spectral moment threshold.",
+    "Endpoint second inverse-moment membership is equivalent to weighted RMS summability on the specified fixed-depth physical subwindows.",
+    "Endpoint membership implies the original physical half-window little-o bound stated in the frozen proof."
+  ],
+  "open_scope": [
+    "Actual value of the common critical inverse-moment exponent.",
+    "Membership of the actual second inverse moment.",
+    "Matching two-sided envelopes on the original physical half-windows."
+  ],
+  "answers_original_contract": false,
+  "parent_closed": false,
+  "parents": [
+    "B3.6"
+  ],
+  "original_question_hashes": {
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "downstream_review": {
+    "path": "results/Q1/distance_to_physical_window_independent_review_v01.md",
+    "sha256": "0b1e9ef8eba58c95c1e48d3b6d2b5e5cd2b6ed64528b0e1ec3adfbc55d751346"
+  }
+}

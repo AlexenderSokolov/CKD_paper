@@ -1,0 +1,17 @@
+{"b": 2, "D": 73, "between_consecutive_roots": [8, 9]}
+::orx:: {"phase": "certify", "step": 1, "of": 8, "unit": "certificates", "m": {"blocks_certified": 1}}
+{"b": 3, "D": 292, "between_consecutive_roots": [17, 18]}
+::orx:: {"phase": "certify", "step": 2, "of": 8, "unit": "certificates", "m": {"blocks_certified": 2}}
+{"b": 4, "D": 769, "between_consecutive_roots": [27, 28]}
+::orx:: {"phase": "certify", "step": 3, "of": 8, "unit": "certificates", "m": {"blocks_certified": 3}}
+{"b": 5, "D": 1636, "between_consecutive_roots": [40, 41]}
+::orx:: {"phase": "certify", "step": 4, "of": 8, "unit": "certificates", "m": {"blocks_certified": 4}}
+{"b": 6, "D": 3049, "between_consecutive_roots": [55, 56]}
+::orx:: {"phase": "certify", "step": 5, "of": 8, "unit": "certificates", "m": {"blocks_certified": 5}}
+{"b": 7, "D": 5188, "between_consecutive_roots": [72, 73]}
+::orx:: {"phase": "certify", "step": 6, "of": 8, "unit": "certificates", "m": {"blocks_certified": 6}}
+{"interval": [8, 19], "lower_gap_polynomial": [-35, 40, -2, 0, 0], "lower_gap_at_endpoints": [157, 3], "upper_gap_shifted_at_8": [24, 32, 4, 0, 0]}
+::orx:: {"phase": "certify", "step": 7, "of": 8, "unit": "certificates", "m": {"blocks_certified": 7}}
+{"interval": [20, null], "lower_gap_shifted_at_20": [912, 48, 0, 0, 0], "upper_gap_shifted_at_20": [35, 40, 2, 0, 0]}
+::orx:: {"phase": "certify", "step": 8, "of": 8, "unit": "certificates", "m": {"blocks_certified": 8}}
+{"one_layer_zeros": [[2, 5, 1], [2, 8, 1], [3, 6, 1]], "two_layer_zeros": 0, "small_discriminants": 6, "symbolic_square_intervals": 2, "boundary_recurrence_comparisons": 60}

@@ -1,0 +1,47 @@
+{
+  "run_id": "900372da-649e-4200-9c3e-eed0f8a2b0bb",
+  "experiment_id": "bd784eb2-53a2-40ab-9401-1bfdf5578fa4",
+  "run_commit": "6f376855853a6e020a5ec6ee8c5ab60f3fb4ef1c",
+  "parent_commit": "8b144ab2271c3927fc70f641db9a78ffe166d3f9",
+  "review_check_command": "python -I -B verify_review.py",
+  "run_command": "python -I -B research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/check_fock_budget.py",
+  "input_sha256": {
+    "../cobalt_attenuated_nodes_31_v01/terminal_log.txt": "6d1ba770048dc419d801b3bda88674072602dd425379ea2f3c60c4097a5ab70c",
+    "../cobalt_attenuated_nodes_31_v01/fock_corollary_v01.md": "234970beeed13591d5a6d649e6a3797d66de3fe38fa87d2945cd2c72039d7a0f",
+    "../n31_fock_corollary_independent_review_v01.md": "7833139d676280a9b2440452613c289ba41ea2d71c18ab24cf4be6163ffea370",
+    "../director_shell_inverse_review_v01.md": "e7b056731c5a9880df429d68c65c15a6822a499ea8f6b63ee2f667a91b2f3436"
+  },
+  "files": {
+    "check_fock_budget.py": {
+      "sha256": "2608bd30720317c4d885cb1e463cf5b5c4961e1eb4774d11e03c33cceae2ba46",
+      "bytes": 12118,
+      "commit_path": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/check_fock_budget.py"
+    },
+    "check_attenuated_nodes.py": {
+      "sha256": "87d0d7a1467e361b3cbfa3d59ba8994e9227a953ec068b712052353de1eeda15",
+      "bytes": 12234,
+      "commit_path": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/check_attenuated_nodes.py"
+    },
+    "check_transfer_norm.py": {
+      "sha256": "30647b0b2c433a0893cf50855aa9ef96c1d8520f1d17d7695bffc2abd49b99b7",
+      "bytes": 7506,
+      "commit_path": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget/check_transfer_norm.py"
+    },
+    "README.md": {
+      "sha256": "78c4ce057c3eb1958f5859b2dae06d804f460c0e47560938b467661e1e339a45",
+      "bytes": 3872
+    },
+    "verify_review.py": {
+      "sha256": "b7d97cc9c43321f82dffb5d174222b5b7d2bc2eb7703a932430a609d3c1bd748",
+      "bytes": 7448
+    },
+    "terminal_log.txt": {
+      "sha256": "73fc39c212a49269bffe89b656255e3c5f269a67118c89fbecff72237b7a660c",
+      "bytes": 109693
+    },
+    "review_check.json": {
+      "sha256": "b32214271a9e4943ca7db7ff561d8e5134d5bee1d8eca9fc71084a4eec6826e2",
+      "bytes": 346
+    }
+  }
+}

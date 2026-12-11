@@ -1,0 +1,8 @@
+{
+  "plan": [{"phase": "first-resonance-shell", "of": 5, "unit": "exponents"}],
+  "brief": {
+    "question": "Which integer exponents admit a certified exact optimum at the first dropped resonance shell?",
+    "healthy": "Five exact rows with a lattice certificate and explicit finite-height status.",
+    "worth_a_flag": "A mismatch between the reduced lattice shell and direct enumeration in the small case."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "plan": [
+    {"phase": "assemble", "of": 16, "unit": "mode pairs"},
+    {"phase": "certify", "of": 4, "unit": "pairs"}
+  ],
+  "brief": {
+    "question": "How much do higher odd charges increase the exact finite dual optimum at the same Fourier word radius?",
+    "healthy": "The run reports four paired comparisons over radii 5 and 7 and the sine and cosine components.",
+    "worth_a_flag": "A nonpositive Gram pivot, unknown upper bound, or a certified decrease after adding modes needs investigation."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "plan": [
+    {"phase": "arithmetic-audit", "of": 496, "unit": "inequalities"}
+  ],
+  "brief": {
+    "question": "Does the proposed extremizer meet every height-one through height-three inequality for all n>=60, with exactly the predicted equality constraints?",
+    "healthy": "All 496 symbolic inequalities are nonnegative and only the six signed equality cases remain.",
+    "worth_a_flag": "A negative gap or extra equality would change the proposed extremizer proof."
+  }
+}

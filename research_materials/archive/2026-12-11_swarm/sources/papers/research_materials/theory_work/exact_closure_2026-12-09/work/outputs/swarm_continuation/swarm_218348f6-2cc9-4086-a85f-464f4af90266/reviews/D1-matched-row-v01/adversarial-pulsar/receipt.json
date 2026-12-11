@@ -1,0 +1,100 @@
+{
+  "reviewer_id": "@pulsar",
+  "review_role": "adversarial_audit",
+  "author_id": "@cobalt",
+  "independence_confirmed": true,
+  "verdict": "PASS",
+  "reviewed_commit": "dc4256641794a778c22714f86b6a996e86787b28",
+  "baseline_commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+  "reviewed_manifest_path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/D1/cobalt-matched-equality/manifest_v01.json",
+  "reviewed_manifest_sha256": "a8a10643f16d99110e08591b284c0235ddb44443319d1ef5ca72ef34d1442926",
+  "answers_original_contract": false,
+  "parent_closed": false,
+  "covered_questions": {
+    "B3.4": "e3d939ad00a496b2f8b7da0af90dd1dab65b2b2b2e2aa8966f617de9ab03456d",
+    "B3.6": "692b524c2fbe7cdad9d861bc59a484f680f61ffcfe024b0f363d2f0e6d543bd8"
+  },
+  "accepted_scope": "One fixed two-period scalar AR(2) system, actual positive-definite G, matched row, physical terminal absolute residual, fixed tolerance 1/3. Haar bracket [1,2] and exact first hit D_T=1 at every integer T>=35, with failure at T=34 for depths 0 and 1.",
+  "unresolved_findings": [],
+  "reviewed_artifacts": [
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/D1/cobalt-matched-equality/proof_v01.md",
+      "sha256": "b75b31e86d377a7fbaa67f794941349ac8185e51be7bc4496ca54ad94568f67b"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/D1/cobalt-matched-equality/gap_analysis.md",
+      "sha256": "d6fc2bed8d1510734e5ce2542b052fa6c6fa777b639da891d110a065639a8e73"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/D1/cobalt-matched-equality/progress.md",
+      "sha256": "7bd0d79f5cf02cd304cf5e7342db9d29be6d7d71620b53f07113482387460f38"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/D1/cobalt-matched-equality/checks/check_row_equality_witness.py",
+      "sha256": "8e300be66b5ed66a211e2c65816a38c30b3d915d196cf3e6ebcebd8a8f5cbe61"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/D1/cobalt-matched-equality/checks/terminal_log.txt",
+      "sha256": "ea3ce398923c09e88c6945da524b7dec0a1a59a325683cd04c69e55285cc3b66"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/tasks/D1_DEPTH_NECESSITY.md",
+      "sha256": "adb30c9de6bc71ee904208e7b12e9ba7f897343860906b888cd0d35ba2b1c834"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/plan/04_QUESTION_REGISTER.json",
+      "sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/tasks/B_DEPTH_ALL_REMAINING.md",
+      "sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/provenance/original_pending_questions.json",
+      "sha256": "2e1c2676181e4d86bdba150588bb5444fb8056ac7d9d123dcf26ddb7378a3d67"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/B2.md",
+      "sha256": "9b650aec30ae6fb5eee3b127277ef17c7ca2b2af3a5cc4ca3a8dcc3bbe76819c"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bdepth_firsthit/physical_first_hit_v02.md",
+      "sha256": "af4d186f23244e5c3299ec9688e5054a03820d3c44c434ff9910cc24008e57f2"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BMATCHED_FIRST_HIT_ACCEPTANCE_v01.json",
+      "sha256": "8171d8fd2245aebdf9152c1ba73ddf80d328236b18fe898eddefd5b9b663204c"
+    }
+  ],
+  "reviewed_finite_run": {
+    "run_id": "d8141446-57dc-489c-a7e8-5d9bf7380e1f",
+    "experiment_id": "783801d8-1bbd-4a29-97e7-fdc9c4247f91",
+    "source_commit": "74769ebe7296e5c5619a14ca48e193cae08f7300",
+    "source_path": "research_materials/theory_work/exact_closure_2026-12-09/work/scripts/check_row_equality_witness.py",
+    "source_sha256": "8e300be66b5ed66a211e2c65816a38c30b3d915d196cf3e6ebcebd8a8f5cbe61",
+    "command": "python -B research_materials/theory_work/exact_closure_2026-12-09/work/scripts/check_row_equality_witness.py",
+    "archive_source": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/D1/cobalt-matched-equality/checks/check_row_equality_witness.py",
+    "archive_log": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/D1/cobalt-matched-equality/checks/terminal_log.txt",
+    "log_sha256": "ea3ce398923c09e88c6945da524b7dec0a1a59a325683cd04c69e55285cc3b66",
+    "prefix_interval": [
+      1,
+      256
+    ],
+    "prefixes_checked": 256
+  },
+  "independent_exact_boundary_checks": {
+    "1": "2",
+    "2": "13/5",
+    "5": "1/4",
+    "34": "29/85",
+    "35": "-13/53",
+    "36": "1/3"
+  },
+  "independent_haar_U_0_through_U_2": [
+    "3",
+    "1/3",
+    "8/45"
+  ],
+  "review_note_path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/D1-matched-row-v01/adversarial-pulsar/review_note.md",
+  "review_note_sha256": "ac8af7cff4c564e0687b742548f25b1aadd4b1a687bcdd5cc5729f659040947b"
+}

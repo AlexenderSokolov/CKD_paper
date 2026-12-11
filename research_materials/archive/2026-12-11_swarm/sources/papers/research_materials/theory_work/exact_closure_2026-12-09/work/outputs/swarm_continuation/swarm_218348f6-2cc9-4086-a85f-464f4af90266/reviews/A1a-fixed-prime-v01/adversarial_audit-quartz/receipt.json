@@ -1,0 +1,132 @@
+{
+  "reviewer_id": "smem_3c35c173-b400-4671-9109-14c0b99672ac",
+  "reviewer": "@quartz",
+  "review_role": "adversarial_audit",
+  "source_board_post": 686,
+  "assignment_chat_id": "chat_f782b72a-3f32-4fe9-8abc-3be1c7b3a082",
+  "independence_confirmed": true,
+  "authors": [
+    "@cobalt"
+  ],
+  "author_commit": "8185c897e4a5f70e8791e2cc0addcdc654abdb57",
+  "baseline_commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+  "verdict": "PASS",
+  "result_kind": "SCOPED_POSITIVE_RESULT",
+  "answers_original_contract": false,
+  "parent_closed": false,
+  "covered_questions": {
+    "A-L2.3": "545349d87ac7d7d684c7562995c7007311256c317bdc3f04c5cce6ce44787fd5"
+  },
+  "covered_atomic_item": "A-ENDPOINT",
+  "proof_path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/A1/A1a/proof_v01.md",
+  "proof_sha256": "7120804fb98fd55c8f12b247394b519ee538bc8835ee3f39268daff8535def97",
+  "manifest_path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/A1/A1a/manifest_v01.json",
+  "manifest_sha256": "a8dc674ff408953a42882cc9b65da94c5d6706e4506317c785eba75de5484956",
+  "review_path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/A1a-fixed-prime-v01/adversarial_audit-quartz/review.md",
+  "review_sha256": "b2bfbc100f4a9d579295591ffcabd1669b935f4d4d0dd24ec32fbc34dfaa0bb0",
+  "reviewed_artifacts": {
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/A1/A1a/proof_v01.md": "7120804fb98fd55c8f12b247394b519ee538bc8835ee3f39268daff8535def97",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/A1/A1a/gap_analysis.md": "15ed043395020aa4f4c42db74a12a715f987fdc5d5413c5ddcb3f607da0f881b",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/A1/A1a/progress.md": "34b95a7e5b70238ea42ef32a2251304175dbc6803e3c914603256d05a6a9dc16",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/A1/A1a/checks/check_projection_subsums.py": "6d790e39e8c02cd08b2c0c2711f0e9f60ab33cac0a99638223beed4fb5bdca1a",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/A1/A1a/checks/projection_plan.json": "ff5ec948081e3768aabec94e02a020759fc848d38ecf343ea809ad545596eafb",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/A1/A1a/checks/terminal_log.txt": "12edf0b82f59c220a809981b1debd28ac3e5f4912d52e56270c18c007f3743c3",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/plan/04_QUESTION_REGISTER.json": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+    "docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/tasks/A1_FIXED_RADICAL.md": "1102560c08d2a6f3230813a1bf5a3e9cc9b6834abc7fbbbd4d9b3de66e885237",
+    "docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/provenance/original_pending_questions.json": "2e1c2676181e4d86bdba150588bb5444fb8056ac7d9d123dcf26ddb7378a3d67",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/A_L2_A1_algebraic_endpoint.md": "fe8a2560febeaabc06be238cfc7955f852eb21db692205cb6e3cc7e51aa60487",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/ASHARP_ENDPOINT_ACCEPTANCE.json": "e1ec5c3cb3f1618cab1b48cec02cdcc0e2808080801701e2c42ec23f759b7177",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Aarithmetic_run06/endpoint_pell_reduction_v01.md": "2902823e75e6fa442c04596d271f716021a0f5872f6f219d0c4197d2063c1043",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/A_ENDPOINT_PELL_ACCEPTANCE_v01.json": "259271a54c8cfecf9e02460246e213b1814673db7abc1c45aa5fac8919e65be4",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/A1/A1a/manifest_v01.json": "a8dc674ff408953a42882cc9b65da94c5d6706e4506317c785eba75de5484956"
+  },
+  "reviewed_artifact_commits": {
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/A1/A1a/proof_v01.md": "8185c897e4a5f70e8791e2cc0addcdc654abdb57",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/A1/A1a/gap_analysis.md": "8185c897e4a5f70e8791e2cc0addcdc654abdb57",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/A1/A1a/progress.md": "8185c897e4a5f70e8791e2cc0addcdc654abdb57",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/A1/A1a/checks/check_projection_subsums.py": "8185c897e4a5f70e8791e2cc0addcdc654abdb57",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/A1/A1a/checks/projection_plan.json": "8185c897e4a5f70e8791e2cc0addcdc654abdb57",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/A1/A1a/checks/terminal_log.txt": "8185c897e4a5f70e8791e2cc0addcdc654abdb57",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/plan/04_QUESTION_REGISTER.json": "8185c897e4a5f70e8791e2cc0addcdc654abdb57",
+    "docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/tasks/A1_FIXED_RADICAL.md": "8185c897e4a5f70e8791e2cc0addcdc654abdb57",
+    "docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/provenance/original_pending_questions.json": "8185c897e4a5f70e8791e2cc0addcdc654abdb57",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/A_L2_A1_algebraic_endpoint.md": "8185c897e4a5f70e8791e2cc0addcdc654abdb57",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/ASHARP_ENDPOINT_ACCEPTANCE.json": "8185c897e4a5f70e8791e2cc0addcdc654abdb57",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Aarithmetic_run06/endpoint_pell_reduction_v01.md": "8185c897e4a5f70e8791e2cc0addcdc654abdb57",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/A_ENDPOINT_PELL_ACCEPTANCE_v01.json": "8185c897e4a5f70e8791e2cc0addcdc654abdb57",
+    "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/A1/A1a/manifest_v01.json": "8185c897e4a5f70e8791e2cc0addcdc654abdb57"
+  },
+  "dependency_bindings": [
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/plan/04_QUESTION_REGISTER.json",
+      "sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740",
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/tasks/A1_FIXED_RADICAL.md",
+      "sha256": "1102560c08d2a6f3230813a1bf5a3e9cc9b6834abc7fbbbd4d9b3de66e885237",
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/provenance/original_pending_questions.json",
+      "sha256": "2e1c2676181e4d86bdba150588bb5444fb8056ac7d9d123dcf26ddb7378a3d67",
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/A_L2_A1_algebraic_endpoint.md",
+      "sha256": "fe8a2560febeaabc06be238cfc7955f852eb21db692205cb6e3cc7e51aa60487",
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/ASHARP_ENDPOINT_ACCEPTANCE.json",
+      "sha256": "e1ec5c3cb3f1618cab1b48cec02cdcc0e2808080801701e2c42ec23f759b7177",
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Aarithmetic_run06/endpoint_pell_reduction_v01.md",
+      "sha256": "2902823e75e6fa442c04596d271f716021a0f5872f6f219d0c4197d2063c1043",
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783"
+    },
+    {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/A_ENDPOINT_PELL_ACCEPTANCE_v01.json",
+      "sha256": "259271a54c8cfecf9e02460246e213b1814673db7abc1c45aa5fac8919e65be4",
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783"
+    }
+  ],
+  "literature_checked": [
+    {
+      "url": "https://www.numdam.org/item/CM_1984__53_2_225_0.pdf#page=5",
+      "location": "Evertse, Theorem 2"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1309.1914#page=7",
+      "location": "Ouaknine and Worrell, Theorem 4.1"
+    }
+  ],
+  "certificate_type": "Analytic proof and finite exact check of subsum maps",
+  "finite_certificate": {
+    "run_id": "4fe6153c-f340-4246-9d8f-a94a5ad0052a",
+    "experiment_id": "86573abc-43c0-4901-89a7-8799275cafd9",
+    "source_commit": "226955f66422638a8fbfb131a8fba3e1121fe695",
+    "script": {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/A1/A1a/checks/check_projection_subsums.py",
+      "sha256": "6d790e39e8c02cd08b2c0c2711f0e9f60ab33cac0a99638223beed4fb5bdca1a"
+    },
+    "plan": {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/A1/A1a/checks/projection_plan.json",
+      "sha256": "ff5ec948081e3768aabec94e02a020759fc848d38ecf343ea809ad545596eafb"
+    },
+    "terminal_log": {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/A1/A1a/checks/terminal_log.txt",
+      "sha256": "12edf0b82f59c220a809981b1debd28ac3e5f4912d52e56270c18c007f3743c3"
+    },
+    "subsets_checked": 15,
+    "proper_degeneracies": 3,
+    "run_log_bytes": 1426,
+    "native_log_matches_frozen_blob": true,
+    "independently_compared_maps": 15,
+    "scope": "The diagonal maps and zero-coordinate kernels of the 15 nonempty subsets"
+  },
+  "accepted_scope": "For fixed K and fixed finite rational-prime norm support, the two logarithmic limits in (1) hold for every unbounded-height, bounded-critical-score sequence of integral projections normalized by a positive integer divisor. For the actual nearest-integer forms from the fixed radical system, the largest prime factor of the absolute norm tends to infinity on every such sequence.",
+  "open_scope": "The sign of the ordinary dual endpoint constant of the same fixed system remains open. Increasing prime support and normalizations with log g / log M(u) tending to one remain possible in the argument. The fixed physical L2 endpoint is undecided."
+}

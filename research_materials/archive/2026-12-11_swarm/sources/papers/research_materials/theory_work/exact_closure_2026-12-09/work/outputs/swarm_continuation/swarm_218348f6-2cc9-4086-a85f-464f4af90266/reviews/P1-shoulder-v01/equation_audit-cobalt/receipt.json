@@ -1,0 +1,234 @@
+{
+  "reviewer_id": "@cobalt",
+  "reviewer_member_id": "smem_6bc4c3aa-b980-40a6-9edb-9500c297914c",
+  "review_role": "equation_audit",
+  "author_id": "@quartz",
+  "independence_confirmed": true,
+  "input_commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+  "reviewed_commit": "e898860e0fd2ed6aad312504046cf93a17be8fcf",
+  "verdict": "PASS",
+  "answers_original_contract": false,
+  "parent_closed": false,
+  "covered_questions": {
+    "BP.2": "222df52f488cfc78d13573773f54067fa42a01a7887342b1318b242fbf27f734"
+  },
+  "accepted_scope": "Finite two-band shoulder bound for the homogeneous terminal coefficient of the fixed legal compact finite-frequency real matched row AR(2) with any actual SPD G. Use the genuine diagonal-including row denominator and T-1 revealed labels, with 1 <= R < U finite real, T,L positive integers, K integer >= 2, and fixed-system synthesis budget. The central-arc splice U=sqrt(L) uses 1 <= R <= sqrt(L), with the empty shoulder at equality. Scalar output is restored to physical units once, then the vector uses the Euclidean norm.",
+  "reviewed_artifacts": [
+    {
+      "commit": "e898860e0fd2ed6aad312504046cf93a17be8fcf",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/P1/shoulder_bound_v01.md",
+      "sha256": "ad7cb672d2636ea8dc75177f65e4e939a28452c3ff2eaf1aec32311301f16d42"
+    },
+    {
+      "commit": "e898860e0fd2ed6aad312504046cf93a17be8fcf",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/P1/checks/check_shoulder_connectors_v01.py",
+      "sha256": "ad0d3e92beb26c97d7b8bf29bc1dccc226cc1d7442c1b65bbc595533a6e94477"
+    },
+    {
+      "commit": "e898860e0fd2ed6aad312504046cf93a17be8fcf",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/P1/checks/shoulder_connectors_plan_v01.json",
+      "sha256": "fbc6ca8a1a199f531afdb1adce520f6f3b4ce2f072c970f1f6311bc57224578a"
+    },
+    {
+      "commit": "e898860e0fd2ed6aad312504046cf93a17be8fcf",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/P1/gap_analysis.md",
+      "sha256": "53d20bb3b5d0a6012e1bc4437bf7019c88e858031d40a00509bc385bb4764073"
+    },
+    {
+      "commit": "e898860e0fd2ed6aad312504046cf93a17be8fcf",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/P1/progress.md",
+      "sha256": "dd672e70ea8f2f8e43bac09bfb652bd91ff42cc7e0bbb37a39fe846b4ff30768"
+    }
+  ],
+  "reviewed_dependencies": [
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/plan/04_QUESTION_REGISTER.json",
+      "sha256": "54d35b6443b0c81f8de6fbd8cdacba61fe84b7d58fd18ee23fe426df2b7aa740"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/tasks/P1_PHYSICAL_PROPAGATION.md",
+      "sha256": "7b4e6e519f3e85cc1fb25cd51ff086a80459702d84b4d5fcc7cdc4a1e33c5986"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/tasks/B_DEPTH_ALL_REMAINING.md",
+      "sha256": "a18187baf8282c818b3960f4a6c9f0c1cbe233bf6ae47b28c0549cfab22ecef6"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/B2.md",
+      "sha256": "9b650aec30ae6fb5eee3b127277ef17c7ca2b2af3a5cc4ca3a8dcc3bbe76819c"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/B3_metric_prefix_to_terminal.md",
+      "sha256": "6e0b0105dfed16a085addc8bc1ac4b26f6c6b5c211af03dcb74d30a550bf99b0"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/B3_matchedrow_residual_stability.md",
+      "sha256": "004f45ef46a3caa992dd04673ce3b791a1877f1d82e09f8223b2a34a0b5e9b96"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/joint/finite_drive_v01.md",
+      "sha256": "4923c1b96a6d141e2948855b8e7a645be3199bf3de1eefc519ed794e97e71437"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/joint/manifest.json",
+      "sha256": "997afb73698a2c5406b7e8bf662ca17d8ce90003ab112483b8f1ba62c1b306d9"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Buniversal_finish/signed_linear_tail_v01.md",
+      "sha256": "2a6eb6238601ff4f05ce4e1b2ae0dee2cf25aa8d067b8b5150e5282a4b0a2718"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Buniform/deep_loglog_v01.md",
+      "sha256": "7fa726068ab65ff8005902d41f78ddab693dd8ee113437a6180f85bf08f21716"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Buniform/central_arc_v01.md",
+      "sha256": "60d21d63dd23ca54ef5d0fe359f53387378d25170b9c692fba0a65c9a1637db0"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/Bjoint_stability/imaginary_axis_drive_v01.md",
+      "sha256": "a3454fac251428430378f8e0daa902398ebbf3ca6cc3128ac53b2cf7deda30d3"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/integration/accepted_results.json",
+      "sha256": "ef67f127633236082f46d05d38d5e09fbdea24a0cb1f622403ce400ae35d6589"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BUNIVERSAL_TAIL_PREFIX_ACCEPTANCE.json",
+      "sha256": "55675f6c9de81d88fd2cf208fcb72be1a4665b09c6da49b4d8337ffc802739ef"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/integration/BJOINT_BOUNDARY_RESPONSE_ACCEPTANCE_v01.json",
+      "sha256": "06f3af6c6fb808216eef004773342c6ac0f6fa98f955edc6ea861118fa86e78e"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/provenance/original_pending_questions.json",
+      "sha256": "2e1c2676181e4d86bdba150588bb5444fb8056ac7d9d123dcf26ddb7378a3d67"
+    },
+    {
+      "commit": "6004e0199e28be877ad0c91f58640f66c2473783",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/run08/integration/remaining.json",
+      "sha256": "b0cdbba25716a3aa97fbb850636b62dce2f97f025de37f41ac5b99b620477288"
+    }
+  ],
+  "author_manifest_present_in_reviewed_P1_tree": false,
+  "author_tree_git_files_checked": 5,
+  "reviewed_legacy_joint_manifest_hashes": 13,
+  "original_finite_certificate": {
+    "run_id": "cf2d5e6a-64d5-43e7-958b-4998d9487444",
+    "script": {
+      "commit": "e898860e0fd2ed6aad312504046cf93a17be8fcf",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/P1/checks/check_shoulder_connectors_v01.py",
+      "sha256": "ad0d3e92beb26c97d7b8bf29bc1dccc226cc1d7442c1b65bbc595533a6e94477"
+    },
+    "plan": {
+      "commit": "e898860e0fd2ed6aad312504046cf93a17be8fcf",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/P1/checks/shoulder_connectors_plan_v01.json",
+      "sha256": "fbc6ca8a1a199f531afdb1adce520f6f3b4ce2f072c970f1f6311bc57224578a"
+    },
+    "log": {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/P1-shoulder-v01/equation_audit-cobalt/checks/author_terminal_log.txt",
+      "sha256": "20fa20a79a8c374c4da61982c44f722160a7bf4acdfeaea4bcb542f673c9901b",
+      "bytes": 1928
+    },
+    "scope_T_L_R_U": [
+      [
+        16,
+        16,
+        1,
+        4
+      ],
+      [
+        196,
+        196,
+        7,
+        14
+      ],
+      [
+        400,
+        400,
+        19,
+        20
+      ]
+    ],
+    "independently_recomputed_rational_intervals": 12,
+    "sign_reversals": 1,
+    "magnitude_underestimates": 2
+  },
+  "independent_finite_certificate": {
+    "run_id": "17343ce7-ddc9-4c2f-8d00-1b366ccd3f5e",
+    "experiment_id": "9a69ada0-f8f6-4123-8347-239279102b62",
+    "script": {
+      "commit": "90a9490f0b09460471bcd414d999809e863b1980",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/P1-shoulder-v01/equation_audit-cobalt/checks/check_nonconstant_connectors.py",
+      "sha256": "00a6cfe2a3989c1631afc350805cc985dd3fdba5ccc92b1e29f683ef93bc856c"
+    },
+    "plan": {
+      "commit": "90a9490f0b09460471bcd414d999809e863b1980",
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/P1-shoulder-v01/equation_audit-cobalt/checks/nonconstant_plan.json",
+      "sha256": "be1eb006e49bea1edc620f8b6c699d293ecf6cee9ad181302a6efbe713dcdc94"
+    },
+    "log": {
+      "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/P1-shoulder-v01/equation_audit-cobalt/checks/terminal_log.txt",
+      "sha256": "e8afad844c7daeca2304efeebdee01a07e39660cf23c41cd77c03faddf176be5",
+      "bytes": 1783
+    },
+    "scope_T_L_R_U": [
+      [
+        2,
+        4,
+        2,
+        3
+      ],
+      [
+        2,
+        9,
+        2,
+        3
+      ],
+      [
+        2,
+        16,
+        2,
+        4
+      ],
+      [
+        2,
+        196,
+        7,
+        14
+      ],
+      [
+        2,
+        400,
+        19,
+        20
+      ]
+    ],
+    "single_connectors": 20,
+    "paired_connector_bounds": 10,
+    "cases_checked": 5,
+    "certified_reversals": 1,
+    "certified_underestimates": 1
+  },
+  "unresolved_findings": [],
+  "remaining_parent_scope": "Full same-trajectory ordered physical Duhamel bound and growth-domain comparisons. The full finite homogeneous decomposition and separate Haar and fixed-point terms are handled separately by the composite review. The shoulder bound alone gives neither a slow-arithmetic joint tail nor a matching lower bound.",
+  "review_note_path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/P1-shoulder-v01/equation_audit-cobalt/review_note.md",
+  "review_note_sha256": "c688f1cdbdcdca9c7a830365a960dbaf34e411e9b3a9970dcfc56963c711a539"
+}

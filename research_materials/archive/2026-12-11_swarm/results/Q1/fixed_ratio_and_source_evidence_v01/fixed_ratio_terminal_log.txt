@@ -1,0 +1,37 @@
+Actual Q1 fixed-ratio transfer. (new,old)=((7, 3), (11, 5), (15, 7), (17, 7)); both reflection sectors.
+::orx:: {"phase": "kernel-coefficients", "step": 0, "of": 17, "unit": "degrees"}
+::orx:: {"step": 1}
+::orx:: {"step": 2}
+::orx:: {"step": 3}
+::orx:: {"step": 4}
+::orx:: {"step": 5}
+::orx:: {"step": 6}
+::orx:: {"step": 7}
+::orx:: {"step": 8}
+::orx:: {"step": 9}
+::orx:: {"step": 10}
+::orx:: {"step": 11}
+::orx:: {"step": 12}
+::orx:: {"step": 13}
+::orx:: {"step": 14}
+::orx:: {"step": 15}
+::orx:: {"step": 16}
+::orx:: {"step": 17}
+::orx:: {"phase": "block-norms", "step": 0, "of": 8, "unit": "sector systems"}
+{"new_degree": 7, "old_degree": 3, "sector": "cosine", "gain_lower": "1.2974118704633E+0", "gain_upper": "1.3652531228207E+0", "factorial_ratio_lower": "4.4764962404433E-2", "factorial_ratio_upper": "4.7105707992157E-2", "first_source_gain_lower": "6.4574647746056E-1", "first_source_gain_upper": "6.4574647746057E-1", "first_source_ratio_upper": "9.0959230483625E-3"}
+::orx:: {"step": 1, "row": "blocks", "m": {"new_degree": 7, "old_degree": 3, "sector": "cosine", "gain_lower": 1.2974118704633104, "gain_upper": 1.365253122820645, "factorial_ratio_lower": 0.044764962404433714, "factorial_ratio_upper": 0.047105707992156215, "first_source_gain_lower": 0.6457464774605616, "first_source_gain_upper": 0.6457464774605616, "first_source_ratio_upper": 0.00909592304836243}}
+{"new_degree": 11, "old_degree": 5, "sector": "cosine", "gain_lower": "3.3250191818421E+0", "gain_upper": "3.5600124014473E+0", "factorial_ratio_lower": "5.7651009851296E-3", "factorial_ratio_upper": "6.1725451434198E-3", "first_source_gain_lower": "6.4641435639176E-1", "first_source_gain_upper": "6.4641435639177E-1", "first_source_ratio_upper": "1.0231354539749E-4"}
+::orx:: {"step": 2, "row": "blocks", "m": {"new_degree": 11, "old_degree": 5, "sector": "cosine", "gain_lower": 3.3250191818421886, "gain_upper": 3.560012401447298, "factorial_ratio_lower": 0.005765100985129616, "factorial_ratio_upper": 0.006172545143419737, "first_source_gain_lower": 0.6464143563917661, "first_source_gain_upper": 0.6464143563917661, "first_source_ratio_upper": 0.00010231354539748822}}
+{"new_degree": 15, "old_degree": 7, "sector": "cosine", "gain_lower": "9.6522581650949E+0", "gain_upper": "1.0459136557066E+1", "factorial_ratio_lower": "5.9923116465995E-4", "factorial_ratio_upper": "6.4932376167605E-4", "first_source_gain_lower": "6.4643128239239E-1", "first_source_gain_upper": "6.4643128239240E-1", "first_source_ratio_upper": "5.6529163542446E-7"}
+::orx:: {"step": 3, "row": "blocks", "m": {"new_degree": 15, "old_degree": 7, "sector": "cosine", "gain_lower": 9.652258165094901, "gain_upper": 10.459136557065229, "factorial_ratio_lower": 0.0005992311646599589, "factorial_ratio_upper": 0.0006493237616760458, "first_source_gain_lower": 0.6464312823923963, "first_source_gain_upper": 0.6464312823923963, "first_source_ratio_upper": 5.652916354244544e-07}}
+{"new_degree": 17, "old_degree": 7, "sector": "cosine", "gain_lower": "1.0551959509476E+1", "gain_upper": "1.1388382641561E+1", "factorial_ratio_lower": "3.9720446948730E-5", "factorial_ratio_upper": "4.2868971221856E-5", "first_source_gain_lower": "6.4643133781186E-1", "first_source_gain_upper": "6.4643133781187E-1", "first_source_ratio_upper": "3.4275842969887E-8"}
+::orx:: {"step": 4, "row": "blocks", "m": {"new_degree": 17, "old_degree": 7, "sector": "cosine", "gain_lower": 10.55195950947657, "gain_upper": 11.388382641560195, "factorial_ratio_lower": 3.97204469487303e-05, "factorial_ratio_upper": 4.2868971221855235e-05, "first_source_gain_lower": 0.646431337811869, "first_source_gain_upper": 0.646431337811869, "first_source_ratio_upper": 3.4275842969886716e-08}}
+{"new_degree": 7, "old_degree": 3, "sector": "sine", "gain_lower": "1.3593438511251E+0", "gain_upper": "1.4069357111760E+0", "factorial_ratio_lower": "4.6901818748264E-2", "factorial_ratio_upper": "4.8543893924568E-2", "first_source_gain_lower": "6.0805798411702E-1", "first_source_gain_upper": "6.0805798411703E-1", "first_source_ratio_upper": "8.5650465399692E-3"}
+::orx:: {"step": 5, "row": "blocks", "m": {"new_degree": 7, "old_degree": 3, "sector": "sine", "gain_lower": 1.3593438511251958, "gain_upper": 1.406935711175936, "factorial_ratio_lower": 0.04690181874826491, "factorial_ratio_upper": 0.04854389392456775, "first_source_gain_lower": 0.6080579841170287, "first_source_gain_upper": 0.6080579841170287, "first_source_ratio_upper": 0.008565046539969192}}
+{"new_degree": 11, "old_degree": 5, "sector": "sine", "gain_lower": "3.4764076917616E+0", "gain_upper": "3.6864831282708E+0", "factorial_ratio_lower": "6.0275867032392E-3", "factorial_ratio_upper": "6.3918270398315E-3", "first_source_gain_lower": "6.0915034419531E-1", "first_source_gain_upper": "6.0915034419532E-1", "first_source_ratio_upper": "9.6415450520952E-5"}
+::orx:: {"step": 6, "row": "blocks", "m": {"new_degree": 11, "old_degree": 5, "sector": "sine", "gain_lower": 3.4764076917616564, "gain_upper": 3.6864831282707238, "factorial_ratio_lower": 0.006027586703239212, "factorial_ratio_upper": 0.0063918270398314846, "first_source_gain_lower": 0.6091503441953171, "first_source_gain_upper": 0.6091503441953171, "first_source_ratio_upper": 9.641545052095167e-05}}
+{"new_degree": 15, "old_degree": 7, "sector": "sine", "gain_lower": "9.7850136553221E+0", "gain_upper": "1.0681205084725E+1", "factorial_ratio_lower": "6.0747288651024E-4", "factorial_ratio_upper": "6.6311021249278E-4", "first_source_gain_lower": "6.0917368519534E-1", "first_source_gain_upper": "6.0917368519535E-1", "first_source_ratio_upper": "5.3271058833534E-7"}
+::orx:: {"step": 7, "row": "blocks", "m": {"new_degree": 15, "old_degree": 7, "sector": "sine", "gain_lower": 9.785013655322164, "gain_upper": 10.681205084724196, "factorial_ratio_lower": 0.0006074728865102472, "factorial_ratio_upper": 0.0006631102124927701, "first_source_gain_lower": 0.6091736851953494, "first_source_gain_upper": 0.6091736851953494, "first_source_ratio_upper": 5.327105883353386e-07}}
+{"new_degree": 17, "old_degree": 7, "sector": "sine", "gain_lower": "1.0718286056526E+1", "gain_upper": "1.1647788062628E+1", "factorial_ratio_lower": "4.0346545331911E-5", "factorial_ratio_upper": "4.3845443815071E-5", "first_source_gain_lower": "6.0917334887525E-1", "first_source_gain_upper": "6.0917334887526E-1", "first_source_ratio_upper": "3.2300306043587E-8"}
+::orx:: {"step": 8, "row": "blocks", "m": {"new_degree": 17, "old_degree": 7, "sector": "sine", "gain_lower": 10.718286056526921, "gain_upper": 11.647788062627631, "factorial_ratio_lower": 4.034654533191171e-05, "factorial_ratio_upper": 4.38454438150706e-05, "first_source_gain_lower": 0.6091733488752563, "first_source_gain_upper": 0.6091733488752563, "first_source_ratio_upper": 3.230030604358632e-08}}
+Verified 8 direct block systems and 8 physical first-source columns.

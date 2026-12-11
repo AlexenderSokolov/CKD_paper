@@ -1,0 +1,56 @@
+﻿log sha256 : 6b8a78b1aa6d52d26cec1877fb8bbe628d508d79c7cae513c8638e9304b0a961
+sha matches: True
+rows       : 56
+unique keys: 56
+expected   : True
+all deg 47 : {47}
+undecided  : [0]
+max depth  : [0, 1, 2]
+margin pt  : [0, 1]
+box visits : [1, 5, 9] ...
+worst my_sq/logged_sq : 0.9999999999999997
+internal problems     : none
+positive/negative/undecided: 51 5 0
+negatives at (1,1): False blocks ['01', '10', '11', '11', '11']
+negative upper bounds:
+    ('01', 1, 1) -0.670550
+    ('10', 1, 1) -0.050231
+    ('11', 1, 1) -1.173011
+    ('11', 3, 3) -0.028859
+    ('11', 5, 3) -0.079560
+common-positive cutoffs : 11 [(2, 2), (3, 5), (4, 4), (4, 6), (5, 5), (6, 4), (6, 6), (6, 8), (7, 7), (8, 6), (8, 8)]
+argmax of common lower  : (5, 5) +0.184650615423402
+top-5 common cutoffs    :
+    (5, 5) +0.184650615423402
+    (6, 6) +0.184319070240622
+    (7, 7) +0.174298970317597
+    (3, 5) +0.143089536359045
+    (8, 6) +0.140882375729864
+README (5,5) table vs exact, and margin over the claim:
+    00 0.321169667844982 claim 0.32116966784498 strictly above claim: True margin 1.870e-15
+    01 0.263935957892952 claim 0.26393595789295 strictly above claim: True margin 1.870e-15
+    10 0.257294017601322 claim 0.25729401760132 strictly above claim: True margin 1.870e-15
+    11 0.184650615423402 claim 0.18465061542340 strictly above claim: True margin 1.870e-15
+common (5,5) above 0.18465 : True
+block 11 (3,3) point upper : -0.0288585 below -0.0288585: True
+block 11 (5,5) point upper : +0.184664246397628
+
+k-sensitivity of the (5,5) transfer (K=11 as logged):
+   K=11  transfer=6.815487e-06
+K=9 would give      : 5.963096e-07
+
+rectangle K dominance (2*max+1 vs ks+kt):
+   (1,1) K= 3  ks+kt= 2  dominates:True  odd:True
+   (2,2) K= 5  ks+kt= 4  dominates:True  odd:True
+   (3,3) K= 7  ks+kt= 6  dominates:True  odd:True
+   (4,4) K= 9  ks+kt= 8  dominates:True  odd:True
+   (5,5) K=11  ks+kt=10  dominates:True  odd:True
+   (6,6) K=13  ks+kt=12  dominates:True  odd:True
+   (7,7) K=15  ks+kt=14  dominates:True  odd:True
+   (8,8) K=17  ks+kt=16  dominates:True  odd:True
+   (3,5) K=11  ks+kt= 8  dominates:True  odd:True
+   (5,3) K=11  ks+kt= 8  dominates:True  odd:True
+   (4,6) K=13  ks+kt=10  dominates:True  odd:True
+   (6,4) K=13  ks+kt=10  dominates:True  odd:True
+   (6,8) K=17  ks+kt=14  dominates:True  odd:True
+   (8,6) K=17  ks+kt=14  dominates:True  odd:True

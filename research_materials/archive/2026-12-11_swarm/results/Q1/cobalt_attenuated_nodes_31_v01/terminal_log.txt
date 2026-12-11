@@ -1,0 +1,333 @@
+Actual Q1 attenuation nodes. Degrees=(7, 15, 31); Taylor=44; fixed-point bits=448.
+::orx:: {"phase": "kernel-coefficients", "step": 0, "of": 31, "unit": "degrees"}
+::orx:: {"step": 1, "m": {"kernel_terms": 12}}
+::orx:: {"step": 2, "m": {"kernel_terms": 61}}
+::orx:: {"step": 3, "m": {"kernel_terms": 196}}
+::orx:: {"step": 4, "m": {"kernel_terms": 485}}
+::orx:: {"step": 5, "m": {"kernel_terms": 1016}}
+::orx:: {"step": 6, "m": {"kernel_terms": 1897}}
+::orx:: {"step": 7, "m": {"kernel_terms": 3256}}
+::orx:: {"step": 8, "m": {"kernel_terms": 5241}}
+::orx:: {"step": 9, "m": {"kernel_terms": 8020}}
+::orx:: {"step": 10, "m": {"kernel_terms": 11781}}
+::orx:: {"step": 11, "m": {"kernel_terms": 16732}}
+::orx:: {"step": 12, "m": {"kernel_terms": 23101}}
+::orx:: {"step": 13, "m": {"kernel_terms": 31136}}
+::orx:: {"step": 14, "m": {"kernel_terms": 41105}}
+::orx:: {"step": 15, "m": {"kernel_terms": 53296}}
+::orx:: {"step": 16, "m": {"kernel_terms": 68017}}
+::orx:: {"step": 17, "m": {"kernel_terms": 85596}}
+::orx:: {"step": 18, "m": {"kernel_terms": 106381}}
+::orx:: {"step": 19, "m": {"kernel_terms": 130740}}
+::orx:: {"step": 20, "m": {"kernel_terms": 159061}}
+::orx:: {"step": 21, "m": {"kernel_terms": 191752}}
+::orx:: {"step": 22, "m": {"kernel_terms": 229241}}
+::orx:: {"step": 23, "m": {"kernel_terms": 271976}}
+::orx:: {"step": 24, "m": {"kernel_terms": 320425}}
+::orx:: {"step": 25, "m": {"kernel_terms": 375076}}
+::orx:: {"step": 26, "m": {"kernel_terms": 436437}}
+::orx:: {"step": 27, "m": {"kernel_terms": 505036}}
+::orx:: {"step": 28, "m": {"kernel_terms": 581421}}
+::orx:: {"step": 29, "m": {"kernel_terms": 666160}}
+::orx:: {"step": 30, "m": {"kernel_terms": 759841}}
+::orx:: {"step": 31, "m": {"kernel_terms": 863072}}
+::orx:: {"phase": "fixed-point-solves", "step": 0, "of": 1344, "unit": "completed pivots"}
+Solving n=7, cosine, dimension=32.
+::orx:: {"step": 8}
+::orx:: {"step": 16}
+::orx:: {"step": 24}
+::orx:: {"step": 32}
+{"degree": 7, "sector": "cosine", "node": "0", "node_x": 0.0, "response_lower": "7.6405176448808E-1", "response_upper": "7.6405176448809E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "4E-24"}
+::orx:: {"row": "nodes", "m": {"degree": 7, "sector": "cosine", "node": "0", "node_x": 0.0, "response_lower": 0.7640517644880847, "response_upper": 0.7640517644880847, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 4e-24}}
+{"degree": 7, "sector": "cosine", "node": "1/14", "node_x": 0.07142857142857142, "response_lower": "8.3172023678312E-1", "response_upper": "8.3172023678313E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "7.1744194903901E-2"}
+::orx:: {"row": "nodes", "m": {"degree": 7, "sector": "cosine", "node": "1/14", "node_x": 0.07142857142857142, "response_lower": 0.8317202367831215, "response_upper": 0.8317202367831215, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.0717441949039004}}
+{"degree": 7, "sector": "cosine", "node": "1/2", "node_x": 0.5, "response_lower": "1.2918619086636E+0", "response_upper": "1.2918619086637E+0", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "5.6249934354754E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 7, "sector": "cosine", "node": "1/2", "node_x": 0.5, "response_lower": 1.2918619086636434, "response_upper": 1.2918619086636434, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.5624993435475373}}
+{"degree": 7, "sector": "cosine", "node": "1", "node_x": 1.0, "response_lower": "1.9927164529917E+0", "response_upper": "1.9927164529918E+0", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "1.3121939926270E+0"}
+::orx:: {"row": "nodes", "m": {"degree": 7, "sector": "cosine", "node": "1", "node_x": 1.0, "response_lower": 1.99271645299176, "response_upper": 1.99271645299176, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 1.3121939926269819}}
+{"degree": 7, "sector": "cosine", "distinct_nodes": 4, "shrinking_max_upper": "8.3172023678313E-1", "fixed_max_upper": "1.2918619086637E+0", "control_upper": "1.9927164529918E+0", "max_solve_error_upper": "1E-24", "max_weight_error_upper": "1E-24"}
+::orx:: {"row": "grids", "m": {"degree": 7, "sector": "cosine", "distinct_nodes": 4, "shrinking_max_upper": 0.8317202367831215, "fixed_max_upper": 1.2918619086636434, "control_upper": 1.99271645299176, "max_solve_error_upper": 1e-24, "max_weight_error_upper": 1e-24}}
+Solving n=7, sine, dimension=32.
+::orx:: {"step": 40}
+::orx:: {"step": 48}
+::orx:: {"step": 56}
+::orx:: {"step": 64}
+{"degree": 7, "sector": "sine", "node": "0", "node_x": 0.0, "response_lower": "5.9268388760278E-1", "response_upper": "5.9268388760279E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "4E-24"}
+::orx:: {"row": "nodes", "m": {"degree": 7, "sector": "sine", "node": "0", "node_x": 0.0, "response_lower": 0.5926838876027839, "response_upper": 0.5926838876027839, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 4e-24}}
+{"degree": 7, "sector": "sine", "node": "1/14", "node_x": 0.07142857142857142, "response_lower": "6.4466514966765E-1", "response_upper": "6.4466514966766E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "5.6257807790728E-2"}
+::orx:: {"row": "nodes", "m": {"degree": 7, "sector": "sine", "node": "1/14", "node_x": 0.07142857142857142, "response_lower": 0.644665149667659, "response_upper": 0.644665149667659, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.05625780779072706}}
+{"degree": 7, "sector": "sine", "node": "1/2", "node_x": 0.5, "response_lower": "1.0000973637940E+0", "response_upper": "1.0000973637941E+0", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "4.4390853479668E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 7, "sector": "sine", "node": "1/2", "node_x": 0.5, "response_lower": 1.0000973637940505, "response_upper": 1.0000973637940505, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.4439085347966724}}
+{"degree": 7, "sector": "sine", "node": "1", "node_x": 1.0, "response_lower": "1.5587306662475E+0", "response_upper": "1.5587306662476E+0", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "1.0543375956345E+0"}
+::orx:: {"row": "nodes", "m": {"degree": 7, "sector": "sine", "node": "1", "node_x": 1.0, "response_lower": 1.5587306662475444, "response_upper": 1.5587306662475444, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 1.0543375956344245}}
+{"degree": 7, "sector": "sine", "distinct_nodes": 4, "shrinking_max_upper": "6.4466514966766E-1", "fixed_max_upper": "1.0000973637941E+0", "control_upper": "1.5587306662476E+0", "max_solve_error_upper": "1E-24", "max_weight_error_upper": "1E-24"}
+::orx:: {"row": "grids", "m": {"degree": 7, "sector": "sine", "distinct_nodes": 4, "shrinking_max_upper": 0.644665149667659, "fixed_max_upper": 1.0000973637940505, "control_upper": 1.5587306662475444, "max_solve_error_upper": 1e-24, "max_weight_error_upper": 1e-24}}
+Solving n=15, cosine, dimension=128.
+::orx:: {"step": 72}
+::orx:: {"step": 80}
+::orx:: {"step": 88}
+::orx:: {"step": 96}
+::orx:: {"step": 104}
+::orx:: {"step": 112}
+::orx:: {"step": 120}
+::orx:: {"step": 128}
+::orx:: {"step": 136}
+::orx:: {"step": 144}
+::orx:: {"step": 152}
+::orx:: {"step": 160}
+::orx:: {"step": 168}
+::orx:: {"step": 176}
+::orx:: {"step": 184}
+::orx:: {"step": 192}
+{"degree": 15, "sector": "cosine", "node": "0", "node_x": 0.0, "response_lower": "7.6486203048993E-1", "response_upper": "7.6486203048994E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "4E-24"}
+::orx:: {"row": "nodes", "m": {"degree": 15, "sector": "cosine", "node": "0", "node_x": 0.0, "response_lower": 0.7648620304899312, "response_upper": 0.7648620304899312, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 4e-24}}
+{"degree": 15, "sector": "cosine", "node": "1/90", "node_x": 0.011111111111111112, "response_lower": "7.7519372758197E-1", "response_upper": "7.7519372758198E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "1.1042108083861E-2"}
+::orx:: {"row": "nodes", "m": {"degree": 15, "sector": "cosine", "node": "1/90", "node_x": 0.011111111111111112, "response_lower": 0.775193727581977, "response_upper": 0.775193727581977, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.011042108083860806}}
+{"degree": 15, "sector": "cosine", "node": "1/45", "node_x": 0.022222222222222223, "response_lower": "7.8558020823332E-1", "response_upper": "7.8558020823333E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "2.2138312418593E-2"}
+::orx:: {"row": "nodes", "m": {"degree": 15, "sector": "cosine", "node": "1/45", "node_x": 0.022222222222222223, "response_lower": 0.7855802082333233, "response_upper": 0.7855802082333233, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.022138312418592196}}
+{"degree": 15, "sector": "cosine", "node": "1/30", "node_x": 0.03333333333333333, "response_lower": "7.9602176075463E-1", "response_upper": "7.9602176075464E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "3.3289624992944E-2"}
+::orx:: {"row": "nodes", "m": {"degree": 15, "sector": "cosine", "node": "1/30", "node_x": 0.03333333333333333, "response_lower": 0.7960217607546342, "response_upper": 0.7960217607546342, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.03328962499294351}}
+{"degree": 15, "sector": "cosine", "node": "1/6", "node_x": 0.16666666666666666, "response_lower": "9.2576639327380E-1", "response_upper": "9.2576639327381E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "1.7174242889948E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 15, "sector": "cosine", "node": "1/6", "node_x": 0.16666666666666666, "response_lower": 0.9257663932738085, "response_upper": 0.9257663932738085, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.17174242889947514}}
+{"degree": 15, "sector": "cosine", "node": "1/3", "node_x": 0.3333333333333333, "response_lower": "1.1005628513712E+0", "response_upper": "1.1005628513713E+0", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "3.5845981770830E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 15, "sector": "cosine", "node": "1/3", "node_x": 0.3333333333333333, "response_lower": 1.1005628513712362, "response_upper": 1.1005628513712362, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.35845981770829033}}
+{"degree": 15, "sector": "cosine", "node": "1/2", "node_x": 0.5, "response_lower": "1.2916172932872E+0", "response_upper": "1.2916172932873E+0", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "5.6296560590594E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 15, "sector": "cosine", "node": "1/2", "node_x": 0.5, "response_lower": 1.2916172932872292, "response_upper": 1.2916172932872292, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.5629656059059353}}
+{"degree": 15, "sector": "cosine", "node": "1", "node_x": 1.0, "response_lower": "1.9944361698698E+0", "response_upper": "1.9944361698699E+0", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "1.3164344571901E+0"}
+::orx:: {"row": "nodes", "m": {"degree": 15, "sector": "cosine", "node": "1", "node_x": 1.0, "response_lower": 1.9944361698698643, "response_upper": 1.9944361698698643, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 1.316434457190051}}
+{"degree": 15, "sector": "cosine", "distinct_nodes": 8, "shrinking_max_upper": "7.9602176075464E-1", "fixed_max_upper": "1.2916172932873E+0", "control_upper": "1.9944361698699E+0", "max_solve_error_upper": "1E-24", "max_weight_error_upper": "1E-24"}
+::orx:: {"row": "grids", "m": {"degree": 15, "sector": "cosine", "distinct_nodes": 8, "shrinking_max_upper": 0.7960217607546342, "fixed_max_upper": 1.2916172932872292, "control_upper": 1.9944361698698643, "max_solve_error_upper": 1e-24, "max_weight_error_upper": 1e-24}}
+Solving n=15, sine, dimension=128.
+::orx:: {"step": 200}
+::orx:: {"step": 208}
+::orx:: {"step": 216}
+::orx:: {"step": 224}
+::orx:: {"step": 232}
+::orx:: {"step": 240}
+::orx:: {"step": 248}
+::orx:: {"step": 256}
+::orx:: {"step": 264}
+::orx:: {"step": 272}
+::orx:: {"step": 280}
+::orx:: {"step": 288}
+::orx:: {"step": 296}
+::orx:: {"step": 304}
+::orx:: {"step": 312}
+::orx:: {"step": 320}
+{"degree": 15, "sector": "sine", "node": "0", "node_x": 0.0, "response_lower": "5.9377137937129E-1", "response_upper": "5.9377137937130E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "4E-24"}
+::orx:: {"row": "nodes", "m": {"degree": 15, "sector": "sine", "node": "0", "node_x": 0.0, "response_lower": 0.5937713793712901, "response_upper": 0.5937713793712901, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 4e-24}}
+{"degree": 15, "sector": "sine", "node": "1/90", "node_x": 0.011111111111111112, "response_lower": "6.0168697064026E-1", "response_upper": "6.0168697064027E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "8.6739168787748E-3"}
+::orx:: {"row": "nodes", "m": {"degree": 15, "sector": "sine", "node": "1/90", "node_x": 0.011111111111111112, "response_lower": 0.601686970640269, "response_upper": 0.601686970640269, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.008673916878774777}}
+{"degree": 15, "sector": "sine", "node": "1/45", "node_x": 0.022222222222222223, "response_lower": "6.0964577015567E-1", "response_upper": "6.0964577015568E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "1.7389219391045E-2"}
+::orx:: {"row": "nodes", "m": {"degree": 15, "sector": "sine", "node": "1/45", "node_x": 0.022222222222222223, "response_lower": 0.6096457701556771, "response_upper": 0.6096457701556771, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.01738921939104417}}
+{"degree": 15, "sector": "sine", "node": "1/30", "node_x": 0.03333333333333333, "response_lower": "6.1764798373421E-1", "response_upper": "6.1764798373422E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "2.6146975298148E-2"}
+::orx:: {"row": "nodes", "m": {"degree": 15, "sector": "sine", "node": "1/30", "node_x": 0.03333333333333333, "response_lower": 0.6176479837342137, "response_upper": 0.6176479837342137, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.026146975298147603}}
+{"degree": 15, "sector": "sine", "node": "1/6", "node_x": 0.16666666666666666, "response_lower": "7.1718980643702E-1", "response_upper": "7.1718980643703E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "1.3490643101864E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 15, "sector": "sine", "node": "1/6", "node_x": 0.16666666666666666, "response_lower": 0.7171898064370268, "response_upper": 0.7171898064370268, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.1349064310186397}}
+{"degree": 15, "sector": "sine", "node": "1/3", "node_x": 0.3333333333333333, "response_lower": "8.5176649073696E-1", "response_upper": "8.5176649073697E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "2.8205981680523E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 15, "sector": "sine", "node": "1/3", "node_x": 0.3333333333333333, "response_lower": 0.8517664907369689, "response_upper": 0.8517664907369689, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.2820598168052248}}
+{"degree": 15, "sector": "sine", "node": "1/2", "node_x": 0.5, "response_lower": "9.9989309144620E-1", "response_upper": "9.9989309144621E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "4.4442517858780E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 15, "sector": "sine", "node": "1/2", "node_x": 0.5, "response_lower": 0.9998930914462006, "response_upper": 0.9998930914462006, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.4444251785877951}}
+{"degree": 15, "sector": "sine", "node": "1", "node_x": 1.0, "response_lower": "1.5606703326977E+0", "response_upper": "1.5606703326978E+0", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "1.0593858097317E+0"}
+::orx:: {"row": "nodes", "m": {"degree": 15, "sector": "sine", "node": "1", "node_x": 1.0, "response_lower": 1.5606703326977296, "response_upper": 1.5606703326977296, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 1.0593858097316369}}
+{"degree": 15, "sector": "sine", "distinct_nodes": 8, "shrinking_max_upper": "6.1764798373422E-1", "fixed_max_upper": "9.9989309144621E-1", "control_upper": "1.5606703326978E+0", "max_solve_error_upper": "1E-24", "max_weight_error_upper": "1E-24"}
+::orx:: {"row": "grids", "m": {"degree": 15, "sector": "sine", "distinct_nodes": 8, "shrinking_max_upper": 0.6176479837342137, "fixed_max_upper": 0.9998930914462006, "control_upper": 1.5606703326977296, "max_solve_error_upper": 1e-24, "max_weight_error_upper": 1e-24}}
+Solving n=31, cosine, dimension=512.
+::orx:: {"step": 328}
+::orx:: {"step": 336}
+::orx:: {"step": 344}
+::orx:: {"step": 352}
+::orx:: {"step": 360}
+::orx:: {"step": 368}
+::orx:: {"step": 376}
+::orx:: {"step": 384}
+::orx:: {"step": 392}
+::orx:: {"step": 400}
+::orx:: {"step": 408}
+::orx:: {"step": 416}
+::orx:: {"step": 424}
+::orx:: {"step": 432}
+::orx:: {"step": 440}
+::orx:: {"step": 448}
+::orx:: {"step": 456}
+::orx:: {"step": 464}
+::orx:: {"step": 472}
+::orx:: {"step": 480}
+::orx:: {"step": 488}
+::orx:: {"step": 496}
+::orx:: {"step": 504}
+::orx:: {"step": 512}
+::orx:: {"step": 520}
+::orx:: {"step": 528}
+::orx:: {"step": 536}
+::orx:: {"step": 544}
+::orx:: {"step": 552}
+::orx:: {"step": 560}
+::orx:: {"step": 568}
+::orx:: {"step": 576}
+::orx:: {"step": 584}
+::orx:: {"step": 592}
+::orx:: {"step": 600}
+::orx:: {"step": 608}
+::orx:: {"step": 616}
+::orx:: {"step": 624}
+::orx:: {"step": 632}
+::orx:: {"step": 640}
+::orx:: {"step": 648}
+::orx:: {"step": 656}
+::orx:: {"step": 664}
+::orx:: {"step": 672}
+::orx:: {"step": 680}
+::orx:: {"step": 688}
+::orx:: {"step": 696}
+::orx:: {"step": 704}
+::orx:: {"step": 712}
+::orx:: {"step": 720}
+::orx:: {"step": 728}
+::orx:: {"step": 736}
+::orx:: {"step": 744}
+::orx:: {"step": 752}
+::orx:: {"step": 760}
+::orx:: {"step": 768}
+::orx:: {"step": 776}
+::orx:: {"step": 784}
+::orx:: {"step": 792}
+::orx:: {"step": 800}
+::orx:: {"step": 808}
+::orx:: {"step": 816}
+::orx:: {"step": 824}
+::orx:: {"step": 832}
+{"degree": 31, "sector": "cosine", "node": "0", "node_x": 0.0, "response_lower": "7.6486216910542E-1", "response_upper": "7.6486216910543E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "4E-24"}
+::orx:: {"row": "nodes", "m": {"degree": 31, "sector": "cosine", "node": "0", "node_x": 0.0, "response_lower": 0.7648621691054217, "response_upper": 0.7648621691054217, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 4e-24}}
+{"degree": 31, "sector": "cosine", "node": "1/434", "node_x": 0.002304147465437788, "response_lower": "7.6700018693792E-1", "response_upper": "7.6700018693793E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "2.2854829724660E-3"}
+::orx:: {"row": "nodes", "m": {"degree": 31, "sector": "cosine", "node": "1/434", "node_x": 0.002304147465437788, "response_lower": 0.7670001869379289, "response_upper": 0.7670001869379289, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.0022854829724659243}}
+{"degree": 31, "sector": "cosine", "node": "1/217", "node_x": 0.004608294930875576, "response_lower": "7.6914055264330E-1", "response_upper": "7.6914055264331E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "4.5732542969397E-3"}
+::orx:: {"row": "nodes", "m": {"degree": 31, "sector": "cosine", "node": "1/217", "node_x": 0.004608294930875576, "response_lower": 0.7691405526433013, "response_upper": 0.7691405526433013, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.004573254296939636}}
+{"degree": 31, "sector": "cosine", "node": "3/434", "node_x": 0.0069124423963133645, "response_lower": "7.7128326827749E-1", "response_upper": "7.7128326827750E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "6.8633235132368E-3"}
+::orx:: {"row": "nodes", "m": {"degree": 31, "sector": "cosine", "node": "3/434", "node_x": 0.0069124423963133645, "response_lower": 0.7712832682774984, "response_upper": 0.7712832682774984, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.006863323513236713}}
+{"degree": 31, "sector": "cosine", "node": "2/217", "node_x": 0.009216589861751152, "response_lower": "7.7342833598711E-1", "response_upper": "7.7342833598712E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "9.1557000861642E-3"}
+::orx:: {"row": "nodes", "m": {"degree": 31, "sector": "cosine", "node": "2/217", "node_x": 0.009216589861751152, "response_lower": 0.7734283359871179, "response_upper": 0.7734283359871179, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.009155700086164124}}
+{"degree": 31, "sector": "cosine", "node": "5/434", "node_x": 0.01152073732718894, "response_lower": "7.7557575800725E-1", "response_upper": "7.7557575800726E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "1.1450393407929E-2"}
+::orx:: {"row": "nodes", "m": {"degree": 31, "sector": "cosine", "node": "5/434", "node_x": 0.01152073732718894, "response_lower": 0.7755757580072582, "response_upper": 0.7755757580072582, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.011450393407928547}}
+{"degree": 31, "sector": "cosine", "node": "3/217", "node_x": 0.013824884792626729, "response_lower": "7.7772553665945E-1", "response_upper": "7.7772553665946E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "1.3747412800456E-2"}
+::orx:: {"row": "nodes", "m": {"degree": 31, "sector": "cosine", "node": "3/217", "node_x": 0.013824884792626729, "response_lower": 0.7777255366594505, "response_upper": 0.7777255366594505, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.013747412800455614}}
+{"degree": 31, "sector": "cosine", "node": "1/62", "node_x": 0.016129032258064516, "response_lower": "7.7987767434965E-1", "response_upper": "7.7987767434966E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "1.6046767517625E-2"}
+::orx:: {"row": "nodes", "m": {"degree": 31, "sector": "cosine", "node": "1/62", "node_x": 0.016129032258064516, "response_lower": 0.7798776743496588, "response_upper": 0.7798776743496588, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.016046767517624003}}
+{"degree": 31, "sector": "cosine", "node": "1/14", "node_x": 0.07142857142857142, "response_lower": "8.3224425829687E-1", "response_upper": "8.3224425829688E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "7.1954929781409E-2"}
+::orx:: {"row": "nodes", "m": {"degree": 31, "sector": "cosine", "node": "1/14", "node_x": 0.07142857142857142, "response_lower": 0.8322442582968709, "response_upper": 0.8322442582968709, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.07195492978140879}}
+{"degree": 31, "sector": "cosine", "node": "1/7", "node_x": 0.14285714285714285, "response_lower": "9.0197685962706E-1", "response_upper": "9.0197685962707E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "1.4635772202675E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 31, "sector": "cosine", "node": "1/7", "node_x": 0.14285714285714285, "response_lower": 0.9019768596270632, "response_upper": 0.9019768596270632, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.14635772202674982}}
+{"degree": 31, "sector": "cosine", "node": "3/14", "node_x": 0.21428571428571427, "response_lower": "9.7419819124193E-1", "response_upper": "9.7419819124194E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "2.2343997964237E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 31, "sector": "cosine", "node": "3/14", "node_x": 0.21428571428571427, "response_lower": 0.9741981912419339, "response_upper": 0.9741981912419339, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.223439979642366}}
+{"degree": 31, "sector": "cosine", "node": "2/7", "node_x": 0.2857142857142857, "response_lower": "1.0490760198339E+0", "response_upper": "1.0490760198340E+0", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "3.0342148001241E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 31, "sector": "cosine", "node": "2/7", "node_x": 0.2857142857142857, "response_lower": 1.0490760198339681, "response_upper": 1.0490760198339681, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.3034214800124091}}
+{"degree": 31, "sector": "cosine", "node": "5/14", "node_x": 0.35714285714285715, "response_lower": "1.1267988333509E+0", "response_upper": "1.1267988333510E+0", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "3.8652013596137E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 31, "sector": "cosine", "node": "5/14", "node_x": 0.35714285714285715, "response_lower": 1.1267988333509142, "response_upper": 1.1267988333509142, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.3865201359613669}}
+{"degree": 31, "sector": "cosine", "node": "3/7", "node_x": 0.42857142857142855, "response_lower": "1.2075720878146E+0", "response_upper": "1.2075720878147E+0", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "4.7295810187654E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 31, "sector": "cosine", "node": "3/7", "node_x": 0.42857142857142855, "response_lower": 1.2075720878146536, "response_upper": 1.2075720878146536, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.4729581018765318}}
+{"degree": 31, "sector": "cosine", "node": "1/2", "node_x": 0.5, "response_lower": "1.2916171669256E+0", "response_upper": "1.2916171669257E+0", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "5.6296637834679E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 31, "sector": "cosine", "node": "1/2", "node_x": 0.5, "response_lower": 1.2916171669256435, "response_upper": 1.2916171669256435, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.5629663783467846}}
+{"degree": 31, "sector": "cosine", "node": "1", "node_x": 1.0, "response_lower": "1.9944153382616E+0", "response_upper": "1.9944153382617E+0", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "1.3164025442881E+0"}
+::orx:: {"row": "nodes", "m": {"degree": 31, "sector": "cosine", "node": "1", "node_x": 1.0, "response_lower": 1.994415338261698, "response_upper": 1.994415338261698, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 1.31640254428803}}
+{"degree": 31, "sector": "cosine", "distinct_nodes": 16, "shrinking_max_upper": "7.7987767434966E-1", "fixed_max_upper": "1.2916171669257E+0", "control_upper": "1.9944153382617E+0", "max_solve_error_upper": "1E-24", "max_weight_error_upper": "1E-24"}
+::orx:: {"row": "grids", "m": {"degree": 31, "sector": "cosine", "distinct_nodes": 16, "shrinking_max_upper": 0.7798776743496588, "fixed_max_upper": 1.2916171669256435, "control_upper": 1.994415338261698, "max_solve_error_upper": 1e-24, "max_weight_error_upper": 1e-24}}
+Solving n=31, sine, dimension=512.
+::orx:: {"step": 840}
+::orx:: {"step": 848}
+::orx:: {"step": 856}
+::orx:: {"step": 864}
+::orx:: {"step": 872}
+::orx:: {"step": 880}
+::orx:: {"step": 888}
+::orx:: {"step": 896}
+::orx:: {"step": 904}
+::orx:: {"step": 912}
+::orx:: {"step": 920}
+::orx:: {"step": 928}
+::orx:: {"step": 936}
+::orx:: {"step": 944}
+::orx:: {"step": 952}
+::orx:: {"step": 960}
+::orx:: {"step": 968}
+::orx:: {"step": 976}
+::orx:: {"step": 984}
+::orx:: {"step": 992}
+::orx:: {"step": 1000}
+::orx:: {"step": 1008}
+::orx:: {"step": 1016}
+::orx:: {"step": 1024}
+::orx:: {"step": 1032}
+::orx:: {"step": 1040}
+::orx:: {"step": 1048}
+::orx:: {"step": 1056}
+::orx:: {"step": 1064}
+::orx:: {"step": 1072}
+::orx:: {"step": 1080}
+::orx:: {"step": 1088}
+::orx:: {"step": 1096}
+::orx:: {"step": 1104}
+::orx:: {"step": 1112}
+::orx:: {"step": 1120}
+::orx:: {"step": 1128}
+::orx:: {"step": 1136}
+::orx:: {"step": 1144}
+::orx:: {"step": 1152}
+::orx:: {"step": 1160}
+::orx:: {"step": 1168}
+::orx:: {"step": 1176}
+::orx:: {"step": 1184}
+::orx:: {"step": 1192}
+::orx:: {"step": 1200}
+::orx:: {"step": 1208}
+::orx:: {"step": 1216}
+::orx:: {"step": 1224}
+::orx:: {"step": 1232}
+::orx:: {"step": 1240}
+::orx:: {"step": 1248}
+::orx:: {"step": 1256}
+::orx:: {"step": 1264}
+::orx:: {"step": 1272}
+::orx:: {"step": 1280}
+::orx:: {"step": 1288}
+::orx:: {"step": 1296}
+::orx:: {"step": 1304}
+::orx:: {"step": 1312}
+::orx:: {"step": 1320}
+::orx:: {"step": 1328}
+::orx:: {"step": 1336}
+::orx:: {"step": 1344}
+{"degree": 31, "sector": "sine", "node": "0", "node_x": 0.0, "response_lower": "5.9377119656131E-1", "response_upper": "5.9377119656132E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "4E-24"}
+::orx:: {"row": "nodes", "m": {"degree": 31, "sector": "sine", "node": "0", "node_x": 0.0, "response_lower": 0.5937711965613145, "response_upper": 0.5937711965613145, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 4e-24}}
+{"degree": 31, "sector": "sine", "node": "1/434", "node_x": 0.002304147465437788, "response_lower": "5.9540912452690E-1", "response_upper": "5.9540912452691E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "1.7954433556000E-3"}
+::orx:: {"row": "nodes", "m": {"degree": 31, "sector": "sine", "node": "1/434", "node_x": 0.002304147465437788, "response_lower": 0.595409124526906, "response_upper": 0.595409124526906, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.0017954433555999346}}
+{"degree": 31, "sector": "sine", "node": "1/217", "node_x": 0.004608294930875576, "response_lower": "5.9704890572695E-1", "response_upper": "5.9704890572696E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "3.5926257758241E-3"}
+::orx:: {"row": "nodes", "m": {"degree": 31, "sector": "sine", "node": "1/217", "node_x": 0.004608294930875576, "response_lower": 0.5970489057269567, "response_upper": 0.5970489057269567, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.003592625775824093}}
+{"degree": 31, "sector": "sine", "node": "3/434", "node_x": 0.0069124423963133645, "response_lower": "5.9869054138588E-1", "response_upper": "5.9869054138589E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "5.3915573870154E-3"}
+::orx:: {"row": "nodes", "m": {"degree": 31, "sector": "sine", "node": "3/434", "node_x": 0.0069124423963133645, "response_lower": 0.5986905413858861, "response_upper": 0.5986905413858861, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.005391557387015323}}
+{"degree": 31, "sector": "sine", "node": "2/217", "node_x": 0.009216589861751152, "response_lower": "6.0033403283528E-1", "response_upper": "6.0033403283529E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "7.1922482287306E-3"}
+::orx:: {"row": "nodes", "m": {"degree": 31, "sector": "sine", "node": "2/217", "node_x": 0.009216589861751152, "response_lower": 0.6003340328352867, "response_upper": 0.6003340328352867, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.007192248228730525}}
+{"degree": 31, "sector": "sine", "node": "5/434", "node_x": 0.01152073732718894, "response_lower": "6.0197938151142E-1", "response_upper": "6.0197938151143E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "8.9947082565937E-3"}
+::orx:: {"row": "nodes", "m": {"degree": 31, "sector": "sine", "node": "5/434", "node_x": 0.01152073732718894, "response_lower": 0.6019793815114228, "response_upper": 0.6019793815114228, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.008994708256593658}}
+{"degree": 31, "sector": "sine", "node": "3/217", "node_x": 0.013824884792626729, "response_lower": "6.0362658895281E-1", "response_upper": "6.0362658895282E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "1.0798947345043E-2"}
+::orx:: {"row": "nodes", "m": {"degree": 31, "sector": "sine", "node": "3/217", "node_x": 0.013824884792626729, "response_lower": 0.6036265889528132, "response_upper": 0.6036265889528132, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.01079894734504252}}
+{"degree": 31, "sector": "sine", "node": "1/62", "node_x": 0.016129032258064516, "response_lower": "6.0527565679789E-1", "response_upper": "6.0527565679790E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "1.2604975289975E-2"}
+::orx:: {"row": "nodes", "m": {"degree": 31, "sector": "sine", "node": "1/62", "node_x": 0.016129032258064516, "response_lower": 0.6052756567978939, "response_upper": 0.6052756567978939, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.012604975289974011}}
+{"degree": 31, "sector": "sine", "node": "1/14", "node_x": 0.07142857142857142, "response_lower": "6.4541722213399E-1", "response_upper": "6.4541722213400E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "5.6510613618095E-2"}
+::orx:: {"row": "nodes", "m": {"degree": 31, "sector": "sine", "node": "1/14", "node_x": 0.07142857142857142, "response_lower": 0.6454172221339912, "response_upper": 0.6454172221339912, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.05651061361809458}}
+{"degree": 31, "sector": "sine", "node": "1/7", "node_x": 0.14285714285714285, "response_lower": "6.9892097486093E-1", "response_upper": "6.9892097486094E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "1.1495428588077E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 31, "sector": "sine", "node": "1/7", "node_x": 0.14285714285714285, "response_lower": 0.6989209748609326, "response_upper": 0.6989209748609326, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.11495428588076899}}
+{"degree": 31, "sector": "sine", "node": "3/14", "node_x": 0.21428571428571427, "response_lower": "7.5441077702818E-1", "response_upper": "7.5441077702819E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "1.7557301774984E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 31, "sector": "sine", "node": "3/14", "node_x": 0.21428571428571427, "response_lower": 0.7544107770281837, "response_upper": 0.7544107770281837, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.17557301774983466}}
+{"degree": 31, "sector": "sine", "node": "2/7", "node_x": 0.2857142857142857, "response_lower": "8.1205113836171E-1", "response_upper": "8.1205113836172E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "2.3859649096685E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 31, "sector": "sine", "node": "2/7", "node_x": 0.2857142857142857, "response_lower": 0.8120511383617111, "response_upper": 0.8120511383617111, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.23859649096684105}}
+{"degree": 31, "sector": "sine", "node": "5/14", "node_x": 0.35714285714285715, "response_lower": "8.7203276542655E-1", "response_upper": "8.7203276542656E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "3.0425384998347E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 31, "sector": "sine", "node": "5/14", "node_x": 0.35714285714285715, "response_lower": 0.8720327654265526, "response_upper": 0.8720327654265526, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.30425384998346233}}
+{"degree": 31, "sector": "sine", "node": "3/7", "node_x": 0.42857142857142855, "response_lower": "9.3456849770209E-1", "response_upper": "9.3456849770210E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "3.7278099845602E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 31, "sector": "sine", "node": "3/7", "node_x": 0.42857142857142855, "response_lower": 0.934568497702094, "response_upper": 0.934568497702094, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.37278099845601126}}
+{"degree": 31, "sector": "sine", "node": "1/2", "node_x": 0.5, "response_lower": "9.9989242537337E-1", "response_upper": "9.9989242537338E-1", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "4.4442617998467E-1"}
+::orx:: {"row": "nodes", "m": {"degree": 31, "sector": "sine", "node": "1/2", "node_x": 0.5, "response_lower": 0.9998924253733754, "response_upper": 0.9998924253733754, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 0.44442617998466183}}
+{"degree": 31, "sector": "sine", "node": "1", "node_x": 1.0, "response_lower": "1.5606527961167E+0", "response_upper": "1.5606527961168E+0", "solve_error_upper": "1E-24", "weight_error_upper": "1E-24", "displacement_upper": "1.0593565580253E+0"}
+::orx:: {"row": "nodes", "m": {"degree": 31, "sector": "sine", "node": "1", "node_x": 1.0, "response_lower": 1.5606527961167138, "response_upper": 1.5606527961167138, "solve_error_upper": 1e-24, "weight_error_upper": 1e-24, "displacement_upper": 1.0593565580252264}}
+{"degree": 31, "sector": "sine", "distinct_nodes": 16, "shrinking_max_upper": "6.0527565679790E-1", "fixed_max_upper": "9.9989242537338E-1", "control_upper": "1.5606527961168E+0", "max_solve_error_upper": "1E-24", "max_weight_error_upper": "1E-24"}
+::orx:: {"row": "grids", "m": {"degree": 31, "sector": "sine", "distinct_nodes": 16, "shrinking_max_upper": 0.6052756567978939, "fixed_max_upper": 0.9998924253733754, "control_upper": 1.5606527961167138, "max_solve_error_upper": 1e-24, "max_weight_error_upper": 1e-24}}
+Certified 56 distinct point responses, including 6 actual-source controls.

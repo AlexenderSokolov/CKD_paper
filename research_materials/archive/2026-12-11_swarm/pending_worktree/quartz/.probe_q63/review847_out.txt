@@ -1,0 +1,61 @@
+new log 112981 bytes; old log 35574 bytes; hashes OK
+expected keys 68 actual 68 match True
+old keys 8 match True
+max interval width over rows/stems: 1e-12
+
+-- equation (1) --
+47 00 0.1467493310 0.0030357475 3.1687772818 OK
+47 01 0.1542897931 0.0060517017 1.8803190180 OK
+47 10 0.1353736229 0.0404402417 3.5325892606 OK
+47 11 0.1506533946 0.0898292500 2.1098049984 OK
+63 00 0.1740218412 0.0061857506 13.0005525308 OK
+63 01 0.1674057168 0.0136712547 4.8379310618 OK
+63 10 0.1754344129 0.0858644585 14.6527988367 OK
+63 11 0.1760475134 0.2115886923 5.4622490562 OK
+
+-- equation (2) --
+2*tau = 0.3693 | 0.3693 <= 2tau: True
+suffix_groups = (n-m)/2 on every near-top row: OK
+old late_l1_upper (j>31) by block: {'00': 0.014733604808285, '01': 0.035530408675001, '10': 0.17890044225618, '11': 0.4411368378728}
+all within 2tau: False
+near-top-or-above cutoffs with exact zero deficit: 60
+half cutoffs with positive deficit lower: 8
+overlap failures against parent run: 0
+uniform_radius 0.012321200187566 0.012321200187567 0.012321200187566 0.012321200187567
+independent_radius 0.012320845492779 0.012320845492780 0.012320845492779 0.01232084549278
+  uniform_radius 00 0.01348636456018 > 0.012321200187567 True
+  uniform_radius 01 0.038176951445034 > 0.012321200187567 True
+  uniform_radius 11 0.033845353601945 > 0.012321200187567 True
+  independent_radius 00 0.013486011131819 > 0.01232084549278 True
+  independent_radius 01 0.038176417805341 > 0.01232084549278 True
+  independent_radius 11 0.033844833684877 > 0.01232084549278 True
+table mismatches: 0
+
+-- global radius relations --
+relation failures over 68 rows: 0
+
+-- terminal weight box at the near-top cutoff --
+47 00 suffix_groups 6 independent 1E+0 1E+0
+47 01 suffix_groups 6 independent 1E+0 1E+0
+47 10 suffix_groups 6 independent 1E+0 1E+0
+47 11 suffix_groups 6 independent 1E+0 1E+0
+63 00 suffix_groups 7 independent 1E+0 1E+0
+63 01 suffix_groups 7 independent 1E+0 1E+0
+63 10 suffix_groups 7 independent 1E+0 1E+0
+63 11 suffix_groups 7 independent 1E+0 1E+0
+
+-- exact endpoints for the min-margin claim --
+47 10 0.135373622920033 0.135373622920033
+47 00 0.146749331072167 0.146749331072167
+47 11 0.150653394662693 0.150653394662693
+strictly greater than 0.1353736229: True
+
+-- enclosure widths feeding the radii ratio --
+47 00 tail_min width near: 1e-15 uniform radius width: 1e-15 ratio-of-widths: 1.0
+47 01 tail_min width near: 1e-15 uniform radius width: 1e-15 ratio-of-widths: 1.0
+47 10 tail_min width near: 1e-15 uniform radius width: 1e-15 ratio-of-widths: 1.0
+47 11 tail_min width near: 1e-15 uniform radius width: 1e-15 ratio-of-widths: 1.0
+63 00 tail_min width near: 1e-15 uniform radius width: 1e-15 ratio-of-widths: 1.0
+63 01 tail_min width near: 1e-15 uniform radius width: 1e-15 ratio-of-widths: 1.0
+63 10 tail_min width near: 1e-16 uniform radius width: 1e-15 ratio-of-widths: 0.09999999999999999
+63 11 tail_min width near: 1e-16 uniform radius width: 1e-15 ratio-of-widths: 0.09999999999999999

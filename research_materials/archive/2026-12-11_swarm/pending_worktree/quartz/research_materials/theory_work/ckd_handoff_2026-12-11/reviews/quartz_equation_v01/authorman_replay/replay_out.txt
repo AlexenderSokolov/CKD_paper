@@ -1,0 +1,79 @@
+Actual mixed kernel. M=(3, 5, 7, 9, 11, 13); degree tail=25; weight Taylor=20
+::orx:: {"phase": "kernel-coefficients", "step": 0, "of": 25, "unit": "degrees"}
+::orx:: {"step": 1, "m": {"kernel_terms": 12}}
+::orx:: {"step": 2, "m": {"kernel_terms": 61}}
+::orx:: {"step": 3, "m": {"kernel_terms": 196}}
+::orx:: {"step": 4, "m": {"kernel_terms": 485}}
+::orx:: {"step": 5, "m": {"kernel_terms": 1016}}
+::orx:: {"step": 6, "m": {"kernel_terms": 1897}}
+::orx:: {"step": 7, "m": {"kernel_terms": 3256}}
+::orx:: {"step": 8, "m": {"kernel_terms": 5241}}
+::orx:: {"step": 9, "m": {"kernel_terms": 8020}}
+::orx:: {"step": 10, "m": {"kernel_terms": 11781}}
+::orx:: {"step": 11, "m": {"kernel_terms": 16732}}
+::orx:: {"step": 12, "m": {"kernel_terms": 23101}}
+::orx:: {"step": 13, "m": {"kernel_terms": 31136}}
+::orx:: {"step": 14, "m": {"kernel_terms": 41105}}
+::orx:: {"step": 15, "m": {"kernel_terms": 53296}}
+::orx:: {"step": 16, "m": {"kernel_terms": 68017}}
+::orx:: {"step": 17, "m": {"kernel_terms": 85596}}
+::orx:: {"step": 18, "m": {"kernel_terms": 106381}}
+::orx:: {"step": 19, "m": {"kernel_terms": 130740}}
+::orx:: {"step": 20, "m": {"kernel_terms": 159061}}
+::orx:: {"step": 21, "m": {"kernel_terms": 191752}}
+::orx:: {"step": 22, "m": {"kernel_terms": 229241}}
+::orx:: {"step": 23, "m": {"kernel_terms": 271976}}
+::orx:: {"step": 24, "m": {"kernel_terms": 320425}}
+::orx:: {"step": 25, "m": {"kernel_terms": 375076}}
+::orx:: {"phase": "source-moments", "step": 0, "of": 13, "unit": "degrees"}
+::orx:: {"step": 1}
+::orx:: {"step": 2}
+::orx:: {"step": 3}
+::orx:: {"step": 4}
+::orx:: {"step": 5}
+::orx:: {"step": 6}
+::orx:: {"step": 7}
+::orx:: {"step": 8}
+::orx:: {"step": 9}
+::orx:: {"step": 10}
+::orx:: {"step": 11}
+::orx:: {"step": 12}
+::orx:: {"step": 13}
+::orx:: {"phase": "full-fock-certificates", "step": 0, "of": 12, "unit": "fits"}
+{"degree": 3, "sector": "cosine", "budget_upper": "1.847852555731", "explicit_block_upper": "0.018685712680", "unseen_tail_upper": "0.000272056830", "weight_error_upper": "0.000000000001", "residual_upper": "0.018957769509"}
+::orx:: {"step": 1, "row": "sectors", "m": {"degree": 3, "sector": "cosine", "budget_upper": 1.847852555731, "explicit_block_upper": 0.01868571267936, "unseen_tail_upper": 0.00027205682932, "weight_error_upper": 5.857654859864474e-16, "residual_upper": 0.018957769508680587}}
+{"degree": 3, "sector": "sine", "budget_upper": "1.457353502730", "explicit_block_upper": "0.016342932655", "unseen_tail_upper": "0.000270220215", "weight_error_upper": "0.000000000001", "residual_upper": "0.016613152870"}
+::orx:: {"step": 2, "row": "sectors", "m": {"degree": 3, "sector": "sine", "budget_upper": 1.45735350273, "explicit_block_upper": 0.01634293265498, "unseen_tail_upper": 0.0002702202145, "weight_error_upper": 5.857654859864474e-16, "residual_upper": 0.016613152869480587}}
+{"degree": 3, "sector": "physical_combination", "budget_upper": "1.847852555731", "residual_upper": "0.018957769509"}
+::orx:: {"row": "physical", "m": {"degree": 3, "physical_budget_upper": 1.847852555731, "physical_residual_upper": 0.018957769508680587}}
+{"degree": 5, "sector": "cosine", "budget_upper": "1.974542788496", "explicit_block_upper": "0.010654092462", "unseen_tail_upper": "0.000272652686", "weight_error_upper": "0.000000000001", "residual_upper": "0.010926745148"}
+::orx:: {"step": 3, "row": "sectors", "m": {"degree": 5, "sector": "cosine", "budget_upper": 1.974542788496, "explicit_block_upper": 0.01065409246188, "unseen_tail_upper": 0.0002726526852, "weight_error_upper": 5.857654859864474e-16, "residual_upper": 0.010926745147080585}}
+{"degree": 5, "sector": "sine", "budget_upper": "1.543825025045", "explicit_block_upper": "0.009773904266", "unseen_tail_upper": "0.000270626912", "weight_error_upper": "0.000000000001", "residual_upper": "0.010044531178"}
+::orx:: {"step": 4, "row": "sectors", "m": {"degree": 5, "sector": "sine", "budget_upper": 1.543825025045, "explicit_block_upper": 0.00977390426598, "unseen_tail_upper": 0.00027062691172, "weight_error_upper": 5.857654859864474e-16, "residual_upper": 0.010044531177700586}}
+{"degree": 5, "sector": "physical_combination", "budget_upper": "1.974542788496", "residual_upper": "0.010926745148"}
+::orx:: {"row": "physical", "m": {"degree": 5, "physical_budget_upper": 1.974542788496, "physical_residual_upper": 0.010926745147080585}}
+{"degree": 7, "sector": "cosine", "budget_upper": "1.992716452992", "explicit_block_upper": "0.005196267128", "unseen_tail_upper": "0.000272738161", "weight_error_upper": "0.000000000001", "residual_upper": "0.005469005289"}
+::orx:: {"step": 5, "row": "sectors", "m": {"degree": 7, "sector": "cosine", "budget_upper": 1.992716452992, "explicit_block_upper": 0.00519626712784, "unseen_tail_upper": 0.0002727381605, "weight_error_upper": 5.857654859864474e-16, "residual_upper": 0.005469005288340586}}
+{"degree": 7, "sector": "sine", "budget_upper": "1.558730666248", "explicit_block_upper": "0.005054234511", "unseen_tail_upper": "0.000270697017", "weight_error_upper": "0.000000000001", "residual_upper": "0.005324931527"}
+::orx:: {"step": 6, "row": "sectors", "m": {"degree": 7, "sector": "sine", "budget_upper": 1.558730666248, "explicit_block_upper": 0.0050542345103, "unseen_tail_upper": 0.00027069701668, "weight_error_upper": 5.857654859864474e-16, "residual_upper": 0.005324931526980586}}
+{"degree": 7, "sector": "physical_combination", "budget_upper": "1.992716452992", "residual_upper": "0.005469005289"}
+::orx:: {"row": "physical", "m": {"degree": 7, "physical_budget_upper": 1.992716452992, "physical_residual_upper": 0.005469005288340586}}
+{"degree": 9, "sector": "cosine", "budget_upper": "1.994311683274", "explicit_block_upper": "0.002208535183", "unseen_tail_upper": "0.000272745664", "weight_error_upper": "0.000000000001", "residual_upper": "0.002481280846"}
+::orx:: {"step": 7, "row": "sectors", "m": {"degree": 9, "sector": "cosine", "budget_upper": 1.994311683274, "explicit_block_upper": 0.00220853518218, "unseen_tail_upper": 0.00027274566326, "weight_error_upper": 5.857654859864474e-16, "residual_upper": 0.002481280845440586}}
+{"degree": 9, "sector": "sine", "budget_upper": "1.560474698881", "explicit_block_upper": "0.002223305314", "unseen_tail_upper": "0.000270705220", "weight_error_upper": "0.000000000001", "residual_upper": "0.002494010533"}
+::orx:: {"step": 8, "row": "sectors", "m": {"degree": 9, "sector": "sine", "budget_upper": 1.560474698881, "explicit_block_upper": 0.0022233053134, "unseen_tail_upper": 0.0002707052193, "weight_error_upper": 5.857654859864474e-16, "residual_upper": 0.002494010532700586}}
+{"degree": 9, "sector": "physical_combination", "budget_upper": "1.994311683274", "residual_upper": "0.002494010533"}
+::orx:: {"row": "physical", "m": {"degree": 9, "physical_budget_upper": 1.994311683274, "physical_residual_upper": 0.002494010532700586}}
+{"degree": 11, "sector": "cosine", "budget_upper": "1.994436470941", "explicit_block_upper": "0.000842437228", "unseen_tail_upper": "0.000272746251", "weight_error_upper": "0.000000000001", "residual_upper": "0.001115183478"}
+::orx:: {"step": 9, "row": "sectors", "m": {"degree": 11, "sector": "cosine", "budget_upper": 1.994436470941, "explicit_block_upper": 0.00084243722766, "unseen_tail_upper": 0.00027274625016, "weight_error_upper": 5.857654859864474e-16, "residual_upper": 0.0011151834778205857}}
+{"degree": 11, "sector": "sine", "budget_upper": "1.560653939365", "explicit_block_upper": "0.000844533376", "unseen_tail_upper": "0.000270706063", "weight_error_upper": "0.000000000001", "residual_upper": "0.001115239438"}
+::orx:: {"step": 10, "row": "sectors", "m": {"degree": 11, "sector": "sine", "budget_upper": 1.560653939365, "explicit_block_upper": 0.00084453337528, "unseen_tail_upper": 0.00027070606232, "weight_error_upper": 5.857654859864474e-16, "residual_upper": 0.0011152394376005858}}
+{"degree": 11, "sector": "physical_combination", "budget_upper": "1.994436470941", "residual_upper": "0.001115239438"}
+::orx:: {"row": "physical", "m": {"degree": 11, "physical_budget_upper": 1.994436470941, "physical_residual_upper": 0.0011152394376005858}}
+{"degree": 13, "sector": "cosine", "budget_upper": "1.994443306242", "explicit_block_upper": "0.000291416853", "unseen_tail_upper": "0.000272746283", "weight_error_upper": "0.000000000001", "residual_upper": "0.000564163136"}
+::orx:: {"step": 11, "row": "sectors", "m": {"degree": 13, "sector": "cosine", "budget_upper": 1.994443306242, "explicit_block_upper": 0.00029141685278, "unseen_tail_upper": 0.00027274628232, "weight_error_upper": 5.857654859864474e-16, "residual_upper": 0.0005641631351005858}}
+{"degree": 13, "sector": "sine", "budget_upper": "1.560673741922", "explicit_block_upper": "0.000281818530", "unseen_tail_upper": "0.000270706156", "weight_error_upper": "0.000000000001", "residual_upper": "0.000552524685"}
+::orx:: {"step": 12, "row": "sectors", "m": {"degree": 13, "sector": "sine", "budget_upper": 1.560673741922, "explicit_block_upper": 0.00028181852904, "unseen_tail_upper": 0.00027070615546, "weight_error_upper": 5.857654859864474e-16, "residual_upper": 0.0005525246845005858}}
+{"degree": 13, "sector": "physical_combination", "budget_upper": "1.994443306242", "residual_upper": "0.000564163136"}
+::orx:: {"row": "physical", "m": {"degree": 13, "physical_budget_upper": 1.994443306242, "physical_residual_upper": 0.0005641631351005858}}
+Certified full Fock upper bounds for 12 sector fits and 6 physical combinations.

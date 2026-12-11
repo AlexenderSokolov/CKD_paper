@@ -1,0 +1,5 @@
+<signal name="cutoff_maxima_certified" label="Certified finite maxima" digits="0" />
+<signal name="frequency_caps_certified" label="Certified frequency caps" digits="0" />
+<view headline="cutoff_maxima_certified">
+  <stats of="cutoff_maxima_certified frequency_caps_certified" />
+</view>

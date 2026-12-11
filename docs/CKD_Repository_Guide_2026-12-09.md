@@ -1,5 +1,8 @@
 # CKD 仓库导航 · 2026-12-09
 
+> **2026-12-12 当前入口：** [成果总表](../research_materials/consolidation_2026-12-12/01_PROJECT_RESULTS.md) · [无噪保障](../research_materials/consolidation_2026-12-12/02_NOISELESS_GUARANTEES.md) · [一般理论与含噪计划](../research_materials/consolidation_2026-12-12/03_RESEARCH_PLAN.md)。本页保留 12 月 9 日的历史导航与背景；专门周期、固定根式频率、算术端点和低谷任务已停止。
+
+
 **接续研究从 [仓库当前入口](../START_HERE.md) 和 [课题总览](CKD_Project_Overview_2026-12-09.md) 开始。** 最新证明、独立审查与准确缺口见 [实际续研入口](../research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/README.md)。当前问题是无噪二阶 CKD 在哪些条件下能够预测、恢复算子，以及达到给定精度需要多少历史和深度。冻结的 62 道原题中，53 项已通过结构验收，尚余 6 项数学题和 3 项整合题，项目状态为 **INCOMPLETE**。普通 Transformer 的冻结模型补充实验已于 12 月 5 日收尾。两条线各有自己的证据和完成标准。
 
 ## 第一次接手

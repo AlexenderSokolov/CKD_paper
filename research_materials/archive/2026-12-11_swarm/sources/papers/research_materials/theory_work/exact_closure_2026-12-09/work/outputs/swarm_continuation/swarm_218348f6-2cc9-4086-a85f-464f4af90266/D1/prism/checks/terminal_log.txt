@@ -1,0 +1,39 @@
+::orx:: {"step": 0, "of": 17, "unit": "layers", "m": {}, "phase": "direct"}
+::orx:: {"step": 17, "of": 17, "unit": "layers", "m": {"direct_slot_layer_pairs": 272}}
+::orx:: {"step": 0, "of": 1024, "unit": "layers", "m": {}, "phase": "scan"}
+::orx:: {"step": 64, "of": 1024, "unit": "layers", "m": {"prefix_layer_pairs": 63519, "early_zeros": 2}}
+::orx:: {"step": 128, "of": 1024, "unit": "layers", "m": {"prefix_layer_pairs": 122943, "early_zeros": 2}}
+::orx:: {"step": 192, "of": 1024, "unit": "layers", "m": {"prefix_layer_pairs": 178271, "early_zeros": 2}}
+::orx:: {"step": 256, "of": 1024, "unit": "layers", "m": {"prefix_layer_pairs": 229503, "early_zeros": 2}}
+::orx:: {"step": 320, "of": 1024, "unit": "layers", "m": {"prefix_layer_pairs": 276639, "early_zeros": 2}}
+::orx:: {"step": 384, "of": 1024, "unit": "layers", "m": {"prefix_layer_pairs": 319679, "early_zeros": 2}}
+::orx:: {"step": 448, "of": 1024, "unit": "layers", "m": {"prefix_layer_pairs": 358623, "early_zeros": 2}}
+::orx:: {"step": 512, "of": 1024, "unit": "layers", "m": {"prefix_layer_pairs": 393471, "early_zeros": 2}}
+::orx:: {"step": 576, "of": 1024, "unit": "layers", "m": {"prefix_layer_pairs": 424223, "early_zeros": 2}}
+::orx:: {"step": 640, "of": 1024, "unit": "layers", "m": {"prefix_layer_pairs": 450879, "early_zeros": 2}}
+::orx:: {"step": 704, "of": 1024, "unit": "layers", "m": {"prefix_layer_pairs": 473439, "early_zeros": 2}}
+::orx:: {"step": 768, "of": 1024, "unit": "layers", "m": {"prefix_layer_pairs": 491903, "early_zeros": 2}}
+::orx:: {"step": 832, "of": 1024, "unit": "layers", "m": {"prefix_layer_pairs": 506271, "early_zeros": 2}}
+::orx:: {"step": 896, "of": 1024, "unit": "layers", "m": {"prefix_layer_pairs": 516543, "early_zeros": 2}}
+::orx:: {"step": 960, "of": 1024, "unit": "layers", "m": {"prefix_layer_pairs": 522719, "early_zeros": 2}}
+::orx:: {"step": 1024, "of": 1024, "unit": "layers", "m": {"prefix_layer_pairs": 524799, "early_zeros": 2}}
+{
+  "T_min": 2,
+  "T_max": 1024,
+  "prefix_layer_pairs": 524799,
+  "direct_slot_layer_pairs": 272,
+  "early_exact_zero_count": 2,
+  "first_early_zeros": [
+    {
+      "T": 5,
+      "L": 1
+    },
+    {
+      "T": 8,
+      "L": 1
+    }
+  ],
+  "prefixes_first_hit_below_two_thirds_floor": 2,
+  "prefixes_hit_at_two_thirds_floor_but_no_all_tail": 1023,
+  "prefixes_all_tail_at_floor_from_T_minus_2": 1023
+}

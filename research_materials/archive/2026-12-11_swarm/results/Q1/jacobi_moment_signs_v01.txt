@@ -1,0 +1,8 @@
+N=3 n=7 sector=00 rows=16 negative=0 z=0.042934663 TV=0.042934663 example=None q=None
+N=3 n=7 sector=10 rows=16 negative=0 z=0.071290066 TV=0.071290066 example=None q=None
+N=3 n=7 sector=01 rows=16 negative=0 z=0.109562803 TV=0.109562803 example=None q=None
+N=3 n=7 sector=11 rows=16 negative=0 z=0.193468577 TV=0.193468577 example=None q=None
+N=7 n=15 sector=00 rows=64 negative=0 z=0.042138149 TV=0.042138149 example=None q=None
+N=7 n=15 sector=10 rows=64 negative=0 z=0.070706655 TV=0.070706655 example=None q=None
+N=7 n=15 sector=01 rows=64 negative=0 z=0.109061322 TV=0.109061322 example=None q=None
+N=7 n=15 sector=11 rows=64 negative=0 z=0.193156779 TV=0.193156779 example=None q=None

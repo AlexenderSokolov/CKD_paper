@@ -1,0 +1,80 @@
+{
+  "interval_scale": 1000000000,
+  "physical_fixture": "constant real AR(2), x=1, G=I_2",
+  "sign_reversals": 1,
+  "magnitude_underestimates": 2,
+  "cases": [
+    {
+      "T": 16,
+      "L": 16,
+      "R": 1,
+      "V": 4,
+      "pi_times_original": [
+        94267420,
+        94267421
+      ],
+      "pi_times_shifted": [
+        71250633,
+        71250634
+      ],
+      "pi_times_lower_connectors": [
+        47820487,
+        47820488
+      ],
+      "pi_times_upper_connectors": [
+        -24803700,
+        -24803699
+      ],
+      "sign_reversal": false,
+      "magnitude_underestimated": true
+    },
+    {
+      "T": 196,
+      "L": 196,
+      "R": 7,
+      "V": 14,
+      "pi_times_original": [
+        -3436197,
+        -3436196
+      ],
+      "pi_times_shifted": [
+        8193351,
+        8193352
+      ],
+      "pi_times_lower_connectors": [
+        -14872306,
+        -14872305
+      ],
+      "pi_times_upper_connectors": [
+        3242757,
+        3242758
+      ],
+      "sign_reversal": true,
+      "magnitude_underestimated": false
+    },
+    {
+      "T": 400,
+      "L": 400,
+      "R": 19,
+      "V": 20,
+      "pi_times_original": [
+        -254235,
+        -254234
+      ],
+      "pi_times_shifted": [
+        -176100,
+        -176099
+      ],
+      "pi_times_lower_connectors": [
+        -1532180,
+        -1532179
+      ],
+      "pi_times_upper_connectors": [
+        1454045,
+        1454046
+      ],
+      "sign_reversal": false,
+      "magnitude_underestimated": true
+    }
+  ]
+}

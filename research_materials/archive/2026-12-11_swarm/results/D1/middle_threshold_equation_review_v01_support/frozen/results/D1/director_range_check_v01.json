@@ -1,0 +1,24 @@
+{
+  "proof_sha256": "7ec5df2d155027628a1555bb4e1bc810b0c253263fc07e31cdcd41cbe276d1af",
+  "source_log_sha256": "d7a90a6ba0b67d5663a221599672982a780a15cb1edab3b4c7100bcf95fe6dc2",
+  "depth_interval": [
+    3,
+    128
+  ],
+  "parity_polynomials": 252,
+  "without_modular_roots": 153,
+  "with_simple_modular_roots": 99,
+  "simple_modular_branches": 1065,
+  "bounded_representatives_checked": 234,
+  "target_zeros_T_L": [],
+  "calibration_zeros_T_L": [
+    [
+      5,
+      1
+    ],
+    [
+      8,
+      1
+    ]
+  ]
+}

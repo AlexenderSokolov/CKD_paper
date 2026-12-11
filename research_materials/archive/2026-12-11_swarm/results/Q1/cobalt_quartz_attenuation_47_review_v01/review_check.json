@@ -1,0 +1,12 @@
+{
+  "coverage": 144,
+  "weight_bounds_exactly_recomputed": 144,
+  "exact_parent_rows": 56,
+  "independent_degree_7_solves": 8,
+  "grids": 10,
+  "finite_shrinking_sequence_strictly_decreasing_in_both_sectors": true,
+  "budget_upper": "0.740145",
+  "residual_upper": "5.712e-15",
+  "published_budget": "0.741",
+  "published_residual": "5.72e-15"
+}

@@ -1,0 +1,10 @@
+{
+  "plan": [
+    {"phase": "nonconstant-connectors", "of": 5, "unit": "intervals"}
+  ],
+  "brief": {
+    "question": "Do the signed connector effects persist for the physical nonconstant two-cycle at T=2?",
+    "healthy": "Each pair satisfies the connector estimate and the raw log encloses both vertical contributions.",
+    "worth_a_flag": "A pair outside the explicit connector bound would require rechecking the algebra or the enclosure."
+  }
+}

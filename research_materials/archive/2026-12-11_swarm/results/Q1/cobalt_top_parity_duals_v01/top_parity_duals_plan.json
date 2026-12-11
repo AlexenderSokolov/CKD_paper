@@ -1,0 +1,11 @@
+{
+  "plan": [
+    {"phase": "parity-coefficients", "of": 127, "unit": "degrees"},
+    {"phase": "top-dual-probes", "of": 60, "unit": "probes"}
+  ],
+  "brief": {
+    "question": "四个实际块的最高频双线性比能区分正函数支配与真实有符号源吗？",
+    "healthy": "三个阶各四个奇反射块，每块五个最高频测试，合计 60 个精确区间。",
+    "worth_a_flag": "最高频分量的 Gram 作用范数消失，或角点反例低于解析阶乘下界。"
+  }
+}

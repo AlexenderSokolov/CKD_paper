@@ -1,0 +1,33 @@
+Actual Q1 homogeneous transfer. Odd cutoffs=(5, 9, 11, 13); both reflection sectors.
+::orx:: {"phase": "kernel-coefficients", "step": 0, "of": 13, "unit": "degrees"}
+::orx:: {"step": 1}
+::orx:: {"step": 2}
+::orx:: {"step": 3}
+::orx:: {"step": 4}
+::orx:: {"step": 5}
+::orx:: {"step": 6}
+::orx:: {"step": 7}
+::orx:: {"step": 8}
+::orx:: {"step": 9}
+::orx:: {"step": 10}
+::orx:: {"step": 11}
+::orx:: {"step": 12}
+::orx:: {"step": 13}
+::orx:: {"phase": "transfer-norms", "step": 0, "of": 8, "unit": "sector systems"}
+{"new_degree": 5, "sector": "cosine", "old_dimension": 8, "gain_lower": "1.0762696665264E+0", "gain_upper": "1.1367161207101E+0", "gain_over_degree_upper": "2.2734322414202E-1", "frobenius_correction_upper": "2.1934275543737E+0"}
+::orx:: {"step": 1, "row": "gains", "m": {"new_degree": 5, "sector": "cosine", "old_dimension": 8, "gain_lower": 1.0762696665264386, "gain_upper": 1.1367161207100882, "gain_over_degree_upper": 0.22734322414201763, "frobenius_correction_upper": 2.1934275543736224}}
+{"new_degree": 9, "sector": "cosine", "old_dimension": 32, "gain_lower": "2.4860728476071E+0", "gain_upper": "2.7885070338588E+0", "gain_over_degree_upper": "3.0983411487320E-1", "frobenius_correction_upper": "6.9435461287442E+0"}
+::orx:: {"step": 2, "row": "gains", "m": {"new_degree": 9, "sector": "cosine", "old_dimension": 32, "gain_lower": 2.4860728476071507, "gain_upper": 2.7885070338587865, "gain_over_degree_upper": 0.3098341148731985, "frobenius_correction_upper": 6.943546128744173}}
+{"new_degree": 11, "sector": "cosine", "old_dimension": 50, "gain_lower": "3.7944465731389E+0", "gain_upper": "4.3475973426760E+0", "gain_over_degree_upper": "3.9523612206146E-1", "frobenius_correction_upper": "1.1385019009519E+1"}
+::orx:: {"step": 3, "row": "gains", "m": {"new_degree": 11, "sector": "cosine", "old_dimension": 50, "gain_lower": 3.7944465731389294, "gain_upper": 4.347597342675993, "gain_over_degree_upper": 0.39523612206145387, "frobenius_correction_upper": 11.385019009518109}}
+{"new_degree": 13, "sector": "cosine", "old_dimension": 72, "gain_lower": "5.9321587761985E+0", "gain_upper": "6.7902908707316E+0", "gain_over_degree_upper": "5.2233006697935E-1", "frobenius_correction_upper": "1.8358933900518E+1"}
+::orx:: {"step": 4, "row": "gains", "m": {"new_degree": 13, "sector": "cosine", "old_dimension": 72, "gain_lower": 5.932158776198574, "gain_upper": 6.790290870731548, "gain_over_degree_upper": 0.5223300669793499, "frobenius_correction_upper": 18.358933900517215}}
+{"new_degree": 5, "sector": "sine", "old_dimension": 8, "gain_lower": "1.0788555077127E+0", "gain_upper": "1.1355487992406E+0", "gain_over_degree_upper": "2.2710975984812E-1", "frobenius_correction_upper": "2.2082206490520E+0"}
+::orx:: {"step": 5, "row": "gains", "m": {"new_degree": 5, "sector": "sine", "old_dimension": 8, "gain_lower": 1.0788555077127637, "gain_upper": 1.1355487992405502, "gain_over_degree_upper": 0.22710975984811002, "frobenius_correction_upper": 2.2082206490519964}}
+{"new_degree": 9, "sector": "sine", "old_dimension": 32, "gain_lower": "2.4871209543819E+0", "gain_upper": "2.7922130176750E+0", "gain_over_degree_upper": "3.1024589085278E-1", "frobenius_correction_upper": "6.9470757504753E+0"}
+::orx:: {"step": 6, "row": "gains", "m": {"new_degree": 9, "sector": "sine", "old_dimension": 32, "gain_lower": 2.4871209543819885, "gain_upper": 2.7922130176749733, "gain_over_degree_upper": 0.3102458908527748, "frobenius_correction_upper": 6.947075750475238}}
+{"new_degree": 11, "sector": "sine", "old_dimension": 50, "gain_lower": "3.7946888799728E+0", "gain_upper": "4.3498906917087E+0", "gain_over_degree_upper": "3.9544460833716E-1", "frobenius_correction_upper": "1.1386917623905E+1"}
+::orx:: {"step": 7, "row": "gains", "m": {"new_degree": 11, "sector": "sine", "old_dimension": 50, "gain_lower": 3.794688879972878, "gain_upper": 4.349890691708674, "gain_over_degree_upper": 0.39544460833715217, "frobenius_correction_upper": 11.386917623904404}}
+{"new_degree": 13, "sector": "sine", "old_dimension": 72, "gain_lower": "5.9321949448754E+0", "gain_upper": "6.7914283161642E+0", "gain_over_degree_upper": "5.2241756278186E-1", "frobenius_correction_upper": "1.8360009643604E+1"}
+::orx:: {"step": 8, "row": "gains", "m": {"new_degree": 13, "sector": "sine", "old_dimension": 72, "gain_lower": 5.932194944875469, "gain_upper": 6.791428316164154, "gain_over_degree_upper": 0.522417562781858, "frobenius_correction_upper": 18.360009643603803}}
+Verified 8 exact transfer systems and certified their spectral norm intervals.

@@ -1,0 +1,14 @@
+{
+  "plan": [
+    {
+      "phase": "certify_prefixes",
+      "of": 24,
+      "unit": "systems"
+    }
+  ],
+  "brief": {
+    "question": "Does inverse-row-average weighting preserve covariance contraction after the actual 12-cycle revisits its states?",
+    "healthy": "All 24 fixed systems report outward pivot decisions, plus terminal covariance intervals for each strictly negative case.",
+    "worth_a_flag": "A negative pivot contradicts the frozen T=12 control, or a negative case lacks its terminal intervals."
+  }
+}

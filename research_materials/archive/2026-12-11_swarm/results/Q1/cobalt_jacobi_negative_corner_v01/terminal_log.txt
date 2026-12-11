@@ -1,0 +1,611 @@
+::orx:: {"phase": "parity-coefficients", "step": 0, "of": 47, "unit": "degrees"}
+::orx:: {"step": 1}
+::orx:: {"step": 2}
+::orx:: {"step": 3}
+::orx:: {"step": 4}
+::orx:: {"step": 5}
+::orx:: {"step": 6}
+::orx:: {"step": 7}
+::orx:: {"step": 8}
+::orx:: {"step": 9}
+::orx:: {"step": 10}
+::orx:: {"step": 11}
+::orx:: {"step": 12}
+::orx:: {"step": 13}
+::orx:: {"step": 14}
+::orx:: {"step": 15}
+::orx:: {"step": 16}
+::orx:: {"step": 17}
+::orx:: {"step": 18}
+::orx:: {"step": 19}
+::orx:: {"step": 20}
+::orx:: {"step": 21}
+::orx:: {"step": 22}
+::orx:: {"step": 23}
+::orx:: {"step": 24}
+::orx:: {"step": 25}
+::orx:: {"step": 26}
+::orx:: {"step": 27}
+::orx:: {"step": 28}
+::orx:: {"step": 29}
+::orx:: {"step": 30}
+::orx:: {"step": 31}
+::orx:: {"step": 32}
+::orx:: {"step": 33}
+::orx:: {"step": 34}
+::orx:: {"step": 35}
+::orx:: {"step": 36}
+::orx:: {"step": 37}
+::orx:: {"step": 38}
+::orx:: {"step": 39}
+::orx:: {"step": 40}
+::orx:: {"step": 41}
+::orx:: {"step": 42}
+::orx:: {"step": 43}
+::orx:: {"step": 44}
+::orx:: {"step": 45}
+::orx:: {"step": 46}
+::orx:: {"step": 47}
+::orx:: {"phase": "source-vectors", "step": 0, "of": 24, "unit": "source layers"}
+::orx:: {"step": 1}
+::orx:: {"step": 2}
+::orx:: {"step": 3}
+::orx:: {"step": 4}
+::orx:: {"step": 5}
+::orx:: {"step": 6}
+::orx:: {"step": 7}
+::orx:: {"step": 8}
+::orx:: {"step": 9}
+::orx:: {"step": 10}
+::orx:: {"step": 11}
+::orx:: {"step": 12}
+::orx:: {"step": 13}
+::orx:: {"step": 14}
+::orx:: {"step": 15}
+::orx:: {"step": 16}
+::orx:: {"step": 17}
+::orx:: {"step": 18}
+::orx:: {"step": 19}
+::orx:: {"step": 20}
+::orx:: {"step": 21}
+::orx:: {"step": 22}
+::orx:: {"step": 23}
+::orx:: {"step": 24}
+::orx:: {"phase": "jacobi-solves", "step": 0, "of": 3648, "unit": "completed pivots"}
+Certifying Jacobi regularity at n=7, block=00.
+::orx:: {"step": 8}
+::orx:: {"step": 16}
+{"degree": 7, "block": "00", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1/2", "node_x": 0.5, "l2_lower": "4.0399543316257E-1", "l2_upper": "4.0399543316258E-1", "density_min_lower": "-6.0097156643487E-1", "density_min_upper": "1.0848599493403E-1", "grid_min_lower": "1.0848599493402E-1", "density_abs_upper": "1.0501117369320E+1", "phi_derivative_upper": "1.5781175520692E+1", "psi_derivative_upper": "2.9624108406918E+1", "mix_derivative_upper": "4.2988184747521E+1", "high_mix_upper": "3.9279488250550E+1", "high_amplitude_upper": "5.8032220021914E+0", "grid_error_upper": "2.2735700801692E-114"}
+::orx:: {"row": "jacobi_regularity", "m": {"degree": 7, "block": "00", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1/2", "node_x": 0.5, "l2_lower": 0.4039954331625701, "l2_upper": 0.4039954331625701, "density_min_lower": -0.6009715664348617, "density_min_upper": 0.10848599493402074, "grid_min_lower": 0.10848599493402074, "density_abs_upper": 10.501117369319774, "phi_derivative_upper": 15.781175520691324, "psi_derivative_upper": 29.624108406917156, "mix_derivative_upper": 42.988184747520855, "high_mix_upper": 39.27948825054994, "high_amplitude_upper": 5.803222002191392, "grid_error_upper": 2.2735700801691967e-114}}
+{"degree": 7, "block": "00", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1", "node_x": 1.0, "l2_lower": "6.4927044879318E-1", "l2_upper": "6.4927044879319E-1", "density_min_lower": "-2.8193158549961E-1", "density_min_upper": "2.7582475946756E-1", "grid_min_lower": "2.7582475946755E-1", "density_abs_upper": "1.0106413777165E+1", "phi_derivative_upper": "1.2392363608940E+1", "psi_derivative_upper": "2.3304042468959E+1", "mix_derivative_upper": "3.4023993917232E+1", "high_mix_upper": "3.0845885151259E+1", "high_amplitude_upper": "4.1815154538598E+0", "grid_error_upper": "5.2304721941191E-114"}
+::orx:: {"row": "jacobi_regularity", "m": {"degree": 7, "block": "00", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1", "node_x": 1.0, "l2_lower": 0.6492704487931804, "l2_upper": 0.6492704487931804, "density_min_lower": -0.2819315854996058, "density_min_upper": 0.27582475946755713, "grid_min_lower": 0.27582475946755713, "density_abs_upper": 10.106413777164349, "phi_derivative_upper": 12.39236360893964, "psi_derivative_upper": 23.304042468958787, "mix_derivative_upper": 34.02399391723126, "high_mix_upper": 30.845885151258013, "high_amplitude_upper": 4.181515453859734, "grid_error_upper": 5.230472194119063e-114}}
+Certifying Jacobi regularity at n=15, block=00.
+::orx:: {"step": 24}
+::orx:: {"step": 32}
+::orx:: {"step": 40}
+::orx:: {"step": 48}
+::orx:: {"step": 56}
+::orx:: {"step": 64}
+::orx:: {"step": 72}
+::orx:: {"step": 80}
+{"degree": 15, "block": "00", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1/2", "node_x": 0.5, "l2_lower": "4.0356607592385E-1", "l2_upper": "4.0356607592386E-1", "density_min_lower": "-1.2075221767602E+0", "density_min_upper": "1.0516301018071E-1", "grid_min_lower": "1.0516301018070E-1", "density_abs_upper": "1.1808295083229E+1", "phi_derivative_upper": "2.7808109998604E+1", "psi_derivative_upper": "5.6203741965615E+1", "mix_derivative_upper": "3.2564668841497E+2", "high_mix_upper": "2.8557149347225E+2", "high_amplitude_upper": "1.3866717237726E+0", "grid_error_upper": "5.6000388303583E-102"}
+::orx:: {"row": "jacobi_regularity", "m": {"degree": 15, "block": "00", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1/2", "node_x": 0.5, "l2_lower": 0.4035660759238591, "l2_upper": 0.4035660759238591, "density_min_lower": -1.2075221767601967, "density_min_upper": 0.10516301018070785, "grid_min_lower": 0.10516301018070785, "density_abs_upper": 11.808295083228968, "phi_derivative_upper": 27.808109998603232, "psi_derivative_upper": 56.20374196561466, "mix_derivative_upper": 325.64668841496325, "high_mix_upper": 285.5714934722486, "high_amplitude_upper": 1.3866717237725774, "grid_error_upper": 5.600038830358227e-102}}
+{"degree": 15, "block": "00", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1", "node_x": 1.0, "l2_lower": "6.5002044265664E-1", "l2_upper": "6.5002044265665E-1", "density_min_lower": "-1.2176830387600E+0", "density_min_upper": "3.1971351258565E-1", "grid_min_lower": "3.1971351258564E-1", "density_abs_upper": "1.1705655355258E+1", "phi_derivative_upper": "2.9469546691137E+1", "psi_derivative_upper": "6.8923832594983E+1", "mix_derivative_upper": "4.4412468180661E+2", "high_mix_upper": "4.2037838708648E+2", "high_amplitude_upper": "1.9580811524532E+0", "grid_error_upper": "1.2854207024100E-101"}
+::orx:: {"row": "jacobi_regularity", "m": {"degree": 15, "block": "00", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1", "node_x": 1.0, "l2_lower": 0.6500204426566436, "l2_upper": 0.6500204426566436, "density_min_lower": -1.217683038759972, "density_min_upper": 0.31971351258564495, "grid_min_lower": 0.31971351258564495, "density_abs_upper": 11.705655355257123, "phi_derivative_upper": 29.4695466911368, "psi_derivative_upper": 68.92383259498268, "mix_derivative_upper": 444.1246818066066, "high_mix_upper": 420.3783870864769, "high_amplitude_upper": 1.9580811524531192, "grid_error_upper": 1.2854207024099018e-101}}
+Certifying Jacobi regularity at n=31, block=00.
+::orx:: {"step": 88}
+::orx:: {"step": 96}
+::orx:: {"step": 104}
+::orx:: {"step": 112}
+::orx:: {"step": 120}
+::orx:: {"step": 128}
+::orx:: {"step": 136}
+::orx:: {"step": 144}
+::orx:: {"step": 152}
+::orx:: {"step": 160}
+::orx:: {"step": 168}
+::orx:: {"step": 176}
+::orx:: {"step": 184}
+::orx:: {"step": 192}
+::orx:: {"step": 200}
+::orx:: {"step": 208}
+::orx:: {"step": 216}
+::orx:: {"step": 224}
+::orx:: {"step": 232}
+::orx:: {"step": 240}
+::orx:: {"step": 248}
+::orx:: {"step": 256}
+::orx:: {"step": 264}
+::orx:: {"step": 272}
+::orx:: {"step": 280}
+::orx:: {"step": 288}
+::orx:: {"step": 296}
+::orx:: {"step": 304}
+::orx:: {"step": 312}
+::orx:: {"step": 320}
+::orx:: {"step": 328}
+::orx:: {"step": 336}
+{"degree": 31, "block": "00", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1/2", "node_x": 0.5, "l2_lower": "4.0356595410245E-1", "l2_upper": "4.0356595410246E-1", "density_min_lower": "-1.7940204121522E+0", "density_min_upper": "1.0494431734516E-1", "grid_min_lower": "1.0494431734515E-1", "density_abs_upper": "1.2144296441919E+1", "phi_derivative_upper": "3.7665086432638E+1", "psi_derivative_upper": "8.3868656255190E+1", "mix_derivative_upper": "1.0336215036947E+3", "high_mix_upper": "7.0874198851690E+2", "high_amplitude_upper": "3.6898550357287E-1", "grid_error_upper": "3.6330731937953E-72"}
+::orx:: {"row": "jacobi_regularity", "m": {"degree": 31, "block": "00", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1/2", "node_x": 0.5, "l2_lower": 0.40356595410245466, "l2_upper": 0.40356595410245466, "density_min_lower": -1.7940204121521368, "density_min_upper": 0.10494431734515068, "grid_min_lower": 0.10494431734515068, "density_abs_upper": 12.144296441918817, "phi_derivative_upper": 37.66508643263718, "psi_derivative_upper": 83.86865625518921, "mix_derivative_upper": 1033.6215036946483, "high_mix_upper": 708.7419885168985, "high_amplitude_upper": 0.3689855035728601, "grid_error_upper": 3.633073193795264e-72}}
+{"degree": 31, "block": "00", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1", "node_x": 1.0, "l2_lower": "6.5001561195403E-1", "l2_upper": "6.5001561195404E-1", "density_min_lower": "-6.0233795354283E+0", "density_min_upper": "3.2180255788751E-1", "grid_min_lower": "3.2180255788750E-1", "density_abs_upper": "1.3317976515178E+1", "phi_derivative_upper": "6.7788996364035E+1", "psi_derivative_upper": "3.3830265760818E+2", "mix_derivative_upper": "4.3893990330893E+3", "high_mix_upper": "4.0415981143003E+3", "high_amplitude_upper": "2.3179906689936E+0", "grid_error_upper": "8.1876422479102E-72"}
+::orx:: {"row": "jacobi_regularity", "m": {"degree": 31, "block": "00", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1", "node_x": 1.0, "l2_lower": 0.6500156119540366, "l2_upper": 0.6500156119540366, "density_min_lower": -6.023379535428293, "density_min_upper": 0.3218025578875045, "grid_min_lower": 0.3218025578875045, "density_abs_upper": 13.317976515177234, "phi_derivative_upper": 67.78899636403436, "psi_derivative_upper": 338.3026576081767, "mix_derivative_upper": 4389.399033089287, "high_mix_upper": 4041.598114300266, "high_amplitude_upper": 2.3179906689935788, "grid_error_upper": 8.187642247910193e-72}}
+Certifying Jacobi regularity at n=47, block=00.
+::orx:: {"step": 344}
+::orx:: {"step": 352}
+::orx:: {"step": 360}
+::orx:: {"step": 368}
+::orx:: {"step": 376}
+::orx:: {"step": 384}
+::orx:: {"step": 392}
+::orx:: {"step": 400}
+::orx:: {"step": 408}
+::orx:: {"step": 416}
+::orx:: {"step": 424}
+::orx:: {"step": 432}
+::orx:: {"step": 440}
+::orx:: {"step": 448}
+::orx:: {"step": 456}
+::orx:: {"step": 464}
+::orx:: {"step": 472}
+::orx:: {"step": 480}
+::orx:: {"step": 488}
+::orx:: {"step": 496}
+::orx:: {"step": 504}
+::orx:: {"step": 512}
+::orx:: {"step": 520}
+::orx:: {"step": 528}
+::orx:: {"step": 536}
+::orx:: {"step": 544}
+::orx:: {"step": 552}
+::orx:: {"step": 560}
+::orx:: {"step": 568}
+::orx:: {"step": 576}
+::orx:: {"step": 584}
+::orx:: {"step": 592}
+::orx:: {"step": 600}
+::orx:: {"step": 608}
+::orx:: {"step": 616}
+::orx:: {"step": 624}
+::orx:: {"step": 632}
+::orx:: {"step": 640}
+::orx:: {"step": 648}
+::orx:: {"step": 656}
+::orx:: {"step": 664}
+::orx:: {"step": 672}
+::orx:: {"step": 680}
+::orx:: {"step": 688}
+::orx:: {"step": 696}
+::orx:: {"step": 704}
+::orx:: {"step": 712}
+::orx:: {"step": 720}
+::orx:: {"step": 728}
+::orx:: {"step": 736}
+::orx:: {"step": 744}
+::orx:: {"step": 752}
+::orx:: {"step": 760}
+::orx:: {"step": 768}
+::orx:: {"step": 776}
+::orx:: {"step": 784}
+::orx:: {"step": 792}
+::orx:: {"step": 800}
+::orx:: {"step": 808}
+::orx:: {"step": 816}
+::orx:: {"step": 824}
+::orx:: {"step": 832}
+::orx:: {"step": 840}
+::orx:: {"step": 848}
+::orx:: {"step": 856}
+::orx:: {"step": 864}
+::orx:: {"step": 872}
+::orx:: {"step": 880}
+::orx:: {"step": 888}
+::orx:: {"step": 896}
+::orx:: {"step": 904}
+::orx:: {"step": 912}
+{"degree": 47, "block": "00", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1/2", "node_x": 0.5, "l2_lower": "4.0356594938424E-1", "l2_upper": "4.0356594938425E-1", "density_min_lower": "-2.0957962456875E+0", "density_min_upper": "1.0494843872318E-1", "grid_min_lower": "1.0494843872317E-1", "density_abs_upper": "1.2162794363314E+1", "phi_derivative_upper": "3.8512778850942E+1", "psi_derivative_upper": "1.0233488095134E+2", "mix_derivative_upper": "1.3678033928873E+3", "high_mix_upper": "6.4324179486728E+2", "high_amplitude_upper": "1.1776066510497E-1", "grid_error_upper": "1.2897390150489E-38"}
+::orx:: {"row": "jacobi_regularity", "m": {"degree": 47, "block": "00", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1/2", "node_x": 0.5, "l2_lower": 0.4035659493842417, "l2_upper": 0.4035659493842417, "density_min_lower": -2.095796245687435, "density_min_upper": 0.10494843872317869, "grid_min_lower": 0.10494843872317869, "density_abs_upper": 12.16279436331303, "phi_derivative_upper": 38.51277885094152, "psi_derivative_upper": 102.33488095133774, "mix_derivative_upper": 1367.803392887291, "high_mix_upper": 643.2417948672725, "high_amplitude_upper": 0.11776066510496125, "grid_error_upper": 1.2897390150488692e-38}}
+{"degree": 47, "block": "00", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1", "node_x": 1.0, "l2_lower": "6.5001664960312E-1", "l2_upper": "6.5001664960313E-1", "density_min_lower": "-2.2677377490132E+1", "density_min_upper": "3.2180585685628E-1", "grid_min_lower": "3.2180585685627E-1", "density_abs_upper": "1.5336025302150E+1", "phi_derivative_upper": "9.6142612013534E+1", "psi_derivative_upper": "1.3758051221938E+3", "mix_derivative_upper": "1.6079420310637E+4", "high_mix_upper": "1.4444222286947E+4", "high_amplitude_upper": "3.7234627423201E+0", "grid_error_upper": "2.8897190037712E-38"}
+::orx:: {"row": "jacobi_regularity", "m": {"degree": 47, "block": "00", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1", "node_x": 1.0, "l2_lower": 0.6500166496031267, "l2_upper": 0.6500166496031267, "density_min_lower": -22.67737749013184, "density_min_upper": 0.32180585685627494, "grid_min_lower": 0.32180585685627494, "density_abs_upper": 15.33602530214993, "phi_derivative_upper": 96.14261201353331, "psi_derivative_upper": 1375.805122193706, "mix_derivative_upper": 16079.42031063631, "high_mix_upper": 14444.222286946988, "high_amplitude_upper": 3.723462742320066, "grid_error_upper": 2.889719003771147e-38}}
+Certifying Jacobi regularity at n=7, block=01.
+::orx:: {"step": 920}
+::orx:: {"step": 928}
+{"degree": 7, "block": "01", "minimum_node": "12/32,32/32", "on_boundary": 1, "node": "1/2", "node_x": 0.5, "l2_lower": "7.7555088552980E-1", "l2_upper": "7.7555088552981E-1", "density_min_lower": "-9.9289382872965E-1", "density_min_upper": "-9.3864367531912E-2", "grid_min_lower": "-9.3864367531913E-2", "density_abs_upper": "1.5028776670985E+1", "phi_derivative_upper": "2.2942871793335E+1", "psi_derivative_upper": "3.4595013723321E+1", "mix_derivative_upper": "4.8564036319988E+1", "high_mix_upper": "4.3438313471989E+1", "high_amplitude_upper": "7.2419107607256E+0", "grid_error_upper": "2.6901172205533E-113"}
+::orx:: {"row": "jacobi_regularity", "m": {"degree": 7, "block": "01", "minimum_node": "12/32,32/32", "on_boundary": 1, "node": "1/2", "node_x": 0.5, "l2_lower": 0.7755508855298097, "l2_upper": 0.7755508855298097, "density_min_lower": -0.9928938287296432, "density_min_upper": -0.093864367531912, "grid_min_lower": -0.093864367531912, "density_abs_upper": 15.0287766709844, "phi_derivative_upper": 22.942871793334252, "psi_derivative_upper": 34.59501372332054, "mix_derivative_upper": 48.564036319987395, "high_mix_upper": 43.43831347198868, "high_amplitude_upper": 7.2419107607255375, "grid_error_upper": 2.6901172205532196e-113}}
+{"degree": 7, "block": "01", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1", "node_x": 1.0, "l2_lower": "1.2368176448058E+0", "l2_upper": "1.2368176448059E+0", "density_min_lower": "-7.7410206660586E-1", "density_min_upper": "1.6401100093525E-2", "grid_min_lower": "1.6401100093524E-2", "density_abs_upper": "1.4411270377765E+1", "phi_derivative_upper": "2.2130950537727E+1", "psi_derivative_upper": "2.8461252131034E+1", "mix_derivative_upper": "6.3427807027938E+1", "high_mix_upper": "6.0033405364493E+1", "high_amplitude_upper": "5.4881379590023E+0", "grid_error_upper": "6.1887616501258E-113"}
+::orx:: {"row": "jacobi_regularity", "m": {"degree": 7, "block": "01", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1", "node_x": 1.0, "l2_lower": 1.236817644805868, "l2_upper": 1.236817644805868, "density_min_lower": -0.7741020666058549, "density_min_upper": 0.01640110009352472, "grid_min_lower": 0.01640110009352472, "density_abs_upper": 14.411270377764577, "phi_derivative_upper": 22.13095053772636, "psi_derivative_upper": 28.461252131033937, "mix_derivative_upper": 63.42780702793784, "high_mix_upper": 60.033405364492516, "high_amplitude_upper": 5.488137959002215, "grid_error_upper": 6.18876165012576e-113}}
+Certifying Jacobi regularity at n=15, block=01.
+::orx:: {"step": 936}
+::orx:: {"step": 944}
+::orx:: {"step": 952}
+::orx:: {"step": 960}
+::orx:: {"step": 968}
+::orx:: {"step": 976}
+::orx:: {"step": 984}
+::orx:: {"step": 992}
+{"degree": 15, "block": "01", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1/2", "node_x": 0.5, "l2_lower": "7.7513988756260E-1", "l2_upper": "7.7513988756261E-1", "density_min_lower": "-1.4208801366002E+0", "density_min_upper": "4.9280137540505E-2", "grid_min_lower": "4.9280137540504E-2", "density_abs_upper": "1.6303594645185E+1", "phi_derivative_upper": "3.5833807877270E+1", "psi_derivative_upper": "5.8256449667732E+1", "mix_derivative_upper": "3.1805576662671E+2", "high_mix_upper": "2.7178967417661E+2", "high_amplitude_upper": "1.3133506598461E+0", "grid_error_upper": "1.4992103954417E-100"}
+::orx:: {"row": "jacobi_regularity", "m": {"degree": 15, "block": "01", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1/2", "node_x": 0.5, "l2_lower": 0.7751398875626083, "l2_upper": 0.7751398875626083, "density_min_lower": -1.4208801366001242, "density_min_upper": 0.049280137540504976, "grid_min_lower": 0.049280137540504976, "density_abs_upper": 16.303594645184408, "phi_derivative_upper": 35.833807877269166, "psi_derivative_upper": 58.256449667731104, "mix_derivative_upper": 318.0557666267015, "high_mix_upper": 271.7896741766005, "high_amplitude_upper": 1.3133506598460956, "grid_error_upper": 1.499210395441617e-100}}
+{"degree": 15, "block": "01", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1", "node_x": 1.0, "l2_lower": "1.2386076037025E+0", "l2_upper": "1.2386076037026E+0", "density_min_lower": "-2.2728905528434E+0", "density_min_upper": "2.4887140167371E-1", "grid_min_lower": "2.4887140167370E-1", "density_abs_upper": "1.7646961898467E+1", "phi_derivative_upper": "5.8007709500414E+1", "psi_derivative_upper": "1.0338505558868E+2", "mix_derivative_upper": "7.8729165586016E+2", "high_mix_upper": "7.4296668034422E+2", "high_amplitude_upper": "3.6174421395474E+0", "grid_error_upper": "3.4412548518803E-100"}
+::orx:: {"row": "jacobi_regularity", "m": {"degree": 15, "block": "01", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1", "node_x": 1.0, "l2_lower": 1.238607603702531, "l2_upper": 1.238607603702531, "density_min_lower": -2.2728905528433105, "density_min_upper": 0.24887140167370875, "grid_min_lower": 0.24887140167370875, "density_abs_upper": 17.64696189846659, "phi_derivative_upper": 58.00770950041349, "psi_derivative_upper": 103.38505558867575, "mix_derivative_upper": 787.2916558601597, "high_mix_upper": 742.9666803442199, "high_amplitude_upper": 3.6174421395473577, "grid_error_upper": 3.4412548518802227e-100}}
+Certifying Jacobi regularity at n=31, block=01.
+::orx:: {"step": 1000}
+::orx:: {"step": 1008}
+::orx:: {"step": 1016}
+::orx:: {"step": 1024}
+::orx:: {"step": 1032}
+::orx:: {"step": 1040}
+::orx:: {"step": 1048}
+::orx:: {"step": 1056}
+::orx:: {"step": 1064}
+::orx:: {"step": 1072}
+::orx:: {"step": 1080}
+::orx:: {"step": 1088}
+::orx:: {"step": 1096}
+::orx:: {"step": 1104}
+::orx:: {"step": 1112}
+::orx:: {"step": 1120}
+::orx:: {"step": 1128}
+::orx:: {"step": 1136}
+::orx:: {"step": 1144}
+::orx:: {"step": 1152}
+::orx:: {"step": 1160}
+::orx:: {"step": 1168}
+::orx:: {"step": 1176}
+::orx:: {"step": 1184}
+::orx:: {"step": 1192}
+::orx:: {"step": 1200}
+::orx:: {"step": 1208}
+::orx:: {"step": 1216}
+::orx:: {"step": 1224}
+::orx:: {"step": 1232}
+::orx:: {"step": 1240}
+::orx:: {"step": 1248}
+{"degree": 31, "block": "01", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1/2", "node_x": 0.5, "l2_lower": "7.7513989244544E-1", "l2_upper": "7.7513989244545E-1", "density_min_lower": "-1.8237179305701E+0", "density_min_upper": "4.8479313822623E-2", "grid_min_lower": "4.8479313822622E-2", "density_abs_upper": "1.6563081657490E+1", "phi_derivative_upper": "4.3289928770509E+1", "psi_derivative_upper": "7.6530694870620E+1", "mix_derivative_upper": "8.3616675344918E+2", "high_mix_upper": "5.1633209090532E+2", "high_amplitude_upper": "2.7414821341468E-1", "grid_error_upper": "2.0189506748377E-70"}
+::orx:: {"row": "jacobi_regularity", "m": {"degree": 31, "block": "01", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1/2", "node_x": 0.5, "l2_lower": 0.775139892445449, "l2_upper": 0.775139892445449, "density_min_lower": -1.8237179305700084, "density_min_upper": 0.04847931382262256, "grid_min_lower": 0.04847931382262256, "density_abs_upper": 16.563081657489327, "phi_derivative_upper": 43.28992877050886, "psi_derivative_upper": 76.53069487061953, "mix_derivative_upper": 836.166753449173, "high_mix_upper": 516.3320909053172, "high_amplitude_upper": 0.27414821341467693, "grid_error_upper": 2.018950674837654e-70}}
+{"degree": 31, "block": "01", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1", "node_x": 1.0, "l2_lower": "1.2386033008828E+0", "l2_upper": "1.2386033008829E+0", "density_min_lower": "-7.6333365815771E+0", "density_min_upper": "2.7621698997145E-1", "grid_min_lower": "2.7621698997144E-1", "density_abs_upper": "1.9535607413007E+1", "phi_derivative_upper": "1.0646777252297E+2", "psi_derivative_upper": "3.9974365605614E+2", "mix_derivative_upper": "5.6557370770533E+3", "high_mix_upper": "4.9812728430288E+3", "high_amplitude_upper": "2.7290207602257E+0", "grid_error_upper": "4.5499897634816E-70"}
+::orx:: {"row": "jacobi_regularity", "m": {"degree": 31, "block": "01", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1", "node_x": 1.0, "l2_lower": 1.238603300882809, "l2_upper": 1.238603300882809, "density_min_lower": -7.633336581577052, "density_min_upper": 0.2762169899714455, "grid_min_lower": 0.2762169899714455, "density_abs_upper": 19.535607413006208, "phi_derivative_upper": 106.4677725229644, "psi_derivative_upper": 399.74365605613946, "mix_derivative_upper": 5655.737077053278, "high_mix_upper": 4981.272843028709, "high_amplitude_upper": 2.729020760225633, "grid_error_upper": 4.549989763481522e-70}}
+Certifying Jacobi regularity at n=47, block=01.
+::orx:: {"step": 1256}
+::orx:: {"step": 1264}
+::orx:: {"step": 1272}
+::orx:: {"step": 1280}
+::orx:: {"step": 1288}
+::orx:: {"step": 1296}
+::orx:: {"step": 1304}
+::orx:: {"step": 1312}
+::orx:: {"step": 1320}
+::orx:: {"step": 1328}
+::orx:: {"step": 1336}
+::orx:: {"step": 1344}
+::orx:: {"step": 1352}
+::orx:: {"step": 1360}
+::orx:: {"step": 1368}
+::orx:: {"step": 1376}
+::orx:: {"step": 1384}
+::orx:: {"step": 1392}
+::orx:: {"step": 1400}
+::orx:: {"step": 1408}
+::orx:: {"step": 1416}
+::orx:: {"step": 1424}
+::orx:: {"step": 1432}
+::orx:: {"step": 1440}
+::orx:: {"step": 1448}
+::orx:: {"step": 1456}
+::orx:: {"step": 1464}
+::orx:: {"step": 1472}
+::orx:: {"step": 1480}
+::orx:: {"step": 1488}
+::orx:: {"step": 1496}
+::orx:: {"step": 1504}
+::orx:: {"step": 1512}
+::orx:: {"step": 1520}
+::orx:: {"step": 1528}
+::orx:: {"step": 1536}
+::orx:: {"step": 1544}
+::orx:: {"step": 1552}
+::orx:: {"step": 1560}
+::orx:: {"step": 1568}
+::orx:: {"step": 1576}
+::orx:: {"step": 1584}
+::orx:: {"step": 1592}
+::orx:: {"step": 1600}
+::orx:: {"step": 1608}
+::orx:: {"step": 1616}
+::orx:: {"step": 1624}
+::orx:: {"step": 1632}
+::orx:: {"step": 1640}
+::orx:: {"step": 1648}
+::orx:: {"step": 1656}
+::orx:: {"step": 1664}
+::orx:: {"step": 1672}
+::orx:: {"step": 1680}
+::orx:: {"step": 1688}
+::orx:: {"step": 1696}
+::orx:: {"step": 1704}
+::orx:: {"step": 1712}
+::orx:: {"step": 1720}
+::orx:: {"step": 1728}
+::orx:: {"step": 1736}
+::orx:: {"step": 1744}
+::orx:: {"step": 1752}
+::orx:: {"step": 1760}
+::orx:: {"step": 1768}
+::orx:: {"step": 1776}
+::orx:: {"step": 1784}
+::orx:: {"step": 1792}
+::orx:: {"step": 1800}
+::orx:: {"step": 1808}
+::orx:: {"step": 1816}
+::orx:: {"step": 1824}
+{"degree": 47, "block": "01", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1/2", "node_x": 0.5, "l2_lower": "7.7513989225243E-1", "l2_upper": "7.7513989225244E-1", "density_min_lower": "-1.9055246646405E+0", "density_min_upper": "4.8516951208840E-2", "grid_min_lower": "4.8516951208839E-2", "density_abs_upper": "1.6569589499967E+1", "phi_derivative_upper": "4.3699628312740E+1", "psi_derivative_upper": "8.1359035101614E+1", "mix_derivative_upper": "9.6485337568752E+2", "high_mix_upper": "3.2019287399566E+2", "high_amplitude_upper": "4.9793758554961E-2", "grid_error_upper": "1.0881712318399E-36"}
+::orx:: {"row": "jacobi_regularity", "m": {"degree": 47, "block": "01", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1/2", "node_x": 0.5, "l2_lower": 0.7751398922524314, "l2_upper": 0.7751398922524314, "density_min_lower": -1.9055246646404296, "density_min_upper": 0.04851695120883909, "grid_min_lower": 0.04851695120883909, "density_abs_upper": 16.569589499966973, "phi_derivative_upper": 43.69962831273969, "psi_derivative_upper": 81.3590351016135, "mix_derivative_upper": 964.8533756875132, "high_mix_upper": 320.1928739956587, "high_amplitude_upper": 0.04979375855496045, "grid_error_upper": 1.0881712318398031e-36}}
+{"degree": 47, "block": "01", "minimum_node": "0/32,32/32", "on_boundary": 1, "node": "1", "node_x": 1.0, "l2_lower": "1.2386037811118E+0", "l2_upper": "1.2386037811119E+0", "density_min_lower": "-2.5878115411574E+1", "density_min_upper": "-1.5289566447793E+0", "grid_min_lower": "-1.5289566447794E+0", "density_abs_upper": "2.1508786432872E+1", "phi_derivative_upper": "1.3430981968039E+2", "psi_derivative_upper": "1.4240363413945E+3", "mix_derivative_upper": "1.7265492413279E+4", "high_mix_upper": "1.4683850369734E+4", "high_amplitude_upper": "3.7494825941367E+0", "grid_error_upper": "2.4380972051818E-36"}
+::orx:: {"row": "jacobi_regularity", "m": {"degree": 47, "block": "01", "minimum_node": "0/32,32/32", "on_boundary": 1, "node": "1", "node_x": 1.0, "l2_lower": 1.2386037811118644, "l2_upper": 1.2386037811118644, "density_min_lower": -25.87811541157302, "density_min_upper": -1.5289566447793388, "grid_min_lower": -1.5289566447793388, "density_abs_upper": 21.50878643287181, "phi_derivative_upper": 134.30981968038168, "psi_derivative_upper": 1424.036341394414, "mix_derivative_upper": 17265.492413278524, "high_mix_upper": 14683.850369733109, "high_amplitude_upper": 3.7494825941366803, "grid_error_upper": 2.438097205181771e-36}}
+Certifying Jacobi regularity at n=7, block=10.
+::orx:: {"step": 1832}
+::orx:: {"step": 1840}
+{"degree": 7, "block": "10", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1/2", "node_x": 0.5, "l2_lower": "6.3143927738281E-1", "l2_upper": "6.3143927738282E-1", "density_min_lower": "-8.2109340424165E-1", "density_min_upper": "7.2397934067901E-2", "grid_min_lower": "7.2397934067900E-2", "density_abs_upper": "1.3913455786538E+1", "phi_derivative_upper": "1.7466027619839E+1", "psi_derivative_upper": "3.9717418031973E+1", "mix_derivative_upper": "4.6498243989640E+1", "high_mix_upper": "4.2140552219925E+1", "high_amplitude_upper": "7.4778822948879E+0", "grid_error_upper": "2.0923133937637E-113"}
+::orx:: {"row": "jacobi_regularity", "m": {"degree": 7, "block": "10", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1/2", "node_x": 0.5, "l2_lower": 0.6314392773828197, "l2_upper": 0.6314392773828197, "density_min_lower": -0.8210934042416451, "density_min_upper": 0.07239793406790097, "grid_min_lower": 0.07239793406790097, "density_abs_upper": 13.913455786537702, "phi_derivative_upper": 17.466027619838233, "psi_derivative_upper": 39.71741803197272, "mix_derivative_upper": 46.49824398963932, "high_mix_upper": 42.14055221992452, "high_amplitude_upper": 7.477882294887877, "grid_error_upper": 2.0923133937636153e-113}}
+{"degree": 7, "block": "10", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1", "node_x": 1.0, "l2_lower": "9.4864292723731E-1", "l2_upper": "9.4864292723732E-1", "density_min_lower": "-5.8115569650102E-1", "density_min_upper": "1.7986452212400E-1", "grid_min_lower": "1.7986452212399E-1", "density_abs_upper": "1.3337034856563E+1", "phi_derivative_upper": "1.4890238881603E+1", "psi_derivative_upper": "3.3815055110399E+1", "mix_derivative_upper": "4.9912526674141E+1", "high_mix_upper": "4.6588905835946E+1", "high_amplitude_upper": "5.6964141412912E+0", "grid_error_upper": "4.8134812834312E-113"}
+::orx:: {"row": "jacobi_regularity", "m": {"degree": 7, "block": "10", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1", "node_x": 1.0, "l2_lower": 0.9486429272373137, "l2_upper": 0.9486429272373137, "density_min_lower": -0.5811556965010182, "density_min_upper": 0.1798645221239989, "grid_min_lower": 0.1798645221239989, "density_abs_upper": 13.337034856562292, "phi_derivative_upper": 14.89023888160247, "psi_derivative_upper": 33.815055110398625, "mix_derivative_upper": 49.91252667414098, "high_mix_upper": 46.588905835945475, "high_amplitude_upper": 5.696414141291165, "grid_error_upper": 4.8134812834311464e-113}}
+Certifying Jacobi regularity at n=15, block=10.
+::orx:: {"step": 1848}
+::orx:: {"step": 1856}
+::orx:: {"step": 1864}
+::orx:: {"step": 1872}
+::orx:: {"step": 1880}
+::orx:: {"step": 1888}
+::orx:: {"step": 1896}
+::orx:: {"step": 1904}
+{"degree": 15, "block": "10", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1/2", "node_x": 0.5, "l2_lower": "6.3162041530595E-1", "l2_upper": "6.3162041530596E-1", "density_min_lower": "-1.4901954373718E+0", "density_min_upper": "7.3692979566961E-2", "grid_min_lower": "7.3692979566960E-2", "density_abs_upper": "1.5516255897025E+1", "phi_derivative_upper": "2.8637684590700E+1", "psi_derivative_upper": "7.1451174093380E+1", "mix_derivative_upper": "3.1338498369074E+2", "high_mix_upper": "2.6846583425293E+2", "high_amplitude_upper": "1.6163035309380E+0", "grid_error_upper": "1.1660525297880E-100"}
+::orx:: {"row": "jacobi_regularity", "m": {"degree": 15, "block": "10", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1/2", "node_x": 0.5, "l2_lower": 0.6316204153059549, "l2_upper": 0.6316204153059549, "density_min_lower": -1.4901954373717747, "density_min_upper": 0.07369297956696017, "grid_min_lower": 0.07369297956696017, "density_abs_upper": 15.516255897024374, "phi_derivative_upper": 28.637684590699145, "psi_derivative_upper": 71.45117409337989, "mix_derivative_upper": 313.384983690732, "high_mix_upper": 268.4658342529241, "high_amplitude_upper": 1.6163035309379745, "grid_error_upper": 1.1660525297879243e-100}}
+{"degree": 15, "block": "10", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1", "node_x": 1.0, "l2_lower": "9.4949623033117E-1", "l2_upper": "9.4949623033118E-1", "density_min_lower": "-2.4471417857962E+0", "density_min_upper": "2.5585390573518E-1", "grid_min_lower": "2.5585390573517E-1", "density_abs_upper": "1.6651127467147E+1", "phi_derivative_upper": "4.1483491293082E+1", "psi_derivative_upper": "1.3150823296493E+2", "mix_derivative_upper": "6.8853700130364E+2", "high_mix_upper": "6.5485650886751E+2", "high_amplitude_upper": "3.9151415047291E+0", "grid_error_upper": "2.6765315514624E-100"}
+::orx:: {"row": "jacobi_regularity", "m": {"degree": 15, "block": "10", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1", "node_x": 1.0, "l2_lower": 0.949496230331177, "l2_upper": 0.949496230331177, "density_min_lower": -2.4471417857961852, "density_min_upper": 0.25585390573517436, "grid_min_lower": 0.25585390573517436, "density_abs_upper": 16.651127467146047, "phi_derivative_upper": 41.48349129308164, "psi_derivative_upper": 131.50823296492538, "mix_derivative_upper": 688.5370013036354, "high_mix_upper": 654.8565088675031, "high_amplitude_upper": 3.9151415047290077, "grid_error_upper": 2.6765315514623956e-100}}
+Certifying Jacobi regularity at n=31, block=10.
+::orx:: {"step": 1912}
+::orx:: {"step": 1920}
+::orx:: {"step": 1928}
+::orx:: {"step": 1936}
+::orx:: {"step": 1944}
+::orx:: {"step": 1952}
+::orx:: {"step": 1960}
+::orx:: {"step": 1968}
+::orx:: {"step": 1976}
+::orx:: {"step": 1984}
+::orx:: {"step": 1992}
+::orx:: {"step": 2000}
+::orx:: {"step": 2008}
+::orx:: {"step": 2016}
+::orx:: {"step": 2024}
+::orx:: {"step": 2032}
+::orx:: {"step": 2040}
+::orx:: {"step": 2048}
+::orx:: {"step": 2056}
+::orx:: {"step": 2064}
+::orx:: {"step": 2072}
+::orx:: {"step": 2080}
+::orx:: {"step": 2088}
+::orx:: {"step": 2096}
+::orx:: {"step": 2104}
+::orx:: {"step": 2112}
+::orx:: {"step": 2120}
+::orx:: {"step": 2128}
+::orx:: {"step": 2136}
+::orx:: {"step": 2144}
+::orx:: {"step": 2152}
+::orx:: {"step": 2160}
+{"degree": 31, "block": "10", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1/2", "node_x": 0.5, "l2_lower": "6.3161935487974E-1", "l2_upper": "6.3161935487975E-1", "density_min_lower": "-2.1974003070016E+0", "density_min_upper": "7.3392920259306E-2", "grid_min_lower": "7.3392920259305E-2", "density_abs_upper": "1.5851488441694E+1", "phi_derivative_upper": "3.7539388750518E+1", "psi_derivative_upper": "1.0779137779418E+2", "mix_derivative_upper": "9.7989518661916E+2", "high_mix_upper": "6.7137960715676E+2", "high_amplitude_upper": "4.2613291458397E-1", "grid_error_upper": "1.5702949693182E-70"}
+::orx:: {"row": "jacobi_regularity", "m": {"degree": 31, "block": "10", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1/2", "node_x": 0.5, "l2_lower": 0.6316193548797477, "l2_upper": 0.6316193548797477, "density_min_lower": -2.1974003070015455, "density_min_upper": 0.07339292025930555, "grid_min_lower": 0.07339292025930555, "density_abs_upper": 15.851488441693881, "phi_derivative_upper": 37.539388750517716, "psi_derivative_upper": 107.79137779417674, "mix_derivative_upper": 979.8951866191574, "high_mix_upper": 671.3796071567594, "high_amplitude_upper": 0.4261329145839698, "grid_error_upper": 1.5702949693181754e-70}}
+{"degree": 31, "block": "10", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1", "node_x": 1.0, "l2_lower": "9.4947301861039E-1", "l2_upper": "9.4947301861040E-1", "density_min_lower": "-1.5456386484471E+1", "density_min_upper": "2.5891718335456E-1", "grid_min_lower": "2.5891718335455E-1", "density_abs_upper": "2.0802980451224E+1", "phi_derivative_upper": "9.8008857536429E+1", "psi_derivative_upper": "9.0777057720440E+2", "mix_derivative_upper": "7.1405037453415E+3", "high_mix_upper": "6.6321606500505E+3", "high_amplitude_upper": "5.9669539673370E+0", "grid_error_upper": "3.5388809271523E-70"}
+::orx:: {"row": "jacobi_regularity", "m": {"degree": 31, "block": "10", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1", "node_x": 1.0, "l2_lower": 0.9494730186103902, "l2_upper": 0.9494730186103902, "density_min_lower": -15.45638648447082, "density_min_upper": 0.2589171833545562, "grid_min_lower": 0.2589171833545562, "density_abs_upper": 20.802980451223444, "phi_derivative_upper": 98.00885753642818, "psi_derivative_upper": 907.7705772043957, "mix_derivative_upper": 7140.503745341406, "high_mix_upper": 6632.160650050487, "high_amplitude_upper": 5.966953967336964, "grid_error_upper": 3.538880927152295e-70}}
+Certifying Jacobi regularity at n=47, block=10.
+::orx:: {"step": 2168}
+::orx:: {"step": 2176}
+::orx:: {"step": 2184}
+::orx:: {"step": 2192}
+::orx:: {"step": 2200}
+::orx:: {"step": 2208}
+::orx:: {"step": 2216}
+::orx:: {"step": 2224}
+::orx:: {"step": 2232}
+::orx:: {"step": 2240}
+::orx:: {"step": 2248}
+::orx:: {"step": 2256}
+::orx:: {"step": 2264}
+::orx:: {"step": 2272}
+::orx:: {"step": 2280}
+::orx:: {"step": 2288}
+::orx:: {"step": 2296}
+::orx:: {"step": 2304}
+::orx:: {"step": 2312}
+::orx:: {"step": 2320}
+::orx:: {"step": 2328}
+::orx:: {"step": 2336}
+::orx:: {"step": 2344}
+::orx:: {"step": 2352}
+::orx:: {"step": 2360}
+::orx:: {"step": 2368}
+::orx:: {"step": 2376}
+::orx:: {"step": 2384}
+::orx:: {"step": 2392}
+::orx:: {"step": 2400}
+::orx:: {"step": 2408}
+::orx:: {"step": 2416}
+::orx:: {"step": 2424}
+::orx:: {"step": 2432}
+::orx:: {"step": 2440}
+::orx:: {"step": 2448}
+::orx:: {"step": 2456}
+::orx:: {"step": 2464}
+::orx:: {"step": 2472}
+::orx:: {"step": 2480}
+::orx:: {"step": 2488}
+::orx:: {"step": 2496}
+::orx:: {"step": 2504}
+::orx:: {"step": 2512}
+::orx:: {"step": 2520}
+::orx:: {"step": 2528}
+::orx:: {"step": 2536}
+::orx:: {"step": 2544}
+::orx:: {"step": 2552}
+::orx:: {"step": 2560}
+::orx:: {"step": 2568}
+::orx:: {"step": 2576}
+::orx:: {"step": 2584}
+::orx:: {"step": 2592}
+::orx:: {"step": 2600}
+::orx:: {"step": 2608}
+::orx:: {"step": 2616}
+::orx:: {"step": 2624}
+::orx:: {"step": 2632}
+::orx:: {"step": 2640}
+::orx:: {"step": 2648}
+::orx:: {"step": 2656}
+::orx:: {"step": 2664}
+::orx:: {"step": 2672}
+::orx:: {"step": 2680}
+::orx:: {"step": 2688}
+::orx:: {"step": 2696}
+::orx:: {"step": 2704}
+::orx:: {"step": 2712}
+::orx:: {"step": 2720}
+::orx:: {"step": 2728}
+::orx:: {"step": 2736}
+{"degree": 47, "block": "10", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1/2", "node_x": 0.5, "l2_lower": "6.3161932860129E-1", "l2_upper": "6.3161932860130E-1", "density_min_lower": "-2.9989884580329E+0", "density_min_upper": "7.3395511821424E-2", "grid_min_lower": "7.3395511821423E-2", "density_abs_upper": "1.5911609156613E+1", "phi_derivative_upper": "3.8677626829510E+1", "psi_derivative_upper": "1.5795494724117E+2", "mix_derivative_upper": "1.4918612540428E+3", "high_mix_upper": "8.2970065011374E+2", "high_amplitude_upper": "2.3503850718487E-1", "grid_error_upper": "8.4635540254207E-37"}
+::orx:: {"row": "jacobi_regularity", "m": {"degree": 47, "block": "10", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1/2", "node_x": 0.5, "l2_lower": 0.6316193286012988, "l2_upper": 0.6316193286012988, "density_min_lower": -2.9989884580328163, "density_min_upper": 0.07339551182142375, "grid_min_lower": 0.07339551182142375, "density_abs_upper": 15.911609156612602, "phi_derivative_upper": 38.67762682950947, "psi_derivative_upper": 157.9549472411619, "mix_derivative_upper": 1491.8612540427746, "high_mix_upper": 829.7006501137373, "high_amplitude_upper": 0.23503850718486008, "grid_error_upper": 8.46355402542069e-37}}
+{"degree": 47, "block": "10", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1", "node_x": 1.0, "l2_lower": "9.4952709261294E-1", "l2_upper": "9.4952709261295E-1", "density_min_lower": "-7.8344491678822E+1", "density_min_upper": "2.5891259793465E-1", "grid_min_lower": "2.5891259793464E-1", "density_abs_upper": "2.8949143161886E+1", "phi_derivative_upper": "1.6662047436691E+2", "psi_derivative_upper": "4.8639973993455E+3", "mix_derivative_upper": "3.6102232702712E+4", "high_mix_upper": "3.3994033653604E+4", "high_amplitude_upper": "1.3324986145828E+1", "grid_error_upper": "1.8962978262525E-36"}
+::orx:: {"row": "jacobi_regularity", "m": {"degree": 47, "block": "10", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1", "node_x": 1.0, "l2_lower": 0.9495270926129421, "l2_upper": 0.9495270926129421, "density_min_lower": -78.3444916788216, "density_min_upper": 0.25891259793464966, "grid_min_lower": 0.25891259793464966, "density_abs_upper": 28.949143161885104, "phi_derivative_upper": 166.62047436690523, "psi_derivative_upper": 4863.997399345494, "mix_derivative_upper": 36102.23270271124, "high_mix_upper": 33994.03365360324, "high_amplitude_upper": 13.324986145827989, "grid_error_upper": 1.8962978262524885e-36}}
+Certifying Jacobi regularity at n=7, block=11.
+::orx:: {"step": 2744}
+::orx:: {"step": 2752}
+{"degree": 7, "block": "11", "minimum_node": "5/32,32/32", "on_boundary": 1, "node": "1/2", "node_x": 0.5, "l2_lower": "1.2270675943239E+0", "l2_upper": "1.2270675943240E+0", "density_min_lower": "-1.2634085524590E+0", "density_min_upper": "-1.5068081202447E-1", "grid_min_lower": "-1.5068081202448E-1", "density_abs_upper": "1.9784815068922E+1", "phi_derivative_upper": "2.5019477302462E+1", "psi_derivative_upper": "4.6195098085346E+1", "mix_derivative_upper": "5.1344565475954E+1", "high_mix_upper": "4.5430001659296E+1", "high_amplitude_upper": "9.1163842647992E+0", "grid_error_upper": "2.6363148761422E-112"}
+::orx:: {"row": "jacobi_regularity", "m": {"degree": 7, "block": "11", "minimum_node": "5/32,32/32", "on_boundary": 1, "node": "1/2", "node_x": 0.5, "l2_lower": 1.2270675943239062, "l2_upper": 1.2270675943239062, "density_min_lower": -1.2634085524589558, "density_min_upper": -0.15068081202447656, "grid_min_lower": -0.15068081202447656, "density_abs_upper": 19.784815068921194, "phi_derivative_upper": 25.019477302461446, "psi_derivative_upper": 46.19509808534522, "mix_derivative_upper": 51.34456547595332, "high_mix_upper": 45.43000165929579, "high_amplitude_upper": 9.116384264799185, "grid_error_upper": 2.6363148761421555e-112}}
+{"degree": 7, "block": "11", "minimum_node": "30/32,32/32", "on_boundary": 1, "node": "1", "node_x": 1.0, "l2_lower": "1.8839763125761E+0", "l2_upper": "1.8839763125762E+0", "density_min_lower": "-1.2215912683751E+0", "density_min_upper": "-2.0353212958651E-1", "grid_min_lower": "-2.0353212958652E-1", "density_abs_upper": "1.9172540418029E+1", "phi_derivative_upper": "2.4653809807115E+1", "psi_derivative_upper": "4.0501975075351E+1", "mix_derivative_upper": "7.6320186058724E+1", "high_mix_upper": "7.2792660679042E+1", "high_amplitude_upper": "7.2064131138145E+0", "grid_error_upper": "6.0649864171233E-112"}
+::orx:: {"row": "jacobi_regularity", "m": {"degree": 7, "block": "11", "minimum_node": "30/32,32/32", "on_boundary": 1, "node": "1", "node_x": 1.0, "l2_lower": 1.883976312576133, "l2_upper": 1.883976312576133, "density_min_lower": -1.2215912683750232, "density_min_upper": -0.20353212958651123, "grid_min_lower": -0.20353212958651123, "density_abs_upper": 19.172540418028873, "phi_derivative_upper": 24.653809807114012, "psi_derivative_upper": 40.50197507535075, "mix_derivative_upper": 76.32018605872383, "high_mix_upper": 72.79266067904153, "high_amplitude_upper": 7.206413113814404, "grid_error_upper": 6.064986417123245e-112}}
+Certifying Jacobi regularity at n=15, block=11.
+::orx:: {"step": 2760}
+::orx:: {"step": 2768}
+::orx:: {"step": 2776}
+::orx:: {"step": 2784}
+::orx:: {"step": 2792}
+::orx:: {"step": 2800}
+::orx:: {"step": 2808}
+::orx:: {"step": 2816}
+{"degree": 15, "block": "11", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1/2", "node_x": 0.5, "l2_lower": "1.2269513660622E+0", "l2_upper": "1.2269513660623E+0", "density_min_lower": "-1.7952425741388E+0", "density_min_upper": "3.2989289895590E-2", "grid_min_lower": "3.2989289895589E-2", "density_abs_upper": "2.1499714959312E+1", "phi_derivative_upper": "3.9344556985399E+1", "psi_derivative_upper": "7.7662282312802E+1", "mix_derivative_upper": "3.5233231574743E+2", "high_mix_upper": "3.0258841925020E+2", "high_amplitude_upper": "1.7286025713018E+0", "grid_error_upper": "3.1483418304274E-99"}
+::orx:: {"row": "jacobi_regularity", "m": {"degree": 15, "block": "11", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1/2", "node_x": 0.5, "l2_lower": 1.22695136606226, "l2_upper": 1.22695136606226, "density_min_lower": -1.7952425741387859, "density_min_upper": 0.032989289895589115, "grid_min_lower": 0.032989289895589115, "density_abs_upper": 21.499714959311884, "phi_derivative_upper": 39.344556985398306, "psi_derivative_upper": 77.6622823128017, "mix_derivative_upper": 352.33231574742655, "high_mix_upper": 302.5884192501922, "high_amplitude_upper": 1.7286025713017352, "grid_error_upper": 3.1483418304273955e-99}}
+{"degree": 15, "block": "11", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1", "node_x": 1.0, "l2_lower": "1.8855368094560E+0", "l2_upper": "1.8855368094561E+0", "density_min_lower": "-3.5976723722526E+0", "density_min_upper": "1.7443149399570E-1", "grid_min_lower": "1.7443149399569E-1", "density_abs_upper": "2.4255241974933E+1", "phi_derivative_upper": "7.0415177238052E+1", "psi_derivative_upper": "1.7099947020184E+2", "mix_derivative_upper": "1.0364933123666E+3", "high_mix_upper": "9.8504138895336E+2", "high_amplitude_upper": "5.6796316271803E+0", "grid_error_upper": "7.2266351889485E-99"}
+::orx:: {"row": "jacobi_regularity", "m": {"degree": 15, "block": "11", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1", "node_x": 1.0, "l2_lower": 1.8855368094560327, "l2_upper": 1.8855368094560327, "density_min_lower": -3.597672372252501, "density_min_upper": 0.1744314939956933, "grid_min_lower": 0.1744314939956933, "density_abs_upper": 24.25524197493208, "phi_derivative_upper": 70.41517723805124, "psi_derivative_upper": 170.99947020183322, "mix_derivative_upper": 1036.4933123665796, "high_mix_upper": 985.0413889533593, "high_amplitude_upper": 5.679631627180205, "grid_error_upper": 7.226635188948467e-99}}
+Certifying Jacobi regularity at n=31, block=11.
+::orx:: {"step": 2824}
+::orx:: {"step": 2832}
+::orx:: {"step": 2840}
+::orx:: {"step": 2848}
+::orx:: {"step": 2856}
+::orx:: {"step": 2864}
+::orx:: {"step": 2872}
+::orx:: {"step": 2880}
+::orx:: {"step": 2888}
+::orx:: {"step": 2896}
+::orx:: {"step": 2904}
+::orx:: {"step": 2912}
+::orx:: {"step": 2920}
+::orx:: {"step": 2928}
+::orx:: {"step": 2936}
+::orx:: {"step": 2944}
+::orx:: {"step": 2952}
+::orx:: {"step": 2960}
+::orx:: {"step": 2968}
+::orx:: {"step": 2976}
+::orx:: {"step": 2984}
+::orx:: {"step": 2992}
+::orx:: {"step": 3000}
+::orx:: {"step": 3008}
+::orx:: {"step": 3016}
+::orx:: {"step": 3024}
+::orx:: {"step": 3032}
+::orx:: {"step": 3040}
+::orx:: {"step": 3048}
+::orx:: {"step": 3056}
+::orx:: {"step": 3064}
+::orx:: {"step": 3072}
+{"degree": 31, "block": "11", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1/2", "node_x": 0.5, "l2_lower": "1.2269512731100E+0", "l2_upper": "1.2269512731101E+0", "density_min_lower": "-2.2316488090408E+0", "density_min_upper": "3.0957874389489E-2", "grid_min_lower": "3.0957874389488E-2", "density_abs_upper": "2.1769041834659E+1", "phi_derivative_upper": "4.6484175154931E+1", "psi_derivative_upper": "9.8322652584604E+1", "mix_derivative_upper": "8.4050533391323E+2", "high_mix_upper": "4.8600072524583E+2", "high_amplitude_upper": "2.9234661673072E-1", "grid_error_upper": "8.7622459287955E-69"}
+::orx:: {"row": "jacobi_regularity", "m": {"degree": 31, "block": "11", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1/2", "node_x": 0.5, "l2_lower": 1.2269512731100616, "l2_upper": 1.2269512731100616, "density_min_lower": -2.2316488090407316, "density_min_upper": 0.030957874389488233, "grid_min_lower": 0.030957874389488233, "density_abs_upper": 21.769041834658466, "phi_derivative_upper": 46.48417515493079, "psi_derivative_upper": 98.32265258460329, "mix_derivative_upper": 840.5053339132235, "high_mix_upper": 486.0007252458225, "high_amplitude_upper": 0.29234661673071627, "grid_error_upper": 8.762245928795418e-69}}
+{"degree": 31, "block": "11", "minimum_node": "0/32,32/32", "on_boundary": 1, "node": "1", "node_x": 1.0, "l2_lower": "1.8855164400528E+0", "l2_upper": "1.8855164400529E+0", "density_min_lower": "-1.7081174925510E+1", "density_min_upper": "9.8220374956874E-2", "grid_min_lower": "9.8220374956873E-2", "density_abs_upper": "2.8557625755147E+1", "phi_derivative_upper": "1.3599883215106E+2", "psi_derivative_upper": "9.6348246707877E+2", "mix_derivative_upper": "8.2832192092677E+3", "high_mix_upper": "7.4453644744786E+3", "high_amplitude_upper": "6.3115303561703E+0", "grid_error_upper": "1.9746955573510E-68"}
+::orx:: {"row": "jacobi_regularity", "m": {"degree": 31, "block": "11", "minimum_node": "0/32,32/32", "on_boundary": 1, "node": "1", "node_x": 1.0, "l2_lower": 1.885516440052842, "l2_upper": 1.885516440052842, "density_min_lower": -17.081174925509124, "density_min_upper": 0.09822037495687336, "grid_min_lower": 0.09822037495687336, "density_abs_upper": 28.557625755146734, "phi_derivative_upper": 135.99883215105604, "psi_derivative_upper": 963.4824670787677, "mix_derivative_upper": 8283.219209267692, "high_mix_upper": 7445.36447447853, "high_amplitude_upper": 6.3115303561702065, "grid_error_upper": 1.9746955573509803e-68}}
+Certifying Jacobi regularity at n=47, block=11.
+::orx:: {"step": 3080}
+::orx:: {"step": 3088}
+::orx:: {"step": 3096}
+::orx:: {"step": 3104}
+::orx:: {"step": 3112}
+::orx:: {"step": 3120}
+::orx:: {"step": 3128}
+::orx:: {"step": 3136}
+::orx:: {"step": 3144}
+::orx:: {"step": 3152}
+::orx:: {"step": 3160}
+::orx:: {"step": 3168}
+::orx:: {"step": 3176}
+::orx:: {"step": 3184}
+::orx:: {"step": 3192}
+::orx:: {"step": 3200}
+::orx:: {"step": 3208}
+::orx:: {"step": 3216}
+::orx:: {"step": 3224}
+::orx:: {"step": 3232}
+::orx:: {"step": 3240}
+::orx:: {"step": 3248}
+::orx:: {"step": 3256}
+::orx:: {"step": 3264}
+::orx:: {"step": 3272}
+::orx:: {"step": 3280}
+::orx:: {"step": 3288}
+::orx:: {"step": 3296}
+::orx:: {"step": 3304}
+::orx:: {"step": 3312}
+::orx:: {"step": 3320}
+::orx:: {"step": 3328}
+::orx:: {"step": 3336}
+::orx:: {"step": 3344}
+::orx:: {"step": 3352}
+::orx:: {"step": 3360}
+::orx:: {"step": 3368}
+::orx:: {"step": 3376}
+::orx:: {"step": 3384}
+::orx:: {"step": 3392}
+::orx:: {"step": 3400}
+::orx:: {"step": 3408}
+::orx:: {"step": 3416}
+::orx:: {"step": 3424}
+::orx:: {"step": 3432}
+::orx:: {"step": 3440}
+::orx:: {"step": 3448}
+::orx:: {"step": 3456}
+::orx:: {"step": 3464}
+::orx:: {"step": 3472}
+::orx:: {"step": 3480}
+::orx:: {"step": 3488}
+::orx:: {"step": 3496}
+::orx:: {"step": 3504}
+::orx:: {"step": 3512}
+::orx:: {"step": 3520}
+::orx:: {"step": 3528}
+::orx:: {"step": 3536}
+::orx:: {"step": 3544}
+::orx:: {"step": 3552}
+::orx:: {"step": 3560}
+::orx:: {"step": 3568}
+::orx:: {"step": 3576}
+::orx:: {"step": 3584}
+::orx:: {"step": 3592}
+::orx:: {"step": 3600}
+::orx:: {"step": 3608}
+::orx:: {"step": 3616}
+::orx:: {"step": 3624}
+::orx:: {"step": 3632}
+::orx:: {"step": 3640}
+::orx:: {"step": 3648}
+{"degree": 47, "block": "11", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1/2", "node_x": 0.5, "l2_lower": "1.2269512719776E+0", "l2_upper": "1.2269512719777E+0", "density_min_lower": "-2.4230299767709E+0", "density_min_upper": "3.0979800611829E-2", "grid_min_lower": "3.0979800611828E-2", "density_abs_upper": "2.1782544331880E+1", "phi_derivative_upper": "4.6931912181247E+1", "psi_derivative_upper": "1.1012471357125E+2", "mix_derivative_upper": "1.0016923245856E+3", "high_mix_upper": "3.4678433050566E+2", "high_amplitude_upper": "7.5383224826799E-2", "grid_error_upper": "7.1601667055060E-35"}
+::orx:: {"row": "jacobi_regularity", "m": {"degree": 47, "block": "11", "minimum_node": "32/32,32/32", "on_boundary": 1, "node": "1/2", "node_x": 0.5, "l2_lower": 1.2269512719776137, "l2_upper": 1.2269512719776137, "density_min_lower": -2.423029976770813, "density_min_upper": 0.030979800611828777, "grid_min_lower": 0.030979800611828777, "density_abs_upper": 21.782544331879205, "phi_derivative_upper": 46.93191218124662, "psi_derivative_upper": 110.12471357124247, "mix_derivative_upper": 1001.6923245855953, "high_mix_upper": 346.7843305056507, "high_amplitude_upper": 0.07538322482679886, "grid_error_upper": 7.160166705505905e-35}}
+{"degree": 47, "block": "11", "minimum_node": "0/32,32/32", "on_boundary": 1, "node": "1", "node_x": 1.0, "l2_lower": "1.8855427904068E+0", "l2_upper": "1.8855427904069E+0", "density_min_lower": "-8.0394556619123E+1", "density_min_upper": "-1.8327801654237E+0", "grid_min_lower": "-1.8327801654238E+0", "density_abs_upper": "3.6462022322385E+1", "phi_derivative_upper": "2.0230295733779E+2", "psi_derivative_upper": "4.8256507356990E+3", "mix_derivative_upper": "3.6381071521533E+4", "high_mix_upper": "3.3324906492734E+4", "high_amplitude_upper": "1.3090947873971E+1", "grid_error_upper": "1.6042679610097E-34"}
+::orx:: {"row": "jacobi_regularity", "m": {"degree": 47, "block": "11", "minimum_node": "0/32,32/32", "on_boundary": 1, "node": "1", "node_x": 1.0, "l2_lower": 1.885542790406878, "l2_upper": 1.885542790406878, "density_min_lower": -80.39455661912291, "density_min_upper": -1.8327801654237907, "grid_min_lower": -1.8327801654237907, "density_abs_upper": 36.46202232238424, "phi_derivative_upper": 202.30295733778314, "psi_derivative_upper": 4825.6507356989605, "mix_derivative_upper": 36381.07152153268, "high_mix_upper": 33324.90649273354, "high_amplitude_upper": 13.090947873970837, "grid_error_upper": 1.6042679610096052e-34}}
+Certified 32 actual Haar-block density and derivative comparisons.

@@ -1,0 +1,3 @@
+::orx:: {"phase": "exact-prefixes", "step": 0, "of": 256, "unit": "prefixes"}
+{"failing_prefixes": [1, 2, 3, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34], "first_tested_tail": 35, "haar_budget_bracket": [1, 2], "prefix_interval": [1, 256], "prefixes_checked": 256, "signed_boundary_residuals": {"3": "3/5", "34": "29/85", "35": "-13/53", "36": "1/3", "5": "1/4"}, "tolerance": "1/3"}
+::orx:: {"step": 256, "m": {"prefixes_checked": 256, "first_tested_tail": 35}}

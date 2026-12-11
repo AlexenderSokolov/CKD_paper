@@ -1,0 +1,16 @@
+<signal name="degree" label="匹配阶" />
+<signal name="source_degree" label="源截断阶" />
+<signal name="cutoff" label="源截断" />
+<signal name="sector" label="反射扇区" />
+<signal name="case" label="扇区与源截断" />
+<signal name="input_dimension" label="偶输入维数" />
+<signal name="gain_lower" label="谱增益下界" />
+<signal name="gain_upper" label="谱增益上界" digits="8" better="lower" />
+<signal name="quarter_ratio_upper" label="谱增益除以四分之一阶乘幂的上界" digits="8" better="lower" />
+<signal name="physical_lower" label="实际权重方向下界" />
+<signal name="physical_upper" label="实际权重方向上界" digits="8" />
+<signal name="weight_error_upper" label="指数权重余项上界" digits="8" />
+<view headline="quarter_ratio_upper gain_upper physical_upper">
+  <chart from="source" x="degree" y="quarter_ratio_upper" by="case" y-scale="log" ghost="false" />
+  <table name="source" columns="degree source_degree sector cutoff input_dimension gain_lower gain_upper quarter_ratio_upper physical_lower physical_upper weight_error_upper" last="12" />
+</view>

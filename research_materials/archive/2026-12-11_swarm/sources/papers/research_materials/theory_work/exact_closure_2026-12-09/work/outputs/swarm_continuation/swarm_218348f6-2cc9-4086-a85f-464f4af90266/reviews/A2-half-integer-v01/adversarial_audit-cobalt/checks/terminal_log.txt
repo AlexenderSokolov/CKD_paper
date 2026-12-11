@@ -1,0 +1,3 @@
+::orx:: {"phase": "arithmetic-audit", "step": 0, "of": 496, "unit": "inequalities"}
+{"equalities_h1_h2_p": [[-2, 1, 0], [-2, 3, 1], [-1, 0, 0], [1, 0, 0], [2, -3, -1], [2, -1, 0]], "height_tallies": {"1": {"equal": 2, "strict": 38}, "2": {"equal": 2, "strict": 142}, "3": {"equal": 2, "strict": 310}}, "high_height_multiplier_lower_power_of_two": 6, "inequalities_checked": 496, "n_range": "all integers n >= 60"}
+::orx:: {"step": 496, "m": {"inequalities_checked": 496, "equality_cases": 6}}

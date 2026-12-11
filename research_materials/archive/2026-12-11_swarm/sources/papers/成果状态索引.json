@@ -1,0 +1,116 @@
+{
+  "D1-matched-row-v01": {
+    "commit": "dc4256641794a778c22714f86b6a996e86787b28",
+    "proof": "evidence/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/D1/cobalt-matched-equality/proof_v01.md",
+    "manifest": "evidence/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/D1/cobalt-matched-equality/manifest_v01.json",
+    "reviews": {
+      "equation_audit": "evidence/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/D1-matched-row-v01/equation-prism/receipt.json",
+      "adversarial_audit": "evidence/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/D1-matched-row-v01/adversarial-pulsar/receipt.json"
+    },
+    "state": "已集成",
+    "integration_commit": "49972e5cc6f8e88394de4be16897f44bbda3f87b"
+  },
+  "D1-source-v01": {
+    "commit": "c855acb0a0e7462cfd7d272f30bb94d6484a65d2",
+    "proof": "evidence/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/D1/prism/proof_v01.md",
+    "manifest": "evidence/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/D1/prism/manifest_v01.json",
+    "reviews": {
+      "equation_audit": "evidence/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/D1-source-v01/equation_audit-cobalt/receipt.json",
+      "adversarial_audit": "evidence/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/D1-source-v01/adversarial_audit-boron/receipt.json"
+    },
+    "state": "已集成",
+    "integration_commit": "bb1b224d25866431b1e58ad5f50b336dcbc6490f"
+  },
+  "D1-shallow-zeros-v01": {
+    "commit": "a9cc4dd7135144372a1ef94cffa9d7b115a2f5db",
+    "proof": "evidence/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/D1-source-v01/equation_audit-cobalt/review_note.md",
+    "reviews": {
+      "equation_audit": "evidence/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/D1-shallow-zeros-v01/equation_audit-prism/receipt.json",
+      "adversarial_audit": "evidence/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/D1-shallow-zeros-v01/adversarial_audit-boron/receipt.json"
+    },
+    "state": "已集成",
+    "integration_commit": "d8ccd73efb4d3435046b55bb140aa0c54f052168"
+  },
+  "M1-strict-type-v01": {
+    "commit": "6cb6bdb60bd8a2f684df1d6fbde220673c8d8edd",
+    "proof": "evidence/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/M1/strict_type_v01.md",
+    "manifest": "evidence/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/M1/strict_type_manifest_v01.json",
+    "reviews": {
+      "equation_audit": "evidence/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/M1-strict-type-v01/equation_audit-boron/receipt.json",
+      "adversarial_audit": "evidence/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/M1-strict-type-v01/adversarial_audit-pulsar/receipt.json"
+    },
+    "state": "已集成",
+    "integration_commit": "2e7f4a3df159032cf2e4d2c82653bdab10e4d7b2"
+  },
+  "P1-shoulder-v01": {
+    "commit": "e898860e0fd2ed6aad312504046cf93a17be8fcf",
+    "proof": "evidence/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/P1/shoulder_bound_v01.md",
+    "reviews": {
+      "equation_audit": "evidence/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/P1-shoulder-v01/equation_audit-cobalt/receipt.json",
+      "adversarial_audit": "evidence/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/P1-shoulder-v01/adversarial_audit-pulsar/receipt.json"
+    },
+    "state": "已集成",
+    "integration_commit": "2e7f4a3df159032cf2e4d2c82653bdab10e4d7b2"
+  },
+  "A2-extremal-v01": {
+    "commit": "514def727b060a3c3fdb6b26c2d9ee60db1cb1c1",
+    "proof": "evidence/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/proof_v01.md",
+    "manifest": "evidence/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/manifest_v01.json",
+    "reviews": {
+      "adversarial_audit": "evidence/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/A2-extremal-v01/adversarial-quartz/receipt.json"
+    },
+    "state": "AWAITING_EQUATION_AUDIT"
+  },
+  "A2-half-integer-v01": {
+    "commit": "770b1e4fd5c5f9ea016fc50e2c2822992fe8ebca",
+    "proof": "evidence/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/half_integer_extremum_v01.md",
+    "manifest": "evidence/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/supplement_manifest_v01.json",
+    "reviews": {
+      "equation_audit": "evidence/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/A2-half-integer-v01/equation_audit-prism/receipt.json"
+    },
+    "state": "AWAITING_ADVERSARIAL_AUDIT"
+  },
+  "A2-count-coverage-v01": {
+    "commit": "770b1e4fd5c5f9ea016fc50e2c2822992fe8ebca",
+    "proof": "evidence/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/coverage_v01.md",
+    "manifest": "evidence/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/pulsar/A2/supplement_manifest_v01.json",
+    "reviews": {
+      "adversarial_audit": "evidence/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/A2-count-coverage-v01/adversarial_audit-quartz/receipt.json"
+    },
+    "state": "AWAITING_EQUATION_AND_DEPENDENCY"
+  },
+  "Q1-spectral-threshold-v01": {
+    "commit": "e0e1654431476b78df278f8025a31f0fc837d38b",
+    "proof": "evidence/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/Q1/proof_v01.md",
+    "manifest": "evidence/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/Q1/manifest_v01.json",
+    "reviews": {
+      "equation_audit": "evidence/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/Q1-spectral-threshold-v01/equation-prism/receipt.json"
+    },
+    "state": "AWAITING_ADVERSARIAL_AUDIT"
+  },
+  "P1-composite-v01": {
+    "commit": "e2931a4722d87f4a66cd5f9cecbf888fab0e6b63",
+    "proof": "evidence/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/P1/proof_v01.md",
+    "manifest": "evidence/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/P1/manifest_v01.json",
+    "reviews": {
+      "adversarial_audit": "evidence/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/P1-composite-v01/adversarial_audit-pulsar/receipt.json"
+    },
+    "state": "AWAITING_EQUATION_AUDIT"
+  },
+  "A1a-fixed-prime-v01": {
+    "commit": "8185c897e4a5f70e8791e2cc0addcdc654abdb57",
+    "proof": "evidence/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/A1/A1a/proof_v01.md",
+    "manifest": "evidence/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/A1/A1a/manifest_v01.json",
+    "reviews": {
+      "adversarial_audit": "evidence/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/reviews/A1a-fixed-prime-v01/adversarial_audit-quartz/receipt.json"
+    },
+    "state": "AWAITING_EQUATION_AUDIT"
+  },
+  "D1-bounded-depth-roots-v01": {
+    "commit": "0370d01d4f12ac05d00e4c38e70328dc04969dba",
+    "proof": "evidence/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/D1/prism/integer_roots_v01/proof_v01.md",
+    "manifest": "evidence/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/swarm_218348f6-2cc9-4086-a85f-464f4af90266/D1/prism/integer_roots_v01/manifest_v01.json",
+    "reviews": {},
+    "state": "READY_FOR_INDEPENDENT_REVIEW"
+  }
+}

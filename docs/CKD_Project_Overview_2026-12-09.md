@@ -1,5 +1,8 @@
 # 二阶 CKD 与 Transformer 课题总览
 
+> **2026-12-12 当前入口：** [成果总表](../research_materials/consolidation_2026-12-12/01_PROJECT_RESULTS.md) · [无噪保障](../research_materials/consolidation_2026-12-12/02_NOISELESS_GUARANTEES.md) · [一般理论与含噪计划](../research_materials/consolidation_2026-12-12/03_RESEARCH_PLAN.md)。本页保留 12 月 9 日的历史导航与背景；专门周期、固定根式频率、算术端点和低谷任务已停止。
+
+
 **创建于 2026 年 12 月 9 日，更新至 12 月 10 日。** 给一段由未知规律生成的历史，预测器可能把下一步猜得很准。如果换个初态，它还会预测吗？它究竟识别了系统的规律，还是只学会了这条轨迹上反复出现的状态？本项目用二阶动力系统和因果核下降（causal kernel descent，CKD）把这两个问题分开检验。进一步的问题是，注意力能否实现这套计算，以及实际训练出来的 Transformer 在多大程度上表现出相同的行为。
 
 普通 Transformer 的补充实验已收尾。当前推进的是**精确、无噪、单位增益的 CKD 理论**。冻结的 62 个原题中，53 项已通过结构验收，余下 6 个数学问题和 3 个整编问题。[本次实际续研与验收](../research_materials/theory_work/exact_closure_2026-12-09/work/outputs/continuation_20261209/README.md)

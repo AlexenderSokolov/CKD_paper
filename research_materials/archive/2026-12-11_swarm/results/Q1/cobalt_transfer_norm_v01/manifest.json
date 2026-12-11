@@ -1,0 +1,97 @@
+{
+  "version": "v01",
+  "experiment_id": "06e8e4ff-b766-4503-8f49-ea896d03b835",
+  "run_id": "61470cd5-8ead-4999-9b27-1ccaa1909fe8",
+  "author_and_run_commit": "09869eeb6a5a2e14c2d4b168b50c2d62a8024de1",
+  "parent_run_commit": "f9822860d4043b159cd0242ba9324345967b26be",
+  "git_directory": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget",
+  "original_method_sha256": "4812de84ab31e78060b9ba166a9152f4372d732d79124a3b53229841358d9e6a",
+  "source_sha256_relative_to_q1_results": {
+    "cobalt_shell_inverse_v01.md": "8dbfd8393ae26e3ad27c3c5c8eedfd71657eee475d48cdcd7b8434c623733da6",
+    "cobalt_adjacent_increments_v01/README.md": "a1d28c0e4112f3402780c2c594a85eed7e39b578d177eb529bf5647c7482b8ef"
+  },
+  "finite_transfer_certificates": [
+    {
+      "new_degree": 5,
+      "sector": "cosine",
+      "old_dimension": 8,
+      "gain_lower": "1.0762696665264E+0",
+      "gain_upper": "1.1367161207101E+0",
+      "gain_over_degree_upper": "2.2734322414202E-1",
+      "frobenius_correction_upper": "2.1934275543737E+0"
+    },
+    {
+      "new_degree": 9,
+      "sector": "cosine",
+      "old_dimension": 32,
+      "gain_lower": "2.4860728476071E+0",
+      "gain_upper": "2.7885070338588E+0",
+      "gain_over_degree_upper": "3.0983411487320E-1",
+      "frobenius_correction_upper": "6.9435461287442E+0"
+    },
+    {
+      "new_degree": 11,
+      "sector": "cosine",
+      "old_dimension": 50,
+      "gain_lower": "3.7944465731389E+0",
+      "gain_upper": "4.3475973426760E+0",
+      "gain_over_degree_upper": "3.9523612206146E-1",
+      "frobenius_correction_upper": "1.1385019009519E+1"
+    },
+    {
+      "new_degree": 13,
+      "sector": "cosine",
+      "old_dimension": 72,
+      "gain_lower": "5.9321587761985E+0",
+      "gain_upper": "6.7902908707316E+0",
+      "gain_over_degree_upper": "5.2233006697935E-1",
+      "frobenius_correction_upper": "1.8358933900518E+1"
+    },
+    {
+      "new_degree": 5,
+      "sector": "sine",
+      "old_dimension": 8,
+      "gain_lower": "1.0788555077127E+0",
+      "gain_upper": "1.1355487992406E+0",
+      "gain_over_degree_upper": "2.2710975984812E-1",
+      "frobenius_correction_upper": "2.2082206490520E+0"
+    },
+    {
+      "new_degree": 9,
+      "sector": "sine",
+      "old_dimension": 32,
+      "gain_lower": "2.4871209543819E+0",
+      "gain_upper": "2.7922130176750E+0",
+      "gain_over_degree_upper": "3.1024589085278E-1",
+      "frobenius_correction_upper": "6.9470757504753E+0"
+    },
+    {
+      "new_degree": 11,
+      "sector": "sine",
+      "old_dimension": 50,
+      "gain_lower": "3.7946888799728E+0",
+      "gain_upper": "4.3498906917087E+0",
+      "gain_over_degree_upper": "3.9544460833716E-1",
+      "frobenius_correction_upper": "1.1386917623905E+1"
+    },
+    {
+      "new_degree": 13,
+      "sector": "sine",
+      "old_dimension": 72,
+      "gain_lower": "5.9321949448754E+0",
+      "gain_upper": "6.7914283161642E+0",
+      "gain_over_degree_upper": "5.2241756278186E-1",
+      "frobenius_correction_upper": "1.8360009643604E+1"
+    }
+  ],
+  "replay_command_from_packet": "python -I -B check_fock_budget.py",
+  "independent_review": "pending",
+  "files": {
+    "README.md": "dbcc36298faba879430cd7e7efbc9c4ef7f544a129407641f010faac1952f7d7",
+    "method_v01.md": "5de2f3fe8a57135f70cd415db66721dc54d0541834823596e15f2af6b296586d",
+    "check_fock_budget.py": "f273907803240e3bafefd91fe409055e5a396c05b8e8cfd36667b595cfede941",
+    "check_transfer_norm.py": "f0615efffaeb14a3dae0427eac0e2c0c02d0499a30d8390ac4235c867031bf2c",
+    "run_q1_fock_budget.sh": "18b663c31ba248c0c08e1aafade6505e4b8c37529e86f6c77d158f1849f4aa1d",
+    "terminal_log.txt": "395811959bb28086aee5c45fb554c9a585ffb380193b405ef00231cc33b6765f"
+  }
+}

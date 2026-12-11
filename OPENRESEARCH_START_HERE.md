@@ -1,32 +1,30 @@
-# CKD / ICML-transformer：OpenResearch Swarm 接手
+# OpenResearch：二阶 CKD 一般理论接手
 
-**当前成果：53/62 个原题通过；剩余 6 个数学父题与 3 个最终整合题。** 第八轮的 8 份子成果及 16 份同版非作者审稿随包保留。数学基线 `25800133932bd1dd3bc45f2a898d972c6c9c2828`。本次完成材料整理；后续 Swarm 尚待启动。
+更新：2026-12-12。
 
-## 三步接手
+请先读 [项目入口](START_HERE.md)，再按以下顺序读取：
 
-1. 在 OpenResearch 打开本 Git 项目。ZIP 使用者先完整解压、按 [运行说明](docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/04_OPENRESEARCH_SETUP.md) 建立基线提交，再打开文件夹。
-2. 在项目根运行下方初始核验。
-3. 将 [完整启动提示词](docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/05_START_PROMPT.md) 粘贴到项目对话，生成 Swarm 提案并在卡片中启动。
+1. [重要成果总表](research_materials/consolidation_2026-12-12/01_PROJECT_RESULTS.md)。
+2. [无噪 L1–L4、收敛与稳定性保障](research_materials/consolidation_2026-12-12/02_NOISELESS_GUARANTEES.md)。
+3. [后续研究计划](research_materials/consolidation_2026-12-12/03_RESEARCH_PLAN.md)。
+4. [来源地图](research_materials/consolidation_2026-12-12/04_SOURCE_MAP.md)，随后读取当前任务涉及的原证明。
 
-```bash
-python3 -B docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/tools/verify_handoff.py
-```
+## 研究指令
 
-预期 `READY_FOR_SWARM`、退出 0。需 Python 3.10+ 标准库。Windows 使用本机 `python` 或 `py -3`。此命令验证初始材料并复算有限证书，不启动研究。旧原包 resume 返回 2 表示原题尚有九项待办，入口核验会正确识别。
+研究项目是二阶 CKD 的一般理论，基础系统为 x_{t+1}=A₁x_t+A₂x_{t−1}。主目标是解释有效目标、预测、可见恢复、完整恢复、恢复速度和计算误差。无噪 L1–L4、固定前缀求解及一般充分深度已有结果，先整理并接回原论文。随后完成统一误差传播和精度保障，再按过程创新、观测误差、输入表征误差、计算舍入的原计划建立含噪扩展。
 
-## 阅读入口
+使用一般可检查条件、清楚的目标和协议。每项任务交付背景、定义、命题、完整证明、参数依赖和论文位置。原证明、复核和历史材料按来源地图保存。特定周期、固定根式频率、算术端点和低谷材料作为历史档案保留，不继续研究。
 
-| 材料 | 内容 |
-|---|---|
-| [完整交接目录](docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/README.md) | 全部文件、读取顺序与版本 |
-| [成果与余项](docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/01_STATE_AND_RESULTS.md) | 对象、八份最新成果、准确边界 |
-| [执行计划](docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/02_SWARM_PLAN.md) | 七条研究工作流、主控与双审 |
-| [任务数据](docs/superpowers/plans/2026-12-10-ckd-openresearch-swarm/TASKS.json) | 九个父题、23 个原子项和具体任务卡 |
-| [研究全景](docs/CKD_Project_Overview_2026-12-09.md) | CKD 动机、模型与原研究上下文 |
-| [历史仓库导航](START_HERE.md) | 原论文与历史轮次索引 |
+实验服务于具体理论问题，新增实验在对应命题和指标明确后安排。当前整理任务不启动实验。
 
-新结果根为 `research_materials/theory_work/exact_closure_2026-12-09/work/outputs/swarm_continuation/{实际运行ID}/`。每个成员使用独立路径；冻结提交后双审，主控显式集成。
+## 后续工作顺序
 
-原规范七卷、62 题合同、历史证明、接受记录及可复算证书均在 `research_materials/theory_work/exact_closure_2026-12-09/`。ZIP 是理论工作所需的完整快照；仓库其他历史实验、模型权重可按导航从既有 GitHub 补取。它不包含旧 Swarm 聊天会话或存活进程。
+| 次序 | 交付 |
+| --- | --- |
+| 1 | 原论文中的一般无噪主线与证明整合 |
+| 2 | 实际读出的统一扰动传播定理 |
+| 3 | 规定实现的计算精度充分条件 |
+| 4 | 干净特征、带噪标签及过程创新的理论 |
+| 5 | 观测误差、稳定校正及含噪 L2–L4 |
 
-研究最终完成须六个数学问题与三项整合按原合同全部验收；此时再将研究状态改为 `COMPLETE`。当前 `INCOMPLETE` 保留。
+旧平台设置、原 62 题与专门支线提示词保留在 [历史入口](research_materials/consolidation_2026-12-12/previous_entrypoints/OPENRESEARCH_START_HERE.md) 及其来源中。当前任务按上述一般理论计划展开。

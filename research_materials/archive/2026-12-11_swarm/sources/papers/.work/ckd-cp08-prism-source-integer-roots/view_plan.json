@@ -1,0 +1,11 @@
+{
+  "plan": [
+    {"phase": "calibrate", "of": 4, "unit": "polynomials"},
+    {"phase": "certify", "of": 252, "unit": "polynomials"}
+  ],
+  "brief": {
+    "question": "Certify all exact source zeros over integer prefixes for the fixed two-cycle and depths 3 through 128.",
+    "healthy": "The physical controls agree and each monic parity polynomial has a complete modular or lifting certificate.",
+    "worth_a_flag": "Report a physical mismatch, incomplete lift, or an additional exact zero."
+  }
+}

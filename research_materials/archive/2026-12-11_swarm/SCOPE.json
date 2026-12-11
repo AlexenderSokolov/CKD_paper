@@ -1,0 +1,40 @@
+{
+  "package": "CKD current-phase recovery handoff",
+  "research_complete": false,
+  "execution_authorized_after_stop": false,
+  "closed_scoped": [
+    "D1 fixed q=1/2 root theorem, integer classification and small tolerance",
+    "M1 critical integer window and selected fixed favorable-remainder equality system",
+    "five original scoped short theorem lanes, with cited hypotheses"
+  ],
+  "open": [
+    "Q1 actual full-budget power and second inverse-spectral endpoint",
+    "M1 equality without favorable remainder",
+    "S1 broader arithmetic and phase",
+    "A1/A2 sharp arithmetic endpoints"
+  ],
+  "pending_review": "Existing reviewer queue without a verified same-version completion remains pending.",
+  "unrun_drafts": [
+    {
+      "experiment_id": "01621e6b-680d-4187-be9a-1a78ef31106b",
+      "commit": "6f51f10a120cd90a1e66ad4a2410d10431211ab9",
+      "status": "not launched",
+      "planned_degrees": [
+        31,
+        63
+      ]
+    }
+  ],
+  "archive_checks": {
+    "progress_relative_links": 136,
+    "git_restored_refs": 31,
+    "degree_63_log_replay_lines": 45
+  },
+  "terminal_runs": {
+    "done": 26,
+    "Cancelled": 2
+  },
+  "unfiled_files": {
+    "preserved as unreviewed diagnostics": 108
+  }
+}

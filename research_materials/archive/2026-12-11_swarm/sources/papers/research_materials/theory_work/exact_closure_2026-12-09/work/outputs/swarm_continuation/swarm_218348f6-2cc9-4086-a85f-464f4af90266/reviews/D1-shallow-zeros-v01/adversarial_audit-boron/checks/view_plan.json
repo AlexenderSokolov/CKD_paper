@@ -1,0 +1,14 @@
+{
+  "plan": [
+    {
+      "phase": "certify",
+      "of": 8,
+      "unit": "certificates"
+    }
+  ],
+  "brief": {
+    "question": "Does the independent square-gap certificate exclude integer roots in the odd two-layer residual for every b>=2?",
+    "healthy": "Six explicit discriminants and two symbolic interval checks pass. Three shallow roots are verified by the physical recurrence.",
+    "worth_a_flag": "A failed square gap or recurrence coefficient mismatch needs review."
+  }
+}

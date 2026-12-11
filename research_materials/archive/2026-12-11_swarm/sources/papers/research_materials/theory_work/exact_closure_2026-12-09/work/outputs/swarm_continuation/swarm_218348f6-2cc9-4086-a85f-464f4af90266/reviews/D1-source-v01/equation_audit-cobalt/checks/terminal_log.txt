@@ -1,0 +1,3 @@
+::orx:: {"phase": "shallow-zeros", "step": 0, "of": 312, "unit": "comparisons"}
+{"b_interval": [2, 7], "comparisons": 312, "depth_interval": [1, 2], "prefix_interval": [1, 26], "zeros_b_T_L": [[2, 5, 1], [2, 8, 1], [3, 6, 1]]}
+::orx:: {"step": 312, "m": {"early_zero_cases": 3, "comparisons": 312}}

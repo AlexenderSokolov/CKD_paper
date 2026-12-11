@@ -1,0 +1,38 @@
+mu = 3776/3465 = 1.089754689754690
+nu = 11/2
+n  = 63
+
+-- J = 44, tail = 3.509658e-48 --
+  x=     0  eps=8.76602693192755E-3  README=8.7660269319276E-3  agree=True
+  x= 1/126  eps=8.77854834133296E-3  README=8.7785483413330E-3  agree=True
+  x=   1/2  eps=4.74289837593579E-2  README=4.7428983759358E-2  agree=True
+  x=     1  eps=2.47201894919955E-1  README=2.4720189491996E-1  agree=True
+
+-- J = 48, tail = 3.494112e-54 --
+  x=     0  eps=8.72719801182516E-9  README=8.7271980118252E-9  agree=True
+  x= 1/126  eps=8.73966395792785E-9  README=8.7396639579279E-9  agree=True
+  x=   1/2  eps=4.72188981373046E-8  README=4.7218898137305E-8  agree=True
+  x=     1  eps=2.46106919659037E-7  README=2.4610691965904E-7  agree=True
+
+-- J = 54, tail = 1.906815e-63 --
+  x=     0  eps=4.76262668679289E-18  README=4.7626266867929E-18  agree=True
+  x= 1/126  eps=4.76942963173631E-18  README=4.7694296317364E-18  agree=True
+  x=   1/2  eps=2.57684063183815E-17  README=2.5768406318382E-17  agree=True
+  x=     1  eps=1.34306037491567E-16  README=1.3430603749157E-16  agree=True
+
+table mismatches: 0
+
+-- the two headline claims of #852 --
+  J=44 x=1/126 : 8.77854834133296E-3  (README 8.7785483413330E-3)
+  J=44 x=1     : 2.47201894919955E-1  (README 2.4720189491996E-1)
+  max over all four nodes at J=48 : 2.46106919659037E-7
+  max over all four nodes at J=54 : 1.34306037491567E-16
+  J=48 uniformly below 2.462e-7 : 2.46106919659037E-7 < 2.462E-7 -> True
+  J=44 exceeds 1e-6 at every node (dominates 1e-3) : True
+
+-- ratio J=44 -> J=48 (should be the tail ratio squared) --
+  analytic tail ratio^2 = 9.911607e-13
+  x=     0 observed 9.911607e-13 equal=True
+  x= 1/126 observed 9.911607e-13 equal=True
+  x=   1/2 observed 9.911607e-13 equal=True
+  x=     1 observed 9.911607e-13 equal=True

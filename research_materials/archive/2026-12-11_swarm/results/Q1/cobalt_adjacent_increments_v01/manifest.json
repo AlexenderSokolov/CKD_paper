@@ -1,0 +1,65 @@
+{
+  "version": "v01",
+  "author": "@cobalt",
+  "experiment_id": "fab307f1-7ed4-49e7-ab1f-91d091735809",
+  "run_id": "24a63adb-cff6-4e78-bd95-db3867bbc03e",
+  "author_and_run_commit": "0a17680abce1ac32d5ed6d171683f5c58bbdfd9d",
+  "parent_run_commit": "ec8e1d887bdd1d02432facd1f941c32e829296ce",
+  "git_directory": "research_materials/theory_work/ckd_handoff_2026-12-11/results/cobalt/q1_fock_budget",
+  "git_method_sha256": "e328634a1dccc12034ba3cad15eab8a8bd6847fbcac7ac716da3b67dec4e0429",
+  "dependencies_relative_to_q1_results": {
+    "cobalt_shell_inverse_v01.md": "8dbfd8393ae26e3ad27c3c5c8eedfd71657eee475d48cdcd7b8434c623733da6",
+    "cobalt_fock_budget_v01/manifest.json": "7e66ce0839554b94e48286bdc601edaecb9d4129fc3a95b65df52196591fb9a2"
+  },
+  "replay_command_from_packet": "python -I -B check_fock_budget.py",
+  "parameters": {
+    "fitting_degrees": [
+      3,
+      5,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17
+    ],
+    "weight_taylor_order": 32
+  },
+  "number_of_verified_transitions": 14,
+  "direct_final_degree_bounds": {
+    "cosine": {
+      "new_degree": 17,
+      "sector": "cosine",
+      "increment_upper": "1.4336218279468E-2",
+      "shell_upper": "1.1248684914724E-2",
+      "old_drift_upper": "8.6021017884986E-3",
+      "old_response_upper": "4.6409472811966E-4",
+      "compensated_rhs_upper": "9.0713167769203E-14",
+      "shell_gram_bound": "6.3530354535101E+2",
+      "weight_error_upper": "2.3776895280970E-20"
+    },
+    "sine": {
+      "new_degree": 17,
+      "sector": "sine",
+      "increment_upper": "1.2935304091954E-2",
+      "shell_upper": "1.0218822904302E-2",
+      "old_drift_upper": "7.7089674326330E-3",
+      "old_response_upper": "4.2197800224573E-4",
+      "compensated_rhs_upper": "8.4378193481309E-14",
+      "shell_gram_bound": "5.9844284190932E+2",
+      "weight_error_upper": "2.3776895280970E-20"
+    }
+  },
+  "shell_bound_using_analytic_lift_at_degree_17": {
+    "cosine": "49.011961",
+    "sine": "46.168257"
+  },
+  "files": {
+    "README.md": "a1d28c0e4112f3402780c2c594a85eed7e39b578d177eb529bf5647c7482b8ef",
+    "method_v01.md": "01de6ed883e0922c7e4a4dcfbfe2fe8ff081870c34650598dd22e8266b64db5a",
+    "check_fock_budget.py": "2768a169332aceeaae2e8dfa990e19e073e5023222b510e4a36a5716b289be89",
+    "check_adjacent_increments.py": "35d89b28de0cd237ae36a4c13a53bd93d6329175d729f24946ce98d05f520dcc",
+    "run_q1_fock_budget.sh": "18b663c31ba248c0c08e1aafade6505e4b8c37529e86f6c77d158f1849f4aa1d",
+    "terminal_log.txt": "9a4e87a378cd39cfbc6c87277d02288e220d698983aea3c9fda8091ff0968f12"
+  }
+}

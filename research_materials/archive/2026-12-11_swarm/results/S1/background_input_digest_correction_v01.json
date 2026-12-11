@@ -1,0 +1,47 @@
+{
+  "record_type": "frozen_input_digest_correction",
+  "input": {
+    "path": "sources/background/04_S1_HALF_POWER.txt",
+    "sha256": "48b2abd1f4cceeaa145c39ad2f0a7445ff3566c11012ec698e1f93826b3a112f"
+  },
+  "transcribed_digest_missing_one_character": "48b2abd1f4cceea145c39ad2f0a7445ff3566c11012ec698e1f93826b3a112f",
+  "affected_frozen_artifacts": [
+    {
+      "path": "results/S1/director_positive_axis_remainder_v01.md",
+      "sha256": "c9d468997b45c46d84ec08eb75e3b25b8984065848a51f80720f5306cd821339",
+      "locations": [
+        160
+      ]
+    },
+    {
+      "path": "results/S1/director_tangent_disk_specified_phase_v01.md",
+      "sha256": "68c02677bd400d020fe6326f28fedba31b5d97b261525824ae899889d106d516",
+      "locations": [
+        137
+      ]
+    },
+    {
+      "path": "results/S1/director_two_phase_entrance_v01.md",
+      "sha256": "c0147aef8ca41cf3f5f947ed93665e6277ea010f701146fcf48a3f8c60dde47c",
+      "locations": [
+        94
+      ]
+    },
+    {
+      "path": "results/S1/positive_axis_remainder_equation_review_v01.md",
+      "sha256": "ac393e3a3236484006f325be5ab378a4cb4abcf58c802ecd51be8db4ea4c3869",
+      "locations": [
+        18
+      ]
+    },
+    {
+      "path": "results/S1/two_phase_independent_review_v01.md",
+      "sha256": "b78071fdc00c06531ae8dbaaf791a78f76a5300d4cb9fd4d5a31118a7e211d32",
+      "locations": [
+        14
+      ]
+    }
+  ],
+  "reported_by": "results/S1/positive_axis_remainder_adversarial_review_v01.md",
+  "record_scope": "One transcription error in the frozen background digest. All cited source and manuscript bytes retain their original hashes. Mathematical verdicts remain scoped to the distinct review receipts."
+}
