@@ -1,0 +1,22 @@
+finished existing amplitude 0
+finished existing amplitude 0.01
+finished existing amplitude 0.05
+{
+  "counts": {
+    "trajectories": 384,
+    "endpoints": 1152,
+    "cells": 9,
+    "anchor_records": 2304
+  },
+  "max_prediction_forward_defect": 2.0053283331865004e-15,
+  "max_previous_summary_baseline_defect": 5.551115123125783e-17
+}
+{"b": "0", "H": 8, "clean_error_mean": 0.5031034828578075, "baseline_total_mean": 0.718093366388547, "physical_upper_capped_mean": 0.718093366388547, "physical_radius_mean": 0.19770681024869496, "baseline_noise_mean": 0.0, "transfer_noise_mean": 0.0, "window_noise_mean": 0.0, "physical_improvement_count": 0, "window_improvement_count": 0, "transfer_improvement_count": 0}
+{"b": "0", "H": 32, "clean_error_mean": 0.036192575296299226, "baseline_total_mean": 0.06077811000808144, "physical_upper_capped_mean": 0.06077811000808144, "physical_radius_mean": 0.07003416689927865, "baseline_noise_mean": 0.0, "transfer_noise_mean": 0.0, "window_noise_mean": 0.0, "physical_improvement_count": 0, "window_improvement_count": 0, "transfer_improvement_count": 0}
+{"b": "0", "H": 128, "clean_error_mean": 0.007483517615014882, "baseline_total_mean": 0.009492937059583536, "physical_upper_capped_mean": 0.009492937059583536, "physical_radius_mean": 0.022350966952598753, "baseline_noise_mean": 0.0, "transfer_noise_mean": 0.0, "window_noise_mean": 0.0, "physical_improvement_count": 0, "window_improvement_count": 0, "transfer_improvement_count": 0}
+{"b": "0.01", "H": 8, "clean_error_mean": 0.5024388108095788, "baseline_total_mean": 0.7328276884887324, "physical_upper_capped_mean": 0.7290833259119067, "physical_radius_mean": 0.20791754531298712, "baseline_noise_mean": 0.013847597054067226, "transfer_noise_mean": 0.013847597054067226, "window_noise_mean": 0.013847597054067226, "physical_improvement_count": 57, "window_improvement_count": 0, "transfer_improvement_count": 0}
+{"b": "0.01", "H": 32, "clean_error_mean": 0.03730183075230354, "baseline_total_mean": 0.10215513476513902, "physical_upper_capped_mean": 0.09985894187188743, "physical_radius_mean": 0.07831066983036358, "baseline_noise_mean": 0.039802872966225075, "transfer_noise_mean": 0.03980287296622509, "window_noise_mean": 0.037560623942827845, "physical_improvement_count": 27, "window_improvement_count": 128, "transfer_improvement_count": 0}
+{"b": "0.01", "H": 128, "clean_error_mean": 0.012710230845309763, "baseline_total_mean": 0.07681393265670389, "physical_upper_capped_mean": 0.04669442419494935, "physical_radius_mean": 0.028412665945986827, "baseline_noise_mean": 0.06319619602323324, "transfer_noise_mean": 0.06319619602323324, "window_noise_mean": 0.0431349870592611, "physical_improvement_count": 128, "window_improvement_count": 128, "transfer_improvement_count": 0}
+{"b": "0.05", "H": 8, "clean_error_mean": 0.4987201011327408, "baseline_total_mean": 0.7946110049182303, "physical_upper_capped_mean": 0.7572089294277624, "physical_radius_mean": 0.24907341129027338, "baseline_noise_mean": 0.06840198809988557, "transfer_noise_mean": 0.06840198809988557, "window_noise_mean": 0.06840198809988557, "physical_improvement_count": 82, "window_improvement_count": 0, "transfer_improvement_count": 0}
+{"b": "0.05", "H": 32, "clean_error_mean": 0.06763656142180188, "baseline_total_mean": 0.2904016247608433, "physical_upper_capped_mean": 0.17015795824603874, "physical_radius_mean": 0.11021100224354759, "baseline_noise_mean": 0.19493761546066343, "transfer_noise_mean": 0.19493761546066343, "window_noise_mean": 0.19025709257078915, "physical_improvement_count": 128, "window_improvement_count": 114, "transfer_improvement_count": 0}
+{"b": "0.05", "H": 128, "clean_error_mean": 0.05393123972560036, "baseline_total_mean": 0.3457135440138047, "physical_upper_capped_mean": 0.10862446260433407, "physical_radius_mean": 0.05100327312818711, "baseline_noise_mean": 0.3081403093124601, "transfer_noise_mean": 0.30814030931246006, "window_noise_mean": 0.2784538599751578, "physical_improvement_count": 128, "window_improvement_count": 122, "transfer_improvement_count": 0}

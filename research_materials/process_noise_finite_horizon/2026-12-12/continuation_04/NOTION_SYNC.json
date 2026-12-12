@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-12",
+  "hub": {
+    "id": "434b41f6-f152-8145-9af3-c6a8d5a98faf",
+    "url": "https://app.notion.com/p/434b41f6f15281459af3c6a8d5a98faf",
+    "properties": {
+      "title": "过程噪声进展｜可见窗口、表示边界与物理置信区间"
+    }
+  },
+  "children": [
+    {
+      "id": "434b41f6-f152-8166-8fde-e2883c8576b0",
+      "url": "https://app.notion.com/p/434b41f6f15281668fdee2883c8576b0?pvs=204",
+      "properties": {
+        "title": "R1｜过去窗口证书与低维精确表示边界：完整证明"
+      }
+    },
+    {
+      "id": "434b41f6-f152-8173-aeac-c58479f3e8dc",
+      "url": "https://app.notion.com/p/434b41f6f1528173aeacc58479f3e8dc?pvs=204",
+      "properties": {
+        "title": "R2｜可见系统参照与固定时域二次转移：完整证明"
+      }
+    },
+    {
+      "id": "434b41f6-f152-8155-a422-c59d59f0198b",
+      "url": "https://app.notion.com/p/434b41f6f1528155a422c59d59f0198b?pvs=204",
+      "properties": {
+        "title": "R3｜原 CKD 输出的物理误差置信区间：完整证明"
+      }
+    },
+    {
+      "id": "434b41f6-f152-81ae-801e-dd7f2c90df9c",
+      "url": "https://app.notion.com/p/434b41f6f15281ae801edd7f2c90df9c?pvs=204",
+      "properties": {
+        "title": "R4｜可见证书固定数据诊断：全部结果、图表与协议"
+      }
+    },
+    {
+      "id": "434b41f6-f152-81e9-951d-d75f7bac3a73",
+      "url": "https://app.notion.com/p/434b41f6f15281e9951dd75f7bac3a73?pvs=204",
+      "properties": {
+        "title": "R5｜可见证书与表示边界：非作者独立复核"
+      }
+    }
+  ],
+  "existing_updated": [
+    "425b41f6-f152-81af-a383-d702658bc28f",
+    "434b41f6-f152-811b-a12d-e03323120061",
+    "434b41f6-f152-8184-a19d-ca2ecda2f58c"
+  ],
+  "all_mutations_warning_free": true,
+  "review_manifest_sha256": "454f82e6a3ab437899e3d663f9e4c798ff147a38c0bcf0b4c91acf92d75dbd9d",
+  "figures": [
+    {
+      "file": "figures/visible_physical_certificate.png",
+      "sha256": "713e4ca83826c30d6f4d5ae2a8a142f912e4a671c57debf02807aa3701d97b34",
+      "file_upload_id": "434b41f6-f152-81e4-93c6-00b2810309d5",
+      "status": "uploaded"
+    },
+    {
+      "file": "figures/visible_noise_reference_comparison.png",
+      "sha256": "efa8b7b6613bf17f0c1aab473512503771fc70e3077778448ab1841a562d4d94",
+      "file_upload_id": "434b41f6-f152-813c-9677-00b27817a01e",
+      "status": "uploaded"
+    }
+  ],
+  "scope": "Full proofs/results/review published; fixed diagnostic protocol appended to R4; all 24 claims on hub. Scientific source hashes refer to unchanged reviewed repository files; Notion derivatives only adapt Markdown, links and navigation."
+}

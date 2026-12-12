@@ -1,10 +1,12 @@
 # 二阶 CKD：从这里接手
 
-## 有限时域过程噪声：状态依赖概率分析已完成
+## 有限时域过程噪声：可见证书与表示边界已完成
 
-[过程噪声总入口](research_materials/process_noise_finite_horizon/2026-12-12/README.md) 已接入基础预算、联合风险、末次几何证书和最新状态依赖概率批次。
+[过程噪声总入口](research_materials/process_noise_finite_horizon/2026-12-12/README.md) 已接入基础预算、联合风险、末次预测、状态依赖概率分析和本批可见证书。
 
-最新结果是原可见信息下的末次概率证书、固定有限 H 的显式二次依赖修正，以及一次创新产生非零均值的族内精确例子。完整证明、两张图、全部冻结诊断与非作者独立复核见 [最新整合](research_materials/process_noise_finite_horizon/2026-12-12/continuation_03/05_INTEGRATION.md)；[Notion 同步页](https://app.notion.com/p/434b41f6f1528184a19dca2ecda2f58c) 保留完整阅读材料。一般可见五维特征本轮基本未缩紧，给定同系统无噪参照时部分参数界改善；信息条件分别列明。下一步集中研究有用的可预见权重表示条件。
+最新结果包括：冻结过去窗口后控制未来末段的噪声证书；一般连续创新下低维可预见精确表示的严格边界；未知真实系统下的可见二次参照转移；原 CKD 输出的物理误差置信区间。三份完整证明、两张图、原 1,152 个前缀全量诊断与非作者独立复核见 [最新整合](research_materials/process_noise_finite_horizon/2026-12-12/continuation_04/06_INTEGRATION.md)；[Notion 完整进度](https://app.notion.com/p/434b41f6f15281459af3c6a8d5a98faf) 保留全部证明、结果与审阅。窗口与物理区间在部分原面板设置下缩紧；基本拟合转移此次未改善，准确条件和负结果一并保存。
+
+下一步收紧窗口残差、早期权重与方向覆盖代价，并完成证书计算误差外包络。自然连续轨迹、原指数核、source 单位增益及有限时域范围保持。
 
 ## 无噪整合已完成 · 当前完整入口
 

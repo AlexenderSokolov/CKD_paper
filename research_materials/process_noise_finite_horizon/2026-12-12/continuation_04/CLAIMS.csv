@@ -1,0 +1,25 @@
+claim_id,statement,conditions,source,status,validation
+CR-L1,原 source 三角公式与精确末段独立性,任意有限状态前缀;原单位增益source,01_CAUSAL_REPRESENTATION.md,完整证明,独立代数及面板核验
+CR-T1,固定切点的条件过去窗口噪声证书,参照在未来创新开始前冻结;一个固定H与切点,01_CAUSAL_REPRESENTATION.md,完整证明,固定半历史窗口全1152记录
+CR-T1-zero,缩放折点及零点最优性,包含theta=0;已知非负幅度,01_CAUSAL_REPRESENTATION.md,完整证明,独立线性规划与加权中位数
+CR-T2,共享等距的窗口精确性及可见核差上界,原指数核;保留早期幅度项,01_CAUSAL_REPRESENTATION.md,完整证明,无噪移位及已有前缀核验
+CR-T2-gain,窗口分散和匹配的缩紧充分条件,实际窗口残差可见;无普遍缩紧结论,01_CAUSAL_REPRESENTATION.md,完整证明,H8必不改善与全量数据相符
+CR-T3a,最后连续创新的满张成与低秩失败,互异指数斜率;末次条件分布绝对连续,01_CAUSAL_REPRESENTATION.md,完整证明,符号Wronskian核验
+CR-T3b,原d1族任意p<H-1精确表示成功率零,独立均匀有界创新的合法B-MDS子类,01_CAUSAL_REPRESENTATION.md,完整证明,解析反例;未新增采样
+CR-T3-residual,历史相关条件残差二阶矩下界,下界不统一于H和b;不排除近似,01_CAUSAL_REPRESENTATION.md,完整证明,符号积分核验
+CR-T4,重复状态下时间不变状态特征障碍,不含时间或过去历史特征,01_CAUSAL_REPRESENTATION.md,完整证明,解析边界
+VFA-T1,真实Q单一事件转移全部末次候选,候选到真实无噪权重有合法可见距离界,02_VISIBLE_FAMILY_ANCHOR.md,完整证明,未截断基本半径已评价
+VFA-T2,可见候选轨迹距离及指数尺度残差,正交候选;相同初态;原共享G,02_VISIBLE_FAMILY_ANCHOR.md,完整证明,基本E+B距离全量评价
+VFA-T3,Procrustes可见参照固定H二次代价,不需满秩;H和幅度日程固定,02_VISIBLE_FAMILY_ANCHOR.md,完整证明,全部768有噪记录未缩紧
+VFA-C1,同一一阶半径及条件性小噪声缩紧,无噪权重分散余量正;显式小噪声阈值,02_VISIBLE_FAMILY_ANCHOR.md,完整证明,未声称面板落入该区域
+VFA-CAP,概率预算截断半径,同一真实Q事件;norm a_Q<=1,02_VISIBLE_FAMILY_ANCHOR.md,完整证明,仅证明;本批未另行评价
+VFA-COVER,全空间和方向覆盖细化,缺少覆盖的分量保留,02_VISIBLE_FAMILY_ANCHOR.md,完整证明,仅证明;本批未另行评价
+VFA-NORM,实际归一化权重的事件转移,不能将依赖权重称为鞅系数,02_VISIBLE_FAMILY_ANCHOR.md,完整证明,仅证明;本批未另行评价
+VFA-DICT,预声明字典与族敏感性,显式分配概率;密网保留对数代价,02_VISIBLE_FAMILY_ANCHOR.md,完整证明,仅证明;本批未另行评价
+PC-T1,辅助回归矩阵事件控制全部查询方向,固定lambda;已知MGF代理;Q正交,03_PHYSICAL_CONFIDENCE.md,完整证明,独立符号/有限树及全量核验
+PC-T2,原CKD误差范数上下区间,与确定性界可取最小;多概率方法另行分配,03_PHYSICAL_CONFIDENCE.md,完整证明,lambda1;delta.05;全1152记录
+PC-COVER,查询覆盖的区间宽度充分界,有限前缀可见覆盖;不自动推出CKD收敛,03_PHYSICAL_CONFIDENCE.md,完整证明,谱和杠杆随结果保存
+OBS-FROZEN,原固定面板两种可见界部分改善,回顾性;样本均值不是概率证明,05_RESULTS.md,全部数据完成,384哈希;1152前缀;2304参照;9单元
+OPEN-WINDOW,窗口残差及早期权重的更紧时域依赖,保持自然连续轨迹;预定规则或合法选择,06_INTEGRATION.md,开放,尚未新增实验
+OPEN-COVERAGE,覆盖细化与紧常数的有限H应用,先证明和固定诊断;不自由搜索,06_INTEGRATION.md,开放,可选界已证明;实用性待研究
+OPEN-NUMERIC,证书自身严格计算误差外包络,区别原预测输出已有精度定理,06_INTEGRATION.md,开放,float64诊断未作向外区间认证

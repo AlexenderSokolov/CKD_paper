@@ -1,0 +1,13 @@
+{
+  "input_sha256": {
+    "results/visible_summary.csv": "cd048db6b925b1ce0d1825816294a83df0913fd2d14d7db25b43248ae2e3decb"
+  },
+  "script_sha256": "4f3dfe2e9dd45f6831faf1d34fad5f0c6eff4544e088600f386f9bd4ada74ec7",
+  "figures": {
+    "visible_noise_reference_comparison.png": "efa8b7b6613bf17f0c1aab473512503771fc70e3077778448ab1841a562d4d94",
+    "visible_noise_reference_comparison.svg": "e5e58abcf6d5727e1a03024e3deafa716c94f80af8db0a0151d1e06839c09f2c",
+    "visible_physical_certificate.png": "713e4ca83826c30d6f4d5ae2a8a142f912e4a671c57debf02807aa3701d97b34",
+    "visible_physical_certificate.svg": "90de72ff4d6677030ae2565806eca09be990676846af9c782196f3594d837f89"
+  },
+  "caption_scope": "mean values and path counts only; no new sampling; each method separately fixed-H 95%"
+}

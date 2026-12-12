@@ -1,0 +1,15 @@
+{
+  "reviewer": "/root/visible_independent_review",
+  "status": "PASS",
+  "new_random_draws": 0,
+  "panel_samples_added": 0,
+  "symbolic_generic_2x2_completed_square": true,
+  "exact_rational_ridge_identity": true,
+  "exact_orthogonal_directional_bias": true,
+  "exact_two_output_row_determinant_factor": true,
+  "rank_deficient_and_empty_design_checks": true,
+  "adapted_finite_tree_branches": 16,
+  "adapted_matrix_mixture_expectation": 0.4850091286646116,
+  "maximum_postselected_direction_excess": -0.00035889781223488737,
+  "limits": "Algebraic and finite-tree checks supplement the analytic review; they do not prove general coverage or floating-point outward rounding."
+}

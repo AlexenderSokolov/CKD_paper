@@ -1,0 +1,137 @@
+{
+  "reviewer": "/root/visible_independent_review",
+  "status": "PASS",
+  "author_modules_imported": [],
+  "new_random_draws": 0,
+  "new_panel_samples": 0,
+  "rational_trajectories_hash_verified": 384,
+  "endpoints_recomputed": 1152,
+  "anchor_records_recomputed": 2304,
+  "summary_cells_recomputed": 9,
+  "maximum_endpoint_field_difference": {
+    "baseline_noise": 4.440892098500626e-16,
+    "baseline_total": 1.1657341758564144e-15,
+    "geometric_bias": 1.0547118733938987e-15,
+    "physical_center": 1.1657341758564144e-15,
+    "physical_radius": 1.6653345369377348e-16,
+    "physical_lower": 1.1657341758564144e-15,
+    "physical_upper": 1.1657341758564144e-15,
+    "physical_upper_capped": 1.1657341758564144e-15,
+    "ridge_noise_radius": 2.0816681711721685e-17,
+    "ridge_bias_radius": 1.1102230246251565e-16,
+    "ridge_chi": 8.881784197001252e-16,
+    "ridge_logdet": 1.7763568394002505e-15,
+    "query_leverage": 8.326672684688674e-17,
+    "design_min_eigenvalue": 2.842170943040401e-14,
+    "clean_error": 1.2906342661267445e-15,
+    "oracle_history_noise": 3.3306690738754696e-16,
+    "transfer_noise": 4.440892098500626e-16,
+    "transfer_total": 1.1657341758564144e-15,
+    "transfer_unscaled_nominal": 4.163336342344337e-16,
+    "transfer_unscaled_transfer": 5.065392549852277e-16,
+    "transfer_ell": 1.6108446365406489e-12,
+    "transfer_fit_residual": 1.8026668061618583e-15,
+    "transfer_distance_max": 3.96488397669259e-14,
+    "transfer_distance_last": 4.132805209167145e-14,
+    "oracle_fitted_Q_error": 5.772292366312826e-16,
+    "window_noise": 3.3306690738754696e-16,
+    "window_total": 1.2212453270876722e-15,
+    "window_radius": 8.326672684688674e-17,
+    "window_head_term": 3.608224830031759e-16,
+    "window_m": 0.0,
+    "window_r": 0.0
+  },
+  "maximum_anchor_component_difference": {
+    "fitted_anchor": 3.008704396734174e-14,
+    "window_anchor": 6.661338147750939e-16
+  },
+  "maximum_summary_field_difference": 1.6108446365406493e-12,
+  "summary_flags": {
+    "b=0;H=8": {
+      "physical_interval_violation": 0,
+      "physical_capped_violation": 0,
+      "transfer_noise_violation": 0,
+      "window_noise_violation": 0,
+      "physical_improvement": 0,
+      "transfer_improvement": 0,
+      "window_improvement": 0
+    },
+    "b=0;H=32": {
+      "physical_interval_violation": 0,
+      "physical_capped_violation": 0,
+      "transfer_noise_violation": 0,
+      "window_noise_violation": 0,
+      "physical_improvement": 0,
+      "transfer_improvement": 0,
+      "window_improvement": 0
+    },
+    "b=0;H=128": {
+      "physical_interval_violation": 0,
+      "physical_capped_violation": 0,
+      "transfer_noise_violation": 0,
+      "window_noise_violation": 0,
+      "physical_improvement": 0,
+      "transfer_improvement": 0,
+      "window_improvement": 0
+    },
+    "b=0.01;H=8": {
+      "physical_interval_violation": 0,
+      "physical_capped_violation": 0,
+      "transfer_noise_violation": 0,
+      "window_noise_violation": 0,
+      "physical_improvement": 57,
+      "transfer_improvement": 0,
+      "window_improvement": 0
+    },
+    "b=0.01;H=32": {
+      "physical_interval_violation": 0,
+      "physical_capped_violation": 0,
+      "transfer_noise_violation": 0,
+      "window_noise_violation": 0,
+      "physical_improvement": 27,
+      "transfer_improvement": 0,
+      "window_improvement": 128
+    },
+    "b=0.01;H=128": {
+      "physical_interval_violation": 0,
+      "physical_capped_violation": 0,
+      "transfer_noise_violation": 0,
+      "window_noise_violation": 0,
+      "physical_improvement": 128,
+      "transfer_improvement": 0,
+      "window_improvement": 128
+    },
+    "b=0.05;H=8": {
+      "physical_interval_violation": 0,
+      "physical_capped_violation": 0,
+      "transfer_noise_violation": 0,
+      "window_noise_violation": 0,
+      "physical_improvement": 82,
+      "transfer_improvement": 0,
+      "window_improvement": 0
+    },
+    "b=0.05;H=32": {
+      "physical_interval_violation": 0,
+      "physical_capped_violation": 0,
+      "transfer_noise_violation": 0,
+      "window_noise_violation": 0,
+      "physical_improvement": 128,
+      "transfer_improvement": 0,
+      "window_improvement": 114
+    },
+    "b=0.05;H=128": {
+      "physical_interval_violation": 0,
+      "physical_capped_violation": 0,
+      "transfer_noise_violation": 0,
+      "window_noise_violation": 0,
+      "physical_improvement": 128,
+      "transfer_improvement": 0,
+      "window_improvement": 122
+    }
+  },
+  "author_provenance_hashes_match": true,
+  "all_endpoint_decomposition_and_boolean_flags_match": true,
+  "figure_provenance_hashes_match": true,
+  "comparison_tolerance": 5e-10,
+  "limits": "Deterministic float64 replay of a previously analyzed panel; no simultaneous coverage claim and no rigorous outward rounding."
+}

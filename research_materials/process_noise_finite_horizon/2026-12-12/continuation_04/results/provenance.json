@@ -1,0 +1,43 @@
+{
+  "scope": "retrospective deterministic diagnosis of existing frozen panel; no new random samples, training, or parameter search",
+  "input_sha256": {
+    "results/pilot/config.json": "eaaeac6f06b199f556774d7528628fedef1e91314214d0df4fb2bd845ca01764",
+    "results/pilot/innovation_streams.json": "b26f08510a5dde05f960d65580975f3f7d97e28d73a1287c9d86092b45e9ab42",
+    "results/pilot/trajectory_hashes.jsonl": "0a9f299b340f3b9073025fa0401214c6ac2ef6c0a217e282b8725840185aa5ef",
+    "scripts/process_fixture.py": "382dbe39f8b0e0dc6dfb920e23ae6dc600d0e6c907c73f313cfd9e7683df7f3e",
+    "scripts/ckd_reference.py": "91a8f9360684205f4bcfcbcf295e6498736f27d9c36c614a4eece66707d23b40",
+    "continuation_02/scripts/postprocess_frozen_terminal.py": "5537fa2fe4019c69ee042008471d6a45de1abb1451f2b81437ed5cd78b657705",
+    "continuation_02/scripts/terminal_certificate.py": "485b23247881310b5da5028d72a0f66cef29cc64dd80579704064546ba32a215",
+    "continuation_03/results/dependent_noise_summary.csv": "2c65934cf7b225db836a7126298aacdd88d073ca5f6ac5cb8c6fdeec886b023e",
+    "continuation_04/04_VALIDATION_PROTOCOL.md": "351412baf64673a869c8f5aaab613ccaa186f4214c9dae2b4571fa0d67a60e11"
+  },
+  "counts": {
+    "trajectories": 384,
+    "endpoints": 1152,
+    "cells": 9,
+    "anchor_records": 2304
+  },
+  "protocol": "lambda=1; delta=.05 separately for each method; no free minimum between probability methods",
+  "visible_inputs": "states z_1..z_H, tau, known b, fixed delta and lambda only",
+  "window_rule": "m=floor((H-1)/2), r=H-m, earlier window z_(r-m)..z_r",
+  "candidate_rule": "orthogonal Procrustes SVD of u.T @ r; exact real theory, fp64 candidate",
+  "transfer_rule": "basic min(2*r0,E_t+B_t) distance; optional coverage refinements in R2 not evaluated",
+  "precision": "float64 formulas, not outward rounded certification",
+  "max_prediction_forward_defect": 2.0053283331865004e-15,
+  "max_previous_summary_baseline_defect": 5.551115123125783e-17,
+  "code_sha256": {
+    "visible_certificates.py": "13913aa3e6162678e9773dee929ad028a6bf798b9c3541aa7a6b27d53fe4b24e",
+    "postprocess_visible.py": "e56d6f56bc6ca0f9ee2dde8f791261e373fcc96183fea012561c979965f35530"
+  },
+  "result_sha256": {
+    "visible_endpoints.csv": "98a481ddcea1a43928467df006019f147cfeef48a6ee5d3566aabe5fedebf67c",
+    "visible_anchors.csv": "74ebb6581fe8941dcbce28f38a103bbcfdd8edd92bb2a91f1d093b92dcac8616",
+    "visible_summary.csv": "cd048db6b925b1ce0d1825816294a83df0913fd2d14d7db25b43248ae2e3decb",
+    "trajectory_verification.csv": "699de4c504f1ead1d8576fae0654ef85b09b4eb5ab00d2d34a9fc68a00ff4088"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  }
+}

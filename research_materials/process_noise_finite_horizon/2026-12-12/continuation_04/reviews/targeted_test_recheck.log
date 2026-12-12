@@ -1,0 +1,11 @@
+test_adapted_regression_mixture_by_complete_enumeration (test_visible_certificates.VisibleTests.test_adapted_regression_mixture_by_complete_enumeration) ... ok
+test_past_window_anchor_is_frozen_before_final_innovations (test_visible_certificates.VisibleTests.test_past_window_anchor_is_frozen_before_final_innovations) ... ok
+test_procrustes_minimizes_observed_residual (test_visible_certificates.VisibleTests.test_procrustes_minimizes_observed_residual) ... ok
+test_ridge_exact_identity_and_uncovered_direction (test_visible_certificates.VisibleTests.test_ridge_exact_identity_and_uncovered_direction) ... ok
+test_scaled_anchor_minimum_matches_independent_linear_program (test_visible_certificates.VisibleTests.test_scaled_anchor_minimum_matches_independent_linear_program) ... ok
+test_zero_noise_and_one_query_boundaries (test_visible_certificates.VisibleTests.test_zero_noise_and_one_query_boundaries) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.052s
+
+OK

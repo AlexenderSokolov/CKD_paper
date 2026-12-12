@@ -1,0 +1,25 @@
+{
+  "reviewer": "/root/visible_independent_review",
+  "status": "PASS",
+  "author_modules_imported": [],
+  "new_random_draws": 0,
+  "new_panel_samples": 0,
+  "nonzero_source_weight_wronskian_exact": "432*exp(-36/49)/117649",
+  "conditional_uniform_moment_entries_integrated_exactly": 16,
+  "conditional_moment_smallest_eigenvalue_fixture": 3.332639805602902e-07,
+  "archived_fixture": {
+    "b": "0.01",
+    "seed": 0,
+    "H": 32
+  },
+  "source_suffix_max_abs_difference": 0.0,
+  "noiseless_window_shift_max_abs_difference": 1.1102230246251565e-16,
+  "observed_window_weight_difference": 0.033054571798406776,
+  "visible_kernel_defect_upper_bound": 0.16822835919942375,
+  "procrustes_residual": 0.05412698560812817,
+  "known_innovation_frobenius_upper_bound": 0.055677643628300216,
+  "procrustes_observed_trajectory_distance_bound": true,
+  "candidate_to_true_reference_visible_distance_bound": true,
+  "H8_window_no_gain_dimension_test": true,
+  "limits": "These finite identity checks supplement the line-by-line proofs; the full-span and concentration claims are analytical, not empirical."
+}
