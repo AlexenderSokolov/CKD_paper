@@ -1,5 +1,10 @@
 # CKD_paper — 二阶 CKD 与 Transformer
 
+## 无噪整合已完成 · 当前完整入口
+
+[完整统一稿](research_materials/consolidation_2026-12-12/unified_noiseless/CKD_Noiseless_Unified_2026-12-12.md) 已将原论文九项、一般L1–L4、共享几何、固定前缀和最新计算精度写入同一符号体系，保留完整证明、反例、参数条件与旧编号映射。[噪声准备稿](research_materials/consolidation_2026-12-12/unified_noiseless/CKD_Noise_Preparation_2026-12-12.md) 给出下一阶段的固定模型、能量恒等式、二阶矩入口和任务清单。分章版见 [Notion](https://app.notion.com/p/434b41f6f152816b97eedfe0b810c83a)。
+
+
 **研究目标：建立二阶 CKD 的一般分析理论，说明预测、算子恢复与有限计算分别在什么条件下获得保障。** 原论文、Attention 构造、后续理论、70 份正式训练权重和已完成的分析实验共同保存在本仓库。
 
 ## 当前入口 · 2026-12-12

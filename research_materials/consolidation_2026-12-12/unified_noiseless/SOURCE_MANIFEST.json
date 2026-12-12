@@ -1,0 +1,832 @@
+[
+  {
+    "kind": "repository",
+    "path": "AGENTS.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "961ee8611fc50a1675acf8757a94cc76ead48cd3",
+    "sha256": "d92dd21daec760176d4467b9c0a6af02c03e4f53e37ff3f9f00d7dffab460b2e",
+    "bytes": 1668,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/AGENTS.md",
+    "package_path": "evidence/repository/AGENTS.md"
+  },
+  {
+    "kind": "repository",
+    "path": "README.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "9472f3b3e70f0858aa12f943e081e27bba05f4ff",
+    "sha256": "b9188feb823583d47fe312ccce9553bb8882a6b7cf9ebff6f4feb612db33ddf0",
+    "bytes": 4889,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/README.md",
+    "package_path": "evidence/repository/README.md"
+  },
+  {
+    "kind": "repository",
+    "path": "START_HERE.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "beef4eb4d4469b1ef6c9c82eec828babaa1486a7",
+    "sha256": "1e9dd921d878d648a3f3e5ef8e2c5cb8b3434deb765d988d9002976db578b3a9",
+    "bytes": 2947,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/START_HERE.md",
+    "package_path": "evidence/repository/START_HERE.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/consolidation_2026-12-12/01_PROJECT_RESULTS.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "3eda3939d39d91d87e4afb25892ae38c4877f492",
+    "sha256": "1eb0f0fb11a3cb7864fdcda7b4cbb15a870e533349781bbfe33ceef43329d74c",
+    "bytes": 19154,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/consolidation_2026-12-12/01_PROJECT_RESULTS.md",
+    "package_path": "evidence/repository/research_materials/consolidation_2026-12-12/01_PROJECT_RESULTS.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/consolidation_2026-12-12/02_NOISELESS_GUARANTEES.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "8d00044883a63168ee11a46fe626832504bf2e84",
+    "sha256": "3cde0856385eaa861ef9979ed3013d680f27128f3469782bc7faf03ff231b750",
+    "bytes": 23642,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/consolidation_2026-12-12/02_NOISELESS_GUARANTEES.md",
+    "package_path": "evidence/repository/research_materials/consolidation_2026-12-12/02_NOISELESS_GUARANTEES.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/consolidation_2026-12-12/03_RESEARCH_PLAN.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "3b960efa21aa3ad44c46143b0cbc8f15eb56b31b",
+    "sha256": "6c9915508dfc05f423ef6e4785281e90951c14b868d924c5ef52d4f5732813b7",
+    "bytes": 14696,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/consolidation_2026-12-12/03_RESEARCH_PLAN.md",
+    "package_path": "evidence/repository/research_materials/consolidation_2026-12-12/03_RESEARCH_PLAN.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/consolidation_2026-12-12/04_SOURCE_MAP.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "ba5d0c88a637304159a7c44f02079f724d8f2f36",
+    "sha256": "be88c363a0f336903b1a1bc045f1e2a8521bd91bbc7d20b4c4a80ca14b2400e8",
+    "bytes": 10529,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/consolidation_2026-12-12/04_SOURCE_MAP.md",
+    "package_path": "evidence/repository/research_materials/consolidation_2026-12-12/04_SOURCE_MAP.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory_work/noiseless_precision_2026-12-12/00_README.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "317f7a17d074fa26c320235c2f0765ce0febad2e",
+    "sha256": "e0fc1cfaac6aee7c8c5e7a021697bcc0d693fca1ed7e91bfea77b30c59b72f91",
+    "bytes": 14384,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory_work/noiseless_precision_2026-12-12/00_README.md",
+    "package_path": "evidence/repository/research_materials/theory_work/noiseless_precision_2026-12-12/00_README.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory_work/noiseless_precision_2026-12-12/01_GENERAL_PROPAGATION.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "9e610df0c36fa8e02f628db78a35e0e1b24261de",
+    "sha256": "908f385151b170f6c3c77c63b2a12f20053563d04e8f293cfbbae14724661114",
+    "bytes": 15989,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory_work/noiseless_precision_2026-12-12/01_GENERAL_PROPAGATION.md",
+    "package_path": "evidence/repository/research_materials/theory_work/noiseless_precision_2026-12-12/01_GENERAL_PROPAGATION.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory_work/noiseless_precision_2026-12-12/02_roundoff_and_range.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "442012405a440e66a02e103db0119c1b3fa6b54b",
+    "sha256": "6d675c44db4ea8c27001d27fa4851470ee8962d4c2c5f5962a1fab17efb0f206",
+    "bytes": 30855,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory_work/noiseless_precision_2026-12-12/02_roundoff_and_range.md",
+    "package_path": "evidence/repository/research_materials/theory_work/noiseless_precision_2026-12-12/02_roundoff_and_range.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory_work/noiseless_precision_2026-12-12/03_SOURCE_STRUCTURAL_PRECISION.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "defdda94dc03afdd15465732a4ceaafd91ad15b8",
+    "sha256": "b7c1ab84e369b66fc8a5cc617d9d649033f76ebc696663b8d6d590d1cda43d9e",
+    "bytes": 17486,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory_work/noiseless_precision_2026-12-12/03_SOURCE_STRUCTURAL_PRECISION.md",
+    "package_path": "evidence/repository/research_materials/theory_work/noiseless_precision_2026-12-12/03_SOURCE_STRUCTURAL_PRECISION.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory_work/noiseless_precision_2026-12-12/04_PAPER_INSERT.tex",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "ddce880a84a973a76459e771d490f6c91afc783e",
+    "sha256": "b49dc2b598887dd9a7ac79904c14694ce246bd172f24c1001373f28db48f71a5",
+    "bytes": 12231,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory_work/noiseless_precision_2026-12-12/04_PAPER_INSERT.tex",
+    "package_path": "evidence/repository/research_materials/theory_work/noiseless_precision_2026-12-12/04_PAPER_INSERT.tex"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory_work/noiseless_precision_2026-12-12/06_PREPARATION_AND_UNDERFLOW.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "25b5d5871faf35eea9245a5c88ed0b907999287f",
+    "sha256": "2ced3429bc88cff9b1492a834941d7f462d5041a3055298a305dd584192989e2",
+    "bytes": 12343,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory_work/noiseless_precision_2026-12-12/06_PREPARATION_AND_UNDERFLOW.md",
+    "package_path": "evidence/repository/research_materials/theory_work/noiseless_precision_2026-12-12/06_PREPARATION_AND_UNDERFLOW.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory_work/noiseless_precision_2026-12-12/05_PROOF_REVIEW.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "23f87b5aa0a303d2426335448fe1135633b6130d",
+    "sha256": "c16c63ae6561f10122b75979600bca1407ad91a0822ce7cbce0c24af05ef6dc7",
+    "bytes": 7279,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory_work/noiseless_precision_2026-12-12/05_PROOF_REVIEW.md",
+    "package_path": "evidence/repository/research_materials/theory_work/noiseless_precision_2026-12-12/05_PROOF_REVIEW.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/archive/2026-12-11_swarm/results/RESEARCH_PROGRESS.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "df3fdce26c2d102612e45e515c0df286cdb8941c",
+    "sha256": "f9add41a356e64a956acb812993fa98aa81656556ca8d2c741c2c90f8c31f33f",
+    "bytes": 33415,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/archive/2026-12-11_swarm/results/RESEARCH_PROGRESS.md",
+    "package_path": "evidence/repository/research_materials/archive/2026-12-11_swarm/results/RESEARCH_PROGRESS.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/archive/2026-12-11_swarm/results/M1/critical_window_v03.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "7388e74fad588b0df4022ffa41bb95a42cc2748a",
+    "sha256": "873fa3fcbe432ffb73221634958389ddc416e7fe9087ebe9d238b2182d6585d9",
+    "bytes": 17689,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/archive/2026-12-11_swarm/results/M1/critical_window_v03.md",
+    "package_path": "evidence/repository/research_materials/archive/2026-12-11_swarm/results/M1/critical_window_v03.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/archive/2026-12-11_swarm/results/M1/constant_correction_review_v03.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "128ecd5ceb17024610fa6f91246c84dab2a7c36a",
+    "sha256": "07619cfcc764c4c5d012e7005e15c3ad936050505f3254f615bc95ed370e5e69",
+    "bytes": 2976,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/archive/2026-12-11_swarm/results/M1/constant_correction_review_v03.md",
+    "package_path": "evidence/repository/research_materials/archive/2026-12-11_swarm/results/M1/constant_correction_review_v03.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/archive/2026-12-11_swarm/results/P1/composite_scale_correction_v01.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "50620cd46e5717b6bdf3f5c74fd5b1b45330d094",
+    "sha256": "b6447995e157baeae1f65e8b8ac99ba45287d35acc4eac115c580e8eff89d484",
+    "bytes": 19863,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/archive/2026-12-11_swarm/results/P1/composite_scale_correction_v01.md",
+    "package_path": "evidence/repository/research_materials/archive/2026-12-11_swarm/results/P1/composite_scale_correction_v01.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/archive/2026-12-11_swarm/results/P1/composite_scale_correction_independent_review_v01.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "a9909989d6443b3cba9842cba2be8b5a43d39fbe",
+    "sha256": "db2cc7460aab50b7fcb5e5f38d8c30a6b4e773ca2d4a816ac73cd2adfe806fd2",
+    "bytes": 14112,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/archive/2026-12-11_swarm/results/P1/composite_scale_correction_independent_review_v01.md",
+    "package_path": "evidence/repository/research_materials/archive/2026-12-11_swarm/results/P1/composite_scale_correction_independent_review_v01.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/reference/original-paper.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "2815122e2428f9cde9a92cc93817cce9547c50d6",
+    "sha256": "36fb7ab80c7165ecd213735e454188efe1fdc85ce892eb34ee1be1df877fed43",
+    "bytes": 13597,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/reference/original-paper.md",
+    "package_path": "evidence/repository/research_materials/reference/original-paper.md"
+  },
+  {
+    "kind": "repository",
+    "path": "paper/sections/01_introduction.tex",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "037cecd13d85f98196cde1e67e403137b96a496a",
+    "sha256": "a6de017b7478fe79441e36a5c50f07e97cb28ee766312065349772f1913de085",
+    "bytes": 2499,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/paper/sections/01_introduction.tex",
+    "package_path": "evidence/repository/paper/sections/01_introduction.tex"
+  },
+  {
+    "kind": "repository",
+    "path": "paper/sections/02_framework.tex",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "ce3bcfc26f663d42e324778d2f2696fd582c9c2e",
+    "sha256": "98b076b4fe3f2ae87b9094ee43fc8063e538f26bbb17d57c1efbc82e680790e4",
+    "bytes": 3570,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/paper/sections/02_framework.tex",
+    "package_path": "evidence/repository/paper/sections/02_framework.tex"
+  },
+  {
+    "kind": "repository",
+    "path": "paper/sections/03_main_results.tex",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "84510ad127811b6d79281ab5c6d8c1acd4b26ebb",
+    "sha256": "8e0a2ae90d74032e0ca2dff417d6bae9937e5638cee277397fc02298b3fd40b7",
+    "bytes": 5952,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/paper/sections/03_main_results.tex",
+    "package_path": "evidence/repository/paper/sections/03_main_results.tex"
+  },
+  {
+    "kind": "repository",
+    "path": "paper/sections/appendix_core.tex",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "43d03e69b2aa107305f88df20084075220accea3",
+    "sha256": "ea5cd0c81102f0736b4af06d4e95c0357d1489375600f3d33bded73038cb375e",
+    "bytes": 5811,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/paper/sections/appendix_core.tex",
+    "package_path": "evidence/repository/paper/sections/appendix_core.tex"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory/01_representation.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "23ffe001eda0d7e0ab0290af740506ed64441c26",
+    "sha256": "81454ef5a5ef05b6bc08e62186a897df0525051f4c4a13e0b9a35b202d577633",
+    "bytes": 21096,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory/01_representation.md",
+    "package_path": "evidence/repository/research_materials/theory/01_representation.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory/02_targets.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "4c36c04a17d8eea77a210e8e912abf61a4e8aaf6",
+    "sha256": "f550bdb543db31d63dc808eae6ea7b2a75bdcc826dd554f0c12d309bc6f46eed",
+    "bytes": 25897,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory/02_targets.md",
+    "package_path": "evidence/repository/research_materials/theory/02_targets.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory/03_compatibility.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "0ace3703954ea5facd062b3d85a1e823df3a8931",
+    "sha256": "654a3e72e657e650780af202e3089968f09132a1ab3ba9956d227fc704bf81c5",
+    "bytes": 33593,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory/03_compatibility.md",
+    "package_path": "evidence/repository/research_materials/theory/03_compatibility.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory/04_prediction.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "f41f6e7e21b3580b4dc09d06116285eddcfc4af0",
+    "sha256": "6d4d41f3a31e1825b021a975f425c1056e8b9fac145c3f4fb153c761f52b2c23",
+    "bytes": 15343,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory/04_prediction.md",
+    "package_path": "evidence/repository/research_materials/theory/04_prediction.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory/05_geometry.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "027ee13fbff453d7f0a719e5306ecfcc916366b1",
+    "sha256": "5ca09f4cbaa71139b1410661ef61592db0f6b27830dd7f9abb4523b3f4531ab4",
+    "bytes": 21195,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory/05_geometry.md",
+    "package_path": "evidence/repository/research_materials/theory/05_geometry.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory/07_realization.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "1a7fcd9b8fcc93119245c3d937322fa779b3c198",
+    "sha256": "45df2a484c7b7c5bd58fcdc0c50c75dd59a176072c322211ee4b715bc4b37650",
+    "bytes": 20506,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory/07_realization.md",
+    "package_path": "evidence/repository/research_materials/theory/07_realization.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory_work/noiseless_swarm/A_foundations/REP-HS.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "69d8896f3c2a69580b46da374973a54a7ec256a1",
+    "sha256": "b07edc3ae0d98562dc1c0572209dac8f3e0400e93419311e541205f694311f08",
+    "bytes": 21301,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory_work/noiseless_swarm/A_foundations/REP-HS.md",
+    "package_path": "evidence/repository/research_materials/theory_work/noiseless_swarm/A_foundations/REP-HS.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory_work/noiseless_swarm/A_foundations/DEP-FIXED.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "466bfc2921c7d49547ae95b61b36e18edee90fa9",
+    "sha256": "6289460f918b477bc05a8d33d410f93be1d9c957a7b5abeaac7b85bf166f8a08",
+    "bytes": 17524,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory_work/noiseless_swarm/A_foundations/DEP-FIXED.md",
+    "package_path": "evidence/repository/research_materials/theory_work/noiseless_swarm/A_foundations/DEP-FIXED.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory_work/exact_closure_2026-12-09/work/inputs/round2/results/C_L3_L4/C0_RESTART_THEOREMS.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "534dd73913cb951ee70c05ee5a4084324fadca90",
+    "sha256": "57a22b98853324e9ffe06f857c97ba2b8005aff5438b030e50f6707d275081df",
+    "bytes": 14088,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory_work/exact_closure_2026-12-09/work/inputs/round2/results/C_L3_L4/C0_RESTART_THEOREMS.md",
+    "package_path": "evidence/repository/research_materials/theory_work/exact_closure_2026-12-09/work/inputs/round2/results/C_L3_L4/C0_RESTART_THEOREMS.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory_work/exact_closure_2026-12-09/work/inputs/audit_round2/C_review.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "ac459daf5d73f0864932856cb49255f8eca15063",
+    "sha256": "06a93eda2a67affc6db46e586fed18cdaadcc912b0709e07640fcd58bda18f4a",
+    "bytes": 20493,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory_work/exact_closure_2026-12-09/work/inputs/audit_round2/C_review.md",
+    "package_path": "evidence/repository/research_materials/theory_work/exact_closure_2026-12-09/work/inputs/audit_round2/C_review.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/C3.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "0cecb60e5ce5e261a8a5a107e7f341559eee2730",
+    "sha256": "b96e2ed03b986c872513b894eb8373f9dc2b0e9fa26744cfbfb9ab9572c21842",
+    "bytes": 2845,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/C3.md",
+    "package_path": "evidence/repository/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/C3.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/C3_spectral_conditions.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "0d3609428eda012698c9f300f292b29572d4023a",
+    "sha256": "d39616f4e8a359b3837b8b6c9ed9ccdc016a36ecd099415ee034fe90662670f9",
+    "bytes": 4078,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/C3_spectral_conditions.md",
+    "package_path": "evidence/repository/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/C3_spectral_conditions.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/C3_distribution_family.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "c6e78338b72819107c6908ad5a68672070e7df3f",
+    "sha256": "a21eecab1f7e0d60f477092557ccb39c110845f017e5fd900686417aa0fcf957",
+    "bytes": 1975,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/C3_distribution_family.md",
+    "package_path": "evidence/repository/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/C3_distribution_family.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/C3_boundaries.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "65b39a838b6cfa593870e82721b597e45fe8d4cd",
+    "sha256": "fc16a0a8f72ba7514c732b07e126790894f5a5987d511d954660526bdf0f212a",
+    "bytes": 2458,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/C3_boundaries.md",
+    "package_path": "evidence/repository/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/C3_boundaries.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/A_L2_MULTIFREQUENCY.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "bf219306c40d5acd218ee08bbfe5c173b6421e22",
+    "sha256": "09569bcbd411e02f63b76c7d1271a9cf73096bf330a1ce8c1037d8201b393f6f",
+    "bytes": 12825,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/A_L2_MULTIFREQUENCY.md",
+    "package_path": "evidence/repository/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/A_L2_MULTIFREQUENCY.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/A_L2_RESONANCE.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "cc7ef96b3018fbd3f4599c1ae0597f3597843306",
+    "sha256": "58cb3451f1a096152dad582b30ca869aa0091e976d0ff0a931584620ea6e6e76",
+    "bytes": 11786,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/A_L2_RESONANCE.md",
+    "package_path": "evidence/repository/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/A_L2_RESONANCE.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/A_L2_ARITHMETIC.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "4090cd1771bed93ea7f27ccb0725fa0f062355ac",
+    "sha256": "919dee1c66f60ec06426691d5e96cddcde662054f839bb4de0e83d6b8a471314",
+    "bytes": 11258,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/A_L2_ARITHMETIC.md",
+    "package_path": "evidence/repository/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/A_L2_ARITHMETIC.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory_work/exact_closure_2026-12-09/work/inputs/round2/inputs/source_snapshot/versions/0cd97c2/C-L2-RATE.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "24815f8acda1151e4719b8394189370ce9c78cdc",
+    "sha256": "475f4f5126cf0bcc735f214014c093dc0ccbba4f7d4fd5cf7870cac0b53a15c2",
+    "bytes": 12698,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory_work/exact_closure_2026-12-09/work/inputs/round2/inputs/source_snapshot/versions/0cd97c2/C-L2-RATE.md",
+    "package_path": "evidence/repository/research_materials/theory_work/exact_closure_2026-12-09/work/inputs/round2/inputs/source_snapshot/versions/0cd97c2/C-L2-RATE.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/baseline/L1_CANONICAL_ERRATUM.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "ba040228ab17a8a124ef2d4557d88d62569517df",
+    "sha256": "eae462c9d3ef2fccfeefd0a35bda00ed7d4797e9c90b3665819db389d4dd2645",
+    "bytes": 4294,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/baseline/L1_CANONICAL_ERRATUM.md",
+    "package_path": "evidence/repository/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/baseline/L1_CANONICAL_ERRATUM.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/reviews/fifth_equation_audit_C3.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "33f18e6633704da47be8859b397dee39e75d5bb5",
+    "sha256": "f9339083ab5360fc78b29a481b3be4fff66e2dbaf66ee9ecc9a9e52e13b1b2c3",
+    "bytes": 10191,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/reviews/fifth_equation_audit_C3.md",
+    "package_path": "evidence/repository/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/reviews/fifth_equation_audit_C3.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/reviews/fifth_adversarial_audit_C3.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "9e7e6cea36065559d49395307917f0e63183e80c",
+    "sha256": "cc18fb2c42ccfb01dd51da51c8f64717b59ba336d3963ee3a9f8ad3c3587cb5d",
+    "bytes": 6914,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/reviews/fifth_adversarial_audit_C3.md",
+    "package_path": "evidence/repository/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/reviews/fifth_adversarial_audit_C3.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/checks/A_L2_effective_search_contract.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "670949fb1c44380bda1460a0a986e365dab53faa",
+    "sha256": "87ff173720d47e5e5c8e423d70b79e8b0002fc7b2e783f008b26f40cde2de3aa",
+    "bytes": 4948,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/checks/A_L2_effective_search_contract.md",
+    "package_path": "evidence/repository/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/checks/A_L2_effective_search_contract.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/A_L2_SHARPNESS.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "3e634b4f9aea277607624663a10fe613348bc33e",
+    "sha256": "b52b5e9b41c6aa575d182622773f0230475def8ead7050829c7b458f9ca301d5",
+    "bytes": 8353,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/A_L2_SHARPNESS.md",
+    "package_path": "evidence/repository/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/theory/A_L2_SHARPNESS.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory_work/noiseless_swarm/A_foundations/L1-SOURCE.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "8bf969ee6a32bca9e23784a736f4d4ffab6c6653",
+    "sha256": "2228265b5dcc1fc5aa83fa6cf7b990521d332524fc8b4ec0622e2e526085f631",
+    "bytes": 14344,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory_work/noiseless_swarm/A_foundations/L1-SOURCE.md",
+    "package_path": "evidence/repository/research_materials/theory_work/noiseless_swarm/A_foundations/L1-SOURCE.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory_work/2026-11-30/05_operator_recovery.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "a27e9cd75371565e2072bb664d7c1ada0a971b79",
+    "sha256": "433c4f34ee1fd8ee787a6b7b69d9be3e16f433ba4d4610680a1dc71f32659087",
+    "bytes": 19191,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory_work/2026-11-30/05_operator_recovery.md",
+    "package_path": "evidence/repository/research_materials/theory_work/2026-11-30/05_operator_recovery.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory/06_recovery.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "af8ca62b35d65134dba15888c2f301697840ed89",
+    "sha256": "8f9372d88496135ad721d08a5a6a020a969a366d9781a7479f9013df5807ab7e",
+    "bytes": 37334,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory/06_recovery.md",
+    "package_path": "evidence/repository/research_materials/theory/06_recovery.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/baseline/REVIEW_AND_STATUS_ALIGNMENT.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "39e96cd6a23f5ca7f0b58ca8a5192ea3b15d053d",
+    "sha256": "32487c5b031c2d8e92e6f705cf4d33537e4a03c9286b75b4cd7010af977dedbb",
+    "bytes": 5474,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/baseline/REVIEW_AND_STATUS_ALIGNMENT.md",
+    "package_path": "evidence/repository/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/baseline/REVIEW_AND_STATUS_ALIGNMENT.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory_work/exact_closure_2026-12-09/work/inputs/round2/results/C_L3_L4/C1_FINITE_N.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "269bff8fdd31988d98441e071fed2174140f596c",
+    "sha256": "350ef0b5d318b9640e7c80ca3ce48f53bd7b9b7f3343a48538f7bbb69020d085",
+    "bytes": 9213,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory_work/exact_closure_2026-12-09/work/inputs/round2/results/C_L3_L4/C1_FINITE_N.md",
+    "package_path": "evidence/repository/research_materials/theory_work/exact_closure_2026-12-09/work/inputs/round2/results/C_L3_L4/C1_FINITE_N.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/reviews/ninth_equation_audit_A_interfaces_multifrequency.json",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "f69552dc60669557b5eea57fa3b8be3b04b6383d",
+    "sha256": "f4cbaefac0799f79f5c40bbeb53c3234d95fdb148c439cd04e80f1bcc9375950",
+    "bytes": 1544,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/reviews/ninth_equation_audit_A_interfaces_multifrequency.json",
+    "package_path": "evidence/repository/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/reviews/ninth_equation_audit_A_interfaces_multifrequency.json"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/reviews/ninth_adversarial_audit_A_interfaces_multifrequency.json",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "175fe2ee2bb748eaf9403306b712a111d7cb0c90",
+    "sha256": "f49b0d75e691d3e3125c2de40fe9a04b3e2527af0c2611e061a30385722c3284",
+    "bytes": 2218,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/reviews/ninth_adversarial_audit_A_interfaces_multifrequency.json",
+    "package_path": "evidence/repository/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/reviews/ninth_adversarial_audit_A_interfaces_multifrequency.json"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory_work/exact_closure_2026-12-09/work/inputs/round2/inputs/source_snapshot/research_materials/theory_work/noiseless_swarm/inputs/02_CKD_Current_Theory_Snapshot.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "5d6820fbed6826fd83cdf84783644334d17eb493",
+    "sha256": "a379e346ecbb4bbd0a8438878cccb690bca90c32a13728bb4d8278cec23d7943",
+    "bytes": 230492,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory_work/exact_closure_2026-12-09/work/inputs/round2/inputs/source_snapshot/research_materials/theory_work/noiseless_swarm/inputs/02_CKD_Current_Theory_Snapshot.md",
+    "package_path": "evidence/repository/research_materials/theory_work/exact_closure_2026-12-09/work/inputs/round2/inputs/source_snapshot/research_materials/theory_work/noiseless_swarm/inputs/02_CKD_Current_Theory_Snapshot.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/reviews/ninth_equation_audit_A_interfaces_multifrequency.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "17605a9eb8d95cdf8efe4c3c595c8a5b75e8f409",
+    "sha256": "bda119d2e1da6243853bbea229cf9bd5274e04fe55c1c81bb758c496ae1527ed",
+    "bytes": 7088,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/reviews/ninth_equation_audit_A_interfaces_multifrequency.md",
+    "package_path": "evidence/repository/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/reviews/ninth_equation_audit_A_interfaces_multifrequency.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory_work/exact_closure_2026-12-09/work/outputs/reviews/ninth_adversarial_audit_A_interfaces_multifrequency.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "28f13098617e1d6ab48388927f16c25ceba8443d",
+    "sha256": "c25c9106d0b78da927d69bda940c4bbeca82642ace5e4299d68dba546af71a41",
+    "bytes": 6521,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/reviews/ninth_adversarial_audit_A_interfaces_multifrequency.md",
+    "package_path": "evidence/repository/research_materials/theory_work/exact_closure_2026-12-09/work/outputs/reviews/ninth_adversarial_audit_A_interfaces_multifrequency.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/next_work/2026-11-30/01_recovery_queries.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "de3f743cde1f7ef3cf9225be26ed97166d149572",
+    "sha256": "dec4dbd7b6159286b7f9313e4ef5e2b782326cd44605c433780ec0eefd6cc523",
+    "bytes": 11325,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/next_work/2026-11-30/01_recovery_queries.md",
+    "package_path": "evidence/repository/research_materials/next_work/2026-11-30/01_recovery_queries.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory_work/exact_closure_2026-12-09/work/inputs/round2/results/A_L1_L2/A0_errata.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "8125e9fe4852021bf3430adbb33af80f97dcf06c",
+    "sha256": "fdd8fd1e0b64e6cf0699be4bf33a6e9c40fc39f5c249153ae0b16542f6132547",
+    "bytes": 10058,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory_work/exact_closure_2026-12-09/work/inputs/round2/results/A_L1_L2/A0_errata.md",
+    "package_path": "evidence/repository/research_materials/theory_work/exact_closure_2026-12-09/work/inputs/round2/results/A_L1_L2/A0_errata.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/consolidation_2026-12-12/repository_baseline_inventory.csv",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "3dcc91df883786fde029b160d73d8342bc8407a4",
+    "sha256": "a52a68b18a1109b8af6f4d96dbef6301fda76ded55aa391a8f829d393b6b309e",
+    "bytes": 494912,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/consolidation_2026-12-12/repository_baseline_inventory.csv",
+    "package_path": "evidence/repository/research_materials/consolidation_2026-12-12/repository_baseline_inventory.csv"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/consolidation_2026-12-12/pause_source_map.csv",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "1f5f0f6eeb09e4496a0c22cd6eb2d3e537c76230",
+    "sha256": "97aacf608c2d23ecb7b7abc2d7de9b541b8c122c1a93b9c250ae6b1ecd979d77",
+    "bytes": 210418,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/consolidation_2026-12-12/pause_source_map.csv",
+    "package_path": "evidence/repository/research_materials/consolidation_2026-12-12/pause_source_map.csv"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/REPRODUCE_20261205.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "045a5bf09806e96cac915162700434796094a21e",
+    "sha256": "dccdb22be3e001f59495c6d83fa1def38f33bf5c12e4abb92d5e9d54ab860f71",
+    "bytes": 7458,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/REPRODUCE_20261205.md",
+    "package_path": "evidence/repository/research_materials/REPRODUCE_20261205.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/reviews/2026-12-05/CKD_Paper_Experiment_Section_2026-12-05.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "b8cc3814807863f966d39a07ba98aadb17ef9c6a",
+    "sha256": "a7f070a044253554cbbd73df9972ce3d7e0fa30e524a83397c07d0b36ee3cbef",
+    "bytes": 6822,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/reviews/2026-12-05/CKD_Paper_Experiment_Section_2026-12-05.md",
+    "package_path": "evidence/repository/research_materials/reviews/2026-12-05/CKD_Paper_Experiment_Section_2026-12-05.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/reviews/2026-12-05/CKD_Closeout_Report_2026-12-05.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "73f6316f446ead21b4bd360755ed5770380f8f74",
+    "sha256": "e2ebaf68174628537c5550577f30bf608e6c550a94eb419800d8aba3198bce8b",
+    "bytes": 9835,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/reviews/2026-12-05/CKD_Closeout_Report_2026-12-05.md",
+    "package_path": "evidence/repository/research_materials/reviews/2026-12-05/CKD_Closeout_Report_2026-12-05.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/reviews/2026-12-05/CKD_Next_Results_Review_2026-11-30.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "7eba06a23a40c07d6c6ba810e6c2031c904227f6",
+    "sha256": "6b3307298a00e9681d39a3139ed514aa67d01ce6aa55ebc4b8e9524d3afa9b10",
+    "bytes": 29974,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/reviews/2026-12-05/CKD_Next_Results_Review_2026-11-30.md",
+    "package_path": "evidence/repository/research_materials/reviews/2026-12-05/CKD_Next_Results_Review_2026-11-30.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/theory_work/2026-11-30/06_noise_and_information.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "d5dfec30799662c55b50c1bbc92f277289cd4844",
+    "sha256": "10896b59e6182fd75ea1807490f5ccfbf87adb6a84fe29dde32b91ba66db9e9c",
+    "bytes": 19030,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/theory_work/2026-11-30/06_noise_and_information.md",
+    "package_path": "evidence/repository/research_materials/theory_work/2026-11-30/06_noise_and_information.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/next_work/2026-11-30/06_noise_information.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "d5c7b1357112336ae5db2bddc710476474836521",
+    "sha256": "97a9b004c5664f7c8bf803865696277b7343d0f1dc939f35c2bab2f1e0e05339",
+    "bytes": 10670,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/next_work/2026-11-30/06_noise_information.md",
+    "package_path": "evidence/repository/research_materials/next_work/2026-11-30/06_noise_information.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/reference/versions-and-open-questions.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "7473c8c479ac3c56ea5a6aaa53ccf19f22ce0410",
+    "sha256": "94fecc9b0ca85400e94b4a3ad0f03e6ec7f56f3e3a67d78a7dbeadb95a985dc3",
+    "bytes": 15734,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/reference/versions-and-open-questions.md",
+    "package_path": "evidence/repository/research_materials/reference/versions-and-open-questions.md"
+  },
+  {
+    "kind": "repository",
+    "path": "research_materials/reference/proofs.md",
+    "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+    "git_blob_sha": "c547022586cd7f4527058f1655138d15e5f6e6fb",
+    "sha256": "35519fb5a51e34b861f303e43ab8f53a4f04d3f1bc24e80a3436f1fab9170794",
+    "bytes": 16698,
+    "url": "https://github.com/AlexenderSokolov/CKD_paper/blob/fcf87735d7104f99476d8081290d318a2044ff94/research_materials/reference/proofs.md",
+    "package_path": "evidence/repository/research_materials/reference/proofs.md"
+  },
+  {
+    "kind": "historical_library_source",
+    "path": "01_CKD_Noiseless_Swarm_Plan.md",
+    "sha256": "6cf526a5692390179e5346173c35464db15b51d0107846370b4b608bf27545fd",
+    "bytes": 34890,
+    "package_path": "evidence/library/01_CKD_Noiseless_Swarm_Plan.md"
+  },
+  {
+    "kind": "historical_library_source",
+    "path": "01_CKD_Research_Brief.md",
+    "sha256": "f21dfcac803791ec32a65a68291dfd86dfbef5433f806b1bc01338e46f1c9681",
+    "bytes": 17224,
+    "package_path": "evidence/library/01_CKD_Research_Brief.md"
+  },
+  {
+    "kind": "historical_library_source",
+    "path": "02_CKD_Candidate_Proofs.md",
+    "sha256": "e9aeeec304e6f5842b41bc509c6d5a0e559d3f8c1c19400f80b767bddc2b5173",
+    "bytes": 10303,
+    "package_path": "evidence/library/02_CKD_Candidate_Proofs.md"
+  },
+  {
+    "kind": "historical_library_source",
+    "path": "02_CKD_Current_Theory_Snapshot.md",
+    "sha256": "a379e346ecbb4bbd0a8438878cccb690bca90c32a13728bb4d8278cec23d7943",
+    "bytes": 230492,
+    "package_path": "evidence/library/02_CKD_Current_Theory_Snapshot.md"
+  },
+  {
+    "kind": "historical_library_source",
+    "path": "03_CKD_Foundations.md",
+    "sha256": "2422690b100ad5427295c5777392c492301b72294edf2f92c070409ffa2da28f",
+    "bytes": 157900,
+    "package_path": "evidence/library/03_CKD_Foundations.md"
+  },
+  {
+    "kind": "historical_library_source",
+    "path": "04_CKD_Recovery.md",
+    "sha256": "c84279b90b0ca3e06d712dfbc180e2e08df79530bd30a648b22aa883da6f44df",
+    "bytes": 68930,
+    "package_path": "evidence/library/04_CKD_Recovery.md"
+  },
+  {
+    "kind": "historical_library_source",
+    "path": "05_CKD_Convergence_Noise.md",
+    "sha256": "7bd4376bc89a6b165fa1d6a1dfcf063aa1364e7a8c0013155b2433fb5cdc15cd",
+    "bytes": 110207,
+    "package_path": "evidence/library/05_CKD_Convergence_Noise.md"
+  },
+  {
+    "kind": "historical_library_source",
+    "path": "CKD_Exact_Closure_Plan_2026-12-07.md",
+    "sha256": "91a45fa81d0c9da70c56c842cc4efdaf4f341147157dbb884081887a7b645cf4",
+    "bytes": 196031,
+    "package_path": "evidence/library/CKD_Exact_Closure_Plan_2026-12-07.md"
+  },
+  {
+    "kind": "historical_library_source",
+    "path": "CKD_Gemini_Claim_Ledger_2026-12-11.csv",
+    "sha256": "ebe09c7a0003a9ca1d409fa607b28b3d9cf8604510744322b48a7b4c1c4575f0",
+    "bytes": 33738,
+    "package_path": "evidence/library/CKD_Gemini_Claim_Ledger_2026-12-11.csv"
+  },
+  {
+    "kind": "historical_library_source",
+    "path": "CKD_Gemini_Report_Review_2026-12-11.md",
+    "sha256": "40753650fbfa5b9aed5ac4aca703a601ad38dc2b27a58d3594f834b658910a2a",
+    "bytes": 154420,
+    "package_path": "evidence/library/CKD_Gemini_Report_Review_2026-12-11.md"
+  },
+  {
+    "kind": "historical_library_source",
+    "path": "CKD_Gemini_Review_and_Plan_2026-12-11.zip",
+    "sha256": "8a0a77413fd7c032a898c1cf04a3dbbe797872450c9447a7feb3a8dfaffd2004",
+    "bytes": 99076,
+    "package_path": "evidence/library/CKD_Gemini_Review_and_Plan_2026-12-11.zip"
+  },
+  {
+    "kind": "historical_library_source",
+    "path": "CKD_L1-L4_Review_2026-12-07.md",
+    "sha256": "c24fabb8cc42af59b921bb6f5ed5657b27fb4cc351cdf61364f2b0cfd080c2b0",
+    "bytes": 29873,
+    "package_path": "evidence/library/CKD_L1-L4_Review_2026-12-07.md"
+  },
+  {
+    "kind": "historical_library_source",
+    "path": "CKD_Next_Research_Plan_2026-12-11.md",
+    "sha256": "a2756db4cf3c2759ca8a2999a08f7521710b07d2e0d3429503edaa76b4337848",
+    "bytes": 16412,
+    "package_path": "evidence/library/CKD_Next_Research_Plan_2026-12-11.md"
+  },
+  {
+    "kind": "historical_library_source",
+    "path": "CKD_Online_Continuation_Handbook_2026-12-09.md",
+    "sha256": "eca9733ab964ba0c4706fa18541c2ee3a2c797ab6b5800474d721639948a7ada",
+    "bytes": 98097,
+    "package_path": "evidence/library/CKD_Online_Continuation_Handbook_2026-12-09.md"
+  },
+  {
+    "kind": "historical_library_source",
+    "path": "CKD_Progress_and_Open_Problems_2026-12-10.md",
+    "sha256": "f39d108f066c3b6611ab85ede95536dafbe63860a3a103eb4707397962ddba40",
+    "bytes": 32868,
+    "package_path": "evidence/library/CKD_Progress_and_Open_Problems_2026-12-10.md"
+  },
+  {
+    "kind": "historical_library_source",
+    "path": "CKD_Proof_Corrections_2026-12-07.md",
+    "sha256": "a5ed7021b75e3e9b65860dda7c1205c33ce80442826ce0331de7adea42ca1f51",
+    "bytes": 15329,
+    "package_path": "evidence/library/CKD_Proof_Corrections_2026-12-07.md"
+  },
+  {
+    "kind": "historical_library_source",
+    "path": "CKD_Research_Assessment_2026-12-11.md",
+    "sha256": "201ecca77dbbe0391b217fef1b86fd220ffd81dbeac930596d5922a55eff863a",
+    "bytes": 27771,
+    "package_path": "evidence/library/CKD_Research_Assessment_2026-12-11.md"
+  },
+  {
+    "kind": "historical_library_source",
+    "path": "CKD_Research_Handoff_2026-12-11.zip",
+    "sha256": "ed7f81d58d4df0cf91888e045d5dfab4c3666c881c1c53821b03f87bfa5513ae",
+    "bytes": 1220556,
+    "package_path": "evidence/library/CKD_Research_Handoff_2026-12-11.zip"
+  },
+  {
+    "kind": "historical_library_source",
+    "path": "CKD_Results_Guarantees_and_Plan_2026-12-12.md",
+    "sha256": "0799e171c54917a6b93d41779cac1ddefbe23b744248b506f646c9ae64724b3f",
+    "bytes": 81934,
+    "package_path": "evidence/library/CKD_Results_Guarantees_and_Plan_2026-12-12.md"
+  },
+  {
+    "kind": "historical_library_source",
+    "path": "CKD_Swarm_Pause_2026-12-11.zip",
+    "sha256": "e7ddef92616a0699cea073a72f1d4af418e62fca5a7e22a846b400936dfb437c",
+    "bytes": 3064556,
+    "package_path": "evidence/library/CKD_Swarm_Pause_2026-12-11.zip"
+  }
+]

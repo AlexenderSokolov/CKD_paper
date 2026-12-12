@@ -1,5 +1,10 @@
 # 成果来源、历史材料与当前采用关系
 
+## 无噪整合已完成 · 当前完整入口
+
+[完整统一稿](unified_noiseless/CKD_Noiseless_Unified_2026-12-12.md) 已将原论文九项、一般L1–L4、共享几何、固定前缀和最新计算精度写入同一符号体系，保留完整证明、反例、参数条件与旧编号映射。[噪声准备稿](unified_noiseless/CKD_Noise_Preparation_2026-12-12.md) 给出下一阶段的固定模型、能量恒等式、二阶矩入口和任务清单。分章版见 [Notion](https://app.notion.com/p/434b41f6f152816b97eedfe0b810c83a)。
+
+
 更新：2026-12-12。
 
 ## 1. 本次整理覆盖哪些材料
@@ -92,3 +97,8 @@
 旧证明保持原字节；新综述、状态更新和计划单独写入本目录。已有一般成果进入论文主线；专门周期、固定根式频率、算术端点和低谷材料保留历史索引。
 
 下一轮从 [当前研究计划](03_RESEARCH_PLAN.md) 接续。每个新命题说明使用哪项既有结果、补上哪项一般保证及其论文位置。
+
+
+## 本次完整统一稿的补充来源
+
+数值专题00–06、原九项映射、一般L2–L4与P1/M1来源已并入 [新来源清单](unified_noiseless/SOURCE_MANIFEST.json)。详见 [覆盖与修正说明](unified_noiseless/chapters/06_Integration_Notes.md) 和 [本次审读](unified_noiseless/review/)。原被审文件保持原字节。

@@ -1,0 +1,68 @@
+{
+  "home": {
+    "id": "434b41f6-f152-816b-97ee-dfe0b810c83a",
+    "url": "https://app.notion.com/p/434b41f6f152816b97eedfe0b810c83a"
+  },
+  "children": [
+    {
+      "id": "434b41f6-f152-818c-907f-ff2d50a5fc29",
+      "url": "https://app.notion.com/p/434b41f6f152818c907fff2d50a5fc29?pvs=204",
+      "properties": {
+        "title": "01｜对象、统一符号、四种权重与固定点"
+      }
+    },
+    {
+      "id": "434b41f6-f152-81c6-965f-cdd1dc14b5a2",
+      "url": "https://app.notion.com/p/434b41f6f15281c6965fcdd1dc14b5a2?pvs=204",
+      "properties": {
+        "title": "02｜有效目标、共享几何与固定前缀精确求解"
+      }
+    },
+    {
+      "id": "434b41f6-f152-8190-aac4-c1ee80e076ee",
+      "url": "https://app.notion.com/p/434b41f6f1528190aac4c1ee80e076ee?pvs=204",
+      "properties": {
+        "title": "03｜L1预测、L2可见恢复与失败机制"
+      }
+    },
+    {
+      "id": "434b41f6-f152-816d-949c-de46c16bbf7e",
+      "url": "https://app.notion.com/p/434b41f6f152816d949cde46c16bbf7e?pvs=204",
+      "properties": {
+        "title": "04｜L3完整恢复、L4速率与样本复杂度"
+      }
+    },
+    {
+      "id": "434b41f6-f152-81d2-b56f-cb9bf12e1417",
+      "url": "https://app.notion.com/p/434b41f6f15281d2b56fcb9bf12e1417?pvs=204",
+      "properties": {
+        "title": "05｜有限层、数值稳定性与完整计算精度"
+      }
+    },
+    {
+      "id": "434b41f6-f152-8135-92ab-ef3c963e3815",
+      "url": "https://app.notion.com/p/434b41f6f152813592abef3c963e3815?pvs=204",
+      "properties": {
+        "title": "06｜Attention实现与既有实验归位"
+      }
+    },
+    {
+      "id": "434b41f6-f152-81b2-9760-f592d68ebfe9",
+      "url": "https://app.notion.com/p/434b41f6f15281b29760f592d68ebfe9?pvs=204",
+      "properties": {
+        "title": "07｜一般历史工具、覆盖映射与整合说明"
+      }
+    },
+    {
+      "id": "434b41f6-f152-819b-b2bc-d6f110330f06",
+      "url": "https://app.notion.com/p/434b41f6f152819bb2bcd6f110330f06?pvs=204",
+      "properties": {
+        "title": "08｜噪声阶段准备：对象、恒等式与下一步"
+      }
+    }
+  ],
+  "existing_entries_updated": [
+    "425b41f6f15281afa383d702658bc28f",
+    "433b41f6f152817fbf24d9adae398bbb"
+  ]
+}

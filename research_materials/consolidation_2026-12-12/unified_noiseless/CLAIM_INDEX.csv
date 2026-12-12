@@ -1,0 +1,36 @@
+chapter,statement,status,source_detail
+01_Foundations,定理 F-REP1：状态拼接的双向等价,established_with_stated_conditions,See statement and chapter source map
+01_Foundations,定理 F-REP2：实际指数核、全域物理表示与唯一性,established_with_stated_conditions,See statement and chapter source map
+01_Foundations,定理 F-TAR1：唯一解、精确闭式与前缀一致性,established_with_stated_conditions,See statement and chapter source map
+01_Foundations,定理 F-TAR2：有效目标、物理读出与在线正交投影,established_with_stated_conditions,See statement and chapter source map
+01_Foundations,定理 F-REP3：相同标量权重的逐层读出等价,established_with_stated_conditions,See statement and chapter source map
+01_Foundations,定理 F-TAR3：Richardson 与优化刻画,established_with_stated_conditions,See statement and chapter source map
+01_Foundations,命题 F-CMP：原稿有界二阶 raw 反例,established_with_stated_conditions,See statement and chapter source map
+01_Foundations,定理 F-EN：一般有效目标的投影能量,established_with_stated_conditions,See statement and chapter source map
+01_Foundations,定理 F-GEO1：欧氏限制、块度量与白化,established_with_stated_conditions,See statement and chapter source map
+01_Foundations,定理 F-GEO2：共享 $G_\tau$ 的全部伴随系统,established_with_stated_conditions,See statement and chapter source map
+01_Foundations,定理 F-GEO3：全族公共对称不变型只差一个标量,established_with_stated_conditions,See statement and chapter source map
+01_Foundations,命题 F-GEO4：结构化等距缺陷与共同尺度,established_with_stated_conditions,See statement and chapter source map
+01_Foundations,定理 F-GEO5：对未知 $Q$ 一致的精确目标范数,established_with_stated_conditions,See statement and chapter source map
+01_Foundations,推论 F-GEO6：三种尺度预算,established_with_stated_conditions,See statement and chapter source map
+01_Foundations,定理 F-DEP1：对所有初值收敛的充要条件,established_with_stated_conditions,See statement and chapter source map
+01_Foundations,定理 F-DEP2：任意初值 $T$ 层、零初值 $T-1$ 层,established_with_stated_conditions,See statement and chapter source map
+02_Recovery,定理 L1-E：source 能量恒等式,established_with_stated_conditions,See statement and chapter source map
+02_Recovery,定理 L2-D：正交分解与目标相关充要条件,established_with_stated_conditions,See statement and chapter source map
+02_Recovery,引理 WIN：同一窗口的双向关系,established_with_stated_conditions,See statement and chapter source map
+02_Recovery,定理 LIN：共同尺度二阶族的线性特征恢复,established_with_stated_conditions,See statement and chapter source map
+02_Recovery,定理 L2-C：守恒有限维轨道的可见恢复,established_with_stated_conditions,See statement and chapter source map
+02_Recovery,定理 L2-F：保留完整谱原子的全 $N$ 包络,established_with_stated_conditions,See statement and chapter source map
+02_Recovery,定理 L3-R：几乎必然与均方完整恢复,established_with_stated_conditions,See statement and chapter source map
+02_Recovery,定理 L4-S：样本与目标负矩条件给全 $N$ 率,established_with_stated_conditions,See statement and chapter source map
+02_Recovery,定理 L4-E：族统一的完整目标均方率,established_with_stated_conditions,See statement and chapter source map
+03_Computation,命题 NUM-01：逆范数、预测映射与末行证书,established_with_stated_conditions,See statement and chapter source map
+03_Computation,命题 NUM-02：source 的有限路径界,established_with_stated_conditions,See statement and chapter source map
+03_Computation,定理 NUM-03：全部矩阵幂与累计增益,established_with_stated_conditions,See statement and chapter source map
+03_Computation,推论 NUM-04：一般充分深度,established_with_stated_conditions,See statement and chapter source map
+03_Computation,定理 NUM-05：显式反馈闭合,established_with_stated_conditions,See statement and chapter source map
+03_Computation,命题 NUM-06：实际浮点的因果稳定化,established_with_stated_conditions,See statement and chapter source map
+03_Computation,定理 NUM-07：逐坐标有效系数的强终点界,established_with_stated_conditions,See statement and chapter source map
+03_Computation,定理 NUM-08：给定容差与实际计算一致性,established_with_stated_conditions,See statement and chapter source map
+04_Implementation_Experiments,定理 IMP-U1：精确逐层实现,established_with_stated_conditions,See statement and chapter source map
+04_Implementation_Experiments,命题 IMP-U2：共同分母的 row(source),established_with_stated_conditions,See statement and chapter source map

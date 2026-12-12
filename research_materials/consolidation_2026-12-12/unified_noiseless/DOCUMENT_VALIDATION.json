@@ -1,0 +1,16 @@
+{
+  "source_commit": "fcf87735d7104f99476d8081290d318a2044ff94",
+  "source_files": 89,
+  "repository_files_verified": 69,
+  "historical_originals": 20,
+  "numbered_equations": 188,
+  "numbered_statement_entries": 35,
+  "duplicate_equation_numbers": [],
+  "unresolved_numbered_equation_references": [],
+  "math_delimiters_even": true,
+  "code_fences_even": true,
+  "book_utf8_bytes": 220116,
+  "book_characters": 150013,
+  "noise_utf8_bytes": 12658,
+  "scope": "Document/source integrity and accompanying analytic reviews; no new model experiments."
+}

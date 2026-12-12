@@ -1,0 +1,37 @@
+# 二阶 CKD：从这里接手
+
+更新：2026-12-12。
+
+## 我们要解决什么
+
+研究未知二阶系统 x_{t+1}=A₁x_t+A₂x_{t−1}，分析 CKD 怎样利用已揭晓的历史标签预测、学习规律，并在明确的信息和计算条件下获得收敛保障。论文以一般条件性理论为主，实验用于分析。
+
+## 现在完成到哪里
+
+**L1–L4 都有保障性定理。** 已有预测能量预算、一般守恒轨道的可见恢复、独立重启下完整恢复的覆盖判据，以及可检查分布族上的完整误差率。固定前缀求解和一类一般系统上的充分深度也已有证明。
+
+**数值稳定性与计算精度的一般条件性理论也已完成。** 新增因果 Gram 条件界、source 路径传播、matched-row 全深度增益、状态与舍入反馈闭合、source 强终点界，以及满足目标误差的层数、有效位数和数值范围条件。先读 [新专题](research_materials/theory_work/noiseless_precision_2026-12-12/00_README.md)，再整合论文并推进明确噪声入口下的理论扩展。
+
+## 建议阅读顺序
+
+| 顺序 | 文档 | 读完应知道什么 |
+| --- | --- | --- |
+| 1 | [成果总表](research_materials/consolidation_2026-12-12/01_PROJECT_RESULTS.md) | 原论文、后续理论、实验与重要修订取得了什么 |
+| 2 | [无噪保障](research_materials/consolidation_2026-12-12/02_NOISELESS_GUARANTEES.md) | L1–L4 和稳定性的准确假设、结论、公式与证明入口 |
+| 3 | [当前研究计划](research_materials/consolidation_2026-12-12/03_RESEARCH_PLAN.md) | 一般传播、精度与含噪阶段怎样推进 |
+| 4 | [来源地图](research_materials/consolidation_2026-12-12/04_SOURCE_MAP.md) | 所有阶段原件、旧编号修订和逐文件对应 |
+| 5 | [原论文源码](paper/) 与 [Notion 总纲](https://app.notion.com/p/425b41f6f15281afa383d702658bc28f) | 原始论证与完整八章阅读版 |
+
+## 当前研究范围
+
+特定周期、固定根式频率、算术端点和低谷研究已停止，旧成果保留在档案。新的研究使用一般系统／分布类、可检查条件和清楚的误差量。原 62 题清单用于历史追溯。
+
+接手后先完成当前计划中的论文整合；进一步研究按“问题—已有依据—拟证结论—完整证明—论文位置”交付。可直接使用的研究指令见 [计划第 9 节](research_materials/consolidation_2026-12-12/03_RESEARCH_PLAN.md)。
+
+## 历史和实验材料
+
+- [原四轮与全部后续来源](research_materials/consolidation_2026-12-12/04_SOURCE_MAP.md)
+- [70 份权重及实验复现索引](research_materials/REPRODUCE_20261205.md)
+- [既有实验分析报告](research_materials/reviews/2026-12-05/CKD_Paper_Experiment_Section_2026-12-05.md)
+- [12 月 11 日最新科研材料](research_materials/archive/2026-12-11_swarm/README_ARCHIVE.md)
+- [修改前的仓库入口](research_materials/consolidation_2026-12-12/previous_entrypoints/)
