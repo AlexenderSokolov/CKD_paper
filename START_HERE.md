@@ -1,8 +1,10 @@
 # 二阶 CKD：从这里接手
 
-## 有限时域过程噪声已完成首轮与联合风险扩展
+## 有限时域过程噪声：末次预测批次已完成
 
-[过程噪声当前入口](research_materials/process_noise_finite_horizon/2026-12-12/README.md) 汇总 P0–P6、联合指数势、二阶注入几何、完整证明、三张图及冻结核验。所有已接收成果均附独立复核。当前接续问题为末次查询预测，沿同一系统、核与 source 更新展开。
+[过程噪声总入口](research_materials/process_noise_finite_horizon/2026-12-12/README.md) 已接入首轮 P0–P6、联合风险界与最新末次预测批次。
+
+最新结果是末次历史标签权重的精确式、物理与二阶几何误差证书，以及平均风险 O(1/H) 而末次误差保持 b² 的同族有限前缀反例。完整证明、两张新图、冻结数据后处理及非作者复核见 [末次预测整合](research_materials/process_noise_finite_horizon/2026-12-12/continuation_02/04_INTEGRATION.md)；[Notion 同步页](https://app.notion.com/p/434b41f6f152815e9c49fb84b9d433e2) 保留完整证明、图表和审阅。下一步集中研究保留状态依赖的历史噪声概率界。
 
 
 ## 无噪整合已完成 · 当前完整入口

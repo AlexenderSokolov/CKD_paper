@@ -1,0 +1,43 @@
+verified stored trajectories and terminal bounds: b=0, 128 stream IDs
+verified stored trajectories and terminal bounds: b=0.01, 128 stream IDs
+verified stored trajectories and terminal bounds: b=0.05, 128 stream IDs
+{
+  "arithmetic": "float64 observations; not interval certificates",
+  "frozen_amplitudes": [
+    "0",
+    "0.01",
+    "0.05"
+  ],
+  "frozen_horizons": [
+    8,
+    32,
+    128
+  ],
+  "frozen_per_timestep_rows_checked": 49152,
+  "gram_residual_sqrt_clipping_count": 0,
+  "max_error_decomposition_defect": 1.838509011661072e-15,
+  "max_frozen_mean_sq_defect": 0.0,
+  "max_frozen_per_timestep_clean_sq_defect": 0.0,
+  "max_frozen_terminal_sq_defect": 0.0,
+  "max_independent_gram_energy_identity_defect": 1.3322676295501878e-14,
+  "max_independent_gram_energy_identity_relative_defect": 1.0133284442927642e-15,
+  "max_predictor_equality_defect": 1.6662594659381951e-15,
+  "min_first_block_to_feature_sq_gap": 0.0020111828346589663,
+  "min_g_certificate_margin": 0.00899952831789338,
+  "min_g_to_generic_gap": 0.062051628079947824,
+  "min_generic_certificate_margin": 0.22709263879068659,
+  "min_geometric_certificate_margin": 0.0020094194445684343,
+  "min_geometric_to_g_gap": 1.0839695363529245e-08,
+  "min_l1_to_cauchy_gap": 0.0,
+  "new_samples": 0,
+  "new_training": false,
+  "original_inputs_unchanged": true,
+  "reconstructed_trajectories": 384,
+  "saved_weight_rows": 63360,
+  "status": "author draft pending independent review",
+  "stored_stream_ids": 128,
+  "terminal_rows": 1152,
+  "trajectory_hash_matches": 384,
+  "uncertainty_note": "Quantiles and SD describe the archived seed ensemble. Cells share streams; b=0 is one repeated deterministic path. No CI or independence across H/b is claimed.",
+  "witness_note": "Exact analytic formulas for a horizon-indexed counterexample, not extra sampled trajectories or one fixed law in H."
+}

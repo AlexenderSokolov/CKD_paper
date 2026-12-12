@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-12",
+  "parent": "434b41f6-f152-811b-a12d-e03323120061",
+  "hub": {
+    "id": "434b41f6-f152-815e-9c49-fb84b9d433e2",
+    "url": "https://app.notion.com/p/434b41f6f152815e9c49fb84b9d433e2?pvs=204",
+    "properties": {
+      "title": "过程噪声最新进展｜末次预测证书、严格反例与双端同步"
+    }
+  },
+  "proof_pages": [
+    {
+      "id": "434b41f6-f152-8111-a99d-ff5f92da54c8",
+      "url": "https://app.notion.com/p/434b41f6f1528111a99dff5f92da54c8?pvs=204",
+      "properties": {
+        "title": "T1｜末次预测：历史权重、物理几何证书与完整证明"
+      }
+    },
+    {
+      "id": "434b41f6-f152-8173-86be-f09e579550c7",
+      "url": "https://app.notion.com/p/434b41f6f152817386bef09e579550c7?pvs=204",
+      "properties": {
+        "title": "T2｜平均风险与末次误差：同族有限前缀反例"
+      }
+    }
+  ],
+  "result_review_pages": [
+    {
+      "id": "434b41f6-f152-81f5-b8d8-d0e8b25b2558",
+      "url": "https://app.notion.com/p/434b41f6f15281f5b8d8d0e8b25b2558?pvs=204",
+      "properties": {
+        "title": "T3｜末次预测证书：固定数据、两张新图与复现结果"
+      }
+    },
+    {
+      "id": "434b41f6-f152-815c-9215-e677bdc7a351",
+      "url": "https://app.notion.com/p/434b41f6f152815c9215e677bdc7a351?pvs=204",
+      "properties": {
+        "title": "T4｜末次预测成果独立复核：通过范围与版本绑定"
+      }
+    }
+  ],
+  "figures_attached_in_results": true,
+  "full_source_data_zip_attachment": "blocked by automatic approval; not retried via another path"
+}

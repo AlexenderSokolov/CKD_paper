@@ -1,0 +1,17 @@
+claim_id,kind,statement,conditions,status,evidence
+FH-TC1,theorem,Exact physical operator norm and HS norm,Shared orthogonal family and fixed physical target,proof complete; acceptance in independent review,01_TERMINAL_CERTIFICATE.md
+FH-TC2,theorem,Terminal label weights and reverse projection energy,Actual kernel source gain one W0 zero strict past,proof complete; acceptance in independent review,01_TERMINAL_CERTIFICATE.md
+FH-TC3,theorem,Observable physical terminal certificate,Past bounded innovations; known tau G and bounds,proof complete; acceptance in independent review,01_TERMINAL_CERTIFICATE.md
+FH-TC3G,theorem,Sharper fixed-defect geometric certificate,Unconstrained Q family with defect held fixed,proof complete; acceptance in independent review,01_TERMINAL_CERTIFICATE.md
+FH-TC4,theorem,Weighted Cauchy noise bound and l1 ordering,Same path and past amplitude contract,proof complete; acceptance in independent review,01_TERMINAL_CERTIFICATE.md
+FH-TC5,theorem,Finite triangular implementation and normalized inverse norm,Actual causal Gram; no Gram invertibility assumption,proof complete; acceptance in independent review,01_TERMINAL_CERTIFICATE.md
+FH-TC6,counterexample,MDS does not cancel terminal weighted historical cross terms,Explicit same-family independent bounded innovations,proof complete; acceptance in independent review,01_TERMINAL_CERTIFICATE.md
+FH-TC7,theorem,First physical block sharpens generic feature bounds,Fixed physical target and same noise envelope,proof complete; acceptance in independent review,01_TERMINAL_CERTIFICATE.md
+FH-TC8,corollary,Finite computation error adds to terminal certificate,Separate certified computation error and certificate upper enclosure,proof complete; acceptance in independent review,01_TERMINAL_CERTIFICATE.md
+FH-T2.1,counterexample,Average risk O(1/H) with terminal error b squared,Horizon-indexed prefix family d>=2 and one last past pulse,proof complete; acceptance in independent review,02_TERMINAL_OBSTRUCTION.md
+FH-T2.LAST,identity,Last label coefficient is source kernel ratio,Strict-past source on same observed prefix,proof complete; acceptance in independent review,02_TERMINAL_OBSTRUCTION.md
+FH-T2.NEC,conditional boundary,Latest amplitude term is necessary for this certificate to vanish,Claim about certificate; no universal actual-error lower bound,proof complete; acceptance in independent review,02_TERMINAL_OBSTRUCTION.md
+T3-REPLAY,numerical check,384 exact-rational trajectory hashes and frozen risk rows agree,Stored symbol streams and original fixed config,numerical observation; acceptance in independent review,03_RESULTS.md
+T3-WEIGHTS,numerical check,Terminal solve matches source and reverse energy identity,1152 frozen prefixes plus targeted edge/order tests,numerical observation; acceptance in independent review,03_RESULTS.md
+OPEN-T-PROB,open question,Sharper terminal historical noise probability bound,Must retain state-dependent terminal weights,open,04_INTEGRATION.md
+OPEN-T-CERT,open implementation,Certified floating evaluation of terminal bound,Needs rounding enclosures for weights norms sums,open,04_INTEGRATION.md

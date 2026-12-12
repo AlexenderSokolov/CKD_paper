@@ -1,0 +1,51 @@
+{
+  "analytic_witness_source": "../02_TERMINAL_OBSTRUCTION.md; tau=1/2, b=1/20, h1=1; terminal b^2, average (1/3+b^2)/H",
+  "certificate_inputs": [
+    "states z_1,...,z_H",
+    "fixed G_tau",
+    "known tau",
+    "past amplitude bounds b_s"
+  ],
+  "command_from_repository_root": "OPENBLAS_NUM_THREADS=1 python research_materials/process_noise_finite_horizon/2026-12-12/continuation_02/scripts/postprocess_frozen_terminal.py",
+  "environment": {
+    "numpy": "2.3.5",
+    "python": "3.12.16",
+    "scipy": "1.17.0"
+  },
+  "input_sha256_relative_to_parent": {
+    "results/pilot/config.json": "eaaeac6f06b199f556774d7528628fedef1e91314214d0df4fb2bd845ca01764",
+    "results/pilot/innovation_streams.json": "b26f08510a5dde05f960d65580975f3f7d97e28d73a1287c9d86092b45e9ab42",
+    "results/pilot/per_timestep.csv.gz": "3132b3a3d36bdb36dd9c3d7fba05795673313481b60d8636660c46165f2fe83c",
+    "results/pilot/statistics.csv": "80bc8e0b493fb6294f46d3092bae461e96db501a4387eff48e1a8402b65c9104",
+    "results/pilot/trajectory_hashes.jsonl": "0a9f299b340f3b9073025fa0401214c6ac2ef6c0a217e282b8725840185aa5ef",
+    "scripts/ckd_reference.py": "91a8f9360684205f4bcfcbcf295e6498736f27d9c36c614a4eece66707d23b40",
+    "scripts/process_fixture.py": "382dbe39f8b0e0dc6dfb920e23ae6dc600d0e6c907c73f313cfd9e7683df7f3e"
+  },
+  "numeric_certification": "none; all float64 evaluations are observations, with explicit discrepancy records",
+  "oracle_only_inputs": [
+    "Q via A1/A2",
+    "B",
+    "realized innovations",
+    "true conditional means"
+  ],
+  "postprocess_source_sha256": {
+    "scripts/postprocess_frozen_terminal.py": "5537fa2fe4019c69ee042008471d6a45de1abb1451f2b81437ed5cd78b657705",
+    "scripts/terminal_certificate.py": "485b23247881310b5da5028d72a0f66cef29cc64dd80579704064546ba32a215",
+    "tests/test_terminal_certificate.py": "ba00018cf41168885655f9c52e9c7af0e0562c6a74ac010887c4bc3aec5bf893"
+  },
+  "reference_predictor": "unmodified original ckd_reference.prepare_weights and forward_prepared; strict-past gain one",
+  "residual_norm_calculation": "independent normalized Gram quadratic form, not kappa_H minus weighted energy",
+  "result_sha256": {
+    "analytic_obstruction.csv": "ef24cb189213a151e419658083d49d9b893b85d755a6697419f655741df1504b",
+    "terminal_checks.json": "9e07e25cece05578757dfaade5e373d6f79e59e852af753ce7f2cb3437703831",
+    "terminal_endpoints.csv": "ed040d0204cd5f39e35412051dae3f03b10b066048795f3e78d7b72af4f0dc37",
+    "terminal_summary.csv": "e0bc671cf29b5df74a2ec23d0f64c219bfb518ed04607d10c88f17546c02715d",
+    "terminal_weights.csv.gz": "14872117d3199674226e9d59b0ff1d658d7ac583a88a64ef2522fc3bfa1021e3",
+    "trajectory_verification.csv": "738770336bd3266b3fc14070acb66ac7c7666b4d7ff907fd28a23fb93901b490"
+  },
+  "sampling": "none: exact stored coordinate/sign symbols decoded; no RNG or symbol_stream calls",
+  "schema_version": 1,
+  "source_repository_revision_at_run": "e2978c31f14c9c19a949375e6cc5091309c830b2",
+  "status": "author draft pending independent review",
+  "trajectory_reuse": "each seed/amplitude simulated once at H=128 with rational arithmetic; all three horizons are slices"
+}

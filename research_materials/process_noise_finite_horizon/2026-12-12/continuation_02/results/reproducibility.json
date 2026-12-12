@@ -1,0 +1,12 @@
+{
+  "note": "One targeted deterministic rerun after provenance-only source change; no new samples.",
+  "numeric_outputs_byte_identical_on_second_run": true,
+  "verified_sha256": {
+    "analytic_obstruction.csv": "ef24cb189213a151e419658083d49d9b893b85d755a6697419f655741df1504b",
+    "terminal_checks.json": "9e07e25cece05578757dfaade5e373d6f79e59e852af753ce7f2cb3437703831",
+    "terminal_endpoints.csv": "ed040d0204cd5f39e35412051dae3f03b10b066048795f3e78d7b72af4f0dc37",
+    "terminal_summary.csv": "e0bc671cf29b5df74a2ec23d0f64c219bfb518ed04607d10c88f17546c02715d",
+    "terminal_weights.csv.gz": "14872117d3199674226e9d59b0ff1d658d7ac583a88a64ef2522fc3bfa1021e3",
+    "trajectory_verification.csv": "738770336bd3266b3fc14070acb66ac7c7666b4d7ff907fd28a23fb93901b490"
+  }
+}

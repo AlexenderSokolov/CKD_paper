@@ -1,0 +1,6 @@
+H,tau_exact,b_exact,initial_state_energy_exact,first_clean_sq_exact,terminal_clean_sq_exact,mean_clean_sq_exact,terminal_clean_sq,mean_clean_sq,scope
+8,1/2,1/20,1,1/3,1/400,403/9600,0.0025,0.041979166666666665,different horizon-indexed law for each H; exact formula; no sampling
+32,1/2,1/20,1,1/3,1/400,403/38400,0.0025,0.010494791666666666,different horizon-indexed law for each H; exact formula; no sampling
+128,1/2,1/20,1,1/3,1/400,403/153600,0.0025,0.0026236979166666665,different horizon-indexed law for each H; exact formula; no sampling
+512,1/2,1/20,1,1/3,1/400,403/614400,0.0025,0.0006559244791666666,different horizon-indexed law for each H; exact formula; no sampling
+2048,1/2,1/20,1,1/3,1/400,403/2457600,0.0025,0.00016398111979166666,different horizon-indexed law for each H; exact formula; no sampling

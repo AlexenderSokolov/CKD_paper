@@ -1,0 +1,20 @@
+{
+  "figures": {
+    "figures/average_and_terminal_are_distinct.png": "cb7b302673c7ee9049c0797ff37c288ae8fc107e1214262bff649726f3395f8b",
+    "figures/average_and_terminal_are_distinct.svg": "827aa402b614ee2452e0209a92173450f8487ecb3b3d1084cbfd06c80989bdee",
+    "figures/terminal_error_and_certificates.png": "546224a3b0a82cd8f27cd48e931d14eb844b8c5ae7f397fd75ecfcdfb9ba89c4",
+    "figures/terminal_error_and_certificates.svg": "1dfb3025d208a1dbf6782b454452d6a1d003a7885546346b77e2395b67131970"
+  },
+  "inputs": {
+    "analytic_obstruction.csv": "ef24cb189213a151e419658083d49d9b893b85d755a6697419f655741df1504b",
+    "terminal_summary.csv": "e0bc671cf29b5df74a2ec23d0f64c219bfb518ed04607d10c88f17546c02715d"
+  },
+  "matplotlib_version": "3.10.8",
+  "plot_semantics": {
+    "analytic_panel": "exact horizon-indexed formulas only; no sampling or process simulation",
+    "line_values": "arithmetic means across archived stream IDs",
+    "shading": "empirical 10th and 90th percentiles, not confidence intervals"
+  },
+  "script_sha256": "12962e1b471f2d48bdf72d6a6adfd0f961fc5a4e0107faf1489f1285423013b3",
+  "status": "author draft pending independent review"
+}

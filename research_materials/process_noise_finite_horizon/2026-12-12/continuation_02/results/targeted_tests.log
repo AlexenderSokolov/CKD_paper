@@ -1,0 +1,7 @@
+test_empty_history_has_no_labels_or_noise_term (test_terminal_certificate.TerminalCertificateTests.test_empty_history_has_no_labels_or_noise_term) ... ok
+test_order_matches_direct_noncommuting_feature_updates (test_terminal_certificate.TerminalCertificateTests.test_order_matches_direct_noncommuting_feature_updates) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.001s
+
+OK
