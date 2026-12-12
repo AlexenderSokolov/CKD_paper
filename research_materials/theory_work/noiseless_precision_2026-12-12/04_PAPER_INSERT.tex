@@ -1,0 +1,329 @@
+% Paper-ready section, 2026-12-12.
+% Requires amsmath, amssymb, amsthm; theorem/lemma/corollary environments.
+% Full arithmetic and exponent-range specifications accompany this fragment
+% in 02_roundoff_and_range.md and 03_SOURCE_STRUCTURAL_PRECISION.md.
+
+\section{Finite-precision guarantees for noiseless causal prediction}
+\label{sec:ckd-numerical-precision}
+
+We analyze numerical computation on a fixed noiseless prefix. The data are
+$z_t=(x_t,x_{t-1})$ and $y_t=Bz_t$, with $B=[A_1\ A_2]$ and a fixed
+$G\succ0$. At position $T$, only $y_1,\ldots,y_{T-1}$ are available. Let
+$Y=(y_1,\ldots,y_{T-1},0)^\top$; the last zero is a placeholder and never
+enters a strict-past readout. Define
+\[
+ K_{ts}=\exp(z_t^\top Gz_s),\quad \kappa_t=K_{tt},\quad
+ Q_{ts}=\mathbf1_{s\le t}K_{ts}/\kappa_s,
+ \quad D=\operatorname{diag}(\kappa_t^{-1/2}).
+\]
+Write $R_{ts}=K_{ts}/\sqrt{\kappa_t\kappa_s}$,
+$H=DQD^{-1}=\operatorname{tril}R$, $N=H-I$, and $U=DY$.
+For value arrays use $\|V\|_\kappa=\|DV\|_F$.
+The source and matched-row fixed points coincide:
+\[
+ QV^*=(Q-I)Y,\qquad DV^*=(I-H^{-1})U.
+\]
+Their normalized layer matrices are respectively $-N$ and
+$M=I-D_Z^{-1}H$, where $Z_t=\sum_{s\le t}Q_{ts}$ and
+$D_Z=\operatorname{diag}(Z_t)$. Both use unit step size and zero initial
+predictions. The bounds below also apply to general strictly positive
+positive semidefinite kernels, except for statements explicitly using the
+exponential kernel or its realizable physical target.
+
+\begin{lemma}[Causal Gram conditioning]
+\label{lem:ckd-causal-conditioning}
+The normalized causal matrix satisfies
+\[
+ \|H^{-1}\|_2\le2,\qquad \|I-H^{-1}\|_2\le1,
+ \qquad \|e_t^\top H^{-1}\|_2\le\sqrt2.
+\]
+Consequently, for any candidate $\widehat V$, with
+$b=HD\widehat V-NU$,
+\[
+ \|\widehat v_T-v_T^*\|_2\le\sqrt{2\kappa_T}\,\|b\|_F.
+\]
+\end{lemma}
+\begin{proof}
+The Gram matrix $R$ is positive semidefinite with unit diagonal, so
+$H+H^\top=I+R\succeq I$. For $J=H^{-1}$,
+\[
+ J+J^\top=JJ^\top+JRJ^\top,
+ \qquad (I-J)(I-J)^\top=I-JRJ^\top\preceq I.
+\]
+This proves the first two norm bounds. Since $J_{tt}=1$, taking the
+$t$-th diagonal in the first identity gives
+$\|e_t^\top J\|_2^2\le2$. The residual statement follows by multiplying
+the residual equation by $J$ and taking the physical last-slot readout.
+\end{proof}
+
+\begin{theorem}[All-depth propagation for matched-row CKD]
+\label{thm:ckd-all-depth-propagation}
+Let $Z_* =\max_t Z_t$, and set
+\[
+ r=1+(4Z_*)^{-1},\quad \beta=\frac r{1+r},\quad
+ P_T=\prod_{j=2}^{T-1}(1-\beta/Z_j)^{-1},
+\]
+\[
+ C_T=\frac{20}{9}P_T\Big(\sum_{s=1}^TZ_s^2\Big)^{1/2},
+ \qquad B_T=\sqrt T C_T.
+\]
+An empty product is one. For every integer $k\ge0$,
+\[
+ \|e_T^\top M^k\|_2\le C_Tr^{-k},\qquad
+ \|M^k\|_2\le B_Tr^{-k}.
+\]
+Consider any computed layers whose total defects relative to the ideal
+layer map obey
+\[
+ \widehat X^{\ell+1}=M\widehat X^\ell+D_Z^{-1}NU+\delta_\ell,
+ \qquad X=DV.
+\]
+For equal zero initialization, if $\|\delta_\ell\|_F\le\delta$, then
+\[
+ \|\widehat v_T^L-v_T^L\|_2
+ \le\sqrt{\kappa_T}C_T(4Z_*+1)(1-r^{-L})\delta.
+\]
+No independence or centering condition is imposed on the defects.
+\end{theorem}
+\begin{proof}
+Let $\mu_t=1-Z_t^{-1}$ and $d_t(w)=1-\mu_tw$. Since
+$r^2\mu_t<1$, the resolvent $(I-wM)^{-1}$ is analytic on a
+neighborhood of $|w|\le r$. On $|w|=r$,
+\[
+ |d_t(w)|^{-1}\le\tfrac43Z_t.
+\]
+Define $p_t(w)=w/(Z_td_t(w))$ and $a_t(w)=1-p_t(w)$.
+For $w=re^{i\theta}$ and $x=\cos\theta$,
+\[
+ |a_t(w)|^2=\frac{1+r^2-2rx}{1+r^2\mu_t^2-2r\mu_tx}.
+\]
+Its derivative with respect to $x$ is
+\[
+ -\frac{2r(1-\mu_t)(1-r^2\mu_t)}
+ {(1+r^2\mu_t^2-2r\mu_tx)^2}\le0.
+\]
+Thus $|a_t(w)|\le(1-\beta/Z_t)^{-1}$.
+Choose unit Gram vectors $f_t$ with $R_{ts}=f_t^*f_s$, and let
+$P_t=f_tf_t^*$. Solving $(I-wM)x=b$ causally, with
+$u_{t-1}=\sum_{s<t}f_sx_s$, gives
+\[
+ x_t=b_t/d_t-p_tf_t^*u_{t-1},\qquad
+ u_t=(I-p_tP_t)u_{t-1}+b_tf_t/d_t.
+\]
+Since $\|I-p_tP_t\|\le\max\{1,|a_t|\}$, an off-diagonal
+resolvent entry satisfies
+\[
+ |[(I-wM)^{-1}]_{ts}|
+ \le\frac{r}{Z_t|d_t||d_s|}
+ \prod_{j=s+1}^{t-1}(1-\beta/Z_j)^{-1}
+ \le\frac{20}{9}P_TZ_s.
+\]
+The diagonal entries satisfy the same bound. Taking the last-row norm
+and the full Frobenius norm yields respectively $C_T$ and $B_T$.
+Cauchy's coefficient formula on $|w|=r$ gives the stated power bounds.
+Finally, iterating the defect recursion and using
+\[
+ \sum_{j=0}^{L-1}r^{-j}=(4Z_*+1)(1-r^{-L})
+\]
+proves the last assertion.
+\end{proof}
+
+\begin{corollary}[Uniform kernel scales and sufficient depth]
+\label{cor:ckd-uniform-depth}
+Suppose $0<q_-\le Q_{ts}\le q_+$, including the unit diagonal. Then
+\[
+ P_T\le\left[1+\tfrac94(T-2)_+q_-\right]^{5/(9q_-)},\qquad
+ \sum_{s=1}^TZ_s^2\le q_+^2T(T+1)(2T+1)/6.
+\]
+Moreover, zero-initialized matched-row layers satisfy
+\[
+ \|v_T^L-v_T^*\|_2\le\sqrt{\kappa_T}C_Tr^{-L}\|U\|_F.
+\]
+Thus a sufficient depth for solver error $\varepsilon_{\rm dep}$ is
+\[
+ L\ge\left\lceil
+ \frac{\log_+(\sqrt{\kappa_T}C_T\|U\|_F/\varepsilon_{\rm dep})}
+ {\log r}\right\rceil,
+\]
+where $\log_+(a)=\max\{0,\log a\}$, with the zero-output case
+handled directly. If $\|G^{1/2}z_t\|\le R_0$, one may take
+$q_-=e^{-2R_0^2}$, $q_+=e^{R_0^2/4}$, and
+$\kappa_{\max}=e^{R_0^2}$.
+\end{corollary}
+\begin{proof}
+Since $Z_t\ge1+(t-1)q_-$ and $\beta\le5/9$,
+\[
+ \log P_T\le\frac{\beta}{q_-}
+ \log\left(1+\frac{(T-2)_+q_-}{1-\beta}\right).
+\]
+The remaining scale bound follows from $Z_t\le tq_+$.
+Lemma~\ref{lem:ckd-causal-conditioning} gives $\|DV^*\|_F\le\|U\|_F$;
+the exact layer error is $-M^LDV^*$. The exponential-kernel upper
+bound uses
+$w_t^\top w_s-\|w_s\|^2=\|w_t\|^2/4-\|w_s-w_t/2\|^2$.
+\end{proof}
+
+\begin{theorem}[Closing state-dependent arithmetic defects]
+\label{thm:ckd-roundoff-closure}
+Suppose the specified arithmetic satisfies
+$\|\delta_\ell\|_F\le\eta_p\|\widehat X^\ell\|_F+\zeta_p$.
+Let $G_T=B_T(4Z_*+1)$, $G_T^{\rm out}=C_T(4Z_*+1)$ and
+$\mathcal V=(1+B_T)\|U\|_F$. If $\eta_pG_T<1$, then for all $L$,
+\[
+ \|\widehat v_T^L-v_T^L\|_2
+ \le\sqrt{\kappa_T}
+ \frac{G_T^{\rm out}(\eta_p\mathcal V+\zeta_p)}{1-\eta_pG_T}.
+\]
+If $\eta_p\le C_\eta u$ and $\zeta_p\le C_\zeta u\|U\|_F$, sufficient
+conditions for numerical error $\varepsilon_{\rm num}$ are
+\[
+ u\le\min\left\{\frac1{2C_\eta G_T},
+ \frac{\varepsilon_{\rm num}}
+ {2\sqrt{\kappa_T}G_T^{\rm out}
+ [C_\eta(1+B_T)+C_\zeta]\|U\|_F}\right\}.
+\]
+Zero-denominator constraints are omitted, and preparation conditions
+are imposed as specified below.
+\end{theorem}
+\begin{proof}
+For a finite horizon let $E$ be the maximum normalized state error.
+The exact states have norm at most $\mathcal V$, so each local defect
+is at most $\eta_p(\mathcal V+E)+\zeta_p$. The full-state convolution
+bound gives $E\le G_T[\eta_p(\mathcal V+E)+\zeta_p]$. Solving this
+inequality and applying the last-row convolution bound proves the result.
+\end{proof}
+
+\paragraph{One explicit matched-row arithmetic contract.}
+Prepare static weights with $|\bar q_{ts}/q_{ts}-1|\le\rho_q$ and
+$\bar q_{tt}=1$. Sequentially sum $\bar Z_t=1+\sum_{s<t}\bar q_{ts}$,
+form $\bar a_{ts}=\operatorname{fl}(\bar q_{ts}/\bar Z_t)$, and cache
+$\bar b_t=\operatorname{fl}(1-\bar a_{tt})$. Evaluate each row as
+$\bar b_t\widehat v_t+\sum_{s<t}\bar a_{ts}(\bar y_s-\widehat v_s)$,
+with separately rounded differences, products, and fixed-order sums.
+For $\gamma_n=nu/(1-nu)$, set
+\[
+ \rho_Z=\rho_q+\gamma_T(1+\rho_q)<1,\quad
+ \rho_A=\frac{(1+\rho_q)(1+u)}{1-\rho_Z}-1,
+ \quad F_T=\Big(\sum_{t=1}^T t/Z_t^2\Big)^{1/2}.
+\]
+Writing $e_Y=\|D(\bar Y-Y)\|_F$ and $\gamma=\gamma_{T+1}$,
+one valid contract is
+\[
+ \eta_p=(\rho_A+u)+\rho_AF_T+
+ \gamma[1+(1+\rho_A)F_T],
+\]
+\[
+ \zeta_p=F_T[\rho_A+\gamma(1+\rho_A)]\|U\|_F
+ +(1+\gamma)(1+\rho_A)F_Te_Y.
+\]
+These formulas follow by expanding each multiplicative rounding path,
+then bounding the absolute normalized past-weight matrix by $F_T$.
+They account for the absolute error in the cached self coefficient.
+
+\begin{theorem}[Structural endpoint precision for source overwrite]
+\label{thm:ckd-source-endpoint}
+Use deterministic, static, strictly causal row arithmetic
+\[
+ \widehat v_t^{\ell+1}
+ =\operatorname{seqsum}_{s<t}
+ \operatorname{fl}\bigl(\bar q_{ts}
+ \operatorname{fl}(\bar y_s-\widehat v_s^\ell)\bigr),
+\]
+with zero initialization. Suppose all operations remain finite. Then
+every $L\ge T-1$ produces the same output as floating-point forward
+substitution with the identical row formula.
+
+Let $A=\|W_g\|_{\rm HS}$, $\nu_Y=\|D(\bar Y-Y)\|_F$, and
+\[
+ b_T\ge\||N|\|_2,\qquad
+ h=b_T[(1+\rho_q)(1+\gamma_{T+1})-1]<1/2.
+\]
+One may take $b_T=\sqrt{T(T-1)/2}$. Let $\nu_{\rm abs}$ bound the
+normalized Frobenius norm of the additive row errors after expansion.
+For every $L\ge T-1$,
+\[
+ \|\widehat v_T^L-v_T^*\|_2\le\sqrt{\kappa_T}
+ \left[\sqrt{\frac2{1-2h}}(hA+\nu_{\rm abs})
+ +\sqrt{\frac{1+2h}{1-2h}}\,\nu_Y\right].
+\]
+In particular, for $h\le1/4$ the right-hand side is at most
+$\sqrt{\kappa_T}(2hA+\sqrt3\nu_Y+2\nu_{\rm abs})$.
+\end{theorem}
+\begin{proof}
+The first slot is identically zero. By induction on $t$, row $t$ sees
+only already stabilized rows once the depth reaches $t-1$. This proves
+finite stabilization even for deterministic additive rounding errors.
+
+Expanding each row's rounding paths yields, separately for each output
+coordinate $i$, an effective unit-diagonal matrix $H+E_i$, with
+$E_i$ strictly lower triangular and $\|E_i\|_2\le h$. The computed
+endpoint satisfies
+\[
+ (H+E_i)\widehat X_i=(N+E_i)(U_i+e_i)+\xi_i.
+\]
+Set $J_i=(H+E_i)^{-1}$. Since
+$(H+E_i)+(H+E_i)^\top\succeq(1-2h)I$, its inverse obeys
+\[
+ J_i+J_i^\top\succeq(1-2h)J_iJ_i^\top.
+\]
+Its diagonal is one, hence
+\[
+ \|e_T^\top J_i\|_2\le\sqrt{2/(1-2h)},\qquad
+ \|e_T^\top(I-J_i)\|_2\le\sqrt{(1+2h)/(1-2h)}.
+\]
+Define the masked true residual
+$w=P_{<T}(U-DV^*)$, where $P_{<T}=\operatorname{diag}(1,\ldots,1,0)$.
+The noiseless source energy identity gives $\|w\|_F\le A$ using only
+the first $T-1$ true labels. Because the last column of $E_i$ vanishes,
+\[
+ \widehat X_i-X_i^*
+ =J_iE_iw_i+(I-J_i)e_i+J_i\xi_i.
+\]
+Apply the uniform row bounds separately in each coordinate, sum the
+squares, and use the triangle inequality for the three resulting output
+vectors. This allows different effective matrices in different output
+coordinates and gives exactly the displayed bound.
+\end{proof}
+
+\paragraph{Preparation and range.}
+Source logits are $a_{ts}=z_t^\top Gz_s-z_s^\top Gz_s$. A certified
+absolute logit error $\beta$ and relative exponential error $u_{\exp}$
+give $\rho_q=e^\beta(1+u_{\exp})-1$. For direct field preparation in
+dimension $m=2d$, set
+$H_{\rm sc}=2\max_t\|z_t\|_\infty^2\sum_{ij}|G_{ij}|$ and
+$n_{\rm sc}=2m+4$. The sequential matrix-vector/dot/subtraction path
+has $\beta\le H_{\rm sc}\gamma_{n_{\rm sc}}$. When
+$n_{\rm sc}u\le1/2$ and $2H_{\rm sc}n_{\rm sc}u\le1/2$, an
+exponential routine with relative error $c_{\exp}u$ gives
+$\rho_q\le(4H_{\rm sc}n_{\rm sc}+2c_{\exp})u$.
+
+If each basic operation additionally has absolute error at most
+$\lambda$, source row expansion gives
+\[
+ \nu_{\rm abs}\le\lambda(1+\gamma_{T+1})(3+\rho_q)
+ \sqrt{\frac d{\kappa_{\min}}\frac{T(T-1)(2T-1)}6}.
+\]
+Preparation underflow is included in the preparation radii separately.
+Maximum finite magnitude must cover the declared input, kernel, state,
+product, and partial-sum bounds. The accompanying arithmetic specification
+gives explicit sufficient bounds for both synchronous layers and direct
+forward substitution. Thus significand precision, absolute underflow
+budget, and exponent range are all specified parts of the guarantee.
+
+\paragraph{Total prediction accuracy.}
+For any valid noiseless last-slot learning bound
+$\mathcal E_{\rm learn}(T)$, the computed predictor satisfies
+\[
+ \|\widehat v_T^L-y_T\|_2\le
+ \mathcal E_{\rm learn}(T)+\mathcal E_{\rm depth}(T,L)
+ +\mathcal E_{\rm num}(T,L,p).
+\]
+Under common bounded kernel and preparation scales, source overwrite
+with $L\ge T-1$ has sufficient significand precision
+$p=2\log_2T+\log_2(1/\varepsilon_{\rm num})+O(1)$.
+Matched-row has sufficient depth
+$O(T[\log T+\log(1/\varepsilon_{\rm dep})])$ and sufficient precision
+$O(\log T+\log(1/\varepsilon_{\rm num}))$, with constants depending on
+the declared kernel scales. Selecting vanishing solver and numerical
+budgets transfers noiseless fixed-point prediction consistency to the
+computed outputs.

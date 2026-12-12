@@ -4,7 +4,7 @@
 
 ## 当前入口 · 2026-12-12
 
-**[项目接手](START_HERE.md)** · **[重要成果](research_materials/consolidation_2026-12-12/01_PROJECT_RESULTS.md)** · **[无噪保障](research_materials/consolidation_2026-12-12/02_NOISELESS_GUARANTEES.md)** · **[研究计划](research_materials/consolidation_2026-12-12/03_RESEARCH_PLAN.md)** · **[来源地图](research_materials/consolidation_2026-12-12/04_SOURCE_MAP.md)** · **[Notion 总纲](https://app.notion.com/p/425b41f6f15281afa383d702658bc28f)**
+**[项目接手](START_HERE.md)** · **[重要成果](research_materials/consolidation_2026-12-12/01_PROJECT_RESULTS.md)** · **[无噪保障](research_materials/consolidation_2026-12-12/02_NOISELESS_GUARANTEES.md)** · **[数值稳定性与计算精度](research_materials/theory_work/noiseless_precision_2026-12-12/00_README.md)** · **[研究计划](research_materials/consolidation_2026-12-12/03_RESEARCH_PLAN.md)** · **[来源地图](research_materials/consolidation_2026-12-12/04_SOURCE_MAP.md)** · **[Notion 总纲](https://app.notion.com/p/425b41f6f15281afa383d702658bc28f)**
 
 ## 目前的重要结论
 
@@ -16,9 +16,9 @@
 | **L3 完整恢复** | 独立单行重启下，目标覆盖是完整恢复的充要条件，给几乎必然与均方收敛 |
 | **L4 恢复速度** | 一般样本／目标谱条件与有界椭球混合分布族的完整均方率和标签数 |
 | 精确求解与深度 | 固定前缀步长条件、source 有限终止、一类一般紧致有限频系统的充分联合深度 |
-| 稳定性 | 在线误差与初始化稳定、逐层缺陷传播、指定实现的有限精度分析 |
+| 稳定性与精度 | 因果 Gram 条件界；任意层缺陷的全深度传播；source 稳定终点精度；明确 p、层数、下溢与数值范围 |
 
-下一步整合上述理论进入论文，补齐统一误差传播与计算精度保障，再按过程创新、观测误差、输入表征误差和舍入误差开展含噪扩展。详细假设、公式、原证明和拟交付结果见当前文档。
+本轮已完成统一误差传播与计算精度保障，完整证明和英文论文节选见新专题。接下来整合上述理论进入论文，再按过程创新、观测误差和受扰表征的原计划开展含噪扩展。详细假设、公式、原证明和拟交付结果见当前文档。
 
 特定周期、固定根式频率、算术端点和低谷材料作为历史成果保存，停止继续研究。原 53/62 统计及旧计划用于追溯当时的任务。
 
