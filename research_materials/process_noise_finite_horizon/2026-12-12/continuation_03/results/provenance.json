@@ -1,0 +1,45 @@
+{
+  "scope": "deterministic postprocessing of the same frozen panel; no new sampling",
+  "confidence": "delta=.05 per fixed horizon and certificate contract separately; no simultaneous panel claim",
+  "feature_map": "exp(-z_s^T G z_s/2) (1, L^T z_s), G=L L^T; computed before innovation s",
+  "regularization": "lambda=v, v=b^2 for B-MDS; v=b^2/2 for separate known four-point contract; b=0 direct zero",
+  "anchor_availability": "extra-information/theory witness: frozen noiseless weights for same fixed system; general predictor does not know this reference automatically",
+  "anchor_shape_selection": "one deterministic b=0 seed=0 vector per H; final scalar optimized over exact breakpoint formula; no additional event penalty for scalar",
+  "feature_optimization": "zero-optimality diagnostic then deterministic smooth convex candidate finder; any returned beta is allowed; numerical optimality/interval enclosure not asserted",
+  "numeric_certification": "none; fp64 observations, not directed-rounding certificates",
+  "inputs_sha256": {
+    "results/pilot/config.json": "eaaeac6f06b199f556774d7528628fedef1e91314214d0df4fb2bd845ca01764",
+    "results/pilot/innovation_streams.json": "b26f08510a5dde05f960d65580975f3f7d97e28d73a1287c9d86092b45e9ab42",
+    "results/pilot/trajectory_hashes.jsonl": "0a9f299b340f3b9073025fa0401214c6ac2ef6c0a217e282b8725840185aa5ef",
+    "results/pilot/statistics.csv": "80bc8e0b493fb6294f46d3092bae461e96db501a4387eff48e1a8402b65c9104",
+    "results/pilot/per_timestep.csv.gz": "3132b3a3d36bdb36dd9c3d7fba05795673313481b60d8636660c46165f2fe83c",
+    "continuation_02/results/terminal_weights.csv.gz": "14872117d3199674226e9d59b0ff1d658d7ac583a88a64ef2522fc3bfa1021e3",
+    "continuation_02/results/terminal_endpoints.csv": "ed040d0204cd5f39e35412051dae3f03b10b066048795f3e78d7b72af4f0dc37",
+    "scripts/ckd_reference.py": "91a8f9360684205f4bcfcbcf295e6498736f27d9c36c614a4eece66707d23b40",
+    "scripts/process_fixture.py": "382dbe39f8b0e0dc6dfb920e23ae6dc600d0e6c907c73f313cfd9e7683df7f3e",
+    "continuation_02/scripts/postprocess_frozen_terminal.py": "5537fa2fe4019c69ee042008471d6a45de1abb1451f2b81437ed5cd78b657705"
+  },
+  "results_counts": {
+    "endpoints": 1152,
+    "parameter_cells": 9,
+    "verified_trajectories": 384
+  },
+  "max_baseline_reproduction_defect": 2.220446049250313e-16,
+  "max_oracle_noise_reproduction_defect": 0.0,
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "code_sha256": {
+    "scripts/dependent_noise_certificate.py": "c4bf1d9befd049d41b765574a5e31e33fb954775b3e88fa48f6b77b4b69b3cb0",
+    "scripts/make_dependent_noise_figures.py": "0700ece8139f55e4ed872dd373d5c084f7c283a97addedc05f4be1ad1a094f93",
+    "scripts/postprocess_dependent_noise.py": "3e57d607125a8e1efb97709ef6774af8933684032082df3f057a130bb5b1636c"
+  },
+  "result_sha256": {
+    "dependent_noise_endpoints.csv": "230f8672f1a1df8d15efb64b0ba8640819765b5e3bb23bfe74d1c412514387b7",
+    "dependent_noise_summary.csv": "2c65934cf7b225db836a7126298aacdd88d073ca5f6ac5cb8c6fdeec886b023e",
+    "deterministic_reference_weights.csv": "125b18e0baeb6264e817aa3efe94cf7030a60afc4e1b8948099901eeee048873",
+    "trajectory_verification.csv": "cca4c156d4629d2b98ed5ddf67ea81079379ef06fd8d8e9e06ec674a839975ee"
+  }
+}

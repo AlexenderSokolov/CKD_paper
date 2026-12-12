@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "new_random_samples": 0,
+  "D2_two_point_mean": 0.0006300463060210359,
+  "D2_two_point_variance": 0.0009003969583477305,
+  "DG14_squared_norm": 1.4400000000000004,
+  "DG14_expected": 1.4400000000000002,
+  "frozen_cases": [
+    {
+      "b": "0.01",
+      "seed": 0,
+      "H": 32,
+      "trajectory_hash_matches": true,
+      "weight_l2": 0.924022114769782,
+      "reference_l2": 0.928169316932126,
+      "weight_gap": 0.03681133456876217,
+      "weight_bound": 1.9924393095255748,
+      "actual_noise_difference": 0.00023639510208732007,
+      "exact_remainder": 0.001628591880601165,
+      "geometric_remainder": 0.13504938585206577
+    },
+    {
+      "b": "0.05",
+      "seed": 127,
+      "H": 128,
+      "trajectory_hash_matches": true,
+      "weight_l2": 0.9807648470669728,
+      "reference_l2": 0.981975032501287,
+      "weight_gap": 0.7773008498034613,
+      "weight_bound": 2.0,
+      "actual_noise_difference": 0.019713568840659158,
+      "exact_remainder": 0.2681562696031244,
+      "geometric_remainder": 8.426560239532327
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "inputs": {
+    "results/dependent_noise_summary.csv": "2c65934cf7b225db836a7126298aacdd88d073ca5f6ac5cb8c6fdeec886b023e"
+  },
+  "script_sha256": "0700ece8139f55e4ed872dd373d5c084f7c283a97addedc05f4be1ad1a094f93",
+  "analytical_plot": "DG5 exact b*sinh(a*b), a=1, continuous display interval [0,.25]; no trajectory samples",
+  "figures": {
+    "dependent_noise_reference_comparison.png": {
+      "bytes": 155285,
+      "sha256": "6a0bd0a9edc92dabc79c1739d7c95fafb0f3dbfee7f459d0ef3745398cd62ab3"
+    },
+    "dependent_noise_reference_comparison.svg": {
+      "bytes": 93495,
+      "sha256": "1949eb17e4b0df6d00115f26cf187b4a4f96d47d6730bc5c7ab98da6f6670e42"
+    },
+    "dependent_noise_second_order_bias.png": {
+      "bytes": 174105,
+      "sha256": "0f62c1ff66189da8f24b5d2d610cb92792485932f96d3ccfb46496ae676b424b"
+    },
+    "dependent_noise_second_order_bias.svg": {
+      "bytes": 85104,
+      "sha256": "d846e12016020b7be8d772c94b7b6b599a01b0e1bfa3fb47cd4a43366ff8c471"
+    }
+  }
+}

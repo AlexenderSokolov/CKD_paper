@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-12",
+  "status": "five complete pages and two native figures created",
+  "parent_page_id": "434b41f6-f152-811b-a12d-e03323120061",
+  "pages": {
+    "01_PREDICTABLE_ANCHOR.md": {
+      "id": "434b41f6-f152-8102-8234-fcdf9f3e7d6b",
+      "url": "https://app.notion.com/p/434b41f6f15281028234fcdf9f3e7d6b?pvs=204",
+      "properties": {
+        "title": "D1｜状态依赖末次噪声：可见概率证书与完整证明"
+      }
+    },
+    "02_DEPENDENCE_AND_GEOMETRY.md": {
+      "id": "434b41f6-f152-8192-a83d-fbe4df38c0e7",
+      "url": "https://app.notion.com/p/434b41f6f1528192a83dfbe4df38c0e7?pvs=204",
+      "properties": {
+        "title": "D2｜过程噪声的二次依赖修正：完整证明与非零均值例子"
+      }
+    },
+    "04_RESULTS.md": {
+      "id": "434b41f6-f152-8130-a7c7-f3f05335f611",
+      "url": "https://app.notion.com/p/434b41f6f1528130a7c7f3f05335f611?pvs=204",
+      "properties": {
+        "title": "D3｜状态依赖噪声证书：固定数据诊断与两张图"
+      }
+    },
+    "reviews/independent_review.md": {
+      "id": "434b41f6-f152-81fa-a2da-f4766aaa8481",
+      "url": "https://app.notion.com/p/434b41f6f15281faa2daf4766aaa8481?pvs=204",
+      "properties": {
+        "title": "D4｜状态依赖噪声成果独立复核：通过范围与版本绑定"
+      }
+    },
+    "05_INTEGRATION.md": {
+      "id": "434b41f6-f152-8184-a19d-ca2ecda2f58c",
+      "url": "https://app.notion.com/p/434b41f6f1528184a19dca2ecda2f58c",
+      "properties": {
+        "title": "过程噪声最新进展｜末次概率证书、二次依赖修正与研究进度"
+      }
+    }
+  },
+  "figures": [
+    {
+      "file": "figures/dependent_noise_reference_comparison.png",
+      "file_upload_id": "434b41f6-f152-81c6-8f6b-00b21116328c"
+    },
+    {
+      "file": "figures/dependent_noise_second_order_bias.png",
+      "file_upload_id": "434b41f6-f152-81c0-a60e-00b2ab0e7cb8"
+    }
+  ],
+  "approved_prior_archive": {
+    "target_page_id": "434b41f6-f152-81c8-897c-ea6703ae3d5f",
+    "file_upload_id": "434b41f6-f152-81f0-a8e9-00b2777adaaf",
+    "bytes": 4809679,
+    "sha256": "fdd7cfb7cd7761bc378e0f30d018a791014adf8b20e4e0f4f49df357b7f6fe7c",
+    "status": "uploaded and attached"
+  }
+}

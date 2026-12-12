@@ -1,0 +1,9 @@
+test_adaptive_design_matrix_mixture_by_exact_enumeration (test_dependent_noise.DependentNoiseTests.test_adaptive_design_matrix_mixture_by_exact_enumeration) ... ok
+test_empty_and_zero_noise (test_dependent_noise.DependentNoiseTests.test_empty_and_zero_noise) ... ok
+test_scalar_minimum_matches_independent_linear_program (test_dependent_noise.DependentNoiseTests.test_scalar_minimum_matches_independent_linear_program) ... ok
+test_zero_optimality_and_nonempty_improvement_regimes (test_dependent_noise.DependentNoiseTests.test_zero_optimality_and_nonempty_improvement_regimes) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.010s
+
+OK

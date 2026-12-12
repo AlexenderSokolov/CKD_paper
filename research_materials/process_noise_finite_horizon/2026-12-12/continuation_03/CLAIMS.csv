@@ -1,0 +1,19 @@
+claim_id,topic,source,conditions,result,scope_status
+PA-L1a,确定预算的无维数鞅尾界,01_PREDICTABLE_ANCHOR.md,有界向量鞅差与确定平方预算,sqrt(2 V log(2/delta)) 半径,standard tool with self-contained proof
+PA-L1b,可预见预算的标量混合尾界,01_PREDICTABLE_ANCHOR.md,rho 预定，平方预算可随机,Gaussian mixture radius,standard tool with self-contained proof
+PA-L2,已知向量 MGF 半径,01_PREDICTABLE_ANCHOR.md,条件线性 MGF 和确定预算,HKZ isotropic radius,attributed standard tool
+PA-T1,可预见参照族与依赖残差,01_PREDICTABLE_ANCHOR.md,预定或可预见参照，先验概率分配,同时事件后可选择参照,CKD connection
+PA-T1-scale,末次后选缩放,01_PREDICTABLE_ANCHOR.md,一个合法参照事件,全部实数缩放受同一事件控制，折点最小值,CKD computable corollary
+PA-T2,可预见特征的末次概率证书,01_PREDICTABLE_ANCHOR.md,预定规则和lambda，条件 MGF,全部末次 beta 同时受控，表示残差保留,matrix-mixture CKD connection
+PA-T2a,零解最优性判据,01_PREDICTABLE_ANCHOR.md,正定尺度矩阵和绝对值目标,可检查充分条件，有效权重非零时必要,exact convex diagnostic
+PA-T3,固定时间子空间证书,01_PREDICTABLE_ANCHOR.md,预定正交子空间，B-MDS,维数代价加实际幅度加权残差,conditional alternative; no extra panel fitting
+PA-PHYS,物理与计算误差接口,01_PREDICTABLE_ANCHOR.md,同一概率事件，另有数值认证,D_tau+noise_bound+computation_error,finite-H conditional guarantee
+DG1,归一化指数特征敏感性,02_DEPENDENCE_AND_GEOMETRY.md,原指数核和G范数,单位特征/投影/归一化核的全局 Lipschitz 界,pathwise
+DG2,有序末次权重扰动,02_DEPENDENCE_AND_GEOMETRY.md,两个有限状态前缀，原投影顺序,反向等距链与三角系统两条扰动界,pathwise noncommutative
+DG3,无噪参照与尺度还原,02_DEPENDENCE_AND_GEOMETRY.md,同系统同初态参照，共享几何,theta0 l2<=1，实际依赖残差显式上界,reference generally oracle-only
+DG4,固定H二次依赖修正,02_DEPENDENCE_AND_GEOMETRY.md,固定H r0 normalized amplitude schedule bstar；0<=b<=bstar,O_H(b^2)常数，均值/L2/尾界接口,no fixed-b infinite-H conclusion
+DG5,一次创新的非零均值,02_DEPENDENCE_AND_GEOMETRY.md,"原族d1 tau0 Q1 H2；a,b>0",E Z2=b sinh(ab)>0，二次项必要,"component bias, not full prediction bias"
+D3-FEATURE,可见五维特征诊断,04_RESULTS.md,原768含噪前缀，一般B-MDS delta.05,全部零点判据浮点余量>0，未缩紧,retrospective floating observations
+D3-REFERENCE,额外参照下的缩紧,04_RESULTS.md,原b0权重作为参照，delta.05，后选单一缩放,H128 b.01/.05均值缩紧43.83%/11.51%,extra-information retrospective analysis
+OPEN-REPRESENTATION,可见信息下实质缩紧,05_INTEGRATION.md,原系统/核/source，预声明可预见结构,待给权重近似条件与复杂度权衡,OPEN
+OPEN-NUMERIC,证书计算的严格外包络,05_INTEGRATION.md,有限精度权重/范数/优化评价,待实现与证明,OPEN

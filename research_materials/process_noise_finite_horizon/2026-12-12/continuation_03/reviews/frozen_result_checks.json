@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "endpoints": 1152,
+  "original_trajectory_hashes_verified": 384,
+  "scalar_comparisons": 26343,
+  "summary_statistics_and_counts": 1179,
+  "new_random_samples": 0,
+  "maximum_absolute_discrepancies": {
+    "baseline": 0.0,
+    "oracle_noise": 0.0,
+    "old_baseline": 2.220446049250313e-16,
+    "reference_l2": 0.0,
+    "feature_general_probability": 0.0,
+    "feature_general_remainder": 0.0,
+    "feature_general_bound": 0.0,
+    "feature_general_zero_margin": 1.7763568394002505e-15,
+    "anchor_general_minimum": 1.6653345369377348e-16,
+    "anchor_general_radius": 0.0,
+    "anchor_general_probability": 0.0,
+    "anchor_general_remainder": 0.0,
+    "anchor_general_unscaled_remainder": 0.0,
+    "feature_fourpoint_probability": 0.0,
+    "feature_fourpoint_remainder": 0.0,
+    "feature_fourpoint_bound": 0.0,
+    "feature_fourpoint_zero_margin": 1.3322676295501878e-15,
+    "anchor_fourpoint_minimum": 1.6653345369377348e-16,
+    "anchor_fourpoint_radius": 0.0,
+    "anchor_fourpoint_probability": 0.0,
+    "anchor_fourpoint_remainder": 0.0,
+    "anchor_fourpoint_unscaled_remainder": 0.0,
+    "summary": 0.0
+  }
+}
