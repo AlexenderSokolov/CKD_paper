@@ -1,0 +1,39 @@
+test_precision_failure_preserves_endpoint_and_completed_layers (test_runner.RunnerTest.test_precision_failure_preserves_endpoint_and_completed_layers) ... ERROR
+test_smoke_records_all_times_and_frozen_inputs (test_runner.RunnerTest.test_smoke_records_all_times_and_frozen_inputs) ... statistics amplitude=0.05, trajectories=1, maxH=8
+ok
+test_statistics_failure_preserves_case_and_successful_prefix (test_runner.RunnerTest.test_statistics_failure_preserves_case_and_successful_prefix) ... ERROR
+
+======================================================================
+ERROR: test_precision_failure_preserves_endpoint_and_completed_layers (test_runner.RunnerTest.test_precision_failure_preserves_endpoint_and_completed_layers)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/1acde6259ac6/work/finite_noise_execution/research_materials/process_noise_finite_horizon/2026-12-12/tests/test_runner.py", line 76, in test_precision_failure_preserves_endpoint_and_completed_layers
+    records=[json.loads(x) for x in (out/"case_status.jsonl").read_text().splitlines()]
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/tmpt4swq9w8/case_status.jsonl'
+
+======================================================================
+ERROR: test_statistics_failure_preserves_case_and_successful_prefix (test_runner.RunnerTest.test_statistics_failure_preserves_case_and_successful_prefix)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/1acde6259ac6/work/finite_noise_execution/research_materials/process_noise_finite_horizon/2026-12-12/tests/test_runner.py", line 53, in test_statistics_failure_preserves_case_and_successful_prefix
+    records=[json.loads(x) for x in (out/"case_status.jsonl").read_text().splitlines()]
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/tmp9z42rsvi/case_status.jsonl'
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.024s
+
+FAILED (errors=2)

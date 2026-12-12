@@ -1,0 +1,20 @@
+test_future_states_and_labels_do_not_change_earlier_prediction (test_contracts.CKDTests.test_future_states_and_labels_do_not_change_earlier_prediction) ... ok
+test_independent_hs_energy_and_strict_past_budget (test_contracts.CKDTests.test_independent_hs_energy_and_strict_past_budget) ... ok
+test_layer_must_use_old_snapshot (test_contracts.CKDTests.test_layer_must_use_old_snapshot) ... ok
+test_multiprecision_triangular_reference_and_preparation_partition (test_contracts.CKDTests.test_multiprecision_triangular_reference_and_preparation_partition) ... ok
+test_one_query_has_no_revealed_label (test_contracts.CKDTests.test_one_query_has_no_revealed_label) ... ok
+test_row_source_same_fixedpoint_different_finite_depth (test_contracts.CKDTests.test_row_source_same_fixedpoint_different_finite_depth) ... ok
+test_source_depth_and_float_stabilization (test_contracts.CKDTests.test_source_depth_and_float_stabilization) ... ok
+test_wrong_label_count_is_rejected (test_contracts.CKDTests.test_wrong_label_count_is_rejected) ... ok
+test_exact_rational_one_impulse_changes_future_inputs (test_contracts.ProcessTests.test_exact_rational_one_impulse_changes_future_inputs) ... ok
+test_exact_state_energy_identity (test_contracts.ProcessTests.test_exact_state_energy_identity) ... ok
+test_nested_bounded_stream (test_contracts.ProcessTests.test_nested_bounded_stream) ... ok
+test_precision_failure_preserves_endpoint_and_completed_layers (test_runner.RunnerTest.test_precision_failure_preserves_endpoint_and_completed_layers) ... ok
+test_smoke_records_all_times_and_frozen_inputs (test_runner.RunnerTest.test_smoke_records_all_times_and_frozen_inputs) ... statistics amplitude=0.05, trajectories=1, maxH=8
+ok
+test_statistics_failure_preserves_case_and_successful_prefix (test_runner.RunnerTest.test_statistics_failure_preserves_case_and_successful_prefix) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.041s
+
+OK

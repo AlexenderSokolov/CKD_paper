@@ -1,0 +1,13 @@
+{
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "mpmath": "1.3.0",
+    "matplotlib": "3.10.8"
+  },
+  "test_runner": "unittest",
+  "source_repo_head": "81f3c8d28d7e661438ffa62b83ebd1b8d4d88bf8",
+  "source_material_commit": "fcf87735d7104f99476d8081290d318a2044ff94"
+}

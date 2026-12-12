@@ -1,0 +1,6 @@
+{
+  "source": "results/bounds_120.csv",
+  "sha256": "1fed6220a836fd7118da7f81b16055ddde60b08c4797b32f9d2369fb649d1eb5",
+  "script_sha256": "e4466f961adf6f1a9618974d3115c420276ca6e754f97a4d548b07d8399f2a0b",
+  "scope": "all empirical values are copied from the frozen pilot; new curves are deterministic analytic bounds"
+}

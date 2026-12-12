@@ -1,0 +1,61 @@
+{
+  "authorization": "用户明确允许本轮研究成果和图表同步到现有 CKD Notion 页面。",
+  "main": "425b41f6-f152-81af-a383-d702658bc28f",
+  "plan": "434b41f6-f152-811b-a12d-e03323120061",
+  "validation": "434b41f6-f152-8188-af8b-e5d2ad5bdda7",
+  "integration": "434b41f6-f152-8106-8ded-f328087e4a70",
+  "images": [
+    {
+      "filename": "CKD_Process_Noise_State_Risk_2026-12-12.png",
+      "file_upload_id": "434b41f6-f152-8124-ba34-00b23f2ba59e",
+      "response": {
+        "file_upload_id": "434b41f6-f152-8124-ba34-00b23f2ba59e",
+        "filename": "CKD_Process_Noise_State_Risk_2026-12-12.png",
+        "content_type": "image/png",
+        "content_length": 336806,
+        "status": "uploaded",
+        "markdown_source": "file-upload://434b41f6-f152-8124-ba34-00b23f2ba59e",
+        "suggested_markdown": "<image source=\"file-upload://434b41f6-f152-8124-ba34-00b23f2ba59e\" />"
+      }
+    },
+    {
+      "filename": "CKD_Process_Noise_Precision_Depth_2026-12-12.png",
+      "file_upload_id": "434b41f6-f152-8107-91f8-00b23535099b",
+      "response": {
+        "file_upload_id": "434b41f6-f152-8107-91f8-00b23535099b",
+        "filename": "CKD_Process_Noise_Precision_Depth_2026-12-12.png",
+        "content_type": "image/png",
+        "content_length": 290771,
+        "status": "uploaded",
+        "markdown_source": "file-upload://434b41f6-f152-8107-91f8-00b23535099b",
+        "suggested_markdown": "<image source=\"file-upload://434b41f6-f152-8107-91f8-00b23535099b\" />"
+      }
+    }
+  ],
+  "bundle": {
+    "file_upload_id": "434b41f6-f152-8107-b070-00b2b912135f",
+    "filename": "CKD_Process_Noise_Research_2026-12-12.zip",
+    "content_type": "application/zip",
+    "content_length": 4174106,
+    "status": "uploaded",
+    "markdown_source": "file-upload://434b41f6-f152-8107-b070-00b2b912135f",
+    "suggested_markdown": "<file source=\"file-upload://434b41f6-f152-8107-b070-00b2b912135f\" />"
+  },
+  "status": "All uploads and page creates/updates succeeded without warnings. Existing four proof pages reused.",
+  "joint_risk_pages": {
+    "proof_1": "434b41f6-f152-81a2-91af-eb10267eccdc",
+    "proof_2": "434b41f6-f152-8119-b3a5-cbc794b612ad",
+    "results": "434b41f6-f152-8162-a67f-f72e489cb8e9",
+    "hub": "434b41f6-f152-81c8-897c-ea6703ae3d5f"
+  },
+  "joint_risk_image": {
+    "file_upload_id": "434b41f6-f152-81bb-9623-00b2ba063ce6",
+    "filename": "CKD_Process_Noise_Joint_Risk_2026-12-12.png",
+    "content_type": "image/png",
+    "content_length": 269054,
+    "status": "uploaded",
+    "markdown_source": "file-upload://434b41f6-f152-81bb-9623-00b2ba063ce6",
+    "suggested_markdown": "<image source=\"file-upload://434b41f6-f152-81bb-9623-00b2ba063ce6\" />"
+  },
+  "final_index_updates": "Main CKD, finite-noise plan, and P6 first-round report point to current joint-risk result. All successful without warnings."
+}

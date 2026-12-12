@@ -1,0 +1,7 @@
+{
+  "successful_pilot_runner_sha256": "65e5236eb7abd975cd4e90fc4e5b5235f2e19ffda3fdc73c24439bda7d0e3b81",
+  "final_runner_sha256": "0ded290cf9dac86a5c6eae303c33abd5834a671ee8110ab3964ad386f6b8b329",
+  "change_after_main_pilot": "Failure/status retention only; original successful arithmetic unchanged. Final runner smoke and forced failure tests passed.",
+  "output_directory_policy": "Always use a new empty output directory; original completion/status files are not cleared by the runner.",
+  "reference_scope": "All ideal and cached fixedpoints 80/160 refined; worst observed shallow ideal/fp64 case separately checked in P5 review, not all shallow cases."
+}

@@ -1,0 +1,397 @@
+diff --git a/research_materials/process_noise_finite_horizon/2026-12-12/01_STATE_KERNEL.md b/research_materials/process_noise_finite_horizon/2026-12-12/01_STATE_KERNEL.md
+index 57cdc70..5690297 100644
+--- a/research_materials/process_noise_finite_horizon/2026-12-12/01_STATE_KERNEL.md
++++ b/research_materials/process_noise_finite_horizon/2026-12-12/01_STATE_KERNEL.md
+@@ -1,6 +1,6 @@
+ # P1｜真实过程噪声的状态传播、核尺度与概率合同
+ 
+-**日期：2026-12-12｜版本：v1.0｜数学状态：FH-S1–FH-S7 均附完整证明；作者逐式核对完成，待项目独立复核。**
++**日期：2026-12-12｜版本：v1.0｜数学状态：FH-S1–FH-S7 均附完整证明；作者逐式核对完成；独立复核通过，具体版本与后续记号核对见 reviews/P1_independent_review.md。**
+ 
+ 本文处理一条真实连续轨迹，保持原来的共享守恒系统族、固定几何及实际指数核。创新改变下一状态，并通过下一状态改变未来特征。所有统计结论以准确观测和精确算术为前提；算法学习误差与计算误差由其他分稿承接。本稿没有把自然轨迹替换为独立重启，也没有使用 IID 二阶闭合。
+ 
+@@ -163,14 +163,14 @@ $$
+ **结论。** 令
+ 
+ $$
+-a_t:=J^\top GCz_t=Q(\tau x_t+x_{t-1}).
++g_t:=J^\top GCz_t=Q(\tau x_t+x_{t-1}).
+ $$
+ 
+ 则
+ 
+ $$
+-\boxed{h_{t+1}=h_t+2\langle\xi_t,a_t\rangle+\|\xi_t\|^2,\qquad
+-\|a_t\|\le\sqrt{h_t}.}
++\boxed{h_{t+1}=h_t+2\langle\xi_t,g_t\rangle+\|\xi_t\|^2,\qquad
++\|g_t\|\le\sqrt{h_t}.}
+ \tag{FH-S2.1}
+ $$
+ 
+@@ -214,7 +214,7 @@ $$
+ h_{t+1}=h_t+2\xi_t^\top J^\top GCz_t+\|\xi_t\|^2.
+ $$
+ 
+-由 $GC$ 的第一块行为 $(A_1+\tau I_d,Q)$，且 $A_1+\tau I_d=\tau Q$，得到 $a_t$ 的显式形式。又 $a_t=D^\top ORz_t$，$D^\top$ 的算子范数为 $1$，所以 $\|a_t\|\le\|Rz_t\|=\sqrt{h_t}$。
++由 $GC$ 的第一块行为 $(A_1+\tau I_d,Q)$，且 $A_1+\tau I_d=\tau Q$，得到 $g_t$ 的显式形式。又 $g_t=D^\top ORz_t$，$D^\top$ 的算子范数为 $1$，所以 $\|g_t\|\le\|Rz_t\|=\sqrt{h_t}$。
+ 
+ 将 (FH-S1.2) 中各项的平方和交叉项全部展开。各创新项的平方为 $\|\xi_s\|^2$。初始项与第 $s$ 个创新的内积为
+ 
+@@ -231,11 +231,11 @@ $$
+ 
+ 这给出 (FH-S2.2)，没有在路径上删去任何交叉项。
+ 
+-在 V-MDS 下，$\mathbb E\|\xi_t\|^2\le\sigma_t^2$。初态有界，FH-S1 的有限和及 Cauchy–Schwarz 不等式保证每个 $z_t$ 平方可积。因此 $\langle\xi_t,a_t\rangle$ 可积，$a_t$ 对 $\mathcal F_t^-$ 可测，且
++在 V-MDS 下，$\mathbb E\|\xi_t\|^2\le\sigma_t^2$。初态有界，FH-S1 的有限和及 Cauchy–Schwarz 不等式保证每个 $z_t$ 平方可积。因此 $\langle\xi_t,g_t\rangle$ 可积，$g_t$ 对 $\mathcal F_t^-$ 可测，且
+ 
+ $$
+-\mathbb E[\langle\xi_t,a_t\rangle\mid\mathcal F_t^-]
+-=\left\langle\mathbb E[\xi_t\mid\mathcal F_t^-],a_t\right\rangle=0.
++\mathbb E[\langle\xi_t,g_t\rangle\mid\mathcal F_t^-]
++=\left\langle\mathbb E[\xi_t\mid\mathcal F_t^-],g_t\right\rangle=0.
+ $$
+ 
+ 对 (FH-S2.1) 取条件期望即得 (FH-S2.3)。取全期望并迭代得到 (FH-S2.4)；每一步再对 $\mathcal F_0$ 取条件期望得到 (FH-S2.5)。B-MDS 是 V-MDS 的子情形。证毕。
+diff --git a/research_materials/process_noise_finite_horizon/2026-12-12/02_SOURCE_ENERGY.md b/research_materials/process_noise_finite_horizon/2026-12-12/02_SOURCE_ENERGY.md
+index d26d3b2..b6cc5d4 100644
+--- a/research_materials/process_noise_finite_horizon/2026-12-12/02_SOURCE_ENERGY.md
++++ b/research_materials/process_noise_finite_horizon/2026-12-12/02_SOURCE_ENERGY.md
+@@ -1,6 +1,6 @@
+ # 有限时域过程噪声：source 能量、因果预算与恢复条件
+ 
+-**日期：2026-12-12。范围：P2，并提供 P3/P4 的学习接口。状态：下列结论已给出完整解析证明并完成作者自查；待统一稿交叉审阅。未以实验替代证明。**
++**日期：2026-12-12。范围：P2，并提供 P3/P4 的学习接口。状态：下列结论已给出完整解析证明并完成作者自查；独立数学复核已通过，见 reviews/P2_P3_independent_review.md。未以实验替代证明。**
+ 
+ 本稿只研究同一系统的一条真实受扰轨迹、有限整数时域 \(H\ge1\)、精确观测、精确算术和单位在线增益 source。\(\eta\) 是层步长，不是本稿的在线增益。未来输入由过去创新产生；不采用独立重启假设。
+ 
+@@ -455,4 +455,4 @@ u_0=u_{j-1}+\sum_{k<j}d_k\nu_{a+k-1}.
+ 3. **仅一次非零创新 \(\xi_j\)。** \(z_t\)、\(v_t^*\)、\(e_t\) 在 \(t\le j\) 都不受其实现值影响；\(z_{j+1}=Cz_j+J\xi_j\) 开始改变未来特征。对 \(H>j\)，预算增加 \(\|\xi_j\|^2/\kappa_j\)。在 (L.19) 中，\(s=j\) 的直接注入和所有后续 \(P_t\) 的改变均被保留，不能只在旧无噪特征序列上改一条标签。
+ 4. **任意已实现标签。** 给定任意有限非零特征和有限标签，可代数地设 \(\xi_s=y_s-W_g\phi_s\)，FH-L1/L2/L4/L5 的逐路径式仍成立；它们不需要标签独立或统计可实现性。但若声称来自本轮物理过程，还必须满足这些标签生成后续真实状态的递推。未满足 MDS 时，不使用 FH-L3 的条件均值解释。
+ 
+-**本稿审阅清单。** 已在证明中逐项核对：更新前与更新后区分；\(H\) 次预测仅用 \(H-1\) 个过去标签；噪声向量总能量；条件期望的可测性与可积性；反序伴随乘积；原联合二阶项；有限方向与完整 HS 目标的区别。待统一稿审阅：与状态稿、物理风险稿及 P4 数值残差接口的符号交叉检查。没有使用实验结论或假设未来事件上的条件均值仍为零。
++**本稿审阅清单。** 已在证明中逐项核对：更新前与更新后区分；\(H\) 次预测仅用 \(H-1\) 个过去标签；噪声向量总能量；条件期望的可测性与可积性；反序伴随乘积；原联合二阶项；有限方向与完整 HS 目标的区别。统一稿另记录与状态稿、物理风险稿及 P4 数值残差接口的符号交叉检查。没有使用实验结论或假设未来事件上的条件均值仍为零。
+diff --git a/research_materials/process_noise_finite_horizon/2026-12-12/03_PHYSICAL_RISK.md b/research_materials/process_noise_finite_horizon/2026-12-12/03_PHYSICAL_RISK.md
+index db7b195..94bd7f4 100644
+--- a/research_materials/process_noise_finite_horizon/2026-12-12/03_PHYSICAL_RISK.md
++++ b/research_materials/process_noise_finite_horizon/2026-12-12/03_PHYSICAL_RISK.md
+@@ -1,6 +1,6 @@
+ # 有限时域过程噪声：物理风险、局部证书与同初态鲁棒性
+ 
+-**日期：2026-12-12。范围：P3。状态：FH-R1–FH-R7 均给出解析证明，已完成作者自查，待统一稿交叉审阅。所有时域有限；没有以数值检查替代证明。**
++**日期：2026-12-12。范围：P3。状态：FH-R1–FH-R7 均给出解析证明，已完成作者自查，独立数学复核已通过，见 reviews/P2_P3_independent_review.md。所有时域有限；没有以数值检查替代证明。**
+ 
+ ## 0. 合同、来源与三个不同的风险
+ 
+@@ -622,4 +622,4 @@ B-PATH 下用 \(b_s\) 替换 \(\|\xi_s\|\) 后，(R.44) 也是基于当前可见
+ | 末槽风险 | FH-R7 条件证书已证明 | 未从平均预算声称末槽衰减率；需查询相关的实际投影传播小。 |
+ | 有限方向与完整算子恢复速度 | FH-L6/L7 条件命题已证明 | 自然受扰轨迹的覆盖、可用窗口常数、目标静态缺口与更细噪声传播仍待证明；未移用 IID L3/L4。 |
+ 
+-**审阅记录。** 已核对 \(H=1\)、严格过去创新索引、\(d\) 维总能量单位、\(\tau\) 端点依赖、零预测基准的比较方向、未来事件不改变原条件期望、同初态比较的特征和标签共同变化，以及族内两步反例的源权重符号。待统一稿进行独立交叉审阅与实验接口核对；任何后续实验只作为实现核验，不改变这些解析结论的假设。
++**审阅记录。** 已核对 \(H=1\)、严格过去创新索引、\(d\) 维总能量单位、\(\tau\) 端点依赖、零预测基准的比较方向、未来事件不改变原条件期望、同初态比较的特征和标签共同变化，以及族内两步反例的源权重符号。统一稿另记录交叉审阅与实验接口核对；任何后续实验只作为实现核验，不改变这些解析结论的假设。
+diff --git a/research_materials/process_noise_finite_horizon/2026-12-12/04_PRECISION_BRIDGE.md b/research_materials/process_noise_finite_horizon/2026-12-12/04_PRECISION_BRIDGE.md
+index 08eccb2..fe9fd7c 100644
+--- a/research_materials/process_noise_finite_horizon/2026-12-12/04_PRECISION_BRIDGE.md
++++ b/research_materials/process_noise_finite_horizon/2026-12-12/04_PRECISION_BRIDGE.md
+@@ -169,13 +169,13 @@ A_T=\sqrt{a_0+S_{T-1}}+\sqrt{S_{T-1}}.
+ \tag{FH-C3.3}
+ \]
+ 
+-**证明。** 记 $P_t=\phi_t\phi_t^*/\kappa_t$，则
++**证明。** 记 $\nu_t=\phi_t/\sqrt{\kappa_t}$、$P_t=I-\nu_t\nu_t^*$（与能量稿一致），则
+ 
+ \[
+-E_t=E_{t-1}(I-P_t)-\xi_t\phi_t^*/\kappa_t.
++E_t=E_{t-1}P_t-\xi_t\phi_t^*/\kappa_t.
+ \]
+ 
+-两项在 Hilbert–Schmidt 内积中正交，因 $(I-P_t)\phi_t=0$，所以
++两项在 Hilbert–Schmidt 内积中正交，因 $P_t\phi_t=0$，所以
+ 
+ \[
+ \|E_t\|_{\rm HS}^2
+@@ -245,7 +245,7 @@ $J_i$ 仍单位下三角。取第 $t$ 个对角元，得到 $\|\mathbf e_t^\top
+ 
+ ## 5. FH-C5：实际准备误差与实际算术误差分别入账
+ 
+-记 $b_T=\sqrt{T(T-1)/2}$。假定实际缓存满足
++记 $\mathfrak b_T=\sqrt{T(T-1)/2}$。假定实际缓存满足
+ 
+ \[
+ \left|\frac{\bar q_{ts}}{q_{ts}}-1\right|\le\rho_q\quad(s<t),
+@@ -258,7 +258,7 @@ $J_i$ 仍单位下三角。取第 $t$ 个对角元，得到 $\|\mathbf e_t^\top
+ 
+ \[
+ \operatorname{fl}(x)=x(1+\delta)+\eta_{\rm abs},\quad
+-|\delta|\le u=2^{-p},\quad|\eta_{\rm abs}|\le\lambda,
++|\delta|\le u=2^{-p},\quad|\eta_{\rm abs}|\le\lambda_{\rm fp},
+ \quad\gamma_j=\frac{ju}{1-ju}.
+ \tag{FH-C5.2}
+ \]
+@@ -266,15 +266,15 @@ $J_i$ 仍单位下三角。取第 $t$ 个对角元，得到 $\|\mathbf e_t^\top
+ 要求 $(T+1)u<1$。设
+ 
+ \[
+-h_{\rm pre}=b_T\rho_q,\quad
+-h_{\rm op}=b_T(1+\rho_q)\gamma_{T+1},\quad
++h_{\rm pre}=\mathfrak b_T\rho_q,\quad
++h_{\rm op}=\mathfrak b_T(1+\rho_q)\gamma_{T+1},\quad
+ h=h_{\rm pre}+h_{\rm op}<1/2,
+ \tag{FH-C5.3}
+ \]
+ 
+ \[
+ \nu_{\rm abs}
+-=\lambda(1+\gamma_{T+1})(3+\rho_q)
++=\lambda_{\rm fp}(1+\gamma_{T+1})(3+\rho_q)
+ \sqrt{\frac d{\kappa_-}\frac{T(T-1)(2T-1)}6}.
+ \tag{FH-C5.4}
+ \]
+@@ -306,13 +306,13 @@ B_{\rm pre}=\frac{A_T+2\nu_Y}{1-2h_{\rm pre}}.
+ 
+ 归一化后理想系数为 $\Gamma_{ts}$，且 $|\Gamma_{ts}|\le1$。准备扰动逐项不超过 $ \rho_q|\Gamma_{ts}|$，运算扰动逐项不超过 $ (1+\rho_q)\gamma_{T+1}|\Gamma_{ts}|$。以 Frobenius 范数控制谱范数，即得 (FH-C5.3)。有效系数可依赖实际数据和坐标，不要求各坐标拥有同一 $\Delta_i$。
+ 
+-令 $m=t-1$。每个差值的绝对误差最多为 $\lambda$，它还会乘以 $|\bar q_{ts}|$；每个乘法、加法各最多贡献一次 $\lambda$。所以一行一个坐标的物理加性余项至多
++令 $m=t-1$。每个差值的绝对误差最多为 $\lambda_{\rm fp}$，它还会乘以 $|\bar q_{ts}|$；每个乘法、加法各最多贡献一次 $\lambda_{\rm fp}$。所以一行一个坐标的物理加性余项至多
+ 
+ \[
+-\lambda(1+\gamma_{T+1})\left(\sum_{s<t}|\bar q_{ts}|+2m\right).
++\lambda_{\rm fp}(1+\gamma_{T+1})\left(\sum_{s<t}|\bar q_{ts}|+2m\right).
+ \]
+ 
+-归一化后，用 $ q_{ts}/\sqrt{\kappa_t}=\Gamma_{ts}/\sqrt{\kappa_s}$ 和 $ \kappa_t\ge\kappa_-$ 得每坐标至多 $ \lambda(1+\gamma_{T+1})(3+\rho_q)m/\sqrt{\kappa_-}$。对 $t,i$ 平方求和即得 (FH-C5.4)。这里所有 subtract、multiply、seqsum 的绝对下溢均已计入。
++归一化后，用 $ q_{ts}/\sqrt{\kappa_t}=\Gamma_{ts}/\sqrt{\kappa_s}$ 和 $ \kappa_t\ge\kappa_-$ 得每坐标至多 $ \lambda_{\rm fp}(1+\gamma_{T+1})(3+\rho_q)m/\sqrt{\kappa_-}$。对 $t,i$ 平方求和即得 (FH-C5.4)。这里所有 subtract、multiply、seqsum 的绝对下溢均已计入。
+ 
+ **证明：分账。** 令 $\Delta_{\rm pre}=D^{-1}(\bar{\mathsf Q}-\mathsf Q)D$，$A_{\rm pre}=H_T+\Delta_{\rm pre}$。精确准备终点满足 $A_{\rm pre}\bar X=(A_{\rm pre}-I)(U+e_Y)$，所以 FH-C4 取 $c=0,h=h_{\rm pre}$ 给 (FH-C5.5)。在前 $T-1$ 行，准备后的精确残差 $\bar w=P_{<T}(U+e_Y-\bar X)$ 满足下面的主块方程；此处下标 $<T$ 在方阵上取前 $T-1$ 阶主块，在向量/输出数组上取前 $T-1$ 行：
+ 
+@@ -362,23 +362,23 @@ B_{\rm pre}=\frac{A_T+2\nu_Y}{1-2h_{\rm pre}}.
+ 假设 $2nu<1$，定义以下全部可计算量：
+ 
+ \[
+-\epsilon_z=uB_z+\lambda,\quad
+-\bar B=(1+u)B_z+\lambda,\quad
+-\bar G_1=(1+u)G_1+n^2\lambda,
++\epsilon_z=uB_z+\lambda_{\rm fp},\quad
++\bar B=(1+u)B_z+\lambda_{\rm fp},\quad
++\bar G_1=(1+u)G_1+n^2\lambda_{\rm fp},
+ \]
+ 
+ \[
+ \beta_{\rm in}=2\{G_1\epsilon_z(B_z+\bar B)
+-+\bar B^2(uG_1+n^2\lambda)\},
+++\bar B^2(uG_1+n^2\lambda_{\rm fp})\},
+ \]
+ 
+ \[
+-a_n=2n\lambda(1+\gamma_n),\quad H_b=\bar B^2\bar G_1,
+-\quad E_{\rm dot}=\gamma_{2n}H_b+a_n[1+n\bar B(1+\gamma_n)],
++\alpha_{\rm dot}=2n\lambda_{\rm fp}(1+\gamma_n),\quad H_b=\bar B^2\bar G_1,
++\quad E_{\rm dot}=\gamma_{2n}H_b+\alpha_{\rm dot}[1+n\bar B(1+\gamma_n)],
+ \]
+ 
+ \[
+-\beta_{\rm ar}=2(1+u)E_{\rm dot}+2uH_b+\lambda,
++\beta_{\rm ar}=2(1+u)E_{\rm dot}+2uH_b+\lambda_{\rm fp},
+ \qquad\beta_\sigma=\beta_{\rm in}+\beta_{\rm ar}.
+ \]
+ 
+@@ -387,21 +387,21 @@ a_n=2n\lambda(1+\gamma_n),\quad H_b=\bar B^2\bar G_1,
+ \[
+ \boxed{\rho_q=e^{\beta_\sigma}(1+c_{\exp}u)-1+
+ \lambda_{\exp}/q_-,\qquad
+-\nu_Y=u\|U\|_F+\lambda L_Y,\quad
++\nu_Y=u\|U\|_F+\lambda_{\rm fp} L_Y,\quad
+ L_Y=\left(d\sum_{s<T}\kappa_s^{-1}\right)^{1/2}.}
+ \tag{FH-C6.3}
+ \]
+ 
+-**证明。** 固定真实 $G$，依次替换两个状态，再替换 $G$，一项双线性式的变化至多 $ G_1\epsilon_z(B_z+\bar B)+\bar B^2(uG_1+n^2\lambda)$。score 有两项，故给 $\beta_{\rm in}$。长度 $n$ 的固定顺序点积误差满足
++**证明。** 固定真实 $G$，依次替换两个状态，再替换 $G$，一项双线性式的变化至多 $ G_1\epsilon_z(B_z+\bar B)+\bar B^2(uG_1+n^2\lambda_{\rm fp})$。score 有两项，故给 $\beta_{\rm in}$。长度 $n$ 的固定顺序点积误差满足
+ 
+ \[
+ |\operatorname{dot}_{\rm fl}(a,b)-a^\top b|
+-\le\gamma_n\sum_j|a_jb_j|+2n\lambda(1+\gamma_n).
++\le\gamma_n\sum_j|a_jb_j|+2n\lambda_{\rm fp}(1+\gamma_n).
+ \]
+ 
+ 先逐行用于 matvec，再用于外层 dot，乘性因子由 $(1+\gamma_n)^2\le1+\gamma_{2n}$ 合并，加性项逐项累积即为 $E_{\rm dot}$。最后 score 减法给 $\beta_{\rm ar}$。若 $|\widehat\sigma-\sigma|\le\beta_\sigma$，指数的乘性变化与例程误差合并，再将指数绝对误差除以 $q_-$，即得 $\rho_q$。标签存储逐坐标使用 (FH-C5.2)，在加权 Frobenius 范数下三角不等式给 $\nu_Y$。证明允许所有阶段下溢，不要求存储后的 $\bar G$ 仍正定。证毕。
+ 
+-**实现侧的直接充分判据。** 对给定 $p,\lambda,\lambda_{\exp},c_{\exp}$，先计算本节的 $\rho_q,\nu_Y$，再算 FH-C5 的 $h,\nu_{\rm abs}$。若 $2nu<1,(T+1)u<1,h\le1/4$，且
++**实现侧的直接充分判据。** 对给定 $p,\lambda_{\rm fp},\lambda_{\exp},c_{\exp}$，先计算本节的 $\rho_q,\nu_Y$，再算 FH-C5 的 $h,\nu_{\rm abs}$。若 $2nu<1,(T+1)u<1,h\le1/4$，且
+ 
+ \[
+ \sqrt{\kappa_+}(2hA^\sharp+\sqrt3\,\nu_Y+2\nu_{\rm abs})
+@@ -416,7 +416,7 @@ L_Y=\left(d\sum_{s<T}\kappa_s^{-1}\right)^{1/2}.}
+ 以下闭式条件比保留硬件实际下溢尺度的 FH-C6.4 更保守，但没有未定义的“足够大”。取 $T\ge2$，所有参数界事先固定。设
+ 
+ \[
+-\lambda\le u,\quad\lambda_{\exp}\le u,\quad
++\lambda_{\rm fp}\le u,\quad\lambda_{\exp}\le u,\quad
+ B_0=2B_z+1,\quad G_0=2G_1+n^2,
+ \]
+ 
+@@ -459,7 +459,7 @@ K_{\rm src},\quad 4C_h,\quad
+ 
+ 加上 FH-C8 的最大范围条件，它保证同图前代和全部 $L\ge T-1$ 的 $ \|\widehat v_T^{L,p}-v_T^*\|\le\varepsilon_{\rm num}$。
+ 
+-**证明。** $u\le1/K_{\rm src}$ 给 $\bar B\le B_0,\bar G_1\le G_0$、$\gamma_{2n}\le4nu$、$a_n\le4nu$，因此 $ \beta_\sigma\le C_\sigma u\le1/2$。用 $e^x-1\le2x,e^x\le2\ (0\le x\le1/2)$，得 $ \rho_q\le C_qu\le1/2$。又 $ \gamma_{T+1}\le2(T+1)u\le1$，$ b_T\le T-1$，故
++**证明。** $u\le1/K_{\rm src}$ 给 $\bar B\le B_0,\bar G_1\le G_0$、$\gamma_{2n}\le4nu$、$\alpha_{\rm dot}\le4nu$，因此 $ \beta_\sigma\le C_\sigma u\le1/2$。用 $e^x-1\le2x,e^x\le2\ (0\le x\le1/2)$，得 $ \rho_q\le C_qu\le1/2$。又 $ \gamma_{T+1}\le2(T+1)u\le1$，$ \mathfrak b_T\le T-1$，故
+ 
+ \[
+ h\le(T-1)[\rho_q+(1+\rho_q)\gamma_{T+1}]
+@@ -470,7 +470,7 @@ h\le(T-1)[\rho_q+(1+\rho_q)\gamma_{T+1}]
+ 
+ \[
+ \nu_{\rm abs}\le
+-\lambda(1+\gamma_{T+1})
++\lambda_{\rm fp}(1+\gamma_{T+1})
+ [(1+\rho_q)(T-1)q_++2T]L_\kappa
+ \le C_{\rm abs}u.
+ \]
+@@ -532,14 +532,14 @@ S_{H-1}\le V_{H-1}/\alpha_S\right\},
+ 
+ ### 8.1 最小指数
+ 
+-对渐进下溢二进制数制，若最小 normal 数为 $2^{e_{\min}}$，可以取 $ \lambda=2^{e_{\min}-p}$。给定所需 $ \lambda\le\lambda_{\rm req}$，充分选择
++对渐进下溢二进制数制，若最小 normal 数为 $2^{e_{\min}}$，可以取 $ \lambda_{\rm fp}=2^{e_{\min}-p}$。给定所需 $ \lambda_{\rm fp}\le\lambda_{\rm req}$，充分选择
+ 
+ \[
+ e_{\min}\le\lfloor p+\log_2\lambda_{\rm req}\rfloor.
+ \tag{FH-C8.1}
+ \]
+ 
+-闭式 FH-C7 使用 $\lambda\le u$，故 $e_{\min}\le0$ 已足够；exp 仍单独要求 $\lambda_{\exp}\le u$。若采用 flush-to-zero，不能继续使用渐进下溢的 $\lambda$，必须使用该模式真实的绝对误差上界重新代入 FH-C6。若 $\rho_q\ge1$，稳定化仍可能成立，但本稿小扰动精度判据没有通过。
++闭式 FH-C7 使用 $\lambda_{\rm fp}\le u$，故 $e_{\min}\le0$ 已足够；exp 仍单独要求 $\lambda_{\exp}\le u$。若采用 flush-to-zero，不能继续使用渐进下溢的 $\lambda_{\rm fp}$，必须使用该模式真实的绝对误差上界重新代入 FH-C6。若 $\rho_q\ge1$，稳定化仍可能成立，但本稿小扰动精度判据没有通过。
+ 
+ ### 8.2 前代的残差与数值范围
+ 
+@@ -551,14 +551,14 @@ e_{\min}\le\lfloor p+\log_2\lambda_{\rm req}\rfloor.
+ \tag{FH-C8.2}
+ \]
+ 
+-对每个已完成的严格过去前代前缀，其**尚未再次舍入的**准备标签残差 $ P_{<T}(U+e_Y-\widehat X)$ 的整体范数不超过 $B_{\rm res}$。再次执行差值舍入后的残差范数不超过 $ R_{\rm rnd}=(1+u)B_{\rm res}+\lambda L_\kappa$。若 $u\le1/2$、$\rho_q\le1$、$\gamma_{T+1}\le1$，可以取
++对每个已完成的严格过去前代前缀，其**尚未再次舍入的**准备标签残差 $ P_{<T}(U+e_Y-\widehat X)$ 的整体范数不超过 $B_{\rm res}$。再次执行差值舍入后的残差范数不超过 $ R_{\rm rnd}=(1+u)B_{\rm res}+\lambda_{\rm fp} L_\kappa$。若 $u\le1/2$、$\rho_q\le1$、$\gamma_{T+1}\le1$，可以取
+ 
+ \[
+ \boxed{
+ M_{\rm fwd}=4\sqrt{\kappa_+}\left[
+ \|U\|_F+\nu_Y+B_{\rm res}
+ +(1+\gamma_{T+1})(1+\rho_q)\sqrt T\,R_{\rm rnd}
+-\right]+4T\lambda.
++\right]+4T\lambda_{\rm fp}.
+ }
+ \tag{FH-C8.3}
+ \]
+@@ -591,13 +591,13 @@ M_{\rm fwd}=4\sqrt{\kappa_+}\left[
+ \[
+ a=2(1+\rho_q)q_+,\quad
+ Y_b\ge\|\bar Y\|_{\max},\quad
+-V_b=(Y_b+3\lambda)(1+a)^{T-1},
++V_b=(Y_b+3\lambda_{\rm fp})(1+a)^{T-1},
+ \]
+ 
+ \[
+ \boxed{M_{\rm sync}
+ =16[1+T(1+\rho_q)q_+]
+-(Y_b+V_b+T\lambda+\lambda).}
++(Y_b+V_b+T\lambda_{\rm fp}+\lambda_{\rm fp}).}
+ \tag{FH-C8.4}
+ \]
+ 
+@@ -608,26 +608,26 @@ V_b=(Y_b+3\lambda)(1+a)^{T-1},
+ \[
+ |\widehat V_t^{\ell+1}|
+ \le a\sum_{s<t}|\widehat V_s^\ell|
+-+(t-1)\{aY_b+2\lambda[(1+\rho_q)q_++2]\}.
+++(t-1)\{aY_b+2\lambda_{\rm fp}[(1+\rho_q)q_++2]\}.
+ \]
+ 
+-由于 $q_+\ge1$，大括号不超过 $a(Y_b+3\lambda)$。按行归纳，利用几何级数，得到
++由于 $q_+\ge1$，大括号不超过 $a(Y_b+3\lambda_{\rm fp})$。按行归纳，利用几何级数，得到
+ 
+ \[
+ \sup_\ell|\widehat V_t^\ell|
+-\le(Y_b+3\lambda)[(1+a)^{t-1}-1]\le V_b.
++\le(Y_b+3\lambda_{\rm fp})[(1+a)^{t-1}-1]\le V_b.
+ \]
+ 
+-差值由 $2(Y_b+V_b)+\lambda$ 控制，乘积再乘缓存系数上界 $(1+\rho_q)q_+$，任一部分和最多 $T-1$ 项，乘加的相对因子至多 $2$。这些逐项上界被 (FH-C8.4) 覆盖。整个论证按行使用严格过去依赖，不需要先假设全深度幅值有界。证毕。
++差值由 $2(Y_b+V_b)+\lambda_{\rm fp}$ 控制，乘积再乘缓存系数上界 $(1+\rho_q)q_+$，任一部分和最多 $T-1$ 项，乘加的相对因子至多 $2$。这些逐项上界被 (FH-C8.4) 覆盖。整个论证按行使用严格过去依赖，不需要先假设全深度幅值有界。证毕。
+ 
+ ### 8.4 准备范围与避免循环假设
+ 
+ 用 FH-C6 的量，设
+ 
+ \[
+-W_{\max}=(1+\gamma_n)\bar B\bar G_1+a_n,\quad
++W_{\max}=(1+\gamma_n)\bar B\bar G_1+\alpha_{\rm dot},\quad
+ H_{\max}=H_b+E_{\rm dot},\quad
+-S_{\max}=2(1+u)H_{\max}+\lambda,
++S_{\max}=2(1+u)H_{\max}+\lambda_{\rm fp},
+ \]
+ 
+ \[
+@@ -640,7 +640,7 @@ W_{\max},H_{\max},S_{\max},Q_{\max}\}.}
+ \tag{FH-C8.5}
+ \]
+ 
+-这里 source 不计算行分母，无需把 row 的 $Z_{\max}$ 加进来。若 $Y_{\max}\ge\|Y\|_{\max}$，可事前取 $Y_b=(1+u)Y_{\max}+\lambda$。本过程的已见 $y_s=x_{s+1}$ 已包含在 $z_{s+1}\ (s<T)$ 中，所以在半径 $R_T$ 下可取 $Y_{\max}=B_z$，无需使用当前未揭晓 $y_T$。
++这里 source 不计算行分母，无需把 row 的 $Z_{\max}$ 加进来。若 $Y_{\max}\ge\|Y\|_{\max}$，可事前取 $Y_b=(1+u)Y_{\max}+\lambda_{\rm fp}$。本过程的已见 $y_s=x_{s+1}$ 已包含在 $z_{s+1}\ (s<T)$ 中，所以在半径 $R_T$ 下可取 $Y_{\max}=B_z$，无需使用当前未揭晓 $y_T$。
+ 
+ 准备范围逐项来自绝对点积和界，所以覆盖 matvec/dot 的部分和；指数输出还需外部函数合同。令数制最大有限数为 $F_{\max}$。前代实现充分要求
+ 
+@@ -680,25 +680,25 @@ G_L^{\rm src}=\sum_{k=0}^{\min(L-1,T-1)}
+ 
+ 证明是每条 $k$ 步路径严格递增，行列中的路径数均至多 ${T-1\choose k}$，再用 $ \|A\|_2\le\sqrt{\|A\|_1\|A\|_\infty}$。零初值且每层 $ \|\delta_\ell^{\rm comp}\|_F\le\delta$ 时，输出运算误差至多 $ \sqrt{\kappa_T}G_L^{\rm src}\delta$。此通用路径界可能很大；它没有推翻 FH-C5 更强的静态终点界。
+ 
+-更一般地，若所有所需层的精确状态满足 $ \|\bar X^\ell\|_F\le\mathcal V$，状态和末行的累计传播增益分别为 $G,G^{\rm out}$，并有局部合同
++更一般地，仍假设相同比较初值，即 $d^0=0$。若所有所需层的精确状态满足 $ \|\bar X^\ell\|_F\le\mathcal V$，状态和末行的累计传播增益分别为 $\mathfrak G,\mathfrak G^{\rm out}$，并有局部合同
+ 
+ \[
+ \|\delta_\ell^{\rm comp}\|_F
+ \le\eta_p\|\widehat X^\ell\|_F+\zeta_p,
+-\quad\eta_pG<1,
++\quad\eta_p\mathfrak G<1,
+ \]
+ 
+ 则
+ 
+ \[
+ \boxed{\sup_{\ell\le L}\|d^\ell\|_F
+-\le\frac{G(\eta_p\mathcal V+\zeta_p)}{1-\eta_pG},\qquad
++\le\frac{\mathfrak G(\eta_p\mathcal V+\zeta_p)}{1-\eta_p\mathfrak G},\qquad
+ \|d_T^L\|\le
+-\frac{G^{\rm out}(\eta_p\mathcal V+\zeta_p)}{1-\eta_pG}.}
++\frac{\mathfrak G^{\rm out}(\eta_p\mathcal V+\zeta_p)}{1-\eta_p\mathfrak G}.}
+ \tag{FH-C9.3}
+ \]
+ 
+-物理末槽还需乘 $\sqrt{\kappa_T}$。证明令有限层最大误差为 $E$，从 (FH-C9.1) 得 $ E\le G[\eta_p(\mathcal V+E)+\zeta_p]$，移项，再将同一缺陷界代回末行。若和理想数据比较，把静态准备造成的局部差异也计入该比较的缺陷，不能又加一次同一准备项。
++物理末槽还需乘 $\sqrt{\kappa_T}$。证明令有限层最大误差为 $E$，从 (FH-C9.1) 得 $ E\le \mathfrak G[\eta_p(\mathcal V+E)+\zeta_p]$，移项，再将同一缺陷界代回末行。若和理想数据比较，把静态准备造成的局部差异也计入该比较的缺陷，不能又加一次同一准备项。
+ 
+ ### 9.1 row(source) 的实际层数
+ 
+@@ -739,19 +739,19 @@ L\ge\left\lceil
+ 
+ 若实现先分别算标签头和预测头，再做 $ \operatorname{fl}(\operatorname{fl}(V-N_{\rm head})+P_{\rm head})$ 或另一个明确括号顺序，旧自槽仍参与舍入。即使实数算式可化成严格过去覆写，也不能宣称逐位 $T-1$ 层稳定。
+ 
+-令 $a_T=\sqrt{T(T+1)/2}$、$b_T=\sqrt{T(T-1)/2}$、$ \gamma=\gamma_{T+3}$，要求 $(T+3)u<1$。旧 C.42 给
++令 $\mathfrak a_T=\sqrt{T(T+1)/2}$、$\mathfrak b_T=\sqrt{T(T-1)/2}$、$ \gamma=\gamma_{T+3}$，要求 $(T+3)u<1$。旧 C.42 给
+ 
+ \[
+-\eta_p^{\rm dual}=\rho_qb_T+\gamma[1+(1+\rho_q)a_T],
++\eta_p^{\rm dual}=\rho_q\mathfrak b_T+\gamma[1+(1+\rho_q)\mathfrak a_T],
+ \]
+ 
+ \[
+ \zeta_p^{\rm dual}
+-=b_T[\rho_q+\gamma(1+\rho_q)]\|U\|_F
+-+(1+\gamma)(1+\rho_q)b_T\nu_Y,
++=\mathfrak b_T[\rho_q+\gamma(1+\rho_q)]\|U\|_F
+++(1+\gamma)(1+\rho_q)\mathfrak b_T\nu_Y,
+ \]
+ 
+-加性下溢再加 $ \nu_{\rm dual}=\lambda(1+\gamma)(4T+2)L_\kappa$。该公式逐项分析原两头运算图，仍不要求标签无噪；带噪变化是 $ \|U\|_F\le U^\sharp$。取 $ B_{\rm src}=(1+\varrho)^{T-1}$、$ \mathcal V_{\rm src}=(1+B_{\rm src})U^\sharp$，再用 FH-C9/旧 C.42a–b 的反馈及范围合同。它可能比严格过去覆写需要更多有效位数和范围，本稿主 pilot 不把二者混为一个实现。此节只复用旧合同，不引入新的稳定层步长或在线增益。
++加性下溢再加 $ \nu_{\rm dual}=\lambda_{\rm fp}(1+\gamma)(4T+2)L_\kappa$。该公式逐项分析原两头运算图，仍不要求标签无噪；带噪变化是 $ \|U\|_F\le U^\sharp$。取 $ B_{\rm src}=(1+\varrho)^{T-1}$、$ \mathcal V_{\rm src}=(1+B_{\rm src})U^\sharp$，再用 FH-C9/旧 C.42a–b 的反馈及范围合同。它可能比严格过去覆写需要更多有效位数和范围，本稿主 pilot 不把二者混为一个实现。此节只复用旧合同，不引入新的稳定层步长或在线增益。
+ 
+ ## 11. FH-C10：同一物理单位下的端点、RMS 和真实下一状态风险
+ 

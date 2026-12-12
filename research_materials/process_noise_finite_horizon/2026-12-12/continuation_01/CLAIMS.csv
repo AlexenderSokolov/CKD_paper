@@ -1,0 +1,21 @@
+id,kind,assumptions,quantity_or_claim,source,status,review
+FH-J1,theorem,有限H;有界初态;B-MDS;确定合法Gamma;相应正定阈值,指数状态势条件超鞅,01_EXPONENTIAL_POTENTIAL.md,proved_reviewed,reviews/J1_J2_independent_review.md
+FH-J2,theorem,有限H;有界初态;B-MDS;确定合法Gamma;相应正定阈值,联合source物理风险,01_EXPONENTIAL_POTENTIAL.md,proved_reviewed,reviews/J1_J2_independent_review.md
+FH-J3,theorem,有限H;有界初态;B-MDS;确定合法Gamma;相应正定阈值,非交换安全矩阵闭式,01_EXPONENTIAL_POTENTIAL.md,proved_reviewed,reviews/J1_J2_independent_review.md
+FH-J4,theorem,有限H;有界初态;B-MDS;确定合法Gamma;相应正定阈值,真正一步标量代理及单预算式,01_EXPONENTIAL_POTENTIAL.md,proved_reviewed,reviews/J1_J2_independent_review.md
+FH-J5,theorem,有限H;有界初态;B-MDS;确定合法Gamma;相应正定阈值,后置谱包络及额外分母条件,01_EXPONENTIAL_POTENTIAL.md,proved_reviewed,reviews/J1_J2_independent_review.md
+FH-G1,lemma_or_theorem,固定共享二阶系统族;对应分布及阈值见正文,旋转坐标和等距注入,02_GEOMETRY_SPECIALIZATION.md,proved_reviewed,reviews/J1_J2_independent_review.md
+FH-G2,lemma_or_theorem,固定共享二阶系统族;对应分布及阈值见正文,一般条件MGF代理,02_GEOMETRY_SPECIALIZATION.md,proved_reviewed,reviews/J1_J2_independent_review.md
+FH-G3,lemma_or_theorem,固定共享二阶系统族;对应分布及阈值见正文,二维四点最小代理,02_GEOMETRY_SPECIALIZATION.md,proved_reviewed,reviews/J1_J2_independent_review.md
+FH-G4,lemma_or_theorem,固定共享二阶系统族;对应分布及阈值见正文,相邻注入二步谱,02_GEOMETRY_SPECIALIZATION.md,proved_reviewed,reviews/J1_J2_independent_review.md
+FH-G5,lemma_or_theorem,固定共享二阶系统族;对应分布及阈值见正文,连续窗口代理上界,02_GEOMETRY_SPECIALIZATION.md,proved_reviewed,reviews/J1_J2_independent_review.md
+FH-G6,lemma_or_theorem,固定共享二阶系统族;对应分布及阈值见正文,条件累积与终点核矩,02_GEOMETRY_SPECIALIZATION.md,proved_reviewed,reviews/J1_J2_independent_review.md
+G.28-G.29,corollary,二维条件四点分布;确定初态,零预测真实二阶矩递推与期望风险,02_GEOMETRY_SPECIALIZATION.md,proved_reviewed,reviews/J1_J2_independent_review.md
+G.30,corollary,确定h1=1;偶数H;有限二阶矩MDS,Z_H>=1/[2(1+abs(tau))],02_GEOMETRY_SPECIALIZATION.md,proved_reviewed,reviews/J1_J2_independent_review.md
+FH-U1,corollary,d2;tau1/2;H128;b1/20;确定h1=1;条件四点分布;任意固定Q,E A128<4/25<1/3<=Z128,03_RESULTS.md,proved_reviewed,reviews/J1_J2_independent_review.md
+NUM-1,evaluation,原冻结9组参数;80/120位,六组风险常数和精确期望基线;45有效位输出一致,results/bounds_120.csv,numerical_formula_evaluation,
+OBS-1,inherited_observation,旧128条符号流与嵌套前缀,原样继承旧风险均值;未新采样,../results/pilot/statistics_summary.csv,existing_empirical_evidence,
+OPEN-1,open_problem,未在本批次闭合,自然轨迹末槽目标相关传播,04_INTEGRATION.md,open,
+OPEN-2,open_problem,未在本批次闭合,实际方向窗口覆盖与完整目标恢复,04_INTEGRATION.md,open,
+OPEN-3,open_problem,未在本批次闭合,固定非零噪声长期结论,04_INTEGRATION.md,open,
+OPEN-4,open_problem,未在本批次闭合,固定点求解路径与浅层暂态,04_INTEGRATION.md,open,

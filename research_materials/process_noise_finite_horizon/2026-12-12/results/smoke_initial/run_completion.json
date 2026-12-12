@@ -1,0 +1,7 @@
+{
+  "stage": "smoke",
+  "completed": true,
+  "seconds": 0.024508237838745117,
+  "new_training": false,
+  "reference_certification": "precision-refinement evidence, not interval certification"
+}

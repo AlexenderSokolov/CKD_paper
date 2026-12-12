@@ -1,0 +1,12 @@
+{
+  "unique_seed_streams": 128,
+  "amplitudes": 3,
+  "horizon_cells": 3,
+  "per_cell_replicates": 128,
+  "raw_rows": 49152,
+  "max_independent_HS_energy_identity_defect": 7.446029470087323e-16,
+  "max_observed_risk_identity_defect": 4.996003610813204e-16,
+  "min_strict_past_slack": 0.18977719342392962,
+  "confidence_note": "SE uses independent trajectories; time indices and paired parameter cells are dependent.",
+  "statistics_reference": "float64 on exact-rational-generated inputs; selected same-data mp80/mp160 panel assesses numerical scale."
+}

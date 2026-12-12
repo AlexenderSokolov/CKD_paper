@@ -1,0 +1,11 @@
+{"phase": "statistics", "seed": 0, "b": "0.05", "H": 8, "dtype": "float64", "L": null, "status": "ok", "saved_rows": {"statistics.csv": 1}}
+{"phase": "precision", "seed": 0, "b": "0.05", "H": 8, "dtype": "float32", "L": null, "status": "ok", "saved_rows": {"precision_endpoints.csv": 1, "precision_layers.csv": 0, "reference_stability.csv": 1}}
+{"phase": "precision", "seed": 0, "b": "0.05", "H": 8, "dtype": "float32", "L": 0, "status": "ok", "saved_rows": {"precision_endpoints.csv": 1, "precision_layers.csv": 1, "reference_stability.csv": 1}}
+{"phase": "precision", "seed": 0, "b": "0.05", "H": 8, "dtype": "float32", "L": 1, "status": "ok", "saved_rows": {"precision_endpoints.csv": 1, "precision_layers.csv": 2, "reference_stability.csv": 1}}
+{"phase": "precision", "seed": 0, "b": "0.05", "H": 8, "dtype": "float32", "L": 3, "status": "ok", "saved_rows": {"precision_endpoints.csv": 1, "precision_layers.csv": 3, "reference_stability.csv": 1}}
+{"phase": "precision", "seed": 0, "b": "0.05", "H": 8, "dtype": "float32", "L": 7, "status": "ok", "saved_rows": {"precision_endpoints.csv": 1, "precision_layers.csv": 4, "reference_stability.csv": 1}}
+{"phase": "precision", "seed": 0, "b": "0.05", "H": 8, "dtype": "float64", "L": null, "status": "ok", "saved_rows": {"precision_endpoints.csv": 2, "precision_layers.csv": 4, "reference_stability.csv": 1}}
+{"phase": "precision", "seed": 0, "b": "0.05", "H": 8, "dtype": "float64", "L": 0, "status": "ok", "saved_rows": {"precision_endpoints.csv": 2, "precision_layers.csv": 5, "reference_stability.csv": 1}}
+{"phase": "precision", "seed": 0, "b": "0.05", "H": 8, "dtype": "float64", "L": 1, "status": "ok", "saved_rows": {"precision_endpoints.csv": 2, "precision_layers.csv": 6, "reference_stability.csv": 1}}
+{"phase": "precision", "seed": 0, "b": "0.05", "H": 8, "dtype": "float64", "L": 3, "status": "ok", "saved_rows": {"precision_endpoints.csv": 2, "precision_layers.csv": 7, "reference_stability.csv": 1}}
+{"phase": "precision", "seed": 0, "b": "0.05", "H": 8, "dtype": "float64", "L": 7, "status": "ok", "saved_rows": {"precision_endpoints.csv": 2, "precision_layers.csv": 8, "reference_stability.csv": 1}}

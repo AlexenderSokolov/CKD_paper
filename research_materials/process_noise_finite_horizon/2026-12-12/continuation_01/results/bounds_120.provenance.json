@@ -1,0 +1,16 @@
+{
+  "working_decimal_digits": 120,
+  "mpmath": "1.3.0",
+  "inputs": {
+    "configs/pilot.json": "f78597975aefa909d2da13f3b7da2b3b2de994d33d38b0f12488d2f3bb46e56a",
+    "results/pilot/statistics_summary.csv": "98b0ad8029ea4ac59c7a28e1c4ac4be8a383adb9925aafbbb9560cda3c63a7ba"
+  },
+  "script_sha256": "81e7c76a98c9da398d72ecc19cf8e218f7f6bc67b74f033c7bd7980c20e18e17",
+  "output_sha256": "1fed6220a836fd7118da7f81b16055ddde60b08c4797b32f9d2369fb649d1eb5",
+  "rounding": {
+    "psd_roundoff_count": 12,
+    "max_removed_negative_eigenvalue": "1.89091402092251868789942902015935148807139608986757366478894674870332829496957322503060655970557353364651247192751682985e-124"
+  },
+  "scope": "deterministic postprocessing only; no new trajectories or training",
+  "numeric_status": "high-precision formula evaluation; not directed-rounding interval certification"
+}

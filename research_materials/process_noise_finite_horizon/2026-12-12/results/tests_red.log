@@ -1,0 +1,104 @@
+test_future_states_and_labels_do_not_change_earlier_prediction (test_contracts.CKDTests.test_future_states_and_labels_do_not_change_earlier_prediction) ... FAIL
+test_independent_hs_energy_and_strict_past_budget (test_contracts.CKDTests.test_independent_hs_energy_and_strict_past_budget) ... FAIL
+test_layer_must_use_old_snapshot (test_contracts.CKDTests.test_layer_must_use_old_snapshot) ... FAIL
+test_multiprecision_triangular_reference_and_preparation_partition (test_contracts.CKDTests.test_multiprecision_triangular_reference_and_preparation_partition) ... FAIL
+test_one_query_has_no_revealed_label (test_contracts.CKDTests.test_one_query_has_no_revealed_label) ... FAIL
+test_row_source_same_fixedpoint_different_finite_depth (test_contracts.CKDTests.test_row_source_same_fixedpoint_different_finite_depth) ... FAIL
+test_source_depth_and_float_stabilization (test_contracts.CKDTests.test_source_depth_and_float_stabilization) ... FAIL
+test_wrong_label_count_is_rejected (test_contracts.CKDTests.test_wrong_label_count_is_rejected) ... FAIL
+test_exact_rational_one_impulse_changes_future_inputs (test_contracts.ProcessTests.test_exact_rational_one_impulse_changes_future_inputs) ... FAIL
+test_exact_state_energy_identity (test_contracts.ProcessTests.test_exact_state_energy_identity) ... FAIL
+test_nested_bounded_stream (test_contracts.ProcessTests.test_nested_bounded_stream) ... FAIL
+
+======================================================================
+FAIL: test_future_states_and_labels_do_not_change_earlier_prediction (test_contracts.CKDTests.test_future_states_and_labels_do_not_change_earlier_prediction)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/1acde6259ac6/work/finite_noise_execution/research_materials/process_noise_finite_horizon/2026-12-12/tests/test_contracts.py", line 60, in setUp
+    self.assertIsNotNone(fixture, "process_fixture implementation is missing")
+AssertionError: unexpectedly None : process_fixture implementation is missing
+
+======================================================================
+FAIL: test_independent_hs_energy_and_strict_past_budget (test_contracts.CKDTests.test_independent_hs_energy_and_strict_past_budget)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/1acde6259ac6/work/finite_noise_execution/research_materials/process_noise_finite_horizon/2026-12-12/tests/test_contracts.py", line 60, in setUp
+    self.assertIsNotNone(fixture, "process_fixture implementation is missing")
+AssertionError: unexpectedly None : process_fixture implementation is missing
+
+======================================================================
+FAIL: test_layer_must_use_old_snapshot (test_contracts.CKDTests.test_layer_must_use_old_snapshot)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/1acde6259ac6/work/finite_noise_execution/research_materials/process_noise_finite_horizon/2026-12-12/tests/test_contracts.py", line 60, in setUp
+    self.assertIsNotNone(fixture, "process_fixture implementation is missing")
+AssertionError: unexpectedly None : process_fixture implementation is missing
+
+======================================================================
+FAIL: test_multiprecision_triangular_reference_and_preparation_partition (test_contracts.CKDTests.test_multiprecision_triangular_reference_and_preparation_partition)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/1acde6259ac6/work/finite_noise_execution/research_materials/process_noise_finite_horizon/2026-12-12/tests/test_contracts.py", line 60, in setUp
+    self.assertIsNotNone(fixture, "process_fixture implementation is missing")
+AssertionError: unexpectedly None : process_fixture implementation is missing
+
+======================================================================
+FAIL: test_one_query_has_no_revealed_label (test_contracts.CKDTests.test_one_query_has_no_revealed_label)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/1acde6259ac6/work/finite_noise_execution/research_materials/process_noise_finite_horizon/2026-12-12/tests/test_contracts.py", line 60, in setUp
+    self.assertIsNotNone(fixture, "process_fixture implementation is missing")
+AssertionError: unexpectedly None : process_fixture implementation is missing
+
+======================================================================
+FAIL: test_row_source_same_fixedpoint_different_finite_depth (test_contracts.CKDTests.test_row_source_same_fixedpoint_different_finite_depth)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/1acde6259ac6/work/finite_noise_execution/research_materials/process_noise_finite_horizon/2026-12-12/tests/test_contracts.py", line 60, in setUp
+    self.assertIsNotNone(fixture, "process_fixture implementation is missing")
+AssertionError: unexpectedly None : process_fixture implementation is missing
+
+======================================================================
+FAIL: test_source_depth_and_float_stabilization (test_contracts.CKDTests.test_source_depth_and_float_stabilization)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/1acde6259ac6/work/finite_noise_execution/research_materials/process_noise_finite_horizon/2026-12-12/tests/test_contracts.py", line 60, in setUp
+    self.assertIsNotNone(fixture, "process_fixture implementation is missing")
+AssertionError: unexpectedly None : process_fixture implementation is missing
+
+======================================================================
+FAIL: test_wrong_label_count_is_rejected (test_contracts.CKDTests.test_wrong_label_count_is_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/1acde6259ac6/work/finite_noise_execution/research_materials/process_noise_finite_horizon/2026-12-12/tests/test_contracts.py", line 60, in setUp
+    self.assertIsNotNone(fixture, "process_fixture implementation is missing")
+AssertionError: unexpectedly None : process_fixture implementation is missing
+
+======================================================================
+FAIL: test_exact_rational_one_impulse_changes_future_inputs (test_contracts.ProcessTests.test_exact_rational_one_impulse_changes_future_inputs)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/1acde6259ac6/work/finite_noise_execution/research_materials/process_noise_finite_horizon/2026-12-12/tests/test_contracts.py", line 24, in setUp
+    self.assertIsNotNone(fixture, "process_fixture implementation is missing")
+AssertionError: unexpectedly None : process_fixture implementation is missing
+
+======================================================================
+FAIL: test_exact_state_energy_identity (test_contracts.ProcessTests.test_exact_state_energy_identity)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/1acde6259ac6/work/finite_noise_execution/research_materials/process_noise_finite_horizon/2026-12-12/tests/test_contracts.py", line 24, in setUp
+    self.assertIsNotNone(fixture, "process_fixture implementation is missing")
+AssertionError: unexpectedly None : process_fixture implementation is missing
+
+======================================================================
+FAIL: test_nested_bounded_stream (test_contracts.ProcessTests.test_nested_bounded_stream)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/1acde6259ac6/work/finite_noise_execution/research_materials/process_noise_finite_horizon/2026-12-12/tests/test_contracts.py", line 24, in setUp
+    self.assertIsNotNone(fixture, "process_fixture implementation is missing")
+AssertionError: unexpectedly None : process_fixture implementation is missing
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.001s
+
+FAILED (failures=11)

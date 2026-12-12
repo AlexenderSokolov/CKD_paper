@@ -1,0 +1,3 @@
+statistics amplitude=0.05, trajectories=1, maxH=8
+precision seed=0, b=0.05, H=8
+{"stage": "smoke", "seconds": 0.028705120086669922, "output": "results/smoke_final"}

@@ -1,0 +1,6 @@
+{
+  "same_csv_bytes_at_45_significant_digits": true,
+  "sha256": "1fed6220a836fd7118da7f81b16055ddde60b08c4797b32f9d2369fb649d1eb5",
+  "rows": 9,
+  "notes": "Full tables evaluated at 80 and 120 working decimal digits; no outward-rounded interval certification."
+}

@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "horizons": [
+    8,
+    32,
+    128
+  ],
+  "amplitudes": [
+    "0",
+    "0.01",
+    "0.05"
+  ],
+  "seeds": [
+    0,
+    127
+  ],
+  "rng": "NumPy PCG64",
+  "precision_seeds": [
+    0,
+    1,
+    2
+  ],
+  "precision_amplitudes": [
+    "0",
+    "0.05"
+  ],
+  "reference_decimal_digits": [
+    80,
+    160
+  ],
+  "precision_modes": [
+    "float32",
+    "float64"
+  ],
+  "reference_stability_tolerance": "1e-55",
+  "smoke": {
+    "horizons": [
+      8
+    ],
+    "amplitudes": [
+      "0.05"
+    ],
+    "seeds": [
+      0
+    ]
+  },
+  "theory": {
+    "state_contract": "bounded martingale differences",
+    "online_gain": 1,
+    "layer_step": 1,
+    "kernel": "fixed exp(z^T G_tau q)",
+    "tau": "1/2",
+    "Q": [
+      [
+        "3/5",
+        "-4/5"
+      ],
+      [
+        "4/5",
+        "3/5"
+      ]
+    ],
+    "x0": [
+      "0",
+      "0"
+    ],
+    "x1": [
+      "1",
+      "0"
+    ],
+    "precision_graph": "strict-past overwrite, static preparation, old snapshots, sequential source order"
+  }
+}

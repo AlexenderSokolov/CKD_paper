@@ -1,5 +1,10 @@
 # 二阶 CKD：从这里接手
 
+## 有限时域过程噪声已完成首轮与联合风险扩展
+
+[过程噪声当前入口](research_materials/process_noise_finite_horizon/2026-12-12/README.md) 汇总 P0–P6、联合指数势、二阶注入几何、完整证明、三张图及冻结核验。所有已接收成果均附独立复核。当前接续问题为末次查询预测，沿同一系统、核与 source 更新展开。
+
+
 ## 无噪整合已完成 · 当前完整入口
 
 [完整统一稿](research_materials/consolidation_2026-12-12/unified_noiseless/CKD_Noiseless_Unified_2026-12-12.md) 已将原论文九项、一般L1–L4、共享几何、固定前缀和最新计算精度写入同一符号体系，保留完整证明、反例、参数条件与旧编号映射。[噪声准备稿](research_materials/consolidation_2026-12-12/unified_noiseless/CKD_Noise_Preparation_2026-12-12.md) 给出下一阶段的固定模型、能量恒等式、二阶矩入口和任务清单。分章版见 [Notion](https://app.notion.com/p/434b41f6f152816b97eedfe0b810c83a)。
