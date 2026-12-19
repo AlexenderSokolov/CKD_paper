@@ -6,6 +6,10 @@
 
 在三类无噪二阶系统上，六层微调相对理论初始化的末位沿轨 MSE 下降 75.6%，等半径换向 MSE 下降 39.9%。两项平均误差仍高于直接求解的 CKD 固定点。报告另含逐层复算、线性对照和浮点暂态检查。
 
+**构造实验已收尾**　[取反与独立换向的结果解释](experiments/ckd_transformer_20261219/interpretation/README.md) · [同球面分离命题与奇部下界](experiments/ckd_transformer_20261219/interpretation/SAME_SPHERE.md) · [分组图](experiments/ckd_transformer_20261219/interpretation/parity.png) · [45 组复算](experiments/ckd_transformer_20261219/interpretation/cells.csv)
+
+微调模型在末位取反时有 40 组优于 CKD 固定点，改用等半径独立方向时为 0 组。分析区分了奇偶恒等式、保距单轨固定指数核的风险下界和训练机制猜测。具体胜场来自已有实验。
+
 ## 无噪整合已完成 · 当前完整入口
 
 [完整统一稿](research_materials/consolidation_2026-12-12/unified_noiseless/CKD_Noiseless_Unified_2026-12-12.md) 已将原论文九项、一般L1–L4、共享几何、固定前缀和最新计算精度写入同一符号体系，保留完整证明、反例、参数条件与旧编号映射。[噪声准备稿](research_materials/consolidation_2026-12-12/unified_noiseless/CKD_Noise_Preparation_2026-12-12.md) 给出下一阶段的固定模型、能量恒等式、二阶矩入口和任务清单。分章版见 [Notion](https://app.notion.com/p/434b41f6f152816b97eedfe0b810c83a)。
