@@ -1,0 +1,223 @@
+{
+  "T": 100,
+  "seed": 0,
+  "first_n_test": 32,
+  "unit_step": true,
+  "metric": "FP64 mean over systems and physical coordinates of squared final-slot error vs independent substitution",
+  "numpy": "2.3.5",
+  "source": "v += b - A @ v",
+  "source_rearranged": "v = b - strictLower(A) @ v",
+  "check": "Decimal precision 80, d=2, test index 0, final slot, coordinate 0. First 99 steps only. Decimal values are rounded to binary64 for reporting. No interval guarantees.",
+  "cells": [
+    {
+      "family": "invariant",
+      "d": 2,
+      "source": {
+        "peak_all_slots": 1.3392527355379386e+26,
+        "peak_layer": 49,
+        "fixed_point_residual": 3.552713678800501e-15
+      },
+      "decimal80": {
+        "gap_to_decimal_substitution": 1.191e-78,
+        "peak_layer": 49,
+        "peak_abs": 1.33925273553794e+26,
+        "max_gap_div_peak": 1.0262361227643463e-15,
+        "final_source_99": 0.3349426834353446,
+        "fp64_source_99": 4907835.607178966,
+        "fp64_substitution": 0.3349426834353447,
+        "endpoint_gap": 4907835.272236282
+      },
+      "softmax": {
+        "peak_all_slots": 1.3021904885231046,
+        "peak_layer": 501,
+        "fixed_point_residual": 2.220446049250313e-16
+      },
+      "rearranged_max_abs_all_slots_at_99": 5.995204332975845e-15,
+      "source_rearranged": {
+        "peak_all_slots": 1.3392527355379396e+26,
+        "peak_layer": 49,
+        "fixed_point_residual": 3.885780586188048e-15
+      }
+    },
+    {
+      "family": "invariant",
+      "d": 4,
+      "source": {
+        "peak_all_slots": 2.2831966118164906e+17,
+        "peak_layer": 46,
+        "fixed_point_residual": 3.552713678800501e-15
+      },
+      "softmax": {
+        "peak_all_slots": 1.1460232156940129,
+        "peak_layer": 102,
+        "fixed_point_residual": 1.1102230246251565e-16
+      },
+      "rearranged_max_abs_all_slots_at_99": 3.552713678800501e-15,
+      "source_rearranged": {
+        "peak_all_slots": 2.2831966118164883e+17,
+        "peak_layer": 46,
+        "fixed_point_residual": 2.3314683517128287e-15
+      }
+    },
+    {
+      "family": "invariant",
+      "d": 8,
+      "source": {
+        "peak_all_slots": 8241196948633.854,
+        "peak_layer": 26,
+        "fixed_point_residual": 3.552713678800501e-15
+      },
+      "softmax": {
+        "peak_all_slots": 0.8744249562644851,
+        "peak_layer": 763,
+        "fixed_point_residual": 1.3877787807814457e-16
+      },
+      "rearranged_max_abs_all_slots_at_99": 5.2735593669694936e-15,
+      "source_rearranged": {
+        "peak_all_slots": 8241196948633.848,
+        "peak_layer": 26,
+        "fixed_point_residual": 3.608224830031759e-15
+      }
+    },
+    {
+      "family": "damped",
+      "d": 2,
+      "source": {
+        "peak_all_slots": 2.468139241039265e+27,
+        "peak_layer": 48,
+        "fixed_point_residual": 2.6645352591003757e-15
+      },
+      "decimal80": {
+        "gap_to_decimal_substitution": 7.6e-79,
+        "peak_layer": 31,
+        "peak_abs": 1254063977937097.2,
+        "max_gap_div_peak": 3.987037414331022e-16,
+        "final_source_99": -0.13951440057860692,
+        "fp64_source_99": -0.6278777809355669,
+        "fp64_substitution": -0.13951440057860703,
+        "endpoint_gap": 0.48836338035696
+      },
+      "softmax": {
+        "peak_all_slots": 0.9079236214503577,
+        "peak_layer": 25,
+        "fixed_point_residual": 1.6653345369377348e-16
+      },
+      "rearranged_max_abs_all_slots_at_99": 3.9968028886505635e-15,
+      "source_rearranged": {
+        "peak_all_slots": 2.468139241039266e+27,
+        "peak_layer": 48,
+        "fixed_point_residual": 2.942091015256665e-15
+      }
+    },
+    {
+      "family": "damped",
+      "d": 4,
+      "source": {
+        "peak_all_slots": 2.6451716480777146e+25,
+        "peak_layer": 46,
+        "fixed_point_residual": 2.6645352591003757e-15
+      },
+      "softmax": {
+        "peak_all_slots": 0.7778008554145988,
+        "peak_layer": 266,
+        "fixed_point_residual": 8.326672684688674e-17
+      },
+      "rearranged_max_abs_all_slots_at_99": 5.3013149425851225e-15,
+      "source_rearranged": {
+        "peak_all_slots": 2.6451716480777154e+25,
+        "peak_layer": 46,
+        "fixed_point_residual": 2.456368441983159e-15
+      }
+    },
+    {
+      "family": "damped",
+      "d": 8,
+      "source": {
+        "peak_all_slots": 2.1324276993721112e+24,
+        "peak_layer": 44,
+        "fixed_point_residual": 4.440892098500626e-15
+      },
+      "softmax": {
+        "peak_all_slots": 0.5567330253496768,
+        "peak_layer": 40,
+        "fixed_point_residual": 1.1102230246251565e-16
+      },
+      "rearranged_max_abs_all_slots_at_99": 6.494804694057166e-15,
+      "source_rearranged": {
+        "peak_all_slots": 2.1324276993721128e+24,
+        "peak_layer": 44,
+        "fixed_point_residual": 4.15639744844043e-15
+      }
+    },
+    {
+      "family": "random_roots",
+      "d": 2,
+      "source": {
+        "peak_all_slots": 6.969613234364735e+23,
+        "peak_layer": 45,
+        "fixed_point_residual": 3.552713678800501e-15
+      },
+      "decimal80": {
+        "gap_to_decimal_substitution": 6.52787846628638e-66,
+        "peak_layer": 30,
+        "peak_abs": 308304667784332.8,
+        "max_gap_div_peak": 7.095254235755566e-16,
+        "final_source_99": 0.10729610089909643,
+        "fp64_source_99": 0.09308401456473764,
+        "fp64_substitution": 0.10729610089909605,
+        "endpoint_gap": 0.01421208633435879
+      },
+      "softmax": {
+        "peak_all_slots": 2.873724951033698,
+        "peak_layer": 87,
+        "fixed_point_residual": 8.881784197001252e-16
+      },
+      "rearranged_max_abs_all_slots_at_99": 7.105427357601002e-15,
+      "source_rearranged": {
+        "peak_all_slots": 6.969613234364739e+23,
+        "peak_layer": 45,
+        "fixed_point_residual": 3.774758283725532e-15
+      }
+    },
+    {
+      "family": "random_roots",
+      "d": 4,
+      "source": {
+        "peak_all_slots": 1.3386893447777875e+24,
+        "peak_layer": 46,
+        "fixed_point_residual": 3.1086244689504383e-15
+      },
+      "softmax": {
+        "peak_all_slots": 2.7291765271132595,
+        "peak_layer": 105,
+        "fixed_point_residual": 6.661338147750939e-16
+      },
+      "rearranged_max_abs_all_slots_at_99": 3.0531133177191805e-15,
+      "source_rearranged": {
+        "peak_all_slots": 1.3386893447777883e+24,
+        "peak_layer": 46,
+        "fixed_point_residual": 3.0808688933348094e-15
+      }
+    },
+    {
+      "family": "random_roots",
+      "d": 8,
+      "source": {
+        "peak_all_slots": 7.422509398187822e+22,
+        "peak_layer": 44,
+        "fixed_point_residual": 2.6645352591003757e-15
+      },
+      "softmax": {
+        "peak_all_slots": 0.8842200143216021,
+        "peak_layer": 175,
+        "fixed_point_residual": 2.1510571102112408e-16
+      },
+      "rearranged_max_abs_all_slots_at_99": 2.831068712794149e-15,
+      "source_rearranged": {
+        "peak_all_slots": 7.422509398187826e+22,
+        "peak_layer": 44,
+        "fixed_point_residual": 2.886579864025407e-15
+      }
+    }
+  ]
+}
